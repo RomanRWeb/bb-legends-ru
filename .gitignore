@@ -1,0 +1,10 @@
+# Source checkout of Legends (sparse, pinned tag) — not part of this repo
+/upstream/
+
+# Generated artifacts
+/build/
+__pycache__/
+*.pyc
+
+# Local machine config
+.env
