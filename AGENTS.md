@@ -1,0 +1,91 @@
+# AGENTS.md — русская локализация Legends 20.x для Battle Brothers
+
+Краткая шпаргалка для агента, который продолжает работу в этом репозитории.
+
+## Суть проекта
+
+Перевод мода **Legends 20.0.9** (Battle Brothers 1.5.2.3) на русский через фреймворк
+**Rosetta 0.6.0** (перехват строк в рантайме, мод не патчится). База игры уже переведена
+русификатором ZoG 2.94 (`data/data_014.dat`, `data_022.dat` + шрифты в `data/gfx/fonts`).
+
+## Раскладка
+
+| Что | Где |
+|---|---|
+| Корпус (источник правды, 20476 пар) | `corpus/mod_legends_ru.nut` |
+| Глоссарий (1426 терминов, en→ru) | `glossary/glossary.tsv` |
+| Инструкция для перевода партий | `work/BRIEF.md` |
+| Партии в работе (в .gitignore) | `work/batches/NNNN.nut` + `NNNN.orig.nut` |
+| Исходник мода (sparse, тег 20.0.9, коммит `ded95c41…`) | `upstream/legends-20.0.9/` (в .gitignore) |
+| Исходники пака | `pack/` (zip: `scripts/!mods_preload/mod_legends_ru.nut` + генерат `mod_legends_ru/rosetta_ru.nut`) |
+| Сборка и логи | `build/` (в .gitignore) |
+| Инструменты | `tools/bbru.py` |
+| Rosetta 0.6.0 (вендор) | `vendor/rosetta/` (не править) |
+| Актуальный гайд по русскому (из master Rosetta) | `docs/TRANSLATING_RU.md` |
+
+Внешние материалы (не в git): `D:\Projects\bb-legends-ru-backup\` — `ref\battle-brothers-es-main`
+(испанский проект 19.4.22, MIT-код и методология), `ref\battlebrothers-reforged-ru-main`
+(частичный русский проект bouncemonster, без лицензии — только ориентир),
+`downloads\`, `old-mods\`, `src\`.
+
+## Окружение (Windows)
+
+- Python 3.12: `C:\Users\Rage\AppData\Local\Programs\Python\Python312\python.exe`
+- Git (PortableGit): `C:\Users\Rage\AppData\Local\Programs\PortableGit\cmd\git.exe`
+- Папка игры (data): `D:\SteamLibrary\steamapps\common\Battle Brothers\data` (переопределяется `BB_DATA`)
+- В `data` стоят: `mod_hooks-21.1.zip` (Modding Script Hooks), `mod_modern_hooks-0.7.0.zip`,
+  `mod_msu-1.9.0.zip`, `mod_stdlib-2.7.zip`, `mod_rosetta-0.6.0.zip`,
+  `mod_legends-20.0.9.zip`, `mod_legends-assets-20.0.9.zip`, `mod_legends_ru-<версия>.zip`.
+  Старые моды 19.x лежат в `backup\old-mods`.
+- **Игру самостоятельно не запускать** — просить пользователя запустить и проверить лог
+  `C:\Users\Rage\Documents\Battle Brothers\log.html` (искать `rosetta: Adding N ru pairs`,
+  `ERROR`, исключения). Запуск только через Steam (`steam://rungameid/365360`), прямой exe
+  падает с кодом 53.
+
+## Команды
+
+Все команды — из корня репозитория с `PYTHONUTF8=1` (или `[Console]::OutputEncoding=UTF8` в PowerShell).
+
+```
+python tools/bbru.py status [--files] [--wip N]   # сводка dist/wip/drop
+python tools/bbru.py extract [--forzar]            # переизвлечь корпус из upstream (потеряет переводы!)
+python tools/bbru.py glossary                      # пересобрать список терминов (сохраняет переводы)
+python tools/bbru.py split --files <подстрока> --out work/batches [--forzar]
+python tools/bbru.py merge NNNN                    # проверить и влить партию в корпус
+python tools/bbru.py dudas                         # оставшиеся // DUDA: в партиях
+python tools/bbru.py build --install               # собрать zip и положить в data
+```
+
+После правок корпуса/глоссария — `build --install`, затем коммит в локальный git
+(`git config user.*` уже задан; `core.longpaths=true`).
+
+## Правила перевода (полностью — `work/BRIEF.md` и `docs/TRANSLATING_RU.md`)
+
+- `en` не менять (исключение — превращение подсказки `<...>` в валидный паттерн
+  `mode = "pattern"`).
+- Токены `%name%`, `%SPEECH_ON%`, `%employer%`, `[color=...]` — как в `en`; английские
+  местоимения-токены Legends (`%they%`, `%their%`, `%them%`, `%They%`, `%person%`,
+  `%themselves%`, с суффиксами `_employer`, `_dude`, …) в `ru` можно опускать.
+- `[img]…[/img]` — списки равны; `[color]`/`[/color]` — счёт равный; варианты
+  `{a | b}` — столько же `{`, `}`, `|`, каждая `|` с пробелами с двух сторон.
+- Кавычки в тексте — только одинарные: `умения 'Стена щитов'`. Не «ёлочки»/двойные.
+- Шрифт не содержит `№`, `−` (U+2212), стрелок, `≤`/`≥`, латиницы с диакритикой;
+  минус — дефис `-`.
+- Термины из `// ГЛОССАРИЙ:` шапки партии — использовать как есть.
+  Ключевое: Fatigue = выносливость (накопленная — усталость), ОЗ, Perk = навык,
+  Background = предыстория, Origin = происхождение, Кроны, Gilder = Златоликий,
+  Dazed = Выбит дух, защита в ближнем/дальнем бою, шлем/доспех.
+- Внутреннюю строку (идентификатор) помечать `    // en = "…"  // причина`;
+  сомнение — `ru = ""` + `// DUDA: …` внутри блока.
+
+## Что уже сделано / что дальше
+
+- Сделано: окружение, извлечение корпуса (20476 пар, 2274 файла), глоссарий (548/1426
+  переведено), каркас пака (загружается в игре, Rosetta активна, `Adding 281 ru pairs`),
+  партии 1–3 (`tip_of_the_day.nut`, 281 пара) переведены и слиты.
+- Дальше: триаж корпуса (внутренние ключи, имена `character_names.nut` ~3690,
+  топонимы `world_location_names.nut`, `strings.nut` 1236, `perk_strings.nut` 197 и т. д.),
+  доперевод глоссария (осталось 896: предметы 511, общее 385), партии и перевод,
+  хуки под Legends (тултипы, родовые токены, JS-интерфейс) — по мере надобности.
+- Из испанского корпуса в шапки партий подставляется `// es: "…"` как подсказка
+  (путь `BB_ES_CORPUS`, по умолчанию `backup\ref\…\mod_legends_es.nut`).
