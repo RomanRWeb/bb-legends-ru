@@ -41019,1407 +41019,1407 @@ local pairs = [
     // context: ::Const.TipOfTheDay
     {
         en = "The arenas in the south do not sate the expectations of some - for that there is another place far, far away from prying eyes..."
-        ru = ""
+        ru = "Арены на юге не утоляют чаяний некоторых — для таких есть другое место, далеко-далеко от посторонних глаз..."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "If you are having trouble killing trees, try bringing axes."
-        ru = ""
+        ru = "Если вам трудно убивать деревья, попробуйте взять топоры."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You don't have to be a hero, you're running a business."
-        ru = ""
+        ru = "Вам не обязательно быть героем — вы ведёте дело."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Success in Battle Brothers is also about picking the right fights."
-        ru = ""
+        ru = "Успех в Battle Brothers — это ещё и умение выбирать подходящие сражения."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "It is said there are wise women in the north who can commune with spirits and carve rune stones"
-        ru = ""
+        ru = "Говорят, на севере есть мудрые женщины, способные общаться с духами и вырезать рунные камни"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "If you don't get hit, you can't be killed. Simple."
-        ru = ""
+        ru = "Если по вам не попадают, вас не могут убить. Всё просто."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Expect to lose some mercenaries."
-        ru = ""
+        ru = "Ожидайте, что потеряете часть наёмников."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Losing is fun."
-        ru = ""
+        ru = "Проигрывать — это весело."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Dying is part of a mercenary's job description."
-        ru = ""
+        ru = "Гибель входит в должностные обязанности наёмника."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Forests can hide many dangers within."
-        ru = ""
+        ru = "Леса могут скрывать множество опасностей."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Not every battle can be won."
-        ru = ""
+        ru = "Не каждое сражение можно выиграть."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "A life can be worth little in this world."
-        ru = ""
+        ru = "Жизнь в этом мире может стоить немного."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Wiedergangers are the dead walking again."
-        ru = ""
+        ru = "Восставшие — это мёртвые, что снова ходят."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Geists are lost between the physical world and the world beyond, constantly shifting between the two."
-        ru = ""
+        ru = "Призраки застряли между миром живых и миром иным и постоянно переходят из одного в другой."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Some people will use you and throw you away."
-        ru = ""
+        ru = "Некоторые люди будут использовать вас, а потом выбрасывать."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "If your plan can fail with bad luck, maybe it isn't good enough of a plan."
-        ru = ""
+        ru = "Если ваш план может провалиться из-за невезения, возможно, это не такой уж хороший план."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Learn from your mistakes. Don't just repeat them and hope you'll get lucky this time."
-        ru = ""
+        ru = "Учитесь на своих ошибках. Не просто повторяйте их в надежде, что в этот раз повезёт."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Do the job. Survive. Get paid."
-        ru = ""
+        ru = "Выполни работу. Выживи. Получи плату."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "All of the tips can be viewed by clicking the question mark icon in your camp."
-        ru = ""
+        ru = "Все советы можно прочитать, нажав на значок вопроса в вашем лагере."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You can hide Armor and Helmet layers by shift-clicking on the relevant layer."
-        ru = ""
+        ru = "Вы можете скрыть слои брони и шлема, щёлкнув по нужному слою с зажатым Shift."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Shields can be destroyed using axes and some two-handed weapons."
-        ru = ""
+        ru = "Щиты можно разрушить топорами и некоторыми двуручным оружием."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Different types of shields can be better suited against melee or ranged attacks."
-        ru = ""
+        ru = "Разные виды щитов могут лучше подходить против атак в ближнем или дальнем бою."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Bucklers and parry daggers are exceptional against small groups or single targets."
-        ru = ""
+        ru = "Баклеры и парирующие кинжалы особенно хороши против небольших групп или одиночных целей."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Alt click on friendly caravans to attack them."
-        ru = ""
+        ru = "Нажмите Alt и щёлкните по дружественному каравану, чтобы напасть на него."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Shields take minor damage each time they are used to deflect an attack, shield expert reduces this damage significantly."
-        ru = ""
+        ru = "Каждый раз, когда щит отражает атаку, он получает небольшой урон; навык 'Мастер щита' значительно его снижает."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Shrubbery can hide characters from being detected from afar."
-        ru = ""
+        ru = "Кустарник может скрывать персонажей от обнаружения издалека."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "A character with a height level advantage over their opponent is harder to hit."
-        ru = ""
+        ru = "Персонажа, находящегося выше противника, труднее поразить."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Characters can see farther, the higher they are positioned."
-        ru = ""
+        ru = "Чем выше расположены персонажи, тем дальше они видят."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Surrounding an opponent from multiple sides makes it easier to score a hit."
-        ru = ""
+        ru = "Окружение противника с нескольких сторон облегчает попадание по нему."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Consider putting injured characters in reserve until their wounds have healed."
-        ru = ""
+        ru = "Подумайте о том, чтобы отправить раненых в резерв, пока их раны не заживут."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Consider building up a reserve roster, so you can have a dedicated cook, paymaster or crafter."
-        ru = ""
+        ru = "Подумайте о создании резервного состава, чтобы держать отдельного повара, казначея или ремесленника."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "A missed ranged attack can hit nearby characters, especially if they are in the direct line of fire."
-        ru = ""
+        ru = "Промахнувшийся дальний выстрел может попасть в находящихся рядом персонажей, особенно если они на линии огня."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Economic difficulty impacts recruit frequency. A more difficult economy will yield fewer recruits."
-        ru = ""
+        ru = "Экономическая сложность влияет на частоту появления новобранцев. Чем тяжелее экономика, тем меньше новобранцев."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Ranged weapons work best when firing into groups of enemies - they are bound to hit someone."
-        ru = ""
+        ru = "Дальнобойное оружие лучше всего работает по скоплениям врагов — оно обязательно в кого-нибудь попадёт."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Consider forming a shieldwall when overwhelmed."
-        ru = ""
+        ru = "Если вас одолевают, подумайте о том, чтобы построить стену щитов."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Fulfilling ambitions will raise everyone's mood and grant you renown, as well as some unique rewards."
-        ru = ""
+        ru = "Исполнение амбиций поднимает настроение всем и приносит славу, а также некоторые уникальные награды."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Use 'CTRL' + 'Left Click' to attack allied parties on the worldmap. This only works if you are currently unemployed."
-        ru = ""
+        ru = "Зажмите 'CTRL' и щёлкните левой кнопкой мыши по союзному отряду на карте мира, чтобы напасть на него. Это работает, только если у вас сейчас нет контракта."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Stunned characters get no attack of opportunity when someone moves inside their zone of control."
-        ru = ""
+        ru = "Оглушённые персонажи не получают внезапной атаки, когда кто-то перемещается в их зоне контроля."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Try playing a campaign in legendary mode once you've gained some experience - it's the recommended difficulty."
-        ru = ""
+        ru = "Попробуйте пройти кампанию в легендарном режиме, когда наберётесь опыта — это рекомендуемая сложность."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The minimum hit chance for any attack is 5%, and the maximum hit chance for any attack is 95%. You can change this in mod options"
-        ru = ""
+        ru = "Минимальный шанс попадания любой атаки — 5%, максимальный — 95%. Это можно изменить в настройках модов"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Characters may sometimes be struck down during combat, but not outright killed, and will survive with a permanent injury."
-        ru = ""
+        ru = "В бою персонажи иногда могут быть повержены, но не убиты насмерть, и выживут с постоянной травмой."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "If an opponent has better ranged skills than you, try attacking at night."
-        ru = ""
+        ru = "Если у противника лучше навык стрельбы, чем у вас, попробуйте атаковать ночью."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Forests, swamps, and mountains can be used to create choke points to defend against greater numbers."
-        ru = ""
+        ru = "Леса, болота и горы можно использовать для создания узких мест при обороне против превосходящих сил."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "If your company can run faster than an enemy, eventually they will stop chasing you."
-        ru = ""
+        ru = "Если ваша компания может бежать быстрее врага, рано или поздно он прекратит погоню."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Conserve your stamina when in prolonged engagements."
-        ru = ""
+        ru = "Берегите выносливость в затяжных боях."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "There is a button next to each character profile to put them into reserve."
-        ru = ""
+        ru = "Рядом с профилем каждого персонажа есть кнопка, чтобы отправить его в резерв."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The Black Market contains items otherwise hard to find - for the right price."
-        ru = ""
+        ru = "На Чёрном рынке есть предметы, которые трудно найти в другом месте — за подходящую цену."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Hunting beasts can get you powerful runes to upgrade your gear"
-        ru = ""
+        ru = "Охота на зверей может принести мощные руны для улучшения снаряжения"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Getting hit or dodging exhausts you. The same goes for most of your enemies"
-        ru = ""
+        ru = "Получение ударов и уклонение изматывают вас. То же касается большинства ваших врагов"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You can instantly repair items for crowns at armorsmiths"
-        ru = ""
+        ru = "Вы можете мгновенно починить предметы за кроны у бронников"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Find the right terrain for your party - flat fields do not always make the best battlefields."
-        ru = ""
+        ru = "Найдите подходящую местность для своего отряда — ровные поля не всегда лучшие поля боя."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You can change camera height levels using the + and - keys."
-        ru = ""
+        ru = "Вы можете менять высоту камеры клавишами + и -."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Try to save some crowns for when things turn sour."
-        ru = ""
+        ru = "Постарайтесь отложить немного крон на чёрный день."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You can zoom in and out using the mouse wheel or Page Up and Page Down keys."
-        ru = ""
+        ru = "Вы можете приближать и отдалять камеру колёсиком мыши или клавишами Page Up и Page Down."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "All legendary beasts have weaknesses."
-        ru = ""
+        ru = "У всех легендарных зверей есть слабости."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Try the Ironman mode to experience Battle Brothers the way it's meant to be played."
-        ru = ""
+        ru = "Попробуйте режим Ironman, чтобы испытать Battle Brothers так, как в неё задумано играть."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Ranged weapons are less accurate at night - those of your enemies included."
-        ru = ""
+        ru = "Ночью дальнобойное оружие менее точное — в том числе и у ваших врагов."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Some parts of the world are more dangerous than others."
-        ru = ""
+        ru = "Некоторые части света опаснее других."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Use ports to fast travel around the world."
-        ru = ""
+        ru = "Пользуйтесь портами, чтобы быстро путешествовать по миру."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Use terrain and chokepoints to your advantage."
-        ru = ""
+        ru = "Используйте рельеф и узкие места в свою пользу."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The higher their level, the more your men will demand in wages."
-        ru = ""
+        ru = "Чем выше их уровень, тем больше ваши люди будут требовать жалованья."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "View range is decreased at night, both in combat and on the worldmap."
-        ru = ""
+        ru = "Ночью дальность обзора снижается — как в бою, так и на карте мира."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Heavy armor offers great protection, but also slows down the wearer and makes them tire more quickly."
-        ru = ""
+        ru = "Тяжёлая броня даёт отличную защиту, но замедляет владельца и заставляет его быстрее уставать."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Heavy helmets can be hard to breathe in and limit the field of vision."
-        ru = ""
+        ru = "В тяжёлых шлемах трудно дышать, и они ограничивают обзор."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You can change gamespeed in the gameplay tab of the 'Options' menu!"
-        ru = ""
+        ru = "Скорость игры можно изменить на вкладке геймплея в меню 'Настройки'!"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Different types of enemies require different tactics to beat reliably."
-        ru = ""
+        ru = "Разные типы врагов требуют разной тактики для надёжной победы."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Every enemy in the game can be beaten reliably with the right approach."
-        ru = ""
+        ru = "Любого врага в игре можно надёжно победить правильным подходом."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "A human is no match for an adult orc physically."
-        ru = ""
+        ru = "Человек физически уступает взрослому орку."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Orc Berserkers gain rage and get tougher to take down, the more blood they have drawn."
-        ru = ""
+        ru = "Орки-берсерки набирают ярость и становятся крепче, чем больше крови они пролили."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Geists test the resolve of your mercenaries - the lower, the more likely they are to panic and flee."
-        ru = ""
+        ru = "Призраки испытывают решимость ваших наёмников — чем она ниже, тем вероятнее, что они впадут в панику и побегут."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Orcs rely on raw power and physical prowess."
-        ru = ""
+        ru = "Орки полагаются на грубую силу и физическую мощь."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "A goblin is no match for an adult human physically, so they rely on wit and dirty tricks."
-        ru = ""
+        ru = "Гоблин физически уступает взрослому человеку, поэтому они полагаются на хитрость и подлые трюки."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Always keep a good stock of provisions - lest your company starve and desert you!"
-        ru = ""
+        ru = "Всегда держите хороший запас припасов — иначе компания начнёт голодать и разбежится!"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Difficult terrain, such as mountains and swamp, has your mercenaries use more supplies on the worldmap."
-        ru = ""
+        ru = "На сложной местности, такой как горы и болота, ваши наёмники расходуют больше припасов на карте мира."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "If you can not win, retreat to fight another day."
-        ru = ""
+        ru = "Если не можете победить, отступите, чтобы сразиться в другой день."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Try to reach the very edges of the map before retreating, or you'll risk your company sustaining serious injuries."
-        ru = ""
+        ru = "Постарайтесь добраться до самого края карты, прежде чем отступать, иначе рискуете получить серьёзные травмы."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Retreat. Flee. Don't fight every battle to the death."
-        ru = ""
+        ru = "Отступайте. Бегите. Не доводите каждый бой до смерти."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Use the 'spacebar' key to pause on the worldmap."
-        ru = ""
+        ru = "Используйте клавишу 'Пробел', чтобы поставить игру на паузу на карте мира."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The natural habitat of direwolves is the forest."
-        ru = ""
+        ru = "Естественная среда обитания лютоволков — лес."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You can enable 'Faster AI turns' in the 'Options' menu."
-        ru = ""
+        ru = "Вы можете включить 'Ускоренные ходы ИИ' в меню 'Настройки'."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Trees can be hidden in combat using the 'T' key."
-        ru = ""
+        ru = "Деревья можно скрыть в бою клавишей 'T'."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Objects blocking tiles can be highlighted using the 'B' key."
-        ru = ""
+        ru = "Объекты, перекрывающие клетки, можно подсветить клавишей 'B'."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Higher renown will unlock more difficult contracts and better pay."
-        ru = ""
+        ru = "Более высокая слава открывает более сложные контракты и лучшую оплату."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You need a minimum of 10% bonus across all your brothers for a favoured enemy perk to spawn champions or legendary beasts more frequently"
-        ru = ""
+        ru = "Чтобы навык 'Заклятый враг' чаще привлекал чемпионов или легендарных зверей, нужен суммарный бонус не менее 10% по всем вашим братьям"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You can change the styles of items in the painting tent, located in your camp. For a price, of course."
-        ru = ""
+        ru = "Вы можете менять облик предметов в шатре живописца в вашем лагере. Конечно, за плату."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Tower shields are cumbersome, but can be used to protect others in addition to the user."
-        ru = ""
+        ru = "Башенные щиты громоздки, но ими можно прикрывать не только себя, но и других."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "If a character waits their turn, their position in the turn order of the next round is determined with a penalty of 25% to Initiative."
-        ru = ""
+        ru = "Если персонаж ждёт, его место в порядке хода следующего раунда определяется со штрафом 25% к инициативе."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "A 95% chance to hit is also a 5% chance to miss."
-        ru = ""
+        ru = "Шанс попасть 95% — это одновременно и шанс промахнуться 5%."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Glaives, while still spears, do not benefit from thrust master."
-        ru = ""
+        ru = "Глефы, хоть и считаются копьями, не получают бонус от навыка 'Мастер укола'."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "With staff block, swordstaffs gain 50% of the bonus."
-        ru = ""
+        ru = "При блоке посохом мечи-посохи получают 50% бонуса."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Just because a brother can't deal damage, doesn't mean they can't be useful."
-        ru = ""
+        ru = "То, что брат не может наносить урон, не значит, что он бесполезен."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "There are things more sinister in the sands than the old empire..."
-        ru = ""
+        ru = "В песках есть вещи пострашнее старой империи..."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Consider that enemy encampments on hills are harder to assault, especially if they are fortified."
-        ru = ""
+        ru = "Учтите, что вражеские лагеря на холмах штурмовать труднее, особенно если они укреплены."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "In the Inventory/Character Screen page, 'A' key selects previous brother, 'D' key selects next brother, the 'S' key toggles reserve status."
-        ru = ""
+        ru = "На экране инвентаря/персонажа клавиша 'A' выбирает предыдущего брата, 'D' — следующего, а 'S' переключает статус резерва."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "At 15 points of intensive training will reward that brother with a free perk point and trait"
-        ru = ""
+        ru = "На 15 очках интенсивных тренировок брат получает бесплатное очко навыков и черту"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Larger groups on the world map move more slowly - regardless of terrain."
-        ru = ""
+        ru = "Чем больше группа на карте мира, тем медленнее она движется — независимо от местности."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The 'Intensive Training' trait can be increased by spending time training with that brother"
-        ru = ""
+        ru = "Черту 'Интенсивные тренировки' можно развить, проводя время за тренировками с этим братом"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Increase your roster size by gaining renown!"
-        ru = ""
+        ru = "Увеличивайте размер отряда, зарабатывая славу!"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "If you keep losing to an enemy, change your tactics!"
-        ru = ""
+        ru = "Если вы постоянно проигрываете одному и тому же врагу, смените тактику!"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The larger a party on the worldmap, the slower it moves. Yours included."
-        ru = ""
+        ru = "Чем больше отряд на карте мира, тем медленнее он движется. Ваш — тоже."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Use wardogs to hunt down elusive or fleeing enemies."
-        ru = ""
+        ru = "Используйте боевых псов, чтобы выслеживать неуловимых или бегущих врагов."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Use a trained falcon to discover hidden enemies on difficult terrain."
-        ru = ""
+        ru = "Используйте обученного сокола, чтобы обнаруживать скрытых врагов на сложной местности."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Keep an eye on the mood of your mercenaries. If they are angry for too long, they may desert!"
-        ru = ""
+        ru = "Следите за настроением ваших наёмников. Если они слишком долго злятся, то могут дезертировать!"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Elevated terrain like hills and mountains allow you to see farther on the worldmap."
-        ru = ""
+        ru = "Возвышенности вроде холмов и гор позволяют видеть дальше на карте мира."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You can have your items repaired at the smith for a fee by using 'ALT' + 'Right Click'."
-        ru = ""
+        ru = "Вы можете чинить предметы у кузнеца за плату, зажав 'ALT' и щёлкнув правой кнопкой мыши."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You may find powerful named items far away from civilization by exploring or following tavern rumors."
-        ru = ""
+        ru = "Вдали от цивилизации можно найти мощные именные предметы, исследуя мир или расспрашивая в тавернах о слухах."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Masterwork tools, cloth and metal can be found in the possession of difficult enemies and occasionally in shops."
-        ru = ""
+        ru = "Инструменты мастера, ткань и металл можно отобрать у сильных врагов, а иногда найти в лавках."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "When hiring new mercenaries at a settlement, after you try out a recruit, you can open a screen to view their perks by clicking on their Character Perks icon."
-        ru = ""
+        ru = "Когда вы нанимаете новых наёмников в поселении, после проверки новобранца можно открыть экран с его навыками, нажав на значок навыков персонажа."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Food can be equipped and consumed in battle to restore health and fatigue."
-        ru = ""
+        ru = "Еду можно взять в бой и съесть, чтобы восстановить здоровье и выносливость."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Ancient Scrolls can have random powerful effects when read. They can be identified by scholars."
-        ru = ""
+        ru = "Древние свитки при прочтении могут дать случайные мощные эффекты. Учёные могут их опознать."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Ranged weapon accuracy drops with distance, unless you are using a northern slingstaff."
-        ru = ""
+        ru = "Точность дальнобойного оружия падает с расстоянием, если только вы не используете северный пращевой посох."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Slings have unlimited ammo, but still break from use."
-        ru = ""
+        ru = "У пращей бесконечные боеприпасы, но они всё равно ломаются от использования."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Bows perform better against unarmored targets."
-        ru = ""
+        ru = "Луки лучше действуют против целей без брони."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Daggers can be used to attack weak spots in armor and deal damage directly to hitpoints."
-        ru = ""
+        ru = "Кинжалами можно бить в слабые места брони и наносить урон прямо по ОЗ."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Wooden stakes do extra damage against necrosavants."
-        ru = ""
+        ru = "Деревянные колья наносят дополнительный урон некросавантам."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Crossbows require less skill to fire accurately than bows, but are slower to use."
-        ru = ""
+        ru = "Арбалетам нужно меньше навыка для точной стрельбы, чем лукам, но они медленнее."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Clubs and maces can stun or incapacitate targets."
-        ru = ""
+        ru = "Дубины и булавы могут оглушать или выводить цели из строя."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Throwing weapons can be deadly on short distances, but their accuracy drops sharply the farther away the target is."
-        ru = ""
+        ru = "Метательное оружие смертоносно на коротких дистанциях, но его точность резко падает с увеличением расстояния."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Longswords are more agile then Zweihanders or Greatswords - bigger is not always better!"
-        ru = ""
+        ru = "Длинные мечи проворнее цвайхендеров и двуручных мечей — больше не всегда лучше!"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Spears are good defensive weapons due to their Spearwall ability."
-        ru = ""
+        ru = "Копья — хорошее оборонительное оружие благодаря умению 'Стена копий'."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Spears and Swords are ideal for new recruits due to their simplicity."
-        ru = ""
+        ru = "Копья и мечи идеальны для новобранцев из-за своей простоты."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Estocs are strong fencing swords, but require two hands to use."
-        ru = ""
+        ru = "Эстоки — мощные фехтовальные мечи, но для них нужны две руки."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Consider using Warbrands or Longswords to better benefit from 'Double Strike' or 'Reach Advantage' perks."
-        ru = ""
+        ru = "Подумайте о варбрандах или длинных мечах, чтобы лучше раскрыть навыки 'Двойной удар' или 'Превосходство в досягаемости'."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Use throwing nets to restrict the movement of particularly dangerous enemies."
-        ru = ""
+        ru = "Используйте метательные сети, чтобы ограничить передвижение особо опасных врагов."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Warhammers and Military Picks can make short work of heavy armor."
-        ru = ""
+        ru = "Боевые молоты и военные кирки легко расправляются с тяжёлой бронёй."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The Billhook, Pike and Longaxe can attack over 2 tiles, unlike most other melee weapons."
-        ru = ""
+        ru = "Билль, пика и длинный топор могут атаковать через 2 клетки, в отличие от большинства другого оружия ближнего боя."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Flails ignore the defense bonus of shields."
-        ru = ""
+        ru = "Цепы игнорируют бонус к защите от щитов."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Two-handed axes can hit both head and body with a single hit."
-        ru = ""
+        ru = "Двуручные топоры могут за один удар попасть и в голову, и в корпус."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Two-handed axes can hit up to 6 targets with a single round swing."
-        ru = ""
+        ru = "Двуручные топоры могут за один круговой взмах задеть до 6 целей."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Cleavers can inflict bleeding wounds."
-        ru = ""
+        ru = "Тесаки могут наносить кровоточащие раны."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Staves and slings are ideal supporting weapons for characters who are not fit for direct combat."
-        ru = ""
+        ru = "Посохи и пращи — идеальное вспомогательное оружие для персонажей, не созданных для прямого боя."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Have you assigned all your characters to camp tasks recently?"
-        ru = ""
+        ru = "Вы недавно назначали всех своих бойцов на лагерные дела?"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Training in camp will give you raw experience points - the longer you train the bigger the rewards and the risks."
-        ru = ""
+        ru = "Тренировки в лагере дают чистый опыт — чем дольше тренируетесь, тем больше награда и риск."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You can toggle repair twice in your inventory to set items to scrap."
-        ru = ""
+        ru = "В инвентаре можно дважды переключить ремонт, чтобы отправить предметы в утиль."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Herbalists can gather medicine, poisons and mushrooms when assigned to gather in camp."
-        ru = ""
+        ru = "Травники могут собирать медицину, яды и грибы, если назначить их собирателями в лагере."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Make camp to have your company heal and repair their equipment faster."
-        ru = ""
+        ru = "Разбейте лагерь, чтобы компания быстрее залечивала раны и чинила снаряжение."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Use 'ALT' + 'Right Click' to mark items for repair in your stash. Items equipped by your mercenaries are repaired automatically."
-        ru = ""
+        ru = "Зажмите 'ALT' и щёлкните правой кнопкой мыши, чтобы отметить предметы для ремонта в тайнике. Снаряжение наёмников чинится автоматически."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Training in camp may result in a temporary injury without the training tent upgrade - but training with a temporary injury could cause a permanent one!"
-        ru = ""
+        ru = "Тренировки в лагере без улучшения тренировочного шатра могут привести к временной травме — а тренировки с временной травмой могут обернуться постоянной!"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "'Duelist' has been changed in Legends. Check the 'Double Grip' tooltip."
-        ru = ""
+        ru = "Навык 'Дуэлянт' изменён в Legends. Смотрите подсказку 'Двойной хват'."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The 'Scholar' perk can allow characters to increase the amount of loot they find after battle."
-        ru = ""
+        ru = "Навык 'Учёный' может позволить персонажам увеличить добычу, находимую после боя."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Unarmed is good at tiring out enemies who have roughly similar or lower total stamina than you, and puts them at a disadvantage."
-        ru = ""
+        ru = "Бой без оружия хорош тем, что изматывает врагов, у которых примерно столько же или меньше выносливости, чем у вас, и ставит их в невыгодное положение."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Perks are not exclusive to the group they came with."
-        ru = ""
+        ru = "Навыки не привязаны исключительно к группе, с которой они пришли."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Those with the 'Potion Brewer' perk can craft potions while gathering, including potions of knowledge."
-        ru = ""
+        ru = "Обладатели навыка 'Зельевар' могут варить зелья во время собирательства, в том числе зелья знаний."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The 'Steel Brow' perk can turn round-ending stuns into mere dazes."
-        ru = ""
+        ru = "Навык 'Стальной лоб' превращает оглушение до конца раунда в простое выбивание духа."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The 'Perfect Focus' perk is a good way to deal a lot of damage quickly, for a price."
-        ru = ""
+        ru = "Навык 'Идеальный фокус' — хороший способ быстро нанести много урона, но за плату."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The 'Nimble' perk only protects hitpoints, not armour. Unless you also pick up 'Relentless'."
-        ru = ""
+        ru = "Навык 'Ловкач' защищает только ОЗ, но не броню. Если только вы не возьмёте ещё и 'Неумолимый'."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The 'Ballistics' skill can greatly increase your chance to hit at far ranges."
-        ru = ""
+        ru = "Навык 'Баллистика' может значительно повысить шанс попадания на больших дистанциях."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Learn the 'Tactical Maneuvers' perks for additional mobility in battle."
-        ru = ""
+        ru = "Изучите навыки 'Тактические манёвры' для дополнительной мобильности в бою."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The 'Lone Wolf' perk is not affected by nearby dogs or allies that are not part of your company."
-        ru = ""
+        ru = "На навык 'Одинокий волк' не влияют находящиеся рядом собаки или союзники, не входящие в вашу компанию."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The 'Fast Adaptation' perk reduces variance of randomness."
-        ru = ""
+        ru = "Навык 'Быстрая адаптация' снижает разброс случайности."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "A character dedicated to unarmed combat may lack damage, but they make up for it with utility."
-        ru = ""
+        ru = "Персонаж, посвятивший себя бою без оружия, может недодавать урона, но компенсирует это полезностью."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Grappling an enemy sets them up to be choked and deal a large amount of damage."
-        ru = ""
+        ru = "Захват врага готовит его к удушению и нанесению большого урона."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Jugglers can leap and tumble, and have a great aim."
-        ru = ""
+        ru = "Жонглёры умеют прыгать и кувыркаться, а также отлично метают."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Herbalists can create items and brew potions."
-        ru = ""
+        ru = "Травники могут создавать предметы и варить зелья."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Peddlers trade bonuses stack, trade runs are possible."
-        ru = ""
+        ru = "Торговые бонусы коробейников складываются, торговые рейды возможны."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The Cabal uses medicine to keep their minions ready to summon."
-        ru = ""
+        ru = "Кабал использует медицину, чтобы держать своих прислужников готовыми к призыву."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Valas are mystic women capable of inscribing powerful runes on your gear."
-        ru = ""
+        ru = "Вёльвы — мистические женщины, способные наносить на ваше снаряжение мощные руны."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Hiring different backgrounds affects your healing rate, repair, trade, food and movement speed. Try a varied roster."
-        ru = ""
+        ru = "Наём людей с разными предысториями влияет на скорость лечения, ремонта, торговли, расход еды и скорость передвижения. Попробуйте разнообразный состав."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Apprentices, blacksmiths and ironmongers can help repair your equipment quickly."
-        ru = ""
+        ru = "Подмастерья, кузнецы и торговцы железом помогут быстро чинить ваше снаряжение."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Your stash and resource size is determined by the people you hire."
-        ru = ""
+        ru = "Размер вашего тайника и запасов определяется нанятыми людьми."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Women have more fatigue but less health than their male counterparts."
-        ru = ""
+        ru = "У женщин больше выносливости, но меньше здоровья, чем у мужчин."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Hunters and poachers will help you move through forests more quickly."
-        ru = ""
+        ru = "Охотники и браконьеры помогут вам быстрее передвигаться по лесам."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Bakers and Servants can craft food into fresh pies and puddings."
-        ru = ""
+        ru = "Пекари и слуги умеют готовить из продуктов свежие пироги и пудинги."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Houndmasters can improve the combat skills of dogs and breed them."
-        ru = ""
+        ru = "Псари могут улучшать боевые навыки собак и разводить их."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Fishermen and Ratcatchers can develop powerful net skills."
-        ru = ""
+        ru = "Рыбаки и крысоловы могут развить мощные навыки работы с сетями."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Inventors can craft prosthetics to help permanent injuries be less of a burden."
-        ru = ""
+        ru = "Изобретатели могут делать протезы, чтобы постоянные травмы меньше мешали."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Minstrels can play powerful music to heal, restore and control the battlefield."
-        ru = ""
+        ru = "Менестрели могут играть мощную музыку, лечить, восстанавливать силы и контролировать поле боя."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Cultists have strong resolve and skills in the right conditions."
-        ru = ""
+        ru = "Культисты обладают крепкой решимостью и навыками при подходящих условиях."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Eunuchs are immune to the charms of hexen."
-        ru = ""
+        ru = "Евнухи невосприимчивы к чарам ведьм."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Avatars cannot be charmed."
-        ru = ""
+        ru = "Аватаров нельзя очаровать."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Highly talented characters can come from all backgrounds."
-        ru = ""
+        ru = "Очень талантливые персонажи могут встретиться среди любых предысторий."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Farmhands are skilled with a variety of farm tools."
-        ru = ""
+        ru = "Батраки хорошо владеют разными сельскохозяйственными инструментами."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Hiring cannibals can keep you well fed after battles with humans."
-        ru = ""
+        ru = "Наём каннибалов позволит вам хорошо питаться после битв с людьми."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Taxidermists are experts at crafting in camp."
-        ru = ""
+        ru = "Таксидермисты — эксперты по изготовлению вещей в лагере."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Tailors and seamstresses can unlock cloak crafting."
-        ru = ""
+        ru = "Портные и швеи открывают изготовление плащей."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Warlocks require medicine to maintain their thralls, but food to occupy their puppets."
-        ru = ""
+        ru = "Чернокнижникам нужна медицина, чтобы поддерживать своих рабов, и еда, чтобы удерживать своих марионеток."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Miners help you move quickly through mountains."
-        ru = ""
+        ru = "Шахтёры помогают быстро передвигаться по горам."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Indebted, Wildmen and Brawlers have the potential to become skilled unarmed combatants."
-        ru = ""
+        ru = "Должники, Дикари и Драчуны имеют потенциал стать умелыми бойцами без оружия."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Your mercenaries will interact with each other differently depending on their backgrounds and traits."
-        ru = ""
+        ru = "Ваши наёмники будут по-разному взаимодействовать друг с другом в зависимости от их предысторий и черт."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Unholds and Rock Unhold regeneration can be countered with spider poison."
-        ru = ""
+        ru = "Регенерацию троллей и каменных троллей можно подавить паучьим ядом."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Defeating a Schrat may reward you with an enchanted shield rune."
-        ru = ""
+        ru = "Победа над лешим может наградить вас зачарованной руной для щита."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Defeating Hexe may reward you with an enchanted helm rune."
-        ru = ""
+        ru = "Победа над ведьмой может наградить вас зачарованной руной для шлема."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Defeating a Demon Alp will reward you with a weapon rune of unbreaking."
-        ru = ""
+        ru = "Победа над демоном-альпом наградит вас руной оружия на неразрушимость."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "The Undead are unaffected by fatigue and morale."
-        ru = ""
+        ru = "Нежить не подвержена усталости и морали."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Alps, Schrats and Hexen can drop powerful runes to upgrade your gear."
-        ru = ""
+        ru = "Демоны-альпы, лешие и ведьмы могут оставить мощные руны для улучшения снаряжения."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Spiders can ignore armor completely if their target is webbed."
-        ru = ""
+        ru = "Пауки могут полностью игнорировать броню, если их цель в паутине."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Wiederganger's bite can infect the target, and being killed by it can even cause it to be risen to fight on their side."
-        ru = ""
+        ru = "Укус восставшего может заразить цель, а убитый им враг может сам подняться и сражаться на их стороне."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Skeletons are highly resistant to ranged attacks and fire. But less so to throwing axes and crossbows."
-        ru = ""
+        ru = "Скелеты очень устойчивы к дальним атакам и огню. Но меньше — к метательным топорам и арбалетам."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Every seven days settlements will increase in wealth naturally."
-        ru = ""
+        ru = "Каждые семь дней благосостояние поселений растёт само по себе."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Successful contracts and trade caravans will increase a settlement's wealth."
-        ru = ""
+        ru = "Успешные контракты и торговые караваны увеличивают благосостояние поселения."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Raiding will decrease a settlement's wealth over time, if it falls below 50%, it may decrease in size."
-        ru = ""
+        ru = "Налёты со временем снижают благосостояние поселения; если оно упадёт ниже 50%, поселение может уменьшиться."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Greenskins and Undead can permamently destroy settlements, keep an eye on the frontier!"
-        ru = ""
+        ru = "Зеленокожие и нежить могут навсегда уничтожить поселения — следите за границей!"
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Selling in rich and big cities will net you the most crowns for your goods."
-        ru = ""
+        ru = "Продажа товаров в богатых и больших городах принесёт вам больше всего крон."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Use trading to supplement your income."
-        ru = ""
+        ru = "Используйте торговлю как дополнение к доходу."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "When a settlement's wealth is above 100%, it has a chance to grow and upgrade. Take care of your settlements...or don't."
-        ru = ""
+        ru = "Когда благосостояние поселения выше 100%, у него есть шанс вырасти и улучшиться. Заботьтесь о своих поселениях... или не заботьтесь."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Roads are the fastest way to travel over land, but not always the safest."
-        ru = ""
+        ru = "Дороги — самый быстрый способ передвижения по суше, но не всегда самый безопасный."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Many threats are drawn to roads and will lie in ambush for any who come near."
-        ru = ""
+        ru = "Многие угрозы тянутся к дорогам и устраивают засады на всех, кто приближается."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Not every contract is worth the risk."
-        ru = ""
+        ru = "Не каждый контракт стоит риска."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Try to negotiate better payment for your contracts."
-        ru = ""
+        ru = "Пробуйте договориться о лучшей оплате за ваши контракты."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Try to negotiate payment modalities that guarantee you the most money for contracts."
-        ru = ""
+        ru = "Пробуйте договариваться об условиях оплаты, которые гарантируют вам больше всего денег за контракт."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Betraying your employer can have repercussions in the long run."
-        ru = ""
+        ru = "Предательство нанимателя может аукнуться в долгосрочной перспективе."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Breaking a contract will anger your employer - especially if you've received advance payment."
-        ru = ""
+        ru = "Нарушение контракта разозлит вашего нанимателя — особенно если вы уже получили предоплату."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Fortifications will only offer you contracts from the noble house that owns them."
-        ru = ""
+        ru = "Укрепления будут предлагать контракты только от знатного дома, которому они принадлежат."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "Nobles give contracts only to mercenary companies with professional renown."
-        ru = ""
+        ru = "Знать даёт контракты только наёмным компаниям с профессиональной славой."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "If contract negotiations turn sour, it will damage your relations with your potential employer."
-        ru = ""
+        ru = "Если переговоры по контракту пойдут не так, это испортит ваши отношения с потенциальным нанимателем."
     }
     // context: ::Const.TipOfTheDay
     {
         en = "You can find contract offers in the top left of settlement screens."
-        ru = ""
+        ru = "Предложения контрактов можно найти в левом верхнем углу экрана поселения."
     }
     // context: tips
     {
         en = "The southern city states have made unparalleled advancements in medicine, astrology and alchemy."
-        ru = ""
+        ru = "Южные города-государства достигли невиданных успехов в медицине, астрологии и алхимии."
     }
     // context: tips
     {
         en = "The southerners call themselves 'Gilded' after their god, in whose shine they bask day in and out."
-        ru = ""
+        ru = "Южане называют себя 'Золочёными' в честь своего бога, в чьём сиянии они купаются дни напролёт."
     }
     // context: tips
     {
         en = "The 'indebted' are a social caste of de-facto slaves in the city states, made up of criminals, prisoners of war and violators of religous dogma."
-        ru = ""
+        ru = "'Должники' — это каста фактически рабов в городах-государствах, состоящая из преступников, военнопленных и нарушителей религиозных догм."
     }
     // context: tips
     {
         en = "The southern city states are built on the ruins of the Ancient Empire."
-        ru = ""
+        ru = "Южные города-государства построены на руинах Древней империи."
     }
     // context: tips
     {
         en = "Nomads are a southern people that are not subject to the rule of a city state."
-        ru = ""
+        ru = "Кочевники — южный народ, не подчиняющийся власти городов-государств."
     }
     // context: tips
     {
         en = "Nomads are experts in desert warfare and using the environment to their advantage - including throwing it in your face."
-        ru = ""
+        ru = "Кочевники — эксперты пустынной войны и использования окружения себе на пользу — в том числе и метания песка вам в лицо."
     }
     // context: tips
     {
         en = "An Ifrit is a demonic entity possessing rocks, stone and shifting sands."
-        ru = ""
+        ru = "Ифрит — демоническая сущность, вселяющаяся в камни, скалы и зыбучие пески."
     }
     // context: tips
     {
         en = "A Qatal Dagger is best used in combination with other weapons that can stun or daze opponents."
-        ru = ""
+        ru = "Кинжал каталь лучше всего использовать в сочетании с другим оружием, способным оглушать или выбивать дух у противников."
     }
     // context: tips
     {
         en = "The Handgonne takes a whole turn to reload - unless your character has the 'Crossbows & Firearms Mastery' perk."
-        ru = ""
+        ru = "Ручница требует целого хода на перезарядку — если только у персонажа нет навыка 'Мастер арбалетов и огнестрела'."
     }
     // context: tips
     {
         en = "The Handgonne is a ranged weapon that can hit up to 6 targets with a single attack, but has less range than either bows or crossbows."
-        ru = ""
+        ru = "Ручница — дальнобойное оружие, способное одной атакой задеть до 6 целей, но уступающее лукам и арбалетам в дальности."
     }
     // context: tips
     {
         en = "The Fire Lance is reloaded after every battle just like throwing weapons are."
-        ru = ""
+        ru = "Огненное копьё перезаряжается после каждого боя, как и метательное оружие."
     }
     // context: tips
     {
         en = "Arena matches offer a quick way to earn coin - but you can't retreat during matches or loot afterwards."
-        ru = ""
+        ru = "Аренные матчи — быстрый способ заработать монету, но во время матчей нельзя отступать, а после них — собирать добычу."
     }
     // context: tips
     {
         en = "Arena tournaments are special events with different rules. Fight with five men over three consecutive rounds and win a famed item!"
-        ru = ""
+        ru = "Турниры на арене — особые события с другими правилами. Сразитесь впятером три раунда подряд и выиграйте знаменитый предмет!"
     }
     // context: tips
     {
         en = "Every fifth arena match offers the chance to win a piece of gladiator equipment that can't be bought otherwise."
-        ru = ""
+        ru = "Каждый пятый матч на арене даёт шанс выиграть часть гладиаторского снаряжения, которое иначе не купить."
     }
     // context: tips
     {
         en = "Fire Pots can be used not just to inflict damage on your opponents, but also to deny them access to tiles and delay them."
-        ru = ""
+        ru = "Огненные горшки можно использовать не только для урона противникам, но и чтобы перекрыть им доступ к клеткам и задержать их."
     }
     // context: tips
     {
         en = "Smoke Pots can be used for a safe retreat even if your men are already locked in melee."
-        ru = ""
+        ru = "Дымовые горшки можно использовать для безопасного отступления, даже если ваши люди уже связаны ближним боем."
     }
     // context: tips
     {
         en = "Mortars of the city states can only fire if an engineer is next to them to operate them."
-        ru = ""
+        ru = "Мортиры городов-государств могут стрелять, только если рядом с ними есть инженер для обслуживания."
     }
     // context: tips
     {
         en = "With the 'Manhunters' origin you can make prisoners after every battle against humans and force them to fight for you."
-        ru = ""
+        ru = "С происхождением 'Охотники за головами' вы можете брать пленных после каждой битвы с людьми и заставлять их сражаться за вас."
     }
     // context: tips
     {
         en = "With the 'Gladiators' origin you start with three powerful characters, but losing all three will end your campaign."
-        ru = ""
+        ru = "С происхождением 'Гладиаторы' вы начинаете с тремя сильными персонажами, но потеря всех троих завершит вашу кампанию."
     }
     // context: tips
     {
         en = "Losing named shields to orcs? Buy Blacksmith Tools in your Retinue screen and repair any item, even if its durability reaches zero."
-        ru = ""
+        ru = "Теряете именные щиты в боях с орками? Купите 'Инструменты кузнеца' на экране 'Свита' и чините любой предмет, даже если его прочность упала до нуля."
     }
     // context: tips
     {
         en = "Training your new recruits takes too long? Hire a drill sergeant to have them gain experience faster."
-        ru = ""
+        ru = "Нанимать новобранцев слишком долго? Наймите сержанта-инструктора, чтобы они быстрее получали опыт."
     }
     // context: tips
     {
         en = "Facing too few enemy champions? Hire a bounty hunter to find more and even earn a bounty for every one you kill."
-        ru = ""
+        ru = "Слишком мало вражеских чемпионов? Наймите охотника за головами — он найдёт больше, а за каждого убитого вы получите награду."
     }
     // context: tips
     {
         en = "Paying too much in wages? Hire a paymaster to reduce the wages you have to pay."
-        ru = ""
+        ru = "Слишком много тратите на жалованье? Наймите казначея, чтобы снизить выплаты."
     }
     // context: tips
     {
         en = "Wondering who went there? Hire a Lookout and get more information on any footprints on the world map."
-        ru = ""
+        ru = "Интересно, кто здесь прошёл? Наймите Дозорного и получайте больше сведений о любых следах на карте мира."
     }
     // context: tips
     {
         en = "Always out of ammo and tools? Hire a scavenger to reclaim ammo you spent and gather tools from armor you destroyed."
-        ru = ""
+        ru = "Вечно не хватает боеприпасов и инструментов? Наймите мусорщика — он вернёт потраченные боеприпасы и соберёт инструменты из разрушенной вами брони."
     }
     // context: tips
     {
         en = "Inventory full? Buy carts and wagons for your company in the Retinue screen."
-        ru = ""
+        ru = "Инвентарь забит? Купите для компании телеги и фургоны на экране 'Свита'."
     }
     // context: tips
     {
         en = "You unlock slots for tools in your Retinue screen by gaining Renown."
-        ru = ""
+        ru = "Ячейки для инструментов на экране 'Свита' открываются по мере роста славы."
     }
     // context: tips
     {
         en = "Ferocious hyenas roam the southern deserts, with strong jaws that can crush even metal armor and inflict bleeding wounds."
-        ru = ""
+        ru = "Свирепые гиены рыщут по южным пустыням; их мощные челюсти дробят даже металлическую броню и наносят кровоточащие раны."
     }
     // context: tips
     {
         en = "Try out different retinue tools to find those that complement your playstyle and chosen company origin."
-        ru = ""
+        ru = "Пробуйте разные инструменты свиты, чтобы найти те, что дополняют ваш стиль игры и выбранное происхождение компании."
     }
     // context: tips
     {
         en = "With the 'Anatomists' origin, defeating new enemies grants potions that mutate your men and grant them special abilities."
-        ru = ""
+        ru = "С происхождением 'Анатомы' победы над новыми врагами дают зелья, которые мутируют ваших людей и наделяют их особыми способностями."
     }
     // context: tips
     {
         en = "With the 'Oathtakers' origin, instead of ambitions you'll pick oaths that grant special boons and burdens."
-        ru = ""
+        ru = "С происхождением 'Клятвенники' вместо амбиций вы выбираете клятвы, дарующие особые блага и тяготы."
     }
     // context: tips
     {
         en = "The frozen wasteland of the north is home to a giant beast not seen anywhere else."
-        ru = ""
+        ru = "Ледяная пустошь на севере — дом гигантского зверя, которого больше нигде не встретить."
     }
     // context: tips
     {
         en = "A Lindwurm is a wingless bipedal dragon resembling a large snake."
-        ru = ""
+        ru = "Линдвурм — бескрылый двуногий дракон, похожий на огромную змею."
     }
     // context: tips
     {
         en = "There are different regional variants of the Unhold."
-        ru = ""
+        ru = "Существуют разные региональные разновидности троллей."
     }
     // context: tips
     {
         en = "Unholds can heal wounds quickly, even in combat."
-        ru = ""
+        ru = "Тролли быстро залечивают раны, даже в бою."
     }
     // context: tips
     {
         en = "Trees move slowly."
-        ru = ""
+        ru = "Деревья двигаются медленно."
     }
     // context: tips
     {
         en = "Alps feed on the fear and agony of people having nightmares."
-        ru = ""
+        ru = "Демоны-альпы питаются страхом и страданиями людей, которым снятся кошмары."
     }
     // context: tips
     {
         en = "Explore the world to find legendary locations with legendary treasure."
-        ru = ""
+        ru = "Исследуйте мир, чтобы находить легендарные места с легендарными сокровищами."
     }
     // context: tips
     {
         en = "Two-handed maces excel in disabling single opponents."
-        ru = ""
+        ru = "Двуручные булавы отлично выводят из строя одиночных противников."
     }
     // context: tips
     {
         en = "Axes are particularly effective against trees."
-        ru = ""
+        ru = "Топоры особенно эффективны против деревьев."
     }
     // context: tips
     {
         en = "A Schrat is a living tree, a being of bark and wood, with a mind truly alien."
-        ru = ""
+        ru = "Леший — живое дерево, существо из коры и древесины, с воистину чуждым разумом."
     }
     // context: tips
     {
         en = "Use armor attachments to further improve and specialize the equipment of your men."
-        ru = ""
+        ru = "Используйте улучшения брони, чтобы ещё больше совершенствовать и специализировать снаряжение ваших людей."
     }
     // context: tips
     {
         en = "A Hexe appears as a youthful lady with radiant beauty to those she enthralls."
-        ru = ""
+        ru = "Ведьма является юной дамой лучезарной красоты тем, кого она очаровывает."
     }
     // context: tips
     {
         en = "Hexen are known to strike ill-omened deals that people come to regret."
-        ru = ""
+        ru = "Ведьмы известны тем, что заключают зловещие сделки, о которых люди потом жалеют."
     }
     // context: tips
     {
         en = "A Hexe can curse one of your men to suffer the same wounds as she does."
-        ru = ""
+        ru = "Ведьма может проклясть одного из ваших людей, чтобы он страдал от тех же ран, что и она."
     }
     // context: tips
     {
         en = "Webknechts inflict additional damage to targets trapped in their webs."
-        ru = ""
+        ru = "Сетеплёты наносят дополнительный урон целям, запутавшимся в их паутине."
     }
     // context: tips
     {
         en = "Webknechts are more confident, the larger the group they are in."
-        ru = ""
+        ru = "Сетеплёты тем увереннее, чем больше группа, в которой они находятся."
     }
     // context: tips
     {
         en = "The Webknecht is a large arachnid that lives in sizable colonies in the dark areas of forests throughout the world."
-        ru = ""
+        ru = "Сетеплёт — крупное паукообразное, живущее большими колониями в тёмных местах лесов по всему миру."
     }
     // context: tips
     {
         en = "Collect trophies from slain beasts and have the taxidermist craft useful items from them."
-        ru = ""
+        ru = "Собирайте трофеи с убитых зверей и заказывайте таксидермисту полезные предметы из них."
     }
     // context: tips
     {
         en = "Selling trophies from slain beasts can be lucrative. You can always get new ones."
-        ru = ""
+        ru = "Продажа трофеев с убитых зверей может быть выгодной. Новые всегда можно добыть."
     }
     // context: tips
     {
         en = "Fencing swords are most powerful in the hands of characters with high initiative."
-        ru = ""
+        ru = "Фехтовальные мечи наиболее сильны в руках персонажей с высокой инициативой."
     }
     // context: tips
     {
         en = "Use throwing spears to destroy the shields of your most dangerous opponents from afar."
-        ru = ""
+        ru = "Используйте метательные копья, чтобы издалека разрушать щиты самых опасных противников."
     }
     // context: tips
     {
         en = "Nachzehrers are found more often in the southern parts of the world."
-        ru = ""
+        ru = "Нахцереры чаще всего встречаются в южных частях света."
     }
     // context: tips
     {
         en = "Alps are almost exclusively encountered at night."
-        ru = ""
+        ru = "Демоны-альпы почти исключительно встречаются ночью."
     }
     // context: tips
     {
         en = "The further away from civilization, the more dangerous the beasts that roam the land."
-        ru = ""
+        ru = "Чем дальше от цивилизации, тем опаснее звери, бродящие по земле."
     }
     // context: tips
     {
         en = "Potions, despite their colorful descriptions, are essentially drugs, and characters can get addicted to them."
-        ru = ""
+        ru = "Зелья, несмотря на красочные описания, по сути наркотики, и персонажи могут к ним пристраститься."
     }
     // context: tips
     {
         en = "Overdosing on potions can lead to characters vomiting and getting sick."
-        ru = ""
+        ru = "Передозировка зельями может привести к рвоте и болезни персонажей."
     }
     // context: tips
     {
         en = "With the 'Beast Slayers' origin you'll have an easier time tracking beasts and get more trophies from any of those you slay."
-        ru = ""
+        ru = "С происхождением 'Истребители чудовищ' вам будет легче выслеживать зверей, а с каждого убитого вы получите больше трофеев."
     }
     // context: tips
     {
         en = "The north is inhabited by fierce barbarian tribes."
-        ru = ""
+        ru = "На севере обитают свирепые варварские племена."
     }
     // context: tips
     {
         en = "Barbarians often overwhelm their opponents at the start of battle, but quickly become fatigued."
-        ru = ""
+        ru = "Варвары часто сокрушают противников в начале боя, но быстро устают."
     }
     // context: tips
     {
         en = "Northern warhounds are sturdier than southern wardogs, but not as quick and agile."
-        ru = ""
+        ru = "Северные боевые псы крепче южных, но не так быстры и проворны."
     }
     // context: tips
     {
         en = "The rhythmic tribal beats of drummers reduce the fatigue of all barbarians on the field by a small amount each round."
-        ru = ""
+        ru = "Ритмичные удары барабанщиков каждый раунд немного снижают усталость всех варваров на поле боя."
     }
     // context: tips
     {
         en = "Beastmasters can not crack the whip to direct their beastly warmachines when adjacent to an enemy."
-        ru = ""
+        ru = "Укротители зверей не могут щёлкнуть хлыстом, чтобы управлять своими звериными боевыми машинами, если рядом с ними враг."
     }
     // context: tips
     {
         en = "Barbarians look forward to meeting their ancestors in the afterlife."
-        ru = ""
+        ru = "Варвары с нетерпением ждут встречи с предками в загробной жизни."
     }
     // context: tips
     {
         en = "Try different origins to tailor your campaign to your play style."
-        ru = ""
+        ru = "Пробуйте разные происхождения, чтобы подогнать кампанию под свой стиль игры."
     }
     // context: tips
     {
         en = "With the 'Lone Wolf' origin you'll have a player character in the world. If you die, the campaign ends."
-        ru = ""
+        ru = "С происхождением 'Одинокий волк' у вас будет собственный персонаж в мире. Если он погибнет, кампания закончится."
     }
     // context: tips
     {
         en = "With the 'Peasant Militia' origin you can take up to 16 men into battle at once."
-        ru = ""
+        ru = "С происхождением 'Крестьянское ополчение' вы можете брать в бой до 16 человек одновременно."
     }
     // context: tips
     {
         en = "With the 'Cultists' origin your god will demand sacrifices from you, but also bestow boons upon those loyal to him."
-        ru = ""
+        ru = "С происхождением 'Культисты' ваш бог будет требовать от вас жертв, но и одаривать тех, кто ему верен."
     }
     // context: tips
     {
         en = "With the 'Band of Poachers' origin you'll move faster on the worldmap."
-        ru = ""
+        ru = "С происхождением 'Банда браконьеров' вы будете быстрее передвигаться по карте мира."
     }
     // context: tips
     {
         en = "With the 'Trading Caravan' origin you'll get better prices for both buying and selling."
-        ru = ""
+        ru = "С происхождением 'Торговый караван' вы получите лучшие цены и при покупке, и при продаже."
     }
     // context: tips
     {
         en = "Slings inflict the 'Daze' status effect on a hit to the head."
-        ru = ""
+        ru = "Пращи накладывают эффект 'Выбит дух' при попадании в голову."
     }
     // context: tips
     {
         en = "With stones abundant everywhere, Slings will never run out of ammunition."
-        ru = ""
+        ru = "Камней везде полно, поэтому у пращей никогда не кончатся боеприпасы."
     }
     // context: tips
     {
         en = "Battle Whips can temporarily disarm opponents, preventing them from using weapon skills."
-        ru = ""
+        ru = "Боевые хлысты могут временно обезоружить противников, лишив их возможности использовать оружейные умения."
     }
     // context: tips
     {
         en = "Battle Whips can inflict bleeding wounds, but perform dismally against armor."
-        ru = ""
+        ru = "Боевые хлысты могут наносить кровоточащие раны, но против брони они никуда не годятся."
     }
     // context: tips
     {
         en = "Scimitars and Shamshirs are more likely to inflict debilitating injuries when hitting a target."
-        ru = ""
+        ru = "Скимитары и шамширы чаще наносят тяжёлые травмы при попадании по цели."
     }
     // FILE: mod_legends\hooks\config\world_ai.nut
     // context: ::Const.World.AI.Behavior.Name.extend()

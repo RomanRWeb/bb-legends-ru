@@ -410,6 +410,440 @@ def cmd_build(args):
         print("установлен:", dest)
 
 
+# --------------------------------------------------------------------------
+# Глоссарий
+# --------------------------------------------------------------------------
+
+GLOSSARY = REPO / "glossary" / "glossary.tsv"
+COLUMNAS = ("en", "ru", "categoria", "file", "nota")
+ES_CORPUS = Path(os.environ.get(
+    "BB_ES_CORPUS",
+    r"D:\Projects\bb-legends-ru-backup\ref\battle-brothers-es-main\es_pack\corpus\mod_legends_es.nut"))
+
+# Подтверждённые термины из docs/TRANSLATING_RU.md (актуальная версия из master Rosetta)
+CORE_RU = [
+    ("Fatigue", "Выносливость", "механика", "как характеристика, запас или стоимость: «стоит X выносливости»"),
+    ("Fatigue (built up)", "Усталость", "механика", "то, что накапливается: «накапливает усталость»"),
+    ("Max Fatigue", "Выносливость", "механика", "бонус/штраф без слова «максимальная»"),
+    ("Max Fatigue (in a calculation)", "максимальная выносливость", "механика", "в расчётах: «15% максимальной выносливости»"),
+    ("Hitpoints", "ОЗ", "механика", "в строках характеристик: «+5 ОЗ», не «здоровье»"),
+    ("Perk", "Навык", "механика", "как в data_014; Perk tree — «дерево навыков»"),
+    ("Perk tree", "Дерево навыков", "механика", ""),
+    ("Background", "Предыстория", "механика", "подсказка: «Предыстория: Летописец»"),
+    ("Origin", "Происхождение", "механика", "стартовый сценарий компании: «Выбор происхождения»"),
+    ("Crowns", "Кроны", "механика", "валюта: «50 крон»"),
+    ("Gilder", "Златоликий", "механика", "южный бог"),
+    ("Polearm Mastery", "Мастер древкового оружия", "механика", ""),
+    ("Bow Mastery", "Мастер лука", "механика", ""),
+    ("Crossbow Mastery", "Мастер арбалета", "механика", ""),
+    ("Dazed", "Выбит дух", "механика", "не «оглушён»/«контужен»"),
+    ("Melee Defense", "Защита в ближнем бою", "механика", "предлог обязателен"),
+    ("Ranged Defense", "Защита в дальнем бою", "механика", "предлог обязателен"),
+    ("Head armor", "Шлем", "механика", ""),
+    ("Body armor", "Доспех, броня", "механика", "вместе «броня и шлем»"),
+    ("Fleeing", "Отступает", "мораль", "MoraleStateName из data_014"),
+    ("Breaking", "Сломлен", "мораль", ""),
+    ("Wavering", "Нерешителен", "мораль", ""),
+    ("Steady", "Уравновешен", "мораль", ""),
+    ("Confident", "Решителен", "мораль", ""),
+    ("Bold", "Непоколебим", "мораль", ""),
+    ("Unhold", "Тролль", "звери", "нижний регистр в тексте"),
+    ("Schrat", "Леший", "звери", ""),
+    ("Direwolf", "Лютоволк", "звери", ""),
+    ("Webknecht", "Сетеплёт", "звери", ""),
+    ("Nachzehrer", "Нахцерер", "звери", "он же Ghoul"),
+    ("Lindwurm", "Линдвурм", "звери", ""),
+    ("Hyena", "Гиена", "звери", ""),
+    ("Redback Spider", "Красный паук", "звери", ""),
+    ("Rock Unhold", "Каменный тролль", "звери", ""),
+    ("Skin Ghoul", "Бледный упырь", "звери", ""),
+    ("White Direwolf", "Белый лютоволк", "звери", ""),
+    ("White Wolf", "Белый волк", "звери", ""),
+    ("Stollwurm", "Штолльвурм", "звери", ""),
+    ("Heartwood / Greenwood Schrat", "Могучий леший", "звери", ""),
+    ("Heartwood / Greenwood Sapling", "Могучий отросток", "звери", ""),
+    ("Basilisk", "Василиск", "звери", ""),
+    ("Basilisk Sentry", "Василиск-страж", "звери", ""),
+    ("Basilisk Drone", "Василиск-трутень", "звери", ""),
+    ("Bear", "Медведь", "звери", ""),
+    ("Enraged Hyena", "Бешеная гиена", "звери", ""),
+]
+
+LISTA_RE = re.compile(r"Names|NameList|Mottos|Titles\b|\.extend\(\)|Array\.rand")
+TERMINO_RE = re.compile(r"\.m\.Name$|\(\)\.Name$|PerkName\.|EntityType\.addNew|\.m\.Title$|setTitle|LegendArmorLayers|\.Name$")
+MARCAS_RE = re.compile(r"[%<\[{]")
+ESPACIOS_RAROS_RE = re.compile(r"[\t\n\r]")
+CATEGORIAS = [("perk", "перк"), ("backgrounds/", "предыстория"), ("traits/", "черта"),
+              ("injury", "травма"), ("skills/", "навык"), ("items/", "предмет"),
+              ("entity/", "сущность"), ("faction", "фракция"), ("scenarios/", "происхождение"),
+              ("retinue", "спутник"), ("contracts/", "контракт"), ("runes_", "предмет")]
+RUTAS_SIN_TERMINOS = ("character_names.nut", "world_location_names.nut", "\\settlements\\")
+CATEGORIAS_CONTEXTO = [("activesDefs", "навык"), ("effectsDefs", "эффект"),
+                       ("traitDefs", "черта"), ("PerkName", "перк"), ("EntityType", "сущность"),
+                       ("LegendArmorLayers", "предмет"), ("HuntingLoot", "предмет")]
+
+
+@dataclass
+class Termino:
+    en: str
+    ru: str
+    categoria: str
+    file: str
+    nota: str = ""
+
+
+def categoria(file: str, contexto=None) -> str:
+    por_ctx = next((cat for clave, cat in CATEGORIAS_CONTEXTO if clave in (contexto or "")), None)
+    f = file.replace("\\", "/").lower()
+    return por_ctx or next((cat for clave, cat in CATEGORIAS if clave in f), "общее")
+
+
+def es_termino(b: Bloque) -> bool:
+    return (bool(b.en) and len(b.en.split()) <= 4 and b.en[0].isupper()
+            and not MARCAS_RE.search(b.en) and not ESPACIOS_RAROS_RE.search(b.en)
+            and not is_rule_pair(b.texto))
+
+
+def leer_glosario(path: Path) -> list[Termino]:
+    if not path.exists():
+        return []
+    filas = path.read_text(encoding="utf-8").splitlines()[1:]
+    return [Termino(*f.split("\t")) for f in filas if f]
+
+
+def escribir_glosario(path: Path, terminos: list[Termino]):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    filas = ["\t".join(COLUMNAS)]
+    for t in sorted(terminos, key=lambda t: (t.categoria, t.en.lower())):
+        filas.append("\t".join(getattr(t, c) for c in COLUMNAS))
+    path.write_bytes(("\n".join(filas) + "\n").encode("utf-8"))
+
+
+def cmd_glossary(args):
+    previos = {t.en: t for t in leer_glosario(GLOSSARY)}
+    res: dict[str, Termino] = {}
+    for en, ru, cat, nota in CORE_RU:
+        res.setdefault(en, Termino(en, ru, cat, "", nota))
+    vistos = set()
+    for b in load_corpus():
+        if not es_termino(b) or b.en in vistos:
+            continue
+        if not TERMINO_RE.search(b.contexto or ""):
+            continue
+        if "\\events\\" in b.file or any(r in b.file for r in RUTAS_SIN_TERMINOS):
+            continue
+        vistos.add(b.en)
+        if b.en in res:
+            continue
+        t = Termino(b.en, "", categoria(b.file, b.contexto), b.file)
+        res[b.en] = t
+    # сохранить уже заполненные переводы/заметки
+    for en, t in res.items():
+        p = previos.get(en)
+        if p and p.ru and not t.ru:
+            t.ru = p.ru
+        if p and p.nota and not t.nota:
+            t.nota = p.nota
+    escribir_glosario(GLOSSARY, list(res.values()))
+    from collections import Counter
+    c = Counter(t.categoria for t in res.values())
+    print(f"глоссарий: {GLOSSARY.relative_to(REPO)} — {len(res)} терминов, переведено {sum(1 for t in res.values() if t.ru)}")
+    for cat, n in c.most_common():
+        done = sum(1 for t in res.values() if t.categoria == cat and t.ru)
+        print(f"  {cat:<14} {n:4d}  (переведено {done})")
+
+
+# --------------------------------------------------------------------------
+# Партии
+# --------------------------------------------------------------------------
+
+BATCHES = REPO / "work" / "batches"
+MAX_ENTRADAS = 120
+MAX_PALABRAS = 5000
+
+
+def _patron_glosario(ens):
+    orden = sorted(set(ens), key=len, reverse=True)
+    if not orden:
+        return None, {}
+    patron = re.compile(r"(?<![\w'])(%s)(?![\w'])" % "|".join(map(re.escape, orden)))
+    return patron, {en: i for i, en in enumerate(ens)}
+
+
+def terminos_en(texto: str, glosario: list[Termino]) -> list[Termino]:
+    patron, por_en = _patron_glosario(tuple(t.en for t in glosario))
+    if patron is None:
+        return []
+    vistos, res = set(), []
+    for m in patron.finditer(texto):
+        en = m.group(1)
+        if en not in vistos:
+            vistos.add(en)
+            res.append(glosario[por_en[en]])
+    return res
+
+
+def es_index() -> dict[str, str]:
+    if not ES_CORPUS.exists():
+        return {}
+    texto = ES_CORPUS.read_text(encoding="utf-8")
+    idx = {}
+    for b in bloques(texto):
+        es = get_field(b.texto, "es")
+        if b.en and es and b.en not in idx:
+            idx[b.en] = es
+    return idx
+
+
+def render_lote(n: int, lote: list[Bloque], glosario: list[Termino], es_idx: dict[str, str]) -> str:
+    texto_en = "\n".join(b.en for b in lote)
+    lineas = [f"// ПАРТИЯ {n:04d}",
+              f"// Legends {LEGENDS_TAG} · пар: {len(lote)} · слов: {sum(len(b.en.split()) for b in lote)}",
+              "// Инструкция: work/BRIEF.md",
+              "// ГЛОССАРИЙ:"]
+    for t in terminos_en(texto_en, glosario):
+        lineas.append(f"// {t.en} = {t.ru or '(нет перевода)'}")
+    file = None
+    for b in lote:
+        if b.file != file:
+            file = b.file
+            lineas.append(f"    // FILE: {file}")
+        if b.contexto:
+            lineas.append(f"    // context: {b.contexto}")
+        es = es_idx.get(b.en)
+        if es:
+            lineas.append(f"    // es: {literal(es)}")
+        lineas.append(b.texto)
+    return "\n".join(lineas) + "\n"
+
+
+def cmd_split(args):
+    out = Path(args.out) if args.out else BATCHES
+    if out.exists() and any(out.glob("[0-9][0-9][0-9][0-9].nut")) and not args.forzar:
+        sys.exit(f"{out} уже содержит партии; убери/слиянь их или укажи --forzar")
+    bs = [b for b in load_corpus() if not b.ru and classify(b.texto) == "drop"]
+    if args.files:
+        filtros = [s.strip().lower() for s in args.files.split(",") if s.strip()]
+        bs = [b for b in bs if any(f in b.file.replace("\\", "/").lower() for f in filtros)]
+    glosario = [t for t in leer_glosario(GLOSSARY) if t.ru]
+    es_idx = es_index()
+    from itertools import groupby
+    lotes, actual, palabras = [], [], 0
+    for _, grupo in groupby(bs, key=lambda b: b.file):
+        grupo = list(grupo)
+        p = sum(len(b.en.split()) for b in grupo)
+        if actual and (len(actual) + len(grupo) > args.max_entradas or palabras + p > args.max_palabras):
+            lotes.append(actual); actual, palabras = [], 0
+        for b in grupo:
+            n = len(b.en.split())
+            if actual and (len(actual) + 1 > args.max_entradas or palabras + n > args.max_palabras):
+                lotes.append(actual); actual, palabras = [], 0
+            actual.append(b); palabras += n
+    if actual:
+        lotes.append(actual)
+    out.mkdir(parents=True, exist_ok=True)
+    for n, lote in enumerate(lotes, start=1):
+        texto = render_lote(n, lote, glosario, es_idx)
+        (out / f"{n:04d}.nut").write_bytes(texto.encode("utf-8"))
+        (out / f"{n:04d}.orig.nut").write_bytes(texto.encode("utf-8"))
+    tam = [len(l) for l in lotes]
+    pal = [sum(len(b.en.split()) for b in l) for l in lotes]
+    print(f"партий: {len(lotes)}; пар: {len(bs)}; слов: {sum(pal)}")
+    print(f"на партию: пар {min(tam)}..{max(tam)} (среднее {sum(tam)/len(tam):.0f}), слов до {max(pal)}")
+    print(f"подсказок из испанского: {sum(1 for b in bs if b.en in es_idx)}")
+    print(f"папка: {out}")
+
+
+# ---------- слияние партии ----------
+
+PRONOMBRE_EN_RE = re.compile(
+    r"^%(?:they|them|their|theirs|themselves|person|people|swordsman|noble|sibling|sib|child|offspring)"
+    r"(_\w+)?%$", re.I)
+TOKEN_RE = re.compile(r"%[A-Za-z_][A-Za-z0-9_']*%")
+IMG_RE = re.compile(r"\[img\][^\[]+\[/img\]")
+COLOR_RE = re.compile(r"\[color=")
+CAMPO_RE = re.compile(r'^        (en|ru|mode|plural|n1|n2|n5) = ("(?:[^"\\]|\\[\\"nt]|\\x[0-9a-fA-F]{2})*")$')
+
+
+def campos_estrictos(texto: str):
+    campos = {}
+    for linea in texto.split("\n")[1:-1]:
+        if linea.strip().startswith("//"):
+            continue
+        m = CAMPO_RE.match(linea)
+        if not m:
+            return None, f"недопустимая строка в блоке: {linea.strip()[:70]}"
+        if m.group(1) in campos:
+            return None, f"поле `{m.group(1)}` повторяется"
+        campos[m.group(1)] = ast.literal_eval(m.group(2))
+    if "en" not in campos:
+        return None, "нет `en`"
+    if "plural" in campos:
+        if not all(k in campos for k in PLURAL_KEYS):
+            return None, "у plural-пары нет n1/n2/n5"
+    elif "ru" not in campos:
+        return None, "нет `ru`"
+    if campos.get("mode", "pattern") != "pattern" and "mode" in campos:
+        return None, 'единственный допустимый mode — "pattern"'
+    return campos, None
+
+
+def problemas_formales(en: str, ru: str, bloque: str) -> list[str]:
+    res = []
+    te, ts = set(TOKEN_RE.findall(en)), set(TOKEN_RE.findall(ru))
+    faltan = [t for t in te - ts if not PRONOMBRE_EN_RE.match(t)]
+    sobran = sorted(ts - te)
+    if faltan:
+        res.append(f"пропали токены {sorted(faltan)}")
+    if sobran:
+        res.append(f"лишние токены {sobran}")
+    if IMG_RE.findall(en) != IMG_RE.findall(ru):
+        res.append("[img] не совпадают")
+    if len(COLOR_RE.findall(en)) != len(COLOR_RE.findall(ru)) or en.count("[/color]") != ru.count("[/color]"):
+        res.append("[color] не совпадает")
+    variantes = lambda s: (s.count("{"), s.count("}"), s.count("|"))
+    if variantes(en) != variantes(ru):
+        res.append(f"варианты: en {variantes(en)}, ru {variantes(ru)}")
+    elif ru.count("|") != ru.count(" | "):
+        res.append("черта варианта без пробела с обеих сторон")
+    if classify(bloque) != "dist":
+        res.append("захват/подсказка невалидны для рантайма (уйдёт в wip)")
+    return res
+
+
+def _forma_flexible(ru: str) -> re.Pattern:
+    partes = []
+    for palabra in ru.lower().replace("ё", "е").split():
+        raiz = palabra[: max(2, len(palabra) - 3)] if len(palabra) > 4 else palabra
+        partes.append(re.escape(raiz) + r"\w{0,4}")
+    return re.compile(r"\b" + r"\W+".join(partes) + r"\b")
+
+
+def _normaliza(s: str) -> str:
+    return s.lower().replace("ё", "е")
+
+
+def entradas_lote(texto: str):
+    """Блоки и строки-игноры (`// en = "..."`) партии в исходном порядке."""
+    texto = texto.replace("\r\n", "\n")
+    entradas = {b.inicio: b for b in bloques(texto)}
+    from dataclasses import dataclass as _dc
+
+    @_dc
+    class Ignorado:
+        en: str | None
+        linea: str
+
+    for i, linea in enumerate(texto.split("\n")):
+        m = IGNORADO_RE.match(linea)
+        if m:
+            entradas[i] = Ignorado(ast.literal_eval(m.group(1)), linea.rstrip())
+    return [entradas[i] for i in sorted(entradas)]
+
+
+def _esqueleto(en: str, marca: re.Pattern) -> str:
+    return marca.sub("\0", en)
+
+
+def cmd_merge(args):
+    n = args.n
+    out = Path(args.out) if args.out else BATCHES
+    nombre = f"{n:04d}"
+    f_orig, f_new = out / f"{nombre}.orig.nut", out / f"{nombre}.nut"
+    if not f_orig.exists() or not f_new.exists():
+        sys.exit(f"нет файлов партии {nombre} в {out}")
+    orig = bloques(f_orig.read_text(encoding="utf-8"))
+    nuevo = entradas_lote(f_new.read_bytes().decode("utf-8"))
+    errores, avisos = [], []
+    if len(orig) != len(nuevo):
+        sys.exit(f"в партии {len(nuevo)} записей, в оригинале {len(orig)}")
+    glosario = [t for t in leer_glosario(GLOSSARY) if t.ru]
+    finales = []  # (orig_block, sustituto_texto_o_None, es_ignorado)
+    for i, (o, nv) in enumerate(zip(orig, nuevo), start=1):
+        donde = f"запись {i} ({o.en[:45]})"
+        if not isinstance(nv, Bloque):
+            if nv.en != o.en:
+                errores.append(f"{donde}: `// en =` с другим текстом")
+            else:
+                finales.append((o, nv.linea, True))
+            continue
+        campos, motivo = campos_estrictos(nv.texto)
+        if motivo:
+            errores.append(f"{donde}: {motivo}")
+            continue
+        en = campos["en"]
+        conversion = (re.search(r"<|%s(?!\w)", o.en) and "mode" in campos
+                      and _esqueleto(o.en, re.compile(r"<[^>]*>|%s(?!\w)")) == _esqueleto(en, re.compile(r"<\w+:\w+>")))
+        if en != o.en and not conversion:
+            errores.append(f"{donde}: `en` изменён")
+            continue
+        ru = campos.get("ru", "")
+        if not ru and "plural" not in campos:
+            if "// DUDA:" not in nv.texto:
+                avisos.append(f"{donde}: пустой ru без // DUDA")
+            finales.append((o, None, False))
+            continue
+        if "plural" in campos:
+            vals = [campos[k] for k in PLURAL_KEYS]
+            if any(v == "" for v in vals):
+                finales.append((o, None, False))
+                continue
+            for v in vals:
+                errores += [f"{donde}: {p}" for p in problemas_formales(en, v, nv.texto)]
+        else:
+            limpio = "    {\n%s        en = %s\n        ru = %s\n    }" % (
+                '        mode = "pattern"\n' if "mode" in campos else "", literal(en), literal(ru))
+            errores += [f"{donde}: {p}" for p in problemas_formales(en, ru, limpio)]
+            for t in terminos_en(en, glosario):
+                if not _forma_flexible(t.ru).search(_normaliza(ru)):
+                    avisos.append(f"ГЛОССАРИЙ {donde}: {t.en} = {t.ru}")
+        finales.append((o, nv.texto.replace("\r\n", "\n"), False))
+    texto = CORPUS.read_bytes().decode("utf-8")
+    lineas = texto.split("\n")
+    pendientes = {b.en: b for b in bloques(texto) if not b.ru}
+    cambios = []
+    if not errores:
+        for o, sustituto, _ in finales:
+            if sustituto is None:
+                continue
+            destino = pendientes.get(o.en)
+            if destino is None:
+                errores.append(f"{o.en[:45]}: нет в корпусе среди непереведённых")
+                continue
+            cambios.append((destino.inicio, destino.fin, sustituto.split("\n")))
+    for inicio, fin, nuevas in sorted(cambios, reverse=True):
+        lineas[inicio:fin + 1] = nuevas
+    resultado = "\n".join(lineas)
+    if not errores:
+        from collections import Counter
+        cnt = Counter(b.en for b in bloques(resultado) if b.en)
+        errores += [f"повтор en после слияния: {en}" for en, k in cnt.items() if k > 1]
+    for a in avisos[:40]:
+        print(a)
+    if len(avisos) > 40:
+        print(f"... ещё {len(avisos) - 40} предупреждений")
+    if errores:
+        for e in errores[:40]:
+            print(e)
+        print(f"партия {nombre} отклонена: {len(errores)} ошибок; корпус не тронут")
+        return 1
+    CORPUS.write_bytes(resultado.encode("utf-8"))
+    bs_new = [x for x in nuevo if isinstance(x, Bloque)]
+    print(f"партия {nombre} слита: переведено {sum(1 for x in bs_new if get_field(x.texto, 'ru') or has_key(x.texto, 'plural'))}, "
+          f"дум {sum(1 for x in bs_new if '// DUDA:' in x.texto)}, "
+          f"игноров {len(nuevo) - len(bs_new)}, предупреждений {len(avisos)}")
+    return 0
+
+
+def cmd_dudas(args):
+    out = Path(args.out) if args.out else BATCHES
+    for f in sorted(out.glob("[0-9][0-9][0-9][0-9].nut")):
+        for b in bloques(f.read_text(encoding="utf-8")):
+            for d in re.findall(r"// DUDA: (.*)", b.texto):
+                print(f"{f.stem} | {(b.en or '')[:60]} | {d.strip()}")
+    return 0
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     ap = argparse.ArgumentParser(prog="bbru.py", description=__doc__,
@@ -429,8 +863,30 @@ def main(argv=None):
     p.add_argument("--install", action="store_true")
     p.set_defaults(func=cmd_build)
 
+    p = sub.add_parser("glossary", help="обновить список терминов глоссария")
+    p.set_defaults(func=cmd_glossary)
+
+    p = sub.add_parser("split", help="разбить непереведённые пары на партии")
+    p.add_argument("--max-entradas", type=int, default=MAX_ENTRADAS)
+    p.add_argument("--max-palabras", type=int, default=MAX_PALABRAS)
+    p.add_argument("--out", default=None)
+    p.add_argument("--files", default=None, help="только файлы, чей путь содержит одну из подстрок (через запятую)")
+    p.add_argument("--forzar", action="store_true")
+    p.set_defaults(func=cmd_split)
+
+    p = sub.add_parser("merge", help="проверить и влить партию N в корпус")
+    p.add_argument("n", type=int)
+    p.add_argument("--out", default=None)
+    p.set_defaults(func=cmd_merge)
+
+    p = sub.add_parser("dudas", help="список // DUDA: из партий")
+    p.add_argument("--out", default=None)
+    p.set_defaults(func=cmd_dudas)
+
     args = ap.parse_args(argv)
-    args.func(args)
+    rc = args.func(args)
+    if rc:
+        sys.exit(rc)
 
 
 if __name__ == "__main__":

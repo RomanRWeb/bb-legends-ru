@@ -6,5 +6,9 @@
 __pycache__/
 *.pyc
 
+# Working files (batches in progress, logs)
+/work/batches/
+/work/*.log
+
 # Local machine config
 .env

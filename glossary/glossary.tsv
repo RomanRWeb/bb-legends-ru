@@ -1,0 +1,1427 @@
+en	ru	categoria	file	nota
+Basilisk	Василиск	звери		
+Basilisk Drone	Василиск-трутень	звери		
+Basilisk Sentry	Василиск-страж	звери		
+Bear	Медведь	звери		
+Direwolf	Лютоволк	звери		
+Enraged Hyena	Бешеная гиена	звери		
+Heartwood / Greenwood Sapling	Могучий отросток	звери		
+Heartwood / Greenwood Schrat	Могучий леший	звери		
+Hyena	Гиена	звери		
+Lindwurm	Линдвурм	звери		
+Nachzehrer	Нахцерер	звери		он же Ghoul
+Redback Spider	Красный паук	звери		
+Rock Unhold	Каменный тролль	звери		
+Schrat	Леший	звери		
+Skin Ghoul	Бледный упырь	звери		
+Stollwurm	Штолльвурм	звери		
+Unhold	Тролль	звери		нижний регистр в тексте
+Webknecht	Сетеплёт	звери		
+White Direwolf	Белый лютоволк	звери		
+White Wolf	Белый волк	звери		
+A Diplomatic Mission	Дипломатическая миссия	контракт	mod_legends\hooks\contracts\contracts\escort_envoy_contract.nut	
+Basilisk Infestation	Нашествие василисков	контракт	scripts\contracts\contracts\legend_hunting_basilisks_contract.nut	
+Brigand Stronghold	Твердыня разбойников	контракт	mod_legends\hooks\contracts\contracts\drive_away_bandits_contract.nut	
+Capture Unhold	Поймать тролля	контракт	scripts\contracts\contracts\legend_camp_unhold_bondage_contract.nut	
+Death Denied	Отрицание смерти	контракт	mod_legends\hooks\contracts\contracts\last_stand_contract.nut	
+Defend burial site	Защитить захоронение	контракт	scripts\contracts\contracts\legend_camp_legion_defend_cemetery_contract.nut	
+Desert Fangs	Клыки пустыни	контракт	mod_legends\hooks\contracts\contracts\roaming_beasts_desert_contract.nut	
+Desert Raiders	Пустынные налётчики	контракт	mod_legends\hooks\contracts\contracts\drive_away_nomads_contract.nut	
+Disturbed Rest	Потревоженный покой	контракт	mod_legends\hooks\contracts\contracts\investigate_cemetery_contract.nut	
+Facing Justice (Legendary)	Пред лицом правосудия (Легендарный)	контракт	scripts\contracts\contracts\legend_barbarian_prisoner_contract.nut	
+Hissing Sands	Шипящие пески	контракт	mod_legends\hooks\contracts\contracts\hunting_serpents_contract.nut	
+Horror In The Woods	Ужас в лесу	контракт	scripts\contracts\contracts\legend_spider_abductions_contract.nut	
+Hunger Pangs (Legendary)	Приступы голода (Легендарный)	контракт	scripts\contracts\contracts\legend_hunting_skin_ghouls_contract.nut	
+Hunt: Nobles	Охота: знать	контракт	scripts\contracts\contracts\legend_camp_legion_hunt_nobles_contract.nut	
+Hunt: Northmen	Охота: северяне	контракт	scripts\contracts\contracts\legend_camp_legion_hunt_barbarians_contract.nut	
+Hunting a Mountain (Legendary)	Охота на гору (Легендарный)	контракт	scripts\contracts\contracts\legend_hunting_rock_unholds_contract.nut	
+Hunting Redback Webknechts (Legendary)	Охота на красных сетеплётов (Легендарный)	контракт	scripts\contracts\contracts\legend_hunting_redback_webknechts_contract.nut	
+Hunting Stollwurms (Legendary)	Охота на штолльвурмов (Легендарный)	контракт	scripts\contracts\contracts\legend_hunting_stollwurms_contract.nut	
+Intercept City State Supplies	Перехватить припасы города-государства	контракт	scripts\contracts\contracts\legend_camp_nomads_raid_caravan_contract.nut	
+Intimidation	Запугивание	контракт	mod_legends\hooks\contracts\contracts\raze_attached_location_contract.nut	
+King of Knives (Legendary)	Король ножей (Легендарный)	контракт	scripts\contracts\contracts\legend_bandit_army_contract.nut	
+Laying Siege	Осада	контракт	mod_legends\hooks\contracts\contracts\siege_fortification_contract.nut	
+Orc Warcamp	Военный лагерь орков	контракт	mod_legends\hooks\contracts\contracts\destroy_orc_camp_contract.nut	
+Patrol Duty	Патрульная служба	контракт	mod_legends\hooks\contracts\contracts\patrol_contract.nut	
+Purge the Undead	Очистить от нежити	контракт	mod_legends\hooks\contracts\contracts\root_out_undead_contract.nut	
+Relic Hunt	Охота за реликвией	контракт	mod_legends\hooks\contracts\contracts\find_artifact_contract.nut	
+Rescue Mission	Спасательная миссия	контракт	mod_legends\hooks\contracts\contracts\free_greenskin_prisoners_contract.nut	
+Scuttling Horrors	Ползучие ужасы	контракт	mod_legends\hooks\contracts\contracts\hunting_webknechts_contract.nut	
+Siege	Осада	контракт	scripts\contracts\contracts\legend_camp_legion_siege_contract.nut	
+Slave Uprising	Восстание рабов	контракт	mod_legends\hooks\contracts\contracts\slave_uprising_contract.nut	
+Smuggle item	Провезти товар	контракт	scripts\contracts\contracts\legend_camp_smuggle_contract.nut	
+Southern Raids	Южные набеги	контракт	mod_legends\hooks\contracts\contracts\intercept_raiding_parties_contract.nut	
+Taking Action	Принять меры	контракт	scripts\contracts\contracts\legend_preemptive_beasts_contract.nut	
+The Ancient Dead	Древние мертвецы	контракт	scripts\contracts\contracts\legend_hunting_mummies_contract.nut	
+The Winter King	Зимний король	контракт	mod_legends\hooks\contracts\contracts\barbarian_king_contract.nut	
+Tooth and Tail	Зуб и хвост	контракт	mod_legends\hooks\contracts\contracts\roaming_beasts_contract.nut	
+Treasury Transfer	Перевозка казны	контракт	scripts\contracts\contracts\legend_deliver_money_contract.nut	
+Wildlings at the Gates	Дикари у ворот	контракт	mod_legends\hooks\contracts\contracts\drive_away_barbarians_contract.nut	
+Background	Предыстория	механика		подсказка: «Предыстория: Летописец»
+Body armor	Доспех, броня	механика		вместе «броня и шлем»
+Bow Mastery	Мастер лука	механика		
+Crossbow Mastery	Мастер арбалета	механика		
+Crowns	Кроны	механика		валюта: «50 крон»
+Dazed	Выбит дух	механика		не «оглушён»/«контужен»
+Fatigue	Выносливость	механика		как характеристика, запас или стоимость: «стоит X выносливости»
+Fatigue (built up)	Усталость	механика		то, что накапливается: «накапливает усталость»
+Gilder	Златоликий	механика		южный бог
+Head armor	Шлем	механика		
+Hitpoints	ОЗ	механика		в строках характеристик: «+5 ОЗ», не «здоровье»
+Max Fatigue	Выносливость	механика		бонус/штраф без слова «максимальная»
+Max Fatigue (in a calculation)	максимальная выносливость	механика		в расчётах: «15% максимальной выносливости»
+Melee Defense	Защита в ближнем бою	механика		предлог обязателен
+Origin	Происхождение	механика		стартовый сценарий компании: «Выбор происхождения»
+Perk	Навык	механика		как в data_014; Perk tree — «дерево навыков»
+Perk tree	Дерево навыков	механика		
+Polearm Mastery	Мастер древкового оружия	механика		
+Ranged Defense	Защита в дальнем бою	механика		предлог обязателен
+Bold	Непоколебим	мораль		
+Breaking	Сломлен	мораль		
+Confident	Решителен	мораль		
+Fleeing	Отступает	мораль		MoraleStateName из data_014
+Steady	Уравновешен	мораль		
+Wavering	Нерешителен	мораль		
+Baffled	Озадачен	навык	scripts\skills\effects\legend_redback_spider_poison_effect.nut	
+Chain Flail	Цеп-тройчатка	навык	mod_legends\hooks\skills\actives\flail_skill.nut	
+Chain Thresh	Обмолот цепом	навык	mod_legends\hooks\skills\actives\thresh.nut	
+Drum Bash	Удар барабаном	навык	mod_legends\hooks\skills\actives\bash.nut	
+Dual Wielding	Бой двумя оружиями	навык	scripts\skills\effects\legend_dual_wielding_effect.nut	
+Great Lunge	Большой выпад	навык	mod_legends\hooks\skills\actives\lunge_skill.nut	
+Great Slash	Широкий разрез	навык	mod_legends\hooks\skills\actives\slash.nut	
+Hack	Рубка	навык	mod_legends\hooks\skills\actives\chop.nut	
+Lute Bash	Удар лютней	навык	mod_legends\hooks\skills\actives\bash.nut	
+Mordhau	Мордхау	навык	mod_legends\hooks\skills\actives\hammer.nut	
+Shatter Shield	Расколоть щит	навык	mod_legends\hooks\skills\actives\split_shield.nut	
+Shield Bash	Удар щитом	навык	mod_legends\hooks\skills\actives\knock_back.nut	
+Staff Bash	Удар посохом	навык	mod_legends\hooks\skills\actives\bash.nut	
+Staff Daze	Выбить дух посохом	навык	mod_legends\hooks\skills\actives\knock_out.nut	
+Unleash Wolf	Спустить волка	навык	mod_legends\hooks\skills\actives\unleash_wolf.nut	
+Wiederganger Bite	Укус восставшего	навык	mod_legends\hooks\skills\actives\zombie_bite.nut	
+Acid Blood		общее	mod_legends\!!config\trait_defs.nut	
+Acidic blood		общее	mod_legends\!!config\effects_defs.nut	
+Adventurous Noble		общее	mod_legends\!!config\backgrounds_defs.nut	
+Alps		общее	mod_legends\hooks\config\spawnlist_beasts.nut	
+Apotheosis		общее	mod_legends\!!config\effects_defs.nut	
+Armored Wardog		общее	scripts\crafting\blueprints\unused\legend_armored_dog_blueprint.nut	
+Armored Warhound		общее	scripts\crafting\blueprints\unused\legend_armored_hound_blueprint.nut	
+Armors		общее	mod_legends\config\world_economy.nut	
+Ascendant Flesh		общее	mod_legends\!!config\effects_defs.nut	
+Assassin		общее	mod_legends\!!config\backgrounds_defs.nut	
+Assassins		общее	mod_legends\hooks\config\spawnlist_southern.nut	
+Auxiliary		общее	mod_legends\!!config\backgrounds_defs.nut	
+Backstab		общее	mod_legends\!!config\actives_defs.nut	
+Banshee Scream		общее	mod_legends\!!config\actives_defs.nut	
+Barbarians		общее	mod_legends\hooks\config\spawnlist_barbarians.nut	
+Basilisks		общее	mod_legends\config\spawnlist_beasts.nut	
+Batter		общее	mod_legends\!!config\actives_defs.nut	
+Beggar		общее	mod_legends\!!config\backgrounds_defs.nut	
+Berserker Rage		общее	mod_legends\!!config\effects_defs.nut	
+Bite		общее	mod_legends\!!config\actives_defs.nut	
+Bizarre Steroid		общее	mod_legends\!!config\effects_defs.nut	
+Bleeding		общее	mod_legends\!!config\effects_defs.nut	
+Bleeding from Grazes		общее	mod_legends\!!config\effects_defs.nut	
+Blinded		общее	mod_legends\!!config\effects_defs.nut	
+Boar		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Bog Iron		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Bog Unhold Passive		общее	mod_legends\!!config\trait_defs.nut	
+Brutal Savage		общее	mod_legends\!!config\effects_defs.nut	
+Burrow		общее	mod_legends\!!config\actives_defs.nut	
+Burrow Tail		общее	mod_legends\!!config\actives_defs.nut	
+Buzzed		общее	mod_legends\!!config\effects_defs.nut	
+Cactus Stems		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Caravan		общее	mod_legends\hooks\config\spawnlist_master.nut	
+Caravan Hand		общее	mod_legends\!!config\backgrounds_defs.nut	
+Castigate		общее	mod_legends\!!config\actives_defs.nut	
+Centurion		общее	mod_legends\!!config\backgrounds_defs.nut	
+Champion		общее	mod_legends\!!config\trait_defs.nut	
+Charmed		общее	mod_legends\!!config\effects_defs.nut	
+Chosen Berserker		общее	mod_legends\!!config\backgrounds_defs.nut	
+Clams		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Clout		общее	mod_legends\!!config\actives_defs.nut	
+Cluster		общее	mod_legends\!!config\trait_defs.nut	
+Coal		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Coerced		общее	mod_legends\!!config\trait_defs.nut	
+Companion		общее	mod_legends\!!config\backgrounds_defs.nut	
+Company Heater Shield		общее	scripts\crafting\blueprints\legend_heater_shield_blueprint.nut	
+Company Kite Shield		общее	scripts\crafting\blueprints\legend_kite_shield_blueprint.nut	
+Company Tower Shield		общее	scripts\crafting\blueprints\legend_tower_shield_blueprint.nut	
+Conjure Nightmare		общее	mod_legends\!!config\actives_defs.nut	
+Conscript Gunner		общее	mod_legends\!!config\backgrounds_defs.nut	
+Contract Categories		общее	mod_legends\system\debug_logging.nut	
+Contract Categories (Verbose)		общее	mod_legends\system\debug_logging.nut	
+Copper Ore		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Core		общее	mod_legends\afterHooks\profession_tooltips.nut	
+Cornered		общее	mod_legends\!!config\trait_defs.nut	
+Covered by Smoke		общее	mod_legends\!!config\effects_defs.nut	
+Crab		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Crack the Whip		общее	mod_legends\!!config\actives_defs.nut	
+Cripple		общее	mod_legends\!!config\backgrounds_defs.nut	
+Crownlings		общее	mod_legends\patch\bdplus\bdp_spawnlist.nut	
+Cultists		общее	mod_legends\hooks\config\spawnlist_humans.nut	
+Currently Chanting		общее	mod_legends\!!config\effects_defs.nut	
+Cursed Sight		общее	mod_legends\!!config\effects_defs.nut	
+Dates		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Daytaler		общее	mod_legends\!!config\backgrounds_defs.nut	
+Death Inducement		общее	mod_legends\!!config\effects_defs.nut	
+Debilitate		общее	mod_legends\!!config\actives_defs.nut	
+Decapitate		общее	mod_legends\!!config\actives_defs.nut	
+Deer		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Destroy Armor		общее	mod_legends\!!config\actives_defs.nut	
+Devour		общее	mod_legends\!!config\actives_defs.nut	
+Direwolf Bite		общее	mod_legends\!!config\actives_defs.nut	
+Direwolf Claws		общее	mod_legends\!!config\actives_defs.nut	
+Direwolves		общее	mod_legends\hooks\config\spawnlist_beasts.nut	
+Disarm		общее	mod_legends\!!config\actives_defs.nut	
+Disharmony		общее	mod_legends\!!config\actives_defs.nut	
+Disowned Noble		общее	mod_legends\!!config\backgrounds_defs.nut	
+Diviner's Fury		общее	mod_legends\!!config\trait_defs.nut	
+Drag		общее	mod_legends\!!config\actives_defs.nut	
+Driftwood		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Drink from Amphora		общее	mod_legends\!!config\actives_defs.nut	
+Drink Night Owl Elixir		общее	mod_legends\!!config\actives_defs.nut	
+Drink or Give Antidote		общее	mod_legends\!!config\actives_defs.nut	
+Drink or Give Beer		общее	mod_legends\!!config\actives_defs.nut	
+Drink or Give Liquor		общее	mod_legends\!!config\actives_defs.nut	
+Drink or Give Mead		общее	mod_legends\!!config\actives_defs.nut	
+Drink or Give Wine		общее	mod_legends\!!config\actives_defs.nut	
+Dry Herbs		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Dustmourn Coating		общее	mod_legends\!!config\effects_defs.nut	
+Elasticized Sinew		общее	mod_legends\!!config\effects_defs.nut	
+Enchanter's Assistant		общее	mod_legends\!!config\professions_defs.nut	
+Engulfed By Darkness		общее	mod_legends\!!config\effects_defs.nut	
+Enhanced Bravery		общее	mod_legends\!!config\effects_defs.nut	
+Enhanced Eye Rods		общее	mod_legends\!!config\effects_defs.nut	
+Enhanced Learning		общее	mod_legends\!!config\effects_defs.nut	
+Enhanced Opportunism		общее	mod_legends\!!config\effects_defs.nut	
+Enhanced Stamina		общее	mod_legends\!!config\effects_defs.nut	
+Ensnare		общее	mod_legends\!!config\actives_defs.nut	
+Entangled		общее	mod_legends\!!config\effects_defs.nut	
+Eunuch		общее	mod_legends\!!config\backgrounds_defs.nut	
+Evading		общее	mod_legends\!!config\effects_defs.nut	
+Exotic		общее	mod_legends\config\world_economy.nut	
+Fade		общее	mod_legends\!!config\actives_defs.nut	
+Favoured Enemy - Beasts		общее	mod_legends\!!config\professions_defs.nut	
+Favoured Enemy - Civilization		общее	mod_legends\!!config\professions_defs.nut	
+Favoured Enemy - Greenskin		общее	mod_legends\!!config\professions_defs.nut	
+Favoured Enemy - Occult		общее	mod_legends\!!config\professions_defs.nut	
+Favoured Enemy - Outlaw		общее	mod_legends\!!config\professions_defs.nut	
+Favoured Enemy - Undead		общее	mod_legends\!!config\professions_defs.nut	
+Fear of Beasts		общее	mod_legends\!!config\trait_defs.nut	
+Fear of Greenskins		общее	mod_legends\!!config\trait_defs.nut	
+Fear of Nobles		общее	mod_legends\!!config\trait_defs.nut	
+Fear of Undead		общее	mod_legends\!!config\trait_defs.nut	
+Feasted		общее	mod_legends\!!config\effects_defs.nut	
+Firewood		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Fish		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Fisherman		общее	mod_legends\!!config\backgrounds_defs.nut	
+Flesh Golem Racial		общее	mod_legends\!!config\trait_defs.nut	
+Flexile Ligaments		общее	mod_legends\!!config\effects_defs.nut	
+Flux!		общее	mod_legends\!!config\effects_defs.nut	
+Font of Strength		общее	mod_legends\!!config\effects_defs.nut	
+Foods		общее	mod_legends\config\world_economy.nut	
+For the company!		общее	mod_legends\!!config\effects_defs.nut	
+Fortifications		общее	mod_legends\hooks\states\world_state.nut	
+Fortifying!		общее	mod_legends\!!config\effects_defs.nut	
+Fowl Eye		общее	mod_legends\!!config\actives_defs.nut	
+Framed Beggar		общее	mod_legends\!!config\backgrounds_defs.nut	
+Free Ally		общее	mod_legends\!!config\actives_defs.nut	
+Frost Unhold		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Fruit		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Fury		общее	mod_legends\!!config\actives_defs.nut	
+Gambler		общее	mod_legends\!!config\backgrounds_defs.nut	
+Gemstones		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Geomancy		общее	mod_legends\!!config\actives_defs.nut	
+Ghastly Aura		общее	mod_legends\!!config\effects_defs.nut	
+Ghosts		общее	mod_legends\hooks\config\spawnlist_zombies.nut	
+Ghoul		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Ghouls		общее	mod_legends\hooks\config\spawnlist_beasts.nut	
+Gladiator		общее	mod_legends\!!config\backgrounds_defs.nut	
+Goblin		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Gold Ore		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Grain		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Grand Resilience		общее	mod_legends\!!config\effects_defs.nut	
+Granite		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Grapple		общее	mod_legends\!!config\actives_defs.nut	
+Grubs		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Hand-to-Hand Attack		общее	mod_legends\!!config\actives_defs.nut	
+Hardwood		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Hate for Beasts		общее	mod_legends\!!config\trait_defs.nut	
+Hate for Greenskins		общее	mod_legends\!!config\trait_defs.nut	
+Hate for Nobles		общее	mod_legends\!!config\trait_defs.nut	
+Hate for Undead		общее	mod_legends\!!config\trait_defs.nut	
+Headhunter's Focus		общее	mod_legends\!!config\effects_defs.nut	
+Heightened Reflexes		общее	mod_legends\!!config\effects_defs.nut	
+Heightened Senses		общее	mod_legends\!!config\actives_defs.nut	
+Hex		общее	mod_legends\!!config\effects_defs.nut	
+Hexen		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Hidden		общее	mod_legends\!!config\effects_defs.nut	
+Historian		общее	mod_legends\!!config\backgrounds_defs.nut	
+Holy Crusader		общее	mod_legends\!!config\backgrounds_defs.nut	
+Honorable Combat!		общее	mod_legends\!!config\effects_defs.nut	
+Honour Guard		общее	mod_legends\!!config\backgrounds_defs.nut	
+Howl		общее	mod_legends\!!config\actives_defs.nut	
+Hyenas		общее	mod_legends\hooks\config\spawnlist_beasts.nut	
+Hyper-Mutated Circulatory System		общее	mod_legends\!!config\effects_defs.nut	
+Hyperactive Cell Growth		общее	mod_legends\!!config\effects_defs.nut	
+Hyperactive Sweat Glands		общее	mod_legends\!!config\effects_defs.nut	
+Hyperactive Tissue Growth		общее	mod_legends\!!config\effects_defs.nut	
+Höllenhund Bite		общее	mod_legends\!!config\actives_defs.nut	
+Höllenhund Curse		общее	mod_legends\!!config\effects_defs.nut	
+Ignite		общее	mod_legends\!!config\actives_defs.nut	
+In Trance		общее	mod_legends\!!config\effects_defs.nut	
+Incoming!		общее	mod_legends\!!config\actives_defs.nut	
+Incorporeal		общее	mod_legends\!!config\trait_defs.nut	
+Infected		общее	mod_legends\!!config\effects_defs.nut	
+Inject		общее	mod_legends\!!config\actives_defs.nut	
+Invictus		общее	mod_legends\!!config\trait_defs.nut	
+Iron Ore		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Juggler		общее	mod_legends\!!config\backgrounds_defs.nut	
+Killing Frenzy!		общее	mod_legends\!!config\effects_defs.nut	
+Kinetic Blows		общее	mod_legends\!!config\effects_defs.nut	
+Kinetic Coating		общее	mod_legends\!!config\effects_defs.nut	
+King's Guard		общее	mod_legends\!!config\backgrounds_defs.nut	
+Kraken		общее	mod_legends\hooks\config\spawnlist_beasts.nut	
+Kraken Horn Plate		общее	scripts\crafting\blueprints\legend_horn_plate_blueprint.nut	
+Launch Blessed Water		общее	mod_legends\!!config\actives_defs.nut	
+Legate		общее	mod_legends\!!config\backgrounds_defs.nut	
+Legends Mod		общее	scripts\!mods_preload\register_legends.nut	
+Legionary		общее	mod_legends\!!config\backgrounds_defs.nut	
+Lightbringer		общее	mod_legends\!!config\actives_defs.nut	
+Lightning Strike		общее	mod_legends\!!config\actives_defs.nut	
+Lindwurm Scales		общее	scripts\crafting\blueprints\legend_lindwurm_scale_armor_blueprint.nut	
+Lindwurm Shield		общее	mod_legends\hooks\crafting\blueprints\lindwurm_shield_blueprint.nut	
+Lindwurm's Helmet		общее	scripts\crafting\blueprints\legend_lindwurm_helmet_blueprint.nut	
+Locked in Jaws		общее	mod_legends\!!config\effects_defs.nut	
+Locking Joints		общее	mod_legends\!!config\effects_defs.nut	
+Loose Stone		общее	mod_legends\!!config\actives_defs.nut	
+Lorekeeper's Rib Bone		общее	mod_legends\!!config\effects_defs.nut	
+Malice Unguis		общее	mod_legends\!!config\effects_defs.nut	
+Man-At-Arms		общее	mod_legends\!!config\backgrounds_defs.nut	
+Master Assassin		общее	mod_legends\!!config\backgrounds_defs.nut	
+Master Necromancer		общее	mod_legends\!!config\backgrounds_defs.nut	
+Merchant		общее	mod_legends\!!config\backgrounds_defs.nut	
+Merge Living Sands		общее	mod_legends\!!config\actives_defs.nut	
+Milk		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Mirror Image		общее	mod_legends\!!config\actives_defs.nut	
+Misc		общее	mod_legends\config\world_economy.nut	
+Mountain Armor		общее	scripts\crafting\blueprints\legend_mountain_armor_blueprint.nut	
+Mountain Goat		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Move Tentacle		общее	mod_legends\!!config\actives_defs.nut	
+Mummies		общее	mod_legends\config\spawnlist_undead.nut	
+Mushrooms		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Mutated Circulatory System		общее	mod_legends\!!config\effects_defs.nut	
+Mutated Cornea		общее	mod_legends\!!config\effects_defs.nut	
+Mutated Glands		общее	mod_legends\!!config\effects_defs.nut	
+Mutated Muscles		общее	mod_legends\!!config\effects_defs.nut	
+Necromancer		общее	mod_legends\hooks\config\spawnlist_zombies.nut	
+Nightmares		общее	mod_legends\!!config\effects_defs.nut	
+Nighttime		общее	mod_legends\!!config\effects_defs.nut	
+No Ammunition!		общее	mod_legends\!!config\effects_defs.nut	
+Noble Usurper		общее	mod_legends\!!config\backgrounds_defs.nut	
+Nomad		общее	mod_legends\!!config\backgrounds_defs.nut	
+Nuts and Seeds		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Oathtaker		общее	mod_legends\!!config\backgrounds_defs.nut	
+One Man's Trash		общее	mod_legends\!!config\professions_defs.nut	
+Overhead Strike		общее	mod_legends\!!config\actives_defs.nut	
+Pale Touch		общее	mod_legends\!!config\actives_defs.nut	
+Parasitic Blood		общее	mod_legends\!!config\effects_defs.nut	
+Peasants		общее	mod_legends\hooks\config\spawnlist_humans.nut	
+Peat		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Peck		общее	mod_legends\!!config\actives_defs.nut	
+Peddler		общее	mod_legends\!!config\backgrounds_defs.nut	
+Petrified Wood		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Pheasant		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Pirouette		общее	mod_legends\!!config\actives_defs.nut	
+Poison		общее	mod_legends\!!config\trait_defs.nut	
+Poisoned (basilisk)		общее	mod_legends\!!config\effects_defs.nut	
+Poisoned (goblin)		общее	mod_legends\!!config\effects_defs.nut	
+Poisoned (redback)		общее	mod_legends\!!config\effects_defs.nut	
+Poisoned (rune)		общее	mod_legends\!!config\effects_defs.nut	
+Poisoned (spider)		общее	mod_legends\!!config\effects_defs.nut	
+Possessed		общее	mod_legends\!!config\effects_defs.nut	
+Precise Shot		общее	mod_legends\!!config\actives_defs.nut	
+Predator's Agility		общее	mod_legends\!!config\effects_defs.nut	
+Predatory Grip		общее	mod_legends\!!config\effects_defs.nut	
+Prefect		общее	mod_legends\!!config\backgrounds_defs.nut	
+Prepared to Inflict Knockback		общее	mod_legends\!!config\effects_defs.nut	
+Protected by a Hex		общее	mod_legends\!!config\effects_defs.nut	
+Purple Haze		общее	mod_legends\!!config\effects_defs.nut	
+Rabbit		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Rage		общее	mod_legends\!!config\effects_defs.nut	
+RAGE!!!		общее	mod_legends\!!config\effects_defs.nut	
+Raining		общее	mod_legends\!!config\effects_defs.nut	
+Raise Screaming Skulls		общее	mod_legends\!!config\actives_defs.nut	
+Rally		общее	mod_legends\!!config\actives_defs.nut	
+Ranger		общее	mod_legends\!!config\backgrounds_defs.nut	
+Rat		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Raw Wood		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Reactive Leg Muscles		общее	mod_legends\!!config\effects_defs.nut	
+Reactive Muscle Tissue		общее	mod_legends\!!config\effects_defs.nut	
+Reassured		общее	mod_legends\!!config\effects_defs.nut	
+Redback Poison		общее	mod_legends\!!config\trait_defs.nut	
+Reload		общее	mod_legends\!!config\actives_defs.nut	
+Repairing		общее	mod_legends\config\z_professions_exp.nut	
+Repairs		общее	scripts\ui\screens\world\modules\camp_screen\camp_repair_dialog_module.nut	
+Resistant to Ranged Attacks		общее	mod_legends\!!config\trait_defs.nut	
+Retaliation		общее	mod_legends\!!config\effects_defs.nut	
+Riposting		общее	mod_legends\!!config\effects_defs.nut	
+Rock Unhold Passive		общее	mod_legends\!!config\trait_defs.nut	
+Roots and Berries		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Rotten Wood		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Salt		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Salvaging		общее	mod_legends\config\z_professions_exp.nut	
+Sandstone		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Schrat Wood		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Schrats		общее	mod_legends\hooks\config\spawnlist_beasts.nut	
+Scouting		общее	mod_legends\config\z_professions_exp.nut	
+Scrap Wood		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Seaweed		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Sensory Redundancy		общее	mod_legends\!!config\effects_defs.nut	
+Serpent		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Serpents		общее	mod_legends\hooks\config\spawnlist_beasts.nut	
+Serum of Resentment		общее	mod_legends\!!config\effects_defs.nut	
+Servus		общее	mod_legends\!!config\backgrounds_defs.nut	
+Shadow Mist		общее	mod_legends\!!config\actives_defs.nut	
+Shaman		общее	mod_legends\!!config\trait_defs.nut	
+Shepherd		общее	mod_legends\!!config\backgrounds_defs.nut	
+Shielded		общее	mod_legends\!!config\trait_defs.nut	
+Shoot Heavy Bolt		общее	mod_legends\!!config\actives_defs.nut	
+Silver Ore		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Skinghoul Armor		общее	scripts\crafting\blueprints\legend_skin_armor_blueprint.nut	
+Slate		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Slave		общее	mod_legends\!!config\backgrounds_defs.nut	
+Slaves		общее	mod_legends\hooks\config\spawnlist_southern.nut	
+Slippery		общее	mod_legends\!!config\trait_defs.nut	
+Sluggish		общее	mod_legends\!!config\effects_defs.nut	
+Smack		общее	mod_legends\!!config\actives_defs.nut	
+Smite		общее	mod_legends\!!config\actives_defs.nut	
+Southern		общее	mod_legends\hooks\config\spawnlist_southern.nut	
+Spiders		общее	mod_legends\hooks\config\spawnlist_beasts.nut	
+Spirit Walk		общее	mod_legends\!!config\actives_defs.nut	
+Spiritual Bond		общее	mod_legends\!!config\effects_defs.nut	
+Split		общее	mod_legends\!!config\actives_defs.nut	
+Sprayed with Acid		общее	mod_legends\!!config\effects_defs.nut	
+Sprayed with Blessed Water		общее	mod_legends\!!config\effects_defs.nut	
+Squirrel		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Stab		общее	mod_legends\!!config\actives_defs.nut	
+Stealthed		общее	mod_legends\!!config\effects_defs.nut	
+Stone		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Stone Skin		общее	mod_legends\!!config\effects_defs.nut	
+Subdermal Clotting		общее	mod_legends\!!config\effects_defs.nut	
+Subdermal Reactivity		общее	mod_legends\!!config\effects_defs.nut	
+Subdermal Stitching		общее	mod_legends\!!config\effects_defs.nut	
+Summon Heavy Zombie		общее	mod_legends\!!config\actives_defs.nut	
+Summon Hound		общее	mod_legends\!!config\actives_defs.nut	
+Summon Light Zombie		общее	mod_legends\!!config\actives_defs.nut	
+Summon Medium Zombie		общее	mod_legends\!!config\actives_defs.nut	
+Summon Wolf		общее	mod_legends\!!config\actives_defs.nut	
+Summoned a Bear		общее	mod_legends\!!config\effects_defs.nut	
+Summoned a Falcon		общее	mod_legends\!!config\effects_defs.nut	
+Summoned a Hound		общее	mod_legends\!!config\effects_defs.nut	
+Summoned a Sighthound		общее	mod_legends\!!config\effects_defs.nut	
+Summoned a Wolf		общее	mod_legends\!!config\effects_defs.nut	
+Supplies		общее	mod_legends\config\world_economy.nut	
+Swallow Whole		общее	mod_legends\!!config\actives_defs.nut	
+Swarm of Insects		общее	mod_legends\!!config\actives_defs.nut	
+Sweeping Strike		общее	mod_legends\!!config\actives_defs.nut	
+Swing		общее	mod_legends\!!config\actives_defs.nut	
+Sympathetic Call		общее	mod_legends\!!config\effects_defs.nut	
+Synapse Blockage		общее	mod_legends\!!config\effects_defs.nut	
+Tail Slam		общее	mod_legends\!!config\actives_defs.nut	
+Tailor		общее	mod_legends\!!config\backgrounds_defs.nut	
+Taunting		общее	mod_legends\!!config\effects_defs.nut	
+Terror		общее	mod_legends\!!config\actives_defs.nut	
+The Black Book		общее	mod_legends\!!config\actives_defs.nut	
+The Third Eye		общее	mod_legends\!!config\effects_defs.nut	
+Thick Skin		общее	mod_legends\!!config\effects_defs.nut	
+Thief		общее	mod_legends\!!config\backgrounds_defs.nut	
+Thorny Dragonhide		общее	mod_legends\!!config\effects_defs.nut	
+Threads of Fate		общее	mod_legends\!!config\effects_defs.nut	
+Throw Blessed Water		общее	mod_legends\!!config\actives_defs.nut	
+Throw Bola		общее	mod_legends\!!config\actives_defs.nut	
+Throw Fire Pot		общее	mod_legends\!!config\actives_defs.nut	
+Throw Flash Pot		общее	mod_legends\!!config\actives_defs.nut	
+Throw Living Sand		общее	mod_legends\!!config\actives_defs.nut	
+Throw Smoke Pot		общее	mod_legends\!!config\actives_defs.nut	
+Tips		общее	scripts\encounters\camp\_legend_tips_encounter.nut	
+Titan's Power		общее	mod_legends\!!config\effects_defs.nut	
+Tournament competitors		общее	mod_legends\config\spawnlist_tournament.nut	
+Tournament partipants		общее	mod_legends\config\spawnlist_tournament.nut	
+Training Experience		общее	mod_legends\!!config\effects_defs.nut	
+Training progress		общее	mod_legends\!!config\trait_defs.nut	
+Trapped in Net		общее	mod_legends\!!config\effects_defs.nut	
+Trapped in Vines		общее	mod_legends\!!config\effects_defs.nut	
+Trapped in Web		общее	mod_legends\!!config\effects_defs.nut	
+Tundra Moss		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Unchained Fury		общее	mod_legends\!!config\effects_defs.nut	
+Unflagging Energy		общее	mod_legends\!!config\effects_defs.nut	
+Unhold Passive		общее	mod_legends\!!config\trait_defs.nut	
+Unleash Falcon		общее	mod_legends\!!config\actives_defs.nut	
+Unleash Wardog		общее	mod_legends\!!config\actives_defs.nut	
+Uplifting Touch		общее	mod_legends\!!config\effects_defs.nut	
+Uproot		общее	mod_legends\!!config\actives_defs.nut	
+Use Bandages		общее	mod_legends\!!config\actives_defs.nut	
+Use Poison		общее	mod_legends\!!config\actives_defs.nut	
+Use Poisoned Oil		общее	mod_legends\!!config\actives_defs.nut	
+Use Redback Poison		общее	mod_legends\!!config\actives_defs.nut	
+Vampires		общее	mod_legends\hooks\config\spawnlist_undead.nut	
+Vengeance!		общее	mod_legends\!!config\effects_defs.nut	
+Visions		общее	mod_legends\!!config\effects_defs.nut	
+Wail		общее	mod_legends\!!config\actives_defs.nut	
+Warlock Cloak		общее	scripts\crafting\blueprints\legend_warlock_cloak_blueprint.nut	
+Warlock Skull Faceplate		общее	scripts\crafting\blueprints\legend_warlock_skull_blueprint.nut	
+Weapon Coated with Poison		общее	mod_legends\!!config\effects_defs.nut	
+Weapon coated with poison		общее	mod_legends\!!config\effects_defs.nut	
+Weapon in poor condition!		общее	mod_legends\!!config\effects_defs.nut	
+Weapons		общее	mod_legends\config\world_economy.nut	
+Weave Web		общее	mod_legends\!!config\actives_defs.nut	
+Webknecht Bite		общее	mod_legends\!!config\actives_defs.nut	
+Whip		общее	mod_legends\!!config\actives_defs.nut	
+Wicent		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Wild Herbs		общее	mod_legends\config\z_legends_camp_gathering_target_defs.nut	
+Witchhunters		общее	mod_legends\hooks\config\spawnlist_humans.nut	
+World Economy		общее	mod_legends\system\debug_logging.nut	
+Zombies		общее	mod_legends\hooks\config\spawnlist_zombies.nut	
+Aggressive	Агрессивный	перк	mod_legends\config\z_perks_tree_enemy_traits.nut	
+Agile	Ловкий	перк	mod_legends\config\z_perks_tree_traits.nut	
+Archer Command	Командир лучников	перк	mod_legends\config\z_perks_tree_magic.nut	
+Axe	Топор	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Bard	Бард	перк	mod_legends\config\z_perks_tree_magic.nut	
+Battlefield Control	Контроль поля боя	перк	mod_legends\!!config\perks_defs.nut	
+Bitting	Обуздание	перк	mod_legends\!!config\perks_defs.nut	
+Blacksmiths Technique	Техника кузнеца	перк	mod_legends\!!config\perks_defs.nut	
+Bow	Лук	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Browbeater	Запугиватель	перк	mod_legends\config\z_perks_tree_class.nut	
+Browbeater's Bludgeon	Дубина запугивателя	перк	mod_legends\!!config\perks_defs.nut	
+Butchers Fillet	Филе мясника	перк	mod_legends\!!config\perks_defs.nut	
+Cat O' Nine Tails	Девятихвостая плеть	перк	mod_legends\config\z_perks_tree_class.nut	
+Chanting Mastery	Мастерство песнопений	перк	mod_legends\!!config\perks_defs.nut	
+Cleaver	Тесак	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Cloth Armor	Тканевая броня	перк	mod_legends\config\z_perks_tree_defense.nut	
+Collection	Коллекция	перк	mod_legends\!!config\perks_defs.nut	
+Con Artist	Аферист	перк	mod_legends\config\z_perks_tree_class.nut	
+Conjuration	Заклинание	перк	mod_legends\config\z_perks_tree_magic.nut	
+Crossbow	Арбалет	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Cutthroat	Головорез	перк	mod_legends\config\z_perks_tree_magic.nut	
+Dagger	Кинжал	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Deadeye	Меткий глаз	перк	mod_legends\config\z_perks_tree_magic.nut	
+Death from Above	Смерть с небес	перк	mod_legends\!!config\perks_defs.nut	
+Desensitization	Бесчувствие	перк	mod_legends\!!config\perks_defs.nut	
+Devious	Коварный	перк	mod_legends\config\z_perks_tree_traits.nut	
+Disharmony (Chant)	Разлад (песнопение)	перк	mod_legends\!!config\perks_defs.nut	
+Druidic Arts	Друидское искусство	перк	mod_legends\config\z_perks_tree_magic.nut	
+Entrancing Song	Чарующая песнь	перк	mod_legends\!!config\perks_defs.nut	
+Evocation	Воплощение	перк	mod_legends\config\z_perks_tree_magic.nut	
+Farmer	Фермер	перк	mod_legends\config\z_perks_tree_class.nut	
+Fast	Быстрый	перк	mod_legends\config\z_perks_tree_traits.nut	
+Fit	Крепкий	перк	mod_legends\config\z_perks_tree_traits.nut	
+Flail	Цеп	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Flying Change	Менка на лету	перк	mod_legends\!!config\perks_defs.nut	
+Forceful	Напористый	перк	mod_legends\config\z_perks_tree_enemy_armor.nut	
+Fury (Chant)	Ярость (песнопение)	перк	mod_legends\!!config\perks_defs.nut	
+Giant	Гигант	перк	mod_legends\config\z_perks_tree_enemy_traits.nut	
+Gravedigger	Могильщик	перк	mod_legends\config\z_perks_tree_class.nut	
+Gravesman	Гробокопатель	перк	mod_legends\!!config\perks_defs.nut	
+Hammer	Молот	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Harvest Swathes	Жатвенный прокос	перк	mod_legends\!!config\perks_defs.nut	
+Harvest Twist	Жатвенный разворот	перк	mod_legends\!!config\perks_defs.nut	
+Hay Baling	Тюкование сена	перк	mod_legends\!!config\perks_defs.nut	
+Heavy Armor	Тяжёлая броня	перк	mod_legends\config\z_perks_tree_defense.nut	
+Heightened Senses (Chant)	Обострённые чувства (песнопение)	перк	mod_legends\!!config\perks_defs.nut	
+Herbalist	Травник	перк	mod_legends\config\z_perks_tree_class.nut	
+Horse Movement	Управление лошадью	перк	mod_legends\!!config\perks_defs.nut	
+Hound Master	Псарь	перк	mod_legends\config\z_perks_tree_class.nut	
+Illusion	Иллюзия	перк	mod_legends\config\z_perks_tree_magic.nut	
+Immortal	Бессмертный	перк	mod_legends\config\z_perks_tree_magic.nut	
+Impulsion	Порыв	перк	mod_legends\!!config\perks_defs.nut	
+Inquisition	Инквизиция	перк	mod_legends\config\z_perks_tree_class.nut	
+Inspirational	Вдохновляющий	перк	mod_legends\config\z_perks_tree_traits.nut	
+Intelligent	Умный	перк	mod_legends\config\z_perks_tree_traits.nut	
+Inventor	Изобретатель	перк	mod_legends\config\z_perks_tree_class.nut	
+Inventor's Armaments	Вооружение изобретателя	перк	mod_legends\!!config\perks_defs.nut	
+Ironside	Железнобокий	перк	mod_legends\!!config\perks_defs.nut	
+Knives	Ножи	перк	mod_legends\config\z_perks_tree_class.nut	
+Large	Крупный	перк	mod_legends\config\z_perks_tree_traits.nut	
+Lead Change	Смена ноги	перк	mod_legends\!!config\perks_defs.nut	
+Leadership	Лидерство	перк	mod_legends\config\z_perks_tree_magic.nut	
+Leg Control	Управление шенкелем	перк	mod_legends\!!config\perks_defs.nut	
+Liberty	Свобода	перк	mod_legends\!!config\perks_defs.nut	
+Light Armor	Лёгкая броня	перк	mod_legends\config\z_perks_tree_defense.nut	
+Longeing	Лонжирование	перк	mod_legends\!!config\perks_defs.nut	
+Mace	Булава	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Magic Missile Mastery	Мастерство волшебной стрелы	перк	mod_legends\!!config\perks_defs.nut	
+Magic Staff Mastery	Мастерство волшебного посоха	перк	mod_legends\!!config\perks_defs.nut	
+Malevolent Spirits (Trance)	Злые духи (транс)	перк	mod_legends\!!config\perks_defs.nut	
+Marauder's Edge	Остриё мародёра	перк	mod_legends\!!config\perks_defs.nut	
+Martyr	Мученик	перк	mod_legends\config\z_perks_tree_traits.nut	
+Medium Armor	Средняя броня	перк	mod_legends\config\z_perks_tree_defense.nut	
+Meistersänger	Мейстерзингер	перк	mod_legends\!!config\perks_defs.nut	
+Militia	Ополчение	перк	mod_legends\config\z_perks_tree_class.nut	
+Militia Practice	Ополченская выучка	перк	mod_legends\!!config\perks_defs.nut	
+Miners Strikes	Удары шахтёра	перк	mod_legends\!!config\perks_defs.nut	
+Minnesänger	Миннезингер	перк	mod_legends\!!config\perks_defs.nut	
+Mounted Charge	Конная атака	перк	mod_legends\!!config\perks_defs.nut	
+Music Mastery	Мастерство музыки	перк	mod_legends\!!config\perks_defs.nut	
+Net Mastery	Мастерство сети	перк	mod_legends\!!config\perks_defs.nut	
+Nets	Сети	перк	mod_legends\config\z_perks_tree_class.nut	
+Parthian Shot	Парфянский выстрел	перк	mod_legends\!!config\perks_defs.nut	
+Passage	Пассаж	перк	mod_legends\!!config\perks_defs.nut	
+Piaffe	Пиаффе	перк	mod_legends\!!config\perks_defs.nut	
+Poachers Arm	Рука браконьера	перк	mod_legends\!!config\perks_defs.nut	
+Polearm	Древковое оружие	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Premonition	Предчувствие	перк	mod_legends\!!config\perks_defs.nut	
+Prisoners Rush	Натиск пленников	перк	mod_legends\!!config\perks_defs.nut	
+Raider	Налётчик	перк	mod_legends\config\z_perks_tree_class.nut	
+Schwertkampfer	Шверткампфер	перк	mod_legends\!!config\perks_defs.nut	
+Scourging	Бичевание	перк	mod_legends\!!config\perks_defs.nut	
+Scythe	Коса	перк	mod_legends\config\z_perks_tree_class.nut	
+Seer	Провидец	перк	mod_legends\config\z_perks_tree_magic.nut	
+Shady	Подозрительный	перк	mod_legends\config\z_perks_tree_enemy_traits.nut	
+Sharpshooter	Меткий стрелок	перк	mod_legends\config\z_perks_tree_class.nut	
+Shepherd's Signature	Пастуший знак	перк	mod_legends\!!config\perks_defs.nut	
+Shield Mastery	Мастерство щита	перк	mod_legends\!!config\perks_defs.nut	
+Shields Up!	Щиты вверх!	перк	mod_legends\!!config\perks_defs.nut	
+Shortbow	Короткий лук	перк	mod_legends\config\z_perks_tree_class.nut	
+Sling	Праща	перк	mod_legends\config\z_perks_tree_class.nut	
+Sling Mastery	Мастерство пращи	перк	mod_legends\!!config\perks_defs.nut	
+Sorcery	Колдовство	перк	mod_legends\config\z_perks_tree_magic.nut	
+Sparring	Спарринг	перк	mod_legends\config\z_perks_tree_enemy_traits.nut	
+Spear	Копьё	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Spearfisher	Гарпунщик	перк	mod_legends\config\z_perks_tree_class.nut	
+Staff Defense	Защита посохом	перк	mod_legends\config\z_perks_tree_class.nut	
+Staves	Посохи	перк	mod_legends\config\z_perks_tree_magic.nut	
+Sturdy	Прочный	перк	mod_legends\config\z_perks_tree_traits.nut	
+Sword	Меч	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Tempi Change	Темповая смена	перк	mod_legends\!!config\perks_defs.nut	
+Tenacious	Упорный	перк	mod_legends\config\z_perks_tree_traits.nut	
+Throwing	Метание	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Tip of the Fisherman	Наконечник рыбака	перк	mod_legends\!!config\perks_defs.nut	
+Trained	Обученный	перк	mod_legends\config\z_perks_tree_traits.nut	
+Trance Mastery	Мастерство транса	перк	mod_legends\!!config\perks_defs.nut	
+Trendy	Модный	перк	mod_legends\config\z_perks_tree_class.nut	
+Trial for Witchcraft	Суд за колдовство	перк	mod_legends\!!config\perks_defs.nut	
+Unarmed	Без оружия	перк	mod_legends\config\z_perks_tree_weapons.nut	
+Unarmed Mastery	Мастерство без оружия	перк	mod_legends\!!config\perks_defs.nut	
+Vala Chant	Песнь вёльвы	перк	mod_legends\config\z_perks_tree_magic.nut	
+Vala Rune	Руна вёльвы	перк	mod_legends\config\z_perks_tree_magic.nut	
+Vala Spirits	Духи вёльвы	перк	mod_legends\config\z_perks_tree_magic.nut	
+Vala Trance	Транс вёльвы	перк	mod_legends\config\z_perks_tree_magic.nut	
+Vampire	Вампир	перк	mod_legends\config\z_perks_tree_magic.nut	
+Vicious	Жестокий	перк	mod_legends\config\z_perks_tree_traits.nut	
+Warden	Смотритель	перк	mod_legends\!!config\perks_defs.nut	
+Woodsman	Лесник	перк	mod_legends\config\z_perks_tree_class.nut	
+Woodsman's Cuts	Порезы лесника	перк	mod_legends\!!config\perks_defs.nut	
+Zombie	Зомби	перк	mod_legends\config\z_perks_tree_magic.nut	
+Acid Flask		предмет	mod_legends\hooks\items\tools\acid_flask_item.nut	
+Acid Flask (Used)		предмет	mod_legends\hooks\items\tools\acid_flask_item.nut	
+Additional Fur Padding		предмет	scripts\items\legend_armor\armor_upgrades\legend_additional_padding_upgrade.nut	
+Affliction		предмет	mod_legends\!!config\item_names.nut	
+Agilty		предмет	mod_legends\!!config\item_names.nut	
+Alms		предмет	mod_legends\!!config\item_names.nut	
+Amulet Coif		предмет	scripts\items\legend_armor\armor_upgrades\legend_armor_chain_and_mail_upgrade.nut	
+Ancient Amphora		предмет	scripts\items\accessory\special\legend_oms_amphora_item.nut	
+Ancient Broad Warscythe		предмет	scripts\items\weapons\ancient\legend_broad_warscythe.nut	
+Ancient Broadhead Spear		предмет	scripts\items\weapons\ancient\legend_broadhead_spear.nut	
+Ancient Decorated Sword		предмет	scripts\items\weapons\ancient\legend_decorated_sword.nut	
+Ancient Fan Axe		предмет	scripts\items\weapons\ancient\legend_fan_axe.nut	
+Ancient Gladius		предмет	scripts\items\weapons\ancient\legend_gladius.nut	
+Ancient Green Wood		предмет	scripts\items\misc\legend_ancient_green_wood_item.nut	
+Ancient Honed Warscythe		предмет	scripts\items\weapons\ancient\legend_honed_warscythe.nut	
+Ancient Ox Tongue Spear		предмет	scripts\items\weapons\ancient\legend_oxtongue_spear.nut	
+Ancient Royal Sword		предмет	scripts\items\weapons\ancient\legend_spatha.nut	
+Ancient Scroll		предмет	scripts\items\misc\legend_ancient_scroll_item.nut	
+Ancient Sica		предмет	scripts\items\weapons\ancient\legend_sica.nut	
+Ancient Southern Bandages		предмет	scripts\items\armor\ancient\legend_mummy_bandages.nut	
+Ancient Southern Dress		предмет	scripts\items\armor\ancient\legend_mummy_dress.nut	
+Ancient Southern Plate		предмет	scripts\items\armor\ancient\legend_mummy_plate.nut	
+Ancient Southern Royal Plate		предмет	scripts\items\armor\ancient\legend_mummy_royal_plate.nut	
+Ancient Southern Shield		предмет	scripts\items\shields\ancient\legend_mummy_shield.nut	
+Ancient Southern Tower Shield		предмет	scripts\items\shields\ancient\legend_mummy_tower_shield.nut	
+Antiquity		предмет	mod_legends\!!config\item_names.nut	
+Apothecary Mushrooms		предмет	scripts\items\accessory\legend_apothecary_mushrooms_item.nut	
+Armet		предмет	scripts\items\helmets\legend_enclave_vanilla_armet_02.nut	
+Armet with Visor		предмет	scripts\items\helmets\legend_enclave_vanilla_armet_01.nut	
+Armor of the Ijirok		предмет	scripts\items\legend_armor\legendary\legend_ijirok_armor.nut	
+Armor Piercing Arrows		предмет	scripts\items\ammo\legend_armor_piercing_arrows.nut	
+Armor Piercing Bolts		предмет	scripts\items\ammo\legend_armor_piercing_bolts.nut	
+Armor Rune Sigil: Endurance		предмет	mod_legends\config\runes_armor.nut	
+Armor Rune Sigil: Resilience		предмет	mod_legends\config\runes_armor.nut	
+Armor Rune Sigil: Safety		предмет	mod_legends\config\runes_armor.nut	
+Art of War		предмет	scripts\items\misc\legend_class_skill_book_item.nut	
+Aspect of Davkul		предмет	scripts\items\legend_armor\legendary\legend_davkul_armor.nut	
+Bag of Darts		предмет	scripts\items\ammo\legend_darts.nut	
+Balanced Rucksack		предмет	scripts\items\misc\legend_balanced_rucksack_item.nut	
+Bandage		предмет	mod_legends\hooks\items\accessory\bandage_item.nut	
+Bandage (Used)		предмет	mod_legends\hooks\items\accessory\bandage_item.nut	
+Bane		предмет	mod_legends\!!config\item_names.nut	
+Banshee Essence		предмет	scripts\items\misc\legend_banshee_essence_item.nut	
+Barbarian Drum		предмет	mod_legends\hooks\items\weapons\barbarians\drum_item.nut	
+Basilisk Cloak		предмет	scripts\items\legend_armor\cloak\legend_basilisk_cloak.nut	
+Basilisk Feathers		предмет	scripts\items\misc\legend_basilisk_feathers_item.nut	
+Basilisk Talon		предмет	scripts\items\loot\legend_basilisk_talon_item.nut	
+Basilisk Trophy Necklace		предмет	scripts\items\accessory\legend_basilisk_trophy_item.nut	
+Bastion		предмет	mod_legends\!!config\item_names.nut	
+Battle Glaive		предмет	scripts\items\weapons\legend_battle_glaive.nut	
+Beacon		предмет	mod_legends\!!config\item_names.nut	
+Bear Fur		предмет	scripts\items\loot\legend_bear_fur_item.nut	
+Bear Meat		предмет	scripts\items\supplies\legend_bear_meat_item.nut	
+Bearded Helm		предмет	scripts\items\helmets\legend_helm_bearded.nut	
+Beast		предмет	mod_legends\!!config\item_names.nut	
+Beef		предмет	scripts\items\supplies\legend_beef_item.nut	
+Behemoth Helm		предмет	scripts\items\helmets\greenskins\legend_orc_behemoth_helmet.nut	
+Berserker		предмет	mod_legends\!!config\item_names.nut	
+Black Paint		предмет	scripts\items\misc\legend_paint_black_item.nut	
+Blacksmith's hammer		предмет	scripts\items\weapons\legend_hammer.nut	
+Bladed Magestaff		предмет	scripts\items\weapons\legendary\legend_mage_swordstaff.nut	
+Blazing Dome		предмет	mod_legends\!!config\item_names.nut	
+Bloat		предмет	mod_legends\!!config\item_names.nut	
+Blooddrinker		предмет	scripts\items\weapons\legendary\legend_blooddrinker.nut	
+Bloody Looted Plate Armor		предмет	scripts\items\armor\greenskins\legend_orc_elite_heavy_armor.nut	
+Boar Meat		предмет	scripts\items\supplies\legend_boar_meat_item.nut	
+Bone Carver		предмет	scripts\items\weapons\greenskins\legend_bone_carver.nut	
+Bone Plating		предмет	scripts\items\legend_armor\armor_upgrades\legend_bone_platings_upgrade.nut	
+Bough		предмет	scripts\items\weapons\greenskins\legend_bough.nut	
+Bound Skin Ledger		предмет	scripts\items\accessory\special\legend_oms_ledger_item.nut	
+Bounty		предмет	mod_legends\!!config\item_names.nut	
+Breakers End		предмет	mod_legends\!!config\item_names.nut	
+Breathed Helm		предмет	scripts\items\helmets\legend_helm_breathed.nut	
+Broad Head Arrows		предмет	scripts\items\ammo\legend_broad_head_arrows.nut	
+Broad Head Bolts		предмет	scripts\items\ammo\legend_broad_head_bolts.nut	
+Broken Ancient Decorated Sword		предмет	scripts\items\weapons\ancient\legend_broken_decorated_sword.nut	
+Broken Ancient Royal Sword		предмет	scripts\items\weapons\ancient\legend_broken_spatha.nut	
+Broken Throwing Net		предмет	mod_legends\hooks\items\tools\reinforced_throwing_net.nut	
+Bronze Ingots		предмет	scripts\items\trade\legend_bronze_ingots_item.nut	
+Brutal Chain		предмет	scripts\items\weapons\named\legend_named_orc_flail_2h.nut	
+Bufo Bufo		предмет	mod_legends\!!config\item_names.nut	
+Bug Meat		предмет	scripts\items\supplies\legend_bug_meat_item.nut	
+Bulwark		предмет	mod_legends\!!config\item_names.nut	
+Calm		предмет	mod_legends\!!config\item_names.nut	
+Candor		предмет	mod_legends\!!config\item_names.nut	
+Cat o nine tails		предмет	scripts\items\weapons\legend_cat_o_nine_tails.nut	
+Cataclysm		предмет	mod_legends\!!config\item_names.nut	
+Chain Hood		предмет	scripts\items\legend_helmets\helmets\legend_faction_helmet.nut	
+Chalice		предмет	mod_legends\!!config\item_names.nut	
+Chant		предмет	mod_legends\!!config\item_names.nut	
+Chieftain		предмет	mod_legends\!!config\item_names.nut	
+Cloak		предмет	scripts\items\legend_armor\legend_armor_cloak.nut	
+Coin Headband		предмет	scripts\items\helmets\legend_headband_coin.nut	
+Coin Headress		предмет	scripts\items\helmets\legend_headress_coin.nut	
+Cooking Spices		предмет	scripts\items\trade\legend_cooking_spices_trade_item.nut	
+Crested Frogmouth Helm		предмет	scripts\items\helmets\legend_frogmouth_helm_crested.nut	
+Crested Painted Frogmouth Helm		предмет	scripts\items\helmets\named\legend_frogmouth_helm_crested_painted.nut	
+Crude Throwing Spear		предмет	scripts\items\weapons\greenskins\legend_orc_throwing_spear.nut	
+Crusader Sword		предмет	scripts\items\weapons\legend_crusader_sword.nut	
+Crusader's Redoubt		предмет	mod_legends\!!config\item_names.nut	
+Crypt Keeper		предмет	mod_legends\!!config\item_names.nut	
+Curious Paw		предмет	scripts\items\accessory\special\legend_oms_paw_item.nut	
+Curry		предмет	scripts\items\supplies\legend_curry_item.nut	
+Curse Bringer		предмет	mod_legends\!!config\item_names.nut	
+Curse Lifter		предмет	mod_legends\!!config\item_names.nut	
+Curved Great Helm		предмет	scripts\items\helmets\legend_helm_curved.nut	
+Dark Veil		предмет	mod_legends\!!config\item_names.nut	
+Dawning Hope		предмет	mod_legends\!!config\item_names.nut	
+De Re Military		предмет	scripts\items\misc\legend_weapon_skill_book_item.nut	
+Deacon's Lament		предмет	mod_legends\!!config\item_names.nut	
+Death's Clutch		предмет	mod_legends\!!config\item_names.nut	
+Deathgrip		предмет	mod_legends\!!config\item_names.nut	
+Deathmarch		предмет	mod_legends\!!config\item_names.nut	
+Deathmark		предмет	mod_legends\!!config\item_names.nut	
+Decorated Crypt Cleaver		предмет	scripts\items\weapons\ancient\legend_decorated_crypt_cleaver.nut	
+Decorated Frogmouth Helm		предмет	scripts\items\helmets\named\legend_frogmouth_helm_decorated.nut	
+Decorated Rhomphaia		предмет	scripts\items\weapons\ancient\legend_decorated_rhomphaia.nut	
+Demon Alp Crest		предмет	scripts\items\legend_helmets\vanity\legend_helmet_demon_alp_crest.nut	
+Demon Alp Helm		предмет	scripts\items\legend_helmets\helm\legend_helmet_demon_alp_helmet.nut	
+Demon Alp Skin		предмет	scripts\items\misc\legend_demon_alp_skin_item.nut	
+Demon Alp Trophy Necklace		предмет	scripts\items\accessory\legend_demonalp_trophy_item.nut	
+Demon Hound Bones		предмет	scripts\items\misc\legend_demon_hound_bones_item.nut	
+Demonic Banshee Trophy		предмет	scripts\items\accessory\legend_demon_banshee_trophy_item.nut	
+Diabolica		предмет	mod_legends\!!config\item_names.nut	
+Dilapidated Sling		предмет	scripts\items\weapons\legend_dilapidated_sling.nut	
+Direwolf Pelt Mantle		предмет	scripts\items\legend_armor\cloak\legend_direwolf_pelt_cloak.nut	
+Dishonour		предмет	mod_legends\!!config\item_names.nut	
+Dog Meat		предмет	scripts\items\supplies\legend_dog_meat_item.nut	
+Doloris Capere		предмет	mod_legends\!!config\item_names.nut	
+Donkey		предмет	scripts\items\spawns\legend_donkey_item.nut	
+Double Mail		предмет	scripts\items\legend_armor\armor_upgrades\legend_double_mail_upgrade.nut	
+Draft of Paranoia		предмет	scripts\items\misc\anatomist\legend_demon_alp_potion_item.nut	
+Dragon's Dome		предмет	mod_legends\!!config\item_names.nut	
+Draught of Grace		предмет	scripts\items\misc\anatomist\legend_white_direwolf_potion_item.nut	
+Draught of Tenacity		предмет	scripts\items\misc\anatomist\legend_greenwood_schrat_potion_item.nut	
+Dried Dates		предмет	mod_legends\hooks\items\supplies\dates_item.nut	
+Dried Roots and Berries		предмет	mod_legends\hooks\items\supplies\roots_and_berries_item.nut	
+Drum		предмет	scripts\items\weapons\legend_drum.nut	
+Earrings		предмет	scripts\items\helmets\legend_earings.nut	
+Edible Moss		предмет	scripts\items\supplies\legend_edible_moss_item.nut	
+Elixir of Agility		предмет	scripts\items\misc\anatomist\legend_raging_hyena_potion_item.nut	
+Elixir of Greed		предмет	scripts\items\misc\anatomist\legend_conqueror_potion_item.nut	
+Elixir of Guilt		предмет	scripts\items\misc\anatomist\legend_fallen_betrayer_potion_item.nut	
+Elixir of Obsession		предмет	scripts\items\misc\anatomist\legend_basilisk_drone_potion_item.nut	
+Elixir of Steel Dome		предмет	scripts\items\misc\anatomist\legend_skin_ghoul_potion_item.nut	
+Elixir of Vitality		предмет	scripts\items\misc\anatomist\legend_demon_hound_potion_item.nut	
+Embalmed Headress		предмет	scripts\items\helmets\ancient\legend_mummy_crown_king.nut	
+Engraving		предмет	mod_legends\!!config\item_names.nut	
+Faith		предмет	mod_legends\!!config\item_names.nut	
+Falling		предмет	mod_legends\!!config\item_names.nut	
+Fangshire		предмет	scripts\items\helmets\legendary\fangshire.nut	
+Fearblocker		предмет	mod_legends\!!config\item_names.nut	
+Fecundity		предмет	mod_legends\!!config\item_names.nut	
+Fire Pot		предмет	mod_legends\hooks\items\tools\fire_bomb_item.nut	
+Fire Pot (Used)		предмет	mod_legends\hooks\items\tools\fire_bomb_item.nut	
+Flash Pot		предмет	mod_legends\hooks\items\tools\daze_bomb_item.nut	
+Flash Pot (Used)		предмет	mod_legends\hooks\items\tools\daze_bomb_item.nut	
+Flask of Heartwood Sap		предмет	scripts\items\accessory\legend_heartwood_sap_flask_item.nut	
+Flask of Stollwurm Blood		предмет	scripts\items\accessory\legend_stollwurm_blood_flask_item.nut	
+Folly's Friend		предмет	mod_legends\!!config\item_names.nut	
+Fool's Crown		предмет	mod_legends\!!config\item_names.nut	
+Fragmentation		предмет	mod_legends\!!config\item_names.nut	
+Fresh Dates		предмет	scripts\items\supplies\legend_fresh_dates_item.nut	
+Fresh Fish		предмет	scripts\items\supplies\legend_fresh_fish_item.nut	
+Fresh Fruit		предмет	scripts\items\supplies\legend_fresh_fruit_item.nut	
+Fresh Meat		предмет	scripts\items\supplies\legend_fresh_meat_item.nut	
+Fresh Milk		предмет	scripts\items\supplies\legend_fresh_milk_item.nut	
+Fresh Mushrooms		предмет	scripts\items\supplies\legend_fresh_mushrooms_item.nut	
+Fresh Poultry		предмет	scripts\items\supplies\legend_fresh_poultry_item.nut	
+Fresh Roots and Berries		предмет	scripts\items\supplies\legend_fresh_roots_and_berries_item.nut	
+Frogmouth Helm		предмет	scripts\items\helmets\legend_frogmouth_helm.nut	
+Full Great Helm		предмет	scripts\items\helmets\legend_helm_full.nut	
+Full Helm With Neckplate		предмет	scripts\items\helmets\legend_helm_short.nut	
+Fur Scraps		предмет	scripts\items\trade\legend_small_furs_item.nut	
+Gambler's Pride		предмет	mod_legends\!!config\item_names.nut	
+Gem Shards		предмет	scripts\items\trade\legend_gem_shards_item.nut	
+Ghoul Skin		предмет	scripts\items\misc\legend_skin_ghoul_skin_item.nut	
+Gilder's Pride		предмет	mod_legends\!!config\item_names.nut	
+Gladiator's Cestus		предмет	scripts\items\accessory\gloves\legend_cestus_item.nut	
+Gladiator's Golden Cestus		предмет	scripts\items\accessory\gloves\legend_cestus_item_named.nut	
+Glutton		предмет	mod_legends\!!config\item_names.nut	
+Goblin Harrier Axe		предмет	scripts\items\weapons\greenskins\legend_goblin_infantry_axe.nut	
+Goblin Poison		предмет	mod_legends\hooks\items\accessory\poison_item.nut	
+Goblin Poison (Used)		предмет	mod_legends\hooks\items\accessory\poison_item.nut	
+God's Bane		предмет	mod_legends\!!config\item_names.nut	
+Gold Dust		предмет	scripts\items\trade\legend_gold_dust_item.nut	
+Gold Ingots		предмет	scripts\items\trade\legend_gold_ingots_item.nut	
+Golden Crest		предмет	mod_legends\!!config\item_names.nut	
+Great Bascinet With Visor		предмет	scripts\items\helmets\legend_enclave_vanilla_great_bascinet_01.nut	
+Great Helm		предмет	scripts\items\helmets\legend_enclave_vanilla_great_helm_01.nut	
+Great Khopesh		предмет	scripts\items\weapons\ancient\legend_great_khopesh.nut	
+Greenwood Schrat's Shield		предмет	scripts\items\shields\beasts\legend_greenwood_schrat_shield.nut	
+Grisly Scythe		предмет	scripts\items\weapons\legend_grisly_scythe.nut	
+Guardian		предмет	mod_legends\!!config\item_names.nut	
+Hag's Bane		предмет	mod_legends\!!config\item_names.nut	
+Hag's End		предмет	mod_legends\!!config\item_names.nut	
+Halberd		предмет	scripts\items\weapons\legend_halberd.nut	
+Halo		предмет	mod_legends\!!config\item_names.nut	
+Hand Crossbow		предмет	scripts\items\weapons\legend_hand_crossbow.nut	
+Handsaw		предмет	scripts\items\weapons\legend_saw.nut	
+Hardpoint		предмет	mod_legends\!!config\item_names.nut	
+Heavy Pauldrons		предмет	scripts\items\legend_armor\armor_upgrades\legend_pauldron_heavy_upgrade.nut	
+Heavy Rusty Battleaxe		предмет	scripts\items\weapons\legend_barbdiche.nut	
+Helmet of the Ijirok		предмет	scripts\items\legend_helmets\legendary\legend_ijirok_helmet.nut	
+Helmet of the Mountain		предмет	scripts\items\helmets\named\legend_mountain_helmet_named.nut	
+Helmet Rune Sigil: Bravery		предмет	mod_legends\config\runes_helmet.nut	
+Helmet Rune Sigil: Clarity		предмет	mod_legends\config\runes_helmet.nut	
+Helmet Rune Sigil: Luck		предмет	mod_legends\config\runes_helmet.nut	
+Helmet Rune Sigil: Patience		предмет	mod_legends\config\runes_helmet.nut	
+Heraldic Shoulderplates		предмет	scripts\items\legend_armor\armor_upgrades\legend_armor_pauldrons_shoulderplates_heraldic.nut	
+Hexen Ichor Potion		предмет	scripts\items\accessory\legend_hexen_ichor_potion_item.nut	
+Hexen Leader Silk Cloak		предмет	scripts\items\legend_armor\cloak\legend_hexen_leader_cloak.nut	
+Hoe		предмет	scripts\items\weapons\legend_hoe.nut	
+Holy Water		предмет	mod_legends\hooks\items\tools\holy_water_item.nut	
+Holy Water (Used)		предмет	mod_legends\hooks\items\tools\holy_water_item.nut	
+Hope		предмет	mod_legends\!!config\item_names.nut	
+Hopelessness		предмет	mod_legends\!!config\item_names.nut	
+Horn		предмет	mod_legends\!!config\item_names.nut	
+Horn and Bone		предмет	scripts\items\legend_armor\armor_upgrades\legend_barbarian_horn_upgrade.nut	
+Horn Plate		предмет	scripts\items\legend_armor\armor_upgrades\legend_horn_plate_upgrade.nut	
+Horse Bridle		предмет	scripts\items\legend_horse_helmets\legend_horse_bridle.nut	
+Horse Caparison		предмет	scripts\items\legend_horse_armor\legend_horse_caparison.nut	
+Huge Quiver of Arrows		предмет	scripts\items\ammo\legend_huge_quiver_of_arrows.nut	
+Huge Quiver of Bolts		предмет	scripts\items\ammo\legend_huge_quiver_of_bolts.nut	
+Human Bones		предмет	scripts\items\spawns\legend_skeleton_item.nut	
+Human Carrion		предмет	scripts\items\spawns\legend_zombie_item.nut	
+Human Parts		предмет	scripts\items\supplies\legend_human_parts.nut	
+Hunter's Cap		предмет	scripts\items\legend_helmets\vanity\legend_helmet_hunter_cap.nut	
+Hyena Fur Mantle		предмет	scripts\items\legend_armor\cloak\legend_hyena_fur_cloak.nut	
+Ichor of Patience		предмет	scripts\items\misc\anatomist\legend_hexe_leader_potion_item.nut	
+Infantry Axe		предмет	scripts\items\weapons\legend_infantry_axe.nut	
+Insurmountability		предмет	mod_legends\!!config\item_names.nut	
+Iron Ingots		предмет	scripts\items\trade\legend_iron_ingots_item.nut	
+Iron Pauldrons		предмет	scripts\items\legend_armor\armor_upgrades\legend_pauldron_upgrade.nut	
+Jester's Hat		предмет	scripts\items\legend_helmets\vanity\legend_helmet_jester_hat.nut	
+Jolly Folly		предмет	mod_legends\!!config\item_names.nut	
+Juggernaut's Elixir		предмет	scripts\items\misc\anatomist\legend_orc_elite_potion_item.nut	
+Katar		предмет	scripts\items\weapons\legend_katar.nut	
+Kettle Sallet		предмет	scripts\items\helmets\legend_enclave_vanilla_kettle_sallet_03.nut	
+Kettle Sallet With Bevor		предмет	scripts\items\helmets\legend_enclave_vanilla_kettle_sallet_01.nut	
+Kettle Sallet With Coif		предмет	scripts\items\helmets\legend_enclave_vanilla_kettle_sallet_02.nut	
+King's Bane		предмет	mod_legends\!!config\item_names.nut	
+Kingslayer		предмет	mod_legends\!!config\item_names.nut	
+Knighthood		предмет	mod_legends\!!config\item_names.nut	
+Kopis		предмет	scripts\items\weapons\ancient\legend_kopis.nut	
+Kraken Pauldrons		предмет	scripts\items\legend_armor\armor_upgrades\legend_armor_pauldrons_kraken.nut	
+Kraken Shield		предмет	scripts\items\shields\special\legend_craftable_kraken_shield.nut	
+Large Cart		предмет	scripts\items\spawns\legend_cart_large_item.nut	
+Last Gasp		предмет	mod_legends\!!config\item_names.nut	
+Leather Neckguard		предмет	scripts\items\legend_armor\armor_upgrades\legend_leather_neckguard_upgrade.nut	
+Leather Shoulderguards		предмет	scripts\items\legend_armor\armor_upgrades\legend_leather_shoulderguards_upgrade.nut	
+Legend Arena Collar		предмет	scripts\items\accessory\special\legend_arena_collar_item.nut	
+Legendary location check		предмет	scripts\items\misc\legend_location_check_item.nut	
+Legendary location map		предмет	scripts\items\misc\legend_map_legendary_item.nut	
+Legionary Helmet		предмет	scripts\items\helmets\ancient\legend_ancient_legionary_helmet_restored.nut	
+Light Padding Replacement		предмет	scripts\items\legend_armor\armor_upgrades\legend_light_padding_replacement_upgrade.nut	
+Limb Lopper		предмет	scripts\items\weapons\greenskins\legend_limb_lopper.nut	
+Lindwurm Scale Cloak		предмет	scripts\items\legend_armor\cloak\legend_lindwurm_scales_cloak.nut	
+Liquor		предмет	scripts\items\supplies\legend_liquor_item.nut	
+Living Greenwood Tree Shield		предмет	scripts\items\shields\special\legend_craftable_greenwood_schrat_shield.nut	
+Living Tree Shield		предмет	scripts\items\shields\special\legend_craftable_schrat_shield.nut	
+Lizard		предмет	mod_legends\!!config\item_names.nut	
+Long Grasp		предмет	mod_legends\!!config\item_names.nut	
+Looted Reinforced Mail		предмет	scripts\items\armor\greenskins\legend_orc_behemoth_armor.nut	
+Lucem		предмет	mod_legends\!!config\item_names.nut	
+Madman's Unitatis		предмет	mod_legends\!!config\item_names.nut	
+Magnitude		предмет	mod_legends\!!config\item_names.nut	
+Mail Patch		предмет	scripts\items\legend_armor\armor_upgrades\legend_mail_patch_upgrade.nut	
+Maker's Mark		предмет	mod_legends\!!config\item_names.nut	
+Man Mangler		предмет	scripts\items\weapons\greenskins\legend_man_mangler.nut	
+Manfeller		предмет	scripts\items\weapons\named\legend_named_goblin_axe_2h.nut	
+Marshall's Cry		предмет	mod_legends\!!config\item_names.nut	
+Martyr's Call		предмет	mod_legends\!!config\item_names.nut	
+Masterwork Fabric		предмет	scripts\items\misc\legend_masterwork_fabric.nut	
+Masterwork Metal		предмет	scripts\items\misc\legend_masterwork_metal.nut	
+Masterwork Tools		предмет	scripts\items\misc\legend_masterwork_tools.nut	
+Meat Hacker		предмет	scripts\items\weapons\greenskins\legend_meat_hacker.nut	
+Merchant's pack		предмет	scripts\items\accessory\legend_pack_large.nut	
+Metal Armor Pieces		предмет	scripts\items\legend_armor\armor_upgrades\legend_heavy_gladiator_upgrade.nut	
+Metal Joint Covers		предмет	scripts\items\legend_armor\armor_upgrades\legend_joint_cover_upgrade.nut	
+Metal Pauldrons		предмет	scripts\items\legend_armor\armor_upgrades\legend_metal_pauldrons_upgrade.nut	
+Metal Plates and Rivets		предмет	scripts\items\legend_armor\armor_upgrades\legend_metal_plating_upgrade.nut	
+Military Crypt Cleaver		предмет	scripts\items\weapons\ancient\legend_military_crypt_cleaver.nut	
+Military Goedendag		предмет	scripts\items\weapons\legend_military_goedendag.nut	
+Militia Glaive		предмет	scripts\items\weapons\legend_militia_glaive.nut	
+Mind's Cloister		предмет	mod_legends\!!config\item_names.nut	
+Mindfire		предмет	mod_legends\!!config\item_names.nut	
+Mistletoe		предмет	scripts\items\misc\legend_mistletoe_item.nut	
+Mistwalk		предмет	mod_legends\!!config\item_names.nut	
+Mithering Doom		предмет	mod_legends\!!config\item_names.nut	
+Monolith		предмет	mod_legends\!!config\item_names.nut	
+Mother's Loss		предмет	mod_legends\!!config\item_names.nut	
+Mountain Helm		предмет	scripts\items\legend_helmets\helm\legend_helmet_mountain_helmet.nut	
+Mountain Horns		предмет	scripts\items\legend_helmets\vanity\legend_helmet_mountain_horns.nut	
+Mutton		предмет	scripts\items\supplies\legend_mutton_item.nut	
+Mystic staff		предмет	scripts\items\weapons\legend_mystic_staff.nut	
+Newt		предмет	mod_legends\!!config\item_names.nut	
+Noble Crown		предмет	scripts\items\helmets\legend_noble_crown.nut	
+Noble Floppy Hat		предмет	scripts\items\helmets\legend_noble_floppy_hat.nut	
+Noble Hat		предмет	scripts\items\helmets\legend_noble_hat.nut	
+Noble Hood		предмет	scripts\items\helmets\legend_noble_hood.nut	
+Noble Tower Shield		предмет	scripts\items\shields\legend_faction_tower_shield.nut	
+Noble's Burden		предмет	mod_legends\!!config\item_names.nut	
+Noble's Demise		предмет	mod_legends\!!config\item_names.nut	
+Northern Sling		предмет	scripts\items\weapons\legend_northern_sling.nut	
+Nun's Habit		предмет	scripts\items\helmets\legend_nun_habit.nut	
+Old map		предмет	scripts\items\misc\legend_map_legendary_item.nut	
+Optimist's Demise		предмет	mod_legends\!!config\item_names.nut	
+Orange and Red Paint		предмет	scripts\items\misc\legend_paint_orange_red_item.nut	
+Ornament		предмет	mod_legends\!!config\item_names.nut	
+Owl		предмет	mod_legends\!!config\item_names.nut	
+Padded Armor Pieces		предмет	scripts\items\legend_armor\armor_upgrades\legend_light_gladiator_upgrade.nut	
+Paint Remover		предмет	scripts\items\misc\legend_paint_remover_item.nut	
+Paint Set		предмет	scripts\items\misc\legend_paint_set_item.nut	
+Peasant Flail		предмет	scripts\items\weapons\legend_ranged_wooden_flail.nut	
+Penance		предмет	mod_legends\!!config\item_names.nut	
+Pessimist's Blight		предмет	mod_legends\!!config\item_names.nut	
+Pie		предмет	scripts\items\supplies\legend_pie_item.nut	
+Pimp's hat		предмет	scripts\items\legend_helmets\vanity\legend_helmet_pimp_hat.nut	
+Plague Bringer		предмет	mod_legends\!!config\item_names.nut	
+Play		предмет	mod_legends\!!config\item_names.nut	
+Poisoned Oil		предмет	mod_legends\hooks\items\accessory\spider_poison_item.nut	
+Poisoned Oil (Used)		предмет	mod_legends\hooks\items\accessory\spider_poison_item.nut	
+Pole Flail		предмет	scripts\items\weapons\legend_ranged_flail.nut	
+Poorly Cured Rations		предмет	scripts\items\supplies\legend_cured_rations_item.nut	
+Porridge		предмет	scripts\items\supplies\legend_porridge_item.nut	
+Potion of Bloodflow		предмет	scripts\items\misc\anatomist\legend_orc_behemoth_potion_item.nut	
+Potion of Elusiveness		предмет	scripts\items\misc\anatomist\legend_necrosavant_lord_potion_item.nut	
+Potion of Imperviousness		предмет	scripts\items\misc\anatomist\legend_rock_unhold_potion_item.nut	
+Predator		предмет	mod_legends\!!config\item_names.nut	
+Profit		предмет	mod_legends\!!config\item_names.nut	
+Prosthetic Ear		предмет	scripts\items\misc\legend_prosthetic_ear_item.nut	
+Prosthetic Eye		предмет	scripts\items\misc\legend_prosthetic_eye_item.nut	
+Prosthetic Finger		предмет	scripts\items\misc\legend_prosthetic_finger_item.nut	
+Prosthetic Foot		предмет	scripts\items\misc\legend_prosthetic_foot_item.nut	
+Prosthetic Forearm		предмет	scripts\items\misc\legend_prosthetic_forearm_item.nut	
+Prosthetic Hand		предмет	scripts\items\misc\legend_prosthetic_hand_item.nut	
+Prosthetic Leg		предмет	scripts\items\misc\legend_prosthetic_leg_item.nut	
+Prosthetic Nose		предмет	scripts\items\misc\legend_prosthetic_nose_item.nut	
+Protective Runes and Sigils		предмет	scripts\items\legend_armor\armor_upgrades\legend_protective_runes_upgrade.nut	
+Protector		предмет	mod_legends\!!config\item_names.nut	
+Prowess		предмет	mod_legends\!!config\item_names.nut	
+Pudding		предмет	scripts\items\supplies\legend_pudding_item.nut	
+Pugilist Hand Wraps		предмет	scripts\items\accessory\gloves\legend_hand_wraps_item.nut	
+Purifier		предмет	mod_legends\!!config\item_names.nut	
+Purity		предмет	mod_legends\!!config\item_names.nut	
+Putrefaction		предмет	mod_legends\!!config\item_names.nut	
+Quickening		предмет	mod_legends\!!config\item_names.nut	
+Rabbit Meat		предмет	scripts\items\supplies\legend_rabbit_meat_item.nut	
+Ranid		предмет	mod_legends\!!config\item_names.nut	
+Rapture		предмет	mod_legends\!!config\item_names.nut	
+Reaper's Mirth		предмет	mod_legends\!!config\item_names.nut	
+Red Paint		предмет	scripts\items\misc\legend_paint_red_item.nut	
+Redback Dagger		предмет	scripts\items\weapons\legend_redback_dagger.nut	
+Redback Helm		предмет	scripts\items\legend_helmets\vanity\legend_helmet_redback_helm.nut	
+Redback Poison (Used)		предмет	scripts\items\accessory\legend_redback_poison_item.nut	
+Redback Poison Gland		предмет	scripts\items\misc\legend_redback_poison_gland_item.nut	
+Redback Silk Cloak		предмет	scripts\items\legend_armor\cloak\legend_redback_cloak.nut	
+Redemption		предмет	mod_legends\!!config\item_names.nut	
+Reign		предмет	mod_legends\!!config\item_names.nut	
+Reinforced Improvised Warflail		предмет	scripts\items\weapons\legend_reinforced_flail.nut	
+Reinforced Pauldrons		предмет	scripts\items\legend_armor\armor_upgrades\legend_pauldron_strong_upgrade.nut	
+Reinforced Throwing Net		предмет	mod_legends\hooks\items\tools\reinforced_throwing_net.nut	
+Resin		предмет	scripts\items\trade\legend_resin_item.nut	
+Ribbon		предмет	mod_legends\!!config\item_names.nut	
+Riposte		предмет	mod_legends\!!config\item_names.nut	
+Rise		предмет	mod_legends\!!config\item_names.nut	
+Robes of Divination		предмет	scripts\items\legend_armor\legendary\legend_grand_diviner_robes.nut	
+Rock Unhold Bones		предмет	scripts\items\misc\legend_rock_unhold_bones_item.nut	
+Rock Unhold Hide		предмет	scripts\items\misc\legend_rock_unhold_hide_item.nut	
+Royal Lance		предмет	scripts\items\weapons\ancient\legend_royal_lance.nut	
+Rusted Mail Patch		предмет	scripts\items\legend_armor\armor_upgrades\legend_armor_rusted_mail_patch_upgrade.nut	
+Sacred Shield		предмет	scripts\items\legend_armor\armor_upgrades\legend_armor_sacred_shield_upgrade.nut	
+Saint's Rib		предмет	scripts\items\accessory\special\legend_oms_rib_item.nut	
+Sanctity		предмет	mod_legends\!!config\item_names.nut	
+Sausages		предмет	scripts\items\supplies\legend_yummy_sausages.nut	
+Scout report		предмет	scripts\items\misc\legend_map_named_item.nut	
+Scroll		предмет	scripts\items\misc\legend_scroll_item.nut	
+Sea Raider		предмет	mod_legends\!!config\item_names.nut	
+Sea shells		предмет	scripts\items\trade\legend_seashells_item.nut	
+Seer's Hat		предмет	scripts\items\helmets\legend_seer_hat.nut	
+Serpent Skin Mantle		предмет	scripts\items\legend_armor\cloak\legend_serpent_skin_cloak.nut	
+Setting		предмет	mod_legends\!!config\item_names.nut	
+Settlement		предмет	mod_legends\!!config\item_names.nut	
+Severed clawed hand		предмет	scripts\items\misc\legend_werehand_item.nut	
+Shank		предмет	scripts\items\weapons\legend_shiv.nut	
+Shattered Mirage		предмет	mod_legends\!!config\item_names.nut	
+Shattering		предмет	mod_legends\!!config\item_names.nut	
+Shield		предмет	mod_legends\!!config\item_names.nut	
+Shield Rune Sigil: Defense		предмет	mod_legends\config\runes_shield.nut	
+Shield Rune Sigil: Durability		предмет	mod_legends\config\runes_shield.nut	
+Shield Rune Sigil: Radiance		предмет	mod_legends\config\runes_shield.nut	
+Shoot Stake		предмет	mod_legends\hooks\items\weapons\greenskins\goblin_crossbow.nut	
+Shovel		предмет	scripts\items\weapons\legend_shovel.nut	
+Sickle		предмет	scripts\items\weapons\legend_sickle.nut	
+Sighthound Armor		предмет	scripts\items\armor\legend_sighthound_armor.nut	
+Silent Shroud		предмет	mod_legends\!!config\item_names.nut	
+Silver Ingots		предмет	scripts\items\trade\legend_silver_ingots_item.nut	
+Skills for Dummies		предмет	scripts\items\misc\legend_profession_skill_book_item.nut	
+Skin Flayer		предмет	scripts\items\weapons\greenskins\legend_skin_flayer.nut	
+Skin Ghoul Helmet		предмет	scripts\items\legend_helmets\vanity\legend_helmet_nach_helm.nut	
+Skull Breaker		предмет	scripts\items\weapons\greenskins\legend_skullbreaker.nut	
+Skull Cap		предмет	scripts\items\helmets\legend_enclave_vanilla_skullcap_01.nut	
+Skull Chain		предмет	scripts\items\legend_armor\armor_upgrades\legend_armor_skull_chain_upgrade.nut	
+Skull Smasher		предмет	scripts\items\weapons\greenskins\legend_skullsmasher.nut	
+Slaying		предмет	mod_legends\!!config\item_names.nut	
+Slingshot		предмет	scripts\items\weapons\legend_slingshot.nut	
+Small Ammunition		предмет	scripts\items\supplies\legend_ammo_small_item.nut	
+Small cart		предмет	scripts\items\spawns\legend_cart_small_item.nut	
+Small Medical Supplies		предмет	scripts\items\supplies\legend_medicine_small_item.nut	
+Small Tools and Supplies		предмет	scripts\items\supplies\legend_armor_parts_small_item.nut	
+Smoke Pot		предмет	mod_legends\hooks\items\tools\smoke_bomb_item.nut	
+Smoke Pot (Used)		предмет	mod_legends\hooks\items\tools\smoke_bomb_item.nut	
+Smuggled items		предмет	scripts\items\misc\legend_smuggle_box_item.nut	
+Snake Meat		предмет	scripts\items\supplies\legend_snake_meat_item.nut	
+Snouted Helm		предмет	scripts\items\helmets\legend_helm_point.nut	
+Snub Helm		предмет	scripts\items\helmets\legend_helm_snub.nut	
+Solemn Vow		предмет	mod_legends\!!config\item_names.nut	
+Southern Cloth Headress		предмет	scripts\items\helmets\legend_southern_cloth_headress.nut	
+Southern Coin Veil		предмет	scripts\items\helmets\legend_jewelry.nut	
+Southern Noble Crown		предмет	scripts\items\helmets\legend_noble_southern_crown.nut	
+Southern Noble Hat		предмет	scripts\items\helmets\legend_noble_southern_hat.nut	
+Southern Veil		предмет	scripts\items\helmets\legend_southern_veil.nut	
+Spadefoot		предмет	mod_legends\!!config\item_names.nut	
+Spiked Coif		предмет	scripts\items\legend_armor\armor_upgrades\legend_armor_spiked_collar_upgrade.nut	
+Spiked Gauntlets		предмет	scripts\items\accessory\gloves\legend_spiked_gauntlets_item.nut	
+Squirrel Meat		предмет	scripts\items\supplies\legend_squirrel_meat_item.nut	
+Staff		предмет	scripts\items\weapons\legend_staff.nut	
+Stag Pauldrons		предмет	scripts\items\legend_armor\armor_upgrades\legend_pauldron_stag_upgrade.nut	
+Stalk		предмет	mod_legends\!!config\item_names.nut	
+Stalwartness		предмет	mod_legends\!!config\item_names.nut	
+Steel Countenance		предмет	mod_legends\!!config\item_names.nut	
+Stollwurm Blood		предмет	scripts\items\misc\legend_stollwurm_blood_item.nut	
+Stollwurm Helm		предмет	scripts\items\legend_helmets\vanity\legend_helmet_lindwurm_helm.nut	
+Stollwurm Scale Cloak		предмет	scripts\items\legend_armor\cloak\legend_stollwurm_scales_cloak.nut	
+Stone Keep		предмет	mod_legends\!!config\item_names.nut	
+Stonewall		предмет	mod_legends\!!config\item_names.nut	
+Struggle		предмет	mod_legends\!!config\item_names.nut	
+Sturdy Sling		предмет	scripts\items\weapons\legend_sturdy_sling.nut	
+Summit		предмет	mod_legends\!!config\item_names.nut	
+Sun Veil		предмет	mod_legends\!!config\item_names.nut	
+Swan Pauldrons		предмет	scripts\items\legend_armor\armor_upgrades\legend_pauldron_swan_upgrade.nut	
+Swatter		предмет	mod_legends\!!config\item_names.nut	
+Swordstaff		предмет	scripts\items\weapons\legend_swordstaff.nut	
+Tabard		предмет	scripts\items\legend_armor\legend_armor_tabard.nut	
+Temple		предмет	mod_legends\!!config\item_names.nut	
+The 'Book of Fate'		предмет	scripts\items\accessory\special\legend_oms_fate_item.nut	
+The Emperor's Armor		предмет	scripts\items\legend_armor\legendary\legend_emperors_armor.nut	
+The Emperor's Cloak		предмет	scripts\items\legend_armor\named\legend_armor_cloak_emperors.nut	
+The Emperor's Countenance		предмет	scripts\items\legend_helmets\legendary\legend_emperors_countenance.nut	
+The Ram's Head		предмет	scripts\items\weapons\legendary\legend_ram_hammer.nut	
+Third Demon Eye		предмет	scripts\items\misc\legend_demon_third_eye_item.nut	
+Throwing Net		предмет	mod_legends\hooks\items\tools\throwing_net.nut	
+Throwing Spear		предмет	mod_legends\hooks\items\weapons\throwing_spear.nut	
+Throwing Spear (Used)		предмет	mod_legends\hooks\items\weapons\throwing_spear.nut	
+Tin Ingot		предмет	scripts\items\trade\legend_tin_ingots_item.nut	
+Tipstaff		предмет	scripts\items\weapons\legend_tipstaff.nut	
+Tower Shield		предмет	scripts\items\shields\legend_tower_shield.nut	
+Traits for the gullible		предмет	scripts\items\misc\legend_trait_skill_book_item.nut	
+Traveler's Sash		предмет	scripts\items\accessory\legend_pack_small.nut	
+Treefrog		предмет	mod_legends\!!config\item_names.nut	
+Trinity		предмет	mod_legends\!!config\item_names.nut	
+Triturus		предмет	mod_legends\!!config\item_names.nut	
+Two-Handed Club		предмет	scripts\items\weapons\legend_two_handed_club.nut	
+Umbra		предмет	mod_legends\!!config\item_names.nut	
+Unhold bindings		предмет	scripts\items\tools\legend_unhold_throwing_net.nut	
+Unhold Fur Cloak		предмет	scripts\items\legend_armor\cloak\legend_unhold_fur_cloak.nut	
+Unhold Splitter		предмет	scripts\items\weapons\named\legend_named_orc_axe_2h.nut	
+Unknown Rune Sigil: Error		предмет	mod_legends\hooks\items\item.nut	
+Unleash Cat		предмет	scripts\items\accessory\legend_cat_item.nut	
+Unleash Sighthound		предмет	scripts\items\accessory\legend_sighthound_item.nut	
+Unleash Warhound		предмет	scripts\items\accessory\legend_warhound_item.nut	
+Vala Staff		предмет	scripts\items\weapons\legend_staff_vala.nut	
+Visorless Great Bascinet		предмет	scripts\items\helmets\legend_enclave_vanilla_great_bascinet_02.nut	
+Vizier's Pride		предмет	mod_legends\!!config\item_names.nut	
+Wall		предмет	mod_legends\!!config\item_names.nut	
+Wanderlust		предмет	mod_legends\!!config\item_names.nut	
+Ward		предмет	mod_legends\!!config\item_names.nut	
+Warlock Faceplate		предмет	scripts\items\legend_helmets\named\legend_named_warlock_skull.nut	
+Warlock Hood		предмет	scripts\items\helmets\legend_warlock_hood.nut	
+Warscythe		предмет	scripts\items\weapons\legend_military_warscythe.nut	
+Warthirst		предмет	mod_legends\!!config\item_names.nut	
+Wax		предмет	scripts\items\trade\legend_wax_item.nut	
+Weapon Rune Sigil: Accuracy		предмет	mod_legends\config\runes_weapon.nut	
+Weapon Rune Sigil: Blazing		предмет	mod_legends\config\runes_weapon.nut	
+Weapon Rune Sigil: Bleeding		предмет	mod_legends\config\runes_weapon.nut	
+Weapon Rune Sigil: Feeding		предмет	mod_legends\config\runes_weapon.nut	
+Weapon Rune Sigil: Poison		предмет	mod_legends\config\runes_weapon.nut	
+Weapon Rune Sigil: Power		предмет	mod_legends\config\runes_weapon.nut	
+Weapon Rune Sigil: Unbreaking		предмет	mod_legends\config\runes_weapon.nut	
+Wearing it well		предмет	scripts\items\misc\legend_armor_skill_book_item.nut	
+White and Blue Paint		предмет	scripts\items\misc\legend_paint_white_blue_item.nut	
+White Wolf Helm		предмет	scripts\items\legend_helmets\vanity\legend_helmet_white_wolf_helm.nut	
+White Wolf Pelt		предмет	scripts\items\misc\legend_white_wolf_pelt_item.nut	
+White Wolf Pelt Mantle		предмет	scripts\items\legend_armor\cloak\legend_armor_white_wolf_pelt_cloak.nut	
+Widow's Venom		предмет	scripts\items\misc\anatomist\legend_redback_potion_item.nut	
+Wild Helmet		предмет	scripts\items\legend_helmets\named\legend_named_lindwurm_helmet.nut	
+Wild Sling		предмет	scripts\items\weapons\barbarians\legend_barbarian_sling.nut	
+Winged Great Helm		предмет	scripts\items\helmets\legend_helm_wings.nut	
+Witch Hammer		предмет	mod_legends\!!config\item_names.nut	
+Witch Leader Hair		предмет	scripts\items\misc\legend_witch_leader_hair_item.nut	
+Witch's Doom		предмет	mod_legends\!!config\item_names.nut	
+Witchhunter's Capotain		предмет	scripts\items\legend_helmets\vanity\legend_helmet_witchhunter_helm.nut	
+Wolf		предмет	mod_legends\!!config\item_names.nut	
+Wolf Meat		предмет	scripts\items\supplies\legend_wolf_meat_item.nut	
+Wolfsbane		предмет	scripts\items\misc\legend_wolfsbane_item.nut	
+Wolfsbane Necklace		предмет	scripts\items\accessory\legend_wolfsbane_necklace_item.nut	
+Wooden pitchfork		предмет	scripts\items\weapons\legend_wooden_pitchfork.nut	
+Wooden Spear		предмет	scripts\items\weapons\legend_wooden_spear.nut	
+Wooden Stake		предмет	scripts\items\weapons\legend_wooden_stake.nut	
+Zweihander		предмет	scripts\items\weapons\legend_zweihander.nut	
+Adventurous Lady	Искательница приключений	предыстория	mod_legends\hooks\skills\backgrounds\adventurous_noble_background.nut	
+Baker	Пекарь	предыстория	mod_legends\hooks\skills\backgrounds\miller_background.nut	
+Disowned Lady	Отвергнутая дворянка	предыстория	mod_legends\hooks\skills\backgrounds\disowned_noble_background.nut	
+Fishmonger	Торговка рыбой	предыстория	mod_legends\hooks\skills\backgrounds\butcher_background.nut	
+Fletcher	Флетчер	предыстория	mod_legends\hooks\skills\backgrounds\bowyer_background.nut	
+Framed Widow	Оговорённая вдова	предыстория	scripts\skills\backgrounds\legend_commander_beggar_background.nut	
+Guild Master	Глава гильдии	предыстория	scripts\skills\backgrounds\legend_guild_master_background.nut	
+Housemaid	Горничная	предыстория	mod_legends\hooks\skills\backgrounds\servant_background.nut	
+Milkmaid	Доярка	предыстория	mod_legends\hooks\skills\backgrounds\farmhand_background.nut	
+Muladí	Мулади	предыстория	scripts\skills\backgrounds\legend_muladi_background.nut	
+Nun	Монахиня	предыстория	mod_legends\hooks\skills\backgrounds\monk_background.nut	
+Pickpocket	Карманница	предыстория	mod_legends\hooks\skills\backgrounds\thief_background.nut	
+Seamstress	Швея	предыстория	mod_legends\hooks\skills\backgrounds\tailor_background.nut	
+The Berserker	Берсерк	предыстория	scripts\skills\backgrounds\legend_commander_berserker_background.nut	
+Troubadour	Трубадур	предыстория	mod_legends\hooks\skills\backgrounds\minstrel_background.nut	
+Washerwoman	Прачка	предыстория	mod_legends\hooks\skills\backgrounds\daytaler_background.nut	
+Widow	Вдова	предыстория	mod_legends\hooks\skills\backgrounds\beggar_background.nut	
+Wildwoman	Дикарка	предыстория	mod_legends\hooks\skills\backgrounds\wildman_background.nut	
+Woman-At-Arms	Воительница	предыстория	scripts\skills\backgrounds\legend_man_at_arms_background.nut	
+A New Company	Новая компания	происхождение	mod_legends\hooks\scenarios\world\early_access_scenario.nut	
+Adventuring Party	Отряд искателей приключений	происхождение	scripts\scenarios\world\legends_party_scenario.nut	
+Band of Poachers	Банда браконьеров	происхождение	mod_legends\hooks\scenarios\world\rangers_scenario.nut	
+Beast Slayers	Истребители чудовищ	происхождение	mod_legends\hooks\scenarios\world\beast_hunters_scenario.nut	
+Build your own 	Своё происхождение	происхождение	scripts\scenarios\world\legends_custom_scenario.nut	
+Davkul Cultists	Культисты Давкула	происхождение	mod_legends\hooks\scenarios\world\cultists_scenario.nut	
+Deserters	Дезертиры	происхождение	mod_legends\hooks\scenarios\world\deserters_scenario.nut	
+Fenrir the Warhound	Фенрир Боевой Пёс	происхождение	mod_legends\hooks\scenarios\world\raiders_scenario.nut	
+Gladiators	Гладиаторы	происхождение	mod_legends\hooks\scenarios\world\gladiators_scenario.nut	
+Horse party	Конный отряд	происхождение	scripts\scenarios\world\legends_horse_scenario.nut	
+Lone Wolf	Одинокий волк	происхождение	mod_legends\hooks\scenarios\world\lone_wolf_scenario.nut	
+Nomad Tribe	Кочевое племя	происхождение	scripts\scenarios\world\legends_nomad_scenario.nut	
+Northern Raiders	Северные налётчики	происхождение	mod_legends\hooks\scenarios\world\raiders_scenario.nut	
+Oathtakers	Клятвенники	происхождение	mod_legends\hooks\scenarios\world\paladins_scenario.nut	
+Peasant Militia	Крестьянское ополчение	происхождение	mod_legends\hooks\scenarios\world\militia_scenario.nut	
+Random Party	Случайный отряд	происхождение	scripts\scenarios\world\legends_random_party_scenario.nut	
+Random Solo	Случайный одиночка	происхождение	scripts\scenarios\world\legends_random_solo_scenario.nut	
+Random Trio	Случайное трио	происхождение	scripts\scenarios\world\legends_random_3_scenario.nut	
+Risen Legion	Восставший легион	происхождение	scripts\scenarios\world\legends_risen_legion_scenario.nut	
+Sisterhood	Сестринство	происхождение	scripts\scenarios\world\legends_sisterhood_scenario.nut	
+Southern Mercenaries	Южные наёмники	происхождение	mod_legends\hooks\scenarios\world\southern_quickstart_scenario.nut	
+The Cabal	Кабал	происхождение	scripts\scenarios\world\legends_necro_scenario.nut	
+Alchemy Tools	Алхимические инструменты	спутник	mod_legends\hooks\retinue\followers\alchemist_follower.nut	
+Ammunition Stores	Запасы боеприпасов	спутник	scripts\retinue\followers\fletcher_upgrade.nut	
+Blacksmith's Tools	Инструменты кузнеца	спутник	mod_legends\hooks\retinue\followers\blacksmith_follower.nut	
+Bounty Board	Доска наград	спутник	mod_legends\hooks\retinue\followers\bounty_hunter_follower.nut	
+Cook's Cauldron	Котёл повара	спутник	scripts\retinue\followers\kitchen_upgrade.nut	
+Cooking Equipment	Кухонное снаряжение	спутник	mod_legends\hooks\retinue\followers\cook_follower.nut	
+Enchanter's Abode	Обитель зачарователя	спутник	scripts\retinue\followers\enchanter_upgrade.nut	
+Gatherer's Tools	Инструменты собирателя	спутник	scripts\retinue\followers\gatherer_upgrade.nut	
+Gladiator's Tools	Снаряжение гладиатора	спутник	scripts\retinue\followers\arena_follower.nut	
+Mapping Stand	Стол картографа	спутник	scripts\retinue\followers\scout_upgrade.nut	
+Mapping Supplies	Картографические принадлежности	спутник	mod_legends\hooks\retinue\followers\cartographer_follower.nut	
+Meeting Point	Место встречи	спутник	mod_legends\hooks\retinue\followers\negotiator_follower.nut	
+Messenger's Rest	Пристанище гонца	спутник	mod_legends\hooks\retinue\followers\agent_follower.nut	
+Minstrel's Tent	Шатёр менестреля	спутник	mod_legends\hooks\retinue\followers\minstrel_follower.nut	
+Ordered Inventory	Упорядоченный инвентарь	спутник	mod_legends\hooks\retinue\followers\quartermaster_follower.nut	
+Organized Inventory	Организованный инвентарь	спутник	scripts\retinue\followers\crafting_upgrade.nut	
+Outrider's Post	Аванпост разведчика	спутник	mod_legends\hooks\retinue\followers\lookout_follower.nut	
+Pennypincher's Tools	Инструменты скряги	спутник	mod_legends\hooks\retinue\followers\paymaster_follower.nut	
+Pre-filled Contracts	Заполненные контракты	спутник	mod_legends\hooks\retinue\followers\recruiter_follower.nut	
+Salvage Racks	Разборочные стойки	спутник	scripts\retinue\followers\workshop_upgrade.nut	
+Scavenger's Cart	Телега мусорщика	спутник	mod_legends\hooks\retinue\followers\scavenger_follower.nut	
+Secure Chests	Надёжные сундуки	спутник	mod_legends\hooks\retinue\followers\trader_follower.nut	
+Stolen Documents	Украденные документы	спутник	mod_legends\hooks\retinue\followers\brigand_follower.nut	
+Surgeon's Table	Стол хирурга	спутник	scripts\retinue\followers\healer_upgrade.nut	
+Training Dummies	Тренировочные чучела	спутник	mod_legends\hooks\retinue\followers\drill_sergeant_follower.nut	
+Triage Table	Сортировочный стол	спутник	mod_legends\hooks\retinue\followers\surgeon_follower.nut	
+Watcher's Totem	Тотем наблюдателя	спутник	mod_legends\hooks\retinue\followers\scout_follower.nut	
+Ancient Gladiator	Древний гладиатор	сущность	mod_legends\!!config\_global.nut	
+Ancient Gladiators	Древние гладиаторы	сущность	mod_legends\!!config\_global.nut	
+Ancient Pyramid	Древняя пирамида	сущность	scripts\entity\world\locations\legendary\legend_mummy_location.nut	
+Armored Sighthound	Бронированная борзая	сущность	mod_legends\!!config\_global.nut	
+Bandit Executioner	Бандит-палач	сущность	mod_legends\!!config\_global.nut	
+Bandit Executioners	Бандиты-палачи	сущность	mod_legends\!!config\_global.nut	
+Bandit Outrider	Бандит-дозорный	сущность	mod_legends\!!config\_global.nut	
+Bandit Outriders	Бандиты-дозорные	сущность	mod_legends\!!config\_global.nut	
+Bandit Rabble	Бандитский сброд	сущность	mod_legends\!!config\_global.nut	
+Bandit Rabble Poacher	Браконьер из сброда	сущность	mod_legends\!!config\_global.nut	
+Bandit Rabble Poachers	Браконьеры из сброда	сущность	mod_legends\!!config\_global.nut	
+Bandit Vermes	Бандит-вермес	сущность	mod_legends\!!config\_global.nut	
+Barbarian Bloodletter	Варвар-кровопускатель	сущность	mod_legends\!!config\_global.nut	
+Barbarian Bloodletters	Варвары-кровопускатели	сущность	mod_legends\!!config\_global.nut	
+Barbarian Pillager	Варвар-грабитель	сущность	mod_legends\!!config\_global.nut	
+Barbarian Pillagers	Варвары-грабители	сущность	mod_legends\!!config\_global.nut	
+Barbarian Runechosen	Варвар-руноизбранник	сущность	mod_legends\!!config\_global.nut	
+Basilisk Drones	Василиски-трутни	сущность	mod_legends\!!config\_global.nut	
+Basilisk Sentries	Василиски-стражи	сущность	mod_legends\!!config\_global.nut	
+Bears	Медведи	сущность	mod_legends\!!config\_global.nut	
+Beast Den	Логово зверя	сущность	scripts\entity\world\locations\legend_beast_den_location.nut	
+Blacksmith	Кузнец	сущность	mod_legends\!!config\_global.nut	
+Blacksmiths	Кузнецы	сущность	mod_legends\!!config\_global.nut	
+Butcher	Мясник	сущность	mod_legends\!!config\_global.nut	
+Butchers	Мясники	сущность	mod_legends\!!config\_global.nut	
+Caravan Donkey	Караванный осёл	сущность	scripts\entity\tactical\objective\legend_cart.nut	
+Caravan Polearm	Караванный древковщик	сущность	mod_legends\!!config\_global.nut	
+Caravan Polearms	Караванные древковщики	сущность	mod_legends\!!config\_global.nut	
+Cat	Кот	сущность	mod_legends\!!config\_global.nut	
+Catapult	Катапульта	сущность	mod_legends\!!config\_global.nut	
+Catapults	Катапульты	сущность	mod_legends\!!config\_global.nut	
+Cats	Коты	сущность	mod_legends\!!config\_global.nut	
+Commanders Tent	Шатёр командира	сущность	scripts\entity\world\camp\buildings\commander_building.nut	
+Demon Alp	Демон-альп	сущность	mod_legends\!!config\_global.nut	
+Demon Alps	Демоны-альпы	сущность	mod_legends\!!config\_global.nut	
+Direwolf Rider	Наездник на лютоволке	сущность	mod_legends\!!config\_global.nut	
+Direwolf Riders	Наездники на лютоволках	сущность	mod_legends\!!config\_global.nut	
+Disguised Bandit	Переодетый бандит	сущность	scripts\entity\tactical\enemies\legend_bandit_raider_wolf.nut	
+Elite Footman	Элитный пехотинец	сущность	mod_legends\!!config\_global.nut	
+Elite Footmen	Элитные пехотинцы	сущность	mod_legends\!!config\_global.nut	
+Embalmed Noble	Бальзамированный дворянин	сущность	mod_legends\!!config\_global.nut	
+Embalmed Nobles	Бальзамированные дворяне	сущность	mod_legends\!!config\_global.nut	
+Embalmed Priest	Бальзамированный жрец	сущность	mod_legends\!!config\_global.nut	
+Embalmed Priests	Бальзамированные жрецы	сущность	mod_legends\!!config\_global.nut	
+Embalmed Queen	Бальзамированная королева	сущность	mod_legends\!!config\_global.nut	
+Embalmed Queens	Бальзамированные королевы	сущность	mod_legends\!!config\_global.nut	
+Embalmed Slave	Бальзамированный раб	сущность	mod_legends\!!config\_global.nut	
+Embalmed Slaves	Бальзамированные рабы	сущность	mod_legends\!!config\_global.nut	
+Embalmed Soldier	Бальзамированный солдат	сущность	mod_legends\!!config\_global.nut	
+Embalmed Soldiers	Бальзамированные солдаты	сущность	mod_legends\!!config\_global.nut	
+Enraged Hyenas	Бешеные гиены	сущность	mod_legends\!!config\_global.nut	
+Escaped Gladiator	Беглый гладиатор	сущность	mod_legends\!!config\_global.nut	
+Escaped Gladiators	Беглые гладиаторы	сущность	mod_legends\!!config\_global.nut	
+Executioner	Палач	сущность	mod_legends\!!config\_global.nut	
+Executioners	Палачи	сущность	mod_legends\!!config\_global.nut	
+Farmhand	Батрак	сущность	mod_legends\!!config\_global.nut	
+Farmhands	Батраки	сущность	mod_legends\!!config\_global.nut	
+Fencer	Фехтовальщик	сущность	mod_legends\!!config\_global.nut	
+Fencers	Фехтовальщики	сущность	mod_legends\!!config\_global.nut	
+Free Company Archer	Лучник Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Archers	Лучники Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Billman	Билльмен Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Billmen	Билльмены Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Crossbow	Арбалетчик Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Crossbows	Арбалетчики Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Footman	Пехотинец Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Footmen	Пехотинцы Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Infantry	Пехота Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Leader	Командир Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Leaders	Командиры Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Longbow	Длиннолучник Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Longbows	Длиннолучники Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Pikeman	Пикинёр Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Pikemen	Пикинёры Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Ringleader	Главарь Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Ringleaders	Главари Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Slayer	Убийца Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Slayers	Убийцы Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Spearman	Копейщик Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Free Company Spearmen	Копейщики Вольной роты	сущность	mod_legends\!!config\_global.nut	
+Goblin Ambusher	Гоблин-засадник	сущность	mod_legends\!!config\_global.nut	
+Goblin Ambushers	Гоблины-засадники	сущность	mod_legends\!!config\_global.nut	
+Goblin Fiend	Гоблин-изверг	сущность	mod_legends\!!config\_global.nut	
+Goblin Fiends	Гоблины-изверги	сущность	mod_legends\!!config\_global.nut	
+Goblin Harrier	Гоблин-налётчик	сущность	mod_legends\!!config\_global.nut	
+Goblin Harriers	Гоблины-налётчики	сущность	mod_legends\!!config\_global.nut	
+Goblin Tribe Defender	Защитник племени гоблинов	сущность	mod_legends\!!config\_global.nut	
+Goblin Tribe Defenders	Защитники племени гоблинов	сущность	mod_legends\!!config\_global.nut	
+Goblin Witchdoctor	Гоблин-колдун	сущность	mod_legends\!!config\_global.nut	
+Goblin Witchdoctors	Гоблины-колдуны	сущность	mod_legends\!!config\_global.nut	
+Halberdier	Алебардист	сущность	mod_legends\!!config\_global.nut	
+Halberdiers	Алебардисты	сущность	mod_legends\!!config\_global.nut	
+Heartwood Sapling	Могучий отросток	сущность	mod_legends\!!config\_global.nut	
+Heartwood Saplings	Могучие отростки	сущность	mod_legends\!!config\_global.nut	
+Heartwood Schrat	Могучий леший	сущность	mod_legends\!!config\_global.nut	
+Heartwood Schrats	Могучие лешие	сущность	mod_legends\!!config\_global.nut	
+Hexe Coven Leader	Глава ковена ведьм	сущность	mod_legends\!!config\_global.nut	
+Hexe Coven Leaders	Главы ковена ведьм	сущность	mod_legends\!!config\_global.nut	
+Horse	Лошадь	сущность	mod_legends\!!config\_global.nut	
+Horses	Лошади	сущность	mod_legends\!!config\_global.nut	
+Höllenhund	Хёлленхунд	сущность	mod_legends\!!config\_global.nut	
+Höllenhunds	Хёлленхунды	сущность	mod_legends\!!config\_global.nut	
+Infected Bandit	Заражённый бандит	сущность	mod_legends\!!config\_global.nut	
+Kitchen	Кухня	сущность	scripts\entity\world\camp\buildings\kitchen_building.nut	
+Manhunter	Охотник за головами	сущность	mod_legends\!!config\_global.nut	
+Manhunter Handgonner	Охотник за головами с ручницей	сущность	mod_legends\!!config\_global.nut	
+Manhunter Handgonners	Охотники за головами с ручницами	сущность	mod_legends\!!config\_global.nut	
+Manhunter Veteran	Ветеран-охотник за головами	сущность	mod_legends\!!config\_global.nut	
+Manhunter Veteran Handgonner	Ветеран-охотник за головами с ручницей	сущность	mod_legends\!!config\_global.nut	
+Manhunter Veteran Handgonners	Ветераны-охотники за головами с ручницами	сущность	mod_legends\!!config\_global.nut	
+Manhunter Veterans	Ветераны-охотники за головами	сущность	mod_legends\!!config\_global.nut	
+Manhunters	Охотники за головами	сущность	mod_legends\!!config\_global.nut	
+Miner	Шахтёр	сущность	mod_legends\!!config\_global.nut	
+Miners	Шахтёры	сущность	mod_legends\!!config\_global.nut	
+Minstrel	Менестрель	сущность	mod_legends\!!config\_global.nut	
+Minstrels	Менестрели	сущность	mod_legends\!!config\_global.nut	
+Monk	Монах	сущность	mod_legends\!!config\_global.nut	
+Monks	Монахи	сущность	mod_legends\!!config\_global.nut	
+Necrosavant Lord	Лорд-некросавант	сущность	mod_legends\!!config\_global.nut	
+Necrosavant Lords	Лорды-некросаванты	сущность	mod_legends\!!config\_global.nut	
+Orc Behemoth	Орк-бегемот	сущность	mod_legends\!!config\_global.nut	
+Orc Behemoths	Орки-бегемоты	сущность	mod_legends\!!config\_global.nut	
+Orc Dreadnought	Орк-дредноут	сущность	mod_legends\!!config\_global.nut	
+Orc Dreadnoughts	Орки-дредноуты	сущность	mod_legends\!!config\_global.nut	
+Orc Mad Berserker	Безумный орк-берсерк	сущность	mod_legends\!!config\_global.nut	
+Orc Mad Berserkers	Безумные орки-берсерки	сущность	mod_legends\!!config\_global.nut	
+Orc Tyrant	Орк-тиран	сущность	mod_legends\!!config\_global.nut	
+Orc Tyrants	Орки-тираны	сущность	mod_legends\!!config\_global.nut	
+Painting Tent	Шатёр живописца	сущность	scripts\entity\world\camp\buildings\painter_building.nut	
+Patrol Station	Патрульный пост	сущность	scripts\entity\world\camp\buildings\scout_building.nut	
+Poacher	Браконьер	сущность	mod_legends\!!config\_global.nut	
+Poachers	Браконьеры	сущность	mod_legends\!!config\_global.nut	
+Pollaxe	Полэкс	сущность	mod_legends\!!config\_global.nut	
+Pollaxes	Полэксы	сущность	mod_legends\!!config\_global.nut	
+Redback Spiders	Красные пауки	сущность	mod_legends\!!config\_global.nut	
+Repair Tent	Ремонтный шатёр	сущность	scripts\entity\world\camp\buildings\repair_building.nut	
+Rest	Отдых	сущность	scripts\entity\world\camp\buildings\rest_building.nut	
+Robber Baron	Барон-разбойник	сущность	mod_legends\!!config\_global.nut	
+Robber Barons	Бароны-разбойники	сущность	mod_legends\!!config\_global.nut	
+Rock Unholds	Каменные тролли	сущность	mod_legends\!!config\_global.nut	
+Royal Guard	Королевский гвардеец	сущность	mod_legends\!!config\_global.nut	
+Royal Guards	Королевские гвардейцы	сущность	mod_legends\!!config\_global.nut	
+Salvage Tent	Шатёр разборки	сущность	scripts\entity\world\camp\buildings\workshop_building.nut	
+Sighthound	Борзая	сущность	mod_legends\!!config\_global.nut	
+Sighthounds	Борзые	сущность	mod_legends\!!config\_global.nut	
+Skin Ghouls	Бледные упыри	сущность	mod_legends\!!config\_global.nut	
+Slinger	Пращник	сущность	mod_legends\!!config\_global.nut	
+Slingers	Пращники	сущность	mod_legends\!!config\_global.nut	
+Squire	Оруженосец	сущность	mod_legends\!!config\_global.nut	
+Squires	Оруженосцы	сущность	mod_legends\!!config\_global.nut	
+Stollwurmer	Штолльвурмы	сущность	mod_legends\!!config\_global.nut	
+Supply Tent	Шатёр снабжения	сущность	scripts\entity\world\camp\buildings\gatherer_building.nut	
+Sureshot	Снайпер	сущность	mod_legends\!!config\_global.nut	
+Sureshots	Снайперы	сущность	mod_legends\!!config\_global.nut	
+Teetering Tower	Шаткая башня	сущность	scripts\entity\world\locations\legendary\legend_wizard_tower_location.nut	
+Tournament	Турнир	сущность	scripts\entity\world\locations\legendary\legend_tournament_location.nut	
+Training Grounds	Тренировочный плац	сущность	scripts\entity\world\camp\buildings\training_building.nut	
+Veteran Knight	Рыцарь-ветеран	сущность	mod_legends\!!config\_global.nut	
+Veteran Knights	Рыцари-ветераны	сущность	mod_legends\!!config\_global.nut	
+Webknecht Cluster	Скопление сетеплётов	сущность	mod_legends\!!config\_global.nut	
+Webknecht Clusters	Скопления сетеплётов	сущность	mod_legends\!!config\_global.nut	
+Webknecht Nest	Гнездо сетеплётов	сущность	scripts\entity\world\locations\legend_spider_nest_location.nut	
+White Direwolf Rider	Наездник на белом лютоволке	сущность	mod_legends\!!config\_global.nut	
+White Direwolf Riders	Наездники на белых лютоволках	сущность	mod_legends\!!config\_global.nut	
+White Direwolves	Белые лютоволки	сущность	mod_legends\!!config\_global.nut	
+White Warwolf	Белый боевой волк	сущность	mod_legends\!!config\_global.nut	
+White Warwolves	Белые боевые волки	сущность	mod_legends\!!config\_global.nut	
+Wicht	Вихт	сущность	mod_legends\!!config\_global.nut	
+Wichts	Вихты	сущность	mod_legends\!!config\_global.nut	
+Winselmutter	Винзельмуттер	сущность	mod_legends\!!config\_global.nut	
+Winselmutters	Винзельмуттеры	сущность	mod_legends\!!config\_global.nut	
+Witch Hunter	Охотник на ведьм	сущность	mod_legends\!!config\_global.nut	
+Witch Hunters	Охотники на ведьм	сущность	mod_legends\!!config\_global.nut	
+Woodcutter	Дровосек	сущность	mod_legends\!!config\_global.nut	
+Woodsfolk	Лесной народ	сущность	mod_legends\!!config\_global.nut	
+Burned	Обожжён	травма	scripts\skills\injury_permanent\legend_burned_injury.nut	
+Scarred	Со шрамами	травма	scripts\skills\injury_permanent\legend_scarred_injury.nut	
+Vermesthrope	Верместроф	травма	scripts\skills\injury_permanent\legend_infected_injury.nut	
+Ambitious	Амбициозный	фракция	mod_legends\config\z_mod_factions.nut	
+Arrogant	Высокомерный	фракция	mod_legends\config\z_mod_factions.nut	
+Bloodthirsty	Кровожадный	фракция	mod_legends\config\z_mod_factions.nut	
+Bog Unholds	Болотные тролли	фракция	mod_legends\hooks\factions\actions\send_beast_roamers_action.nut	
+Bureaucratic	Бюрократический	фракция	mod_legends\config\z_mod_factions.nut	
+Collector	Коллекционер	фракция	mod_legends\config\z_mod_factions.nut	
+Cosmopolitan	Космополитичный	фракция	mod_legends\config\z_mod_factions.nut	
+Courageous	Отважный	фракция	mod_legends\config\z_mod_factions.nut	
+Cultured	Культурный	фракция	mod_legends\config\z_mod_factions.nut	
+Cursed	Проклятый	фракция	mod_legends\config\z_mod_factions.nut	
+Decadent	Упадочный	фракция	mod_legends\config\z_mod_factions.nut	
+Destitute	Нищий	фракция	mod_legends\config\z_mod_factions.nut	
+Diplomatic	Дипломатичный	фракция	mod_legends\config\z_mod_factions.nut	
+Distrustful	Недоверчивый	фракция	mod_legends\config\z_mod_factions.nut	
+Frost Unholds	Ледяные тролли	фракция	mod_legends\hooks\factions\actions\send_beast_roamers_action.nut	
+Generous	Щедрый	фракция	mod_legends\config\z_mod_factions.nut	
+Greedy	Жадный	фракция	mod_legends\config\z_mod_factions.nut	
+Greenwood Schrats	Могучие лешие	фракция	mod_legends\hooks\factions\actions\send_beast_roamers_action.nut	
+Ifrits	Ифриты	фракция	mod_legends\hooks\factions\actions\send_beast_roamers_action.nut	
+Inbred	Вырожденцы	фракция	mod_legends\config\z_mod_factions.nut	
+Industrious	Трудолюбивый	фракция	mod_legends\config\z_mod_factions.nut	
+Loyal	Верный	фракция	mod_legends\config\z_mod_factions.nut	
+Man of the People	Любимец народа	фракция	mod_legends\config\z_mod_factions.nut	
+Marauder	Мародёр	фракция	mod_legends\config\z_mod_factions.nut	
+Martial	Воинственный	фракция	mod_legends\config\z_mod_factions.nut	
+Mercantile	Торговый	фракция	mod_legends\config\z_mod_factions.nut	
+Merciful	Милосердный	фракция	mod_legends\config\z_mod_factions.nut	
+Mystical	Мистический	фракция	mod_legends\config\z_mod_factions.nut	
+Paranoid	Параноик	фракция	mod_legends\config\z_mod_factions.nut	
+Parsimonious	Прижимистый	фракция	mod_legends\config\z_mod_factions.nut	
+Peaceful	Миролюбивый	фракция	mod_legends\config\z_mod_factions.nut	
+Pious	Набожный	фракция	mod_legends\config\z_mod_factions.nut	
+Pragmatic	Прагматичный	фракция	mod_legends\config\z_mod_factions.nut	
+Prosperous	Процветающий	фракция	mod_legends\config\z_mod_factions.nut	
+Ruthless	Беспощадный	фракция	mod_legends\config\z_mod_factions.nut	
+Schemer	Интриган	фракция	mod_legends\config\z_mod_factions.nut	
+Scholarly	Учёный	фракция	mod_legends\config\z_mod_factions.nut	
+Sheriff	Шериф	фракция	mod_legends\config\z_mod_factions.nut	
+Spiteful	Злопамятный	фракция	mod_legends\config\z_mod_factions.nut	
+Stern	Суровый	фракция	mod_legends\config\z_mod_factions.nut	
+Stewardly	Рачительный	фракция	mod_legends\config\z_mod_factions.nut	
+Traditionalist	Традиционалист	фракция	mod_legends\config\z_mod_factions.nut	
+Tyrant	Тиран	фракция	mod_legends\config\z_mod_factions.nut	
+Unholds	Тролли	фракция	mod_legends\hooks\factions\actions\send_beast_roamers_action.nut	
+Unstable	Нестабильный	фракция	mod_legends\config\z_mod_factions.nut	
+Vigilant	Бдительный	фракция	mod_legends\config\z_mod_factions.nut	
+Visionary	Визионер	фракция	mod_legends\config\z_mod_factions.nut	
+Warmonger	Поджигатель войны	фракция	mod_legends\config\z_mod_factions.nut	
+Wise	Мудрый	фракция	mod_legends\config\z_mod_factions.nut	
+Enhanced Prosthetic Ear	Улучшенный протез уха	черта	scripts\skills\traits\legend_prosthetic_ear_trait.nut	
+Enhanced Prosthetic Foot	Улучшенный протез ступни	черта	scripts\skills\traits\legend_prosthetic_foot_trait.nut	
+Enhanced Prosthetic Hand	Улучшенный протез руки	черта	scripts\skills\traits\legend_prosthetic_hand_trait.nut	
+Enhanced Prosthetic Leg	Улучшенный протез ноги	черта	scripts\skills\traits\legend_prosthetic_leg_trait.nut	
+Enhanced Prosthetic Nose	Улучшенный протез носа	черта	scripts\skills\traits\legend_prosthetic_nose_trait.nut	
+Training fulfilled	Обучение завершено	черта	scripts\skills\traits\legend_intensive_training_trait.nut	
