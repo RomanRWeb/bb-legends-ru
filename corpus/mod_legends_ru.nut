@@ -56965,284 +56965,284 @@ local pairs = [
     // context: manhunters_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]Constant conflict between city states and nomads makes for good business. The bulk of your outfit are captives, forced to fight to earn their freedom, and their ranks grow after each battle.\n\n[color=#bcad8c]Army of Captives:[/color] Start with two manhunters and four indebted. Take up to 16 men into battle at once. Having equal or fewer indebted than non-indebted will make your men dissatisfied.\n[color=#bcad8c]Overseers:[/color] All non-indebted can whip indebted in combat to reset their morale and buff their stats.\n[color=#bcad8c]Captives:[/color] Indebted earn 10% more experience, are capped at level 7, and will die if struck down. However, they are 50% cheaper to buy in towns.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]Постоянный конфликт между городами-государствами и кочевниками — выгодный бизнес. Основную часть вашего отряда составляют пленники, вынужденные сражаться ради свободы, и после каждого боя их ряды растут.\n\n[color=#bcad8c]Армия пленников:[/color] Начинаете с двумя охотниками за головами и четырьмя должниками. Берёте в бой до 16 человек одновременно. Если должников столько же или меньше, чем не-должников, ваши люди будут недовольны.\n[color=#bcad8c]Надзиратели:[/color] Все не-должники могут в бою стегать должников хлыстом, сбрасывая их боевой дух и усиливая характеристики.\n[color=#bcad8c]Пленники:[/color] Должники получают на 10% больше опыта, ограничены 7 уровнем и погибают, если их повергнуть. Зато в городах их покупают на 50% дешевле.[/p]"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[0].setTitle()
     {
         en = "the Stoic"
-        ru = ""
+        ru = "Стоик"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{In a sense, you don't particularly care for %name%. %They%'s not hateful nor forgiving toward the prisoners of war, criminals, and the like. %They% just handles %their% business. But %they're% also this calm, unwavering way with you, and it's a bit bothersome. The %person% has so much potential, which is why you have %them% onboard for the %companyname%, but you just wished %they% showed some passion now and again.}"
-        ru = ""
+        ru = "{В каком-то смысле %name% вам не особенно нравится. К военнопленным, преступникам и прочим — ни ненависти, ни снисхождения. Просто делает своё дело. Но есть в этом спокойном, непоколебимом обращении с вами что-то слегка раздражающее. В этом человеке столько потенциала — потому он и служит в %companyname%, — но хотелось бы, чтобы иногда он проявлял хоть немного страсти.}"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[1].setTitle()
     {
         en = "the Whip"
-        ru = ""
+        ru = "Хлыст"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{%name% is one of the worst people you have ever come to know. %They% is relentlessly brutal on the indebted, even by your measure, and is responsible for outright killing a few of your catches. That said, %their% mean streak will serve the company well. And given that you've already whipped %them% a time or three for losing inventory, you know %they% can take a hit as well as %they% can give it.}"
-        ru = ""
+        ru = "{%name% — один из худших людей, каких вы только знали. С должниками этот человек беспощадно жесток, даже по вашим меркам, и именно по его вине несколько ваших пленников отправились на тот свет. Тем не менее эта жилка жестокости сослужит компании добрую службу. А поскольку вы уже пару раз стегали его хлыстом за потерю «товара», вам известно: сносить удары он умеет не хуже, чем наносить их.}"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[1].worsenMood()
     {
         en = "Annoyed by your recent reprimand not to mistreat your captives"
-        ru = ""
+        ru = "Раздражён вашим недавним выговором за дурное обращение с пленниками"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[2].setTitle()
     {
         en = "the Learned"
-        ru = ""
+        ru = "Учёный"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "{You found %name% being lawed by city guards. It looked like they were gonna play a game of 'catch the scimitar' with %their% wrists until you intervened, opining that %they% owed the Gilder far before %they% owed any man. You hoped to offload %them% to high-paying Viziers, but none would take %them% as %they% was too 'learned' and seemed the exact sort of threat to spur an uprising. Unusual to a %person% of %their% standing, %they% does harbor a fair bit of respect for you.}"
-        ru = ""
+        ru = "{Вы нашли %name%, когда городская стража вершила над ним закон. Похоже, они собирались сыграть в «поймай скимитар» его запястьями, пока вы не вмешались, заметив, что он задолжал Златоликому куда больше, чем любому человеку. Вы надеялись перепродать его высокооплачиваемым визирям, но никто не взял его: слишком уж «учёный» и, кажется, как раз из тех угроз, что поднимают бунты. Необычно для человека его положения, но он питает к вам немалое уважение.}"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[2].worsenMood()
     {
         en = "Misses his books"
-        ru = ""
+        ru = "Скучает по своим книгам"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[3].setTitle()
     {
         en = "the Northerner"
-        ru = ""
+        ru = "Северянин"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "{Not a friendly %person% by any means, but that's what the shackles are for. %name% was on the chopping block for a series of crimes when you happened upon %them%. You paid for %their% life as an investment, stating that %they% now owed hard work to find salvation in the Gilder's eyes. %They're% not so sure of your earnest beliefs, but you paid a priest to confirm that the %person% indeed owes %their% sweat to a higher sublimity.}"
-        ru = ""
+        ru = "{Вовсе не дружелюбный человек, но для этого и существуют кандалы. %name% ждал плахи за череду преступлений, когда вы наткнулись на него. Вы заплатили за его жизнь как за вложение, заявив, что теперь он должен усердным трудом обрести спасение в глазах Златоликого. Сам он не слишком верит в вашу искренность, но вы заплатили жрецу, чтобы тот подтвердил: этот человек воистину должен свой пот высшей силе.}"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[3].worsenMood()
     {
         en = "Almost got executed"
-        ru = ""
+        ru = "Чуть не казнён"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[3].improveMood()
     {
         en = "Relieved that %they% escaped execution"
-        ru = ""
+        ru = "Рад, что удалось избежать казни"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[3].worsenMood()
     {
         en = "Worried about what awaits %them% next"
-        ru = ""
+        ru = "Тревожится о том, что ждёт впереди"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[4].setTitle()
     {
         en = "the Deserter"
-        ru = ""
+        ru = "Дезертир"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[4].getBackground().m.RawDescription
     {
         en = "{%name% is an heirloom of heresy, a %person% gifted to you by one of the Vizier's priests. The %person% was a deserter in the high lord's army, but through wealthy connections managed to avoid execution. However, there's only one way to avoid the fire of the hells, and that is through indebted gratitude. %They% will work for you until %they% finds salvation, and when that happens is entirely up to you.}"
-        ru = ""
+        ru = "{%name% — наследственная ересь, человек, подаренный вам одним из жрецов визиря. Он был дезертиром в армии высокого лорда, но благодаря богатым связям сумел избежать казни. Однако есть лишь один способ избежать адского пламени — через долг благодарности. Он будет работать на вас, пока не обретёт спасение, а когда это случится — всецело зависит от вас.}"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[4].worsenMood()
     {
         en = "Feels cursed to have deserted one army only to end up an indebted in another"
-        ru = ""
+        ru = "Считает проклятием, что, дезертировав из одной армии, попал в должники к другой"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[5].setTitle()
     {
         en = "the Beggar"
-        ru = ""
+        ru = "Нищий"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[5].getBackground().m.RawDescription
     {
         en = "{Found on the streets, %name% never stood much of a chance. Being a beggar, it was physically easy to slap the chains on %them%, and socially no one would care. The Gilder cares not for those who do not work, and every day the %person% squandered without putting in %their% sweat %they% accrued a debt. Now it must be paid lest %they% taste that desert fire for eternity. %They're% actually healthier looking now than when you found %them%, though %they% never seems to thank you for this.}"
-        ru = ""
+        ru = "{Найденный на улице, %name% никогда не имел особых шансов. Будучи нищим, он легко дался в кандалы физически, а обществу было до него и дела нет. Златоликий не печётся о тех, кто не трудится, и каждый день, потраченный впустую без пота, приумножал его долг. Теперь его нужно выплатить, иначе он вечность будет вкушать пустынный огонь. Сейчас он выглядит здоровее, чем когда вы его нашли, хотя благодарности от него так и не дождёшься.}"
     }
     // context: manhunters_scenario.o.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "[color=%negative%]-25%[/color] Experience Gain"
-        ru = ""
+        ru = "[color=%negative%]-25%[/color] к получению опыта"
     }
     // context: manhunters_scenario.o.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "[color=%positive%]+5%[/color] Experience Gain"
-        ru = ""
+        ru = "[color=%positive%]+5%[/color] к получению опыта"
     }
     // context: manhunters_scenario.o.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "[color=%negative%]-10%[/color] Experience Gain"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] к получению опыта"
     }
     // context: manhunters_scenario.o.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "[color=%positive%]+10%[/color] Experience Gain"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к получению опыта"
     }
     // context: manhunters_scenario.o.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "Limited to character level 7"
-        ru = ""
+        ru = "Ограничен 7 уровнем персонажа"
     }
     // context: manhunters_scenario.o.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "Is permanently dead if struck down and will not survive with a permanent injury"
-        ru = ""
+        ru = "Погибает навсегда при смертельном ударе и не выживает с постоянной травмой"
     }
     // context: manhunters_scenario.o.onNewDay.bro.worsenMood()
     {
         en = "Too few indebted in the company"
-        ru = ""
+        ru = "Слишком мало должников в компании"
     }
     // FILE: mod_legends\hooks\scenarios\world\militia_scenario.nut
     // context: militia_scenario.o.create.m.Name
     {
         en = "Peasant Militia"
-        ru = ""
+        ru = "Крестьянское ополчение"
     }
     // context: militia_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_141.png[/img][/p][p]It started as a ragtag militia made up of anyone brave or desperate enough to volunteer for defending their homes, but has grown into a small army. An army that needs to be fed each day. \n[color=#bcad8c]Peasant Army:[/color] Start with a roster of 12 poorly equipped peasants.\n[color=#bcad8c]Human Wave:[/color] Take up to [color=#c90000]22[/color] men into battle at once, with no need to build renown.\n[color=#bcad8c]Dirty Peasants:[/color] Can only hire lowborn peasants, lose reputation with nobles faster. \n[color=#c90000]Reduced scaling:[/color] Each member of your company only counts for two thirds of a person in scaling. \n[color=#c90000]Class warfare:[/color] Each person you hire gains a hatred of nobles[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_141.png[/img][/p][p]Всё началось с разношёрстного ополчения из всех, кто был достаточно смел или отчаян, чтобы добровольно встать на защиту родных мест, но со временем оно выросло в небольшую армию. Армию, которую нужно кормить каждый день.\n[color=#bcad8c]Крестьянская армия:[/color] Начинаете с отрядом из 12 плохо снаряжённых крестьян.\n[color=#bcad8c]Людская волна:[/color] Берёте в бой до [color=#c90000]22[/color] человек одновременно, без необходимости наращивать славу.\n[color=#bcad8c]Грязные крестьяне:[/color] Можете нанимать только низкородных крестьян, быстрее теряете репутацию среди знати.\n\n[color=#c90000]Сниженное масштабирование:[/color] Каждый член вашей компании при расчёте сложности считается за две трети человека.\n\n[color=#c90000]Классовая война:[/color] Каждый нанятый вами человек получает ненависть к знати[/p]"
     }
     // context: militia_scenario.o.onSpawnAssets.bro.worsenMood()
     {
         en = "Lost many a friend in battle"
-        ru = ""
+        ru = "Потерял в боях немало друзей"
     }
     // context: militia_scenario.o.onSpawnAssets.bro.improveMood()
     {
         en = "Part of a militia"
-        ru = ""
+        ru = "Состоял в ополчении"
     }
     // context: militia_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "%name% is a farmer's child, and presumably wishes to have a child of their own at some point. For now, they are with you — which is quite a regrettable clash between dreams and reality."
-        ru = ""
+        ru = "%name% — крестьянский ребёнок и, вероятно, когда-нибудь мечтает о собственном ребёнке. Пока что %name% с вами — что является весьма прискорбным столкновением мечты и реальности."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[0].improveMood()
     {
         en = "Has recently fallen in love"
-        ru = ""
+        ru = "Недавно влюбился"
     }
     // context: militia_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "%name% owned a farmstead that has long since gone underfoot of countless passing armies, including the very ones they've fought for. Their 'allegiance' to you is arguably the result of an empty belly more than anything."
-        ru = ""
+        ru = "%name% владел усадьбой, давно уже втоптанной в грязь бесчисленными проходящими армиями, в том числе и теми, за кого %name% сражался. Его «верность» вам — пожалуй, следствие пустого брюха больше, чем чего-либо ещё."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[1].worsenMood()
     {
         en = "Was involved in a brawl"
-        ru = ""
+        ru = "Участвовал в драке"
     }
     // context: militia_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "It is a common joke that %name% is in fact a noble hiding away from the world, but to the best of your knowledge they were a simple poacher. The grind of the world got them to where they are today, not much else need be said other than you hope they gets back on their feet."
-        ru = ""
+        ru = "Ходит шутка, будто %name% на самом деле знатный, прячущийся от мира, но насколько вам известно, %name% был простым браконьером. Жернова мира привели его туда, где он есть, и добавить к этому почти нечего, кроме пожелания снова встать на ноги."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "You notice that %name% hides from certain noblemen. It is likely that they are a common criminal at large for some petty crime, but so long as they fight well it is no business to you."
-        ru = ""
+        ru = "Вы замечаете, что %name% прячется от некоторых дворян. Скорее всего, %name% — обычный преступник, разыскиваемый за мелкое преступление, но пока он хорошо сражается, не ваша забота."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[3].improveMood()
     {
         en = "Stole someone's scramasax"
-        ru = ""
+        ru = "Украл чей-то скрамасакс"
     }
     // context: militia_scenario.o.onSpawnAssets.bros[4].getBackground().m.RawDescription
     {
         en = "A daytaler and common laborer, %name% would rather join your outfit than go back to wasting their body building some nobleman's new fancy foyer."
-        ru = ""
+        ru = "Подёнщик и простой работяга, %name% предпочёл присоединиться к вашему отряду, нежели снова гробить тело, строя какому-нибудь дворянину новое модное фойе."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[5].getBackground().m.RawDescription
     {
         en = "Seeking riches, %name% has come to the right place in your newfound mercenary band. Unfortunately, their background is in farming, milling, and laying stone, particularly none of which they were any good at."
-        ru = ""
+        ru = "В поисках богатства %name% попал в нужное место — в вашу новоявленную наёмную банду. К несчастью, его познания ограничиваются земледелием, помолом зерна и кладкой камня, и ни в одном из этих дел он не был особенно хорош."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[5].improveMood()
     {
         en = "Looks forward to becoming rich as a sellsword"
-        ru = ""
+        ru = "Надеется разбогатеть наёмником"
     }
     // context: militia_scenario.o.onSpawnAssets.bros[6].getBackground().m.RawDescription
     {
         en = "%name% states they were a sailor prior to coming inland and falling in with the militia and now your mercenary band. They hope to eventually own a boat and put its sails to the open ocean. You hope they can do that someday, truly."
-        ru = ""
+        ru = "%name% утверждает, что до переезда вглубь страны был моряком, а потом попал в ополчение, а теперь — в вашу наёмную банду. Он надеется когда-нибудь завести собственную лодку и поднять паруса в открытый океан. Вы искренне надеетесь, что однажды у него это получится."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[6].worsenMood()
     {
         en = "Feels somewhat sickly of late"
-        ru = ""
+        ru = "В последнее время что-то прихварывает"
     }
     // context: militia_scenario.o.onSpawnAssets.bros[7].getBackground().m.RawDescription
     {
         en = "%name% has apparently been in many militias, all of which eventually dissolved for one reason or another. At no point have they made any money in any of them, so they hope to changes that with this whole new sellswording schtick."
-        ru = ""
+        ru = "%name%, судя по всему, побывал во многих ополчениях, и все они в конце концов разваливались по той или иной причине. Ни в одном из них он так и не заработал ни гроша, и надеется исправить это на новом поприще наёмника."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[7].improveMood()
     {
         en = "Has recently become a parent"
-        ru = ""
+        ru = "Недавно стал родителем"
     }
     // context: militia_scenario.o.onSpawnAssets.bros[8].getBackground().m.RawDescription
     {
         en = "%name% enjoys carousing ladies at the pub and chasing skirt in the church. You get the sense they've only tagged along to spread their sense of 'fun' around the world."
-        ru = ""
+        ru = "%name% любит кутить с дамами в таверне и волочиться за юбками в церкви. У вас создаётся впечатление, что он увязался с вами лишь затем, чтобы разнести своё понимание «веселья» по белу свету."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[9].getBackground().m.RawDescription
     {
         en = "Daytaler, laborer, caravan hand, sailor, militia, %name%'s done a bit of it all. Hopefully this new foray into mercenary work will stick for them."
-        ru = ""
+        ru = "Подёнщик, работяга, караванщик, моряк, ополченец — %name% перепробовал всё понемногу. Будем надеяться, что этот новый заход в наёмничество станет для него не мимолётным."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[9].worsenMood()
     {
         en = "Had their trusty scramasax stolen"
-        ru = ""
+        ru = "У него украли верный скрамасакс"
     }
     // context: militia_scenario.o.onSpawnAssets.bros[10].getBackground().m.RawDescription
     {
         en = "Like yourself, %name% was fed up with militias being overused to solve the crises of unprepared nobles. They were arguably the most earnest of the fighters in joining the transition to mercenary work."
-        ru = ""
+        ru = "Как и вы, %name% был сыт по горло тем, что ополчение без конца используют для решения кризисов неподготовленных дворян. Пожалуй, он был самым искренним из бойцов, когда дело дошло до перехода в наёмники."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[10].worsenMood()
     {
         en = "Disliked that some members of the militia were involved in a brawl"
-        ru = ""
+        ru = "Ему не понравилось, что некоторые ополченцы ввязались в драку"
     }
     // context: militia_scenario.o.onSpawnAssets.bros[11].getBackground().m.RawDescription
     {
         en = "%name% is, ostensibly, running away from their other half. You met them once and approve their escape plan entirely, and not just because it affords you another body on the front line — that wench is genuinely crazy."
-        ru = ""
+        ru = "%name%, по всей видимости, сбежал от своей второй половины. Вы однажды видели её и целиком одобрили план побега — и не только потому, что это дало вам ещё одно тело в первой линии: та девица и вправду безумна."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[11].improveMood()
     {
         en = "Managed to get away from their family"
-        ru = ""
+        ru = "Сумел вырваться из семьи"
     }
     // context: militia_scenario.o.onSpawnPlayer.randomVillage.getFactionOfType(::Const.FactionType.Settlement).addPlayerRelation()
     {
         en = "Considered local heroes for keeping the village safe"
-        ru = ""
+        ru = "Считались местными героями, защищая деревню"
     }
     // FILE: mod_legends\hooks\scenarios\world\paladins_scenario.nut
     // context: paladins_scenario.o.create.m.Name
     {
         en = "Oathtakers"
-        ru = ""
+        ru = "Клятвенники"
     }
     // context: paladins_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_180.png[/img][/p][p]Oathtakers are knightly warriors beholden not to liege lords, but to the ideals and teachings of their founder, Young Anselm. The order now finds itself in dire straits, and they've turned to you to reverse their fortunes. Can you teach these zealots to become successful mercenaries?\n\n[color=#bcad8c]Paladins:[/color] Start with two battle-hardened warriors and good equipment.\n[color=#bcad8c]Oathtakers:[/color] Sworn to Young Anselm's teachings, you must take oaths that confer various advantages and disadvantages until fulfilled.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_180.png[/img][/p][p]Клятвенники — рыцари-воины, обязанные не сюзеренам, а идеалам и учению своего основателя, Юного Ансельма. Ныне орден в беде, и они обратились к вам, чтобы переломить судьбу. Сможете ли вы научить этих фанатиков быть успешными наёмниками?\n\n[color=#bcad8c]Паладины:[/color] Начинаете с двумя закалёнными в боях воинами и хорошим снаряжением.\n[color=#bcad8c]Клятвенники:[/color] Связанные учением Юного Ансельма, вы должны приносить клятвы, дарующие различные преимущества и недостатки до их исполнения.[/p]"
     }
     // context: paladins_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{Perhaps of an age more suitable for caretaking than oathtaking, %name% is a rather old, nigh on decrepit Oathtaker. While age has robbed him of his more natural talents, it has at least gifted him with learning and experience that no physical capabilities can match. He is a man of many spirits, having gone around this world in the shell of soldier, farmer, sellsword, and more. Now he is an Oathtaker, and all those skills and traits he built up over the years has made him quite a formidable one at that. | When First Oathtaker Anselm first met %name%, it is said that the prime paladin divulged details no one else could have possibly known, thus proving the aethereal power behind his beliefs. %name% is an ardent believer in the Oaths, and in seeing Young Anselm's vision through.}"
-        ru = ""
+        ru = "{Пожалуй, в возрасте, более подходящем для сиделки, чем для принятия клятв, %name% — довольно старый, почти дряхлый Клятвенник. Хотя возраст отнял у него природные таланты, он хотя бы одарил его учёностью и опытом, с которыми не сравнится никакая физическая сила. Он человек многих призваний: прошёл по миру в обличье солдата, фермера, наёмника и многих других. Теперь он Клятвенник, и все навыки и черты, накопленные за годы, сделали его весьма грозным в этом деле. | Когда Первый Клятвенник Ансельм впервые встретил %name%, говорят, первейший паладин раскрыл подробности, которых не мог знать никто другой, и тем доказал эфирную силу своих убеждений. %name% — ревностный приверженец Клятв и того, чтобы видение Юного Ансельма осуществилось.}"
     }
     // context: paladins_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{%name%, like many of the Oathtakers' more spry members, strives to be like Young Anselm. A youthful, capable man who has yet to let the world's horrors and grind wear him down. In moments of honesty, he reminds you of yourself. In moments of reflection, you realize that he will likely one day resemble you as you are now. But until then, to the youth of the world, for the Oaths are certainly not wasted upon them! | When Anselm set out on his quest, it was %name% whom joined him first. Despite the Young Anselm's untimely death, %name% still sought to see the young man's vision through. He is an ardent believer in the Oaths and can be frequently found idolizing and commemorating Young Anselm's skull.}"
-        ru = ""
+        ru = "{%name%, как и многие из более шустрых членов Клятвенников, стремится походить на Юного Ансельма. Юноша, способный и ещё не измочаленный ужасами и жерновами мира. В минуты откровенности он напоминает вам вас самих. В минуты раздумий вы понимаете, что однажды он, вероятно, станет похож на вас нынешнего. Но до тех пор — молодым людям этого мира, ибо Клятвы, несомненно, не потрачены на них впустую! | Когда Ансельм отправился в свой путь, именно %name% присоединился к нему первым. Несмотря на безвременную кончину Юного Ансельма, %name% всё ещё стремится осуществить замысел юноши. Он ревностный приверженец Клятв, и его часто можно застать боготворящим и чествующим череп Юного Ансельма.}"
     }
     // FILE: mod_legends\hooks\scenarios\world\raiders_scenario.nut
     // context: raiders_scenario.o.create.m.Name

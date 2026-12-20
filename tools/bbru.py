@@ -702,7 +702,8 @@ def cmd_split(args):
 # ---------- слияние партии ----------
 
 PRONOMBRE_EN_RE = re.compile(
-    r"^%(?:they|them|their|theirs|themselves|person|people|swordsman|noble|sibling|sib|child|offspring)"
+    r"^%(?:they're|they are|they were|they've|they'll|they'd|they|them|their|theirs|themselves"
+    r"|person|people|swordsman|noble|sibling|sib|child|offspring)"
     r"(_\w+)?%$", re.I)
 TOKEN_RE = re.compile(r"%[A-Za-z_][A-Za-z0-9_']*%")
 IMG_RE = re.compile(r"\[img\][^\[]+\[/img\]")
