@@ -44912,69 +44912,68 @@ local pairs = [
     // context: drive_away_barbarians_contract.o.create.m.Name
     {
         en = "Wildlings at the Gates"
-        ru = ""
+        ru = "Дикари у ворот"
     }
     // context: drive_away_barbarians_contract.o.create.m.DescriptionTemplates
     {
         en = "A northern ice tribe has settled nearby. These barbarians and their savage pagan ways are not welcome here."
-        ru = ""
+        ru = "Рядом обосновалось северное ледяное племя. Эти варвары и их дикарские языческие обычаи здесь нежелательны."
     }
     // context: drive_away_barbarians_contract.o.create.m.DescriptionTemplates
     {
         en = "Every dawn brings new challenges to a barbarian camp. Today, it's your mercenary company cresting the horizon."
-        ru = ""
+        ru = "Каждый рассвет приносит варварскому лагерю новые испытания. Сегодня это ваша наёмная компания, показавшаяся на горизонте."
     }
     // context: drive_away_barbarians_contract.o.create.m.DescriptionTemplates
     {
         en = "In a barbarian camp, the fire of battle is ever burning. Hopefully just like their camp will be later today."
-        ru = ""
+        ru = "В варварском лагере огонь битвы горит вечно. Будем надеяться, что сегодня их лагерь запылает так же."
     }
     // context: drive_away_barbarians_contract.o.create.m.DescriptionTemplates
     {
         en = "Barbarians live by their own code of honor, much like sellswords, whose code can be changed for the right price."
-        ru = ""
+        ru = "Варвары живут по собственному кодексу чести, совсем как наёмники, чей кодекс можно изменить за подходящую цену."
     }
     // context: drive_away_barbarians_contract.o.create.m.DescriptionTemplates
     {
         en = "The shadow of barbarian invasion darkens this town's doorstep."
-        ru = ""
+        ru = "Тень варварского вторжения накрывает порог этого города."
     }
     // context: drive_away_barbarians_contract.o.create.m.DescriptionTemplates
     {
         en = "Not much is known about the northern ice tribes, as they tend to kill everyone they come into contact with."
-        ru = ""
+        ru = "О северных ледяных племенах известно немного, поскольку они обычно убивают всех, с кем вступают в контакт."
     }
     // context: drive_away_barbarians_contract.o.createStates.s.Text
     {
         en = "[img]gfx/ui/events/event_20.png[/img]{%employer% sighs as he pushes a scrap of paper toward you. It is a list of crimes. You nod, observing that it is quite a lot of wrongdoing. The man nods back.%SPEECH_ON%T'was an affair of a mere criminal I'd spiff a constable or maybe a bounty hunter. But I've brought you here sellsword because this is the work of barbarians. All that they've done, all that is listed there, I need done to them. They've a village %direction% from here. I need you to pay them a visit and show that while we live with hearths and civilization, the spark of the wild has not left us yet, and that barbarian actions will be met with barbaric retribution. Understand?%SPEECH_OFF%You now notice that the page of crimes is smattered with stricken feather tips, as though the one writing it got increasingly upset by its cataloging. | A group of local knights are in the room with %employer%. They regard you plainly, as though you were a dog who had pushed the door open and moseyed in. %employer% reaches down from his chair and retrieves a scroll and throws it your way.%SPEECH_ON%Barbarians left that for me when I went to make sense of a nearby farmstead that was obliterated.%SPEECH_OFF%The paper has runic drawings and what look like depictions of a hanging. %employer% nods.%SPEECH_ON%They massacred the farmers, the men anyway. The old gods know what came of the women. Go %direction% of here, sellsword, and find the barbarians responsible. You'll be paid handsomely for their outright, total, and complete annihilation.%SPEECH_OFF% | %employer% is looking rather bugged when you enter the room. He states that %townname% used to have good relations with the barbarians to the north.%SPEECH_ON%But I suppose I was just fooling myself to think we could stay on even terms with those savages.%SPEECH_OFF%He states they have been attacking caravans, murdering travelers, and attacking homesteads.%SPEECH_ON%So I'll treat them in kind. Go %direction% of here and slaughter their village whole. You keen to doing that?%SPEECH_OFF% | %employer% laughs when you enter the room.%SPEECH_ON%Not having a joke at your expense, sellsword, only at that cruel congruity of seeking a mercenary for prompt and total erasure of barbarians. You see, just %direction% of here stands a tribe of bearskin wearin' arsefucks that have been scalping and axing traders and travelers. I won't stand for it. Partly because they're in the wrong, but especially because I have the coin to pay someone of your ill manners to take care of it for me.%SPEECH_OFF%He laughs to himself again. You get the feeling this man has never put a sword in any breathing being.%SPEECH_ON%So what say you, sellsword, interested in slaughtering some savages?%SPEECH_OFF% | When you enter %employer%'s room he is staring at a dog's head. A steady leak from the neck drips over the table's edge. The man is rubbing one of the ears.%SPEECH_ON%Who kills a man's dog, cuts off its head, and fucking sends it to him?%SPEECH_OFF%You imagine someone with a hated enemy, but say nothing. %employer% nods at one of his servants and the dog's head is taken away. He looks to you now.%SPEECH_ON%Savages to the %direction% did this. First they started in on the merchants and homesteaders, raping and pillaging as the barbarians do. So I sent a response, killed a few of theirs, and this is what I get in return. Well, no more of these whoresons. I want you to go their village and annihilate them to the last.%SPEECH_OFF%You almost ask if that would include the destruction of their dogs. | You find %employer% with a dirtied and mudslaked woman sat beside his chair. Her hair is matted and her flesh stricken with all manner of punishment. She sneers at you as if it was all your doing. %employer% kicks her over.%SPEECH_ON%Don't mind this wench, sellsword. We caught her and her friends raiding the granary. Killed the lot of the savages, I'd say we spared her for the fun of it but beating on her is about as fun as doing it to a dog. Her mannishness just steals the joy.%SPEECH_OFF%He kicks her again and she snarls back.%SPEECH_ON%See? Well, I have news! We have located the stain she came from and I have every intention of burning it to the ground. That's where you come in. The barbarian village is %direction% of here. Stomp it out and you'll be paid very well.%SPEECH_OFF%The woman doesn't know what is being said, but some slack in her stare seems to indicate she's beginning to understand why a man of your sort walked through that door in the first place. %employer% grins.%SPEECH_ON%You interested or do I have to find a man of meaner character?%SPEECH_OFF% | %employer% has a crowd of peasants in his room. More of them than any man of his station would be comfortable with in such proximity, but they surprisingly don't seem to be interested in lynching him. Seeing you, %employer% calls you forward.%SPEECH_ON%Ah, finally! Our answer is here! Sellsword, the barbarians %direction% of here have been pillaging nearby villages and raping anything with a hole. We're sick of it and frankly I don't want some mangy savage cock anywhere near my arse no more than the next man.%SPEECH_OFF%The crowd of peons jeers, one man yelling out that the barbarians {cut the head off his mother | also murdered his pet goats | stole all his dogs, the bastards | ate the liver of his youngest son}. %employer% nods.%SPEECH_ON%Aye. Aye, men, aye! And so I say, sellsword, that you plot a path to the barbarians' village and treat them to measured, appropriate, civilized justice.%SPEECH_OFF% | %employer% waves you into his room. He's holding a firepoke, a scalp hanging off its tip.%SPEECH_ON%The northern barbarians sent me this today. It was stuck to its messenger, a man they took the eyes and tongue out of. Such is their nature, these savages, to speak to me without a word. And so I have a feeling I shall return the favor with your help, sellsword. Go %direction% of here, find their little village, and burn it to the ground.%SPEECH_OFF%The scalp unsticks from the firepoke and slaps against the stone floor with a wet slap. | %employer% reluctantly welcomes you in, as is one is wont to do when the world has pressed them into needing a mercenary. He speaks succinctly.%SPEECH_ON%The barbarians have a village %direction% of here from which they are sending raiding parties. They rape, they pillage, they are nothing but insects and varmints in the shape of men. I want them all gone, to the very last. Are you willing to take on this task?%SPEECH_OFF% | %employer%'s got a cat in his lap, but as you draw near you realize it's just the head and he's simply been thumbing a delimbed tail around with his thumb. He purses his lips.%SPEECH_ON%The barbarian savages did this. They also raped and pillaged a number of surrounding farmsteads and they hung a pair of twin infants from a tree, but this...%SPEECH_OFF%His palms open up and the cat's head rolls out and hits the stone floor with a matted clap.%SPEECH_ON%No more. I want you to go %direction% of here and find the village those savages call home and do unto it what they have done unto us!%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_20.png[/img]{%employer% вздыхает и подталкивает к вам клочок бумаги. Это список преступлений. Вы киваете, отмечая, что злодеяний немало. Мужчина кивает в ответ.%SPEECH_ON%Будь это дело обычного преступника, я бы подмазал констебля или, может, охотника за головами. Но я призвал вас, наёмник, потому что это работа варваров. Всё, что они сделали, всё, что там перечислено, я хочу сделать с ними. У них есть деревня в направлении %direction% отсюда. Мне нужно, чтобы вы навестили её и показали: хотя мы живём у очагов и цивилизации, искра дикости ещё не покинула нас, и варварские поступки встретят варварское возмездие. Понимаете?%SPEECH_OFF%Теперь вы замечаете, что страница со списком преступлений испещрена сломанными кончиками перьев — словно тот, кто её писал, всё больше выходил из себя, перечисляя их. | В комнате с %employer% находятся несколько местных рыцарей. Они смотрят на вас равнодушно, словно вы — пёс, толкнувший дверь и забредший внутрь. %employer% спускается с кресла, достаёт свиток и бросает его вам.%SPEECH_ON%Варвары оставили мне это, когда я пошёл разобраться с соседним хутором, который был уничтожен.%SPEECH_OFF%На бумаге — рунические рисунки и что-то похожее на изображение повешения. %employer% кивает.%SPEECH_ON%Они вырезали фермеров — мужчин, по крайней мере. Старые боги знают, что сталось с женщинами. Отправляйтесь в направлении %direction% отсюда, наёмник, и найдите виновных варваров. Вам щедро заплатят за их полное, окончательное и беспощадное уничтожение.%SPEECH_OFF% | %employer% выглядит весьма озабоченным, когда вы входите в комнату. Он говорит, что %townname% раньше поддерживал добрые отношения с варварами на севере.%SPEECH_ON%Но, полагаю, я обманывал себя, думая, что мы сможем оставаться с этими дикарями на равных.%SPEECH_OFF%Он говорит, что они нападают на караваны, убивают путников и разоряют усадьбы.%SPEECH_ON%Так что я отвечу им тем же. Отправляйтесь в направлении %direction% отсюда и вырежьте их деревню целиком. Готовы взяться?%SPEECH_OFF% | %employer% смеётся, когда вы входите в комнату.%SPEECH_ON%Я не над вами шучу, наёмник, а над той жестокой сообразностью: искать наёмника ради скорого и полного истребления варваров. Видите ли, в направлении %direction% отсюда живёт племя медведешкурых засранцев, которые снимают скальпы и рубят топорами торговцев и путников. Я этого не потерплю. Отчасти потому, что они неправы, но главным образом потому, что у меня есть монета заплатить человеку ваших скверных манер, чтобы он разобрался с этим за меня.%SPEECH_OFF%Он снова смеётся себе под нос. У вас складывается чувство, что этот человек никогда не вонзал меч ни в одно живое существо.%SPEECH_ON%Так что скажете, наёмник, интересно вам резать дикарей?%SPEECH_OFF% | Когда вы входите в комнату %employer%, он смотрит на собачью голову. Из шеи медленно капает на край стола. Мужчина поглаживает одно ухо.%SPEECH_ON%Кто убивает собаку человека, отрубает ей голову и, чёрт возьми, присылает её ему?%SPEECH_OFF%Вы представляете кого-то с заклятым врагом, но молчите. %employer% кивает одному из слуг, и собачью голову уносят. Теперь он смотрит на вас.%SPEECH_ON%Дикари в направлении %direction% сделали это. Сначала они взялись за торговцев и хуторян, насилуя и грабя, как привыкли варвары. Я ответил, убил нескольких из них — и вот что получаю взамен. Что ж, хватит с этих ублюдков. Я хочу, чтобы вы пошли в их деревню и истребили их до последнего.%SPEECH_OFF%Вы едва не спрашиваете, входит ли в это уничтожение их собак. | Вы застаёте %employer% с грязной, перепачканной илом женщиной, сидящей у его кресла. Её волосы свалялись, а тело покрыто следами всевозможных побоев. Она скалится на вас так, словно во всём виноваты вы. %employer% сбивает её пинком.%SPEECH_ON%Не обращайте внимания на эту девку, наёмник. Мы поймали её и её дружков на разграблении амбара. Перебили всех дикарей; эту, скажем, оставили ради забавы, но бить её — почти то же, что бить собаку. Её мужиковатость просто отбивает радость.%SPEECH_OFF%Он снова пинает её, и она огрызается.%SPEECH_ON%Видите? Что ж, у меня новости! Мы нашли место, откуда она родом, и я намерен сжечь его дотла. Вот тут-то вы и нужны. Варварская деревня в направлении %direction% отсюда. Раздавите её, и вам очень хорошо заплатят.%SPEECH_OFF%Женщина не понимает, о чём говорят, но по некоторой оторопи во взгляде видно, что она начинает понимать, зачем человек вроде вас вообще вошёл в эту дверь. %employer% ухмыляется.%SPEECH_ON%Вам интересно, или мне искать человека ещё более подлой натуры?%SPEECH_OFF% | %employer% окружён толпой крестьян. Их больше, чем было бы удобно любому человеку его положения на таком близком расстоянии, но, как ни странно, они, похоже, не собираются его линчевать. Завидев вас, %employer% подзывает вас вперёд.%SPEECH_ON%Ах, наконец-то! Вот и наш ответ! Наёмник, варвары в направлении %direction% отсюда грабят окрестные деревни и насилуют всё, у чего есть дыра. Нам это надоело, и, честно говоря, я не хочу, чтобы какой-то паршивый дикарский член был рядом с моей задницей, как и любой другой мужчина.%SPEECH_OFF%Толпа мужланов улюлюкает; один выкрикивает, что варвары {отрубили голову его матери | ещё и убили его коз | украли всех его собак, мерзавцы | съели печень его младшего сына}. %employer% кивает.%SPEECH_ON%Да. Да, люди, да! И потому я говорю тебе, наёмник: проложи путь к деревне варваров и учини им размерное, надлежащее, цивилизованное правосудие.%SPEECH_OFF% | %employer% приглашает вас в комнату. Он держит кочергу, с кончика которой свисает скальп.%SPEECH_ON%Северные варвары прислали мне это сегодня. Это было прикреплено к их гонцу — человеку, которому они вынули глаза и язык. Такова их натура, этих дикарей: говорить со мной без единого слова. И потому, чувствую, я отплачу им той же монетой с вашей помощью, наёмник. Отправляйтесь в направлении %direction% отсюда, найдите их деревушку и сожгите её дотла.%SPEECH_OFF%Скальп отклеивается от кочерги и шлёпается на каменный пол с мокрым звуком. | %employer% неохотно впускает вас, как обычно и бывает, когда мир вынуждает человека нуждаться в наёмнике. Он говорит кратко.%SPEECH_ON%У варваров есть деревня в направлении %direction% отсюда, откуда они посылают налётные отряды. Они насилуют, они грабят, они — не более чем насекомые и вредители в облике людей. Я хочу, чтобы их не осталось вовсе, до последнего. Возьмётесь за это дело?%SPEECH_OFF% | %employer% держит на коленях кошку, но, подойдя ближе, вы понимаете, что это лишь голова, а он просто крутит большим пальцем оторванный хвост. Он поджимает губы.%SPEECH_ON%Варварские дикари сделали это. Они также изнасиловали и разграбили несколько окрестных хуторов и повесили на дереве пару младенцев-близнецов, но это...%SPEECH_OFF%Его ладони раскрываются, и кошачья голова выкатывается, ударяясь о каменный пол со свалявшимся шлепком.%SPEECH_ON%Довольно. Я хочу, чтобы вы отправились в направлении %direction% отсюда, нашли деревню, которую эти дикари зовут домом, и сделали с ней то же, что они сделали с нами!%SPEECH_OFF%}"
     }
     // context: drive_away_barbarians_contract.o.createScreens.s.Options.Text
     {
         en = "We will stay true to our word and leave you in peace. (Increase Moral Reputation)"
-        ru = ""
+        ru = "Мы сдержим слово и оставим вас в покое. (Повышает репутацию)"
     }
     // context: drive_away_barbarians_contract.o.createScreens.s.Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
-        // ::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(::Const.World.Assets.RelationCivilianContractFail, "Failed to destroy a barbarian encampment threatening " + this.Contract.m.Home.getName());
         mode = "pattern"
-        en = "Failed to destroy a barbarian encampment threatening <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Failed to destroy a barbarian encampment threatening <home:str>"
+        ru = "Не удалось уничтожить варварский лагерь, угрожающий <home>"
     }
     // context: drive_away_barbarians_contract.o.createScreens.s.Options.Text
     {
         en = "Everyone, charge! (Decrease Moral Reputation)"
-        ru = ""
+        ru = "Все вперёд, в атаку! (Снижает репутацию)"
     }
     // context: drive_away_barbarians_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_145.png[/img]{You unsheathe your sword and lower the blade toward the man, the corpses in the tent blurring along its metal curvature, and the surviving barbarian's face blobbing at the tip. He grins and grips the edges, sheathing it in his huge hands. Blood drips steadily from his palms.%SPEECH_ON%Death, killing, no dishonor. For us both. Yes?%SPEECH_OFF%Nodding, you push the blade into his chest and sink him back to the floor. The weight of him on the sword is like a stone and when you unstick him the corpse claps back against the pile of corpses. Sheathing the sword, you tell the company to round up what goods they can and to ready a return to %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_145.png[/img]{Вы обнажаете меч и опускаете клинок к мужчине; трупы в шатре размываются вдоль изгиба металла, а лицо выжившего варвара расплывается у острия. Он ухмыляется и хватается за края клинка, сжимая его в огромных ладонях. Кровь мерно капает с его рук.%SPEECH_ON%Смерть, убийство — не бесчестье. Для нас обоих. Да?%SPEECH_OFF%Кивнув, вы вонзаете клинок ему в грудь и прижимаете обратно к полу. Его тяжесть на мече — как камень, и, когда вы высвобождаете его, труп шлёпается на кучу тел. Вложив меч в ножны, вы велите компании собрать всё, что можно, и готовиться к возвращению к %employer%.}"
     }
     // context: drive_away_barbarians_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_145.png[/img]{You unsheathe your blade halfway, hold it long enough that the savage sees it, then you slam it back into the scabbard. Nodding, you ask.%SPEECH_ON%Understand?%SPEECH_OFF%The barbarian stands up, briefly slumping against the tent's post. You turn and hold your hand out to the tent flap. He nods.%SPEECH_ON%Aye, I know.%SPEECH_OFF%He stumbles out and into the light and away into the northern wastes, his shape tottering side to side, shrinking, and is then gone. You tell the company to get ready to return to %employer% for some well-earned pay.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_145.png[/img]{Вы вынимаете клинок наполовину, держите его достаточно долго, чтобы дикарь успел его увидеть, а затем с лязгом вгоняете обратно в ножны. Кивнув, вы спрашиваете.%SPEECH_ON%Понимаешь?%SPEECH_OFF%Варвар встаёт, на миг прислонившись к столбу шатра. Вы поворачиваетесь и указываете рукой на полог. Он кивает.%SPEECH_ON%Ага, понимаю.%SPEECH_OFF%Он выбирается наружу, на свет, и уходит в северные пустоши; его фигура шатается из стороны в сторону, уменьшаясь, и наконец исчезает. Вы велите компании готовиться к возвращению к %employer% за честно заработанной платой.}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\drive_away_nomads_contract.nut
     // context: drive_away_nomads_contract.o.create.m.Name
@@ -45606,61 +45605,61 @@ local pairs = [
     // context: hunting_schrats_contract.o.create.m.DescriptionTemplates
     {
         en = "Lumberjacks keep disappearing in the forest. Some say the trees are coming alive to have their revenge."
-        ru = ""
+        ru = "Лесорубы продолжают пропадать в лесу. Некоторые говорят, будто деревья оживают, чтобы отомстить."
     }
     // context: hunting_schrats_contract.o.create.m.DescriptionTemplates
     {
         en = "Beware the forest's haunted groves, where gnarled limbs and grasping roots hunger for the flesh of the living."
-        ru = ""
+        ru = "Остерегайтесь проклятых рощ: там корявые ветви и хватающие корни жаждут плоти живых."
     }
     // context: hunting_schrats_contract.o.create.m.DescriptionTemplates
     {
         en = "In the depths of the forest, the possessed trees lie in wait, their twisted forms blending seamlessly with the shadows."
-        ru = ""
+        ru = "В глубине леса поджидают одержимые деревья; их искажённые силуэты бесшовно сливаются с тенями."
     }
     // context: hunting_schrats_contract.o.create.m.DescriptionTemplates
     {
         en = "Recently the haunted forest has claimed its toll, as lumberjacks vanish in the mist, their fate unknown."
-        ru = ""
+        ru = "В последнее время проклятый лес собирает свою дань: лесорубы исчезают в тумане, и судьба их неизвестна."
     }
     // context: hunting_schrats_contract.o.create.m.DescriptionTemplates
     {
         en = "Many heedlessly enter those dark woods, only to become lost to its sinister embrace."
-        ru = ""
+        ru = "Многие бездумно входят в тёмный лес, чтобы навеки затеряться в его зловещих объятиях."
     }
     // context: hunting_schrats_contract.o.create.m.DescriptionTemplates
     {
         en = "Whispers of the vanished echo through the haunted forest, where sometimes people disappear into the shadows, never to return."
-        ru = ""
+        ru = "Шёпоты об исчезнувших эхом разносятся по проклятому лесу, где люди порой уходят в тени и не возвращаются."
     }
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_62.png[/img]{You find a town board littered with notes written in cheap scrap or even on leaves and held there with the most rusted of nails. %employer% sidles up to you.%SPEECH_ON%We've been waiting for a man of your sort, sellsword. Folks keep going missing in the woods and I've no recourse in getting them back. I've heard tales of trees on the move and killing the lumberjacks hacking at their trunks, but who knows if any of that's true. I need your company to head into the woods and find out what's causing all this carnage. Are you interested?%SPEECH_OFF% | %employer% is rolling a piece of bark between %their_employer% fingers like a gambler's coin. %They_employer% sighs and throws it across his table.%SPEECH_ON%I've been receiving stories about lumberjacks and peddlers going missing in the woods. Some say the trees are coming alive to have their revenge, but that sounds like hogwash to me. Either way, a sum of coin has been readied to help 'solve' this issue and I'm willing to dispense it. What say you, sellsword, are you interested in finding whatever monsters are hounding this town?%SPEECH_OFF% | There's a pile of sawdust on %employer%'s desk and %their_employer% eyes are intently staring into the mound. %They_employer% waves you in without breaking %their_employer% glare, and speaks all the same.%SPEECH_ON%The local lumberjacks are reporting that men are going missing in the woods. They say the trees are up to it, something about monsters made of wood and roots. Parts of me believe they're hiding a murder and won't fess to the crime, but then maybe the spooky stories are true. Either way, I've coin to see it to an end and you're just the man the task, yeah?%SPEECH_OFF% | Entering %employer%'s room, your foot clips a slat of chopped wood. It tumbles over and falls flat edged, the round trunk and its bark now up at you. The mayor claps %their_employer% hands.%SPEECH_ON%So it didn't move! Ah, you're probably wondering what I'm on about. Here.%SPEECH_OFF%%They_employer% throws you a drawing of what looks like a tree with arms. %They_employer% goes on.%SPEECH_ON%I've word from the roads that the trees are coming alive. Even have a trusted friend who works as a lumberjack said, straight faced, that some spiritual beast in the trees had taken the wood and roots and wielded them as weapons. Whatever is out there, I need a set of killers to seek it out. Are you and your company up for the task?%SPEECH_OFF% | %employer% is found sitting on a trunk of a tree while surrounded by peasants. After a few minutes %they_employer% throws %their_employer% hands out.%SPEECH_ON%See! Ain't nothing wrong! It's a tree! A tree, see?%SPEECH_OFF%The peasants are not convinced and go on about monsters in the forest shaped like the woods themselves. Sighing, %employer% throws %their_employer% hand out to you.%SPEECH_ON%Fine, we'll hire some mercenaries? Does that suit everyone? What say you, sellsword. We've coin to pay and murderous trees for you to hunt. Sound good?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_62.png[/img]{Вы находите городскую доску объявлений, усеянную записками на дешёвых обрывках или даже листьях, приколотыми самыми ржавыми гвоздями. %employer% подходит к вам.%SPEECH_ON%Мы ждали человека вроде вас, наёмник. Люди продолжают пропадать в лесу, а у меня нет способа вернуть их. Я слышал сказки о ходячих деревьях, что убивают лесорубов, рубящих их стволы, но кто знает, правда ли это. Мне нужно, чтобы ваша компания отправилась в лес и выяснила, что заставляет их так зверствовать. Вам интересно?%SPEECH_OFF% | %employer% крутит в пальцах кусок коры, словно монету игрока. Он вздыхает и швыряет её через стол.%SPEECH_ON%До меня доходят рассказы о лесорубах и коробейниках, пропадающих в лесу. Некоторые говорят, что деревья оживают ради мести, но по мне это чепуха. Так или иначе, на помощь в 'решении' этого дела выделена сумма монет, и я готов её выдать. Что скажете, наёмник, интересно вам найти монстров, что терзают этот город?%SPEECH_OFF% | На столе %employer% лежит куча опилок, и он пристально вглядывается в неё. Он машет вам рукой, не отрывая взгляда, и всё же заговаривает.%SPEECH_ON%Местные лесорубы сообщают, что в лесу пропадают люди. Говорят, это дело деревьев — что-то о монстрах из древесины и корней. Отчасти я верю, что они скрывают убийство и не признаются в преступлении, но, может, страшные истории и правдивы. Так или иначе, у меня есть монета, чтобы покончить с этим, а вы как раз тот, кто нужен для задачи, да?%SPEECH_OFF% | Входя в комнату %employer%, вы задеваете ногой полено. Оно перекатывается и падает плоской стороной вниз, так что круглый ствол с корой теперь обращён к вам. Мэр всплескивает руками.%SPEECH_ON%Вот, оно не двигалось! Ах, вы, наверное, гадаете, о чём это я. Вот.%SPEECH_OFF%Он бросает вам рисунок чего-то похожего на дерево с руками. Он продолжает.%SPEECH_ON%До меня дошли слухи с дорог, что деревья оживают. Даже мой проверенный друг-лесоруб сказал с серьёзным лицом, что некий духовный зверь в деревьях взял древесину и корни и использовал их как оружие. Что бы там ни было, мне нужна группа убийц, чтобы выследить его. Вы с компанией возьмётесь?%SPEECH_OFF% | %employer% сидит на стволе дерева в окружении крестьян. Через несколько минут он разводит руками.%SPEECH_ON%Видите! Всё в порядке! Это дерево! Дерево, видите?%SPEECH_OFF%Крестьяне не убеждены и твердят о монстрах в лесу, похожих на сами заросли. Вздохнув, %employer% указывает рукой на вас.%SPEECH_ON%Ладно, наймём наёмников? Все согласны? А вы что скажете, наёмник? У нас есть монета для платы и деревья-убийцы, на которых можно поохотиться. Идёт?%SPEECH_OFF%}"
     }
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]{The company is increasingly on edge, insomuch as a company would be in a forest while hunting murderous trees. Every crack of a branch has the men drawing swords and one of them screamed when a fallen leaf fell into the nape of their shirt. Your enemy is already scoring wins without even having to do anything! | The forest is making the men uneasy. You tell them to shape up for the enemy is out there one way or another, and it is not worth being fearful of that which is certain. It is you who shall be feared, the %companyname%, and these damned murderous trees will be wishing you were simple lumberjacks by the time you're done with them! | %randombrother% heaves %their_randombrother% weapon over %their_randombrother% shoulders and totters on with %their_randombrother% arms swinging around dramatically. %They're_randombrother% sizing up the forest foliage.%SPEECH_ON%Hey cap', what you say we smash up one of these trees here and call it a day! Pitch 'em a pile of chopped wood and mulch and ain't no one gonna know the difference when it's all said and told. If they ask questions just tell 'em the bark had some bite!%SPEECH_OFF%The men laugh and you tell the sellsword you'll take %their_randombrother% idea into consideration.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]{Компания всё больше нервничает — настолько, насколько может нервничать отряд в лесу, охотящийся на деревья-убийцы. От каждого треска ветки люди хватаются за мечи, а один вскрикнул, когда за шиворот ему упал лист. Ваш враг уже одерживает победы, даже ничего не делая! | Лес тревожит людей. Вы велите им собраться: враг так или иначе где-то рядом, и незачем бояться того, что неизбежно. Бояться должны вас — %companyname%, — и эти проклятые деревья-убийцы ещё пожалеют, что вы не простые лесорубы, когда вы с ними покончите! | %randombrother% взваливает оружие на плечи и ковыляет дальше, драматично размахивая руками. Он оценивает лесную листву.%SPEECH_ON%Эй, капитан, может, разнесём одно из этих деревьев и на этом закончим! Подсунем им кучу порубленной древесины и опилок — никто и разницы не заметит, когда всё будет сказано и сделано. А если спросят, скажем, что кора кусалась!%SPEECH_OFF%Люди смеются, а вы говорите наёмнику, что подумаете над его идеей.}"
     }
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Encounter"  // идентификатор экрана
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_107.png[/img]{While standing around getting a lay of the land, %randombrother% calls out that there's something moving in the distance. As you come to %their_randombrother% side, %they_randombrother% points a finger into the foliage and draws %their_randombrother% sword. A great tree is marching toward you, shambling from side to side like an old man in a library's familiar corridors. You draw your own sword and order the men into formation. | %randombrother% is sitting on a fallen tree when %they_randombrother% suddenly jumps up yelling and grabbing %their_randombrother% weapon. You look over to see the tree itself rising up into the air, clumps of earth raining below and a great wet ditch left as though it had bedded there for eons. It leans against its healthier brethren like a drunkard would into a friend's shoulder. Slowly, it twists its body around, a pair of green eyes flared from somewhere deep in its trunk, and its sharp branches wheel around with it, splayed wide with their shadows falling over the company like a web. You grab your sword and order the men into formation.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_107.png[/img]{Пока вы осматриваете окрестности, %randombrother% кричит, что вдалеке что-то движется. Вы подходите к нему, он указывает пальцем в листву и обнажает меч. Огромное дерево шагает к вам, переваливаясь из стороны в сторону, словно старик в знакомых коридорах библиотеки. Вы обнажаете меч и приказываете людям строиться. | %randombrother% сидит на поваленном дереве, как вдруг вскакивает с криком и хватается за оружие. Вы оборачиваетесь и видите, как само дерево поднимается в воздух: комья земли осыпаются вниз, а на земле остаётся большая влажная яма, словно оно пролежало там целую вечность. Оно прислоняется к более здоровым собратьям, как пьяница — к плечу друга. Медленно оно разворачивает тело; где-то в глубине ствола вспыхивают два зелёных глаза, а острые ветви вращаются вместе с ним, раскинувшись широко, и их тени накрывают компанию, словно сеть. Вы хватаете меч и приказываете людям строиться.}"
     }
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Glade"  // идентификатор экрана
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_121.png[/img]{As you're departing the battlefield, %randombrother% remarks that the surrounding area looks rather ripe. You turn around to see that %they're_randombrother% indeed correct: a beautiful crop of trees served host to the schrats, presumably chosen for good reason. And if the schrats took it for a good home, then it surely means the wood is very fine. You order the men to make use of this quality glade and chop as many trees down as time and energy permits. The harvested timber is very fine indeed.\n\n It begins to rain as you depart the impromptu lumbermill.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_121.png[/img]{Покидая поле боя, %randombrother% замечает, что окрестности выглядят весьма плодородными. Вы оборачиваетесь и убеждаетесь, что он прав: прекрасная роща служила пристанищем лешим и, вероятно, была выбрана не случайно. А если лешие сочли её добрым домом, значит, древесина здесь и впрямь отличная. Вы приказываете людям воспользоваться этой славной поляной и срубить столько деревьев, сколько позволят время и силы. Собранная древесина и вправду превосходна.\n\n Пока вы покидаете импровизированную лесопилку, начинает идти дождь.}"
     }
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_62.png[/img]{You find %employer% carving a toy out of wood. %They_employer% blows the shavings off %their_employer% desk and claps the sawdust from %their_employer% fingers. %They_employer% sets the toy up on its legs, shaped like a knight that's eaten too many sweets, but it promptly falls over. Sighing, %they_employer% turns to you for help. You pull the schrat's head into the room and let it rock back and forth on the floor til it rests upon one of its horns. The mayor nods.%SPEECH_ON%Quite good, sellsword.%SPEECH_OFF%%They_employer% fetches your promised reward. | %employer% is shocked at your return, and shocked at the schrat's remains which you have brought upon %their_employer% doorstep. %They_employer% looks down at it, ever incredulous as to its source. Like a cat pawing at a bug's shorn wings %they_employer% rummages the pile with %their_employer% foot.%SPEECH_ON%I'd no imagination of you bringing these back, but damned if you didn't find and kill those bastard trees. Well, I'll fetch your reward.%SPEECH_OFF%%They_employer% brings you the contracted coin as promised. | %employer% is running a carver down the arm of a wooden chair when you find %them_employer%. %They_employer% looks up at your arrival and you present the remains of a schrat. The %person_employer% gets up and takes a piece, coming to sit in %their_employer% chair to get a good look at it, but %their_employer% chair blows apart beneath his arse and claps the boards against the ground with a tremendous clatter as if %their_employer% original designs all along were to export a great cacophony. %employer% throws %their_employer% tools in a fit.%SPEECH_ON%By the gods I'll, well, I'd best not make myself a savage and threaten them. Suppose doing that got me to this state in the first place.%SPEECH_OFF%You nod, stating it's unwise to anger the old gods. You also suggest that it is unwise to let a sellsword go unpaid for his work. The mayor jumps to %their_employer% feet and runs to get a satchel of coin.%SPEECH_ON%Of course, mercenary! You need not lecture me on such matters!%SPEECH_OFF% | %employer% is found beneath a copse of trees. %They're_employer% got %their_employer% hands over %their_employer% belly and %they're_employer% staring at the sky. A smile crosses %their_employer% face and %they_employer% points up at a cloud as though someone should be beside %them_employer% to witness, but %they're_employer% all by %themselves_employer% and says nothing. You throw a chunk of schrat at %their_employer% feet and ask if %they_employer% has your payment. %They_employer% turns over a satchel that had heretofore gone unseen.%SPEECH_ON% A couple of lumberjacks saw you in battle with them and told me the tale, already. I'd not thought the schrats entirely real. Deadly trees seem like a superstition for children, but I suppose I've things to learn yet. Good work, sellsword.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_62.png[/img]{Вы застаёте %employer% за вырезанием деревянной игрушки. Он сдувает стружку со стола и смахивает опилки с пальцев. Он ставит игрушку на ножки — она изображает рыцаря, объевшегося сладостей, — но та тут же падает. Вздохнув, он поворачивается к вам за помощью. Вы втаскиваете в комнату голову лешего и даёте ей покачаться на полу, пока она не уляжется на один из рогов. Мэр кивает.%SPEECH_ON%Неплохо, наёмник.%SPEECH_OFF%Он приносит обещанную награду. | %employer% изумлён вашим возвращением и останками лешего, которые вы принесли к его порогу. Он смотрит на них вниз, всё ещё не веря, откуда это взялось. Словно кошка, трогающая обрубленные крылья жука, он роется в куче ногой.%SPEECH_ON%Я и представить не мог, что вы это принесёте, но будь я проклят, если вы не нашли и не убили эти чёртовы деревья. Что ж, сейчас принесу вашу награду.%SPEECH_OFF%Он приносит вам обещанные по контракту монеты. | %employer% проводит стамеской по подлокотнику деревянного кресла, когда вы находите его. Он поднимает взгляд при вашем появлении, и вы предъявляете останки лешего. Этот человек встаёт, берёт кусок и садится в своё кресло, чтобы хорошенько его рассмотреть, но кресло разлетается у него под задницей, и доски с грохотом бьются о землю, словно изначально было задумано произвести великую какофонию. %employer% в припадке швыряет инструменты.%SPEECH_ON%Клянусь богами, я... ну, лучше мне не уподобляться дикарю и не грозить им. Полагаю, именно это и привело меня в такое состояние.%SPEECH_OFF%Вы киваете, замечая, что гневить старых богов неразумно. А ещё вы намекаете, что неразумно оставлять наёмника без платы за работу. Мэр вскакивает на ноги и бежит за кошелем монет.%SPEECH_ON%Разумеется, наёмник! Не нужно читать мне нотации о таких вещах!%SPEECH_OFF% | %employer% лежит под рощицей деревьев. Он заложил руки на живот и смотрит в небо. Улыбка трогает его лицо, и он указывает вверх на облако, словно кто-то должен быть рядом и засвидетельствовать, но он совсем один и ничего не говорит. Вы бросаете кусок лешего к его ногам и спрашиваете, есть ли у него ваша плата. Он протягивает кошель, который до этого не был заметен.%SPEECH_ON%Пара лесорубов видела вас в бою с ними и уже рассказала мне эту историю. Я не думал, что лешие вообще существуют. Деревья-убийцы кажутся детским суеверием, но, полагаю, мне ещё есть чему поучиться. Хорошая работа, наёмник.%SPEECH_OFF%}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\hunting_serpents_contract.nut
     // context: hunting_serpents_contract.o.create.m.Name
@@ -45791,96 +45790,95 @@ local pairs = [
     // context: hunting_webknechts_contract.o.create.m.Name
     {
         en = "Scuttling Horrors"
-        ru = ""
+        ru = "Ползучие ужасы"
     }
     // context: hunting_webknechts_contract.o.create.m.DescriptionTemplates
     {
         en = "Townsfolk are reporting a swarm of skittering monstrosities is nearby, taking children and dogs and the like."
-        ru = ""
+        ru = "Горожане сообщают, что неподалёку завелось скопище шныряющих чудовищ, которые утаскивают детей, собак и всё в этом роде."
     }
     // context: hunting_webknechts_contract.o.create.m.DescriptionTemplates
     {
         en = "Spiders. Fark, you hate Spiders."
-        ru = ""
+        ru = "Пауки. Чёрт побери, как же вы ненавидите пауков."
     }
     // context: hunting_webknechts_contract.o.create.m.DescriptionTemplates
     {
         en = "The forest is alive with danger, as horrifyingly large spiders weave deadly traps among the trees."
-        ru = ""
+        ru = "Лес полон опасностей: чудовищно огромные пауки плетут смертельные ловушки среди деревьев."
     }
     // context: hunting_webknechts_contract.o.create.m.DescriptionTemplates
     {
         en = "Venturing into the forest means facing the silent menace of web spiders, whose intricate webs ensnare the unwary."
-        ru = ""
+        ru = "Отправиться в лес — значит столкнуться с безмолвной угрозой пауков-ткачей, чьи замысловатые сети опутывают неосторожных."
     }
     // context: hunting_webknechts_contract.o.create.m.DescriptionTemplates
     {
         en = "Life in the village is currently overshadowed by the spider threat, as the arachnids weave their deadly webs among the houses and fields."
-        ru = ""
+        ru = "Жизнь в деревне сейчас омрачена угрозой пауков: эти членистоногие плетут свои смертоносные сети среди домов и полей."
     }
     // context: hunting_webknechts_contract.o.create.m.DescriptionTemplates
     {
         en = "In the quiet of night, spiders descend upon the village, spinning their deadly traps and creeping into homes."
-        ru = ""
+        ru = "В тишине ночи пауки спускаются на деревню, расставляя смертельные ловушки и заползая в дома."
     }
     // context: hunting_webknechts_contract.o.create.m.DescriptionTemplates
     {
         en = "The village is besieged by monstrous spiders, their scuttling numbers apparently growing with each passing day."
-        ru = ""
+        ru = "Деревня осаждена чудовищными пауками, и с каждым днём их шныряющее полчище, по-видимому, растёт."
     }
     // context: hunting_webknechts_contract.o.create.m.DescriptionTemplates
     {
         en = "The forest is home to a new danger: webknechts, whose silky threads are stretching across the trees like a lethal net."
-        ru = ""
+        ru = "В лесу появилась новая опасность — сетеплёты, чьи шелковистые нити тянутся между деревьями, словно смертоносная сеть."
     }
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{%employer% waves you into %their_employer% room. You notice that there are pitchfork-armed men keeping vigilant watch by means of grimly staring out %their_employer% windows, though one of these fellows is clearly asleep against the wall. You ask the settlement's mayor what it is %they_employer% wants. %They_employer% gets to the point.%SPEECH_ON%Townsfolk in the hinterland are reporting monstrosities taking children and dogs and the like. Now I don't mean to give leeway to paranoia and superstition, but it sounds an awful lot like these reports are talking about spiders. Webknechts as my father would call 'em, and if it's true then it is likely they've a nest in these parts and I need you to find and destroy it. Are you interested, sellsword?%SPEECH_OFF% | You find %employer% stretching a cobweb between two forks. %They_employer% turns one of the utensils and wraps the webbing around a twine. Sighing, %they_employer% finally looks at you.%SPEECH_ON%I've little mind to bring sellswords to these parts, but I'm at my wit's end here. Enormous spiders are afoot, stealing livestock, pets. One lady reported her infant taken from the crib, all there being a pit of webbing where it slept. I need these horrid creatures taken care of, their nest destroyed. With proper incentive, would you be interested?%SPEECH_OFF% | You come to %employer% and your shadow alone startles the %person_employer%. %They_employer% sits up straight at %their_employer% desk and nods.%SPEECH_ON%Ah, I got the fits. No mind to your being here, sellsword, though you're scary enough, but word around these parts is that large spiders are afoot. I've reason to believe the stories, being that I'd gone to a farmstead and seen the large webbings and the devoured livestock. I need a man privy to absolute violence, speaking to you here, and I need such a man to find the nest of monsters and put them to an end. Are you interested?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{%employer% машет вам рукой, приглашая в свои покои. Вы замечаете, что люди с вилами несут бдительную стражу, мрачно глядя в окна, хотя один из них явно спит, прислонившись к стене. Вы спрашиваете мэра поселения, чего он хочет. Он сразу переходит к делу.%SPEECH_ON%Жители окрестных земель сообщают, что чудовища утаскивают детей, собак и всё в этом роде. Я не хочу потакать паранойе и суевериям, но такие рассказы очень уж похожи на россказни о пауках. Сетеплёты — так их называл мой отец, — и если это правда, то, скорее всего, где-то здесь у них есть гнездо, и мне нужно, чтобы вы нашли и уничтожили его. Вам интересно, наёмник?%SPEECH_OFF% | Вы застаёте %employer% за растягиванием паутины между двумя вилками. Он поворачивает одну из них и наматывает паутину на бечёвку. Вздохнув, он наконец смотрит на вас.%SPEECH_ON%Я мало расположен приглашать наёмников в эти края, но я уже на пределе. Кругом огромные пауки, крадут скот, домашних животных. Одна женщина рассказала, что её младенца утащили из колыбели — там, где он спал, осталась лишь яма в паутине. Мне нужно, чтобы с этими ужасными тварями разобрались, а их гнездо уничтожили. Если стимул будет подходящим, вам это интересно?%SPEECH_OFF% | Вы приходите к %employer%, и одна лишь ваша тень заставляет его вздрогнуть. Он выпрямляется за столом и кивает.%SPEECH_ON%Ах, меня пробирает дрожь. Ничего, что вы здесь, наёмник, хоть вы и достаточно жутковаты, но в здешних краях говорят, что объявились большие пауки. У меня есть основания верить этим историям: я заходил на одну ферму и видел огромные сети и съеденный скот. Мне нужен человек, способный на абсолютное насилие, — это я сейчас к вам обращаюсь, — и мне нужно, чтобы такой человек нашёл гнездо чудовищ и покончил с ними. Вам интересно?%SPEECH_OFF%}"
     }
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]{You stumble across a dead cow with its flesh sucked to its very bones, yet its hide does not carry any sign of being sundried. %randombrother% crouches and runs %their_randombrother% finger among a number of puncture wounds. %They_randombrother% nods.%SPEECH_ON%The work of a webknecht, no doubt to it. I'd say they poisoned it and then fed upon its paralyzed body. And a fresh corpse means they're close...%SPEECH_OFF% | You find a webbed corpse leaning against a lone tree. You slash the filaments away. A child's body slips out and crumples to the ground. Its face is tight to the bone, a pallid skull with the eyeballs peeking from deep in the sockets. The tongue is equally receded and there's hardly a nose at all. %randombrother% spits and nods.%SPEECH_ON%Alright. We're close. Rather, they're close. If it's solace to you folks, the boy died prior to this here state of being. Webknechts bring poison with their puncturing and no kid would stand to survive it long.%SPEECH_OFF%Well that's good. Time for the men to find these monsters. | You find a lad hiding beneath an upturned wheelbarrow. He refuses to come out, his tiny head staring out from the shelter like a pearl from a clamshell. You ask what he's doing. He frantically explains that he's hiding from the spiders and that you should go.%SPEECH_ON%Getcher own barrow. This here's mine.%SPEECH_OFF% Brandishing your sword, you tell him that it's the spiders you're looking for. The boy stares at you. He nods.%SPEECH_ON%That's a right goddam bad idea, sir. And no, I ain't a clue where'd they gone to. I was here with a caravan and do you see a caravan? No that's right you damn don't cause they all spider salad now, so git before they see you speaking to me!%SPEECH_OFF%The barrow clatters closed. You've no mind to lift it back up, though you do give it a good kick as you depart.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]{Вы натыкаетесь на мёртвую корову, чья плоть высосана до самых костей, но шкура не носит ни следа солнечного иссушения. %randombrother% приседает и проводит пальцем по нескольким колотым ранам. Он кивает.%SPEECH_ON%Работа сетеплёта, без сомнения. Я бы сказал, они отравили её, а затем пировали на парализованном теле. А свежий труп значит, что они близко...%SPEECH_OFF% | Вы находите труп, обмотанный паутиной, прислонившийся к одинокому дереву. Вы рассекаете нити. Детское тело выскальзывает и падает на землю. Лицо натянуто до костей — бледный череп с глазными яблоками, выглядывающими из глубины глазниц. Язык так же отступил, а носа почти нет. %randombrother% сплёвывает и кивает.%SPEECH_ON%Ладно. Мы близко. Вернее, это они близко. Если вам будет утешением, мальчик умер ещё до того, как стал таким. Сетеплёты впрыскивают яд вместе с уколом, и ни один ребёнок не выжил бы долго.%SPEECH_OFF%Что ж, это хорошо. Пора людям найти этих чудовищ. | Вы находите парнишку, прячущегося под перевёрнутой тачкой. Он отказывается вылезать; его маленькая голова выглядывает из укрытия, словно жемчужина из раскрытой раковины. Вы спрашиваете, что он делает. Он отчаянно объясняет, что прячется от пауков, и говорит, чтобы вы уходили.%SPEECH_ON%Заведи себе свою тачку. Эта — моя.%SPEECH_OFF%Обнажив меч, вы говорите, что ищете пауков. Мальчик смотрит на вас. Он кивает.%SPEECH_ON%Это чертовски плохая затея, сэр. И нет, я без понятия, куда они делись. Я был здесь с караваном, а вы видите караван? Нет, вот именно, чёрт возьми, не видите, потому что теперь они все паучьи салатики, так что уходите, пока они не увидели, что вы со мной разговариваете!%SPEECH_OFF%Тачка с грохотом захлопывается. У вас нет желания поднимать её снова, хотя на прощание вы отвешиваете ей хороший пинок.}"
     }
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_123.png[/img]{With the webknechts dispatched you have the company briefly search the creatures' nest, though the mercenaries are ordered to never wander alone. You muck about as well, %randombrother% at your side. Together, you spot a tree that's remarkably untouched by the webs. As you circle around, you find a knight's corpse leaning against its trunk. His hand rests atop a broken sword's pommel, the other hand is missing altogether, nothing but sleeve at the wrist with the mutilated arm couched at his belly. The corpse rests in a nest of its own making, a thicket of what look like spoiled rhubarb stalks and decayed carapaces, the broken bodies caverned and smelling of poison. %randombrother% nods.%SPEECH_ON%That's a right shame. I'd wager he would have made a sound addition to the %companyname%, whoever he was.%SPEECH_OFF%Indeed, it has all the look of a great fighter's end. You've mind to bury him, but you've no time. You tell %randombrother% to fetch what %they_randombrother% can from the corpse and to ready a return to %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_123.png[/img]{Когда сетеплёты перебиты, вы велите компании бегло обыскать их гнездо, но наёмникам приказано никогда не бродить в одиночку. Вы тоже копаетесь там, %randombrother% рядом с вами. Вместе вы замечаете дерево, на удивление нетронутое паутиной. Обходя его, вы находите труп рыцаря, прислонившийся к стволу. Одна рука лежит на рукояти сломанного меча, другая отсутствует целиком — только рукав на запястье, а изувеченная рука прижата к животу. Труп покоится в гнезде собственного изготовления — чаща из чего-то похожего на испорченные стебли ревеня и разложившиеся панцири, изломанные тела изъедены пещерами и пахнут ядом. %randombrother% кивает.%SPEECH_ON%Вот это жаль. Держу пари, он стал бы славным пополнением %companyname%, кем бы он ни был.%SPEECH_OFF%И впрямь, всё выглядит как конец великого воина. Вы не прочь его похоронить, но у вас нет времени. Вы велите %randombrother% забрать всё, что можно, с трупа и готовиться к возвращению к %employer%.}"
     }
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()._screen.start.List.push().text
     {
-        // text = "You gain a " + item.makeName()
         mode = "pattern"
-        en = "You gain a <item.makeName()>"
-        ru = ""
+        en = "You gain a <item:str>"
+        ru = "Вы получаете <item>"
     }
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Survivor"  // идентификатор экрана
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_123.png[/img]{The battle over, you find a %person_dude% dangling by webbing attached to %their_dude% feet. Half of %their_dude% body is bound in the filaments and more dangle from %their_dude% hip like a shredded dress. Seems the spiders deserted %them_dude% upon the %companyname%'s arrival. %They_dude% smiles at the sight of you.%SPEECH_ON%Hey there. Mercenaries ain't ya? Yeah I see it. You've no mind being here lest it was coin that brought ya, and you fought like bastards that'd been bet on. Absolute savages.%SPEECH_OFF%You ask the %person_dude% what you'll get for cutting %them_dude% down. %They_dude% turns %their_dude% head up, %their_dude% whole body then starting to swing about and at times twist %them_dude% away from you entirely. %They_dude% speaks, either to you or to whichever direction %they're_dude% facing.%SPEECH_ON%Aye, good question! Well, you may not see it here and now, but I'm a sellsword m'self, and wouldn't you know that my company and its captain all been done stringed up and consumed whole by them spiders! Cut me down and I've nowhere else better to go than your company. That is, if you'd have me.%SPEECH_OFF%You have the %person_dude% cut free and debate what to do before returning to %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_123.png[/img]{Бой окончен, и вы находите человека, болтающегося вниз головой в паутине, привязанной к его ногам. Половина его тела опутана нитями, а остальные свисают с бедра, словно изорванное платье. Похоже, пауки бросили его, когда подоспела %companyname%. Он улыбается при виде вас.%SPEECH_ON%Привет. Наёмники, да? Ага, вижу. Вы бы здесь не стояли, если бы не монеты, что привели вас, и дрались вы, как сущие ублюдки, на которых делали ставки. Дикари форменные.%SPEECH_OFF%Вы спрашиваете, что получите за то, что перережете его. Он запрокидывает голову, и всё тело начинает раскачиваться, порой отворачивая его от вас целиком. Он говорит — то ли вам, то ли туда, куда обращено его лицо.%SPEECH_ON%Ага, хороший вопрос! Ну, сейчас вы этого, может, и не видите, но я и сам наёмник, и, как нарочно, мою компанию и её капитана всех перепутали и сожрали целиком те пауки! Разрежьте меня, и мне некуда будет пойти, кроме вашей компании. То есть если вы меня возьмёте.%SPEECH_OFF%Вы велите освободить его и раздумываете, что делать, прежде чем вернуться к %employer%.}"
     }
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()._screen.start.Contract.m.Dude.getBackground().m.RawDescription
     {
         en = "You found %name% dangling from a tree, the sellsword the last survivor of a mercenary band sent to kill webknechts. %They% joined the company after you rescued %them%."
-        ru = ""
+        ru = "Вы нашли %name% — наёмника, последнего выжившего из отряда, отправленного убить сетеплётов. Он присоединился к компании после того, как вы спасли его."
     }
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()._screen.start.Contract.m.Dude.worsenMood()
     {
         en = "Lost %their% previous company to webknechts"
-        ru = ""
+        ru = "Потеря прежней компании из-за сетеплётов"
     }
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()._screen.start.Contract.m.Dude.worsenMood()
     {
         en = "Almost consumed alive by webknechts"
-        ru = ""
+        ru = "Едва не был съеден заживо сетеплётами"
     }
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_85.png[/img]{%employer% meets you at the town entrance and there's a crowd of folks beside %them_employer%. %They_employer% welcomes you warmly, stating %they_employer% had a scout following you who saw the whole battle unfold. After %they_employer% hands you your reward, the townsfolk come forward one by one, many of them reluctant to stare a sellsword in the eyes, but they offer a few gifts as thanks for relieving them of the webknecht horrors. | You have to track down %employer%, ultimately finding the %person_employer% in a stable livery with a peasant girl. %They_employer% saws upward from the hay, startling the horses which whinny and stamp their feet. Half-dressed, the %person_employer% states %they_employer% already has your pay and forks it over. Eyeing you eyeing the girl, %they_employer% then starts to grab whatever's in reach, including from the saddlebags of stabled mounts, and hands them over.%SPEECH_ON%The, uh, townsfolk also sought to pitch in. You know, as thanks.%SPEECH_OFF%Right. For further 'thanks' you ask if %they_employer%'ll give you whatever's in a nearby satchel. | %employer% welcomes you back with a great clap and rub of %their_employer% hands, as though you'd just brought in a turkey and not the horrifying evidence of your victory. After paying you the agreed reward, you hear some surprising news. The mayor states that the estate of a lost townsman could not be properly divvied up and, as further thanks, you're free to take what's left of it.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_85.png[/img]{%employer% встречает вас у входа в город, и рядом с ним толпится народ. Он тепло приветствует вас и говорит, что следопыт следовал за вами и видел, как разворачивался весь бой. После того как он вручает вам награду, горожане подходят по одному, многие из них не решаются смотреть наёмнику в глаза, но приносят несколько подарков в благодарность за избавление от ужасов сетеплётов. | Вам приходится разыскивать %employer%, и в конце концов вы находите его в конюшне с крестьянской девушкой. Он вылезает из сена, потревожив лошадей, которые ржут и бьют копытами. Полуодетый, он говорит, что ваша плата уже при нём, и вручает её. Заметив, что вы смотрите на девушку, он начинает хватать всё, что попадается под руку, в том числе из седельных сумок стоящих в конюшне лошадей, и отдаёт вам.%SPEECH_ON%Го... то есть горожане тоже хотели внести свою лепту. Ну, знаете, в благодарность.%SPEECH_OFF%Ясно. В качестве дальнейшей 'благодарности' вы спрашиваете, не даст ли он вам то, что лежит в ближайшей сумке. | %employer% встречает вас обратно с громким хлопком и потиранием рук, словно вы принесли ему индейку, а не ужасающие доказательства вашей победы. После выплаты оговорённой награды вы слышите неожиданную новость. Мэр сообщает, что имущество погибшего горожанина не удалось толком поделить, и в качестве дополнительной благодарности вы можете взять то, что от него осталось.}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\intercept_raiding_parties_contract.nut
     // context: intercept_raiding_parties_contract.o.create.m.Name
@@ -72809,144 +72807,140 @@ local pairs = [
     // context: legend_hunting_basilisks_contract.create.m.Name
     {
         en = "Basilisk Infestation"
-        ru = ""
+        ru = "Нашествие василисков"
     }
     // context: legend_hunting_basilisks_contract.create.m.DescriptionTemplates
     {
         en = "An ominous clucking floats across the fields at dawn. Locals tell tales of a bloodthirsty beast standing taller than a man."
-        ru = ""
+        ru = "На рассвете над полями разносится зловещее кудахтанье. Местные рассказывают о кровожадном звере ростом выше человека."
     }
     // context: legend_hunting_basilisks_contract.create.m.DescriptionTemplates
     {
         en = "Underestimate these giant chickens at your peril. A single one can either kill or feed an entire company."
-        ru = ""
+        ru = "Недооценивать этих гигантских кур — на свой страх и риск. Одна такая может либо убить, либо прокормить целую компанию."
     }
     // context: legend_hunting_basilisks_contract.create.m.DescriptionTemplates
     {
         en = "With eyes that shine like burning coals and a bawk that chills the blood, a basilisk is not to be trifled with."
-        ru = ""
+        ru = "С глазами, горящими, словно раскалённые угли, и криком, леденящим кровь, василиск — не та тварь, с которой стоит связываться."
     }
     // context: legend_hunting_basilisks_contract.create.m.DescriptionTemplates
     {
         en = "The thick plumage provides formidable protection against weapons and spells, making it a challenging adversary."
-        ru = ""
+        ru = "Густое оперение обеспечивает внушительную защиту от оружия и заклинаний, что делает его трудным противником."
     }
     // context: legend_hunting_basilisks_contract.create.m.DescriptionTemplates
     {
         en = "Powerful pecks and thrashing wings create a whirlwind of destruction that can quickly incapacitate unwary adventurers."
-        ru = ""
+        ru = "Мощные удары клювом и хлещущие крылья создают вихрь разрушения, который может быстро вывести из строя неосторожных искателей приключений."
     }
     // context: legend_hunting_basilisks_contract.create.m.DescriptionTemplates
     {
         en = "Beware the deceptively agile movements, for its powerful talons can shred armor and flesh alike with ease."
-        ru = ""
+        ru = "Остерегайтесь обманчиво ловких движений: его мощные когти с лёгкостью разрывают и броню, и плоть."
     }
     // context: legend_hunting_basilisks_contract.create.m.DescriptionTemplates
     {
         en = "The reports could be dismissed as a fever dream, if not for the corpses left behind."
-        ru = ""
+        ru = "Этим сообщениям можно было бы не придавать значения, списав на горячечный бред, если бы не оставленные тушки."
     }
     // context: legend_hunting_basilisks_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
-        // "Hunt down basilisks in the woods around " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Hunt down basilisks in the woods around <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Hunt down basilisks in the woods around <home:str>"
+        ru = "Выследить василисков в лесах вокруг <home>"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{%employer% sinks into their chair and stares through you. Peasants with pitchforks swan around outside, voices are raised beyond the window and then start to dissipate moments later. %employer% runs their hands through their hair and meets your gaze. %SPEECH_ON%I have been in talks with the leaders of that mob outside for the best part of the day. Their crops are trampled, stolen or half eaten in their fields. Some even say their livestock has gone missing.%SPEECH_OFF% They rise from the chair and move towards the window. %SPEECH_ON%They want me to replace everything they lost, Sellsword. But the best I can do is put an end to it. Some of these madmen claim chickens larger than a man swallowed their lambs whole. I don't care who or what has been doing this, but make sure you put an end to it.%SPEECH_OFF% %employer% turns to face you. %SPEECH_ON%Do I have your interest, Sellsword?%SPEECH_OFF% | A group of men leave a much finer building than any of them could possibly claim ownership to combined, they are dressed in clothes clearly not worn often, the fine cloth contrasting horribly against their sun-blotched skin and calloused hands. They move past %companyname% spitting curses and fighting amongst themselves. You enter the building and there %employer% sits, sipping wine and leafing through parchment papers. They speak to you without acknowledging your presence. %SPEECH_ON%I don't doubt you saw that miserable bunch that just left. Those simple fools claim that a giant chicken swallowed their dog whole and trampled their crops. Tosh! To me, Sellsword, it sounds like your standard corpse-eater or perhaps some kind of elaborate brigand scheme to frighten us.%SPEECH_OFF% They move some papers into a new pile and produce a bag of crowns from a draw, seemingly with rehearsed effort. Their tone becomes more moody and disapproving. %SPEECH_ON%I keep a rainy day fund for these things, whatever the problem is - fix it and it's yours.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{%employer% погружается в своё кресло и смотрит сквозь вас. Снаружи расхаживают крестьяне с вилами, за окном раздаются громкие голоса, а мгновение спустя начинают стихать. %employer% проводит руками по волосам и встречает ваш взгляд. %SPEECH_ON%Я почти весь день беседовал с предводителями этой толпы снаружи. Их посевы потоптаны, украдены или наполовину съедены на полях. Некоторые даже говорят, что у них пропал скот.%SPEECH_OFF% Он поднимается из кресла и подходит к окну. %SPEECH_ON%Они хотят, чтобы я возместил всё, что они потеряли, наёмник. Но лучшее, что я могу сделать, — положить этому конец. Некоторые из этих безумцев утверждают, что курицы больше человека проглотили их ягнят целиком. Мне всё равно, кто и что это делает, но позаботьтесь положить этому конец.%SPEECH_OFF% %employer% поворачивается к вам. %SPEECH_ON%Вам это интересно, наёмник?%SPEECH_OFF% | Группа мужчин выходит из здания, куда более роскошного, чем все их владения вместе взятые. Они одеты в явно нечасто надеваемую одежду, и тонкая ткань ужасно контрастирует с их обожжённой солнцем кожей и мозолистыми руками. Проходя мимо %companyname%, они сплёвывают проклятия и препираются между собой. Вы входите в здание, и там сидит %employer%, потягивая вино и перелистывая пергаменты. Он говорит с вами, не удостаивая вашего присутствия взглядом.%SPEECH_ON%Не сомневаюсь, вы видели эту жалкую шайку, что только что ушла. Эти простаки утверждают, что гигантская курица проглотила их собаку целиком и потоптала посевы. Вздор! По мне, наёмник, это похоже на обычного падальщика или, быть может, на хитроумную уловку разбойников, чтобы нас напугать.%SPEECH_OFF%Он перекладывает бумаги в новую стопку и достаёт из ящика мешок крон, явно с заученным усилием. Его тон становится более угрюмым и неодобрительным.%SPEECH_ON%Я держу на такие дела запас на чёрный день; что бы там ни было за проблемой — решите её, и монеты ваши.%SPEECH_OFF%}"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{How many crowns can you muster? | Let's talk pay. | Let's talk crowns.}"
-        ru = ""
+        ru = "{Сколько крон вы можете наскрести? | Давайте поговорим об оплате. | Давайте поговорим о кронах.}"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{I'd prefer to hunt smaller chickens.}"
-        ru = ""
+        ru = "{Я бы предпочёл поохотиться на кур поменьше.}"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]{You smell it before you see it, but you still almost trip over the half decomposed carcass of a giant bird. %randombrother% is not so lucky, and trips over the wing to disturb a flurry of flies and worms. %SPEECH_ON%Farkin' 'ell%SPEECH_OFF% As they brush the slime from their boots, you notice the sheer size of this monster and the pointed beak which is still sharp enough cut your hand on. The eyes have been picked out and the feathers are ruined - what meat remains has spoiled here in the heat on the forest floor. | %companyname% traipses further into the woods, part of the land far from the eyes and care of men. A large nest, much larger than that of what you are hunting, lies in a ditch below a thick treeline. Bones of large animals and men litter the nest and surrounding area - some remains are crushed or torn apart while others are only missing hands or feet. %randombrother% picks through the remains %SPEECH_ON%Lizard nest. Not what we're here for, long gone by the looks of things...%SPEECH_OFF% You noticed some eggs within the nest differ slightly in size and shape. | You come across a ditch that is filled with a stagnant pool of filth and remains. Various corpses of both animal and man litter this place, some obviously dragged dead while others were more more alive.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]{Вы чуете запах раньше, чем видите, но всё равно едва не спотыкаетесь о наполовину разложившуюся тушу гигантской птицы. %randombrother% повезло меньше: он спотыкается о крыло и вспугивает тучу мух и червей.%SPEECH_ON%Чёрт побери!%SPEECH_OFF%Пока он счищает слизь с сапог, вы замечаете огромные размеры этого монстра и острый клюв, которым всё ещё можно порезать руку. Глаза выклеваны, перья испорчены — то мясо, что осталось, уже протухло здесь, на жаре, на лесной подстилке. | %companyname% углубляется в лес — в край, далёкий от глаз и забот людей. В ложбине под густой кромкой леса лежит большое гнездо, куда крупнее того, что принадлежало бы вашей добыче. Кости крупных зверей и людей усеивают гнездо и окрестности: одни останки раздавлены или разорваны, у других не хватает лишь кистей или ступней. %randombrother% перебирает останки.%SPEECH_ON%Гнездо ящериц. Не то, за чем мы пришли, и, судя по виду, давно опустело...%SPEECH_OFF%Вы замечаете, что некоторые яйца в гнезде немного отличаются размером и формой. | Вы натыкаетесь на канаву, заполненную стоячей жижей и останками. Здесь валяются трупы разных животных и людей: некоторых явно притащили уже мёртвыми, а другие, похоже, были вполне живы.}"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Keep your eyes peeled."
-        ru = ""
+        ru = "Смотрите в оба."
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_44.png[/img]{Breaking through the brush, you are met with absolute bedlam from the beasts - who are currently chasing one another around their nests and occasionally engaging in acts of opportunistic murder of their smaller kind. The smell is a mixture of a butcher's market and tavern vomit. Some of the larger and battle-scarred basilisks have no concern of their surroundings and are safety tucked in their nests woven of branches, bones and filth. Some eggs have hatched recently while others appear to be smashed or crushed. Whatever the case, these monsters have been here for some time and will be more than willing to defend their nests. | Traversing a slope downwards, you fall into a shallow puddle of mud and filth. As you crawl out, you snap a femur of a deer carcass strewn out at the pool's edge.\n\n For a moment, the woods fall silent. Then in the distance you feel long and heavy strides becoming louder each second... | You make an effort to move through the mire of filth left behind by these animals, you wish it were mud, but the smell would suggest otherwise. %randombrother% falls into a deeper patch and lets out a curse as they recover. After a moment, the forest comes alive with shrieking and calling all around you. Whatever element of surprise you had is gone now...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_44.png[/img]{Пробиваясь сквозь кусты, вы застаёте сущий бедлам из тварей: они гоняются друг за другом вокруг своих гнёзд и порой при случае убивают более мелких сородичей. Запах — смесь мясного рынка и таверного блева. Некоторые из крупных, покрытых боевыми шрамами василисков не обращают внимания на окружение и спокойно устроились в гнёздах, сплетённых из веток, костей и грязи. Одни яйца недавно вылупились, другие, судя по виду, разбиты или раздавлены. Как бы то ни было, эти чудовища здесь уже какое-то время и будут более чем готовы защищать свои гнёзда. | Спускаясь по склону, вы падаете в неглубокую лужу грязи и нечистот. Выбираясь, вы ломаете бедренную кость оленьего трупа, валяющегося у края лужи.\n\n На миг лес затихает. Затем вдали вы слышите долгие тяжёлые шаги, которые с каждой секундой становятся громче... | Вы изо всех сил пробираетесь через жижу нечистот, оставленную этими тварями; вы бы предпочли, чтобы это была грязь, но запах подсказывает обратное. %randombrother% проваливается в место поглубже и, выбираясь, разражается проклятием. Спустя мгновение лес вокруг вас оживает криками и воплями. Какое бы преимущество внезапности у вас ни было, оно исчезло...}"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_128.png[/img]{The cackling and screams die down as the remaining basilisks retreat into the woods, tackling and attacking each other to create distractions as they go. Feathers, gore and the wafting smell of warm birdshit assaults your senses. You didn't get all of them, but you'd like to think that their descendants of those that got away will tell stories of how you massacred their ancestors.\n\n You make extra effort to burn the nests and smash the eggs for good measure.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_128.png[/img]{Кудахтанье и крики стихают, когда оставшиеся василиски отступают в лес, сбивая и атакуя друг друга, чтобы отвлечь внимание. Перья, кровь и дурманящий запах тёплого птичьего помёта обрушиваются на ваши чувства. Вы перебили не всех, но вам нравится думать, что потомки тех, кто сбежал, будут рассказывать истории о том, как вы вырезали их предков.\n\n Вы прилагаете особые усилия, чтобы сжечь гнёзда и раздавить яйца для верности.}"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Let's be done with this, we have crowns to collect."
-        ru = ""
+        ru = "Давайте закончим с этим, нам ещё получать кроны."
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_128.png[/img]{With the battle over, the screeching dies down and %companyname% finishes off the wounded basilisks. Some of them are barely ruined at all, and provide some additional feathers. They look valuable and you wonder if you could fashion something out of them...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_128.png[/img]{Когда бой окончен, визг стихает, и %companyname% добивает раненых василисков. Некоторые из них почти не повреждены и дают немного дополнительных перьев. Они выглядят ценными, и вы задумываетесь, нельзя ли что-нибудь из них смастерить...}"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Back to %townname%!"
-        ru = ""
+        ru = "Обратно в %townname%!"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_128.png[/img]{After the noise of battle dies down and the smell rises, you notice a discarded and broken bow stamped into the mud at the edge of the nest clearing. A smaller basilisk has met it's end courtesy of several arrows firmly placed in it's skull. A tree branch cracks and above you, a hunter in tattered clothes and various wounds smiles down upon you as if they were a mocking, filthy angel. %SPEECH_ON%Much faster then they look, eh?%SPEECH_OFF% The tree they have claimed is pocked with deep gouges and claw marks from every angle, only abruptly ending a few feet up the trunk. The anger of each strike is so fierce that it almost seems as if the objective was to bring the tree itself down. %SPEECH_ON%Got the smaller one but that only made the bigger ones more angry. Meat is good if you know where to cut and there's plenty of it... say, you got room for one more?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_128.png[/img]{Когда шум битвы стихает и поднимается запах, вы замечаете брошенный и сломанный лук, вдавленный в грязь на краю поляны с гнездом. Василиск поменьше нашёл свой конец благодаря нескольким стрелам, прочно засевшим в его черепе. Трещит ветка, и над вами, улыбаясь, глядит охотник в рваной одежде и с множеством ран, словно насмешливый, грязный ангел.%SPEECH_ON%Они куда быстрее, чем кажутся, а?%SPEECH_OFF%Дерево, на которое он забрался, покрыто глубокими бороздами и следами когтей со всех сторон, которые резко обрываются в нескольких футах над стволом. Ярость каждого удара так сильна, что кажется, будто целью было свалить само дерево.%SPEECH_ON%Мелкого-то я достал, но от этого большие только сильнее разозлились. Мясо хорошее, если знаешь, где резать, и его тут вдоволь... Слушай, местечко для ещё одного у тебя найдётся?%SPEECH_OFF%}"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Welcome to the company!"
-        ru = ""
+        ru = "Добро пожаловать в компанию!"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "You'll have to find your luck elsewhere."
-        ru = ""
+        ru = "Придётся поискать удачу в другом месте."
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().start.Contract.m.Dude.getBackground().m.RawDescription
     {
         en = "You found %name% cornered by basilisks in the woods where the hunter quickly became the hunted and climbed a tree to survive. While they jest about the situation with everyone else, you can't help but notice a simmering anger whenever they see a coup of chickens."
-        ru = ""
+        ru = "Вы нашли %name% в лесу, где василиски загнали охотника в угол, и тому пришлось вскарабкаться на дерево, чтобы выжить. Хотя над этой историей вместе со всеми шутят, вы не можете не заметить закипающий гнев всякий раз, когда перед глазами появляется курятник."
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().start.Contract.m.Dude.worsenMood()
     {
         en = "Almost consumed alive by basilisks"
-        ru = ""
+        ru = "Едва не был съеден заживо василисками"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_85.png[/img]{%employer% greets you as you enter the room. While they remain solemn their nose suggests otherwise. A decorated servant stands by with a bag of crowns, this is almost a ceremony of sorts. %SPEECH_ON%Well done Sellsword! We all appreciate you ridding us of these...what did you call them, Wellington?%SPEECH_OFF% The steward looks at %employer% sheepishly. %SPEECH_ON%Cockatrices, Sir.%SPEECH_OFF% Two guards look at one another at the doorway almost out of your view, grinning ear-to-ear. %SPEECH_ON%Thank you for your expertise here, Sellsword!%SPEECH_OFF% Before you can correct them, a coin bag arrives in your hands and you are quickly escorted out of the hall. A servant rapidly cleans the filth left in %companyname%'s wake.\n\n Some of the peasants bring you food and drink as further thanks before you leave.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_85.png[/img]{%employer% приветствует вас, когда вы входите в комнату. Лицо его остаётся торжественным, но нос говорит об обратном. Рядом стоит разодетый слуга с мешком крон — это почти что церемония.%SPEECH_ON%Отлично сработано, наёмник! Мы все признательны, что вы избавили нас от этих... как вы их назвали, Веллингтон?%SPEECH_OFF%Управляющий робко смотрит на %employer%.%SPEECH_ON%Кокатрисы, сэр.%SPEECH_OFF%Двое стражников у двери, почти вне вашего поля зрения, переглядываются, ухмыляясь во весь рот.%SPEECH_ON%Благодарю за ваши познания, наёмник!%SPEECH_OFF%Прежде чем вы успеваете их поправить, в руках у вас оказывается мешок с монетами, и вас поспешно выводят из зала. Слуга торопливо убирает грязь, оставленную после %companyname%.\n\n Некоторые крестьяне приносят вам еду и питьё в знак дальнейшей благодарности, прежде чем вы уходите.}"
     }
     // context: legend_hunting_basilisks_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of basilisks"
-        ru = ""
+        ru = "Избавил город от василисков"
     }
     // context: legend_hunting_basilisks_contract.onPrepareVariables._vars.push()
-    {
-        en = "beastslayer"
-        ru = ""
-    }
+    // en = "beastslayer"  // имя переменной шаблона
     // context: legend_hunting_basilisks_contract.spawnEnemies.party.setDescription()
     {
         en = "A stampede of basilisks hunting for food"
-        ru = ""
+        ru = "Стадо василисков, охотящихся за добычей"
     }
     // FILE: scripts\contracts\contracts\legend_hunting_coven_leader_contract.nut
     // context: legend_hunting_coven_leader_contract.create.m.Name
