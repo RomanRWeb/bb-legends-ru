@@ -72560,52 +72560,52 @@ local pairs = [
     // context: legend_deliver_money_contract.create.m.Name
     {
         en = "Treasury Transfer"
-        ru = ""
+        ru = "Перевод казны"
     }
     // context: legend_deliver_money_contract.create.m.DescriptionTemplates
     {
         en = "Shipments of coin between settlements can be dangerous, albeit lucrative work."
-        ru = ""
+        ru = "Перевозка монет между поселениями может быть опасной, хотя и прибыльной работой."
     }
     // context: legend_deliver_money_contract.create.m.DescriptionTemplates
     {
         en = "Transport the gold securely, profit from your delivery. Or get murdered along the way."
-        ru = ""
+        ru = "Доставьте золото в сохранности и получите прибыль за доставку. Или будьте убиты по дороге."
     }
     // context: legend_deliver_money_contract.create.m.DescriptionTemplates
     {
         en = "Transport a valuable consignment of coin securely, competitive compensation provided."
-        ru = ""
+        ru = "Безопасно перевезите ценный груз монет — предусмотрена достойная оплата."
     }
     // context: legend_deliver_money_contract.create.m.DescriptionTemplates
     {
         en = "Deliver a large shipment of coin to another settlement, with maximum security."
-        ru = ""
+        ru = "Доставьте крупную партию монет в другое поселение с максимальной охраной."
     }
     // context: legend_deliver_money_contract.create.m.DescriptionTemplates
     {
         en = "Express, armed delivery is certainly a specialist service you can provide."
-        ru = ""
+        ru = "Срочная вооружённая доставка — это определённо та специализированная услуга, которую вы можете предоставить."
     }
     // context: legend_deliver_money_contract.create.m.DescriptionTemplates
     {
         en = "Nobody wants this job, as the couriers on the last three shipments were all dead before they even made it halfway."
-        ru = ""
+        ru = "Эту работу никто не хочет: курьеры трёх последних партий погибли, не пройдя и половины пути."
     }
     // context: legend_deliver_money_contract.create.m.DescriptionTemplates
     {
         en = "From pickup to drop-off, secure the coin at all times and be on your guard."
-        ru = ""
+        ru = "От получения до сдачи охраняйте монеты всё время и будьте начеку."
     }
     // context: legend_deliver_money_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Deliver coins to %recipient% in %objective% about %days% to the %direction% by road. Do not spend it on the way."
-        ru = ""
+        ru = "Доставить монеты %recipient% в %objective% примерно через %days% в направлении %direction% по дороге. Не тратьте их в пути."
     }
     // context: legend_deliver_money_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Deliver cargo to %recipient% in %objective% about %days% to the %direction% by road"
-        ru = ""
+        ru = "Доставить груз %recipient% в %objective% примерно через %days% в направлении %direction% по дороге"
     }
     // context: legend_deliver_money_contract.createStates.m.States.push().update.Contract.setScreen()
     // en = "Mercenaries1"  // идентификатор экрана
@@ -72614,182 +72614,179 @@ local pairs = [
     // context: legend_deliver_money_contract.createStates.m.States.push().onRetreatedFromCombat.::World.FactionManager.getFaction(this.Contract.m.Destination.getFactions()[0]).addPlayerRelation()
     {
         en = "Failed to deliver cargo"
-        ru = ""
+        ru = "Не удалось доставить груз"
     }
     // context: legend_deliver_money_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Follow the thieves' tracks and return your cargo"
-        ru = ""
+        ru = "Пойти по следам воров и вернуть груз"
     }
     // context: legend_deliver_money_contract.createStates.m.States.push().update.Contract.setScreen()
     // en = "Thieves2"  // идентификатор экрана
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%employer% shoves a sizeable chest into your hands before he or you even says a word.%SPEECH_ON%This is the pay for a nearby merchant, I need to you deliver these crowns!%SPEECH_OFF%He looks at you seriously.%SPEECH_ON%I need that taken to %objective% where a man by the name of %recipient% is waiting for it. It may look small, but that chest is the pay for a whole company of merchants. You interested? Or is it a little too heavy for your arms?%SPEECH_OFF% | You find %employer% closing a small chest of coins. He quickly glances up, as though you might have been thieves.%SPEECH_ON%Sellsword! Thank you for coming.%SPEECH_OFF%He locks the chest quickly. Then he pats the chest a few times, even caresses it a little.%SPEECH_ON%This here cargo has to be delivered safely to %objective%. A man by the name of %recipient% is waiting for it. I do not believe the task will be easy, as the chest contains an investment in a new enterprise. There are people who'd go to great lengths to acquire this kind of coin, which is why I'm turning to a man of your... experiences. Are you interested in doing this for me?%SPEECH_OFF% | As you enter %employer%'s room one of his servants is fiddling with the lock on a small chest of coins.%SPEECH_ON%Good seeing you, sellsword. One moment, please. No, idiot, it's the other key!%SPEECH_OFF%His servant bumbles at a ring of keys, trying each one until finally finding the right one. Finished, he wipes the sweat off his brow and looks to you.%SPEECH_ON%I need this here chest delivered to %objective% about %days% %direction% by road. It's going to %recipient%, you know. Him. Alright, maybe you don't know him. What I do know is that this may not ordinarily be your line of work, but I'm willing to pay some serious crowns for you to see it through. That's your real business, right? Earning some crowns?%SPEECH_OFF% | %employer% folds his hands together when he sees you.%SPEECH_ON%This might be a strange question, but how interested are you in making a delivery for me?%SPEECH_OFF%You explain that, for the right price, such a journey would be a welcome departure from the usual killing and dying that goes on around you. The man claps his hands together.%SPEECH_ON%Excellent! Unfortunately, I don't expect it to be quite like that. It's of enough import to garner unsavory attention, which is why I'm looking to hire sellswords in the first place. It's going to %objective%, %days% or so %direction% of here by road, where a man by the name of %recipient% is waiting for it to fall into his hands. So, you see, this won't be the 'departure' you speak of, but it can be a fine payday if you're interested.%SPEECH_OFF% | %employer%'s men are standing around a chest of gold. Their employer shoos them away when he sees you.%SPEECH_ON%Welcome, welcome. Good seeing you. I'm in need of armed guards to have this here package delivered to a man by the name of %recipient% in %objective%. I reckon it's about %days% of travel for a company as your. How interested would you be in doing that for me?%SPEECH_OFF% | %employer%'s got his feet up on his table when you enter. He puts his hands behind his head, looking a little too relaxed for your tastes.%SPEECH_ON%Good tidings, captain. What say you take a leave from all that killing and dying.%SPEECH_OFF%He raises an eyebrow at your response, which is precisely none at all.%SPEECH_ON%Huh, I figured you'd jump on that opportunity. No matter, it was a lie: I need you to take a certain package to %recipient%, a fellow residing in %objective%. This cargo has undoubtedly garnered some ill-intentioned eyes which is why I need your men watching it for me. If you're interested, which you should be, let's talk numbers.%SPEECH_OFF% | %employer% welcomes you, waving you in.%SPEECH_ON%Very well, now that you're here, would you please shut the door behind you?%SPEECH_OFF%One of the man's guards pokes his head around the corner. You smile as you slowly shut him out. Turning around, you find %employer% walking toward a window. He stares out as he talks.%SPEECH_ON%I need something... it's a, uh, well you don't need to know what it is. I need this 'something' delivered to a fellow called %recipient%. He's waiting for it in %objective%. It's important that it actually gets there, important enough for an armed escort for %days% of travel, which is why I'm turning to you and your company. What say you, mercenary?%SPEECH_OFF% | Dim candles barely light the room enough for you to see, it's %employer% sitting behind his desk while his shadows dance on the walls by the tune of flickering lights.%SPEECH_ON%Would you lend your swords to me if I paid you good coin? I need {a small chest | an important investment | business starting funds} delivered safely to %recipient% in %objective%, about %days% of travel %direction% of here. Men have killed each other over this much coin, so you must be ready to defend it with your life.%SPEECH_OFF%He takes a pause, measuring your response.%SPEECH_ON%I will write a sealed letter with instructions to pay you as you deliver the item to my contact in %objective%. What say you?%SPEECH_OFF% | A servant bids you to wait for %employer%, who, he says, will be right with you. And so you wait, and wait, and wait. And finally, as you are about to leave for the second time, %employer% throws open the doors and rushes towards you.%SPEECH_ON%Who's this, again? The mercenary?%SPEECH_OFF%His assistant nods and %employer% sets on a smile.%SPEECH_ON%Oh most fortuitous to have you in %townname%, good captain!\n\nIt is imperative that some coin of mine reach %objective% as safely and quickly as possible. You are precisely who I need, for no common brigand would dare attack you and your men.\n\nYes, I'd like to hire you for escort. Make sure the crowns are delivered to %recipient%, no detours of course. Can we come to an understanding?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{%employer% всовывает вам в руки внушительный сундук, не успев сказать ни слова.%SPEECH_ON%Это плата для одного здешнего торговца, мне нужно, чтобы вы доставили эти кроны!%SPEECH_OFF%Он серьёзно смотрит на вас.%SPEECH_ON%Мне нужно доставить это в %objective%, где её ждёт человек по имени %recipient%. Может, он и выглядит маленьким, но в этом сундуке — плата за целую торговую компанию. Вам интересно? Или он слишком тяжёл для ваших рук?%SPEECH_OFF% | Вы застаёте %employer% закрывающим небольшой сундук с монетами. Он быстро поднимает взгляд, словно вы могли оказаться ворами.%SPEECH_ON%Наёмник! Спасибо, что пришли.%SPEECH_OFF%Он поспешно запирает сундук. Затем пару раз похлопывает его, даже немного поглаживает.%SPEECH_ON%Этот груз нужно в сохранности доставить в %objective%. Его ждёт человек по имени %recipient%. Не думаю, что задача будет лёгкой: в сундуке — вложение в новое предприятие. Есть люди, которые пойдут на многое, чтобы завладеть такими деньгами, поэтому я и обращаюсь к человеку с вашим... опытом. Вам интересно выполнить это для меня?%SPEECH_OFF% | Когда вы входите в комнату %employer%, один из его слуг возится с замком небольшого сундука с монетами.%SPEECH_ON%Рад вас видеть, наёмник. Минуточку, пожалуйста. Нет, идиот, это другой ключ!%SPEECH_OFF%Слуга путается со связкой ключей, пробуя каждый, пока наконец не находит нужный. Закончив, он вытирает пот со лба и смотрит на вас.%SPEECH_ON%Нужно доставить этот сундук в %objective% примерно через %days% в направлении %direction% по дороге. Он предназначен для %recipient%, знаете его? Его самого. Ладно, может, и не знаете. Я знаю одно: обычно это не ваша работа, но я готов заплатить немалые кроны, чтобы вы довели дело до конца. Ваш настоящий бизнес — это ведь заработок крон, верно?%SPEECH_OFF% | %employer% складывает руки вместе, увидев вас.%SPEECH_ON%Возможно, вопрос прозвучит странно, но насколько вам интересно выполнить для меня доставку?%SPEECH_OFF%Вы объясняете, что за подходящую цену такое путешествие станет желанной передышкой от обычного убийства и умирания вокруг. Мужчина хлопает в ладоши.%SPEECH_ON%Превосходно! К сожалению, я не ожидаю, что всё будет именно так. Это дело достаточно важное, чтобы привлечь недоброжелательное внимание, поэтому я и ищу наёмников. Груз отправляется в %objective%, примерно в %days% пути по дороге в направлении %direction% отсюда, где его ждёт человек по имени %recipient%. Так что, видите, это не та 'передышка', о которой вы говорите, но если вам интересно, день выдастся прибыльный.%SPEECH_OFF% | Люди %employer% стоят вокруг сундука с золотом. Наниматель отгоняет их, увидев вас.%SPEECH_ON%Добро пожаловать, добро пожаловать. Рад вас видеть. Мне нужны вооружённые охранники, чтобы доставить этот пакет человеку по имени %recipient% в %objective%. Полагаю, это примерно %days% пути для такой компании, как ваша. Насколько вам было бы интересно заняться этим для меня?%SPEECH_OFF% | %employer% закинул ноги на стол, когда вы входите. Он закладывает руки за голову и выглядит слишком расслабленным для вашего вкуса.%SPEECH_ON%Добрых вестей, капитан. Что скажете, если взять отпуск от всех этих убийств и смертей?%SPEECH_OFF%Он приподнимает бровь в ответ на вашу реакцию, которой нет вовсе.%SPEECH_ON%Хм, я думал, вы ухватитесь за такую возможность. Неважно, это была ложь: мне нужно, чтобы вы отнесли один пакет %recipient%, человеку, проживающему в %objective%. Этот груз, несомненно, уже привлёк недобрые взгляды, поэтому мне нужно, чтобы ваши люди присмотрели за ним. Если вам интересно — а вам должно быть интересно, — давайте обсудим цифры.%SPEECH_OFF% | %employer% приветствует вас и машет рукой, приглашая войти.%SPEECH_ON%Отлично, раз уж вы здесь, будьте добры закрыть за собой дверь?%SPEECH_OFF%Один из стражников высовывает голову из-за угла. Вы улыбаетесь, медленно закрывая дверь перед его носом. Обернувшись, вы видите, что %employer% подходит к окну. Он смотрит наружу, пока говорит.%SPEECH_ON%Мне нужно кое-что... это, э-э, ну, вам не обязательно знать, что именно. Мне нужно доставить это 'кое-что' человеку по имени %recipient%. Он ждёт его в %objective%. Важно, чтобы оно действительно туда прибыло — настолько важно, что для этого нужен вооружённый конвой на %days% пути, поэтому я и обращаюсь к вам и вашей компании. Что скажете, наёмник?%SPEECH_OFF% | Тусклые свечи едва освещают комнату настолько, чтобы вы могли разглядеть: %employer% сидит за столом, а его тени пляшут на стенах в такт мерцающим огням.%SPEECH_ON%Одолжите мне свои мечи, если я заплачу вам хорошей монетой? Мне нужно, чтобы вы в сохранности доставили {небольшой сундук | важное вложение | стартовый капитал для дела} %recipient% в %objective%, примерно в %days% пути в направлении %direction% отсюда. Люди убивали друг друга из-за такого количества монет, так что вы должны быть готовы защищать его ценой жизни.%SPEECH_OFF%Он делает паузу, оценивая ваш ответ.%SPEECH_ON%Я напишу запечатанное письмо с указанием заплатить вам, когда вы доставите груз моему человеку в %objective%. Что скажете?%SPEECH_OFF% | Слуга просит вас подождать %employer%, который, по его словам, сейчас к вам выйдет. И вот вы ждёте, ждёте и ждёте. Наконец, когда вы уже собираетесь уходить во второй раз, %employer% распахивает двери и бросается к вам.%SPEECH_ON%Кто это, напомните? Наёмник?%SPEECH_OFF%Его помощник кивает, и %employer% натягивает улыбку.%SPEECH_ON%О, как удачно, что вы в %townname%, добрый капитан!\n\nКрайне важно, чтобы некоторые мои монеты добрались до %objective% как можно безопаснее и быстрее. Вы именно тот, кто мне нужен, ибо ни один заурядный разбойник не осмелится напасть на вас и ваших людей.\n\nДа, я хотел бы нанять вас для сопровождения. Проследите, чтобы кроны были доставлены %recipient%, разумеется, без отклонений от маршрута. Мы можем прийти к соглашению?%SPEECH_OFF%}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Let's talk recompense. | What is the pay?}"
-        ru = ""
+        ru = "{Давайте обсудим вознаграждение. | Какова оплата?}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Not interested. | Our travels will not take us there for a while. | This is not the kind of work we're looking for.}"
-        ru = ""
+        ru = "{Не интересует. | Наши странствия ещё не скоро приведут нас туда. | Это не та работа, которую мы ищем.}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Title
     {
         en = "Along the road..."
-        ru = ""
+        ru = "По дороге..."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_07.png[/img]{While on the road, a band of well-armed men cross your path. | Marching toward %objective%, a few men interrupt your quiet travels, the clinky-clank of their weapons and armor filling the air as they step into formation. | Your travels, unfortunately, are not to be simple. A number of men have stepped out in front of you, clearly blocking your way. | Some armed and well armored men have come out to make something of a metal impasse. They look as though they intend to make sure you go no farther. | A few of the men come to a stop. You go to the front to figure out what is going on, only to see a line of well-armed men standing in %companyname%'s way. Well, this should be interesting.} The enemy lieutenant steps forward and pounds his chest with his fist clenched.%SPEECH_ON%{It is us, the %mercband%, that stand before you. Slayers of beasts beyond imagination, the last hope of this godsforsaken land! | The name is %mercband% and we're well known throughout this land as splitters of heads, drinkers of kegs and lovers of ladies! | 'Tis the legendary %mercband% standing before you. It is we, saviors of %randomtown% and slayers of the false king! | Behold my proud band, the %mercband%! We, who fought off a hundred orcs to save a city from certain doom. What have you to your name? | You're talking to a man of the %mercband%. No common brigand, foul greenskin, bag of coins or skirt ever escaped from us!}%SPEECH_OFF%After the man finishes his posturing and personal pontificating, he points at the cargo you are carrying.%SPEECH_ON%{So now that you realize the danger you are in, why don't you go ahead and hand that cargo over? | I hope you realize who you've come to face, pathetic sellsword, so that you may best make sure your men make it to their beds tonight. All you need to do is hand over the cargo and we won't have to add you to the history of %mercband%. | Ah, I bet you'd like to be a part of our history, wouldn't you? Well, good news, all you gotta do is not hand over that cargo and we'll scribble you in with our swords. Of course, you can escape the scribe's pen if you just give us that cargo. | Now, if it isn't the %companyname%. As much as I'd like add you to our list of victories, I'll give you a chance here, mercenary to mercenary. All you have to do is hand over that cargo and we'll be on our way. How's that sound?}%SPEECH_OFF%{Hmm, well it was a bombastic request if nothing else. | Well, the theatrics were pretty entertaining if nothing else. | You don't quite understand the need for showmanship, but there's little doubt about the seriousness of this new situation you've found yourself in. | While you appreciated the superlatives and hyperbole, there remains the very terse reality that these men do actually mean business.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_07.png[/img]{По дороге вам путь пересекает отряд хорошо вооружённых людей. | Направляясь к %objective%, вы сталкиваетесь с несколькими людьми, прерывающими ваш спокойный путь; звон их оружия и доспехов наполняет воздух, когда они становятся в строй. | Ваш путь, к сожалению, не будет простым. Несколько человек вышли вперёд, явно преграждая вам дорогу. | Вооружённые и хорошо защищённые люди вышли вперёд, создавая подобие металлического тупика. Похоже, они намерены не пустить вас дальше. | Несколько человек останавливаются. Вы выходите вперёд, чтобы понять, что происходит, и видите ряд хорошо вооружённых людей, стоящих на пути %companyname%. Что ж, это должно быть интересно.} Вражеский лейтенант выходит вперёд и бьёт себя в грудь сжатым кулаком.%SPEECH_ON%{Это мы, %mercband%, стоим перед вами. Истребители невообразимых чудовищ, последняя надежда этой богом забытой земли! | Наше имя — %mercband%, и мы известны по всей земле как рубаки, выпивохи и любители дам! | Перед вами легендарные %mercband%. Это мы — спасители %randomtown% и убийцы ложного короля! | Узрите мой гордый отряд — %mercband%! Мы те, кто отразил сотню орков, чтобы спасти город от верной гибели. А что за вами? | Вы говорите с человеком из %mercband%. Ни один заурядный разбойник, мерзкий зеленокожий, мешок с монетами или юбка ещё не уходили от нас!}%SPEECH_OFF%Закончив позировать и произносить пышные речи, он указывает на груз, который вы несёте.%SPEECH_ON%{Ну что ж, теперь, когда вы осознали, в какой опасности находитесь, почему бы вам не отдать этот груз? | Надеюсь, вы понимаете, с кем столкнулись, жалкий наёмник, и потому постараетесь, чтобы ваши люди сегодня добрались до своих постелей. Всё, что нужно, — отдать груз, и нам не придётся вписывать вас в историю %mercband%. | Ах, держу пари, вы бы хотели стать частью нашей истории, не так ли? Что ж, хорошие новости: просто не отдавайте этот груз, и мы впишем вас нашими мечами. Разумеется, вы избежите пера писца, если просто отдадите груз. | А это не %companyname% ли собственной персоной? Как бы мне ни хотелось добавить вас в список наших побед, я дам вам шанс, наёмник наёмнику. Всё, что нужно, — отдать груз, и мы продолжим свой путь. Как вам такое?}%SPEECH_OFF%{Хм, что ж, это была громогласная просьба, если не что иное. | Что ж, театральности было довольно забавно, если не что иное. | Вы не вполне понимаете страсть к показухе, но в серьёзности нового положения, в котором оказались, сомневаться не приходится. | Хотя превосходные степени и гиперболы вам понравились, остаётся весьма суровая реальность: эти люди действительно настроены серьёзно.}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "If you want it, come and take it!"
-        ru = ""
+        ru = "Если хотите это получить, подходите и возьмите!"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.getResult.p.CombatID
     {
         en = "Mercs"
-        ru = ""
+        ru = "Наёмники"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "It's not worth dying over. Take that damn cargo and be gone."
-        ru = ""
+        ru = "Не стоит умирать из-за этого. Забирайте этот чёртов груз и уходите."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.getResult
     // en = "Mercenaries2"  // идентификатор экрана
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_07.png[/img]{Not wanting a fight, you hand the chest over. They laugh as they take it off your hands.%SPEECH_ON%Good choice, mercenary. Maybe someday you'll be the one doing the threatening.%SPEECH_OFF% | The cargo, whatever it is, isn't worth the lives of your men. You hand the crate over and the mercenaries take it. They laugh at you as you leave.%SPEECH_ON%Like charming a whore!%SPEECH_OFF% | This does not seem like the time or place to be sacrificing your men in the name of %employer%'s delivery service. You hand the cargo over. The mercenaries take it then make their leave, their lieutenant flipping you a crown that spins its way into the mud.%SPEECH_ON%Get yerself a shinebox, kid, this work ain't cut out for you.%SPEECH_OFF% | The mercenaries are well armed and you don't know if you could sleep at night knowing you spent the lives of your men just for some silly crate carrying the old gods know what. With a nod, you hand the chest over. The mercenary band gladly takes it from you, their lieutenant pausing to nod back with respect.%SPEECH_ON%A wise choice. Don't think I didn't make many like it when I was coming up.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_07.png[/img]{Не желая драки, вы отдаёте сундук. Они смеются, забирая его у вас.%SPEECH_ON%Хороший выбор, наёмник. Может, однажды именно вы будете угрожать другим.%SPEECH_OFF% | Груз, что бы там ни было, не стоит жизней ваших людей. Вы отдаёте ящик, и наёмники забирают его. Они смеются вам вслед, когда вы уходите.%SPEECH_ON%Как очаровать шлюху!%SPEECH_OFF% | Похоже, не время и не место жертвовать людьми ради службы доставки %employer%. Вы отдаёте груз. Наёмники забирают его и уходят; их лейтенант бросает вам крону, которая крутится и падает в грязь.%SPEECH_ON%Купи себе ящик для чистки сапог, парень, эта работа не для тебя.%SPEECH_OFF% | Наёмники хорошо вооружены, и вы не знаете, сможете ли спать по ночам, зная, что потратили жизни своих людей ради какой-то дурацкой шкатулки, в которой старые боги знают что. Кивнув, вы отдаёте сундук. Отряд наёмников с радостью забирает его, а их лейтенант на миг оборачивается и кивает вам с уважением.%SPEECH_ON%Мудрый выбор. Не думайте, что я не совершал таких же, когда только начинал.%SPEECH_OFF%}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Hrm..."
-        ru = ""
+        ru = "Хм..."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_07.png[/img]{While on the roads, you come across a band of bounty hunters. Their prisoner calls out to you, voice cracking, and begging for your mercy and claiming to be innocent. The bounty hunters tell you to fark off and die. | You're traveling the roads when you come across a group of well-armed bounty hunters. They're yanking along someone shackled from head to toe.%SPEECH_ON%You want no part of this fellow.%SPEECH_OFF%One man says, striking his prisoner in the back of the shins. The prisoner yelps and crawls to you on bloodied hands and knees.%SPEECH_ON%They're all liars! These men will kill me even though I've done nothing wrong! Save me, gentlefolk, I beg of you!%SPEECH_OFF% | You come across a large band of bounty hunters, your two groups oddly mirroring one another, though your purposes in this world clearly diverge. They're transporting a prisoner who has been chained and mouth stuffed with a rag. The prisoner yells out to you, almost pleading, choking on words until red in the face. One of the bounty hunters spits.%SPEECH_ON%Pay no mind, stranger, and get on down the road. Best there be no trouble between men such as we.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_07.png[/img]{Путешествуя по дорогам, вы натыкаетесь на отряд охотников за головами. Их пленник окликает вас срывающимся голосом, умоляя о пощаде и заявляя о своей невиновности. Охотники советуют вам отвалить и сдохнуть. | Вы идёте по дорогам и встречаете группу хорошо вооружённых охотников за головами. Они тащат кого-то, закованного с головы до ног.%SPEECH_ON%Вам не стоит связываться с этим типом.%SPEECH_OFF% — говорит один, ударяя пленника по голеням сзади. Пленник взвизгивает и ползёт к вам на окровавленных руках и коленях.%SPEECH_ON%Они все лгуны! Эти люди убьют меня, хотя я ничего не сделал плохого! Спасите меня, добрые люди, умоляю!%SPEECH_OFF% | Вы натыкаетесь на большой отряд охотников за головами; две ваши группы странно отражают друг друга, хотя цели ваши в этом мире явно расходятся. Они перевозят пленника, закованного в цепи, с кляпом во рту. Пленник кричит вам, почти умоляя, захлёбываясь словами и краснея лицом. Один из охотников сплёвывает.%SPEECH_ON%Не обращайте внимания, чужеземец, и идите своей дорогой. Лучше, чтобы между такими людьми, как мы, не было неприятностей.%SPEECH_OFF%}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "This isn't any of our business."
-        ru = ""
+        ru = "Это не наше дело."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Perhaps we can buy the prisoner?"
-        ru = ""
+        ru = "Может, мы выкупим пленника?"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]{You raise up from a nap and turn over, looking for the chest as though it were a lover. But she's not there and neither is the money. Quickly getting to your feet, you begin ordering the men to attention. %randombrother% runs up and says there are footprints leading off from the site. | While taking a rest, you hear a disturbance somewhere in the camp. You rush to it to find %randombrother% face down in the dirt, rubbing the back of his head.%SPEECH_ON%Sorry sir, I was taking a piss, and then they went on ahead and took it out of me. Also, they stole the package.%SPEECH_OFF%You ask the mercenary repeat that last part.%SPEECH_ON%Goddamn thieves have stolen the goods!%SPEECH_OFF%Time to track those bastards down and get it back. | Naturally, it wouldn't be an ordinary trip. No, this world is too shite for that to be the case. It appears thieves have taken off with the cargo. Luckily, they've left a hell of a lot of evidence, namely footprints and dragmarks from toting the package around. They should be easy to find... | Just once you'd like to have a nice walk from one town to the next. Instead, your agreement with %employer% has attracted trouble once again. Thieves, somehow, managed to sneak into the camp and make off with the cargo. The good news is that they didn't manage to sneak back out: you've found their footprints and they won't be hard to follow.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Вы просыпаетесь от дремоты и переворачиваетесь, ища сундук, словно любовника. Но её нет, как нет и денег. Быстро вскочив на ноги, вы приказываете людям построиться. %randombrother% подбегает и говорит, что от этого места ведут следы. | Во время привала вы слышите какой-то шум в лагере. Вы бросаетесь туда и находите %randombrother% лежащим лицом в грязи и трущим затылок.%SPEECH_ON%Простите, сэр, я отошёл пописать, а они подкрались и вырубили меня. Ещё они украли груз.%SPEECH_OFF%Вы просите наёмника повторить последнее.%SPEECH_ON%Чёртовы воры украли товар!%SPEECH_OFF%Пора выследить этих ублюдков и вернуть его. | Разумеется, это не могло быть обычной поездкой. Нет, этот мир слишком дерьмовый для такого. Похоже, воры сбежали с грузом. К счастью, они оставили уйму улик — следы и борозды от того, что тащили тяжёлый груз. Их будет легко найти... | Хоть раз бы вам хотелось просто спокойно пройти из одного города в другой. Но вместо этого ваше соглашение с %employer% снова привлекло неприятности. Воры каким-то образом пробрались в лагерь и унесли груз. Хорошая новость: они не сумели незаметно уйти — вы нашли их следы, и идти по ним будет нетрудно.}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "We follow their tracks!"
-        ru = ""
+        ru = "Идём по их следам!"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{Thief blood runs thick. You manage to find your employer's goods still in the camp, all locked and safe. He doesn't need to know about this little excursion. | Well, everything's right where it should be. %employer%'s cargo was found underneath a thief's writhing body. You made sure to kick him off before running him through. Wouldn't want to get blood on the package, after all. | Killing off the last of the thieves, you and the men spread out through the brigands' camp looking for the package. %randombrother% spots it right quick, the container still held in the clutches of a dead fool. The mercenary fumbles with the corpse's grasp and, in frustration, simply cuts the arms off the bastard. You retrieve the package and hold it a little closer for the trip going forward. | Staring over the bodies of the felled thieves, you wonder if %employer% needs to know about this. The package looks alright. Some blood and bone on it, but you can rub that right off. | The package's a little scuffed, but it'll be fine. Alright, there's blood all over it and a thief's degloved finger is all smashed up into one of the latches. Those issues aside, everything is perfectly fine.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]{Кровь воров льётся рекой. Вам удаётся найти товар нанимателя прямо в лагере — всё заперто и в сохранности. Ему не обязательно знать об этой небольшой вылазке. | Что ж, всё на месте. Груз %employer% обнаружился под извивающимся телом вора. Вы позаботились спихнуть его, прежде чем пронзить. Не хотелось бы запачкать посылку кровью, в самом деле. | Прикончив последних воров, вы с людьми рассыпаетесь по лагерю разбойников в поисках посылки. %randombrother% быстро её замечает: контейнер всё ещё сжимает мёртвый дурак. Наёмник возится с хваткой трупа и в раздражении просто отрубает ублюдку руки. Вы забираете посылку и держите её чуть ближе к себе на дальнейшем пути. | Глядя на тела поверженных воров, вы задумываетесь, нужно ли %employer% об этом знать. Посылка выглядит нормально. Немного крови и костей на ней, но это можно стереть. | Посылка немного поцарапана, но это ничего. Ладно, она вся в крови, а снятая с пальца кожа вора вмята в один из замков. Не считая этих мелочей, всё в полном порядке.}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Back where it belongs."
-        ru = ""
+        ru = "Туда, где ей место."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "I want to know what's going on."
-        ru = ""
+        ru = "Я хочу знать, что происходит."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Leave that thing alone."
-        ru = ""
+        ru = "Не трогай эту штуку."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_55.png[/img]{The battle over, you quickly rush back over to the artifact, finding it floating in the air. %randombrother% runs up to your side.%SPEECH_ON%Destroy it, sir, before it causes any more trouble!%SPEECH_OFF% | Your men weren't the only thing to survive the battle - the artifact, or whatever remains of its pulsing power, floats innocently where you'd last seen it. The thing is an orb swirling with energy, occasionally rattling, sometimes whispering a language you know not of. %randombrother% nods toward it.%SPEECH_ON%Smash it, sir. Smash it and let us be done with this horror.%SPEECH_OFF% | Such power was not meant for this world! The artifact has taken the shape of an orb the size of your fist. It floats off the ground, humming as though singing a song from another world. The thing almost seems to be waiting for you, like a dog would wait its master.%SPEECH_ON%Sir.%SPEECH_OFF%%randombrother% tugs on your shoulder.%SPEECH_ON%Sir, please, destroy it. Let us not take that thing another step with us!%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_55.png[/img]{Бой окончен, и вы быстро бросаетесь обратно к артефакту, обнаруживая, что он парит в воздухе. %randombrother% подбегает к вам.%SPEECH_ON%Уничтожьте его, сэр, пока он не наделал новых бед!%SPEECH_OFF% | После боя выжили не только ваши люди: артефакт — или то, что осталось от его пульсирующей силы, — невинно парит там, где вы видели его в последний раз. Это сфера, в которой клубится энергия; она иногда дребезжит, а порой шепчет на незнакомом вам языке. %randombrother% кивает в её сторону.%SPEECH_ON%Разбейте её, сэр. Разбейте, и покончим с этим ужасом.%SPEECH_OFF% | Такая сила была не для этого мира! Артефакт принял форму сферы размером с ваш кулак. Он парит над землёй, гудя так, словно поёт песню из другого мира. Кажется, эта вещь почти ждёт вас, как собака ждёт хозяина.%SPEECH_ON%Сэр.%SPEECH_OFF%%randombrother% дёргает вас за плечо.%SPEECH_ON%Сэр, прошу, уничтожьте её. Не позволим этой штуке сделать с нами ещё хоть шаг!%SPEECH_OFF%}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "We have to destroy it."
-        ru = ""
+        ru = "Мы должны её уничтожить."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "We're paid to deliver this, so that's what we'll do."
-        ru = ""
+        ru = "Нам заплатили за доставку, так что мы это сделаем."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_55.png[/img]{You take out your sword and stand before the artifact with the blade slowly raised over your head.%SPEECH_ON%Don't do it!%SPEECH_OFF%Glancing over your shoulder, you see %randombrother% and the other men scowling at you. Blackness surrounds them and the whole world as far as your eye can see. Their eyes glow red, pulsing furiously with every spoken word.%SPEECH_ON%You shall burn forever! Burn forever! Destroy it and you shall burn! Burn! BURN!%SPEECH_OFF%Screaming, you turn around and slice your sword through the relic. It splits effortlessly in two and a wave of color sweeps back into your world. Sweat pours from your forehead as you find yourself leaning on the pommel of your weapon. You look back to see your mercenary company staring at you.%SPEECH_ON%Sir, are you alright?%SPEECH_OFF%You sheathe your sword and nod, but you've never felt so horrified in all your life. %employer% won't be happy, but he and his anger be damned! | Just as soon as the thought of destroying the relic crosses your mind, so too does a wave of horrified screaming. The shrill crying of women and children, their voices cracking with terror as though they had come running at you all on fire. They scream at you in hundreds of languages, but every so often the one you know passes you and it's always with the same word: DON'T.\n\n You draw your sword and swing it back over your head. The artifact hums and vibrates. Smoky tendrils waft off it and a brutish heat washes over you. DON'T.\n\n You steady your grip.\n\n Davkul. Yekh'la. Imshudda. Pezrant. DON'T.\n\nYou swallow and steady your aim.\n\n DON'T.RAVWEET.URRLA.OSHARO.EBBURRO.MEHT'JAKA.DON'T.DON'T.DON'T.DO--\n\n The strike is true, the word is lost, the artifact falls to the earth in twine. You fall with it, to your knees, and a few of the company's brothers come to lift you back up. %employer% won't be happy, but you can't help but feel as though you've spared this world a horror it need not ever see or hear.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_55.png[/img]{Вы обнажаете меч и встаёте перед артефактом, медленно поднимая клинок над головой.%SPEECH_ON%Не делай этого!%SPEECH_OFF%Оглянувшись через плечо, вы видите, что %randombrother% и остальные люди мрачно смотрят на вас. Тьма окружает их и весь мир, насколько хватает глаз. Их глаза светятся красным, яростно пульсируя с каждым произнесённым словом.%SPEECH_ON%Ты будешь гореть вечно! Гореть вечно! Уничтожь его — и сгоришь! Гори! ГОРИ!%SPEECH_OFF%С криком вы оборачиваетесь и рассекаете реликвию мечом. Она без усилий раскалывается надвое, и волна цвета откатывается обратно в ваш мир. Пот со лба льётся ручьём, вы обнаруживаете, что опираетесь на навершие оружия. Вы оглядываетесь и видите, что наёмная компания смотрит на вас.%SPEECH_ON%Сэр, вы в порядке?%SPEECH_OFF%Вы вкладываете меч в ножны и киваете, но никогда в жизни вам не было так страшно. %employer% будет недоволен, но будь проклят он со своим гневом! | Едва мысль об уничтожении реликвии приходит вам в голову, как раздаётся волна полных ужаса криков. Пронзительный плач женщин и детей, их голоса срываются от ужаса, словно они прибежали к вам объятые пламенем. Они кричат на сотнях языков, но время от времени вам удаётся узнать знакомый, и всегда это одно слово: НЕ НАДО.\n\nВы обнажаете меч и заносите его над головой. Артефакт гудит и вибрирует. От него поднимаются дымные щупальца, и вас обдаёт грубым жаром. НЕ НАДО.\n\nВы крепче сжимаете рукоять.\n\n Давкул. Йек'ла. Имшудда. Пезрант. НЕ НАДО.\n\nВы сглатываете и выравниваете удар.\n\n НЕ НАДО.РАВВИТ.УРРЛА.ОШАРО.ЭББУРРО.МЕХТ'ДЖАКА.НЕ НАДО.НЕ НАДО.НЕ НАДО.НЕ--\n\n Удар точен, слово потеряно, артефакт падает на землю расколотым надвое. Вы падаете вместе с ним на колени, и несколько братьев из компании подходят, чтобы поднять вас. %employer% будет недоволен, но вы не можете избавиться от чувства, что избавили этот мир от ужаса, который ему вовсе не нужно было видеть или слышать.}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "It's done."
-        ru = ""
+        ru = "Готово."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_55.png[/img]{You shake your head and get another crate, carefully pushing the floating artifact into it then closing the lid. %employer% was paying you good money and, well, you plan on seeing it through. But for some reason you're not sure if that choice is your own, or if this strange relic's whispering is guiding your hand for you. | You go and retrieve a wooden chest and lift it up to the artifact, quickly closing the lid over it. A few of the mercenaries shake their head. It's probably not the best of ideas, but for some reason you fill compelled to finish your task. | Better judgment says you should destroy this horrible relic, but better judgment fails once more. You take a wooden chest and move it over the artifact before closing the lid and snapping shut the latches. You've no idea what you are doing this, but your body is filled with newfound energy as you get ready to get back on the road.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_55.png[/img]{Вы качаете головой и берёте другой ящик, осторожно заталкивая в него парящий артефакт, а затем закрывая крышку. %employer% платил вам хорошие деньги, и, что ж, вы намерены довести дело до конца. Но почему-то вы не уверены, ваш ли это выбор или шёпот странной реликвии направляет вашу руку. | Вы приносите деревянный сундук, поднимаете его к артефакту и быстро захлопываете крышку. Несколько наёмников качают головами. Возможно, это не лучшая идея, но почему-то вы чувствуете себя обязанным завершить задачу. | Здравый смысл говорит, что эту ужасную реликвию нужно уничтожить, но здравый смысл снова терпит поражение. Вы берёте деревянный сундук, подносите к артефакту, закрываете крышку и защёлкиваете засовы. Вы не знаете, зачем это делаете, но тело ваше наполняется новой энергией, когда вы готовитесь снова тронуться в путь.}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "We should move on."
-        ru = ""
+        ru = "Нам пора двигаться дальше."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Title
     {
         en = "Arriving without the crowns"
-        ru = ""
+        ru = "Прибытие без крон"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{You arrive at the destination, but without the coins. %SPEECH_ON%Where is the coin?%SPEECH_OFF% they ask, but you shrug and say you spent it already. Most of the villagers look shocked and angry, a few sigh in disappointment and one begins crying as they realize this means no food.  %SPEECH_ON%Get out you filthy cold-hearted mercenaries!  Don't you ever come back you scum!! %SPEECH_OFF% }  "
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{Вы прибываете на место, но без монет.%SPEECH_ON%Где деньги?%SPEECH_OFF% — спрашивают они, но вы пожимаете плечами и говорите, что уже их потратили. Большинство селян выглядят потрясёнными и злыми, несколько человек разочарованно вздыхают, а один начинает плакать, поняв, что это значит отсутствие еды.%SPEECH_ON%Убирайтесь, грязные бессердечные наёмники! Чтобы вы сюда больше никогда не возвращались, мразь!!%SPEECH_OFF% }"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Maybe we shouldn't have spent their money."
-        ru = ""
+        ru = "Может, не стоило тратить их деньги."
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.getResult.recipientFaction.addPlayerRelation()
     {
         en = "spent all their money instead of delivering it"
-        ru = ""
+        ru = "потратил все их деньги вместо доставки"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_20.png[/img]{%recipient%'s waiting for you as you enter the town. %They_recipient% hurriedly takes the chest off your hands.%SPEECH_ON%Oh, ohhh I did not think you would get here.%SPEECH_OFF%%Their_recipient% grubby fingers dance along the chest carrying the cargo. %They_recipient% turns around and barks an order to one of %their_recipient% men. They step forward and hand you a satchel of crowns. | Finally, you've made it. %recipient% is standing there in the middle of the road, %their_recipient% hands clasped over %their_recipient% stomach, a slick grin on %their_recipient% cheeky face.%SPEECH_ON%Sellsword, I was not sure you'd make it.%SPEECH_OFF%You lug the cargo up and hand it over.%SPEECH_ON%Oh yeah, and why do you say that?%SPEECH_OFF%The %person_recipient% takes the box and hands it off to a robed man who quickly hurries away with it tucked under an arm. %recipient% laughs as %they_recipient% hands you a satchel of crowns.%SPEECH_ON%The roads are rough these days, are they not?%SPEECH_OFF%You understand %they're_recipient% making small talk, anything to get your attention off the cargo you just handed over. Whatever, you got your pay, that's good enough for you. | %recipient% welcomes you and a few of %their_recipient% men hurry over to take the cargo. %They_recipient% claps you on the shoulders.%SPEECH_ON%I take it your journey went well?%SPEECH_OFF%You spare %them_recipient% the details and inquire about your pay.%SPEECH_ON%Bah, a sellsword through and through. %randomname%! Get this man what he deserves!%SPEECH_OFF%One of %recipient%'s bodyguards walks over and hands you a small chest of crowns. | After some looking, a man asks who you're looking for. When you say %recipient%, he points you out toward a nearby paddock where a %person_recipient% is strutting about on a rather opulent looking horse.\n\n You walk on over and the %person_recipient% rears the steed and asks if that's the cargo %employer% sent. You nod.%SPEECH_ON%Leave it there at your feet. I'll come and get it.%SPEECH_OFF%You don't, instead asking about your pay. The %person_recipient% sighs and whistles to a bodyguard who hurries over.%SPEECH_ON%See to it that this sellsword gets the pay he deserves.%SPEECH_OFF%Finally, you put the crate on the ground and make your leave.} "
-        ru = ""
+        ru = "[img]gfx/ui/events/event_20.png[/img]{%recipient% ждёт вас, когда вы входите в город. Он поспешно забирает сундук у вас из рук.%SPEECH_ON%О, ох-х, я не думал, что вы доберётесь.%SPEECH_OFF%Его грязные пальцы пробегают по сундуку с грузом. Он оборачивается и рявкает приказ одному из своих людей. Тот выходит вперёд и вручает вам кошель с кронами. | Наконец вы на месте. %recipient% стоит посреди дороги, сцепив руки на животе, с масляной ухмылкой на наглой физиономии.%SPEECH_ON%Наёмник, я не был уверен, что вы доберётесь.%SPEECH_OFF%Вы подтаскиваете груз и отдаёте его.%SPEECH_ON%Ага, и почему вы так говорите?%SPEECH_OFF%Он берёт ящик и передаёт его человеку в рясе, который быстро уходит, прижимая его под мышкой. %recipient% смеётся, вручая вам кошель с кронами.%SPEECH_ON%Дороги нынче опасные, не так ли?%SPEECH_OFF%Вы понимаете, что он ведёт пустые разговоры, лишь бы отвлечь ваше внимание от груза, который вы только что отдали. Что ж, плату вы получили, этого достаточно. | %recipient% приветствует вас, и несколько его людей спешат забрать груз. Он хлопает вас по плечам.%SPEECH_ON%Полагаю, путешествие прошло хорошо?%SPEECH_OFF%Вы избавляете его от подробностей и спрашиваете о плате.%SPEECH_ON%Ба, наёмник до мозга костей. %randomname%! Отдай этому человеку то, что он заслужил!%SPEECH_OFF%Один из телохранителей %recipient% подходит и вручает вам небольшой сундук с кронами. | После недолгих поисков один мужчина спрашивает, кого вы ищете. Когда вы называете %recipient%, он указывает на загон неподалёку, где кто-то расхаживает на довольно роскошной лошади.\n\nВы подходите, и всадник осаживает коня, спрашивая, тот ли это груз, что прислал %employer%. Вы киваете.%SPEECH_ON%Оставьте его там, у своих ног. Я сам подойду и заберу.%SPEECH_OFF%Вы не слушаетесь, вместо этого спрашивая о плате. Всадник вздыхает и свистит телохранителю, который спешит подойти.%SPEECH_ON%Проследи, чтобы этот наёмник получил плату, которую заслужил.%SPEECH_OFF%Наконец вы ставите ящик на землю и уходите.}"
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.getResult.recipientFaction.addPlayerRelation()
     {
         en = "Delivered the crowns"
-        ru = ""
+        ru = "Доставил кроны"
     }
     // context: legend_deliver_money_contract.onPrepareVariables._vars.push()
-    {
-        en = "mercband"
-        ru = ""
-    }
+    // en = "mercband"  // имя переменной шаблона
     // FILE: scripts\contracts\contracts\legend_hunting_basilisks_contract.nut
     // context: legend_hunting_basilisks_contract.create.m.Name
     {
@@ -73438,94 +73435,94 @@ local pairs = [
     // context: legend_hunting_redback_webknechts_contract.create.m.Name
     {
         en = "Hunting Redback Webknechts (Legendary)"
-        ru = ""
+        ru = "Охота на красных сетеплётов (Легендарный)"
     }
     // context: legend_hunting_redback_webknechts_contract.create.m.DescriptionTemplates
     {
         en = "The woods are poisoned. The way is blocked. Scuttling horrors chitter in the dark. There is something odd at work here."
-        ru = ""
+        ru = "Леса отравлены. Путь перекрыт. Ползучие ужасы стрекочут в темноте. Здесь творится нечто странное."
     }
     // context: legend_hunting_redback_webknechts_contract.create.m.DescriptionTemplates
     {
         en = "Bloated red bodies and gaping maws skitter through the darkness, hungry for blood."
-        ru = ""
+        ru = "Раздутые красные тела и зияющие пасти снуют в темноте, жаждая крови."
     }
     // context: legend_hunting_redback_webknechts_contract.create.m.DescriptionTemplates
     {
         en = "Monstrous forms of red chitin haunt the dark, driven by an insatiable hunger to constantly feed."
-        ru = ""
+        ru = "Чудовищные формы из красного хитина преследуют тьму, движимые ненасытным голодом постоянно кормиться."
     }
     // context: legend_hunting_redback_webknechts_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         // "Hunt down Redback Webknechts in the woods around " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Hunt down Redback Webknechts in the woods around <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Hunt down Redback Webknechts in the woods around <home:str>"
+        ru = "Выследить красных сетеплётов в лесах вокруг <home>"
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{As you approach the keep of %employer% you pass through a courtyard filled with broken down carts and barking dogs pulling at their chains, a guard in a stained jerkin sits drinking on the stair, he nods you past. When you enter the keep itself you hear children yelling at each other, before a nasal woman's voice cuts through their chatter.%SPEECH_ON%Oi! you lot knock it off, we've got company%SPEECH_OFF% The children protest a little but calm down. A large man waves you over, he is sitting topless by a fireplace eating a large hunk of meat, that has spilled juices on his huge hairy belly %SPEECH_ON%You came then? I thought maybe you were as weak as the rest of them spider hunters. Well I guess you've heard then, we've got a nest of them big black blighters. They are drawn in by the midden, that pile of filth has bugs the size of my fist and the spiders love it. I told the guards to clean it out, but they must have been mistaken for bugs, because none came back. %SPEECH_OFF%  He wipes his mouth with a hairy arm and takes a huge swig from an ale cask before burping loudly.  %SPEECH_ON%These ain't ordinary spiders mind you, a single bite could fell a giant. I know it is a big job, and I'm prepared to pay you well for it. Interested? %SPEECH_OFF%  | You find %employer% behind the main keep, stretched out on his back under a catapult. You don't think he could have seen you from under there, but while still tinkering away he calls out. %SPEECH_ON%Ah, the spider hunter, just the one I wanted to see. We have a bit of a nasty problem.%SPEECH_OFF% He slides out from under the catapult and you see his uncovered chest is smeared with dirt, he pats the device affectionately. %SPEECH_ON%Not the kind of problem Bertha here can fix %SPEECH_OFF%He pulls a robe over his shoulders and continues as he walks you back to the keep. %SPEECH_ON%We have had spiders in these parts for a long time, absolute bastards if they get a hold on you, but easy enough for the boys to scare off. Recently though we have been visited by spiders of a different kind. Giant black things with a huge gash of red upon their back. A single bite has enough poison enough to fell a knight. I hear you are the one for the job and I am prepared to pay handsomely. Are you interested? %SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{Приближаясь к крепости %employer%, вы проходите через двор, заставленный сломанными телегами, где лают собаки, рвущиеся с цепей; на ступенях сидит стражник в испачканном камзоле и пьёт, кивком пропуская вас внутрь. Войдя в крепость, вы слышите, как дети перекрикиваются, пока их болтовню не перебивает гнусавый женский голос.%SPEECH_ON%Эй! А ну прекратите, у нас гости!%SPEECH_OFF%Дети немного протестуют, но успокаиваются. Крупный мужчина машет вам рукой — он сидит у камина без рубахи и ест большой кусок мяса, сок с которого стекает на его огромный волосатый живот.%SPEECH_ON%Значит, вы всё-таки пришли? Я уж думал, вы такие же слабаки, как остальные охотники на пауков. Что ж, полагаю, вы слышали: у нас завелось гнездо этих больших чёрных тварей. Их привлекает помойка — в той куче отбросов жуки размером с мой кулак, и пауки от них без ума. Я велел страже вычистить её, но их, должно быть, приняли за жуков, потому что назад никто не вернулся.%SPEECH_OFF% Он вытирает рот волосатой рукой и делает огромный глоток из бочонка эля, после чего громко рыгает.%SPEECH_ON%Это вам не обычные пауки, учтите: один укус может свалить великана. Я знаю, работа непростая, и готов хорошо вам заплатить. Интересно?%SPEECH_OFF% | Вы находите %employer% за главной крепостью — он растянулся на спине под катапультой. Вы не думаете, что он мог видеть вас оттуда, но, продолжая возиться, он окликает вас.%SPEECH_ON%Ах, охотник на пауков, как раз тот, кого я хотел видеть. У нас довольно скверная проблема.%SPEECH_OFF%Он вылезает из-под катапульты, и вы видите, что его непокрытая грудь перепачкана грязью; он ласково похлопывает устройство.%SPEECH_ON%Не та проблема, которую сможет решить Берта.%SPEECH_OFF%Он накидывает халат на плечи и продолжает, ведя вас обратно к крепости.%SPEECH_ON%Пауки водились в этих краях давно — сущие ублюдки, если вцепятся, но парни легко их отпугивали. Однако недавно к нам пожаловали пауки другого вида. Огромные чёрные твари с большой красной полосой на спине. Одного укуса хватает яда, чтобы свалить рыцаря. Слышал, вы тот, кто нужен для такого дела, и я готов заплатить щедро. Вам интересно?%SPEECH_OFF% }"
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{This doesn't sound like our kind of work.}"
-        ru = ""
+        ru = "{Не похоже, что это работа для нас.}"
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]{You stumble across a dead cow with its flesh sucked to its very bones, yet its hide does not carry any sign of being sundried. %randombrother% crouches and runs a finger among a number of puncture wounds, but recoils in pain.%SPEECH_ON%It burns! This is clearly the work of a webknecht, no doubt to it, but with poison that burns to the touch. I'd say they poisoned it and then fed upon its paralyzed body. And a fresh corpse means they're close...%SPEECH_OFF% | You find a webbed corpse leaning against a lone tree. You slash the filaments away. An old woman's body slips out and crumples to the ground. Its face is tight to the bone, a pallid skull with the eyeballs peeking from deep in the sockets. The tongue is equally receded and there's hardly a nose at all. %randombrother% spits and nods.%SPEECH_ON%Alright. We're close. Rather, they're close. If it's solace to you folks, the woman died prior to this here state of being. Redback Webknechts bring poison with their puncturing and no one would stand to survive it long.%SPEECH_OFF%Well that's good. Time for the men to find these monsters. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]{Вы натыкаетесь на мёртвую корову, чья плоть высосана до самых костей, но шкура не носит ни следа солнечного иссушения. %randombrother% приседает и проводит пальцем по нескольким колотым ранам, но отдёргивает руку от боли.%SPEECH_ON%Жжётся! Это явно работа сетеплёта, без сомнения, но яд жжётся при прикосновении. Я бы сказал, они отравили её, а затем пировали на парализованном теле. А свежий труп значит, что они близко...%SPEECH_OFF% | Вы находите труп, обмотанный паутиной, прислонившийся к одинокому дереву. Вы рассекаете нити. Наружу выскальзывает тело старухи и падает на землю. Лицо натянуто до костей — бледный череп с глазными яблоками, выглядывающими из глубины глазниц. Язык так же отступил, а носа почти нет. %randombrother% сплёвывает и кивает.%SPEECH_ON%Ладно. Мы близко. Вернее, это они близко. Если вам будет утешением, женщина умерла ещё до того, как стала такой. Красные сетеплёты впрыскивают яд вместе с уколом, и никто не выжил бы долго.%SPEECH_OFF%Что ж, это хорошо. Пора людям найти этих чудовищ. }"
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_redback.png[/img]{The nest of webknechts is a pit of earth wreathed in white. At its rim are thin filaments which list about at even the slightest suggestion of a breeze. Marching your company inward, the webbing begins to take a sort of civilized shape, as though you were walking in from wintery hinterland, the recency of its creation apparent in its tight trappings: deer, dogs, man-sized cocoons which show no sign of life, all bound snug in the hangars of white silos and planes like morsels lost upon a pale rug. A black shadow saunters up behind the veiled domicile, coming to the fore with its legs squatting defilade, its head crouched beyond them as though the foul cretin were gated by its own stride. A human hand sucks in and out from its mandibles like some macabre pacifier. You've come to the right place. | The webknecht nest is silent and the clatter of the company's arrival seems apocryphal, with the chink and clink of metals distinctly sharp in their trespass.\n\n You find a man hanging upside down from a tree, his whole body cocooned save his face which is stretched and pulled by the filaments. He asks you cut his eyelids free of the webbing which you oblige. His lids slowly close, the crust of the dry eyes crackling closed for the first time in possibly days. But then they snap open and the man screams. The cocoon bubbles at his waist and rips apart, a sputtering of tiny black spiders flooding out. The man's body jolts violently around as the swarm consumes him, his gargled screams rife with the skittering of spiderlings which fill his lungs and which he coughs out in dying fits. Horrified, you step back only to see a throng of much larger spiders emerging from around the trees! | The nest is an easy spot, a stretch of winterscape where there's no cold, the white webbing patchy and listing from every tree, every copse, every inch of the place. You march the company right in, weapons drawn, and there you come across the wrapped bodies, their centers blown open and blackened, a spawn of spiderlings sucking on the organs.\n\n  Staring up, you see red eyes flare between the branches of the surrounding trees, the whole arachnidian arboretum come alive, its wardens perched there amongst the brush with their squatted legs indistinguishable from the branches, the enemy hiding in plain sight. You damn near shit yourself when a supposed tree unfolds entirely, every wooden stalk but a spider leg, the arborous sleight descending on the company chittering and chamfering for a bite!}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_redback.png[/img]{Гнездо сетеплётов — это земляная яма, укрытая белым. По её краю тянутся тонкие нити, колышущиеся от малейшего дуновения ветра. Ведя компанию внутрь, вы замечаете, что паутина начинает принимать почти упорядоченную форму, словно вы входите в зимние угодья; свежесть её создания очевидна по тугим обмоткам: олени, собаки, коконы размером с человека, не подающие признаков жизни, — всё укутано в белые висячие коконы и полотнища, словно кусочки, затерянные на бледном ковре. Чёрная тень выходит из-за завешенного жилища, выступая вперёд на присевших лапах; голова опущена за ними, словно мерзкий недоумок заперт собственным шагом. Человеческая рука то втягивается, то высовывается из его жвал, словно жуткая соска. Вы пришли по адресу. | Гнездо сетеплётов безмолвно, и грохот прибытия компании кажется неуместным: звон и лязг металла отчётливо режут тишину.\n\nВы находите человека, висящего вверх ногами на дереве; всё его тело замотано в кокон, кроме лица, стянутого и натянутого нитями. Он просит освободить веки от паутины, и вы исполняете просьбу. Веки медленно смыкаются, и сухая корка на глазах трещит, закрываясь впервые, возможно, за несколько дней. Но затем глаза распахиваются, и человек кричит. Кокон вздувается у его талии и разрывается, и из него хлещет поток крошечных чёрных пауков. Тело мужчины дико дёргается, пока рой пожирает его; его булькающие крики полны шуршания паучат, которые заполняют его лёгкие и которых он выкашливает в предсмертных судорогах. В ужасе вы отступаете и видите, как из-за деревьев появляется толпа куда более крупных пауков! | Гнездо найти легко: это полоса зимнего пейзажа без холода, белая паутина клочьями висит на каждом дереве, каждой роще, каждом дюйме этого места. Вы ведёте компанию прямо внутрь с обнажённым оружием и натыкаетесь на завёрнутые тела: их середины разорваны и почернели, а выводок паучат сосёт внутренности.\n\n  Подняв взгляд, вы видите красные глаза, вспыхивающие среди ветвей окружающих деревьев: весь паучий лес ожил, его стражи устроились в кустах на присевших лапах, неотличимых от ветвей, враг прячется прямо на виду. Вы едва не обделываетесь, когда одно якобы дерево разворачивается целиком — каждый древесный ствол оказывается паучьей лапой, и древесный морок обрушивается на компанию, стрекоча и щёлкая жвалами в поисках укуса!}"
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_redback_dead.png[/img]{The last of the redbacks is dealt with, its legs gating itself in as though to eternally clutch at the weapon which had slain it. You nod at the company's good work then order the whole place torched. Fires rapidly run the length of the webs, breaking bridges of filament apart and sending fiery doom to their connectors. The whole nest is consumed in the inferno and somewhere deep in its bedding you hear the shrill cry of spiderlings set alight. | You step close to the last of the redbacks and stare at its grisly maw. It carries a vicious set of mandibles for a sort of gum guard, the mouth itself a slit lined with razor sharp teeth pointed counter-current as to shred anything that tried to escape.\n\n You order the whole nest put to the torch. As the flames rise, there comes the cry of spiderlings somewhere in their warrens. | You ready a return to %employer%, but first have the nest torched entirely. The company stands before the flames listening to the shrill cries of spiderlings and at times laughing at the little mites scuttling around like tiny fireballs on legs. | The spiders defeated, you have the whole godsforsaken place burned and ready a return to %employer%. As the fires rise, tiny spiderlings come running out with their bodies aflame like fireflies in the night. A few sellswords take up an impromptu game of seeing who can squash the most, an affair which ends with a particularly ambitious spiderling almost setting a mercenary's pants alight.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_redback_dead.png[/img]{Последний из красных сетеплётов повержен; его лапы смыкаются вокруг себя, словно навечно сжимая оружие, которое его убило. Вы одобряете хорошую работу компании, а затем приказываете сжечь всё вокруг. Огонь быстро бежит по паутине, разрывая мосты из нитей и неся гибельную гибель их создателям. Всё гнездо пожирает пламя, и где-то в его глубине слышится пронзительный крик горящих паучат. | Вы подходите к последнему красному сетеплёту и смотрите на его ужасную пасть. У него злобный набор жвал, служащих подобием защиты дёсен, а сама пасть — щель, усаженная острейшими зубами, направленными против течения, чтобы разрывать всё, что попытается сбежать.\n\nВы приказываете сжечь всё гнездо. Когда поднимается пламя, где-то в норах раздаётся крик паучат. | Вы готовитесь вернуться к %employer%, но сначала приказываете сжечь гнездо дотла. Компания стоит перед огнём, слушая пронзительные крики паучат и порой смеясь над мелкими клещами, снующими, словно крошечные огненные шарики на ножках. | Пауки повержены, вы приказываете сжечь всё это богом забытое место и готовитесь вернуться к %employer%. Когда пламя поднимается, крошечные паучата выбегают, объятые огнём, словно светлячки в ночи. Несколько наёмников затевают импровизированную игру: кто раздавит больше, и она заканчивается тем, что особо амбициозный паучок едва не подпаливает одному наёмнику штаны.}"
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_redback_dead.png[/img]{With the webknechts dispatched you have the company briefly search the creatures' nest, though the mercenaries are ordered to never wander alone. You muck about as well, %randombrother% at your side. Together, you spot a tree that is remarkably untouched by the webs. As you circle around, you find a knight's corpse leaning against its trunk. His hand rests atop a broken sword's pommel, the other hand is missing altogether, nothing but sleeve at the wrist with the mutilated arm couched at his belly. The corpse rests in a nest of its own making, a thicket of what look like spoiled rhubarb stalks and decayed carapaces, the broken bodies caverned and smelling of poison. %randombrother% nods.%SPEECH_ON%That's a right shame. I'd wager he would have made a sound addition to the %companyname%, whoever he was.%SPEECH_OFF%Indeed, it has all the look of a great fighter's end. You've mind to bury him, but you've no time. You tell %randombrother% to fetch what he can from the corpse and to ready a return to %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_redback_dead.png[/img]{Когда сетеплёты перебиты, вы велите компании бегло обыскать их гнездо, но наёмникам приказано никогда не бродить в одиночку. Вы тоже копаетесь там, %randombrother% рядом с вами. Вместе вы замечаете дерево, на удивление нетронутое паутиной. Обходя его, вы находите труп рыцаря, прислонившийся к стволу. Одна рука лежит на рукояти сломанного меча, другая отсутствует целиком — только рукав на запястье, а изувеченная рука прижата к животу. Труп покоится в гнезде собственного изготовления — чаща из чего-то похожего на испорченные стебли ревеня и разложившиеся панцири, изломанные тела изъедены пещерами и пахнут ядом. %randombrother% кивает.%SPEECH_ON%Вот это жаль. Держу пари, он стал бы славным пополнением %companyname%, кем бы он ни был.%SPEECH_OFF%И впрямь, всё выглядит как конец великого воина. Вы не прочь его похоронить, но у вас нет времени. Вы велите %randombrother% забрать всё, что можно, с трупа и готовиться к возвращению к %employer%.}"
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_redback_dead.png[/img]{The battle over, you find a man dangling by webbing attached to his feet. Half of his body is bound in the filaments and more dangle from his hip like a shredded dress. Seems the spiders deserted him upon the %companyname%'s arrival. He smiles at the sight of you.%SPEECH_ON%Hey there. Mercenaries ain't ya? Yeah I see it. You've no mind being here lest it was coin that brought ya, and you fought like bastards that'd been bet on. Absolute savages.%SPEECH_OFF%You ask the man what you'll get for cutting him down. He turns his head up, his whole body then starting to swing about and at times twist him away from you entirely. He speaks, either to you or to whichever direction he's facing.%SPEECH_ON%Aye, good question! Well, you may not see it here and now, but I'm a sellsword m'self, and wouldn't you know that my company and its captain all been done stringed up and consumed whole by them spiders! Cut me down and I've nowhere else better to go then your company. That is, if you'd have me.%SPEECH_OFF%You have the man cut free and debate what to do before returning to %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_redback_dead.png[/img]{Бой окончен, и вы находите человека, болтающегося вниз головой в паутине, привязанной к его ногам. Половина его тела опутана нитями, а остальные свисают с бедра, словно изорванное платье. Похоже, пауки бросили его, когда подоспела %companyname%. Он улыбается при виде вас.%SPEECH_ON%Привет. Наёмники, да? Ага, вижу. Вы бы здесь не стояли, если бы не монеты, что привели вас, и дрались вы, как сущие ублюдки, на которых делали ставки. Дикари форменные.%SPEECH_OFF%Вы спрашиваете, что получите за то, что перережете его. Он запрокидывает голову, и всё тело начинает раскачиваться, порой отворачивая его от вас целиком. Он говорит — то ли вам, то ли туда, куда обращено его лицо.%SPEECH_ON%Ага, хороший вопрос! Ну, сейчас вы этого, может, и не видите, но я и сам наёмник, и, как нарочно, мою компанию и её капитана всех перепутали и сожрали целиком те пауки! Разрежьте меня, и мне некуда будет пойти, кроме вашей компании. То есть если вы меня возьмёте.%SPEECH_OFF%Вы велите освободить его и раздумываете, что делать, прежде чем вернуться к %employer%.}"
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().start.Contract.m.Dude.getBackground().m.RawDescription
     {
         en = "You found %name% dangling from a tree, the sellsword the last survivor of a mercenary band sent to kill redback webknechts. He joined the company after you rescued him."
-        ru = ""
+        ru = "Вы нашли %name% — наёмника, последнего выжившего из отряда, отправленного убить красных сетеплётов. Он присоединился к компании после того, как вы спасли его."
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().start.Contract.m.Dude.worsenMood()
     {
         en = "Lost his previous company to webknechts"
-        ru = ""
+        ru = "Потерял прежнюю компанию из-за сетеплётов"
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_85.png[/img]{%employer% meets you at the town entrance and there is a crowd of folks beside him. He welcomes you warmly, stating he had a scout following you who saw the whole battle unfold. After he hands you your reward, the townsfolk come forward one by one, many of which are reluctant to stare a sellsword in the eyes, but they offer a few gifts as thanks for relieving them of the webknecht horrors. | You have to track down %employer%, ultimately finding the man in a stable livery with a peasant girl. He saws upward from the hay, startling the horses which whinny and stamp their feet. Half-dressed, the man states he already has your pay and forks it over. Eyeing you eyeing the girl, he then starts to grab whatever's in reach, including from the saddlebags of stabled mounts, and hands them over.%SPEECH_ON%The, uh, townsfolk also sought to pitch in. You know, as thanks.%SPEECH_OFF%Right. For further 'thanks' you ask if he'll give you whatever's in a nearby satchel. | %employer% welcomes you back with a great clap and rub of his hands, as though you'd just brought in a turkey and not the horrifying evidence of your victory. After paying you the agreed reward, you hear some surprising news. The mayor states that the estate of a lost townsman could not be properly divvied up and, as further thanks, you're free to take what's left of it.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_85.png[/img]{%employer% встречает вас у входа в город, и рядом с ним толпится народ. Он тепло приветствует вас и говорит, что следопыт следовал за вами и видел, как разворачивался весь бой. После того как он вручает вам награду, горожане подходят по одному, многие из них не решаются смотреть наёмнику в глаза, но приносят несколько подарков в благодарность за избавление от ужасов сетеплётов. | Вам приходится разыскивать %employer%, и в конце концов вы находите его в конюшне с крестьянской девушкой. Он вылезает из сена, потревожив лошадей, которые ржут и бьют копытами. Полуодетый, он говорит, что ваша плата уже при нём, и вручает её. Заметив, что вы смотрите на девушку, он начинает хватать всё, что попадается под руку, в том числе из седельных сумок стоящих в конюшне лошадей, и отдаёт вам.%SPEECH_ON%Го... то есть горожане тоже хотели внести свою лепту. Ну, знаете, в благодарность.%SPEECH_OFF%Ясно. В качестве дальнейшей 'благодарности' вы спрашиваете, не даст ли он вам то, что лежит в ближайшей сумке. | %employer% встречает вас обратно с громким хлопком и потиранием рук, словно вы принесли ему индейку, а не ужасающие доказательства вашей победы. После выплаты оговорённой награды вы слышите неожиданную новость. Мэр сообщает, что имущество погибшего горожанина не удалось толком поделить, и в качестве дополнительной благодарности вы можете взять то, что от него осталось.}"
     }
     // context: legend_hunting_redback_webknechts_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of webknechts"
-        ru = ""
+        ru = "Избавил город от сетеплётов"
     }
     // context: legend_hunting_redback_webknechts_contract.spawnEnemies.party.::World.FactionManager.getFactionOfType(::Const.FactionType.Beasts).spawnEntity()
     {
         en = "Redback Webknechts"
-        ru = ""
+        ru = "Красные сетеплёты"
     }
     // context: legend_hunting_redback_webknechts_contract.spawnEnemies.party.setDescription()
     {
         en = "A swarm of redback webknechts skittering about."
-        ru = ""
+        ru = "Рой красных сетеплётов, снующих туда-сюда."
     }
     // FILE: scripts\contracts\contracts\legend_hunting_rock_unholds_contract.nut
     // context: legend_hunting_rock_unholds_contract.create.m.Name
