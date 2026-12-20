@@ -400,9 +400,23 @@ def entrada_zip(arco: str, fecha=FECHA_FIJA) -> zipfile.ZipInfo:
     return info
 
 
+def literalizar(block: str) -> str:
+    """Правило без захватов (<name:type>) и без plural/split/use — это литерал.
+
+    Рантайм ищет литералы в strs раньше правил, поэтому снимаем лишний
+    mode = "pattern" (экстрактор ставит его, например, из-за токенов %settlement%).
+    """
+    if not MODE_PATTERN_RE.search(block) or RULE_KEY_RE.search(block):
+        return block
+    if CAPTURE_RE.search(get_field(block, "en") or ""):
+        return block
+    return MODE_PATTERN_RE.sub("", block, count=1)
+
+
 def emit(path: Path, blocks: list[str]):
     path.parent.mkdir(parents=True, exist_ok=True)
-    body = "\n".join("    " + decode_hex_escapes(b).strip().replace("\n", "\n    ") for b in blocks)
+    body = "\n".join("    " + decode_hex_escapes(literalizar(b)).strip().replace("\n", "\n    ")
+                     for b in blocks)
     path.write_text(HEADER + body + "\n" + FOOTER, encoding="utf-8", newline="\n")
 
 

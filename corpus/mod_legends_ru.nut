@@ -32951,1223 +32951,1223 @@ local pairs = [
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "The company cheer your name as they drink."
-        ru = ""
+        ru = "Компания выкрикивает ваше имя, поднимая кружки."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "The company drink to fallen comrades."
-        ru = ""
+        ru = "Компания пьёт за павших товарищей."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "The company cheer the company name as they drink."
-        ru = ""
+        ru = "Компания скандирует название отряда, поднимая кружки."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "The company drink to love and lust."
-        ru = ""
+        ru = "Компания пьёт за любовь и похоть."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "The company cheer the good days to come"
-        ru = ""
+        ru = "Компания приветствует грядущие добрые деньки"
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "The company drink to the loyal wardogs."
-        ru = ""
+        ru = "Компания пьёт за верных боевых псов."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "Laughter and light-hearted stories fills the tavern as your company drink."
-        ru = ""
+        ru = "Таверна наполняется смехом и беззаботными историями, пока ваша компания пьёт."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "Hard mercenary life takes a rest as the company share stories of their past lives and enjoy themselves."
-        ru = ""
+        ru = "Тяжёлая наёмничья жизнь ненадолго отступает: компания делится историями из прошлого и веселится."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "'Huzzah to the commander!', the company shout."
-        ru = ""
+        ru = "'Ура командиру!' — кричит компания."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "Your company boast with their accomplishments as they drink."
-        ru = ""
+        ru = "Ваша компания пьёт и хвастается своими достижениями."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "The strong drinks blur the horrors of combat for a while."
-        ru = ""
+        ru = "Крепкие напитки на время затушёвывают ужасы боя."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "Your company cheer and toast to riches and a long life."
-        ru = ""
+        ru = "Ваша компания пьёт за богатство и долгую жизнь."
     }
     // context: ::Const.Strings.PayTavernRoundIntro
     {
         en = "The beer makes the hardships of the day disappear."
-        ru = ""
+        ru = "Пиво заставляет тяготы дня исчезнуть."
     }
     // context: ::Const.Strings.PayTavernRumorsIntro
     {
         en = "The patrons shout your name as they clink their cups. The drink loosens their tongues."
-        ru = ""
+        ru = "Посетители выкрикивают ваше имя, стуча кружками. Хмельное развязывает языки."
     }
     // context: ::Const.Strings.PayTavernRumorsIntro
     {
         en = "The patrons nod approvingly."
-        ru = ""
+        ru = "Посетители одобрительно кивают."
     }
     // context: ::Const.Strings.PayTavernRumorsIntro
     {
         en = "People raise their mugs in appreciation."
-        ru = ""
+        ru = "Люди в знак признательности поднимают кружки."
     }
     // context: ::Const.Strings.PayTavernRumorsIntro
     {
         en = "The people murmur approvingly."
-        ru = ""
+        ru = "Люди одобрительно гудят."
     }
     // context: ::Const.Strings.PayTavernRumorsIntro
     {
         en = "The innkeeper rings a bell to let everyone know the next round is on you."
-        ru = ""
+        ru = "Трактирщик звонит в колокольчик, объявляя всем, что следующий круг — за ваш счёт."
     }
     // context: ::Const.Strings.RumorsLocation
     {
         en = "There's a place called %location% %terrain% to the %direction% of here. Most people know about it, I think, but few would venture there."
-        ru = ""
+        ru = "Есть тут одно место под названием %location% — %terrain% в направлении %direction% отсюда. Думаю, большинство о нём знает, но мало кто туда сунется."
     }
     // context: ::Const.Strings.RumorsLocation
     {
         en = "%randomname% told me 'bout %location% the other day. Full of treasure he said, %distance% %direction% of here. Or maybe I'm remembering it wrong."
-        ru = ""
+        ru = "На днях %randomname% рассказывал мне про %location%. Говорил, там полно сокровищ — %distance% %direction% отсюда. А может, я что-то путаю."
     }
     // context: ::Const.Strings.RumorsLocation
     {
         en = "If it's adventure you seek, there's a place called %location% %terrain% %direction% of here. Don't know who lives there nowadays, though."
-        ru = ""
+        ru = "Если ищешь приключений, есть место под названием %location% — %terrain% в направлении %direction% отсюда. Правда, не знаю, кто там теперь живёт."
     }
     // context: ::Const.Strings.RumorsLocation
     {
         en = "Heard of %location%? People say it's haunted, the dead walking and all. Somewhere %direction% of here. Maybe someone else in %townname% can tell you more..."
-        ru = ""
+        ru = "Слышал о %location%? Говорят, там водятся призраки, мертвецы бродят и всё такое. Где-то в направлении %direction% отсюда. Может, кто другой в %townname% расскажет больше..."
     }
     // context: ::Const.Strings.RumorsLocation
     {
         en = "You know of... gosh, what was it called again? To the %direction% %distance% from here, %terrain%. Can't for the life of me remember what we used to call it..."
-        ru = ""
+        ru = "Знаешь... ой, как же это называлось? В направлении %direction%, %distance% отсюда, %terrain%. Хоть убей, не помню, как мы это звали..."
     }
     // context: ::Const.Strings.RumorsLocation
     {
         en = "Came across %location% on your way here? Why, it's %terrain% to the %direction%. Someone should hire you to burn that thing to the ground. Nothing good's coming from there, that's for sure."
-        ru = ""
+        ru = "Попадалось %location% по пути сюда? Это же %terrain% в направлении %direction%. Кто-нибудь найми вас сжечь эту штуку дотла. Уж точно ничего хорошего оттуда не идёт."
     }
     // context: ::Const.Strings.RumorsLocation
     {
         en = "We spotted something on our way here, hidden way off the road, %terrain% %distance% %direction% of %townname%. Don't know what the locals call it, or if they even know about it, but it might be worth it going back there."
-        ru = ""
+        ru = "По пути сюда мы приметили кое-что в стороне от дороги — %terrain% в направлении %direction%, %distance% от %townname%. Не знаю, как местные это называют и знают ли вообще, но туда, пожалуй, стоит вернуться."
     }
     // context: ::Const.Strings.RumorsContract
     {
         // "I\'ve heard the council of %settlement% is looking to hire mercenaries %direction_settlement% of here. Don\'t know what for.",
         mode = "pattern"
         en = "I've heard the council of %settlement% is looking to hire mercenaries %direction_settlement% of here. Don't know what for."
-        ru = ""
+        ru = "Я слышал, совет %settlement% ищет наёмников — это в направлении %direction_settlement% отсюда. Не знаю, зачем."
     }
     // context: ::Const.Strings.RumorsContract
     {
         // "A group of young lads left %direction_settlement% for %settlement% some days ago. They\'re looking to hire armed fighters over there, willing to pay real good. I just hope they make it back alive.",
         mode = "pattern"
         en = "A group of young lads left %direction_settlement% for %settlement% some days ago. They're looking to hire armed fighters over there, willing to pay real good. I just hope they make it back alive."
-        ru = ""
+        ru = "Несколько дней назад группа молодых парней отправилась в направлении %direction_settlement%, в %settlement%. Там они ищут бойцов с оружием и платят очень хорошо. Надеюсь только, что они вернутся живыми."
     }
     // context: ::Const.Strings.RumorsContract
     {
         // "If you lot is looking for work, I\'ve heard that they\'re hiring sellswords over at %settlement% to the %direction_settlement%.",
         mode = "pattern"
         en = "If you lot is looking for work, I've heard that they're hiring sellswords over at %settlement% to the %direction_settlement%."
-        ru = ""
+        ru = "Если вы, ребята, ищете работу, я слышал, что в %settlement% — это в направлении %direction_settlement% — нанимают наёмников."
     }
     // context: ::Const.Strings.RumorsContract
     {
         // "You heard that they\'re looking to hire fighting folk at %settlement%? its %direction_settlement% from here",
         mode = "pattern"
         en = "You heard that they're looking to hire fighting folk at %settlement%? its %direction_settlement% from here"
-        ru = ""
+        ru = "Слышал, что в %settlement% ищут людей с оружием? Это в направлении %direction_settlement% отсюда"
     }
     // context: ::Const.Strings.RumorsContract
     {
         // "Some guy from %settlement% was here just the other day, wanted to hire strong lads for some problem they have over there. Don\'t think many went %direction_settlement% with him, though.",
         mode = "pattern"
         en = "Some guy from %settlement% was here just the other day, wanted to hire strong lads for some problem they have over there. Don't think many went %direction_settlement% with him, though."
-        ru = ""
+        ru = "Тут на днях был один тип из %settlement%, хотел нанять крепких парней ради какой-то их проблемы. Только вряд ли многие пошли с ним в направлении %direction_settlement%."
     }
     // context: ::Const.Strings.RumorsContract
     {
         // "Mercenaries, eh? We got a few of those these days. Just some days ago a bunch that called themselves %randommercenarycompany% travelled through. On their way %direction_settlement%  to %settlement%, they said, good coin to be made there.",
         mode = "pattern"
         en = "Mercenaries, eh? We got a few of those these days. Just some days ago a bunch that called themselves %randommercenarycompany% travelled through. On their way %direction_settlement%  to %settlement%, they said, good coin to be made there."
-        ru = ""
+        ru = "Наёмники, да? В последнее время их тут хватает. Вот несколько дней назад проходила шайка, называли себя %randommercenarycompany%. Шли, говорили, в %settlement% — в направлении %direction_settlement%, мол, там можно хорошо заработать."
     }
     // context: ::Const.Strings.RumorsContract
     {
         // "If it\'s work you\'re looking for, they\'re taking crowns in to the %direction_settlement% over at %settlement% to hire strong men.",
         mode = "pattern"
         en = "If it's work you're looking for, they're taking crowns in to the %direction_settlement% over at %settlement% to hire strong men."
-        ru = ""
+        ru = "Если ищете работу, в %settlement% — это в направлении %direction_settlement% — принимают кроны, чтобы нанять сильных мужчин."
     }
     // context: ::Const.Strings.RumorsContract
     {
         // "Heard that some fancy fat merchant or so from %settlement% is looking to hire armed guards the other day. Well, I ain\'t going %direction_settlement% to die to there for him, no thanks. Have me house and wife right here."
         mode = "pattern"
         en = "Heard that some fancy fat merchant or so from %settlement% is looking to hire armed guards the other day. Well, I ain't going %direction_settlement% to die to there for him, no thanks. Have me house and wife right here."
-        ru = ""
+        ru = "Слышал на днях, что какой-то богатый толстый купец из %settlement% ищет наёмную охрану. Ну уж нет, не пойду я в направлении %direction_settlement% подыхать за него, спасибо. У меня тут и дом, и жена."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "If you're looking to fetch a good price for your trading goods, my friend, you should go to one of the large cities or castles and not some run-down poor village at world's ass."
-        ru = ""
+        ru = "Если хочешь выручить хорошую цену за товар, друг мой, езжай в большой город или замок, а не в какую-нибудь захудалую бедную деревню на краю света."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "The drinks over in %randomtown% are way better than the cat piss they serve here!"
-        ru = ""
+        ru = "Выпивка в %randomtown% куда лучше, чем кошачья моча, которую подают здесь!"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "A trader came by this morning, claims he saw dead people shuffling through the hills nearby. Won't buy that humbug, that's for sure!"
-        ru = ""
+        ru = "Утром заходил торговец, рассказывал, будто видел, как мертвецы бродят по соседним холмам. Не верю я в эту чушь, вот так!"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "There is many a place out there, long lost and forgotten, that holds great riches."
-        ru = ""
+        ru = "Есть немало мест, давно забытых и потерянных, где хранятся несметные богатства."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "If you're ever visiting the tavern in %randomtown% make sure to try their roasted goat - you'll never eat that good elsewhere!"
-        ru = ""
+        ru = "Если будешь в таверне в %randomtown%, обязательно попробуй жареного козлёнка — нигде так вкусно не поешь!"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "Mercenaries aren't very popular around these parts. They kill, plunder and pillage like common brigands, so don't expect to be greeted with cheers and flowers."
-        ru = ""
+        ru = "Наёмников в наших краях не жалуют. Они убивают, грабят и разбойничают, как обычные разбойники, так что не ждите, что вас встретят цветами и овациями."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "If you're in need of supplies, head over to old %randomname% on the market here in %townname%. Tell him I send you!"
-        ru = ""
+        ru = "Если нужны припасы, загляни к старому %randomname% на рынке в %townname%. Скажи, что я тебя прислал!"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "Tomorrow night the famous minstrel %randomname% {the Songbird | the Bard | the Storyteller | the Nightingale | the Poet} is coming to this very tavern, you better not miss it!"
-        ru = ""
+        ru = "Завтра вечером в эту самую таверну придёт знаменитый менестрель %randomname% {Певец | Бард | Сказитель | Соловей | Поэт} — смотри не пропусти!"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "Don't trust the barber's potions! A friend of my cousin's friend's uncle drank one and it turned him into a toad, I swear!"
-        ru = ""
+        ru = "Не верь цирюльниковым зельям! Двоюродный дядя друга моего кузена выпил одно — и превратился в жабу, клянусь!"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "So I heard of a free company by the name of %randommercenarycompany% and it's said they collect the ears of their enemies and wear them 'round their necks!"
-        ru = ""
+        ru = "Слышал я о вольной роте под названием %randommercenarycompany%. Говорят, они собирают уши своих врагов и носят их на шее!"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "Don't drink the water in %randomtown%, let me tell you. It'll give you the runs in no time!"
-        ru = ""
+        ru = "Не пей воду в %randomtown%, вот что я тебе скажу. Мигом живот скрутит!"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "My cousin %randomname% left town with a mercenary company like yours, %randommercenarycompany% or something like that it was called. Haven't heard from him since..."
-        ru = ""
+        ru = "Мой кузен %randomname% ушёл из города с наёмной компанией вроде вашей — %randommercenarycompany% или как-то так. С тех пор о нём ни слуху ни духу..."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "From one sellsword to another: If you value your reputation as a mercenary, you'd better not double-cross your employers. Some will go to great lengths to hunt you down, tell ill of you and make you pay."
-        ru = ""
+        ru = "От наёмника наёмнику: если дорожишь своей репутацией, лучше не обманывай нанимателей. Некоторые пойдут на всё, чтобы выследить тебя, очернить и заставить заплатить."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "The noble houses act like an old couple; constant quarreling and wrangling. And who suffers most from those feuds? Not the high lords up in their castle towers, no, it's us simple folk, of course!"
-        ru = ""
+        ru = "Знатные дома ведут себя как старая супружеская пара: вечные ссоры и склоки. И кто больше всех страдает от этих распрей? Не высокие лорды в своих замковых башнях, нет — конечно, мы, простой народ!"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "I'd stay clear of swamps and marshes. There's ghastly diseases there just waiting to latch onto you."
-        ru = ""
+        ru = "Я бы держался подальше от болот и топей. Там тебя только и ждут жуткие болезни."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "I've heard they have a mage on the council of %randomtown%, a real wizard. Not sure if I believe that."
-        ru = ""
+        ru = "Говорят, в совете %randomtown% есть маг, настоящий волшебник. Не уверен, что верю в это."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "I love women! The way they look, the way they talk. Don't know what I'd do in a world without 'em..."
-        ru = ""
+        ru = "Люблю женщин! Как они выглядят, как говорят. Не знаю, что бы я делал в мире без них..."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "It's you and the %companyname%! Remember me from %randomtown%? We talked about... well, I don't really remember, but here we are! Let's drink! How have you been faring?"
-        ru = ""
+        ru = "Это же ты и %companyname%! Помнишь меня из %randomtown%? Мы говорили о... ну, честно, не помню, но вот мы и встретились! Давай выпьем! Как ты поживаешь?"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "Death is a part of life. The sooner you accept it, the more you can cherish your stay in this world."
-        ru = ""
+        ru = "Смерть — часть жизни. Чем скорее с этим смиришься, тем больше будешь ценить своё пребывание в этом мире."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "One of my teeth fell out just the other day, see? I think the others are so loose, they're about to follow. Can you feel it? Go on, touch. They're loose, right?"
-        ru = ""
+        ru = "У меня на днях зуб выпал, видишь? Кажется, остальные так шатаются, что вот-вот за ним последуют. Чувствуешь? Ну давай, потрогай. Шатаются, да?"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "Gods, I need to take a piss. Will you watch that beer for me?"
-        ru = ""
+        ru = "Боги, мне приспичило отлить. Присмотришь за моим пивом?"
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "You just missed a real show, older fella' with a boy in tow came in here and started tryin' to sell him to me — the boy that is, the older guy weren't sellin' himself, if you get my meanin'..."
-        ru = ""
+        ru = "Ты только что пропустил целое представление: зашёл тут один старикан с парнишкой и давай мне его продавать — парнишку то есть, старик себя не продавал, если ты понимаешь, о чём я..."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "You heard about them sellswords goin' south? Somthin' 'bout a book. Strange fella he was. Stranger ear too..."
-        ru = ""
+        ru = "Слышал про тех наёмников, что подавались на юг? Что-то там про книгу. Странный тип. И ухо у него было ещё страннее..."
     }
     // context: ::Const.Strings.RumorsGeneral
     {
         en = "I'd be mindful of all them sellswords about — they say they'd turn on anyone for the right price."
-        ru = ""
+        ru = "Я бы поостерегся всех этих наёмников вокруг — говорят, они предадут кого угодно за подходящую цену."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "Always be sceptical towards the nobility, my friend. You never know what their real agenda might be."
-        ru = ""
+        ru = "Всегда относись с сомнением к знати, друг мой. Никогда не знаешь, что у них на самом деле на уме."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "You smell that? No? That must mean — oh no..."
-        ru = ""
+        ru = "Чуешь этот запах? Нет? Значит... ох нет..."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "You seen a weird fella about? Five foot tall, jar of leeches? No? Alright nevermind then..."
-        ru = ""
+        ru = "Не видел тут одного чудного типа? Ростом в пять футов, с банкой пиявок? Нет? Ну ладно, забудь..."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "These Dakkul folks are gettin' more common by the day — one was pickin' carrots outta my field and when I yelled at 'im he just...stared."
-        ru = ""
+        ru = "Эти давкульцы с каждым днём всё чаще попадаются — один тут выкапывал морковь с моего поля, а когда я на него заорал, он просто... уставился."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "You seen those brutes with the sacks on their 'eds? Nah? Well if you do i'd be mindful of how close you get to 'em — these ones weren't like the rest, 'ollow they told me... or somthin'"
-        ru = ""
+        ru = "Видел тех громил с мешками на головах? Нет? Ну если увидишь, держись от них подальше — эти были не как остальные, «полые», что ли, они мне сказали... или вроде того"
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "Bumped into a real character yesterday — fella with a sack on his head. Asked him about his occupation, he said he was stairs or somthin'. I said I got one back 'ome and I didn't need another one. Why would a fella need another staircase in his 'ome? Odd sort these sackfolk..."
-        ru = ""
+        ru = "Вчера наткнулся на настоящего персонажа — тип с мешком на голове. Спросил, чем он занимается, а он возьми и скажи, что он вроде лестницы. Я сказал, что дома у меня одна уже есть и вторая без надобности. Зачем человеку ещё одна лестница дома? Странный народ эти мешкоголовые..."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "Ever considered putting down your sword and settling down? Mercenaries tend to have rather short lives."
-        ru = ""
+        ru = "Не думал когда-нибудь бросить меч и осесть? У наёмников обычно короткий век."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "Lost my sister last season to a sellsword band — took 'er in and then gave her a spear and some rags for protection. Put 'er right in the front line they did. Bastards."
-        ru = ""
+        ru = "В прошлом сезоне потерял сестру — забрала её одна банда наёмников. Приняли, дали копьё и какие-то лохмотья вместо брони. И поставили прямо в первую линию. Ублюдки."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "They found the farm of old %randomname% burned to the ground the other day. That whole family was hanging from a nearby oak..."
-        ru = ""
+        ru = "На днях нашли ферму старого %randomname% сожжённой дотла. Вся семья висела на соседнем дубе..."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "Since some brigands burned down my old man's farm I switched the pitchfork for the beer mug. I hope they get what they deserve some day."
-        ru = ""
+        ru = "После того как какие-то разбойники сожгли ферму моего старика, я сменил вилы на пивную кружку. Надеюсь, они когда-нибудь получат по заслугам."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "Got hired by a mercenary company lookin' for fighters. I was pretty good at it too! Ran up a king's ransom in wages until I lost me 'and to a greenskin... I'll let you touch the stump for 5 crowns..."
-        ru = ""
+        ru = "Нанялся как-то в наёмную компанию, искали бойцов. Я был довольно хорош! Насобирал жалованья на королевский выкуп, пока не потерял руку в стычке с зеленокожим... Дам потрогать культю за 5 крон..."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "Our militia is in a pitiful state, rusty pikes and worm-eaten shields everywhere. I wish the council would take crowns in hand and buy the poor sods some real weapons."
-        ru = ""
+        ru = "Наше ополчение в жалком состоянии: ржавые пики и источенные червями щиты. Хотел бы я, чтобы совет раскошелился и купил бедолагам настоящее оружие."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "We don't need sellswords like you here! You're nothing but trouble. Our militia can take care of us. Always has, always will."
-        ru = ""
+        ru = "Нам не нужны тут такие наёмники, как вы! От вас одни неприятности. Наше ополчение о нас позаботится. Так было и так будет."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "The miller's daughter went missing last night. They found her and she is well, but she's not willing to talk about it."
-        ru = ""
+        ru = "Прошлой ночью пропала дочь мельника. Её нашли, с ней всё в порядке, но говорить об этом она не хочет."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "Farkin' %randomname% and his farkin' dog. Rug of flea's barking day and night, rain or sunshine. Can't take it much longer, I really can't..."
-        ru = ""
+        ru = "Чёртов %randomname% и его чёртова собака. Этот блохастый ковёр лает день и ночь, в дождь и в солнце. Я так больше не могу, правда не могу..."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "I heard some tombstones in the old graveyard have been toppled over. But no one in their right mind would go there anyways."
-        ru = ""
+        ru = "Слышал, на старом кладбище несколько надгробий повалили. Но туда всё равно никто в здравом уме не сунется."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "Bought me this scramasax the other day from a travelling merchant. Real bargain, he said. A man's got to protect himself and his family, see."
-        ru = ""
+        ru = "Купил на днях у заезжего торговца этот скрамасакс. Настоящая находка, сказал он. Человек должен защищать себя и свою семью, понимаешь."
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "I don't trust the militia here. One time, as a band of outlaws approached, they turned tail and ran for the hills without giving any fight!"
-        ru = ""
+        ru = "Я не доверяю здешнему ополчению. Однажды, когда приближалась банда разбойников, они развернулись и дали дёру в холмы, даже не попытавшись драться!"
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "We had a murder here. Some bastard from %randomtown% put a knife into the back of one of the merchants. He'll see the noose on Sunday, you should come watch!"
-        ru = ""
+        ru = "У нас тут было убийство. Какой-то ублюдок из %randomtown% всадил нож в спину одному из торговцев. В воскресенье его вздёрнут на виселице — приходи посмотреть!"
     }
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "They burned %randomfemalename% at the stake last week, some witchhunter did. Just appeared one day, accused her of sorcery and whatnot and had her burned. The council didn't object and that man just left soon after. Wish I knew who he was, really. Good thing he saved us from that witch, I suppose..."
-        ru = ""
+        ru = "На прошлой неделе %randomfemalename% сожгли на костре — какой-то охотник на ведьм постарался. Появился в один день, обвинил её в колдовстве и всяком таком и добился сожжения. Совет не возражал, а тот человек вскоре просто уехал. Хотел бы я знать, кто он был. Хорошо, что он спас нас от этой ведьмы, надо полагать..."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Ever fought an orc? It's said they're twice as tall and thrice as strong as a man, and that they can split us clean in half with a single strike!"
-        ru = ""
+        ru = "Дрался когда-нибудь с орком? Говорят, они вдвое выше и втрое сильнее человека, и могут одним ударом разрубить нас пополам!"
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Picking up desperate farmers and fishers for your company is all good and well, but you should look for recruits in a castle like this one. Here you'll find people who actually know which end of the sword goes where."
-        ru = ""
+        ru = "Набирать в отряд отчаявшихся крестьян и рыбаков — дело хорошее, но новобранцев стоит искать в таком замке, как этот. Здесь найдутся люди, которые и впрямь знают, каким концом меча дерутся."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "A sturdy shield is a real life-saver, let me tell you. Wouldn't have a man fight without one."
-        ru = ""
+        ru = "Крепкий щит — и впрямь спаситель, вот что я тебе скажу. Не пустил бы человека в бой без него."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "The garrison commander fought in the Battle of Many Names. Claims large orcs just shrug off hits to the head with a waraxe, he does. Don't know what to make of this."
-        ru = ""
+        ru = "Командир гарнизона сражался в Битве многих имён. Уверяет, что здоровенные орки только отмахиваются от ударов боевого топора по голове. Ума не приложу, что и думать."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "There're things out there way more scary than some group of brigands. You'll see what I mean soon enough if you head out beyond the borderlands."
-        ru = ""
+        ru = "Есть там штуки пострашнее любой шайки разбойников. Скоро сам поймёшь, о чём я, если сунешься за пограничные земли."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "I always rely on my axe to smash the enemy's shield. Even the tallest man will fall quickly once he can not defend himself any more."
-        ru = ""
+        ru = "Я всегда полагаюсь на свой топор, чтобы разбить вражеский щит. Даже самый рослый мужик быстро падёт, когда больше не сможет защищаться."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "If I learned one thing during my soldiering years, it's that the high ground wins battles. Trust me on this one."
-        ru = ""
+        ru = "Если я чему и научился за годы службы, так это тому, что сражения выигрывает высота. Уж поверь мне."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "I once was a mercenary like you — but then I took an arrow to the knee."
-        ru = ""
+        ru = "Когда-то я был наёмником, как и ты, — но потом получил стрелу в колено."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Have you heard? There's an 'edge knight runnin' about the place lookin' for squires and the sort. Might consider tryin' out myself, if I was feelin' suicidal..."
-        ru = ""
+        ru = "Слышал? Шляется тут один безземельный рыцарь, ищет оруженосцев и всяких таких. Может, и я бы попробовал, будь у меня тяга к самоубийству..."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "I've seen %randomnoble% at a tourney recently. Damn, what a sight, that man. The way he jousts, I mean. Took the prize and all the ladies loved him."
-        ru = ""
+        ru = "Недавно видел %randomnoble% на турнире. Вот это было зрелище! Я о том, как он бился на копьях. Взял приз, и все дамы были от него без ума."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "I'm old now, but I still remember my first battle. Pissed my pants even before the first arrow flew. Ha!"
-        ru = ""
+        ru = "Я уже стар, но до сих пор помню свой первый бой. Обделался ещё до того, как первая стрела полетела. Ха!"
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Been to %randomtown% not long ago and they told me about wolves as large as a man, with teeth as long as the fingers on my hand. Really don't want to meet one of those."
-        ru = ""
+        ru = "Недавно был в %randomtown%, там мне рассказывали о волках размером с человека, с зубами длиной в мои пальцы. Очень не хочу встретить такого."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "You know that orcs make their armor out of what they strip from those who fall against them? Honest, I'm not making this up. They wear it as trophies or something. If you ever meet one of them large orcs, you'll see. They look like it's a knight or two wrapped around them."
-        ru = ""
+        ru = "Знаешь, что орки делают броню из того, что снимают с тех, кто пал от их руки? Честно, не выдумываю. Они носят это как трофеи, что ли. Увидишь такого здоровенного орка — сам поймёшь. Кажется, будто на нём пара рыцарей намотана."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "1st %townname% Company. Best lot of halfwits and scallywags I've ever served with. Wouldn't trade 'em for the world."
-        ru = ""
+        ru = "1-я %townname% рота. Лучшая компания полудурков и прохвостов, с какой я служил. Ни за что их не променяю."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "I miss my wife and my two daughters. Been stationed at %townname% for too long already, but a man's got to put food on the table somehow."
-        ru = ""
+        ru = "Скучаю по жене и двум дочерям. Слишком долго уже служу в %townname%, но мужику надо как-то кормить семью."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "We'll head out again soon to patrol the roads. Sometimes I feel everything would go down the shitter if it weren't for us keeping order 'round here."
-        ru = ""
+        ru = "Скоро снова выдвигаемся патрулировать дороги. Иногда кажется, что всё полетело бы к чертям, если бы не мы, поддерживающие здесь порядок."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Farkin' patrol duty. Barely got back 'ere, blisters on me feet still from all the marchin' and we're about to 'ead out again. Just put us on 'orses, I say!"
-        ru = ""
+        ru = "Чёртова патрульная служба. Только вернулись, ноги ещё в волдырях от маршей — а мы уже снова в путь. Посадили бы нас на лошадей, вот что я скажу!"
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Got wounded bad some months back in a skirmish 'gainst goblins. Couldn't feel me legs anymore, but the lads carried me all the way back to %townname%. Gods bless 'em."
-        ru = ""
+        ru = "Несколько месяцев назад меня сильно ранили в стычке с гоблинами. Ног уже не чувствовал, но парни несли меня на себе до самого %townname%. Боги их хранят."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "You'll know greenskin territory from the idols they erect out of skulls and bones. Of human skulls and bones."
-        ru = ""
+        ru = "Земли зеленокожих узнаешь по идолам, которые они возводят из черепов и костей. Человеческих черепов и костей."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Fourteen. That's how many men I've killed. Women I count extra, three so far. What about you?"
-        ru = ""
+        ru = "Четырнадцать. Столько мужиков я убил. Женщин считаю отдельно — пока три. А ты?"
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Seen them knights wanderin' around? They look like they're the shit but trust me — you put a dagger inbetween those plates and they die just like any other man..."
-        ru = ""
+        ru = "Видел тех рыцарей, что тут шатаются? С виду важные такие, но поверь мне: сунь кинжал промеж пластин — и они сдохнут, как любой другой..."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "You seen those ponces waving their swords around in their fancy 'ats? They aren't too smart when you put an arrow between their ribs!"
-        ru = ""
+        ru = "Видел этих пижонов, что размахивают мечами в своих щегольских шляпах? Не больно-то они умные, когда получают стрелу промеж рёбер!"
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Knew a Hedge Knight who got hired by a sellsword company a few days back — he was in here puffin' his chest and talkin' about how much gold he'd make. Then as soon as he joined up they took all his gear and gave him the boot. Maybe the old gods are alive after all!"
-        ru = ""
+        ru = "Знал одного безземельного рыцаря, которого на днях наняла наёмная компания — сидел тут, грудь колесом, рассказывал, сколько золота зашибёт. А как только он к ним поступил, у него отобрали всё снаряжение и вышвырнули. Может, старые боги и впрямь живы!"
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "I usually stand guard on the gate tower. To be honest, spitting down on some travellers is the only fun I get all day."
-        ru = ""
+        ru = "Обычно я стою на сторожевой башне. Честно говоря, плевать сверху на путников — единственное развлечение за весь день."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "The mood amongst the garrison is pretty bad. They say that pay's been delayed a few times already and everyone's starting to lose patience."
-        ru = ""
+        ru = "Настроение в гарнизоне скверное. Говорят, жалованье уже несколько раз задерживали, и у всех начинает лопаться терпение."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "When I was moved to %townname% I never imagined life here to be so dull and hard. But still better than working the fields until your back snaps, I suppose..."
-        ru = ""
+        ru = "Когда меня перевели в %townname%, я и представить не мог, что жизнь здесь окажется такой скучной и тяжёлой. Но всё же лучше, чем гнуть спину в поле, пока она не хрустнет, полагаю..."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "I prefer fighting with my flail. Hard to defend against and it don't matter if they carry a shield, I'll just swing around it and make pulp of their head!"
-        ru = ""
+        ru = "Предпочитаю драться цепом. Защититься от него трудно, и неважно, есть ли у них щит — я просто заведу его за щит и размозжу башку в кашу!"
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Damn nigh impossible to find a reliable shield 'round here, bloody things keep breaking in two. Been keeping a spare on me back now just incase. I should charge more for fighting men with axes, ha!"
-        ru = ""
+        ru = "Найти тут надёжный щит почти невозможно, проклятые штуки так и ломаются пополам. Теперь вот таскаю запасной на спине на всякий случай. Пора мне брать больше за бои с мужиками с топорами, ха!"
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "One day I'll be standard bearer of the company. It's only the bravest of us all and they've been with the company for years and years, y'know, but it's the greatest honor for a man with common blood. I've seen even a knight once shake the hand of ours."
-        ru = ""
+        ru = "Однажды я стану знаменосцем роты. Это место для самого храброго из нас, а они служат в роте долгие годы, знаешь ли, но для человека простой крови это величайшая честь. Я видел, как однажды даже рыцарь пожал руку нашему знаменосцу."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "I've trained militia before, and let me tell you, spears are the best weapons for when the soldiers don't know what they're doing yet. Cheap and easy to hit with. Put a few folk together for a spearwall and it's hard to even get close to them without a spear in your belly."
-        ru = ""
+        ru = "Я и раньше обучал ополченцев, и вот что скажу: копья — лучшее оружие, когда солдаты ещё не знают, что делают. Дёшево и легко попасть. Поставь несколько человек стеной копий — и к ним трудно будет подступиться, не получив копьём в брюхо."
     }
     // context: ::Const.Strings.RumorsMilitary
     {
         en = "Ever fought goblins? Nastly little buggers, don't be fooled by their size. I'd take large kite shields to protect the fighters from their arrows. And a pack of wardogs to run them down as they scatter, if you can afford it."
-        ru = ""
+        ru = "Дрался когда-нибудь с гоблинами? Мерзкие мелкие твари, не обманывайся их размером. Я бы взял большие каплевидные щиты, чтобы прикрыть бойцов от их стрел. И свору боевых псов, чтобы перебить их, когда они побегут, если можешь себе позволить."
     }
     // context: ::Const.Strings.RumorsMiningSettlement
     {
         en = "The other day my pickaxe broke while I was hammering away. Piece of it clipped my cheek. Not much and I'd be missing an eye!"
-        ru = ""
+        ru = "На днях моя кирка сломалась, пока я долбил породу. Осколок чиркнул по щеке. Немного — и остался бы без глаза!"
     }
     // context: ::Const.Strings.RumorsMiningSettlement
     {
         en = "The mines are a real deathtrap, we're losing folk every week. Even venturing with you might be better for longevity, ha!"
-        ru = ""
+        ru = "Шахты — настоящая ловушка, мы теряем людей каждую неделю. Даже с тобой в походе проживёшь дольше, ха!"
     }
     // context: ::Const.Strings.RumorsMiningSettlement
     {
         en = "Working the mines has its merits, too, you know. We never get wet from the rain, it's just the dust that kills you eventually."
-        ru = ""
+        ru = "В работе в шахтах есть и свои плюсы, знаешь ли. Под дождём мы никогда не мокнем — только пыль тебя в итоге и убивает."
     }
     // context: ::Const.Strings.RumorsMiningSettlement
     {
         en = "Hit a rock with my pick once — before you laugh it started movin' on its own, damn almost killed me!"
-        ru = ""
+        ru = "Однажды ударил киркой по камню — прежде чем засмеёшься, он вдруг сам сдвинулся с места, чуть не убил меня, проклятый!"
     }
     // context: ::Const.Strings.RumorsMiningSettlement
     {
         en = "In the other mine shaft, %randomname% found a nugget the size of me fist! The overseer got to him before he could hide it, though."
-        ru = ""
+        ru = "В другом штреке %randomname% нашёл самородок размером с мой кулак! Правда, надзиратель подоспел раньше, чем он успел его спрятать."
     }
     // context: ::Const.Strings.RumorsFarmingSettlement
     {
         en = "Even with the bad harvest this year the landlord won't give us a rest! The high folks got to have their feasts, you know..."
-        ru = ""
+        ru = "Даже с плохим урожаем в этом году хозяин не даёт нам передышки! У знатных должны быть свои пиры, знаешь ли..."
     }
     // context: ::Const.Strings.RumorsFarmingSettlement
     {
         en = "If a lordling every gives you trouble, see how smart he is on the other end of yer pitchfork!"
-        ru = ""
+        ru = "Если какой-нибудь барчук станет тебе докучать, посмотрим, такой ли он умный на другом конце твоих вил!"
     }
     // context: ::Const.Strings.RumorsFarmingSettlement
     {
         en = "You seen those beasts eatin' corpses? If its grey, you stay — if it's pick you better run as far and fast as you can. Town guard won't help so don't bother 'em."
-        ru = ""
+        ru = "Видел тех тварей, что жрут трупы? Если она серая — оставайся; если с клювом — беги как можно дальше и быстрее. Городская стража не поможет, так что не связывайся с ними."
     }
     // context: ::Const.Strings.RumorsFarmingSettlement
     {
         en = "If you're looking to stack up on food and supplies head over to the market and look for %randomname%. He has the best quality and the lowest prices!"
-        ru = ""
+        ru = "Если хочешь закупить еды и припасов, иди на рынок и найди %randomname%. У него лучшее качество и самые низкие цены!"
     }
     // context: ::Const.Strings.RumorsFarmingSettlement
     {
         en = "I've been a farmhand all my life and sometimes I wish I'd taken the chance to venture with a company like yours... well, it's too late for that now."
-        ru = ""
+        ru = "Я всю жизнь батрачил на ферме и иногда жалею, что не рискнул уйти с такой компанией, как ваша... что ж, теперь уже поздно."
     }
     // context: ::Const.Strings.RumorsFarmingSettlement
     {
         en = "There's lots of young and naive lads out there looking for adventure. I hope you take good care of them and return them safely to their families one day."
-        ru = ""
+        ru = "На свете полно юных и наивных парней, ищущих приключений. Надеюсь, ты позаботишься о них и однажды вернёшь их целыми и невредимыми семьям."
     }
     // context: ::Const.Strings.RumorsFishingSettlement
     {
         en = "The sea is a fickle mistress. One moment it is as calm as a mirror and the next you find yourself in a tempest fighting for your life."
-        ru = ""
+        ru = "Море — непостоянная любовница. В один миг оно спокойно, как зеркало, а в следующий ты уже в бурю борешься за жизнь."
     }
     // context: ::Const.Strings.RumorsFishingSettlement
     {
         en = "Nobody knows what lives in the deep black waters, but you hear the old fishers talk about giant fish larger than any ship, tentacles that crush boats like they were nutshells, and evil, dead eyes under the surface."
-        ru = ""
+        ru = "Никто не знает, кто живёт в глубоких чёрных водах, но старые рыбаки рассказывают о рыбах больше любого корабля, о щупальцах, сокрушающих лодки, как ореховую скорлупу, и о злых мёртвых глазах под поверхностью."
     }
     // context: ::Const.Strings.RumorsFishingSettlement
     {
         en = "Some of the old fishers will tell you that those lost at sea are cursed to walk the seabed, only to be released if they drag others down to take their place. Priest says it ain't true, but I don't know. What are the elders telling it for, then?"
-        ru = ""
+        ru = "Некоторые старые рыбаки расскажут тебе, что пропавшие в море прокляты скитаться по морскому дну и освободятся, только если утащат других на своё место. Священник говорит, что это неправда, но я не знаю. Зачем тогда старики это рассказывают?"
     }
     // context: ::Const.Strings.RumorsFishingSettlement
     {
         en = "The biggest fish of my catch I always place in front of %randomfemalename%'s door to woo her. Some day I'm going to reveal myself as her secret admirer and ask for her hand!"
-        ru = ""
+        ru = "Самую большую рыбу из улова я всегда кладу перед дверью %randomfemalename%, чтобы завоевать её. Однажды я откроюсь ей как её тайный поклонник и попрошу её руки!"
     }
     // context: ::Const.Strings.RumorsForestSettlement
     {
         en = "I've been a lumberjack all my life, just like my father before me. But the young folk these days are all 'bout adventure and seeing the lands, you may well find some hanging 'round the market that'll have no qualms 'bout coming with you on the road."
-        ru = ""
+        ru = "Я всю жизнь лесоруб, как и мой отец до меня. Но нынешняя молодёжь только и думает что о приключениях и дальних землях — на рынке наверняка найдутся такие, кто без колебаний пойдёт с тобой в дорогу."
     }
     // context: ::Const.Strings.RumorsForestSettlement
     {
         en = "There are things in the forest... in the deep, dark parts, there are things. Nobody dares speak of them but trust me, those are no animals..."
-        ru = ""
+        ru = "В лесу есть вещи... в глубоких тёмных чащах есть вещи. Никто не смеет о них говорить, но поверь мне, это не звери..."
     }
     // context: ::Const.Strings.RumorsForestSettlement
     {
         en = "Say, you interested in woodcarvings? The works of %randomname% are true pieces of art and made our town known throughout the realm!"
-        ru = ""
+        ru = "Слушай, интересуешься резьбой по дереву? Работы %randomname% — настоящие произведения искусства, они прославили наш город на всё королевство!"
     }
     // context: ::Const.Strings.RumorsForestSettlement
     {
         en = "Hiring a man of the woods could be a good idea for a mercenary like you, I'd say. They ought to know how to fling around those large axes!"
-        ru = ""
+        ru = "Нанять лесного жителя — неплохая мысль для такого наёмника, как ты, я бы сказал. Они уж точно знают, как управляться с этими здоровенными топорами!"
     }
     // context: ::Const.Strings.RumorsForestSettlement
     {
         en = "Saw a wolf pup not much larger than a child today, could've sworn it had white fur..."
-        ru = ""
+        ru = "Сегодня видел волчонка размером чуть больше ребёнка, готов поклясться, что шерсть у него была белая..."
     }
     // context: ::Const.Strings.RumorsForestSettlement
     {
         en = "If you see one of them livin' trees — smack it with an axe. If the wound closes as fast as you made it, run."
-        ru = ""
+        ru = "Если увидишь одно из тех живых деревьев — рубануй его топором. Если рана затянется так же быстро, как ты её нанёс, — беги."
     }
     // context: ::Const.Strings.RumorsForestSettlement
     {
         en = "Lots of witchlings around here lately. Some say they are all flockin' to some kind of ancient crone... worrying thought that."
-        ru = ""
+        ru = "В последнее время тут полно ведьмочек. Говорят, они все слетаются к какой-то древней карге... тревожная мысль."
     }
     // context: ::Const.Strings.RumorsForestSettlement
     {
         en = "I've been hearing folk tell of eyes watching them from the forest's edge. Seems to be some vile creatures making their nests in these here woods. Perhaps they're sizing up their prey before striking."
-        ru = ""
+        ru = "Я слышал, как люди рассказывают, будто с опушки леса за ними следят чьи-то глаза. Похоже, какие-то мерзкие твари вьют гнёзда в этих лесах. Может, они прикидывают, по силам ли им добыча, прежде чем напасть."
     }
     // context: ::Const.Strings.RumorsForestSettlement
     {
         en = "Long as I can remember the woods around here have been full of wildlife. Deer, boar, wolves and bear roam them in great number. Because of this it's been tradition for families to teach the art of archery at childhood. Try to outmatch any of our lads with a bow and you're sure to be disgraced."
-        ru = ""
+        ru = "Сколько себя помню, леса вокруг кишат живностью. Олени, кабаны, волки и медведи бродят тут в изобилии. Поэтому в семьях издавна принято учить детей стрельбе из лука. Попробуй превзойти кого-нибудь из наших парней в стрельбе — точно опозоришься."
     }
     // context: ::Const.Strings.RumorsTundraSettlement
     {
         en = "You may think our land is barren and scant but once you live here you will learn to love it like no other!"
-        ru = ""
+        ru = "Ты можешь думать, что наша земля скудна и бесплодна, но как поживёшь здесь — полюбишь её, как ничто другое!"
     }
     // context: ::Const.Strings.RumorsTundraSettlement
     {
         en = "Saw a woman built like an Ox last season — got into the fight with a few handsy watchmen and ended up turning this whole place upside down. Legendary it was!"
-        ru = ""
+        ru = "В прошлом сезоне видел бабу, сложенную как вол, — ввязалась в драку с приставучими стражниками и в итоге перевернула тут всё вверх дном. Легендарно было!"
     }
     // context: ::Const.Strings.RumorsTundraSettlement
     {
         en = "If you're up in the mountains and see one of the rocks move, just run, stranger. It ain't worth your life to gawk at."
-        ru = ""
+        ru = "Если будешь в горах и увидишь, что какой-то камень шевельнулся, просто беги, чужеземец. Не стоит твоей жизни — таращиться на него."
     }
     // context: ::Const.Strings.RumorsTundraSettlement
     {
         en = "The clans and families in these parts are still strong and define who we are. Those nancy southern folks will never understand how things work here in the north."
-        ru = ""
+        ru = "Кланы и семьи в этих краях всё ещё крепки и определяют, кто мы такие. Эти неженки с юга никогда не поймут, как устроена жизнь здесь, на севере."
     }
     // context: ::Const.Strings.RumorsTundraSettlement
     {
         en = "If you're looking to make a quick coin with some trades look around for furs. The ones from around here are the best far and wide."
-        ru = ""
+        ru = "Если хочешь подзаработать на торговле, поищи меха. Здешние — лучшие на свете."
     }
     // context: ::Const.Strings.RumorsTundraSettlement
     {
         en = "You came to the right place if you're looking for able bodies to bolster your company. Us northern folk are strong, rugged and honest!"
-        ru = ""
+        ru = "Ты пришёл по адресу, если ищешь крепких людей для своего отряда. Мы, северяне, сильные, закалённые и честные!"
     }
     // context: ::Const.Strings.RumorsSnowSettlement
     {
         en = "The best remedy against biting winds and freezing cold can be found right here: Beer and mead!"
-        ru = ""
+        ru = "Лучшее средство от пронизывающего ветра и лютого холода найдёшь прямо здесь: пиво и мёд!"
     }
     // context: ::Const.Strings.RumorsSnowSettlement
     {
         en = "Knew a madman who lived out here. Said somthing about a cave and disappeared..."
-        ru = ""
+        ru = "Знал тут одного безумца, что жил в этих краях. Говорил что-то про пещеру и исчез..."
     }
     // context: ::Const.Strings.RumorsSnowSettlement
     {
         en = "You seen that weird woman around? The one with that staff who keeps talkin' about stones? What is the world comin' to, eh?"
-        ru = ""
+        ru = "Видел тут эту странную женщину? Ту, с посохом, которая всё твердит про камни? Куда катится мир, а?"
     }
     // context: ::Const.Strings.RumorsSnowSettlement
     {
         en = "'erd of a spot of trouble around here — whole family butchered by gods know what. Only one survivor I hear. We'll see how long that one lasts."
-        ru = ""
+        ru = "Слыхал о неприятностях в здешних краях — целую семью вырезало бог знает что. Говорят, выжил только один. Посмотрим, надолго ли его хватит."
     }
     // context: ::Const.Strings.RumorsSnowSettlement
     {
         en = "A fortnight ago %randomname% went missing on the way home from the tavern. Found him frozen rock solid the next morning. Could have sold him to some fancy noble as a statue, haha!"
-        ru = ""
+        ru = "Две недели назад %randomname% пропал по дороге домой из таверны. Наутро нашли его промёрзшим насквозь. Можно было бы продать какому-нибудь знатному господину в качестве статуи, ха-ха!"
     }
     // context: ::Const.Strings.RumorsSnowSettlement
     {
         en = "There are tales of figures shifting in snowstorms and unearthly howls that mix with the winds... but I wouldn't want to unsettle you with the common folk's farytales."
-        ru = ""
+        ru = "Ходят истории о силуэтах, мелькающих в снежных бурях, и о неземном вое, смешивающемся с ветром... но не хочу пугать тебя сказками простого люда."
     }
     // context: ::Const.Strings.RumorsSnowSettlement
     {
         en = "I've been told that a long time ago this land was all green with many proud castles and awe-inspiring towers. Most of them have crumbled to ruins by now and are covered with snow. But they'll have to be out there somewhere..."
-        ru = ""
+        ru = "Мне рассказывали, что давным-давно эта земля утопала в зелени, с множеством гордых замков и внушающих благоговение башен. Большинство из них давно обратились в руины и покрыты снегом. Но где-то они всё же должны быть..."
     }
     // context: ::Const.Strings.RumorsSnowSettlement
     {
         en = "Four winters. Four winters since I saw a chance for quick coin and raided a roadside chapel. Put the iron to a holy man that tried to hold me back; now no amount of crowns can repay the debt that my spirit owes."
-        ru = ""
+        ru = "Четыре зимы. Четыре зимы с тех пор, как я увидел шанс подзаработать и разграбил придорожную часовню. Пустил железо в ход против святого человека, что пытался меня удержать; теперь никакими кронами не расплатиться с долгом, который висит на моей душе."
     }
     // context: ::Const.Strings.RumorsSteppeSettlement
     {
         en = "You folks must be sweating like pigs under all that armor. Maybe you should travel when the moon is out?"
-        ru = ""
+        ru = "Вы, ребята, должно быть, потеете как свиньи в этих доспехах. Может, вам путешествовать, когда луна взошла?"
     }
     // context: ::Const.Strings.RumorsSteppeSettlement
     {
         en = "Let me tell you, the southern wine is the best you can find in all the lands. But you better start bashing in some heads or whatever it is you do so you can afford the good stuff, because it doesn't come cheap."
-        ru = ""
+        ru = "Скажу тебе, южное вино — лучшее, что можно найти во всех землях. Но лучше начинай проламывать кому-нибудь головы или чем ты там занимаешься, чтобы позволить себе хорошее, потому что оно недёшево."
     }
     // context: ::Const.Strings.RumorsSteppeSettlement
     {
         en = "A trader from the north got lost in the steppe the other week. He made it back but did not stop fantasizing about some lake he discovered surrounded by lush plants and strange animals."
-        ru = ""
+        ru = "На прошлой неделе один торговец с севера заблудился в степи. Вернулся, но всё не перестаёт рассказывать про какое-то озеро, которое нашёл, — в окружении пышной растительности и диковинных зверей."
     }
     // context: ::Const.Strings.RumorsSteppeSettlement
     {
         en = "Saw a differant kind of worm eat a caravan donkey today. Looked mean it did."
-        ru = ""
+        ru = "Сегодня видел, как червь какого-то другого вида сожрал караванного осла. Злющий на вид был."
     }
     // context: ::Const.Strings.RumorsSteppeSettlement
     {
         en = "Tell your company to keep their mitts off of the innkeeper's daughter. The last lover boy who tried something had his nose cut right off."
-        ru = ""
+        ru = "Скажи своим людям держать руки подальше от дочери трактирщика. У последнего ловеласа, что сунулся, нос отрезали подчистую."
     }
     // context: ::Const.Strings.RumorsSteppeSettlement
     {
         en = "I'm from up north originally, moved to %townname% just some years ago. Never could stand the cold; snow and wind, day in and out. So one day I just said to myself, %randomname%, I said, go where the sun warms the earth and you're not shivering every time you go out to collect fire wood. And so I did. Didn't regret it since."
-        ru = ""
+        ru = "Я родом с севера, перебрался в %townname% всего несколько лет назад. Никак не мог терпеть холод: снег и ветер дни напролёт. Вот однажды и сказал себе: %randomname%, сказал я, иди туда, где солнце греет землю и не трясёшься каждый раз, когда выходишь за дровами. Так и сделал. Ни разу не пожалел."
     }
     // context: ::Const.Strings.RumorsSwampSettlement
     {
         en = "You like mushrooms? Well, I most certainly hate them! But there's not much else to be found in this stinking swamp besides biting midges and spiders."
-        ru = ""
+        ru = "Любишь грибы? А я вот терпеть их не могу! Но в этом вонючем болоте больше ничего и не найдёшь, кроме кусачих мошек да пауков."
     }
     // context: ::Const.Strings.RumorsSwampSettlement
     {
         en = "Take care goining into the swamps, friend. There's a bunch of nutters out there with bows and slings who are dyin' to meet their god early."
-        ru = ""
+        ru = "Осторожнее, когда пойдёшь в болота, друг. Там шатается куча чокнутых с луками и пращами, которые только и мечтают пораньше встретиться со своим богом."
     }
     // context: ::Const.Strings.RumorsSwampSettlement
     {
         en = "Word of advice from a man who's lived here all his life — stay outta the water. If someone decides to get the jump on you and you're waist high in muck you better have an escape plan."
-        ru = ""
+        ru = "Совет от человека, прожившего здесь всю жизнь: держись подальше от воды. Если кто-то решит напасть на тебя, а ты по пояс в жиже — лучше заранее продумай путь отхода."
     }
     // context: ::Const.Strings.RumorsSwampSettlement
     {
         en = "Traders don't come here often. Their large carriages tend to get stuck in the mud and guess who has to help them out once that happens..."
-        ru = ""
+        ru = "Торговцы сюда заглядывают редко. Их большие повозки так и норовят увязнуть в грязи, и угадай, кому потом их вытаскивать..."
     }
     // context: ::Const.Strings.RumorsSwampSettlement
     {
         en = "There once was a stone road leading here bringing traders, customers and all kinds of folk. One day it completely sunk into the swamp and look at this place now..."
-        ru = ""
+        ru = "Когда-то сюда вела каменная дорога, по которой шли торговцы, покупатели и всякий люд. Однажды она целиком ушла в болото — и вот, полюбуйся, что здесь теперь..."
     }
     // context: ::Const.Strings.RumorsSwampSettlement
     {
         en = "Don't wander through the swamps at night! You might get lost, yes, but out in the swamp at night there's far worse things that can happen to a man. Just ask anyone around here."
-        ru = ""
+        ru = "Не шатайся по болотам ночью! Заблудиться — это ещё полбеды; ночью в болоте с человеком может случиться и кое-что похуже. Спроси кого угодно здесь."
     }
     // context: ::Const.Strings.RumorsDesertSettlement
     {
         en = "Those northeners pay good coin for our silk and spices, so we have caravans going up all the time. And caravans need escorts, you know."
-        ru = ""
+        ru = "Эти северяне платят хорошие деньги за наш шёлк и специи, так что караваны идут на север постоянно. А караванам нужна охрана, знаешь ли."
     }
     // context: ::Const.Strings.RumorsDesertSettlement
     {
         en = "If I can give you one piece of advice, it's this: don't venture too far out in the desert. There are things far worse than heat and sand at the edge of the world."
-        ru = ""
+        ru = "Если могу дать один совет, то вот: не заходи слишком далеко в пустыню. На краю света есть вещи пострашнее жары и песка."
     }
     // context: ::Const.Strings.RumorsDesertSettlement
     {
         en = "Make sure you fill up on water before you go out into the desert, crownling. The heat will kill any man, big or small."
-        ru = ""
+        ru = "Набери побольше воды, прежде чем уходить в пустыню, кроновец. Жара убьёт любого — и большого, и маленького."
     }
     // context: ::Const.Strings.RumorsDesertSettlement
     {
         en = "Careful where you step out here friend, the sand is not as stable as you think it might be."
-        ru = ""
+        ru = "Смотри, куда ступаешь здесь, друг: песок не так надёжен, как тебе кажется."
     }
     // context: ::Const.Strings.RumorsDesertSettlement
     {
         en = "You better be careful fighting the snakes in the desert around here. They're strong enough to drag a man off his feet!"
-        ru = ""
+        ru = "Осторожнее, когда дерёшься со змеями в здешней пустыне. Они достаточно сильны, чтобы сбить человека с ног!"
     }
     // context: ::Const.Strings.RumorsDesertSettlement
     {
         en = "Word of advice, crownling — if a gladiator looks at you. Look. Away."
-        ru = ""
+        ru = "Совет, кроновец: если гладиатор посмотрит на тебя — отведи. Взгляд."
     }
     // context: ::Const.Strings.RumorsDesertSettlement
     {
         en = "Did you meet any of the dead in the desert on your way in? Saw a young fighter from the arena turn to dust after hitting one of them once. Hard to bury something like that."
-        ru = ""
+        ru = "Встречал по пути мёртвецов в пустыне? Видел, как молодой боец с арены рассыпался в прах, стоило ему раз ударить одного из них. Такое и похоронить-то трудно."
     }
     // context: ::Const.Strings.RumorsDesertSettlement
     {
         en = "A friend of mine said something about an ancient temple somewhere in the desert. Sounds like a fool's errand for me..."
-        ru = ""
+        ru = "Мой друг говорил что-то о древнем храме где-то в пустыне. По-моему, затея для дурака..."
     }
     // context: ::Const.Strings.RumorsDesertSettlement
     {
         en = "Those northern dogs have no right to come into our lands, they should stay where they belong!"
-        ru = ""
+        ru = "Нечего этим северным псам приходить на наши земли, сидели бы там, где им место!"
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "A caravan transporting some valuable ceremonial weapon has been raided %direction% of here. Rumor is the victims had every single bone broken, and a terrible stench hangs in the air."
-        ru = ""
+        ru = "Караван, перевозивший ценное церемониальное оружие, ограбили в направлении %direction% отсюда. Ходят слухи, что жертвам переломали все косточки, а в воздухе стоит ужасная вонь."
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "A patron recently spoke of some weapon called the %item% he wanted to sell. Said he got spooked by some greenskinned beasts on his way to town and abandoned it %terrain% %direction% from here."
-        ru = ""
+        ru = "Один посетитель недавно говорил об оружии под названием %item%, которое хотел продать. Рассказывал, что его спугнули какие-то зеленокожие твари по пути в город, и он бросил его — %terrain% в направлении %direction% отсюда."
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "A traveler told me the other day that he saw the biggest man alive wielding what he called %item% with his own eyes. Sounds like hogwash to me, but if you're interested the guy left here towards the %direction%."
-        ru = ""
+        ru = "Один путешественник на днях рассказывал, что своими глазами видел самого здоровенного на свете детину, вооружённого тем, что он назвал %item%. По-моему, брехня, но если интересно — тот тип ушёл отсюда в направлении %direction%."
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "Big cocked adventurer with a pretty face came by here a few nights ago. He headed %direction% of here looking to slay some greenskins. Wore a fancy shield on his back, looked like some type o' knight, but told me he wasn't."
-        ru = ""
+        ru = "Несколько ночей назад тут проходил заносчивый искатель приключений с хорошеньким лицом. Отправился в направлении %direction% отсюда — искать зеленокожих. На спине у него был щегольской щит, с виду вроде рыцарь, но сказал, что нет."
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "They say that some famous shield, I forgot what it was called, once stopped a boulder from rolling down a hill and crushing a camp. Sounds like shite to me. Not that we'll ever find out if it's true that it's an orc war trophy now, hidden somewhere %distance% to the %direction% of here."
-        ru = ""
+        ru = "Говорят, какой-то знаменитый щит — не помню, как его звали, — однажды остановил валун, катившийся с горы и грозивший раздавить лагерь. По-моему, враньё. Не то чтобы мы когда-нибудь узнаем, правда ли это: теперь это, говорят, боевой трофей орков, запрятанный где-то %distance% в направлении %direction% отсюда."
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "Don't take my word for it, but supposedly some big green oafs %direction% of here are toting around with an incredible shield simply called %item%. How they might've gotten it is beyond me."
-        ru = ""
+        ru = "Не ручайся моим словам, но, говорят, какие-то здоровенные зелёные увальни в направлении %direction% отсюда таскают с собой невероятный щит под названием просто %item%. Как он к ним попал — ума не приложу."
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "Some nobleman's manor got raided by greenskins a few days ago. They made off with some famous shield or relic. Supposedly those greenskinned bastards are holed up somewhere %direction% of here."
-        ru = ""
+        ru = "Поместье какого-то знатного господина несколько дней назад разграбили зеленокожие. Они утащили какой-то знаменитый щит или реликвию. Вроде бы эти зеленокожие ублюдки засели где-то в направлении %direction% отсюда."
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "Familiar with orcs? Massive beasts and strong as oxen! A mercenary band that called themselves %randommercenarycompany% came through and headed %direction% to hunt them down some weeks ago. They never returned, but their leader wore the most impressive armor I've ever seen in my life!"
-        ru = ""
+        ru = "Знаком с орками? Огромные твари, сильные, как волы! Несколько недель назад тут проходила банда наёмников под названием %randommercenarycompany%, они отправились в направлении %direction% — охотиться на них. Обратно так и не вернулись, но их главарь носил самые внушительные доспехи, какие я только видел в жизни!"
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "Oh, have you heard of %item%? It's said to have been stolen ages ago during the last orc invasion. There were sightings of it reported %direction% of here, but me, I don't know any details. I didn't mean to get your hopes up about it."
-        ru = ""
+        ru = "О, слышал о %item%? Говорят, его украли давным-давно, во время последнего нашествия орков. Сообщения о нём приходили из мест в направлении %direction% отсюда, но я в подробностях не разбираюсь. Не хотел обнадёживать тебя насчёт него."
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "Some famed armorsmith got slain a few days ago. Rumor has it orcs ransacked his place and ran off with his masterpiece to somewhere %direction% from here. Maybe someone else can tell you more."
-        ru = ""
+        ru = "Несколько дней назад убили какого-то знаменитого бронника. Ходят слухи, орки разгромили его мастерскую и утащили его шедевр куда-то в направлении %direction% отсюда. Может, кто другой расскажет больше."
     }
     // context: ::Const.Strings.RumorsItemsOrcs
     {
         en = "Word has it %randomnoble% got forever put to sleep by a band of greenskins %direction% of here. He was well known for abusing all his servants so you won't find anyone crying for him 'round here. Just a shame for the mastercrafted armor he used to boast, that one could buy us a lot of pigs and cows. And chickens!"
-        ru = ""
+        ru = "Говорят, %randomnoble% навеки усыпили какие-то зеленокожие в направлении %direction% отсюда. Он был известен тем, что истязал всех своих слуг, так что плакать по нему тут никто не станет. Жаль только его хвалёных доспехов — на них можно было бы купить немало свиней и коров. И кур!"
     }
     // context: ::Const.Strings.RumorsItemsGoblins
     {
         en = "A really pissed-off nobleman told me the other day that some stunty greenskins made off with his family heirloom after poisoning his trusted guard dogs. He swears they hid %terrain% somewhere %distance% from here, but I don't think he ever convinced anyone to go %direction% to retrieve it for him. Certainly not me."
-        ru = ""
+        ru = "На днях один очень разозлённый знатный господин рассказал мне, что какие-то низкорослые зеленокожие утащили его родовую реликвию, отравив его верных сторожевых псов. Он клянётся, что они спрятали её — %terrain% где-то %distance% отсюда, но, по-моему, никто так и не согласился пойти в направлении %direction%, чтобы достать её для него. Я уж точно нет."
     }
     // context: ::Const.Strings.RumorsItemsGoblins
     {
         en = "Afraid of greenskins? Some real beaten up soldiers passed down through here the other day. Said they wanted to wrestle a well-known weapon from goblins %direction% of here, but it sure looked like it didn't go down as planned and they had to pull back. Guess their prize is still up for the taking."
-        ru = ""
+        ru = "Боишься зеленокожих? На днях тут проходили сильно потрёпанные солдаты. Говорили, что хотели отбить у гоблинов в направлении %direction% отсюда одно известное оружие, но, похоже, всё пошло не по плану и им пришлось отступить. Полагаю, их приз всё ещё ждёт своего хозяина."
     }
     // context: ::Const.Strings.RumorsItemsGoblins
     {
         en = "A farmer from up %direction% told me he saw some small, sinister creatures on his land carrying a large, shiny shield and making devilish noises. He says it was goblins, but I say he got pranked by some youngsters!"
-        ru = ""
+        ru = "Один крестьянин из мест в направлении %direction% рассказывал, что видел на своей земле маленьких зловещих созданий, которые несли большой блестящий щит и издавали дьявольские звуки. Он говорит, это были гоблины, а я скажу — это ребятня его разыграла!"
     }
     // context: ::Const.Strings.RumorsItemsGoblins
     {
         en = "They found the best shieldmaker in the whole region dead with a dart sticking out of his neck %direction% of here. People said they saw little creatures running off with half his wares."
-        ru = ""
+        ru = "Лучшего щитника во всей округе нашли мёртвым — с дротиком в шее, в направлении %direction% отсюда. Люди говорят, видели, как мелкие твари убегали, унося половину его товара."
     }
     // context: ::Const.Strings.RumorsItemsGoblins
     {
         en = "Somewhere %direction% of here be some goblins. The only reason I know it is because every swinging dick that comes this way talks about how they just barely got away with their life. One even claims he lost his mastercrafted shield when legging it."
-        ru = ""
+        ru = "Где-то в направлении %direction% отсюда водятся гоблины. Знаю об этом только потому, что каждый болван, что проходит здесь, рассказывает, как еле-еле унёс ноги живым. Один даже уверяет, что лишился своего лучшего щита, когда удирал."
     }
     // context: ::Const.Strings.RumorsItemsGoblins
     {
         en = "Word has it that some overpriced and overvalued piece of armor  was stolen from the guardhouse by some small devil creatures that hauled it to the %direction%. %randomname% said it must've been goblins, but no one here really knows what they look like."
-        ru = ""
+        ru = "Говорят, какие-то переоценённые и дорогущие доспехи украли из караулки мелкие бесята и уволокли в направлении %direction%. %randomname% сказал, что это наверняка были гоблины, но никто здесь толком не знает, как они выглядят."
     }
     // context: ::Const.Strings.RumorsItemsGoblins
     {
         en = "It's said that kobolds and goblins take a special interest in everything shiny. I never believed this to be true myself, but I repeatedly saw something glistening in the sun %terrain% %direction% from here and heard strange stories about short and stubby creatures roaming that area."
-        ru = ""
+        ru = "Рассказывают, что кобольды и гоблины питают особый интерес ко всему блестящему. Я сам никогда в это не верил, но не раз видел, как что-то поблёскивает на солнце — %terrain% в направлении %direction% отсюда, да и странные истории слышал о коротышках, что бродят в тех местах."
     }
     // context: ::Const.Strings.RumorsItemsGoblins
     {
         en = "You may be interested to learn that our old herbalist outside of town got robbed last night just as a wealthy knight payed him a visit. The assailants, he claims it was small creatures looking like deformed kids, killed the knight and made off to %terrain% in the %direction%."
-        ru = ""
+        ru = "Тебе будет интересно узнать, что нашего старого травника за городом прошлой ночью обокрали — как раз когда его навестил богатый рыцарь. Нападавшие, говорит он, были мелкими тварями, похожими на уродливых детей; они убили рыцаря и скрылись — %terrain% в направлении %direction%."
     }
     // context: ::Const.Strings.RumorsItemsBandits
     {
         en = "Word has it that a bunch of ne'er do wells %direction% from here got their hands on something real fancy and sharp through a brash heist."
-        ru = ""
+        ru = "Говорят, шайка проходимцев в направлении %direction% отсюда разжилась чем-то очень знатным и острым в результате дерзкого налёта."
     }
     // context: ::Const.Strings.RumorsItemsBandits
     {
         en = "Buncha lowlifes tried raiding a caravan %terrain% %distance% from here. They all got slain, but rumor has it that some valuable weapon went missing during the fight. The caravan guards have been searching %direction% for it frantically since."
-        ru = ""
+        ru = "Кучка отморозков попыталась ограбить караван — %terrain% %distance% отсюда. Всех перебили, но, по слухам, в суматохе боя пропало какое-то ценное оружие. С тех пор охрана каравана отчаянно ищет его в направлении %direction%."
     }
     // context: ::Const.Strings.RumorsItemsBandits
     {
         en = "A bewildered patron told me he was held prisoner by some rogues %terrain% %distance% from here. Said they had something real pretty with them. Some sort of curious looking weapon."
-        ru = ""
+        ru = "Один ошарашенный посетитель рассказал, что его держали в плену какие-то разбойники — %terrain% %distance% отсюда. Говорит, при них было что-то очень красивое. Какое-то чудное оружие."
     }
     // context: ::Const.Strings.RumorsItemsBandits
     {
         en = "The captain of the guard deserted a while ago to join a raider camp hidden %terrain% to the %direction%. My uncle, who served under him, claims he raided the armory before leaving and grabbed a real prize."
-        ru = ""
+        ru = "Капитан стражи некоторое время назад дезертировал и примкнул к лагерю налётчиков, запрятанному — %terrain% в направлении %direction%. Мой дядя, служивший под его началом, уверяет, что перед уходом тот обчистил оружейную и прихватил знатную добычу."
     }
     // context: ::Const.Strings.RumorsItemsBandits
     {
         en = "I hear the famous shield %item% has been sighted. %randomname% claims that it belongs to a band of hard boiled raiders camping out %direction% of here. But then, %randomname% talks lots about things he knows nothing about."
-        ru = ""
+        ru = "Я слышал, видели знаменитый щит %item%. %randomname% уверяет, что он принадлежит банде отпетых налётчиков, стоящих лагерем в направлении %direction% отсюда. Но %randomname% много чего рассказывает о том, в чём ничего не смыслит."
     }
     // context: ::Const.Strings.RumorsItemsBandits
     {
         en = "All anyone talks 'bout 'round these parts are damned raiders. 'Suppose they're the toast of Rumorville 'cause they gots their hands on the %item% or some such thing now. Where at? Oh, somewhere %terrain% to the %direction% ."
-        ru = ""
+        ru = "Только и разговоров тут что о проклятых налётчиках. Видать, они теперь главная новость, раз уж к рукам прибрали %item% или что-то в этом роде. Где? Да где-то %terrain% в направлении %direction%."
     }
     // context: ::Const.Strings.RumorsItemsBandits
     {
         en = "A friend of a friend got robbed %direction% from here by a group of outlaws the other day. He claims the leader donned the most astonishing armor!"
-        ru = ""
+        ru = "Друг моего друга на днях был ограблен в направлении %direction% отсюда шайкой разбойников. Уверяет, что их главарь был в самых поразительных доспехах!"
     }
     // context: ::Const.Strings.RumorsItemsBandits
     {
         en = "A brash young man came through just the other day, nobility methinks, looking for an old family heirloom called %item%. Last I saw, he was heading %direction% of here."
-        ru = ""
+        ru = "На днях тут проходил дерзкий юнец, вроде бы знатного рода, искал старую фамильную реликвию под названием %item%. Когда я видел его в последний раз, он направлялся в направлении %direction% отсюда."
     }
     // context: ::Const.Strings.RumorsItemsUndead
     {
         en = "Now, I don't want to start any rumors, but I saw a dead man walking around %direction% of here. His rotten hands clutched an extraordinary weapon but I'd never dare go there again in my life!"
-        ru = ""
+        ru = "Не хочу сеять слухи, но я видел мертвеца, что бродил в направлении %direction% отсюда. В его гнилых руках было необыкновенное оружие, но я ни за что на свете не сунусь туда снова!"
     }
     // context: ::Const.Strings.RumorsItemsUndead
     {
         en = "Some drunk scavenger came by last night, told us he'd tried to wrestle a weapon beset with gems from a dead man's hands %distance% to the %direction%. Said his grip was like a vice, and then he made a sound, so he ran off. Such nonsense, but he looked spooked as all hell."
-        ru = ""
+        ru = "Прошлой ночью заходил какой-то пьяный мусорщик, рассказал, что пытался вырвать усыпанное самоцветами оружие из рук мертвеца — %distance% в направлении %direction%. Говорит, хватка у того была как тиски, а потом он издал какой-то звук — вот он и убежал. Чушь, конечно, но выглядел он перепуганным до смерти."
     }
     // context: ::Const.Strings.RumorsItemsUndead
     {
         en = "There's lots of talk about the dead walking the earth again. %randomname% says there's some to the %direction% of here. Sounds like hogwash to me."
-        ru = ""
+        ru = "Много разговоров о том, что мертвецы снова бродят по земле. %randomname% говорит, что они есть в направлении %direction% отсюда. По-моему, брехня."
     }
     // context: ::Const.Strings.RumorsItemsUndead
     {
         en = "Supposedly a bunch of graves %direction% of here are turning up empty. Someone said graverobbers were looking for a famed shield buried there. Strangely, nobody's actually seen those graverobbers, so maybe it's all hogwash."
-        ru = ""
+        ru = "Вроде бы куча могил в направлении %direction% отсюда пустует. Кто-то говорил, что грабители могил искали там знаменитый щит, который был там похоронен. Как ни странно, самих грабителей никто не видел — так что, может, всё это враки."
     }
     // context: ::Const.Strings.RumorsItemsUndead
     {
         en = "So I watched over the steward's books and came across old maps that depicted an ancient noble burial ground %terrain% %distance% %direction% from here. However, they've searched %direction% and nobody was able to find it yet. Well, some things are just not meant to be found, I suppose."
-        ru = ""
+        ru = "Я вёл книги управляющего и наткнулся на старые карты с изображением древнего знатного захоронения — %terrain% %distance% в направлении %direction% отсюда. Однако они обыскали всё в направлении %direction%, и никто до сих пор его не нашёл. Что ж, некоторым вещам, полагаю, просто не суждено быть найденными."
     }
     // context: ::Const.Strings.RumorsItemsUndead
     {
         en = "So %terrain% %direction% of here is supposedly the last resting place of a mystical piece of armor. Don't know the name myself, I just know a lot of adventurers go there and don't come back. Dunno why I told you, really. I like your business."
-        ru = ""
+        ru = "Так вот, %terrain% в направлении %direction% отсюда, по слухам, находится последнее пристанище мистических доспехов. Названия сам не знаю, знаю только, что многие искатели приключений уходят туда и не возвращаются. Не знаю, зачем я тебе это рассказал, вообще-то. Ты мне понравился."
     }
     // context: ::Const.Strings.RumorsItemsUndead
     {
         en = "You heard of %location%? Ask anyone around here, it's been haunting %townname% since before I was born. Folks say some armor from the gods is sealed there for all time, back from when man first settled to the %direction%"
-        ru = ""
+        ru = "Слышал о %location%? Спроси любого здесь — оно пугает %townname% ещё до моего рождения. Говорят, какие-то божественные доспехи запечатаны там навеки, ещё с тех пор, как люди впервые поселились в направлении %direction%."
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "Nothing is holy to those barbarian brutes! A completely naked priest stumbled in here from %direction%. He was on the way to bring a revered relic to the temple but they took it from him."
-        ru = ""
+        ru = "Ничего святого для этих варваров-громил! Совершенно голый жрец прибрёл сюда из мест в направлении %direction%. Он нёс в храм почитаемую реликвию, а они отобрали её."
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "A mercenary company came by here hunting barbarians. The leader wielded a weapon unlike anything I ever saw before. They turned %direction% and were never to be seen again."
-        ru = ""
+        ru = "Тут проходила наёмная компания, охотившаяся на варваров. Их главарь владел оружием, которого я в жизни не видывал. Они свернули в направлении %direction% — и с тех пор о них ни слуху ни духу."
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "When you head out %terrain% %direction%, keep your eyes peeled for a group of fierce wild men. They may lead you to their stash where a famed stolen weapon is said to be found."
-        ru = ""
+        ru = "Когда пойдёшь — %terrain% в направлении %direction%, — поглядывай по сторонам: нет ли где шайки свирепых дикарей. Они могут вывести тебя к своему тайнику, где, говорят, лежит знаменитое краденое оружие."
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "Hark! A tribe of uncultured barbarians has been seen %direction% of here with a shield called %item% in their dirty hands! Slay them and get it back!"
-        ru = ""
+        ru = "Слыхал! Племя диких варваров видели в направлении %direction% отсюда — в своих грязных лапах они держат щит под названием %item%! Перебей их и верни его!"
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "A friend of a friend spotted some wildlings in the distance %direction% of here. He swears they carried a finely crafted shield. I call horseshit, as everbody knows they do not use shields like we do!"
-        ru = ""
+        ru = "Друг моего друга заметил вдалеке дикарей в направлении %direction% отсюда. Клянётся, что они несли искусно выделанный щит. Да врёшь ты, все же знают, что они не пользуются щитами, как мы!"
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "Only a good defense allows for a strong offense they say. Rumors has it, a band of barbarians %distance% to the %direction% are in the possession of a famed shield..."
-        ru = ""
+        ru = "Говорят, хорошая защита позволяет хорошо нападать. Ходят слухи, что банда варваров — %distance% в направлении %direction% — владеет знаменитым щитом..."
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "I used to be trading with some of the not-so-wild barbarians %direction% of here. When I last visited them there was a magnificent shield hanging in one of their huts. They might still be hanging out there %terrain%."
-        ru = ""
+        ru = "Раньше я торговал с кое-какими не столь уж дикими варварами в направлении %direction% отсюда. Когда я навещал их в последний раз, в одной из их хижин висел великолепный щит. Может, они всё ещё там — %terrain%."
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "You look like you could use some better armor, my friend. If you are not scared of taking on fierce barbarians, there is a mighty fine armor to be claimed in one of their camps called %location%, %terrain% %direction% of here."
-        ru = ""
+        ru = "С виду тебе не помешали бы доспехи получше, друг мой. Если не боишься связаться со свирепыми варварами, в одном из их лагерей под названием %location% — %terrain% в направлении %direction% отсюда — можно раздобыть весьма славные доспехи."
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "The famed %item% has been guarded in the armory for decades, but when the wildlings from the north came they took everything with them. They are said to be camping out somewhere %terrain% %distance% from here."
-        ru = ""
+        ru = "Знаменитый %item% десятилетиями хранился в оружейной, но когда пришли дикари с севера, они унесли всё с собой. Говорят, они стоят лагерем где-то %terrain% %distance% отсюда."
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "I came here to pick up an heirloom from my late grandfather just to get to know it has been stolen by marauding barbarians. They are said to loiter somewhere %terrain% %direction% of here, but I fear I will never get it back."
-        ru = ""
+        ru = "Я приехал сюда за реликвией покойного деда — и узнал, что её украли мародёрствующие варвары. Говорят, они бродят где-то %terrain% в направлении %direction% отсюда, но боюсь, что уже никогда её не верну."
     }
     // context: ::Const.Strings.RumorsItemsBarbarians
     {
         en = "Are you also here to look for %item% like all those other fools? It is said to lie somewhere %terrain% %direction%. Nothing but hogwash if you ask me..."
-        ru = ""
+        ru = "Ты тоже пришёл искать %item%, как все эти дураки? Говорят, он лежит где-то %terrain% в направлении %direction%. По мне, так полная чушь..."
     }
     // context: ::Const.Strings.RumorsItemsNomads
     {
         en = "The nomads take what they want and hide out in the desert. The guards have been looking for them %terrain% %direction% of here. I think they're %distance%."
-        ru = ""
+        ru = "Кочевники берут что хотят и прячутся в пустыне. Стража ищет их — %terrain% в направлении %direction% отсюда. По-моему, они %distance%."
     }
     // context: ::Const.Strings.RumorsItemsNomads
     {
         en = "The days here in the south are as bright as the nights are dark. I must have stumbled and lost my precious weapon %distance% to the %direction%, but I gave up looking for it."
-        ru = ""
+        ru = "Дни здесь, на юге, такие же светлые, как ночи тёмные. Должно быть, я споткнулся и потерял своё драгоценное оружие — %distance% в направлении %direction%, но искать его я бросил."
     }
     // context: ::Const.Strings.RumorsItemsNomads
     {
         en = "The craftsmen of the ancient times really knew how to make remarkable weapons. Rumors has it such a weapon is with a nomad tribe hiding out in the %direction%, but who should take it from them - me? Ha!"
-        ru = ""
+        ru = "Ремесленники древности знали толк в изготовлении удивительного оружия. Ходят слухи, что такое оружие есть у кочевого племени, укрывшегося в направлении %direction%, но кто ж его у них отберёт — я, что ли? Ха!"
     }
     // context: ::Const.Strings.RumorsItemsNomads
     {
         en = "A shield reflecting the sunlight like a mirror, more blinding than the midday in the desert! Where I saw that? Some Nomads had it in the %direction% %distance% from here, if I recall correctly."
-        ru = ""
+        ru = "Щит, отражающий солнечный свет, как зеркало, — слепит сильнее, чем полдень в пустыне! Где я его видел? У каких-то кочевников — в направлении %direction%, %distance% отсюда, если мне не изменяет память."
     }
     // context: ::Const.Strings.RumorsItemsNomads
     {
         en = "All my life I've been hunting nomads across the borders %terrain%, but I never saw one wield a shield like this one before. It was %distance% to the %direction% at one of their camps."
-        ru = ""
+        ru = "Всю жизнь я охотился на кочевников за границами — %terrain%, но никогда не видел, чтобы кто-то из них владел таким щитом. Он был — %distance% в направлении %direction%, в одном из их лагерей."
     }
     // context: ::Const.Strings.RumorsItemsNomads
     {
         en = "Nomads do not only take from the living but from the dead as well! Word has it they plundered the so-called %item% from a tomb %direction% of here where they have their camp still. They really do not have any decency."
-        ru = ""
+        ru = "Кочевники берут не только у живых, но и у мёртвых! Говорят, они разграбили так называемый %item% из гробницы в направлении %direction% отсюда, где до сих пор стоит их лагерь. Никакой порядочности у людей."
     }
     // context: ::Const.Strings.RumorsItemsNomads
     {
         en = "I used to be first quartermaster to a Vizier. When the famed armor I ordered for a guest of honor did not arrive, I lost my position. The caravan with it was ambushed by nomads, I later learned, %direction% of here."
-        ru = ""
+        ru = "Я был главным квартирмейстером у визиря. Когда доспехи, заказанные мной для почётного гостя, не прибыли, я лишился должности. Караван с ними, как я позже узнал, перехватили кочевники — в направлении %direction% отсюда."
     }
     // context: ::Const.Strings.RumorsItemsNomads
     {
         en = "An opulent armor is said to be hidden out %terrain% %direction% from here. Many treasure seekers failed to claim it so far but maybe you have more luck?"
-        ru = ""
+        ru = "Говорят, роскошные доспехи спрятаны — %terrain% в направлении %direction% отсюда. Многие кладоискатели до сих пор не смогли их забрать, но, может, тебе повезёт больше?"
     }
     // context: ::Const.Strings.RumorsItemsNomads
     {
         en = "The most skilled armorsmith around, who happens to be a friend of mine, got tricked by those damned nomads and they made off with one of his prize armors. If you come across any nomads %direction% of here, search their bodies thoroughly!"
-        ru = ""
+        ru = "Самого искусного бронника в округе — он, кстати, мой друг — обманули эти проклятые кочевники и унесли одни из его лучших доспехов. Если встретишь кочевников в направлении %direction% отсюда, обыщи их как следует!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "The nobles are quarreling again like two old hags at the garden fence. They just can't get over their pride!"
-        ru = ""
+        ru = "Знать снова ссорится, как две старые карги у садовой ограды. Никак не могут совладать со своей гордыней!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "The nobles will take all your crowns, and your sons and husbands too, and burn them in their pointless struggles - a thousand curses 'pon them!"
-        ru = ""
+        ru = "Знать заберёт все ваши кроны, и сыновей ваших, и мужей — и сожжёт их в своих бессмысленных распрях. Тысяча проклятий на их головы!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "I've served my time in the army twenty years ago. Lost an ear, see? Now my boy's marching. Was snatched right out the stables and forced into the frontline. Different war, same old shit. I pray he stays low and keeps his shield up."
-        ru = ""
+        ru = "Я отслужил в армии двадцать лет назад. Ухо вот потерял, видишь? А теперь мой мальчик шагает на войну. Вытащили прямо из конюшни и погнали в первую линию. Другая война, то же дерьмо. Молюсь, чтобы он держался пониже и не опускал щит."
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "The green tide keeps washing away one army after the other! We're all doomed! Doomed!"
-        ru = ""
+        ru = "Зелёная волна смывает одну армию за другой! Мы все обречены! Обречены!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "All are running from the greenskins but not me! I will stand my ground, club in one hand, pitcher in the other! Send them my way!"
-        ru = ""
+        ru = "Все бегут от зеленокожих, но не я! Я останусь на месте — дубина в одной руке, кувшин в другой! Пусть идут ко мне!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "We barely fought off the greenskins last time at the Battle of Many Names, just barely made it, and now they're back."
-        ru = ""
+        ru = "В прошлый раз мы еле отбились от зеленокожих в Битве многих имён, еле ноги унесли — а теперь они вернулись."
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "We hear stories of more and more farms and hamlets getting burned every day. It's greenskins raiding the countryside."
-        ru = ""
+        ru = "Каждый день приходят вести о том, что сжигают всё больше ферм и деревень. Это зеленокожие разоряют округу."
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "May the old gods help us! The dead are stirring in their graves all over the lands. They will come and claim the living. Repent, repent and pray!"
-        ru = ""
+        ru = "Да помогут нам старые боги! Мертвецы шевелятся в могилах по всей земле. Они придут и заберут живых. Покайтесь, покайтесь и молитесь!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "The nobles are on their back foot, and nobody knows how to stop the undead menace coming for us. I have to keep my mind off of it - inkeeper! Another!"
-        ru = ""
+        ru = "Знать отступает, и никто не знает, как остановить нежить, что идёт на нас. Надо отвлечься от этих мыслей — трактирщик! Ещё одну!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "Maybe I should just hang myself, get it over with and join the ranks of the marching dead. This waiting is driving me insane!"
-        ru = ""
+        ru = "Может, мне просто повеситься, покончить с этим и присоединиться к марширующим мертвецам? Это ожидание сводит меня с ума!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "A man was found dead on the road. He sat upright on a donkey cart, all dried up, like a puppet of skin, tendrils, and bone. The donkey too. 'Tis like the blood was sucked right out of 'em."
-        ru = ""
+        ru = "На дороге нашли мёртвого человека. Он сидел прямо в телеге, запряжённой ослом, весь высохший — будто кукла из кожи, щупалец и костей. Осёл тоже. Словно из них всю кровь высосали."
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "Ghastly ghosts, empty graves, otherworldly mindless slaves!\nHave a glass, find a wench before your teeth will clench!\nKill the can, don't stay dry, three days until we die!"
-        ru = ""
+        ru = "Жуткие призраки, пустые могилы, чуждые бессмысленные рабы!\nВыпей стакан, найди девицу, пока не стиснуло зубы!\nПрикончи кружку, не сохни — три дня до смерти нам дано!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "%randomnoble% had his lunch come back from the dead. Was about to take a healthy bite of stuffed goose when the thing jumped from his plate and started flapping in circles. Sprayed baked apples across the living quarters. Must've been a sight to remember."
-        ru = ""
+        ru = "У %randomnoble% обед вернулся с того света. Он уже собирался откусить добрый кусок фаршированного гуся, как вдруг птица подскочила с тарелки и начала хлопать крыльями по кругу. Разбросала печёные яблоки по всем покоям. Вот это, должно быть, было зрелище!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "Did you hear the news? Armies are rallying at %randomtown% to march south. I just hope the gilded don't strike back some day..."
-        ru = ""
+        ru = "Слышал новости? Войска собираются в %randomtown%, чтобы идти на юг. Надеюсь только, что золочёные однажды не ударят в ответ..."
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "If you are looking for coin you should head south and teach those sun-worshippers a lesson!"
-        ru = ""
+        ru = "Если ищешь монету, тебе стоит податься на юг и проучить этих солнцепоклонников!"
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "What.... WHAT!? I can't hear you! I was fighting those Gilder followers at the Oracle and something loud went up near my ear..."
-        ru = ""
+        ru = "Что... ЧТО!? Я тебя не слышу! Я сражался с этими последователями Златоликого у Оракула, и у самого уха что-то громко бабахнуло..."
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "Want some soup? I got beef and potatoes in there. No spices, though. Ran out of 'em on account of the war."
-        ru = ""
+        ru = "Хочешь супу? У меня там говядина с картошкой. Только без специй. Кончились из-за войны."
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "The priest says that the old gods will take you in if you don't make it back from the crusade. 'Tis a good thing to know, right? Those Gilder fanatics are a dangerous lot."
-        ru = ""
+        ru = "Священник говорит, что старые боги примут тебя, если не вернёшься из крестового похода. Приятно это знать, да? Эти фанатики Златоликого — опасный народ."
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "Can you believe it? %randomnoble% paid some nomad folk to guide his host through the desert. Bloody folly if true, that. Wouldn't trust those snakes as far as I can piss."
-        ru = ""
+        ru = "Веришь ли? %randomnoble% заплатил каким-то кочевникам, чтобы те провели его войско через пустыню. Вот уж глупость, если правда. Я бы этим змеям доверял не дальше, чем плюну."
     }
     // context: ::Const.Strings.RumorsGreaterEvil
     {
         en = "A nephew of mine got killed in the desert. Poor lad. Set out to protect the faith and was ran through with a spear for it. Bastard who did it is still alive. Make 'em pay for it, I say. Make the thrice cursed lot o'em pay!"
-        ru = ""
+        ru = "Мой племянник погиб в пустыне. Бедный парень. Пошёл защищать веру и получил за это копьём в брюхо. Ублюдок, что это сделал, до сих пор жив. Пусть заплатят за это, говорю я. Пусть все они, трижды проклятые, заплатят!"
     }
     // FILE: mod_legends\hooks\config\spawnlist_barbarians.nut
     // context: ::Const.World.Spawn.Barbarians.Name

@@ -47,14 +47,20 @@
 Все команды — из корня репозитория с `PYTHONUTF8=1` (или `[Console]::OutputEncoding=UTF8` в PowerShell).
 
 ```
-python tools/bbru.py status [--files] [--wip N]   # сводка dist/wip/drop
+python tools/bbru.py status [--files] [--wip N]   # сводка dist/wip/drop/внутренние
 python tools/bbru.py extract [--forzar]            # переизвлечь корпус из upstream (потеряет переводы!)
 python tools/bbru.py glossary                      # пересобрать список терминов (сохраняет переводы)
+python tools/bbru.py triage [--show N] [--apply]   # внутренние строки -> // en = "..." (build/triage.tsv)
+python tools/bbru.py homonyms [--list N]           # отчёт по однословным строкам (build/homonyms.tsv)
 python tools/bbru.py split --files <подстрока> --out work/batches [--forzar]
-python tools/bbru.py merge NNNN                    # проверить и влить партию в корпус
-python tools/bbru.py dudas                         # оставшиеся // DUDA: в партиях
+python tools/bbru.py merge NNNN [--out work/batches]  # проверить и влить партию в корпус
+python tools/bbru.py dudas [--out ...]             # оставшиеся // DUDA: в партиях
 python tools/bbru.py build --install               # собрать zip и положить в data
 ```
+
+В партиях у каждой пары есть `// kind:` (имя / описание / тултип / ответ-кнопка / текст экрана /
+список имён / текст / паттерн), `// context:`, `// FILE:` и подсказка `// es:`.
+`build` снимает `mode = "pattern"` у правил без захватов (это литералы).
 
 После правок корпуса/глоссария — `build --install`, затем коммит в локальный git
 (`git config user.*` уже задан; `core.longpaths=true`).
@@ -80,12 +86,14 @@ python tools/bbru.py build --install               # собрать zip и по�
 
 ## Что уже сделано / что дальше
 
-- Сделано: окружение, извлечение корпуса (20476 пар, 2274 файла), глоссарий (548/1426
-  переведено), каркас пака (загружается в игре, Rosetta активна, `Adding 281 ru pairs`),
-  партии 1–3 (`tip_of_the_day.nut`, 281 пара) переведены и слиты.
-- Дальше: триаж корпуса (внутренние ключи, имена `character_names.nut` ~3690,
-  топонимы `world_location_names.nut`, `strings.nut` 1236, `perk_strings.nut` 197 и т. д.),
-  доперевод глоссария (осталось 896: предметы 511, общее 385), партии и перевод,
+- Сделано: окружение, извлечение корпуса (20476 пар → 19899 после триажа + 577 внутренних
+  `// en = "..."`), глоссарий (548/1426 переведено), каркас пака (загружается в игре,
+  Rosetta активна), переведено 522 пары: `tip_of_the_day.nut` (281) и `rumors.nut` (241).
+- Триаж `triage --apply` пометил 577 внутренних строк (ключи, экранные ID, отладочные логи,
+  таблицы местоимений и т. п.) по вердиктам испанского v19 (тот же файл) и эвристикам v20.
+- Дальше: доперевод глоссария (осталось 896: предметы 511, общее 385), разбор омонимов
+  (`build/homonyms.tsv`), партии и перевод (следующие крупные блоки: obituary 197,
+  perk_strings 254, modsettings ~139, origins 349, события/контракты и т. д.),
   хуки под Legends (тултипы, родовые токены, JS-интерфейс) — по мере надобности.
 - Из испанского корпуса в шапки партий подставляется `// es: "…"` как подсказка
   (путь `BB_ES_CORPUS`, по умолчанию `backup\ref\…\mod_legends_es.nut`).
