@@ -43623,126 +43623,89 @@ local pairs = [
     // FILE: mod_legends\hooks\contracts\contract.nut
     // context: contract.o.getPaymentItems.list.push().text.::format()
     {
-        // text = (entry.count > 1 ? ::format("%dx ", entry.count) : "") + entry.item.getName()
         mode = "pattern"
-        en = "<entry.count>x <entry.item.getName()>"
-        ru = ""
+        en = "<count:int>x <item:str>"
+        ru = "<count>x <item>"
     }
     // context: contract.o.addUnitsToEntity.key
     // en = "Enemy<t.Type.ID>"  // внутренний ключ
     // context: contract.o.buildText.vars
-    {
-        en = "randomname"
-        ru = ""
-    }
+    // en = "randomname"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.buildText.vars
-    {
-        en = "randomnoble"
-        ru = ""
-    }
+    // en = "randomnoble"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.buildText.vars
-    {
-        en = "randomtown"
-        ru = ""
-    }
+    // en = "randomtown"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.buildText.vars
-    {
-        en = "employer"
-        ru = ""
-    }
+    // en = "employer"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.buildText.vars
-    {
-        en = "faction"
-        ru = ""
-    }
+    // en = "faction"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.buildText.vars
-    {
-        en = "maxcount"
-        ru = ""
-    }
+    // en = "maxcount"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.buildText.vars.push()
-    {
-        en = "origin"
-        ru = ""
-    }
+    // en = "origin"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.buildText.vars.push()
-    {
-        en = "townname"
-        ru = ""
-    }
+    // en = "townname"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.buildText.vars.push()
-    {
-        en = "produce"
-        ru = ""
-    }
+    // en = "produce"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.buildText.vars.push()
-    {
-        en = "reward"
-        ru = ""
-    }
+    // en = "reward"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.buildText.::Const.LegendMod.extendVarsWithPronouns()
-    {
-        en = "recipient"
-        ru = ""
-    }
+    // en = "recipient"  // имя переменной шаблона контракта (не отображается)
     // context: contract.o.getCategory.::Legends.Mod.Debug.printWarning()
     // en = "Contract Overhaul: Missing Category for settlement contract: "  // отладочный лог
     // context: contract.o.getUIBulletpoints.entry.items.extend().::Legends.EventList.addItems(this.m.Payment.Items).map().text
     {
-        // text = _item.text + " on completion"
         mode = "pattern"
-        en = "<_item.text> on completion"
-        ru = ""
+        en = "<text:str> on completion"
+        ru = "<text> по завершении"
     }
     // context: contract.o.getUIBulletpoints.ret.push().title
     {
         en = "Payment"
-        ru = ""
+        ru = "Оплата"
     }
     // context: contract.o.onDeserialize.m.BulletpointsObjectives.push()
     {
-        // this.m.BulletpointsObjectives.push("Return to any town of " + contract_faction.getName() + " to get paid");
         mode = "pattern"
-        en = "Return to any town of <contract_faction.getName()> to get paid"
-        ru = ""
+        en = "Return to any town of <faction:str> to get paid"
+        ru = "Вернитесь в любой город фракции <faction>, чтобы получить плату"
     }
     // context: contract.o.onDeserialize.m.BulletpointsObjectives.push()
     {
-        // this.m.BulletpointsObjectives.push("Return to any town of " + contract_faction.getName());
         mode = "pattern"
-        en = "Return to any town of <contract_faction.getName()>"
-        ru = ""
+        en = "Return to any town of <faction:str>"
+        ru = "Вернитесь в любой город фракции <faction>"
     }
     // FILE: mod_legends\hooks\contracts\contracts\arena_contract.nut
     // context: arena_contract.o.create.m.DescriptionTemplates
     {
         en = "The buzzing roar of the crowd draw many to the Arena. Gold, glory and death can be found inside."
-        ru = ""
+        ru = "Гул и рёв толпы привлекают многих на арену. Внутри можно найти золото, славу и смерть."
     }
     // context: arena_contract.o.create.m.DescriptionTemplates
     {
         en = "Amidst the cheers and jeers, the Arena stands as a testament to the might of the Southern Realms."
-        ru = ""
+        ru = "Среди приветственных криков и насмешек арена стоит как свидетельство могущества Южных земель."
     }
     // context: arena_contract.o.create.m.DescriptionTemplates
     {
         en = "The Imperial Arena, where gold and glory are earned through blood and sweat."
-        ru = ""
+        ru = "Имперская арена, где золото и славу добывают кровью и потом."
     }
     // context: arena_contract.o.create.m.DescriptionTemplates
     {
         en = "Legends are made and dreams shattered within the walls of the Imperial Arena."
-        ru = ""
+        ru = "В стенах Имперской арены рождаются легенды и рушатся мечты."
     }
     // context: arena_contract.o.create.m.DescriptionTemplates
     {
         en = "Nobles and commoners alike gather to witness the spectacle of the Imperial Arena."
-        ru = ""
+        ru = "Знать и простолюдины собираются вместе, чтобы увидеть зрелище Имперской арены."
     }
     // context: arena_contract.o.create.m.DescriptionTemplates
     {
         en = "Glittering under the sun, the sands of the Imperial Arena bear witness to countless contests."
-        ru = ""
+        ru = "Сверкая на солнце, пески Имперской арены становятся свидетелями бесчисленных схваток."
     }
     // context: arena_contract.o.createScreens.s.start.Text.::String.replace()
     // en = "The arena master"  // строка для MSU.String.replace (экран)
@@ -43751,32 +43714,32 @@ local pairs = [
     // context: arena_contract.o.createScreens.s.Options.push().Text
     {
         en = "I'll pass on this fight. (Uses up one of today's arena attempts)"
-        ru = ""
+        ru = "Я пропущу этот бой. (Расходует одну из сегодняшних попыток на арене)"
     }
     // context: arena_contract.o.createScreens.s.Options.push().Text
     {
         en = "I'll have to think it over."
-        ru = ""
+        ru = "Мне нужно это обдумать."
     }
     // context: arena_contract.o.createScreens.s.start
     {
         en = "\n\n\n\n\n\n\n\nThe following characters will enter the arena:\n\n%bro1name%\n%bro2name%\n%bro3name%"
-        ru = ""
+        ru = "\n\n\n\n\n\n\n\nНа арену выйдут следующие персонажи:\n\n%bro1name%\n%bro2name%\n%bro3name%"
     }
     // context: arena_contract.o.createScreens.s.start.Text
     {
         en = "[img]gfx/ui/events/event_147.png[/img]{The arena master talks as if he doesn't even remember your face, then again he probably doesn't.%SPEECH_ON%Here's your pay, please come again.%SPEECH_OFF% | Without even raising his head from a rag of papyrus, the arena master throws you a purse of coin.%SPEECH_ON%I heard the crowds, and so here are your crowns. May you come visit the pits again.%SPEECH_OFF% | The arena master is waiting for you.%SPEECH_ON%That was a mighty fine show, Crownling. Would not mind it in the slightest if you come back again.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_147.png[/img]{Распорядитель арены говорит так, будто даже не помнит вашего лица, — а он, скорее всего, и не помнит.%SPEECH_ON%Вот ваша плата, заходите ещё.%SPEECH_OFF% | Не поднимая головы от клочка папируса, распорядитель арены швыряет вам кошель с монетами.%SPEECH_ON%Я слышал толпу, так что вот ваши кроны. Надеюсь, вы ещё заглянете в яму.%SPEECH_OFF% | Распорядитель арены уже ждёт вас.%SPEECH_ON%Отличное было представление, Кроновец. Я бы совсем не против, если вы вернётесь снова.%SPEECH_OFF%}"
     }
     // context: arena_contract.o.createScreens.s.start
     {
         en = "The arena will be closed for the day, but you could return as early as tomorrow."
-        ru = ""
+        ru = "Сегодня арена будет закрыта, но вы можете вернуться уже завтра."
     }
     // context: arena_contract.o.createScreens.s.start
     {
         en = "You can continue fighting today if you want."
-        ru = ""
+        ru = "Вы можете продолжить сражаться сегодня, если хотите."
     }
     // context: arena_contract.o.prepareBroVariables._vars.push()
     // en = "bro<currentBro++>name"  // внутренний ключ
@@ -43786,37 +43749,37 @@ local pairs = [
     // context: arena_tournament_contract.o.create.m.DescriptionTemplates
     {
         en = "A grand tournament to the death, a celebration of slaughter. Eternal glory and prized items await."
-        ru = ""
+        ru = "Великий турнир не на жизнь, а на смерть, праздник резни. Вечная слава и ценные призы ждут впереди."
     }
     // context: arena_tournament_contract.o.create.m.DescriptionTemplates
     {
         en = "Blood soaks the sand, yet the crowd always screams for more. A grand tournament has been announced!"
-        ru = ""
+        ru = "Кровь пропитывает песок, но толпа всё требует ещё. Объявлен великий турнир!"
     }
     // context: arena_tournament_contract.o.create.m.DescriptionTemplates
     {
         en = "Don your armor and sharpen your blades! The Imperial Arena grand tournament is about to begin!"
-        ru = ""
+        ru = "Надевайте доспехи и точите клинки! Великий турнир Имперской арены вот-вот начнётся!"
     }
     // context: arena_tournament_contract.o.create.m.DescriptionTemplates
     {
         en = "Calling all warriors! The Imperial Arena grand tournament beckons!"
-        ru = ""
+        ru = "Всех воинов зовут! Великий турнир Имперской арены ждёт вас!"
     }
     // context: arena_tournament_contract.o.create.m.DescriptionTemplates
     {
         en = "Champions, assemble! The Imperial Arena tournament awaits your valor!"
-        ru = ""
+        ru = "Чемпионы, собирайтесь! Турнир Имперской арены ждёт вашей доблести!"
     }
     // context: arena_tournament_contract.o.create.m.DescriptionTemplates
     {
         en = "The Imperial Arena is set to host a thrilling tournament of skill and bravery!"
-        ru = ""
+        ru = "Имперская арена готовится принять захватывающий турнир мастерства и отваги!"
     }
     // context: arena_tournament_contract.o.createScreens.s.start
     {
         en = "\n\n\n\n\n\n\n\nThe following characters will enter the arena:\n\n%bro1name%\n%bro2name%\n%bro3name%\n%bro4name%\n%bro5name%"
-        ru = ""
+        ru = "\n\n\n\n\n\n\n\nНа арену выйдут следующие персонажи:\n\n%bro1name%\n%bro2name%\n%bro3name%\n%bro4name%\n%bro5name%"
     }
     // FILE: mod_legends\hooks\contracts\contracts\barbarian_king_contract.nut
     // context: barbarian_king_contract.o.create.m.Name
@@ -43986,133 +43949,128 @@ local pairs = [
     // FILE: mod_legends\hooks\contracts\contracts\break_greenskin_siege_contract.nut
     // context: break_greenskin_siege_contract.o.create.m.DescriptionTemplates
     {
-        // "Greenskins are besieging %s. With local forces depleted the inhabitants face a terrible slaughter.",
         mode = "pattern"
-        en = "Greenskins are besieging %s. With local forces depleted the inhabitants face a terrible slaughter."
-        ru = ""
+        en = "Greenskins are besieging <place:str_tag>. With local forces depleted the inhabitants face a terrible slaughter."
+        ru = "Зеленокожие осаждают <place>. Местные силы истощены, и жителей ждёт ужасная резня."
     }
     // context: break_greenskin_siege_contract.o.create.m.DescriptionTemplates
     {
-        // "Every dawn brings fresh horrors as %s wakes to another day of orc siege.",
         mode = "pattern"
-        en = "Every dawn brings fresh horrors as %s wakes to another day of orc siege."
-        ru = ""
+        en = "Every dawn brings fresh horrors as <place:str_tag> wakes to another day of orc siege."
+        ru = "Каждый рассвет приносит новые ужасы, когда жители <place> встречают очередной день осады орков."
     }
     // context: break_greenskin_siege_contract.o.create.m.DescriptionTemplates
     {
-        // "The citizens of %s cowers behind its walls, besieged by the relentless onslaught of orcs.",
         mode = "pattern"
-        en = "The citizens of %s cowers behind its walls, besieged by the relentless onslaught of orcs."
-        ru = ""
+        en = "The citizens of <place:str_tag> cowers behind its walls, besieged by the relentless onslaught of orcs."
+        ru = "Жители <place> прячутся за стенами, осаждённые неумолимым натиском орков."
     }
     // context: break_greenskin_siege_contract.o.create.m.DescriptionTemplates
     {
         en = "Attacking an army of relentless greenskin besiegers is a task nobody wants."
-        ru = ""
+        ru = "Атаковать армию неумолимых осаждающих зеленокожих — задача, которой никто не желает."
     }
     // context: break_greenskin_siege_contract.o.create.m.DescriptionTemplates
     {
-        // "Homes burn and streets run red as %s faces the brutal siege of greenskin invaders.",
         mode = "pattern"
-        en = "Homes burn and streets run red as %s faces the brutal siege of greenskin invaders."
-        ru = ""
+        en = "Homes burn and streets run red as <place:str_tag> faces the brutal siege of greenskin invaders."
+        ru = "Дома горят и улицы обагряются кровью, пока <place> противостоит жестокой осаде зеленокожих захватчиков."
     }
     // context: break_greenskin_siege_contract.o.create.m.DescriptionTemplates
     {
-        // "People are praying for the salvation of %s, which is good, as salvation never comes cheap.",
         mode = "pattern"
-        en = "People are praying for the salvation of %s, which is good, as salvation never comes cheap."
-        ru = ""
+        en = "People are praying for the salvation of <place:str_tag>, which is good, as salvation never comes cheap."
+        ru = "Люди молятся о спасении <place>, и это хорошо, ведь спасение никогда не даётся даром."
     }
     // context: break_greenskin_siege_contract.o.createScreens.s.Title
     {
         en = "Break the Siege"
-        ru = ""
+        ru = "Снять осаду"
     }
     // FILE: mod_legends\hooks\contracts\contracts\confront_warlord_contract.nut
     // context: confront_warlord_contract.o.create.m.DescriptionTemplates
     {
         en = "Amid the slaughter, a fearsome greenskin Warlord has emerged. Goad him into fighting you and put an end to his carnage."
-        ru = ""
+        ru = "Посреди резни появился грозный полководец зеленокожих. Вызовите его на бой и положите конец его кровавым деяниям."
     }
     // context: confront_warlord_contract.o.create.m.DescriptionTemplates
     {
         en = "He's big, he's mean and he's green. Someone needs to kill him."
-        ru = ""
+        ru = "Он большой, злой и зелёный. Кто-то должен его убить."
     }
     // context: confront_warlord_contract.o.create.m.DescriptionTemplates
     {
         en = "The time has come to confront the malevolent orc warlord ravaging these lands."
-        ru = ""
+        ru = "Пришло время бросить вызов злобному орку-полководцу, разоряющему эти земли."
     }
     // context: confront_warlord_contract.o.create.m.DescriptionTemplates
     {
         en = "For those with steel in their veins: a mercenary contract to kill the savage greenskin warlord."
-        ru = ""
+        ru = "Для тех, у кого сталь в жилах: наёмный контракт на убийство свирепого полководца зеленокожих."
     }
     // context: confront_warlord_contract.o.create.m.DescriptionTemplates
     {
         en = "Nobody wants to fight him, as nobody wants to die."
-        ru = ""
+        ru = "Никто не хочет с ним сражаться, как никто не хочет умирать."
     }
     // context: confront_warlord_contract.o.create.m.DescriptionTemplates
     {
         en = "He's violently killed everyone who has ever faced him, but perhaps you will get lucky."
-        ru = ""
+        ru = "Он жестоко убил всех, кто когда-либо вставал против него, но, быть может, вам повезёт."
     }
     // context: confront_warlord_contract.o.createScreens.::Legends.Screens.hook()._screen.Title
     {
         en = "Confront the Orc Warlord"
-        ru = ""
+        ru = "Бросить вызов орку-полководцу"
     }
     // context: confront_warlord_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Berserkers2"  // идентификатор экрана
     // context: confront_warlord_contract.o.createScreens.::Legends.Screens.hook()._screen.start.entry.::Legends.EventList.changeMood()
     {
         en = "You didn't help wardogs being eaten by orcs"
-        ru = ""
+        ru = "Вы не помогли боевым псам, которых пожирали орки"
     }
     // FILE: mod_legends\hooks\contracts\contracts\conquer_holy_site_contract.nut
     // context: conquer_holy_site_contract.o.create.m.DescriptionTemplates
     {
         en = "A Holy Site has been conquered by southern heathens. Honor and fear of the Old Gods demands that it be retaken."
-        ru = ""
+        ru = "Святое место захвачено южными язычниками. Честь и страх перед Старыми Богами требуют вернуть его."
     }
     // context: conquer_holy_site_contract.o.create.m.DescriptionTemplates
     {
         en = "Purify a holy site in a way most pleasing to the Old Gods... with blood."
-        ru = ""
+        ru = "Очистите святое место наиболее угодным Старым Богам способом... кровью."
     }
     // context: conquer_holy_site_contract.o.create.m.DescriptionTemplates
     {
         en = "Glory, renown and much coin awaits in the recapture of a most sacred site."
-        ru = ""
+        ru = "Слава, известность и немало монет ждут при возвращении священного места."
     }
     // context: conquer_holy_site_contract.o.create.m.DescriptionTemplates
     {
         en = "The faith demands the recapture of a revered holy site. You demand coin."
-        ru = ""
+        ru = "Вера требует вернуть почитаемое святое место. Вы требуете монету."
     }
     // FILE: mod_legends\hooks\contracts\contracts\conquer_holy_site_southern_contract.nut
     // context: conquer_holy_site_southern_contract.o.create.m.DescriptionTemplates
     {
         en = "A Holy Site is being trespassed by northern rats. Flush them out."
-        ru = ""
+        ru = "На святое место покусились северные крысы. Выкурите их оттуда."
     }
     // context: conquer_holy_site_southern_contract.o.create.m.DescriptionTemplates
     {
         en = "The Gilder faithful demand the recapture of a revered holy site. You demand coin."
-        ru = ""
+        ru = "Верные Златоликого требуют вернуть почитаемое святое место. Вы требуете монету."
     }
     // context: conquer_holy_site_southern_contract.o.create.m.DescriptionTemplates
     {
         en = "Despite your heathen ways, the Gilder will permit your assistance in securing a sacred place."
-        ru = ""
+        ru = "Несмотря на ваши языческие повадки, Златоликий позволит вам помочь вернуть священное место."
     }
     // context: conquer_holy_site_southern_contract.o.create.m.DescriptionTemplates
     {
         en = "The Gilder's gleam will surely shine down on those who reclaim a holy site for the faith."
-        ru = ""
+        ru = "Сияние Златоликого непременно озарит тех, кто вернёт святое место вере."
     }
     // FILE: mod_legends\hooks\contracts\contracts\decisive_battle_contract.nut
     // context: decisive_battle_contract.o.create.m.DescriptionTemplates
@@ -44302,34 +44260,33 @@ local pairs = [
     // context: defend_holy_site_contract.o.create.m.DescriptionTemplates
     {
         en = "Southern soldiers are approaching a place sacred to the Old Gods. A sense of unease ripples through the local populace."
-        ru = ""
+        ru = "Южные солдаты приближаются к священному для Старых Богов месту. Местное население охватывает тревога."
     }
     // context: defend_holy_site_contract.o.create.m.DescriptionTemplates
     {
         en = "The faith demands you must defend a revered holy place. You demand you must be paid."
-        ru = ""
+        ru = "Вера требует, чтобы вы защитили почитаемое святое место. Вы требуете, чтобы вам заплатили."
     }
     // context: defend_holy_site_contract.o.create.m.DescriptionTemplates
     {
         en = "The Old Gods welcome invaders into their holy sites, as blood is a most pleasing offering to them."
-        ru = ""
+        ru = "Старые Боги привечают захватчиков в своих святых местах, ведь кровь — наиболее угодная им жертва."
     }
     // context: defend_holy_site_contract.o.create.m.DescriptionTemplates
     {
         en = "The faithful are quite literally whipping themselves into a frenzy at the prospect of losing a holy site to the South. This should pay well."
-        ru = ""
+        ru = "Верующие буквально доводят себя до исступления при мысли о потере святого места в пользу юга. Это должно хорошо оплачиваться."
     }
     // context: defend_holy_site_contract.o.createScreens.s.start.List.push().text
     {
-        // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]+" + amount + "[/color] Tools and Supplies."
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]+<amount>[/color] Tools and Supplies."
-        ru = ""
+        en = "You gain [color=<color:word>]+<amount:int>[/color] Tools and Supplies."
+        ru = "Вы получаете [color=<color>]+<amount>[/color] инструментов и припасов."
     }
     // context: defend_holy_site_contract.o.createScreens.s.Title
     {
         en = "Defend Holy Site"
-        ru = ""
+        ru = "Защитить святое место"
     }
     // FILE: mod_legends\hooks\contracts\contracts\defend_holy_site_southern_contract.nut
     // context: defend_holy_site_southern_contract.o.create.m.DescriptionTemplates
@@ -44758,104 +44715,101 @@ local pairs = [
     // context: destroy_orc_camp_contract.o.create.m.Name
     {
         en = "Orc Warcamp"
-        ru = ""
+        ru = "Военный лагерь орков"
     }
     // context: destroy_orc_camp_contract.o.create.m.DescriptionTemplates
     {
-        // "A brutal greenskin warcamp has settled near %s, becoming the source of much death and strife in the region.",
         mode = "pattern"
-        en = "A brutal greenskin warcamp has settled near %s, becoming the source of much death and strife in the region."
-        ru = ""
+        en = "A brutal greenskin warcamp has settled near <place:str_tag>, becoming the source of much death and strife in the region."
+        ru = "Жестокий военный лагерь зеленокожих обосновался рядом с <place>, став источником множества смертей и раздоров в регионе."
     }
     // context: destroy_orc_camp_contract.o.create.m.DescriptionTemplates
     {
         en = "To greenskins it's less of a camp and more of a recreational deathpit."
-        ru = ""
+        ru = "Для зеленокожих это не столько лагерь, сколько развлекательная яма смерти."
     }
     // context: destroy_orc_camp_contract.o.create.m.DescriptionTemplates
     {
         en = "The looming presence of a greenskin warcamp nearby casts a dark cloud over this town's future."
-        ru = ""
+        ru = "Нависающее вблизи присутствие военного лагеря зеленокожих омрачает будущее этого города."
     }
     // context: destroy_orc_camp_contract.o.create.m.DescriptionTemplates
     {
-        // "Residents of %s live in constant dread with a greenskin warcamp lurking dangerously close by.",
         mode = "pattern"
-        en = "Residents of %s live in constant dread with a greenskin warcamp lurking dangerously close by."
-        ru = ""
+        en = "Residents of <place:str_tag> live in constant dread with a greenskin warcamp lurking dangerously close by."
+        ru = "Жители <place> живут в постоянном страхе из-за опасно близкого военного лагеря зеленокожих."
     }
     // context: destroy_orc_camp_contract.o.create.m.DescriptionTemplates
     {
         en = "Few are brave or stupid enough to walk into an orc camp. You reckon the company can provide plenty of both."
-        ru = ""
+        ru = "Мало кто достаточно смел или глуп, чтобы войти в орочий лагерь. Вы полагаете, что ваша компания может похвастаться и тем и другим в избытке."
     }
     // context: destroy_orc_camp_contract.o.create.m.DescriptionTemplates
     {
         en = "Life in an orc warcamp is a never-ending cycle of violence. You plan to add to that."
-        ru = ""
+        ru = "Жизнь в орочьем военном лагере — бесконечный цикл насилия. Вы планируете внести в него свою лепту."
     }
     // context: destroy_orc_camp_contract.o.createScreens.s.Title
     {
         en = "The Orc Warcamp"
-        ru = ""
+        ru = "Военный лагерь орков"
     }
     // FILE: mod_legends\hooks\contracts\contracts\discover_location_contract.nut
     // context: discover_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Exploration. Easy money, for a sellsword company."
-        ru = ""
+        ru = "Разведка. Лёгкие деньги для наёмной компании."
     }
     // context: discover_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Find a concealed place that may not even exist. Perfect."
-        ru = ""
+        ru = "Найти скрытое место, которого, возможно, даже не существует. Идеально."
     }
     // context: discover_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Scout a mysterious location for your employer. Perhaps even loot it."
-        ru = ""
+        ru = "Разведайте таинственное место для нанимателя. А заодно, быть может, разграбьте его."
     }
     // context: discover_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Exploration! The thrill of the unknown."
-        ru = ""
+        ru = "Разведка! Трепет перед неизведанным."
     }
     // context: discover_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Venture into uncharted territory and perhaps uncover an ancient mystery or two."
-        ru = ""
+        ru = "Отправьтесь на неизведанные земли и, возможно, раскройте одну-две древние тайны."
     }
     // context: discover_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Get lost, and get paid whilst doing so."
-        ru = ""
+        ru = "Заблудитесь — и получите за это плату."
     }
     // context: discover_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Rummage around the wilderness and see what you can find."
-        ru = ""
+        ru = "Порыскайте по глуши и посмотрите, что удастся найти."
     }
     // context: discover_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Scouting is not exactly a glorious contract, but it can pay well."
-        ru = ""
+        ru = "Разведка — не самый славный контракт, но платить за неё могут хорошо."
     }
     // context: discover_location_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_51.png[/img]{After telling the man no, he falls to his knees and cries out, much to the amusement of the %companyname%. He wails on about how you've left the historic past of his family in the hands of lechers and usurers. You tell him that you don't care. | Telling the man that you've no interest in betraying your original employer sets him off. He tries to attack you, launching forward to glom onto you with angry hands. %randombrother% pushes him away and threatens to kill him with a blade. The man backs off. He sits beside the path, head between his knees, sobbing. One of the men gives him a handkerchief as they pass by. | You tell the man no. He begs. You tell him no again. He begs some more. You suddenly realize you've done this with a woman or two. It really isn't a good look. You tell him as much, but the emotion of the moment is too much for him. He starts to wail, going on about how his family name will be ruined by the greedy bastards that run %townname%. You tell him that his supposed family name would be spared if, perhaps, he was the one running this town. This does not clear his tears.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_51.png[/img]{После вашего отказа мужчина падает на колени и начинает кричать, чем немало забавляет %companyname%. Он причитает о том, что вы оставили славное прошлое его семьи в руках похотливых мошенников и ростовщиков. Вы говорите, что вам всё равно. | Когда вы сообщаете мужчине, что не заинтересованы предавать изначального нанимателя, он выходит из себя. Он бросается на вас, пытаясь вцепиться в вас злыми руками. %randombrother% отталкивает его и угрожает убить клинком. Мужчина отступает. Он садится у обочины, обхватив голову коленями, и рыдает. Кто-то из людей на ходу протягивает ему платок. | Вы отказываете мужчине. Он умоляет. Вы снова отказываете. Он умоляет ещё сильнее. Вы внезапно понимаете, что уже проделывали это с одной-двумя женщинами. Выглядит это совсем нехорошо. Вы говорите ему это, но эмоции момента переполняют его. Он начинает выть, рассказывая, как алчные мерзавцы, правящие %townname%, погубят его родовое имя. Вы говорите, что его мнимое родовое имя, возможно, было бы спасено, будь он тем, кто управляет этим городом. Слёзы у него не высыхают.}"
     }
     // context: discover_location_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_20.png[/img]{%employer% welcomes you back. You hand over your recently illustrated map and he pores over it, swatting the spotted mark with the back of his hand.%SPEECH_ON%Of course that's where it is!%SPEECH_OFF%He smirks and pays you what you're owed. | You come to %employer%'s room, a fresh map in hand. He takes it from you and looks it over.%SPEECH_ON%Well then. I'd mind to think this was a spot too easy, but an agreement is an agreement.%SPEECH_OFF%He hands you a satchel weighed with precisely what is owed. | You report to %employer%, telling him of %location%'s location. He nods and scribbles, copying the notes from your map. Curious, you ask how he knows you're not lying. The man sets down in a chair and leans back, clasping his hands over his belly.%SPEECH_ON%I invested in a tracker who kept close to your company. He made it here before you did and you've but confirmed what I already know. Hope you don't mind the measures taken.%SPEECH_OFF%Nodding, you think it a wise move and take your pay and go.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_20.png[/img]{%employer% радушно встречает вас. Вы передаёте свежую карту с набросками, и он склоняется над ней, хлопая тыльной стороной ладони по отмеченному месту.%SPEECH_ON%Конечно, оно там!%SPEECH_OFF%Он ухмыляется и выплачивает вам положенное. | Вы приходите в комнату %employer% со свежей картой в руках. Он забирает её и изучает.%SPEECH_ON%Так-так. Я бы подумал, что место слишком уж легко нашлось, но уговор есть уговор.%SPEECH_OFF%Он протягивает вам кошель, в котором ровно столько, сколько причитается. | Вы отчитываетесь перед %employer%, сообщая о местонахождении %location%. Он кивает и что-то строчит, переписывая заметки с вашей карты. Заинтригованный, вы спрашиваете, откуда он знает, что вы не лжёте. Мужчина опускается в кресло, откидывается и сцепляет руки на животе.%SPEECH_ON%Я нанял следопыта, который держался поблизости от вашей компании. Он добрался сюда раньше вас, так что вы лишь подтвердили то, что я уже знал. Надеюсь, вы не против таких мер.%SPEECH_OFF%Кивнув, вы решаете, что это разумный ход, забираете плату и уходите.}"
     }
     // context: discover_location_contract.o.createScreens.::Legends.Screens.hook()._screen.Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
-        // ::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(::Const.World.Assets.RelationCivilianContractSuccess, "Hired to find the " + this.Flags.get("Location"));
         mode = "pattern"
-        en = "Hired to find the <this.Flags.get(Location)>"
-        ru = ""
+        en = "Hired to find the <loc:str>"
+        ru = "Наняты, чтобы найти <loc>"
     }
     // FILE: mod_legends\hooks\contracts\contracts\drive_away_bandits_contract.nut
     // context: drive_away_bandits_contract.o.create.m.Name
@@ -45310,134 +45264,134 @@ local pairs = [
     // context: escort_envoy_contract.o.create.m.Name
     {
         en = "A Diplomatic Mission"
-        ru = ""
+        ru = "Дипломатическая миссия"
     }
     // context: escort_envoy_contract.o.create.m.DescriptionTemplates
     {
         en = "They say the pen is mightier than the sword... if that were really true than this envoy would not be needing an armed escort."
-        ru = ""
+        ru = "Говорят, перо могущественнее меча... будь это правдой, этому посланнику не понадобилась бы вооружённая охрана."
     }
     // context: escort_envoy_contract.o.create.m.DescriptionTemplates
     {
         en = "For both protection and deniability, hired sellswords are a popular choice for secret diplomatic missions."
-        ru = ""
+        ru = "Для защиты и возможности откреститься наёмные мечники — популярный выбор для тайных дипломатических миссий."
     }
     // context: escort_envoy_contract.o.create.m.DescriptionTemplates
     {
         en = "Ensure an envoy's safety on a perilous journey into enemy lands. For an outrageous fee of course."
-        ru = ""
+        ru = "Обеспечьте безопасность посланника в опасном путешествии по вражеским землям. Разумеется, за возмутительно высокую плату."
     }
     // context: escort_envoy_contract.o.create.m.DescriptionTemplates
     {
         en = "Deliver a secret envoy through enemy territory, then somehow get them out again."
-        ru = ""
+        ru = "Проведите тайного посланника через вражескую территорию, а затем каким-то образом выведите его обратно."
     }
     // context: escort_envoy_contract.o.create.m.DescriptionTemplates
     {
         en = "Life as an envoy is a journey filled with diplomacy and intrigue, navigating the delicate balance of power between realms."
-        ru = ""
+        ru = "Жизнь посланника — это путь, полный дипломатии и интриг, лавирование в хрупком балансе сил между государствами."
     }
     // context: escort_envoy_contract.o.create.m.DescriptionTemplates
     {
         en = "In the cutthroat world of diplomacy, envoys face constant danger from rival factions, rogue agents, and deadly traps laid by those who seek to thwart their efforts."
-        ru = ""
+        ru = "В беспощадном мире дипломатии посланников подстерегает постоянная опасность со стороны соперничающих фракций, отступников и смертельных ловушек, расставленных теми, кто стремится сорвать их усилия."
     }
     // context: escort_envoy_contract.o.create.m.DescriptionTemplates
     {
         en = "In the midst of war and chaos, envoys are hunted by enemies both seen and unseen, their every move watched and their every step shadowed by the specter of death."
-        ru = ""
+        ru = "В разгар войны и хаоса на посланников охотятся враги видимые и невидимые: за каждым их шагом следят, и каждый шаг сопровождает тень смерти."
     }
     // FILE: mod_legends\hooks\contracts\contracts\find_artifact_contract.nut
     // context: find_artifact_contract.o.create.m.Name
     {
         en = "Relic Hunt"
-        ru = ""
+        ru = "Охота за реликвией"
     }
     // context: find_artifact_contract.o.create.m.DescriptionTemplates
     {
         en = "Scholars have identified a relic of immense power with which to combat the undead scourge. In these dark times, who will be the first to claim it?"
-        ru = ""
+        ru = "Учёные выявили реликвию огромной силы, способную противостоять нашествию нежити. В эти тёмные времена кто первым завладеет ею?"
     }
     // context: find_artifact_contract.o.create.m.DescriptionTemplates
     {
         en = "Ancient texts speak of a divine weapon, whispered to have been crafted to cleanse the land of the undead."
-        ru = ""
+        ru = "Древние тексты говорят о божественном оружии, созданном, по слухам, чтобы очистить землю от нежити."
     }
     // context: find_artifact_contract.o.create.m.DescriptionTemplates
     {
         en = "Amongst the ruins of a kingdom lies the secret of a relic, said to hold the power to vanquish the undead hordes that threaten the world."
-        ru = ""
+        ru = "Среди руин королевства скрыта тайна реликвии, которая, как говорят, способна сокрушить орды нежити, угрожающие миру."
     }
     // context: find_artifact_contract.o.create.m.DescriptionTemplates
     {
         en = "Gossip is abound of stories of a relic, capable of purifying the undead with its divine radiance."
-        ru = ""
+        ru = "Ходят слухи и рассказы о реликвии, способной очищать нежить своим божественным сиянием."
     }
     // context: find_artifact_contract.o.create.m.DescriptionTemplates
     {
         en = "In the dark corners of the world, shadows gather and whispers spread of a relic whose power could either save or doom the realm, depending on who claims it first."
-        ru = ""
+        ru = "В тёмных уголках мира собираются тени и разносятся шёпоты о реликвии, чья сила может либо спасти, либо погубить королевство — в зависимости от того, кто завладеет ею первым."
     }
     // context: find_artifact_contract.o.create.m.DescriptionTemplates
     {
         en = "As the undead march ever closer, rival factions race uncover a relic that could spell the difference between life and death."
-        ru = ""
+        ru = "Пока нежить подступает всё ближе, соперничающие фракции наперегонки пытаются найти реликвию, способную решить исход между жизнью и смертью."
     }
     // FILE: mod_legends\hooks\contracts\contracts\free_greenskin_prisoners_contract.nut
     // context: free_greenskin_prisoners_contract.o.create.m.Name
     {
         en = "Rescue Mission"
-        ru = ""
+        ru = "Спасательная миссия"
     }
     // context: free_greenskin_prisoners_contract.o.create.m.DescriptionTemplates
     {
         en = "Sometimes the greenskins take prisoners for cruel sport. Time is of the essence, for greenskins are easily bored."
-        ru = ""
+        ru = "Иногда зеленокожие берут пленных ради жестокой забавы. Время решает всё, ведь зеленокожие быстро скучают."
     }
     // context: free_greenskin_prisoners_contract.o.create.m.DescriptionTemplates
     {
         en = "The cruelty of greenskins knows no bounds, as they revel in the suffering of their victims, delighting in their agony."
-        ru = ""
+        ru = "Жестокость зеленокожих не знает границ: они упиваются страданиями жертв и наслаждаются их мучениями."
     }
     // context: free_greenskin_prisoners_contract.o.create.m.DescriptionTemplates
     {
         en = "Those taken captive by greenskins often endure unspeakable horrors, their bodies and spirits broken by relentless cruelty."
-        ru = ""
+        ru = "Те, кто попал в плен к зеленокожим, часто терпят неописуемые ужасы: их тела и души ломает беспощадная жестокость."
     }
     // context: free_greenskin_prisoners_contract.o.create.m.DescriptionTemplates
     {
         en = "Prisoners of the greenskins are stripped of dignity and humanity, reduced to little more than chattel in their eyes."
-        ru = ""
+        ru = "У пленников зеленокожих отнимают достоинство и человеческий облик, превращая их в их глазах в жалкое имущество."
     }
     // context: free_greenskin_prisoners_contract.o.create.m.DescriptionTemplates
     {
         en = "Nobody has volunteered for this noble cause, as nobody wants to die in an orc slave-pit."
-        ru = ""
+        ru = "На это благородное дело никто не вызвался добровольно, ведь никто не хочет умирать в орочьей рабской яме."
     }
     // context: free_greenskin_prisoners_contract.o.create.m.DescriptionTemplates
     {
         en = "Unwilling to risk their own men on a futile rescue mission, the nobility is more than happy to risk yours instead."
-        ru = ""
+        ru = "Не желая рисковать своими людьми в гиблой спасательной операции, знать с радостью рискнёт вашими."
     }
     // context: free_greenskin_prisoners_contract.o.createScreens.option.getResult.party.::World.FactionManager.getFaction(camp.getFaction()).spawnEntity()
     {
         en = "Greenskin Horde"
-        ru = ""
+        ru = "Орда зеленокожих"
     }
     // context: free_greenskin_prisoners_contract.o.createScreens.option.getResult.party.setDescription()
     {
         en = "A horde of greenskins marching to war."
-        ru = ""
+        ru = "Орда зеленокожих, идущая на войну."
     }
     // context: free_greenskin_prisoners_contract.o.createScreens.option.getResult.Contract.setState()
     {
         en = "Pursuit"
-        ru = ""
+        ru = "Погоня"
     }
     // context: free_greenskin_prisoners_contract.o.createScreens.option.getResult.p.CombatID
     {
         en = "Scouts"
-        ru = ""
+        ru = "Разведчики"
     }
     // FILE: mod_legends\hooks\contracts\contracts\hold_chokepoint_contract.nut
     // context: hold_chokepoint_contract.o.create.m.DescriptionTemplates
@@ -45474,98 +45428,98 @@ local pairs = [
     // context: hunting_alps_contract.o.create.m.DescriptionTemplates
     {
         en = "Locals report recurring nightmares... something haunts the dark. Gather your courage and await nightfall."
-        ru = ""
+        ru = "Местные жители сообщают о повторяющихся кошмарах... что-то таится в темноте. Соберитесь с духом и дождитесь ночи."
     }
     // context: hunting_alps_contract.o.create.m.DescriptionTemplates
     {
         en = "Every night, the townsfolk are gripped by fear as their nightmares manifest in chilling clarity."
-        ru = ""
+        ru = "Каждую ночь горожан охватывает страх, когда их кошмары обретают пугающую ясность."
     }
     // context: hunting_alps_contract.o.create.m.DescriptionTemplates
     {
         en = "Howls of terror echo through the night, as townsfolk are besieged by nightmares that seem all too real."
-        ru = ""
+        ru = "Вопли ужаса раздаются в ночи, а горожане страдают от кошмаров, кажущихся слишком реальными."
     }
     // context: hunting_alps_contract.o.create.m.DescriptionTemplates
     {
         en = "Whispers of dread fill the streets as the locals are plagued by relentless nightmares, leaving them sleepless and afraid."
-        ru = ""
+        ru = "Улицы наполняются шёпотом ужаса: местных жителей мучают непрекращающиеся кошмары, лишая их сна и покоя."
     }
     // context: hunting_alps_contract.o.create.m.DescriptionTemplates
     {
         en = "Every night, the nightmares descend like a shroud, tormenting the locals with visions of horror and despair."
-        ru = ""
+        ru = "Каждую ночь кошмары опускаются, словно саван, терзая местных жителей видениями ужаса и отчаяния."
     }
     // context: hunting_alps_contract.o.create.m.DescriptionTemplates
     {
         en = "As night falls the townsfolk huddle in fear, haunted by the nameless dread that lurks in the shadows."
-        ru = ""
+        ru = "С наступлением ночи горожане сбиваются в кучу от страха, преследуемые безымянным ужасом, таящимся в тени."
     }
     // context: hunting_alps_contract.o.create.m.DescriptionTemplates
     {
         en = "As dawn breaks each morning, the townsfolk awaken with a sense of dread, knowing that the nightmares that haunted their sleep will return with the setting sun."
-        ru = ""
+        ru = "С рассветом каждого утра горожане просыпаются с чувством ужаса, зная, что кошмары, терзавшие их сон, вернутся с закатом."
     }
     // context: hunting_alps_contract.o.create.m.DescriptionTemplates
     {
         en = "As night falls the townsfolk toss and turn in their beds, haunted by nightmares that refuse to release their grip."
-        ru = ""
+        ru = "С наступлением ночи горожане мечутся в постелях, преследуемые кошмарами, которые не желают отпускать."
     }
     // FILE: mod_legends\hooks\contracts\contracts\hunting_hexen_contract.nut
     // context: hunting_hexen_contract.o.create.m.DescriptionTemplates
     {
         en = "Secrets, magic, contracts in blood. The local lord's firstborn is in danger after a foolish deal with a Hag."
-        ru = ""
+        ru = "Тайны, магия, договоры, скреплённые кровью. Первенцу местного лорда грозит опасность после неразумной сделки с ведьмой."
     }
     // context: hunting_hexen_contract.o.create.m.DescriptionTemplates
     {
         en = "Her beauty is flawless, her heart cruel, her talons razor sharp. Careful she does not claim your soul."
-        ru = ""
+        ru = "Её красота безупречна, сердце жестоко, а когти остры, как бритва. Смотрите, как бы она не забрала вашу душу."
     }
     // context: hunting_hexen_contract.o.create.m.DescriptionTemplates
     {
         en = "With a mere whisper, the witch can ensnare the hearts of men, twisting their desires to serve her own dark purposes."
-        ru = ""
+        ru = "Одним лишь шёпотом ведьма опутывает сердца мужчин, обращая их желания на службу своим тёмным целям."
     }
     // context: hunting_hexen_contract.o.create.m.DescriptionTemplates
     {
         en = "Beware the witch's beauty, for behind her beguiling facade lies a heart as cold and merciless as winter's frost."
-        ru = ""
+        ru = "Остерегайтесь красоты ведьмы: за её обманчивой внешностью скрывается сердце, холодное и беспощадное, как зимний мороз."
     }
     // context: hunting_hexen_contract.o.create.m.DescriptionTemplates
     {
         en = "Most who cross paths with a hexen are doomed to fall under her spell, their minds clouded until they are nothing but pawns in her sinister games."
-        ru = ""
+        ru = "Большинство тех, кто встречает на пути ведьму, обречены попасть под её чары, а их разум затуманивается, пока они не станут лишь пешками в её зловещих играх."
     }
     // context: hunting_hexen_contract.o.create.m.DescriptionTemplates
     {
         en = "Hexen cunning knows no bounds. They prey upon the weaknesses of men, enthralling them with promises of power and pleasure."
-        ru = ""
+        ru = "Хитрость ведьм не знает границ. Они играют на слабостях мужчин, пленяя их обещаниями власти и наслаждения."
     }
     // context: hunting_hexen_contract.o.create.m.DescriptionTemplates
     {
         en = "Beneath her seductive guise lies a heart as black as pitch."
-        ru = ""
+        ru = "Под её соблазнительной личиной скрывается сердце, чёрное, как смоль."
     }
     // context: hunting_hexen_contract.o.create.m.DescriptionTemplates
     {
         en = "Beware the hexen, for she is a creature of unfathomable malice, whose thirst for power knows no bounds."
-        ru = ""
+        ru = "Остерегайтесь ведьмы, ибо она — создание непостижимого коварства, чья жажда власти не знает границ."
     }
     // context: hunting_hexen_contract.o.createScreens.m.Screens.push().Title
     {
         en = "Near %townname%"
-        ru = ""
+        ru = "Рядом с %townname%"
     }
     // context: hunting_hexen_contract.o.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_106.png[/img]{Empty gazes stare deep into the unnatural fog, thick with a malevolent green tone, concealing everything within. When the mysterious mist began to appear, %companyname% remained in deathly silence, except for the whimpering of %protectee%. It was not the bravest hour for %employer%'s son, who deeply regretted asking %ChosenHusk% any questions about the upcoming battle.\n\nWhen the soft tapping of a walking cane from within the thick fog finally reached his ears, the elder son's whimpering turned into cries for help. The ugly old witch was closer than expected. She stood just in front of %ChosenHusk%, whispering her magical lies...\n\nIt was a grave mistake as a deep look into %ChosenHusk%'s eyes froze her into her place. She could see shattered pieces of mind drowning in the void, small islands of sanity floating in the endless ocean of emptiness. But in all that nothingness, something was hidden, and it had been staring at her the entire time. It was primordial all consuming darkness, which awaits us all. There was no one to charm, merely hollow flesh to which pain and misery simply brings the blessing of feeling alive.\n\nThe old crone managed to utter an ancient curse just as %ChosenHusk%, charging forward, slammed them both to the ground. Powerful punches brutally deformed the repulsive woman's face even further. Hot blood poured onto her in waterfalls as the ruinous curse consumed and broke %ChosenHusk%'s body as well. Nevertheless, the blows continued to fall.\n\nAnd suddenly, the end came.\n\n%ChosenHusk% rises, bleeding from every visible orifice, and utters:%SPEECH_ON%The witch is with Davkul now.%SPEECH_OFF%}There are some beasts scattered around."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_106.png[/img]{Пустые взгляды всматриваются в неестественный туман, густой и зловеще-зелёный, скрывающий всё внутри. Когда таинственная дымка начала появляться, %companyname% хранила гробовое молчание, если не считать хныканья %protectee%. Это был не самый храбрый час для сына %employer%, который глубоко сожалел, что задавал %ChosenHusk% вопросы о предстоящем бое.\n\nКогда до его ушей наконец донёсся мягкий стук трости из густого тумана, хныканье старшего сына превратилось в крики о помощи. Уродливая старая ведьма оказалась ближе, чем ожидалось. Она стояла прямо перед %ChosenHusk%, нашёптывая свою магическую ложь...\n\nЭто была роковая ошибка: глубокий взгляд в глаза %ChosenHusk% заставил её замереть на месте. Она видела обломки разума, тонущие в пустоте, маленькие островки рассудка, дрейфующие в бесконечном океане небытия. Но во всём этом ничто что-то таилось, и оно всё это время смотрело на неё. Это была изначальная всепоглощающая тьма, которая ждёт нас всех. Очаровывать было некого — лишь пустая плоть, которой боль и страдания просто дарят блаженство ощущения жизни.\n\nСтарая карга успела произнести древнее проклятие как раз в тот миг, когда %ChosenHusk%, бросившись вперёд, повалил обеих на землю. Мощные удары ещё сильнее изуродовали отвратительное лицо женщины. Горячая кровь хлынула на неё водопадами, а губительное проклятие поглотило и сломало тело %ChosenHusk%. Тем не менее удары продолжали сыпаться.\n\nИ внезапно наступил конец.\n\n%ChosenHusk% поднимается, истекая кровью из всех видимых отверстий, и произносит:%SPEECH_ON%Ведьма теперь с Давкулом.%SPEECH_OFF%}Вокруг разбросано несколько зверей."
     }
     // context: hunting_hexen_contract.o.createScreens.m.Screens.push().Options.Text
     {
         en = "To arms!"
-        ru = ""
+        ru = "К оружию!"
     }
     // FILE: mod_legends\hooks\contracts\contracts\hunting_lindwurms_contract.nut
     // context: hunting_lindwurms_contract.o.create.m.DescriptionTemplates
@@ -45732,37 +45686,37 @@ local pairs = [
     // context: hunting_serpents_contract.o.create.m.Name
     {
         en = "Hissing Sands"
-        ru = ""
+        ru = "Шипящие пески"
     }
     // context: hunting_serpents_contract.o.create.m.DescriptionTemplates
     {
         en = "Sand serpents. Fast, venomous, dangerous. Yet their scales are worth a small fortune."
-        ru = ""
+        ru = "Песчаные змеи. Быстрые, ядовитые, опасные. Но их чешуя стоит небольшое состояние."
     }
     // context: hunting_serpents_contract.o.create.m.DescriptionTemplates
     {
         en = "The serpents are fairly common in the dunes, whose swift strikes and potent venom make them feared predators."
-        ru = ""
+        ru = "Змеи довольно часто встречаются в дюнах; их стремительные броски и сильный яд делают их грозными хищниками."
     }
     // context: hunting_serpents_contract.o.create.m.DescriptionTemplates
     {
         en = "Beware the deadly serpents, whose sleek bodies glide effortlessly through the desert, hunting for prey."
-        ru = ""
+        ru = "Остерегайтесь смертоносных змей, чьи гладкие тела без усилий скользят по пустыне в поисках добычи."
     }
     // context: hunting_serpents_contract.o.create.m.DescriptionTemplates
     {
         en = "In nomad lore, sand serpents are revered as spirits of the desert, their sinuous forms embodying untamed power."
-        ru = ""
+        ru = "В преданиях кочевников песчаные змеи почитаются как духи пустыни, а их извилистые тела воплощают неукротимую мощь."
     }
     // context: hunting_serpents_contract.o.create.m.DescriptionTemplates
     {
         en = "In a flurry of sand and scales, desert serpents often launch deadly coordinated attacks to overwhelm travelers."
-        ru = ""
+        ru = "В вихре песка и чешуи пустынные змеи часто предпринимают смертоносные согласованные атаки, чтобы одолеть путников."
     }
     // context: hunting_serpents_contract.o.create.m.DescriptionTemplates
     {
         en = "They say you never forget your first snake attack. Sand, scales, screams, venom, bloody fang marks everywhere..."
-        ru = ""
+        ru = "Говорят, первое нападение змеи не забывается никогда. Песок, чешуя, крики, яд, кровавые следы клыков повсюду..."
     }
     // FILE: mod_legends\hooks\contracts\contracts\hunting_unholds_contract.nut
     // context: hunting_unholds_contract.o.create.m.DescriptionTemplates
@@ -45952,49 +45906,43 @@ local pairs = [
     // context: intercept_raiding_parties_contract.o.create.m.Name
     {
         en = "Southern Raids"
-        ru = ""
+        ru = "Южные набеги"
     }
     // context: intercept_raiding_parties_contract.o.create.m.DescriptionTemplates
     {
-        // "Southern raiders are coming to burn the homes, shops and farms in lands belonging to %s. Times are grim.",
         mode = "pattern"
-        en = "Southern raiders are coming to burn the homes, shops and farms in lands belonging to %s. Times are grim."
-        ru = ""
+        en = "Southern raiders are coming to burn the homes, shops and farms in lands belonging to <place:str_tag>. Times are grim."
+        ru = "Южные налётчики идут сжигать дома, лавки и фермы на землях, принадлежащих <place>. Времена мрачные."
     }
     // context: intercept_raiding_parties_contract.o.create.m.DescriptionTemplates
     {
-        // "Tension hangs heavy in the air, as folk are expecting troops from the South to descend upon %s any day now.",
         mode = "pattern"
-        en = "Tension hangs heavy in the air, as folk are expecting troops from the South to descend upon %s any day now."
-        ru = ""
+        en = "Tension hangs heavy in the air, as folk are expecting troops from the South to descend upon <place:str_tag> any day now."
+        ru = "В воздухе висит тяжёлое напряжение: люди ждут, что войска с юга вот-вот обрушатся на <place>."
     }
     // context: intercept_raiding_parties_contract.o.create.m.DescriptionTemplates
     {
-        // "Due to spectacular mismanagement, the nobles have no troops to spare to defend %s from an incoming raid.",
         mode = "pattern"
-        en = "Due to spectacular mismanagement, the nobles have no troops to spare to defend %s from an incoming raid."
-        ru = ""
+        en = "Due to spectacular mismanagement, the nobles have no troops to spare to defend <place:str_tag> from an incoming raid."
+        ru = "Из-за поразительного головотяпства у знати нет свободных войск, чтобы защитить <place> от надвигающегося набега."
     }
     // context: intercept_raiding_parties_contract.o.create.m.DescriptionTemplates
     {
-        // "%s is a community on edge, as the looming threat of southern raiders casts a pall over daily life.",
         mode = "pattern"
-        en = "%s is a community on edge, as the looming threat of southern raiders casts a pall over daily life."
-        ru = ""
+        en = "<place:str_tag> is a community on edge, as the looming threat of southern raiders casts a pall over daily life."
+        ru = "<place> живёт на взводе: нависшая угроза южных налётчиков омрачает повседневную жизнь."
     }
     // context: intercept_raiding_parties_contract.o.create.m.DescriptionTemplates
     {
-        // "In these troubled times %s seeks sellswords - the more ruthless the better - to deter the threat of southern invaders.",
         mode = "pattern"
-        en = "In these troubled times %s seeks sellswords - the more ruthless the better - to deter the threat of southern invaders."
-        ru = ""
+        en = "In these troubled times <place:str_tag> seeks sellswords - the more ruthless the better - to deter the threat of southern invaders."
+        ru = "В эти неспокойные времена <place> ищет наёмных мечников — чем беспощаднее, тем лучше — чтобы сдержать угрозу южных захватчиков."
     }
     // context: intercept_raiding_parties_contract.o.create.m.DescriptionTemplates
     {
-        // "%s seeks valiant sellswords - you assume the \'valiant\' part is optional - to defend against southern raiders.",
         mode = "pattern"
-        en = "%s seeks valiant sellswords - you assume the 'valiant' part is optional - to defend against southern raiders."
-        ru = ""
+        en = "<place:str_tag> seeks valiant sellswords - you assume the 'valiant' part is optional - to defend against southern raiders."
+        ru = "<place> ищет доблестных наёмных мечников — вы полагаете, что 'доблестных' — необязательное условие — для защиты от южных налётчиков."
     }
     // FILE: mod_legends\hooks\contracts\contracts\investigate_cemetery_contract.nut
     // context: investigate_cemetery_contract.o.create.m.Name
@@ -46198,37 +46146,35 @@ local pairs = [
     // FILE: mod_legends\hooks\contracts\contracts\marauding_greenskins_contract.nut
     // context: marauding_greenskins_contract.o.create.m.DescriptionTemplates
     {
-        // "Greenskins are terrorizing the region around %s, burning everything in their path. The ferocity of the attacks have left many unnerved.",
         mode = "pattern"
-        en = "Greenskins are terrorizing the region around %s, burning everything in their path. The ferocity of the attacks have left many unnerved."
-        ru = ""
+        en = "Greenskins are terrorizing the region around <place:str_tag>, burning everything in their path. The ferocity of the attacks have left many unnerved."
+        ru = "Зеленокожие терроризируют окрестности <place>, сжигая всё на своём пути. Ярость атак многих выбила из колеи."
     }
     // context: marauding_greenskins_contract.o.create.m.DescriptionTemplates
     {
-        // "Greenskin raiders have brought a miserable tide of violence and bloodshed to %s.",
         mode = "pattern"
-        en = "Greenskin raiders have brought a miserable tide of violence and bloodshed to %s."
-        ru = ""
+        en = "Greenskin raiders have brought a miserable tide of violence and bloodshed to <place:str_tag>."
+        ru = "Налётчики-зеленокожие принесли в <place> горестную волну насилия и кровопролития."
     }
     // context: marauding_greenskins_contract.o.create.m.DescriptionTemplates
     {
         en = "Through either bloodlust or sheer stupidity, greenskins raids often continue deep into human territory."
-        ru = ""
+        ru = "Из-за кровожадности или чистой глупости набеги зеленокожих часто уходят глубоко на человеческие земли."
     }
     // context: marauding_greenskins_contract.o.create.m.DescriptionTemplates
     {
         en = "Greenskin marauders, while formidable in strength, often fall prey to their own reckless aggression, their impulsive actions leading them into traps and ambushes."
-        ru = ""
+        ru = "Мародёры-зеленокожие сильны, но часто становятся жертвами собственной безрассудной агрессии: их импульсивные поступки ведут их в ловушки и засады."
     }
     // context: marauding_greenskins_contract.o.create.m.DescriptionTemplates
     {
         en = "The cruelty of greenskin raiders knows no bounds, as they delight in inflicting pain and suffering upon their victims."
-        ru = ""
+        ru = "Жестокость налётчиков-зеленокожих не знает границ: они наслаждаются болью и страданиями своих жертв."
     }
     // context: marauding_greenskins_contract.o.create.m.DescriptionTemplates
     {
         en = "The desire for power and dominance over weaker beings drives greenskin marauders, along with a taste for plunder."
-        ru = ""
+        ru = "Мародёрами-зеленокожими движет жажда власти и господства над слабейшими, а также вкус к грабежу."
     }
     // FILE: mod_legends\hooks\contracts\contracts\obtain_item_contract.nut
     // context: obtain_item_contract.o.m.Items
@@ -47008,93 +46954,93 @@ local pairs = [
     // context: raid_caravan_contract.o.create.m.DescriptionTemplates
     {
         en = "Many a merchant has been sacrificed as a pawn in the deadly political games played between the Noble Houses."
-        ru = ""
+        ru = "Немало купцов стали жертвами-пешками в смертельных политических играх знатных домов."
     }
     // context: raid_caravan_contract.o.create.m.DescriptionTemplates
     {
         en = "Sometimes the most unfortunate accidents can occur on the road."
-        ru = ""
+        ru = "Иногда в дороге могут случиться самые прискорбные несчастные случаи."
     }
     // context: raid_caravan_contract.o.create.m.DescriptionTemplates
     {
         en = "Political rivals do seem to have the odd habit of vanishing on the road these days..."
-        ru = ""
+        ru = "У политических соперников в последнее время, похоже, появилась странная привычка исчезать в дороге..."
     }
     // context: raid_caravan_contract.o.create.m.DescriptionTemplates
     {
         en = "Avaricious or ambitious nobles are a far greater threat to merchant safety then mere brigands."
-        ru = ""
+        ru = "Алчные или честолюбивые дворяне — куда большая угроза для безопасности купцов, чем простые разбойники."
     }
     // context: raid_caravan_contract.o.create.m.DescriptionTemplates
     {
         en = "Double-crossing a merchant to confound a political rival is a favorite pastime of nobility."
-        ru = ""
+        ru = "Предать купца, чтобы расстроить планы политического соперника, — любимое развлечение знати."
     }
     // context: raid_caravan_contract.o.create.m.DescriptionTemplates
     {
         en = "When you kill him sellsword, tell him it was nothing personal, just business."
-        ru = ""
+        ru = "Когда убьёте его, наёмник, скажите ему, что ничего личного — просто дело."
     }
     // context: raid_caravan_contract.o.createStates.o.end.party.setDescription()
     {
         en = "A caravan with armed escorts transporting something worth protecting between settlements."
-        ru = ""
+        ru = "Караван с вооружённой охраной, перевозящий нечто ценное между поселениями."
     }
     // context: raid_caravan_contract.o.createScreens.s.Options.Text
     {
         en = "We're paid to leave no one alive, so that's what we'll do. (Decrease Moral Reputation)"
-        ru = ""
+        ru = "Нам заплатили, чтобы никто не выжил, так мы и поступим. (Снижает репутацию)"
     }
     // context: raid_caravan_contract.o.createScreens.s.Options.Text
     {
         en = "To hell with it - let them leave. (Increase Moral Reputation)"
-        ru = ""
+        ru = "Чёрт с ним — пусть уходят. (Повышает репутацию)"
     }
     // context: raid_caravan_contract.o.createScreens.s.Options.getResult.Contract.setState()
     {
         en = "Return"
-        ru = ""
+        ru = "Возвращение"
     }
     // FILE: mod_legends\hooks\contracts\contracts\raze_attached_location_contract.nut
     // context: raze_attached_location_contract.o.create.m.Name
     {
         en = "Intimidation"
-        ru = ""
+        ru = "Запугивание"
     }
     // context: raze_attached_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Amid the power struggles of nobility, a series of unfortunate events can often lead to a town changing its allegiances."
-        ru = ""
+        ru = "В борьбе знати за власть череда досадных событий нередко приводит к тому, что город меняет сторону."
     }
     // context: raze_attached_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Misplaced pride and stubborn principles can earn a man an early grave in this world."
-        ru = ""
+        ru = "Неуместная гордость и упрямые принципы могут свести человека в могилу раньше срока в этом мире."
     }
     // context: raze_attached_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Insulting a noble house is akin to playing with fire, as their wealth, status and connections afford them the means to exact vengeance with near impunity."
-        ru = ""
+        ru = "Оскорбить знатный дом — всё равно что играть с огнём: их богатство, положение и связи позволяют мстить почти безнаказанно."
     }
     // context: raze_attached_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Sometimes, regrettably, examples must be made of those who dare defy their noble lords."
-        ru = ""
+        ru = "Иногда, к сожалению, приходится покарать для острастки тех, кто осмеливается перечить своим знатным господам."
     }
     // context: raze_attached_location_contract.o.create.m.DescriptionTemplates
     {
         en = "When faced with open defiance, razing problematic settlements is a favored course of action for nobility."
-        ru = ""
+        ru = "Столкнувшись с открытым неповиновением, знать предпочитает сжигать дотла неспокойные поселения."
     }
     // context: raze_attached_location_contract.o.create.m.DescriptionTemplates
     {
         en = "Noblemen do not suffer insults or perceived challenges to their authority lightly."
-        ru = ""
+        ru = "Дворяне не спускают оскорблений и не терпят посягательств на свою власть."
     }
     // context: raze_attached_location_contract.o.createScreens.option.Text
     {
         en = "We're done here. (Decrease Moral Reputation)"
-        ru = ""
+        ru = "Мы закончили. (Снижает репутацию)"
     }
     // FILE: mod_legends\hooks\contracts\contracts\restore_location_contract.nut
     // context: restore_location_contract.o.create.m.DescriptionTemplates
@@ -48318,163 +48264,159 @@ local pairs = [
     // context: root_out_undead_contract.o.create.m.Name
     {
         en = "Purge the Undead"
-        ru = ""
+        ru = "Очистить от нежити"
     }
     // context: root_out_undead_contract.o.create.m.DescriptionTemplates
     {
         en = "The fiends must be driven back, lest the dead consume us all."
-        ru = ""
+        ru = "Нечисть нужно отбросить, иначе мёртвые поглотят нас всех."
     }
     // context: root_out_undead_contract.o.create.m.DescriptionTemplates
     {
         en = "Even reanimated bones can fall, even the dead can die again."
-        ru = ""
+        ru = "Даже оживлённые кости можно повергнуть, даже мёртвые могут умереть снова."
     }
     // context: root_out_undead_contract.o.create.m.DescriptionTemplates
     {
         en = "Driving out the unholy corruption is an endless battle, but one that must be fought."
-        ru = ""
+        ru = "Изгнание нечестивой скверны — бесконечная битва, но её необходимо вести."
     }
     // context: root_out_undead_contract.o.create.m.DescriptionTemplates
     {
         en = "Death cannot be escaped. But with the right actions, it can be postponed."
-        ru = ""
+        ru = "От смерти не уйти. Но правильными действиями её можно отсрочить."
     }
     // FILE: mod_legends\hooks\contracts\contracts\siege_fortification_contract.nut
     // context: siege_fortification_contract.o.create.m.Name
     {
         en = "Laying Siege"
-        ru = ""
+        ru = "Ведение осады"
     }
     // context: siege_fortification_contract.o.create.m.DescriptionTemplates
     {
-        // "Sieges often lead to violent, unpredictable outcomes. %s are seeking hardened sellswords to provide a steadying hand should things turn to ratshit.",
         mode = "pattern"
-        en = "Sieges often lead to violent, unpredictable outcomes. %s are seeking hardened sellswords to provide a steadying hand should things turn to ratshit."
-        ru = ""
+        en = "Sieges often lead to violent, unpredictable outcomes. <place:str_tag> are seeking hardened sellswords to provide a steadying hand should things turn to ratshit."
+        ru = "Осады часто приводят к жестоким и непредсказуемым последствиям. В <place> ищут закалённых наёмных мечников, которые подстрахуют, если дела пойдут из рук вон плохо."
     }
     // context: siege_fortification_contract.o.create.m.DescriptionTemplates
     {
-        // "Finishing a siege is always a dicey business. %s wants some hardened mercenaries to tip the odds.",
         mode = "pattern"
-        en = "Finishing a siege is always a dicey business. %s wants some hardened mercenaries to tip the odds."
-        ru = ""
+        en = "Finishing a siege is always a dicey business. <place:str_tag> wants some hardened mercenaries to tip the odds."
+        ru = "Довести осаду до конца всегда рискованно. В <place> хотят нанять закалённых наёмников, чтобы переломить ход событий."
     }
     // context: siege_fortification_contract.o.create.m.DescriptionTemplates
     {
         en = "Dying with an arrow in your gut from attacking a fortified position is not exactly high in your list of priorities."
-        ru = ""
+        ru = "Умереть со стрелой в животе при штурме укреплённой позиции — не самая большая мечта в вашем списке приоритетов."
     }
     // context: siege_fortification_contract.o.create.m.DescriptionTemplates
     {
-        // "Siege actions nearly always turn to ratshit in your experience. Probably why %s wants you down there.",
         mode = "pattern"
-        en = "Siege actions nearly always turn to ratshit in your experience. Probably why %s wants you down there."
-        ru = ""
+        en = "Siege actions nearly always turn to ratshit in your experience. Probably why <place:str_tag> wants you down there."
+        ru = "По вашему опыту, осадные дела почти всегда идут прахом. Вероятно, поэтому в <place> и хотят вас там видеть."
     }
     // context: siege_fortification_contract.o.start.m.Name.buildText()
     {
         en = "Siege %objective%"
-        ru = ""
+        ru = "Осадить %objective%"
     }
     // context: siege_fortification_contract.o.createScreens.s.Text
     {
         en = "Enough death for one day. (Increase Moral Reputation)"
-        ru = ""
+        ru = "Смерти на сегодня достаточно. (Повышает репутацию)"
     }
     // context: siege_fortification_contract.o.createScreens.s.Text
     {
         en = "On to more important things... (Decrease Moral Reputation)"
-        ru = ""
+        ru = "Перейдём к более важным делам... (Снижает репутацию)"
     }
     // context: siege_fortification_contract.o.createScreens.s.start.List.push().text
     {
-        // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]250[/color] Crowns"
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]250[/color] Crowns"
-        ru = ""
+        en = "You gain [color=<color:word>]250[/color] Crowns"
+        ru = "Вы получаете [color=<color>]250[/color] крон"
     }
     // FILE: mod_legends\hooks\contracts\contracts\slave_uprising_contract.nut
     // context: slave_uprising_contract.o.create.m.Name
     {
         en = "Slave Uprising"
-        ru = ""
+        ru = "Восстание рабов"
     }
     // context: slave_uprising_contract.o.create.m.DescriptionTemplates
     {
         en = "Some of the indebted slaves have uprisen, casting off their shackles! The Viziers desire a swift and cruel response."
-        ru = ""
+        ru = "Некоторые из рабов-должников подняли восстание и сбросили оковы! Визири желают быстрого и жестокого ответа."
     }
     // context: slave_uprising_contract.o.create.m.DescriptionTemplates
     {
         en = "The rebel slaves are weak and malnourished, there will be no glory in this action."
-        ru = ""
+        ru = "Восставшие рабы слабы и истощены, в этом деле не будет славы."
     }
     // context: slave_uprising_contract.o.create.m.DescriptionTemplates
     {
         en = "After years of cruelty, some of the slaves are rebelling. Help crush this uprising before it spreads."
-        ru = ""
+        ru = "После многих лет жестокости некоторые рабы подняли мятеж. Помогите подавить это восстание, прежде чем оно распространится."
     }
     // context: slave_uprising_contract.o.create.m.DescriptionTemplates
     {
         en = "The desert skies darken with the smoke of rebellion. Restore law and order with brutal sellsword efficiency."
-        ru = ""
+        ru = "Небо пустыни темнеет от дыма мятежа. Восстановите закон и порядок с беспощадной наёмной эффективностью."
     }
     // context: slave_uprising_contract.o.create.m.DescriptionTemplates
     {
         en = "Some of the indebted have cast off their chains in defiance. Ensure the revolution is short-lived."
-        ru = ""
+        ru = "Некоторые из должников в знак неповиновения сбросили цепи. Позаботьтесь о том, чтобы революция была недолгой."
     }
     // context: slave_uprising_contract.o.create.m.DescriptionTemplates
     {
         en = "The Viziers desire you to make an example of some striking workers. A very violent example."
-        ru = ""
+        ru = "Визири желают, чтобы вы показали пример бастующим работникам. Весьма кровавый пример."
     }
     // context: slave_uprising_contract.o.createStates.s.end.bro.worsenMood()
     {
         en = "You took a contract to put down a slave uprising"
-        ru = ""
+        ru = "Вы взяли контракт на подавление восстания рабов"
     }
     // context: slave_uprising_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_71.png[/img]{The slaves at %location% see you coming and you hope the presence of your weapons will help deter them from continuing whatever freedom seeking they've undertaken. Shockingly, they do not lay down their arms but merely come together to stand against you. They are a crude lot, an arrangement of those whom enforced labor and recruitment has put the number on. | You find the indebted and they stare back with a very clear understanding of why you are there. The arrangement of participants, yourself armed to the teeth, coming by way of town, the indebted, armed with whatever they scavenged, far from their chains. They are a motley, sad assembly, but you know well that whatever they lack in weaponry they more than make up for in desire. A taste of freedom is nothing if not a sharpening effect. | As described, the indebted have taken over the %location% and armed themselves with whatever they could find. Upon seeing you, they hurry to some notion of formation, but they lack training, discipline, food, and much else. What they have, though, is no desire to return to whence they came which can be as sharp and dangerous a steel as any.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_71.png[/img]{Рабы в %location% видят ваше приближение, и вы надеетесь, что вид вашего оружия удержит их от продолжения их поисков свободы. Как ни удивительно, они не складывают оружия, а лишь собираются вместе, чтобы выступить против вас. Они — грубая толпа, сборище тех, кого принудительный труд и вербовка поставили в строй. | Вы находите должников, и они отвечают вам взглядом, ясно понимая, зачем вы здесь. Сборище участников: вы, вооружённые до зубов, пришли из города; должники, вооружённые тем, что сумели раздобыть, — вдали от своих цепей. Это жалкое разношёрстное сборище, но вы хорошо знаете: чего бы им ни недоставало в оружии, они с лихвой восполняют это желанием. Вкус свободы — это не что иное, как заточка. | Как и было сказано, должники захватили %location% и вооружились всем, что смогли найти. Увидев вас, они поспешно пытаются построиться, но им не хватает выучки, дисциплины, еды и многого другого. Однако у них есть нежелание возвращаться туда, откуда они пришли, а оно может быть столь же острым и опасным, как любая сталь.}"
     }
     // context: slave_uprising_contract.o.createScreens.s.Options.Text
     {
         en = "Destroy them!"
-        ru = ""
+        ru = "Уничтожить их!"
     }
     // context: slave_uprising_contract.o.createScreens.s.start.party.::World.FactionManager.getFaction(nearest_nomads.getFaction()).spawnHostileEntity()
     {
         en = "Indebted"
-        ru = ""
+        ru = "Должники"
     }
     // context: slave_uprising_contract.o.createScreens.s.start.party.setDescription()
     {
         en = "A group of indebted that turned to banditry."
-        ru = ""
+        ru = "Группа должников, подавшихся в разбойники."
     }
     // context: slave_uprising_contract.o.createScreens.s.Options.Text
     {
         en = "To Arms!"
-        ru = ""
+        ru = "К оружию!"
     }
     // context: slave_uprising_contract.o.createScreens.s.start.party.setDescription()
     {
         en = "A group of indebted."
-        ru = ""
+        ru = "Группа должников."
     }
     // FILE: mod_legends\hooks\contracts\contracts\tutorial_contract.nut
     // context: tutorial_contract.o.createStates.s.onAIDeployment.e.setName()
     {
         en = "One-Eye"
-        ru = ""
+        ru = "Одноглазый"
     }
     // context: tutorial_contract.o.createStates.s.onAIDeployment.e.setName()
     {
         en = "Captain Bernhard"
-        ru = ""
+        ru = "Капитан Бернхард"
     }
     // FILE: mod_legends\hooks\crafting\blueprint.nut
     // context: blueprint.o.getTooltipForSkill.tooltip.push().text
@@ -71565,36 +71507,34 @@ local pairs = [
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().create.m.Name
     {
         en = "Defend burial site"
-        ru = ""
+        ru = "Защитить захоронение"
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "Sacred burial site is threatened, action should be taken."
-        ru = ""
+        ru = "Священному захоронению угрожают, необходимо действовать."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "Reports indicate a band of hired blades looting tombs for valuables."
-        ru = ""
+        ru = "По сообщениям, отряд наёмных клинков грабит гробницы ради ценностей."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "Grave robbers under mercenary contract are stripping the crypts bare."
-        ru = ""
+        ru = "Грабители могил по наёмному контракту обчищают склепы дочиста."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives.::format()
     {
-        // ::format("Travel to %s", this.Flags.get("DestinationName")),
         mode = "pattern"
-        en = "Travel to <this.Flags.get(DestinationName)>"
-        ru = ""
+        en = "Travel to <loc:str>"
+        ru = "Добраться до <loc>"
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives.::format()
     {
-        // ::format("Defend %s from invaders", this.Flags.get("DestinationName")),
         mode = "pattern"
-        en = "Defend <this.Flags.get(DestinationName)> from invaders"
-        ru = ""
+        en = "Defend <loc:str> from invaders"
+        ru = "Защитить <loc> от захватчиков"
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createStates.m.States.push().update.Contract.setScreen()
     // en = "Arrival"  // идентификатор экрана
@@ -71603,263 +71543,260 @@ local pairs = [
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Wait for messenger to contact you."
-        ru = ""
+        ru = "Ждите, пока с вами свяжется гонец."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{ %employer% approaches you and gives you a sealed scroll. You break the seal and read. %SPEECH_ON%There has been suspicious activity near %location%. Tracks of graverobbers sniffing around were found. You're to investigate this matter. Go out to the cemetery and end this nuisance once and for all!%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{ %employer% подходит к вам и протягивает запечатанный свиток. Вы срываете печать и читаете. %SPEECH_ON%Возле %location% замечена подозрительная активность. Обнаружены следы грабителей могил, вынюхивающих добычу. Вам надлежит расследовать это дело. Отправляйтесь на кладбище и покончите с этой напастью раз и навсегда!%SPEECH_OFF% }"
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "We'll need compensation."
-        ru = ""
+        ru = "Нам понадобится компенсация."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Not interested."
-        ru = ""
+        ru = "Нас это не интересует."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_73.png[/img]For glory! It looks like they learned their lesson. %location% will be safe for a while. Meanwhile carriage sent by %employer% arrived and you start unloading."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_73.png[/img]За славу! Похоже, они усвоили урок. %location% будет в безопасности какое-то время. Тем временем прибывает повозка, посланная %employer%, и вы начинаете разгружать её."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "For glory!"
-        ru = ""
+        ru = "За славу!"
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_46.png[/img]%location% has fallen, graves robbed, crypts plundered. %SPEECH_ON%I suppose that's it, then.%SPEECH_OFF%%randombrother% says. %employer% will { not be pleased | be furious }."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_46.png[/img]%location% пал, могилы разграблены, склепы обчищены. %SPEECH_ON%Полагаю, на этом всё.%SPEECH_OFF% — говорит %randombrother%. %employer% { будет недоволен | придёт в ярость }."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "A shame."
-        ru = ""
+        ru = "Жаль."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_57.png[/img]As you arrived near burial place, you see signs of recent human activity. Best we can do now is to stay around and fend off any graverobbers."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_57.png[/img]Прибыв к захоронению, вы замечаете следы недавней человеческой деятельности. Всё, что нам теперь остаётся, — держаться поблизости и отгонять грабителей могил."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Let's take a look around."
-        ru = ""
+        ru = "Давайте осмотримся."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().spawnMercenaries.party.setDescription()
     {
         en = "A party of graverobbers and pillagers."
-        ru = ""
+        ru = "Отряд грабителей могил и мародёров."
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().onPrepareVariables._vars.push()
-    {
-        en = "location"
-        ru = ""
-    }
+    // en = "location"  // имя переменной шаблона контракта (не отображается)
     // FILE: scripts\contracts\contracts\legend_camp_legion_hunt_barbarians_contract.nut
     // context: legend_camp_legion_hunt_barbarians_contract.create.m.Name
     {
         en = "Hunt: Northmen"
-        ru = ""
+        ru = "Охота: северяне"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.create.m.DescriptionTemplates
     {
         en = "A barbarian king is hunting our patrols down, make sure he is seen to."
-        ru = ""
+        ru = "Варварский король выслеживает наши патрули — позаботьтесь о том, чтобы с ним разобрались."
     }
     // context: legend_camp_legion_hunt_barbarians_contract.create.m.DescriptionTemplates
     {
         en = "The northern barbarians are plundering the tombs, find and kill them."
-        ru = ""
+        ru = "Северные варвары грабят гробницы — найдите и убейте их."
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Destroy the barbarian warband"
-        ru = ""
+        ru = "Уничтожить варварскую боевую ватагу"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Do not leave any survivors"
-        ru = ""
+        ru = "Не оставлять выживших"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createStates.m.States.push().update.Contract.setState()
     {
         en = "Chase"
-        ru = ""
+        ru = "Погоня"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Wait for your employer to contact you."
-        ru = ""
+        ru = "Ждите, пока с вами свяжется наниматель."
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{%employer% approaches you in camp. %SPEECH_ON%A large warband of barbarians have been hunting down our patrols. They are calling us 'The Untoward' and are led by a fierce 'king' of sorts.%SPEECH_OFF% The messenger pauses. %SPEECH_ON%If you allow any to escape, we can expect a much stronger force in the future. Make them go missing. Leave no survivors.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{%employer% подходит к вам в лагере. %SPEECH_ON%Большая ватага варваров выслеживает наши патрули. Они называют нас 'Неуместными', а возглавляет их нечто вроде свирепого 'короля'.%SPEECH_OFF% Гонец делает паузу. %SPEECH_ON%Если хоть кому-то позволите уйти, в будущем нас ждёт гораздо более сильный враг. Сделайте так, чтобы они пропали. Не оставляйте выживших.%SPEECH_OFF%}"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Let's talk business.}"
-        ru = ""
+        ru = "{Давайте обсудим дело.}"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{We can't take this on right now.}"
-        ru = ""
+        ru = "{Сейчас мы не можем за это взяться.}"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_138.png[/img]{You find the warband %employer% was talking about. The throng splints into two parties, the larger one desposits chests of artifacts and gold with the smaller one before peeling off at a quicker pace — leaving you the upper hand in attacking the smaller, more heavily laiden band to destroy.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_138.png[/img]{Вы находите ватагу, о которой говорил %employer%. Толпа разделяется на два отряда: больший передаёт сундуки с артефактами и золотом меньшему, а затем уходит более быстрым шагом — оставляя вам преимущество для атаки на меньший, более тяжело нагруженный отряд.}"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Charge!"
-        ru = ""
+        ru = "В атаку!"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Title
     {
         en = "Closing in..."
-        ru = ""
+        ru = "Приближаемся..."
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_135.png[/img]{As you survey the battlefield, you realise the corpses are sparse. In that moment, a heavy sound comes from the distance — wardrums, battlechants and much, much more...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_135.png[/img]{Осматривая поле боя, вы понимаете, что трупов подозрительно мало. В этот миг издалека доносится тяжёлый звук — боевые барабаны, боевые песнопения и многое, многое другое...}"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_145.png[/img]{With their supplies overloaded in the same carts as their takings, the northmen fight to the last rather than abandon their spoils and supplies to flee and starve in the wilderness. A small group of horned ghouls already pick apart mangled survivors at the pheriphery of the battlefield. Nature will clean up here, as it always has done.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_145.png[/img]{Поскольку их припасы перегружены на тех же повозках, что и добыча, северяне сражаются до последнего, вместо того чтобы бросить награбленное и припасы и бежать, чтобы умереть от голода в глуши. Небольшая группа рогатых упырей уже потрошит изувеченных выживших на краю поля боя. Природа здесь всё приберёт, как делала всегда.}"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Time to return."
-        ru = ""
+        ru = "Пора возвращаться."
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().start.Text
     {
         en = "[img]gfx/ui/events/event_145.png[/img]{You check the battlefield. You check again. You check a third time. The conclusion is clear — some escaped.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_145.png[/img]{Вы осматриваете поле боя. Осматриваете снова. Осматриваете в третий раз. Вывод ясен — некоторые сбежали.}"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().start.Options.Text
     {
         en = "We need to leave."
-        ru = ""
+        ru = "Нам нужно уходить."
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_36.png[/img]{You return to %employer%. Little is said, but a mutual understanding is held.\n\n They silently pass you the reward and depart.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_36.png[/img]{Вы возвращаетесь к %employer%. Говорится мало, но взаимопонимание достигнуто.\n\n Вам молча передают награду и уходят.}"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Title
     {
         en = "After battle..."
-        ru = ""
+        ru = "После боя..."
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_132.png[/img]{Some members of the raiding party escaped. You sense there will be repercussions for this.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_132.png[/img]{Некоторым членам налётного отряда удалось сбежать. Вы чувствуете, что это не останется безнаказанным.}"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Unfortunate."
-        ru = ""
+        ru = "Досадно."
     }
     // context: legend_camp_legion_hunt_barbarians_contract.spawnEnemies.party.faction.spawnEntity()
     {
         en = "Northern Harriers"
-        ru = ""
+        ru = "Северные разорители"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.spawnEnemies.party.setDescription()
     {
         en = "An enraged throng of barbarians"
-        ru = ""
+        ru = "Разъярённая толпа варваров"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.spawnRevengeEnemies.party.faction.spawnEntity()
     {
         en = "Barbarian Warband"
-        ru = ""
+        ru = "Варварская ватага"
     }
     // context: legend_camp_legion_hunt_barbarians_contract.spawnRevengeEnemies.party.setDescription()
     {
         en = "A large force hunting you down."
-        ru = ""
+        ru = "Большой отряд, который вас выслеживает."
     }
     // FILE: scripts\contracts\contracts\legend_camp_legion_hunt_nobles_contract.nut
     // context: legend_camp_legion_hunt_nobles_contract.create.m.Name
     {
         en = "Hunt: Nobles"
-        ru = ""
+        ru = "Охота: знать"
     }
     // context: legend_camp_legion_hunt_nobles_contract.create.m.DescriptionTemplates
     {
         en = "A Noble house patrol is too close to discovering a nearby camp of ours."
-        ru = ""
+        ru = "Патруль знатного дома подобрался слишком близко к обнаружению нашего лагеря неподалёку."
     }
     // context: legend_camp_legion_hunt_nobles_contract.create.m.DescriptionTemplates
     {
         en = "Cause infighting between the Noble houses by murdering one of their patrols."
-        ru = ""
+        ru = "Посейте междоусобицу между знатными домами, перебив один из их патрулей."
     }
     // context: legend_camp_legion_hunt_nobles_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Destroy the Noble house patrol"
-        ru = ""
+        ru = "Уничтожить патруль знатного дома"
     }
     // context: legend_camp_legion_hunt_nobles_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{%employer% approaches you in camp. %SPEECH_ON%A patrol is nearby. It has been getting closer and closer to one of our larger camps. Destroy the patrol and place this shield at the battlefield to misdirect the enemy into fighting one another.%SPEECH_OFF% The messenger pauses and places their hand at the brim of the shield. An important message follows. %SPEECH_ON%Do not allow any to escape.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{%employer% подходит к вам в лагере. %SPEECH_ON%Неподалёку патруль. Он подбирается всё ближе и ближе к одному из наших крупных лагерей. Уничтожьте патруль и оставьте на поле боя этот щит, чтобы направить врагов друг против друга.%SPEECH_OFF% Гонец делает паузу и кладёт руку на край щита. Далее следует важное сообщение. %SPEECH_ON%Не позволяйте никому уйти.%SPEECH_OFF%}"
     }
     // context: legend_camp_legion_hunt_nobles_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_55.png[/img]{You find the patrol %employer% was talking about. They sit completely unprepared for your arrival. The words ring through your hollow mind again... %SPEECH_ON%Do not allow any to escape.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_55.png[/img]{Вы находите патруль, о котором говорил %employer%. Они совершенно не готовы к вашему появлению. В вашем пустом разуме снова звучат слова... %SPEECH_ON%Не позволяйте никому уйти.%SPEECH_OFF%}"
     }
     // context: legend_camp_legion_hunt_nobles_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_90.png[/img]{The few survivors that escaped your attack have gotten word out. In the distance, a much larger, more prepared forces tightens the noose around you...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_90.png[/img]{Немногие выжившие, ушедшие от вашей атаки, уже подняли тревогу. Вдалеке гораздо более крупные и подготовленные силы затягивают петлю вокруг вас...}"
     }
     // context: legend_camp_legion_hunt_nobles_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_60.png[/img]{The battlefield is lain astrew with gore and metal. You take what you can and leave a shield belonging to another Noble house in a treeline not far from the battle.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_60.png[/img]{Поле боя усеяно кровью и металлом. Вы забираете всё, что можете, и оставляете щит другого знатного дома у лесополосы неподалёку от места боя.}"
     }
     // context: legend_camp_legion_hunt_nobles_contract.createScreens.m.Screens.push().start.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{You perform a brief headcount, first of your own fighters, then a slower, more methodical count of the patrol.\n\n Some are missing.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]{Вы быстро пересчитываете своих бойцов, затем медленнее и методичнее пересчитываете патруль.\n\n Некоторых не хватает.}"
     }
     // context: legend_camp_legion_hunt_nobles_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_86.png[/img]{Some members of the patrol escaped. You sense there will be repercussions for this.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_86.png[/img]{Некоторым членам патруля удалось сбежать. Вы чувствуете, что это не останется безнаказанным.}"
     }
     // context: legend_camp_legion_hunt_nobles_contract.spawnEnemies.::logDebug()
     // en = "Legion hunt nobles contract: spawn enemies starts"  // отладочный лог
     // context: legend_camp_legion_hunt_nobles_contract.spawnEnemies.party.faction.spawnEntity()
     {
         en = "Scouting Party"
-        ru = ""
+        ru = "Разведывательный отряд"
     }
     // context: legend_camp_legion_hunt_nobles_contract.spawnEnemies.party.setDescription()
     {
         en = "A small scouting party of a Noble house."
-        ru = ""
+        ru = "Небольшой разведывательный отряд знатного дома."
     }
     // context: legend_camp_legion_hunt_nobles_contract.spawnRevengeEnemies.::logDebug()
     // en = "Legion hunt nobles contract: spawn enemies finishes"  // отладочный лог
     // context: legend_camp_legion_hunt_nobles_contract.spawnRevengeEnemies.party.faction.spawnEntity()
     {
         en = "Patrol"
-        ru = ""
+        ru = "Патруль"
     }
     // context: legend_camp_legion_hunt_nobles_contract.spawnRevengeEnemies.::logDebug()
     // en = "Legion hunt nobles contract: spawn revenge enemies finishes"  // отладочный лог
@@ -72202,34 +72139,34 @@ local pairs = [
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().create.m.Name
     {
         en = "Intercept City State Supplies"
-        ru = ""
+        ru = "Перехватить припасы города-государства"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "A group of Bandits has contacted us about a southern trade caravan."
-        ru = ""
+        ru = "Группа разбойников связалась с нами по поводу южного торгового каравана."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "A trade caravan is coming from the south, lightly protected and high in value."
-        ru = ""
+        ru = "С юга идёт торговый караван: слабо охраняемый и очень ценный."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         // "Raid the caravan going from %start% to %dest%",
         mode = "pattern"
         en = "Raid the caravan going from %start% to %dest%"
-        ru = ""
+        ru = "Разграбить караван, идущий из %start% в %dest%"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Return to %townname%"
-        ru = ""
+        ru = "Вернуться в %townname%"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createStates.m.States.push().end.party.setDescription()
     {
         en = "A southern caravan with armed escorts transporting something worth protecting between settlements."
-        ru = ""
+        ru = "Южный караван с вооружённой охраной, перевозящий нечто ценное между поселениями."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createStates.m.States.push().update.Contract.setScreen()
     // en = "Failure3"  // идентификатор экрана
@@ -72240,202 +72177,179 @@ local pairs = [
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Wait for your 'allies' to contact you."
-        ru = ""
+        ru = "Ждите, пока с вами свяжутся ваши 'союзники'."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_63.png[/img]{You thumb through the letter passed to you. It has coiled in the heat and attached to an arrow that was, until recently, languishing near your latrine.%SPEECH_ON%I have seen you and your work, my men are most impressed with how you fight and how strong your grudge is with the cities in the south. I have recently come into information which may be useful to you...%SPEECH_OFF%You thumb faster through the pages, which steadily get to the point. You start at the beginning again and pick out the key information admist the flattery and meandering. \n\nIn short — the writer pretends to be someone they are not, and is most likely a crownling with an axe to grind from a late payment, or more likely a well-written brigand with other motives. You match the information against what you know already, and find there is indeed a large mysterious caravan leaving a city state in the south bound for elsewhere. There is a great and consistant emphasis on not leaving a soul alive. \n\nRegardless of intentions, you could work with this, and think about sending a message back...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_63.png[/img]{Вы перелистываете переданное вам письмо. Оно свернулось от жары и было привязано к стреле, которая до недавнего времени валялась у вашей уборной.%SPEECH_ON%Я видел вас и вашу работу; мои люди восхищены тем, как вы сражаетесь и как сильна ваша злоба на города юга. Недавно до меня дошли сведения, которые могут вам пригодиться...%SPEECH_OFF%Вы быстрее листаете страницы, которые постепенно переходят к делу. Вы начинаете сначала и выхватываете ключевые сведения среди лести и пустословия.\n\nКороче говоря: автор притворяется кем-то, кем не является, и скорее всего это кроновец, затаивший обиду из-за задержанной платы, или, что вероятнее, хорошо подкованный разбойник с другими мотивами. Вы сверяете сведения с тем, что уже знаете, и обнаруживаете, что из одного города-государства на юге действительно выходит большой таинственный караван, направляющийся куда-то ещё. Особый и постоянный упор делается на то, чтобы не оставить в живых ни души. \n\nКаковы бы ни были намерения, с этим можно работать, и вы думаете о том, чтобы отправить ответ...}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{What's in it for us? | Let's talk pay.}"
-        ru = ""
+        ru = "{Что нам за это будет? | Давайте обсудим оплату.}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{We can't trust these people. | I don't think so.}"
-        ru = ""
+        ru = "{Мы не можем доверять этим людям. | Не думаю.}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_158.png[/img]{You rapidly close in on the caravan. However, an officer confidently strolls to your party — helmet cradled in their left arm at rest and their right hand lazily on the pommel of their sword. They motion to their belt and produce a large pouch of coins.%SPEECH_ON%Bandits, yes?%SPEECH_OFF%He studies you quickly, and holds the pouch more aloft.%SPEECH_ON%Let's just skip the killing, shall we? I have a very unmodest sum for my soldiers behind me, but if you let us pass you are more than welcome to it. I can deal with their complaining later. It is a long journey after all.%SPEECH_OFF%The man cracks a wry smile. He knows this has worked countless times before, and no doubt keeps a pouch of coains on reserve for these very moments. \n\nStill, is this man more trustworthy than the stranger in your letter?}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_158.png[/img]{Вы стремительно настигаете караван. Однако к вашему отряду уверенно подходит офицер — шлем покоится в изгибе его левой руки, а правая небрежно лежит на навершии меча. Он указывает на свой пояс и достаёт большой кошель с монетами.%SPEECH_ON%Разбойники, так?%SPEECH_OFF%Он быстро оценивает вас и поднимает кошель повыше.%SPEECH_ON%Давайте просто обойдёмся без убийств, а? У меня за спиной солдаты с весьма нескромной суммой, но если вы нас пропустите, она целиком ваша. С их ворчанием я потом разберусь. Всё-таки путь неблизкий.%SPEECH_OFF%Мужчина криво ухмыляется. Он знает, что это срабатывало бесчисленное множество раз, и наверняка держит запас монет именно для таких случаев. \n\nИ всё же — можно ли доверять этому человеку больше, чем незнакомцу из письма?}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{So be it. Hand over the crowns. | A fair offer, we'll take it.}"
-        ru = ""
+        ru = "{Так тому и быть. Передавайте кроны. | Честное предложение, мы согласны.}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.getResult
-    {
-        en = "Bribe2"
-        ru = ""
-    }
+    // en = "Bribe2"  // идентификатор результата выбора (не отображается)
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "You took my land, now we'll take your lives!"
-        ru = ""
+        ru = "Вы забрали нашу землю — теперь мы заберём ваши жизни!"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_158.png[/img]{As you bein the leave, the officer turns heel and comes back to you. At first you sense a trap, but he speaks before you can consider your options.%SPEECH_ON%Tell, me, how did you find us? Not many know of this caravan, fewers till would dare to think of attacking it.%SPEECH_OFF%His tongue stops wagging, and moves around in his mouth as he considers how much he is risking.%SPEECH_ON%Tell me who told you about this. Names, or ortherwise. I will keep it to my grave and gie you something extra for your troubles...%SPEECH_OFF%The man has paid you once, how much is your honour worth anyway?}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_158.png[/img]{Когда вы собираетесь уходить, офицер разворачивается и возвращается к вам. Сначала вы чуете ловушку, но он заговаривает раньше, чем вы успеваете обдумать варианты.%SPEECH_ON%Скажите, как вы нас нашли? Мало кто знает об этом караване, а уж осмелиться на него напасть — и вовсе единицы.%SPEECH_OFF%Его язык перестаёт болтать и двигается во рту, пока он прикидывает, скольким рискует.%SPEECH_ON%Скажите, кто вам об этом рассказал. Имена или что-то ещё. Я унесу это с собой в могилу и дам вам кое-что сверху за хлопоты...%SPEECH_OFF%Этот человек уже заплатил вам однажды — так сколько же стоит ваша честь?}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{Hand over the crowns, then. | Very well, not that it makes a difference at this point.}"
-        ru = ""
+        ru = "{Тогда передавайте кроны. | Что ж, хотя на этом этапе это уже не имеет значения.}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.getResult
-    {
-        en = "Bribe3"
-        ru = ""
-    }
+    // en = "Bribe3"  // идентификатор результата выбора (не отображается)
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "I won't betray our reputation like this, we'll be leaving."
-        ru = ""
+        ru = "Я не стану так предавать нашу репутацию — мы уходим."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.getResult
-    {
-        en = "Bribe4"
-        ru = ""
-    }
+    // en = "Bribe4"  // идентификатор результата выбора (не отображается)
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().start.List.push().text
     {
-        // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]" + this.Flags.get("Bribe1") + "[/color] Crowns"
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]<this.Flags.get(Bribe1)>[/color] Crowns"
-        ru = ""
+        en = "You gain [color=<color:word>]<amount:int>[/color] Crowns"
+        ru = "Вы получаете [color=<color>]<amount>[/color] крон"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{You take the extra crowns. In the back of your mind you can hear your ancestors getting more tumoltious by the second. You hand over the letter you orginally received and the officer leafs through the pages.%SPEECH_ON%Ah, %employer%. This makes more sense now. May the path be clear to you.%SPEECH_OFF%With that, he turns heel a second time and sits at the front of the caravan. The conscripts keep a close eye on you as they pass.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Вы берёте дополнительные кроны. Где-то на задворках сознания вы слышите, как ваши предки с каждой секундой всё сильнее негодуют. Вы отдаёте письмо, полученное изначально, и офицер перелистывает страницы.%SPEECH_ON%А, %employer%. Теперь многое проясняется. Да будет путь ваш чист.%SPEECH_OFF%С этими словами он во второй раз разворачивается и садится в голову каравана. Призывники провожают вас настороженными взглядами, проходя мимо.}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Payment without having to kill anyone. I can get used to that."
-        ru = ""
+        ru = "Плата без необходимости кого-то убивать. К такому можно привыкнуть."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_158.png[/img]{You spit a sidewards curse at the man and he takes a half-pace backwards. He silently leaves you be as the caravan rolls past.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_158.png[/img]{Вы сплёвываете в сторону и проклинаете мужчину, и тот отступает на полшага назад. Он молча оставляет вас в покое, пока караван проходит мимо.}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "We're moving out!"
-        ru = ""
+        ru = "Выдвигаемся!"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_177.png[/img]{You approach the caravan at great speed, with your warriors moving fast and low. The silence is broken when %randombrother% points to the middle of the caravan. You know that shape below the cloth draped over the wagon. With a grand unveiling, two engineers dismount and pull the canvas clear of the cart in a well practiced, drilled motiion. \n\nThe swine have a mortar, and the shells to use it!}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_177.png[/img]{Вы стремительно приближаетесь к каравану, ваши воины движутся быстро и низко. Тишину нарушает %randombrother%, указывая на середину каравана. Вы узнаёте этот силуэт под тканью, накинутой на повозку. Под торжественный вздох двое инженеров слезают и отработанным, вымуштрованным движением срывают брезент с повозки.\n\nУ этих свиней есть миномёт, и снаряды к нему!}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_165.png[/img]{Ordering the assault, your fighters launch themselves at the caravan. They stop dead as an assassin materialises from behind one of the wagons.%SPEECH_ON%Your path ends here, interloper!%SPEECH_OFF}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_165.png[/img]{Отдав приказ к штурму, ваши бойцы бросаются на караван. Они замирают на месте, когда из-за одной из повозок возникает убийца.%SPEECH_ON%Твой путь окончен здесь, пришлец!%SPEECH_OFF}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_166.png[/img]{As your tribe picks over the battlefield, you quickly realise something you strangely missed before — about two dozen sunburnt and whipped slaves are following the wagons. They are chained to one another and witnessed the battle. %randombrother% laughs nervously, and really asks if you are about to do this. The letter said no survivors, but the odds that every one of these slaves never speaks of this again is impossible...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_166.png[/img]{Пока ваше племя обшаривает поле боя, вы внезапно понимаете то, что странным образом упустили раньше: за повозками идут около двух десятков обожжённых солнцем и исхлёстанных рабов. Они скованы друг с другом одной цепью и были свидетелями боя. %randombrother% нервно смеётся и в самом деле спрашивает, собираетесь ли вы это сделать. В письме говорилось, что выживших быть не должно, но вероятность того, что ни один из этих рабов никогда больше об этом не заговорит, ничтожна...}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "We're paid to leave no one alive, so that's what we'll do."
-        ru = ""
+        ru = "Нам заплатили за то, чтобы никто не выжил, так мы и сделаем."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "To hell with it - let them leave."
-        ru = ""
+        ru = "Чёрт с ним — пусть уходят."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_168.png[/img]{The task is, mercifully, quick. The only kindess in all of this is you cannot tell the sonscripts from the slaves on the battlefield. Hopefully nobody else will either.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_168.png[/img]{Задача, к счастью, недолгая. Единственное милосердие во всём этом — на поле боя не отличить призывников от рабов. Будем надеяться, никто другой тоже не отличит.}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Well, it's not a pretty job, but that's what we're being paid for."
-        ru = ""
+        ru = "Что ж, работёнка не из приятных, но за неё нам и платят."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{You write back to %employer% with news of your success. A letter soon follows the same day, this time by courier and payment. The courier seems none the wiser as to what happened here. You feel a sense of envy.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Вы пишете %employer% о своём успехе. В тот же день вскоре приходит ответ — на этот раз с гонцом и оплатой. Гонец, похоже, даже не догадывается, что здесь произошло. Вы чувствуете зависть.}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Destroyed a caravan"
-        ru = ""
+        ru = "Уничтожил караван"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_45.png[/img]{You sit down to write a letter to %employer% of the news, only to find one already in your tent. You open it and read the first few lines and it coveyed what you had expected. You burn the letter, there has been enough disapointment today.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_45.png[/img]{Вы садитесь написать %employer% письмо с новостями, но обнаруживаете в шатре уже готовое письмо. Вы вскрываете его, читаете первые строки — и оно сообщает то, чего вы и ожидали. Вы сжигаете письмо: разочарований на сегодня достаточно.}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Could have been worse..."
-        ru = ""
+        ru = "Могло быть и хуже..."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Failed to destroy a caravan without letting anyone escape"
-        ru = ""
+        ru = "Не удалось уничтожить караван, не позволив никому сбежать"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().start.List.push().text
     {
-        // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Payment.getOnCompletion() / 2 + "[/color] Crowns"
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]<this.Contract.m.Payment.getOnCompletion()/2>[/color] Crowns"
-        ru = ""
+        en = "You gain [color=<color:word>]<amount:val>[/color] Crowns"
+        ru = "Вы получаете [color=<color>]<amount>[/color] крон"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Damn this contract!"
-        ru = ""
+        ru = "Проклятый контракт!"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_167.png[/img]{Awaiting the caravan, a pair of travelers come up from where the convoy should be going. They remark in detail about a cart which is no doubt the one which you were supposed to be hunting down. No point in returning to %employer%. | Word on the road hints that the caravan you were supposed to be hunting down has given you the slip and reached its destination. The company shouldn't bother reaching %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_167.png[/img]{В ожидании каравана навстречу вам с той стороны, откуда должна была прийти колонна, выходят двое путников. Они подробно рассказывают о повозке, которая, несомненно, и была тем самым караваном, за которым вы охотились. Возвращаться к %employer% нет смысла. | Дорожные слухи подсказывают, что караван, который вы должны были выследить, улизнул от вас и добрался до места назначения. Компании не стоит утруждать себя визитом к %employer%.}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "It was too good to be true anyway..."
-        ru = ""
+        ru = "Всё равно это было слишком хорошо, чтобы быть правдой..."
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Failed to destroy a caravan"
-        ru = ""
+        ru = "Не удалось уничтожить караван"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().onPrepareVariables._vars.push()
-    {
-        en = "bribe"
-        ru = ""
-    }
+    // en = "bribe"  // имя переменной шаблона контракта (не отображается)
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().onPrepareVariables._vars.push()
-    {
-        en = "bribe2"
-        ru = ""
-    }
+    // en = "bribe2"  // имя переменной шаблона контракта (не отображается)
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().onPrepareVariables._vars.push()
-    {
-        en = "start"
-        ru = ""
-    }
+    // en = "start"  // имя переменной шаблона контракта (не отображается)
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().onPrepareVariables._vars.push()
-    {
-        en = "dest"
-        ru = ""
-    }
+    // en = "dest"  // имя переменной шаблона контракта (не отображается)
     // FILE: scripts\contracts\contracts\legend_camp_smuggle_contract.nut
     // context: legend_camp_smuggle_contract.::inherit().create.m.Name
     {
