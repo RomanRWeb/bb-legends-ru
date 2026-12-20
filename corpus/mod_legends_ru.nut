@@ -98960,1692 +98960,1686 @@ local pairs = [
     // context: legend_alchemist_background.create.m.BackgroundDescription
     {
         en = "The alchemist creates potions and gunpowder accessories, for a price."
-        ru = ""
+        ru = "Алхимик создаёт зелья и пороховые приспособления — за определённую плату."
     }
     // context: legend_alchemist_background.create.m.GoodEnding
     {
         en = "Although weak with a sword and not an enjoyer of combat, %name% left the company soon after the commander's departure and focused themselves on the curing of disease and sickness they had seen much of across the land. Their knowledge of alchemy was of great value in the north, earning more crowns than they thought possible. %name% set up a shop in a border town with the southern realms, selling remedies to those who needed them for far below normal prices. They died content and of old age, without a regret in their mind."
-        ru = ""
+        ru = "Хотя %name% был слаб с мечом и не любил сражения, он покинул отряд вскоре после ухода командира и сосредоточился на лечении болезней и хворей, которых немало повидал по всей земле. Знания алхимии высоко ценились на севере и принесли больше крон, чем он мог себе представить. %name% открыл лавку в приграничном городе у южных владений, продавая снадобья нуждающимся по ценам куда ниже обычных. Он умер довольным и в старости, не сожалея ни о чём."
     }
     // context: legend_alchemist_background.create.m.BadEnding
     {
         en = "The subject of death terrified %name% to look for remedies and concoctions to prolong their own life by using the crowns they had accumulated from their time with the company. %name% travelled the known world in search of all the reagents they could find until they were killed in a wildman raid, never knowing the cure to their short existence."
-        ru = ""
+        ru = "Мысль о смерти так пугала %name%, что он пустился искать снадобья и варева, способные продлить ему жизнь, тратя кроны, накопленные за годы в отряде. %name% объездил весь известный мир в поисках всех доступных реагентов, пока не погиб в набеге дикарей, так и не найдя средства от собственного недолгого века."
     }
     // context: legend_alchemist_background.create.m.Titles
     {
         en = "the Alchemist"
-        ru = ""
+        ru = "Алхимик"
     }
     // context: legend_alchemist_background.onBuildDescription
     {
         en = "{%name% is heard before %they% is seen, a rattle and clink of tools, flasks and other equipment strapped to %their% belt makes %them% stand out among the crowds. | %Their% mind is constantly deconstructing and reconstructing materials as %they% inspects them with a scrutinising gaze, intellectually picking apart objects for %their% own uses.} {While %name% appears more skinny and diminutive than others you have seen, %their% ability to create things out of sparse materials using nothing but a campfire and tongs is a testament to southern ingenuity. | %They% assures you it is not magic, but to those around %them% it might as well be.} {The sickly smell of sulphur surrounds %name% like a natural musk. | In a profession where mistakes are common and often fatal, %name% seems to be one of the few men you have with all eyes, fingers, toes and everything else accounted for. | How long this will persist as a mercenary is anyone's guess. } {Minor burns, chars and singes are like pock marks across %name%'s body, their frequency increasing around the face and fingertips of the alchemist. | %name% says there is nothing to fear and that %their% methods are 'perfectly safe'. | But every now and again you see %them% wince and grit their teeth on combining two mixtures together.}"
-        ru = ""
+        ru = "{%name% слышно раньше, чем видно: бряцанье и звон инструментов, колб и прочей утвари, привязанной к поясу, выделяет его в толпе. | Его разум постоянно разбирает и заново собирает материалы, стоит ему окинуть их испытующим взглядом, — он мысленно разбирает предметы на части ради своих нужд.} {Хотя %name% выглядит более тощим и тщедушным, чем другие, кого вы видели, его умение создавать вещи из скудных материалов, имея лишь костёр и щипцы, — свидетельство южной изобретательности. | Он уверяет вас, что это не магия, но для тех, кто рядом с ним, это почти одно и то же.} {Болезненный запах серы окружает %name%, словно естественный мускус. | В ремесле, где ошибки часты и часто смертельны, %name%, похоже, один из немногих ваших людей, у кого на месте все глаза, пальцы, пальцы ног и всё остальное. | Сколько это продлится в роли наёмника — никто не знает. } {Небольшие ожоги, подпалины и опалённые пятна усыпают тело %name%, словно отметины от оспы, особенно густо — на лице и кончиках пальцев алхимика. | %name% говорит, что бояться нечего и что его методы 'совершенно безопасны'. | Но время от времени вы видите, как он морщится и стискивает зубы, смешивая две жидкости вместе.}"
     }
     // FILE: scripts\skills\backgrounds\legend_arbalester_background.nut
     // context: legend_arbalester_background.create.m.GoodEnding
     {
         en = "A supporter of your cause from the start, %name%, has joined you in retirement, leaving the company not long after you did. Though %they% was a lowly peasant, %they% proved %themselves% in battle after battle and slowly became as trusted and valued a friend as one can find in a mercenary company."
-        ru = ""
+        ru = "Сторонник вашего дела с самого начала, %name% тоже вышел на покой, покинув отряд вскоре после вас. Хоть он и был простым крестьянином, он доказал себя в бою за боем и постепенно стал таким надёжным и ценным другом, какого только можно найти в наёмном отряде."
     }
     // context: legend_arbalester_background.create.m.BadEnding
     {
         en = "Supporting you from the start, %name% was as loyal as %they% was talented. %They% stayed with the company for a time before eventually leaving to forge out a path for %themselves%. The other day, you received a letter from the mercenary stating that %they% had started %their% own company and was in dire need of help. Unfortunately, the message was dated to nearly a full year ago. When you investigated the existence of %their% company, you learned that it had been completely annihilated in a battle between nobles."
-        ru = ""
+        ru = "Поддерживая вас с самого начала, %name% был столь же верен, сколь и талантлив. Он пробыл в отряде некоторое время, а затем ушёл, чтобы проложить собственный путь. На днях вы получили от наёмника письмо: он основал собственную компанию и отчаянно нуждается в помощи. К несчастью, письмо было датировано почти годом ранее. Когда вы навели справки о существовании его компании, вы узнали, что она была полностью уничтожена в битве между знатью."
     }
     // context: legend_arbalester_background.onBuildDescription
     {
         en = "%name% is one of the more talented marksmen you've encountered in your travels. {After %they% saved your life with an arrow shot straight into the heart of a would-be assassin, you hired the %person% on the spot. | Learning of the %person% was easy - you just had to find the winner of a local shooting competition. | %They% once won an archery contest that had over a hundred participants from all the lands. | It is said that %they% can split an arrow - mid-flight. | You found the %person% on a farm where, obviously, you thought %their% shooting talents were going to waste. | A poacher, a bowyer, an archer, the %person%'s skills have gotten plenty of use. You suspect %they% readily accepted your offer for mercenary work just to say '%they're% done it all'. | You once saw %them% shoot the moon, but that may have been some sort of trick. | A clever bowman, %they% once loosed two arrows simultaneously to kill a charging set of brigands.} While %they% has a fondness for killing from afar, %name%'s no slouch in close-quarters combat."
-        ru = ""
+        ru = "%name% — один из самых талантливых стрелков, каких вы встречали в странствиях. {После того как он спас вам жизнь, всадив стрелу прямо в сердце наёмному убийце, вы наняли его на месте. | Узнать о нём было легко — достаточно было найти победителя местного состязания по стрельбе. | Однажды он выиграл турнир лучников, в котором участвовало больше сотни человек со всех земель. | Говорят, он способен расколоть стрелу — прямо в полёте. | Вы нашли его на ферме, где, очевидно, его стрелковый талант пропадал зря. | Браконьер, изготовитель луков, стрелок — навыки этого человека не раз находили применение. Вы подозреваете, что он с радостью принял ваше предложение стать наёмником просто чтобы сказать: 'я всё это уже пробовал'. | Однажды вы видели, как он подстрелил луну, но это, возможно, было какой-то уловкой. | Ловкий лучник, он однажды выпустил две стрелы одновременно, чтобы убить несущихся разбойников.} Хотя он любит убивать издалека, %name% вовсе не неумеха в ближнем бою."
     }
     // FILE: scripts\skills\backgrounds\legend_battle_sister_background.nut
     // context: legend_battle_sister_background.create.m.BackgroundDescription
     {
         en = "Battle Sisters are warrior women trained by the inquisition to fight and destroy evil."
-        ru = ""
+        ru = "Сёстры битвы — женщины-воительницы, обученные инквизицией сражаться со злом и уничтожать его."
     }
     // context: legend_battle_sister_background.onBuildDescription
     {
         en = "{The gods pity men, spurring many, not unlike %name%, to seek their favor. | Illiterate and born to poverty, %name% found refuge in tales of the gods. | Always one to devour books, it wasn't long until %name% discovered texts of the gods. | Some say the gods speak to us and, if true, they definitely spoke to %name%. | With new cults springing up in the wilds, %name% returned to the familiarity of the gods. | Raised by their firebrand father, %name% spent much of their early years nursing wounds from good floggings. The gods would approve.} {When war came to the land, the gods told them to take part for greater justice. | As cultists spread their vile word like disease on a rat, %name% saw fit to take up arms and battle the heresy. | Straying from their faith, they committed a horrific crime in %randomtown% - finding company with a man. While flagellating himself nightly, he seeks redemption. | Hearing but a mere rumor of a holy place, the pilgrim took up staff and supplies to seek it out. | Now that war has returned to the land, the gods devotee wished to find out why, through prayer and corporeal means. | A night spent in a cave revealed to the believer that the gods demanded blood. %name% was not one to refuse their beckoning. | After raiders looted the coffers of their church, %name%'s quest was to refill the pure purses.} {As the laws of the universe bend to a world-consuming war, a thaumaturge like %name% might be useful to have around. | They carry a whip with glass-barbed leather. This is not for your enemies, they state, but for purity. Interesting. | They profess to hate evil, but for a few crowns %name% can be persuaded to make anything 'evil'. | This chosen one seeks the difficult road, no doubt why they saw fit to join a mercenary band. | If %name% had the power, you believe they'd purge the entire world. | Talks of the gods might be a tad irksome, but %name%'s fiery passion lends itself well to the battlefield. | So enamored with the world of the gods, it's not much of a surprise that the pilgrim sees the real one filled with enemies.}"
-        ru = ""
+        ru = "{Боги жалеют людей и побуждают многих, не в пример %name%, искать их благоволения. | Неграмотная и рождённая в нищете, %name% нашла приют в сказаниях о богах. | Всегда пожиравшая книги, %name% вскоре открыла для себя священные тексты. | Говорят, боги говорят с нами, и если так, то с %name% они определённо говорили. | Когда в глуши стали появляться новые культы, %name% вернулась к знакомой вере в богов. | Воспитанная отцом-фанатиком, %name% провела значительную часть юности, залечивая раны после славных порок. Боги бы это одобрили.} {Когда на землю пришла война, боги велели им участвовать в ней ради высшей справедливости. | Пока культисты разносили своё мерзкое слово, словно болезнь на крысах, %name% сочла нужным взяться за оружие и вступить в борьбу с ересью. | Отступив от веры, она совершила чудовищное преступление в %randomtown% — искала общества мужчины. Теперь каждую ночь она бичует себя в поисках искупления. | Услышав лишь слух о святом месте, паломница взяла посох и припасы и отправилась на его поиски. | Теперь, когда война вернулась на землю, преданная богам хотела выяснить почему — молитвой и телесными средствами. | Ночь, проведённая в пещере, открыла верующей, что боги жаждут крови. %name% была не из тех, кто отказывает их зову. | После того как разбойники разграбили сундуки её церкви, задачей %name% стало вновь наполнить чистые кошели.} {Когда законы мироздания гнутся под войной, пожирающей мир, чудотворица вроде %name% может пригодиться рядом. | Она носит кожаный хлыст со стеклянными шипами. Он не для врагов, утверждает она, а для чистоты. Любопытно. | Она якобы ненавидит зло, но за пару крон %name% можно убедить объявить 'злом' что угодно. | Эта избранница ищет трудный путь — неудивительно, что она сочла нужным вступить в отряд наёмников. | Будь у %name% власть, вы уверены, она бы очистила весь мир. | Разговоры о богах могут слегка утомлять, но огненная страсть %name% отлично подходит для поля боя. | Настолько восхищена миром богов, что нет ничего удивительного в том, что паломница видит реальный мир полным врагов.}"
     }
     // FILE: scripts\skills\backgrounds\legend_belly_dancer_background.nut
     // context: legend_belly_dancer_background.create.m.BackgroundDescription
     {
         en = "The bellydancer is a slave, seductive and knowledgeable."
-        ru = ""
+        ru = "Танцовщица — рабыня, обольстительная и сведущая во многих делах."
     }
     // context: legend_belly_dancer_background.create.m.GoodEnding
     {
         en = "%name% took what they had learned from their time in the company and headed north with the intention of getting as far away from the south as possible. They found good work and few questions awaiting them at a northern settlement in the tundra where they quickly rose the ranks of the local militia to become captain."
-        ru = ""
+        ru = "%name% взяла то, чему научилась за время в отряде, и отправилась на север, намереваясь убраться как можно дальше от юга. В северном поселении в тундре её ждала хорошая работа и мало вопросов; там она быстро поднялась по службе в местной милиции и стала капитаном."
     }
     // context: legend_belly_dancer_background.create.m.BadEnding
     {
         en = "With the commander gone %name%'s future was uncertain, but her old masters were not. Manhunters came for %name% a few nights after the commander leaving. Without your guidance the remaining mercenaries did not attempt to stop the manhunters. What became of %name% is a mystery, she was last seen on a slave caravan heading south, but after that is anyone's guess."
-        ru = ""
+        ru = "После ухода командира будущее %name% было неопределённым, но её старые хозяева — нет. Охотники за головами пришли за %name% через несколько ночей после ухода командира. Без вашего руководства оставшиеся наёмники не попытались их остановить. Что сталось с %name% — загадка: в последний раз её видели в караване рабов, идущем на юг, а что было дальше — никто не знает."
     }
     // context: legend_belly_dancer_background.create.m.Titles
     {
         en = "the Qiyan"
-        ru = ""
+        ru = "Кийян"
     }
     // context: legend_belly_dancer_background.create.m.Titles
     {
         en = "the Dancer"
-        ru = ""
+        ru = "Танцовщица"
     }
     // context: legend_belly_dancer_background.create.m.Titles
     {
         en = "the Alluring"
-        ru = ""
+        ru = "Обольстительница"
     }
     // context: legend_belly_dancer_background.create.m.Titles
     {
         en = "of the Dance"
-        ru = ""
+        ru = "Танцующая"
     }
     // context: legend_belly_dancer_background.onBuildDescription
     {
         en = "{%name% caught your eye during a festival held on a street corner, her singing voice was the most serene thing you had ever heard yet the chains of slavemasters rattled and clattered, masking her falsettos. | Her owners keep her at a distance, despite the delicate demeanour. | After verifying her claims that she stabbed a man twice her size to death in the street only a few weeks ago, you may think that she has what it takes to work in more gainful employment. } {%name% talks at length about her routine as a slave girl - she always wore as little clothing as she could get away with and her dances enthralled men and women alike. | She would dance for hours in public or private, normally for the wealthiest men in the land. | She also goes into great depth about how she killed each and every one of them with mundane objects like incense sticks, candles and even her own clothes. | This would explain why %name% wears broken shackles and is currently on the run from her employers. } {%name% used to be a slave girl, she is very particular on using the past tense when describing her past involving 'the rice and that stupid noble boy'. | When asked why she dances, she laughs and motions to the flowers and herbs adorning her hair. | While you are no expert, you do recognise at least two types that could kill a donkey in just a few bites. } {%name% is a mysterious character, under their clothing you can hear the occasional rattle of chains and the flash of a knife. | While all the hallmarks of a slave and assassin, %name% prefers to recite political treatise and poetry, almost word for word, to anyone who will listen. | Either a political captive or perhaps a recently learned woman, %name% can sit down with anyone and explain how to effectively, silently and efficiently kill any man with nothing but a scrap of metal and the element of surprise. | Almost word for word.}"
-        ru = ""
+        ru = "{%name% привлекла ваш взгляд на празднике, устроенном на углу улицы: её поющий голос был самым безмятежным, что вы когда-либо слышали, но цепи работорговцев гремели и бренчали, заглушая её фальцеты. | Хозяева держат её на расстоянии, несмотря на изящный облик. | Убедившись, что её слова правдивы и что всего пару недель назад она заколола насмерть на улице мужчину вдвое крупнее себя, вы можете подумать, что ей хватит умения для более доходного занятия. } {%name% долго и подробно рассказывает о своей жизни рабыни: она всегда носила как можно меньше одежды, насколько ей позволяли, а её танцы пленяли и мужчин, и женщин. | Она танцевала часами на людях или в одиночестве, обычно для самых богатых мужчин в стране. | Она также в мельчайших подробностях описывает, как убила каждого из них обычными предметами — палочками для благовоний, свечами и даже собственной одеждой. | Это объяснило бы, почему %name% носит разбитые кандалы и сейчас скрывается от своих хозяев. } {%name% была рабыней и очень тщательно использует прошедшее время, описывая своё прошлое, связанное с 'рисом и тем глупым знатным мальчишкой'. | Когда её спрашивают, зачем она танцует, она смеётся и указывает на цветы и травы, украшающие её волосы. | Хотя вы и не знаток, вы узнаёте по крайней мере два вида, способных убить осла за несколько укусов. } {%name% — загадочная личность: под её одеждой время от времени слышится звон цепей и мелькает блеск ножа. | При всех признаках рабыни и убийцы, %name% предпочитает декламировать политические трактаты и стихи почти слово в слово любому, кто готов слушать. | Будь она политической пленницей или просто недавно получившей образование женщиной, %name% может сесть с кем угодно и объяснить, как эффективно, бесшумно и быстро убить любого мужчину, имея лишь кусок металла и преимущество внезапности. | Почти слово в слово.}"
     }
     // FILE: scripts\skills\backgrounds\legend_berserker_background.nut
     // context: legend_berserker_background.create.m.BackgroundDescription
     {
         en = "Hailing from the north, berserkers are often feared even among the wildmen and the barbarians. Incredibly hardy and often maddened from the overuse of mushrooms, they almost rival orcs in raw strength."
-        ru = ""
+        ru = "Берсерки родом с севера, и их часто боятся даже дикари и варвары. Невероятно выносливые и нередко обезумевшие от чрезмерного употребления грибов, они почти не уступают оркам в грубой силе."
     }
     // context: legend_berserker_background.create.m.GoodEnding
     {
         en = "While the %companyname% visited a town for rest and recuperation, a local princess took a shine to %name% the berserker. %They% was 'purchased' for a large sum of gold and given to the noblewoman. You went and visited the %person% recently. For dinner, %they% sat at a kingly table, grinning goofily and mimicking the nobles around %them% as best %they% could. %Their% new and inexplicable %partner% adored %them%, and %them% her. When you said your goodbyes, %they% offered you a heavy golden crown off the top of %their% head. It weighed heavy with traditions and ancient histories. You said it'd be best if %they% kept it. The wildman shrugged and walked off, spinning the circlet around a finger."
-        ru = ""
+        ru = "Пока %companyname% останавливалась в городе для отдыха и поправки, местная принцесса обратила внимание на берсерка %name%. Его 'купили' за большую сумму золота и отдали знатной женщине. Недавно вы навестили его. За ужином он сидел за королевским столом, глупо ухмылялся и как мог подражал знати вокруг. Его новая, необъяснимая %partner% обожала его, а он — её. Прощаясь, он предложил вам тяжёлую золотую корону со своей головы. Она отягощала традициями и древней историей. Вы сказали, что ему лучше оставить её себе. Дикарь пожал плечами и ушёл, вращая обод на пальце."
     }
     // context: legend_berserker_background.create.m.BadEnding
     {
         en = "%name% the wildman stayed with the fragmenting %companyname% for a time and then, just like that, %they% was gone. The company went out looking for %them% in a forest, eventually finding some sort of crude note: an enormous pile of crowns next to a dirt-drawing of the %companyname% and some of its members, all of them being hugged by a big, literal stick figure with a goofy smile on its face. There was also an offering of a dead, half-eaten rabbit."
-        ru = ""
+        ru = "Дикарь %name% ещё какое-то время оставался с распадающейся %companyname%, а потом просто исчез. Отряд отправился искать его в лесу и в конце концов нашёл что-то вроде грубой записки: огромную кучу крон рядом с нарисованной на земле %companyname% и несколькими её членами, всех их обнимала большая буквальная палочная фигурка с глупой улыбкой на лице. Там же было подношение — мёртвый, наполовину съеденный кролик."
     }
     // context: legend_berserker_background.create.m.Titles
     {
         en = "the Berserker"
-        ru = ""
+        ru = "Берсерк"
     }
     // context: legend_berserker_background.create.m.Titles
     {
         en = "the Crazed"
-        ru = ""
+        ru = "Обезумевший"
     }
     // context: legend_berserker_background.create.m.Titles
     {
         en = "the Uncontrollable"
-        ru = ""
+        ru = "Неукротимый"
     }
     // context: legend_berserker_background.create.m.Titles
     {
         en = "the Frenzied"
-        ru = ""
+        ru = "Неистовый"
     }
     // FILE: scripts\skills\backgrounds\legend_blacksmith_background.nut
     // context: legend_blacksmith_background.create.m.BackgroundDescription
     {
         en = "Blacksmiths tend to be strong and are skilled at repairing equipment."
-        ru = ""
+        ru = "Кузнецы обычно сильны и искусны в починке снаряжения."
     }
     // context: legend_blacksmith_background.create.m.GoodEnding
     {
         en = "Perhaps one of the strongest %people% you've ever met, %name% the blacksmith was a vital asset in the %companyname%, repairing both %their% own equipment and that of %their% comrades with practiced hands. With plenty of crowns stored, %they% retired from fighting and blacksmithing both. Last you heard %they% was living out %their% years comfortably on the coast."
-        ru = ""
+        ru = "Пожалуй, один из самых сильных людей, каких вы встречали, кузнец %name% был важнейшим человеком в %companyname%: умелыми руками он чинил и собственное снаряжение, и снаряжение товарищей. Накопив немало крон, он оставил и бои, и кузнечное дело. В последний раз вы слышали, что он спокойно доживает свои годы на побережье."
     }
     // context: legend_blacksmith_background.create.m.BadEnding
     {
         en = "%name% the blacksmith was a strong and capable sellsword in the %companyname%. %They% held out until the bitter end, sticking with the company as it lurched from one disaster to the next. Perhaps, had %they% been born in a different time %they% would have gone on to do great things, making legendary weapons for regal kings. Instead, many wars, invasions, and plagues spreading across the land ultimately ensured %name% and many other talented %people% went to total waste."
-        ru = ""
+        ru = "Кузнец %name% был сильным и умелым наёмником в %companyname%. Он держался до горького конца, оставаясь с отрядом, пока тот перекатывался от одной беды к другой. Возможно, родись он в другое время, он совершил бы великие дела, выковывая легендарное оружие для королей. Вместо этого многочисленные войны, вторжения и эпидемии, расползавшиеся по земле, в конце концов привели к тому, что %name% и многие другие талантливые люди пропали впустую."
     }
     // context: legend_blacksmith_background.create.m.Titles
     {
         en = "Iron-arm"
-        ru = ""
+        ru = "Железная рука"
     }
     // context: legend_blacksmith_background.create.m.Titles
     {
         en = "the Blacksmith"
-        ru = ""
+        ru = "Кузнец"
     }
     // context: legend_blacksmith_background.create.m.Titles
     {
         en = "the Bladesmith"
-        ru = ""
+        ru = "Мастер клинков"
     }
     // context: legend_blacksmith_background.create.m.Titles
     {
         en = "the Armorer"
-        ru = ""
+        ru = "Бронник"
     }
     // context: legend_blacksmith_background.create.m.Titles
     {
         en = "the Hammer"
-        ru = ""
+        ru = "Молот"
     }
     // context: legend_blacksmith_background.create.m.Titles
     {
         en = "the Burly"
-        ru = ""
+        ru = "Дюжий"
     }
     // context: legend_blacksmith_background.create.m.Titles
     {
         en = "the Smith"
-        ru = ""
+        ru = "Коваль"
     }
     // context: legend_blacksmith_background.create.m.Titles
     {
         en = "the Metalsmith"
-        ru = ""
+        ru = "Мастер металла"
     }
     // context: legend_blacksmith_background.onBuildDescription
     {
         en = "{Most every town has a resident blacksmith, | The local blacksmith is always an important person in the village, | Key to the success of any town is the skills of its resident blacksmith,} {%name% needed to repair tools of every kind and the equipment of the local militia. | Vital to the maintenance of sword and plow alike. | relied upon by the whole village for tools of every sort, from horseshoes to axes.} {%name%, learning from %their% father, was the resident blacksmith of %townname%. | Understanding this, %name% took up an apprenticeship in %randomtown% and, once having mastered the craft, settled down as the blacksmith of %townname%. | The son of one such blacksmith, %name% was forced into the profession by %their% overzealous father, though %they% cared little for it. | Hastily trained during a greenskin incursion, %name% eventually settled down as one such blacksmith, in %townname%. | %name% was one such blacksmith.} {Unfortunately, %name%'s %partner% was killed in a freak accident. Unable to remain in %townname% any longer, %name% sold all they had and left, wandering aimlessly. Eventually they found %themselves% in the company of sellswords, where %their% strong arms and hammer accustomed hands drew great interest. | Feeling %their% years wear away, %name% was overcome by restlessness, and they decided to set out as a mercenary, where %their% strong arms could be of different use. | After many years %name% was nearly killed by greenskin raiders, escaping only by blind chance. Thoroughly shaken, %name% quit %their% job at the village, determined to learn all they could of warfare and battlecraft so that greenskins would never menace them again.}"
-        ru = ""
+        ru = "{Почти в каждом городе есть свой кузнец. | Местный кузнец всегда важная персона в деревне. | Залог успеха любого города — мастерство его кузнеца.} {%name% чинил инструменты всех видов и снаряжение местной милиции. | Он был незаменим для поддержания и меча, и плуга. | На него полагалась вся деревня в делах любых инструментов, от подков до топоров.} {%name%, перенимая ремесло у отца, был кузнецом в %townname%. | Поняв это, %name% пошёл учеником в %randomtown%, а освоив ремесло, обосновался кузнецом в %townname%. | Сын такого же кузнеца, %name% был вынужден заняться ремеслом по настоянию своего ретивого отца, хотя почти не любил это ремесло. | Наспех обученный во время набега зеленокожих, %name% в конце концов осел кузнецом в %townname%. | %name% был одним из таких кузнецов.} {К несчастью, жизнь %partner% %name% оборвал нелепый случай. Не в силах больше оставаться в %townname%, %name% продал всё, что имел, и ушёл, бесцельно скитаясь. В конце концов он оказался в компании наёмников, где его сильные руки и привычные к молоту ладони вызвали большой интерес. | Чувствуя, как годы берут своё, %name% не находил себе места и решил податься в наёмники, где его сильные руки могли бы пригодиться иначе. | Спустя много лет %name% едва не погиб от рук налётчиков-зеленокожих, спасшись лишь по слепой случайности. Глубоко потрясённый, %name% бросил работу в деревне и решил узнать всё, что мог, о войне и военном ремесле, чтобы зеленокожие больше никогда ему не угрожали.}"
     }
     // FILE: scripts\skills\backgrounds\legend_bladedancer_background.nut
     // context: legend_bladedancer_background.create.m.BackgroundDescription
     {
         en = "A skilled nomadic fighter of the south who prefers speed and reach over raw power."
-        ru = ""
+        ru = "Умелый боец-кочевник с юга, предпочитающий скорость и длину выпада грубой силе."
     }
     // context: legend_bladedancer_background.create.m.GoodEnding
     {
         en = "%name% found %themselves% in the possession of more crowns than %their% family had accumulated across six generations. Despite this, the bladedancer returned to the desert and used %their% wealth to train the next generation of bladedancers as %their% tutor did before %them%."
-        ru = ""
+        ru = "%name% оказался обладателем большего числа крон, чем его семья накопила за шесть поколений. Несмотря на это, танцор клинков вернулся в пустыню и потратил богатство на обучение следующего поколения танцоров клинков, как когда-то его наставник до него."
     }
     // context: legend_bladedancer_background.create.m.BadEnding
     {
         en = "The pride and glory went to the head of %name% after you left. Last you heard %they% broke from the company and traveled alone challenging champions in crownling companies to single combat. You never heard from %them% ever again."
-        ru = ""
+        ru = "После вашего ухода гордость и слава вскружили голову %name%. В последний раз вы слышали, что он покинул отряд и странствует один, вызывая чемпионов из отрядов кроновцев на поединки. С тех пор о нём ничего не слышно."
     }
     // context: legend_bladedancer_background.create.m.Titles
     {
         en = "the Desert Devil"
-        ru = ""
+        ru = "Пустынный дьявол"
     }
     // context: legend_bladedancer_background.create.m.Titles
     {
         en = "Dunestalker"
-        ru = ""
+        ru = "Охотник дюн"
     }
     // context: legend_bladedancer_background.create.m.Titles
     {
         en = "the Chosen One"
-        ru = ""
+        ru = "Избранник"
     }
     // context: legend_bladedancer_background.onBuildDescription
     {
         en = "{The South is brimming with slaves, and those not among their ranks should be considered lucky. Outside of the walls of southern society %name% was born into a nameless nomadic tribe and made a living off the land. Every year the natural bounty of nature becomes slimmer and the walls of the city states expand further into their homeland.}"
-        ru = ""
+        ru = "{Юг кишит рабами, и тем, кто не попал в их число, следует считать себя везучим. Вне стен южного общества %name% родился в безымянном кочевом племени и жил тем, что давала земля. С каждым годом природные богатства скудеют, а стены городов-государств всё глубже врезаются в их родные земли.}"
     }
     // FILE: scripts\skills\backgrounds\legend_bounty_hunter_background.nut
     // context: legend_bounty_hunter_background.create.m.BackgroundDescription
     {
         en = "Bounty Hunters are solitary in nature who prefer more direct means to that of assassins. Anyone who is brave enough to walk the roads and take coin alone is either a fool or has more than meets the eye to them"
-        ru = ""
+        ru = "Охотники за наградой по натуре одиночки и предпочитают более прямые методы, чем убийцы. Тот, кто достаточно смел, чтобы ходить по дорогам и брать плату в одиночку, либо дурак, либо скрывает больше, чем кажется на первый взгляд."
     }
     // context: legend_bounty_hunter_background.create.m.GoodEnding
     {
         en = "%name% stayed with the company a while longer after you left, eventually retiring to a quieter life. %They% settled in the mountains and discovered a hidden talent for raising wolves. %They% lived a long life separated from those %they% once hunted, surrounded by a new family of %their% own."
-        ru = ""
+        ru = "%name% остался в отряде ещё ненадолго после вашего ухода, а затем ушёл на покой к более тихой жизни. Он поселился в горах и открыл в себе скрытый талант к разведению волков. Он прожил долгую жизнь вдали от тех, на кого когда-то охотился, в окружении новой собственной семьи."
     }
     // context: legend_bounty_hunter_background.create.m.BadEnding
     {
         en = "Like the shifting sands, %name% quickly moved elsewhere after the company collapsed. %They% found it difficult to return to %their% craft after making so many enemies in both the north and the south. Standing alone once again, one too many killers sent in the night eventually wore %them% down. Like %their% past, %they% simply vanished into the background."
-        ru = ""
+        ru = "Словно пересыпающиеся пески, %name% быстро подался в другие края после распада отряда. Ему трудно было вернуться к ремеслу, нажив столько врагов и на севере, и на юге. Оставшись вновь один, он в конце концов не выдержал, когда убийц, подосланных ночью, стало слишком много. Как и его прошлое, он просто растворился в тени."
     }
     // context: legend_bounty_hunter_background.onBuildDescription
     {
         en = "{The growing number of thieves, outlaws and miscreants creates steady work for those who wish to put their lives on the line. | From the noble houses to the gilded southern states, everyone wants someone else dead or missing at the end of the day. | A profession attempted by many but mastered by few — bounty hunters have made a living on catching dangerous people. | The steady growth of cities always makes way for new work, and the work involved in catching those who do not wish to be found has been perfected into an art form by %name%.} {Their profession transcends that of the manhunters, who have become weak catching those who cannot fight back. | Ever curious, %name% is more of a walking toolkit than a person — %their% knives, vials, ropes and other assorted implements mark that of a character who veers between paranoid and well prepared. | %They% bears scars of past contracts but assures you that nobody has escaped %them% yet. | Surprisingly educated, %name% is adept at identifying what direction the wind is blowing, when the next rain will fall and how many steps it would take before an average man collapses from exhaustion.} {Mercenary work for %them% is what %they% do normally, but perhaps with more distractions and shorter marches. | While tough, %name% is calm and reserved enough to make anyone feel uneasy. | While %their% past is a mystery, %their% skill set is impossible to ignore. Having %them% on the payroll is a small price to pay to avoid meeting %them% as an adversary down the line. | %name% treads a fine line between upholding a contract at all costs and hunting down even the lowliest nomad or beggar for coin. | Many see bounty hunters as no better than manhunters. The difference being that nobody would admit it openly to a bounty hunter.}"
-        ru = ""
+        ru = "{Растущее число воров, разбойников и лиходеев обеспечивает постоянную работу тем, кто готов рисковать жизнью. | От знатных домов до золочёных южных государств — каждый хочет, чтобы к концу дня кто-то другой был мёртв или исчез. | Занятие, за которое берутся многие, но овладевают немногие: охотники за наградой зарабатывают на жизнь ловлей опасных людей. | Постоянный рост городов всегда открывает путь новой работе, и %name% довёл до искусства ловлю тех, кто не желает быть найденным.} {Их ремесло выше ремесла охотников за головами, которые стали слабы и ловят лишь тех, кто не может дать отпор. | Вечно любопытный, %name% скорее ходячий набор инструментов, чем человек: его ножи, пузырьки, верёвки и прочие приспособления выдают натуру, балансирующую между паранойей и хорошей подготовкой. | Он носит шрамы прошлых контрактов, но уверяет вас, что от него ещё никто не ушёл. | Удивительно образованный, %name% умеет определить, куда дует ветер, когда пойдёт следующий дождь и сколько шагов сделает обычный человек, прежде чем рухнуть от изнеможения.} {Наёмная работа для него — обычное дело, просто с большим числом отвлечений и более короткими переходами. | При всей суровости %name% достаточно спокоен и сдержан, чтобы вызвать у любого тревогу. | Хотя его прошлое — тайна, его навыки невозможно игнорировать. Держать его в отряде — небольшая цена за то, чтобы не встретить его впоследствии как врага. | %name% ходит по тонкой грани между соблюдением контракта любой ценой и охотой за монету даже на самого жалкого кочевника или нищего. | Многие считают охотников за наградой не лучше охотников за головами. Разница в том, что никто не признался бы в этом открыто охотнику за наградой.}"
     }
     // FILE: scripts\skills\backgrounds\legend_commander_assassin_background.nut
     // context: legend_commander_assassin_background.create.m.BackgroundDescription
     {
         en = "This character's history is a secret"
-        ru = ""
+        ru = "История этого персонажа — тайна."
     }
     // context: legend_commander_assassin_background.create.m.GoodEnding
     {
         en = "After leaving %companyname%, %name% was never heard from again. %name%'s calling card has been found near a few accidents, so you believe the assassin is doing well."
-        ru = ""
+        ru = "После ухода из %companyname% о %name% больше никогда не слышали. Визитную карточку %name% находили рядом с несколькими несчастными случаями, так что вы полагаете, что убийца неплохо устроился."
     }
     // context: legend_commander_assassin_background.create.m.BadEnding
     {
         en = "After leaving %companyname%, %name% was never heard from again. There are rumours that a rival assassin was hunting %name%, but no one has heard anything from either of them."
-        ru = ""
+        ru = "После ухода из %companyname% о %name% больше никогда не слышали. Ходят слухи, что за %name% охотился соперник-убийца, но никто не слышал ничего ни о том, ни о другом."
     }
     // context: legend_commander_assassin_background.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+15%[/color] Chance To Hit Head"
-        ru = ""
+        ru = "[color=%positive%]+15%[/color] к шансу попадания в голову"
     }
     // context: legend_commander_assassin_background.onBuildDescription
     {
         en = "{As far as everyone is concerned, you have no history — any attempt to force discussion on it will only result in silence or lies.}"
-        ru = ""
+        ru = "{По мнению всех вокруг, у вас нет истории — любая попытка выведать её силой приведёт лишь к молчанию или лжи.}"
     }
     // FILE: scripts\skills\backgrounds\legend_commander_beggar_background.nut
     // context: legend_commander_beggar_background.setGender.m.Name
     {
         en = "Framed Widow"
-        ru = ""
+        ru = "Оговорённая вдова"
     }
     // context: legend_commander_beggar_background.onBuildDescription
     {
         en = "{Having stolen gold from a dead noble, and being framed for the murder, this beggar is on the run!}"
-        ru = ""
+        ru = "{Этот нищий украл золото у мёртвого дворянина, а его обвинили в убийстве — теперь он в бегах!}"
     }
     // FILE: scripts\skills\backgrounds\legend_commander_berserker_background.nut
     // context: legend_commander_berserker_background.onAdded.actor.setTitle()
     {
         en = "The Berserker"
-        ru = ""
+        ru = "Берсерк"
     }
     // FILE: scripts\skills\backgrounds\legend_commander_crusader_background.nut
     // context: legend_commander_crusader_background.onBuildDescription
     {
         en = "%name% lives to fight the undead scourge. Little is known about %them% and %they% almost never talks save for the occasional grunt while swinging %their% sword. %Their% language seems to be codified into one simple structure: killing creatures of evil."
-        ru = ""
+        ru = "%name% живёт, чтобы сражаться с бичом нежити. О нём мало что известно, и он почти никогда не говорит, разве что изредка издаёт рык, взмахивая мечом. Его язык, похоже, сводится к одной простой структуре: убивать порождения зла."
     }
     // context: legend_commander_crusader_background.onAdded.actor.setTitle()
     {
         en = "the Holy Avenger"
-        ru = ""
+        ru = "Святой мститель"
     }
     // FILE: scripts\skills\backgrounds\legend_commander_necro_background.nut
     // context: legend_commander_necro_background.create.m.BackgroundDescription
     {
         en = "Years of practical training and close calls have shaped %name% into a cold, dark figure capable of calling colder and darker followers to serve %them%."
-        ru = ""
+        ru = "Годы практики и опасных передряг превратили %name% в холодную, мрачную фигуру, способную призывать ещё более холодных и тёмных слуг себе на службу."
     }
     // context: legend_commander_necro_background.create.m.GoodEnding
     {
         en = "What awaits you at the top? You move from place to place and nothing ever holds your attention for long. Your mind bristles with ideas but the company you keep often fails to keep up in more ways than one. You repeated the same routes, strategies and maximised your efforts, perhaps cutting a few too many corners along the way. Why are you not happy? Is this not what you wanted? Nothing stirs within you — maybe you should have taken things more slowly? Enjoyed the small moments? Even if you did, would it change this outcome? Was this all too easy? Or perhaps too hard? Regardless, you are here now, and you can't go back anymore..."
-        ru = ""
+        ru = "Что ждёт тебя на вершине? Ты переходишь с места на место, и ничто надолго не удерживает твоего внимания. Твой разум полон идей, но компания, которую ты держишь, часто не поспевает за тобой — и не только в этом. Ты повторял одни и те же маршруты и стратегии, выжимал из себя максимум, а по пути, возможно, слишком часто срезал углы. Почему ты несчастлив? Разве не этого ты хотел? Внутри тебя ничего не шевелится — может, стоило не так спешить? Наслаждаться мелкими моментами? Даже если бы ты так и делал, изменило бы это исход? Всё это было слишком легко? Или, может, слишком трудно? Как бы то ни было, ты здесь, и вернуться назад уже нельзя..."
     }
     // context: legend_commander_necro_background.create.m.BadEnding
     {
         en = "What awaits you at the top? You move from place to place and nothing ever holds your attention for long. Your mind bristles with ideas but the company you keep often fails to keep up in more ways than one. You repeated the same routes, strategies and maximised your efforts, perhaps cutting a few too many corners along the way. Why are you not happy? Is this not what you wanted? Nothing stirs within you — maybe you should have taken things more slowly? Perhaps enjoyed the small moments? Even if you did, would it change this outcome? Was this all too easy? Or perhaps too hard? Regardless, you are here now, and you can't go back anymore..."
-        ru = ""
+        ru = "Что ждёт тебя на вершине? Ты переходишь с места на место, и ничто надолго не удерживает твоего внимания. Твой разум полон идей, но компания, которую ты держишь, часто не поспевает за тобой — и не только в этом. Ты повторял одни и те же маршруты и стратегии, выжимал из себя максимум, а по пути, возможно, слишком часто срезал углы. Почему ты несчастлив? Разве не этого ты хотел? Внутри тебя ничего не шевелится — может, стоило не так спешить? Может, стоило наслаждаться мелкими моментами? Даже если бы ты так и делал, изменило бы это исход? Всё это было слишком легко? Или, может, слишком трудно? Как бы то ни было, ты здесь, и вернуться назад уже нельзя..."
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Sickening"
-        ru = ""
+        ru = "Отвратный"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Wretched"
-        ru = ""
+        ru = "Презренный"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Widow Taunter"
-        ru = ""
+        ru = "Насмешник над вдовой"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Hidden Hand"
-        ru = ""
+        ru = "Скрытая рука"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Fleshturner"
-        ru = ""
+        ru = "Плотоисказитель"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "The Corpse Dancer"
-        ru = ""
+        ru = "Плясун мертвецов"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Puppeteer"
-        ru = ""
+        ru = "Кукольник"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Morbid"
-        ru = ""
+        ru = "Мрачный"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Surgeon"
-        ru = ""
+        ru = "Хирург"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Waker"
-        ru = ""
+        ru = "Будитель"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Fleshshaper"
-        ru = ""
+        ru = "Плототворец"
     }
     // context: legend_commander_necro_background.create.m.Titles
     {
         en = "the Overseer"
-        ru = ""
+        ru = "Надзиратель"
     }
     // context: legend_commander_necro_background.onBuildDescription
     {
         en = "Clothed in the un-reality of your life's work, manipulating the undead is a second nature. With nothing to fear, manipulating people was not much more difficult. Despite the pacts you have made and the enemies bested along the way, you feel age catching up to you. How long has it been — how much longer is there to go?"
-        ru = ""
+        ru = "Облачённый в нереальность дела всей своей жизни, ты манипулируешь нежитью как второй натурой. Когда бояться нечего, управлять людьми оказывается ненамного труднее. Несмотря на заключённые пакты и побеждённых на пути врагов, ты чувствуешь, как подступает старость. Сколько уже прошло — и сколько ещё осталось?"
     }
     // FILE: scripts\skills\backgrounds\legend_commander_noble_background.nut
     // context: legend_commander_noble_background.create.m.BackgroundDescription
     {
         en = "A noble with a birthright claim to authority"
-        ru = ""
+        ru = "Дворянин по рождению с правом на власть"
     }
     // context: legend_commander_noble_background.create.m.GoodEnding
     {
         en = "Adventurousness never leaves the soul of a %person% like %name%. {Instead of returning to the armed services, %they% left the %companyname% and headed east in search of rare beasts. Word has it %they% returned to town with the head of what looked like a giant lizard, but you don't believe such fantastical tripe. | %They% departed the %companyname% and ventured west, sailing across the oceans to unseen lands. There's no telling where %they% is these days, but you've little doubt that %they%'ll be coming back with stories to tell. | %They% retired from the %companyname% and, instead of returning to %their% noble family, headed south. Word has it %they% fought in a great noble civil war, killed an orc warlord, climbed the highest mountain in the land, and is currently writing an epic about %their% travels. | The noble%person% left the %companyname% and, preferring the life of adventure to noble boredom, %they% headed north. Word has it that %they're% currently marching a troop of explorers to the furthest reaches of the world.}"
-        ru = ""
+        ru = "Дух приключений никогда не покидает душу такого человека, как %name%. {Вместо возвращения к военной службе он покинул %companyname% и отправился на восток в поисках редких зверей. Говорят, он вернулся в город с головой чего-то похожего на гигантскую ящерицу, но вы не верите в такую фантастическую чушь. | Он ушёл из %companyname% и подался на запад, переплыв океаны в невиданные земли. Неизвестно, где он нынче, но вы мало сомневаетесь, что он вернётся с историями для рассказа. | Он ушёл на покой из %companyname% и, вместо возвращения к знатной семье, отправился на юг. Говорят, он сражался в великой междоусобной войне знати, убил орка-полководца, взошёл на высочайшую гору страны и сейчас пишет эпопею о своих странствиях. | Знатный дворянин покинул %companyname% и, предпочтя жизнь приключений знатной скуке, отправился на север. Говорят, сейчас он ведёт отряд исследователей к самым дальним краям света.}"
     }
     // context: legend_commander_noble_background.create.m.BadEnding
     {
         en = "%name% departed the %companyname% and continued %their% adventuring elsewhere. {%They% headed east, hoping to discover the source of the greenskins, but the noble%person% has not been heard from since. | %They% headed north into the snowy wastes. Word has it %they% was seen a week ago, marching south this time, looking rather pale and shuffling moreso than walking. | %They% headed south into brutal marshlands. Word has it that a mysterious flame appeared in the fog and %they% walked toward it. The men who saw this said %they% disappeared into the mist and never returned. | %They% headed west and sailed the open sea. Despite having no experience at sea, %they% saw fit to make %themselves% captain of the boat. They say pieces of %their% ship and dead sailors kept washing ashore for weeks.}"
-        ru = ""
+        ru = "%name% покинул %companyname% и продолжил свои приключения в других краях. {Он отправился на восток, надеясь найти родину зеленокожих, но с тех пор о нём ничего не слышно. | Он отправился на север, в снежные пустоши. Говорят, неделю назад его видели идущим на юг: он выглядел довольно бледным и скорее шаркал, чем шёл. | Он отправился на юг, в беспощадные болота. Говорят, в тумане появилось таинственное пламя, и он пошёл к нему. Видевшие это люди рассказывали, что он растворился в дымке и больше не возвращался. | Он отправился на запад и вышел в открытое море. Не имея никакого морского опыта, он всё же счёл нужным сделать себя капитаном корабля. Говорят, обломки его судна и тела мёртвых моряков неделями прибивало к берегу.}"
     }
     // context: legend_commander_noble_background.onBuildDescription
     {
         // return "{A %viscount% of the realm | As the third in the line of succession | A young and brash noble | A skilled %swordsman%}, %name%\'s life at court {had grown stale for her | was not exciting enough for her with endless studying of court etiquette and family lineage | felt like wasting the best time of her life | was not half as exciting to her as the tales of adventures, battles, fearsome beasts to vanquish and fair maidens to conquer}. {Wearing the family crest proudly | At the encouragement of her brother | To the frustration of her mother | Finally making a decision to change things}, %name% rode out to {prove herself | make a name for herself | earn glory on the battlefield | test her skills in battle} and {live life to its fullest as she imagined it from behind the castle walls | see all the wonders and exotic places of the world | earn her place in the world | be knighted for her valor | become famous and loved in all the known world | become infamous and feared in all the known world}.";
         mode = "pattern"
         en = "{A %viscount% of the realm | As the third in the line of succession | A young and brash noble | A skilled %swordsman%}, %name%'s life at court {had grown stale for her | was not exciting enough for her with endless studying of court etiquette and family lineage | felt like wasting the best time of her life | was not half as exciting to her as the tales of adventures, battles, fearsome beasts to vanquish and fair maidens to conquer}. {Wearing the family crest proudly | At the encouragement of her brother | To the frustration of her mother | Finally making a decision to change things}, %name% rode out to {prove herself | make a name for herself | earn glory on the battlefield | test her skills in battle} and {live life to its fullest as she imagined it from behind the castle walls | see all the wonders and exotic places of the world | earn her place in the world | be knighted for her valor | become famous and loved in all the known world | become infamous and feared in all the known world}."
-        ru = ""
+        ru = "{%viscount% державы | Третья в линии наследования | Юная и дерзкая дворянка | Искусная мечница}, придворная жизнь %name% {стала для неё пресной | не была достаточно захватывающей с её бесконечным изучением придворного этикета и родословной | казалась ей тратой лучших лет жизни | не была и вполовину так увлекательна для неё, как рассказы о приключениях, битвах, грозных зверях, которых нужно одолеть, и прекрасных девах, которых нужно покорить}. {С гордостью нося фамильный герб | По уговору своего брата | К огорчению своей матери | Наконец решив всё изменить}, %name% отправилась в путь, чтобы {доказать себя | прославить своё имя | стяжать славу на поле боя | испытать своё мастерство в битве} и {прожить жизнь сполна, как она представляла её за стенами замка | увидеть все чудеса и экзотические места мира | занять своё место в мире | быть посвящённой в рыцари за доблесть | стать знаменитой и любимой во всём известном мире | стать печально известной и внушающей страх во всём известном мире}."
     }
     // context: legend_commander_noble_background.onBuildDescription
     {
         en = "{A viscount of the realm | As the third in the line of succession | A young and brash noble | A skilled swordsman}, %name%'s life at court {had grown stale for him | was not exciting enough for him with endless studying of court etiquette and family lineage | felt like wasting the best time of his life | was not half as exciting to him as the tales of adventures, battles, fearsome beasts to vanquish and fair maidens to conquer}. {Wearing the family crest proudly | At the encouragement of his brother | To the frustration of his mother | Finally making a decision to change things}, %name% rode out to {prove himself | make a name for himself | earn glory on the battlefield | test his skills in battle} and {live life to its fullest as he imagined it from behind the castle walls | see all the wonders and exotic places of the world | earn his place in the world | be knighted for his valor | become famous and loved in all the known world | become infamous and feared in all the known world}."
-        ru = ""
+        ru = "{Виконт державы | Третий в линии наследования | Юный и дерзкий дворянин | Искусный мечник}, придворная жизнь %name% {стала для него пресной | не была достаточно захватывающей с его бесконечным изучением придворного этикета и родословной | казалась ему тратой лучших лет жизни | не была и вполовину так увлекательна для него, как рассказы о приключениях, битвах, грозных зверях, которых нужно одолеть, и прекрасных девах, которых нужно покорить}. {С гордостью нося фамильный герб | По уговору своего брата | К огорчению своей матери | Наконец решив всё изменить}, %name% отправился в путь, чтобы {доказать себя | прославить своё имя | стяжать славу на поле боя | испытать своё мастерство в битве} и {прожить жизнь сполна, как он представлял её за стенами замка | увидеть все чудеса и экзотические места мира | занять своё место в мире | быть посвящённым в рыцари за доблесть | стать знаменитым и любимым во всём известном мире | стать печально известным и внушающим страх во всём известном мире}."
     }
     // FILE: scripts\skills\backgrounds\legend_commander_peddler_background.nut
     // context: legend_commander_peddler_background.create.m.BackgroundDescription
     {
         en = "Merchants were held in high regard and powerful people, they could bankroll armies or buy entire estates if they had the reason to do so."
-        ru = ""
+        ru = "Купцы были людьми уважаемыми и влиятельными: они могли финансировать армии или скупать целые поместья, если у них была на то причина."
     }
     // context: legend_commander_peddler_background.onBuildDescription
     {
         en = "{After an exchange gone bad, | Once a proud noble, now | Well read and learned, | In tough times, humanity has a habit of falling to pieces when they need to be together most, hence} %name% now roams the land buying and selling what they can. {More honest than most of their kind | Persistent but kind | Trying to hide from their past | A purveyor of exotic goods | After getting into the business selling {used weapons | wine | trinkets}} {, they prefer to be known as a merchant - not a desperate peddler. Even if an unhealthy lifestyle has caught up with them in the meantime. | , they prefer to be known as someone who is trying their best to get by in an uncaring world | , %name% moves from place to place, possibly for good reasons they'd rather not discuss in the open. Or at all.}"
-        ru = ""
+        ru = "{После неудачной сделки | Некогда гордый дворянин, а ныне | Начитанный и учёный, | В тяжёлые времена человечество имеет обыкновение разваливаться на части, когда ему нужнее всего держаться вместе, поэтому} %name% колесит по земле, покупая и продавая всё, что может. {Более честный, чем большинство его собратьев | Настойчивый, но добрый | Пытающийся скрыться от своего прошлого | Торговец диковинными товарами | Занявшись торговлей {подержанным оружием | вином | безделушками}} {, он предпочитает, чтобы его называли купцом, а не отчаянным коробейником. Даже если тем временем нездоровый образ жизни взял своё. | , он предпочитает, чтобы его знали как того, кто изо всех сил старается сводить концы с концами в равнодушном мире | , %name% переезжает с места на место, возможно, по веским причинам, которые он предпочёл бы не обсуждать открыто. Или вообще.}"
     }
     // FILE: scripts\skills\backgrounds\legend_commander_ranger_background.nut
     // context: legend_commander_ranger_background.create.m.BackgroundDescription
     {
         en = "Rangers are expert trackers and archers, used to hunting prey of any kind"
-        ru = ""
+        ru = "Рейнджеры — искусные следопыты и лучники, привыкшие охотиться на любую добычу."
     }
     // context: legend_commander_ranger_background.create.m.GoodEnding
     {
         en = "While the %companyname% continued on with great success, %name% the ranger eventually saw fit to leave it all behind. %They% returned to the forests and fields, hunting deer and small game. %They% rarely showed the grim reality of hunting humans, but you have to imagine %they%'d just rather stop doing it. As far as you know, %they're% doing well for %themselves% these days. %They% purchased a bit of land and helps guide nobles on pricy hunting trips."
-        ru = ""
+        ru = "Пока %companyname% продолжала с большим успехом, рейнджер %name% в конце концов счёл нужным оставить всё это позади. Он вернулся в леса и поля, охотясь на оленей и мелкую дичь. Он редко показывал мрачную реальность охоты на людей, но остаётся лишь предположить, что он просто предпочёл этим перестать заниматься. Насколько вам известно, сейчас он неплохо устроился. Он купил немного земли и водит знать на дорогие охотничьи вылазки."
     }
     // context: legend_commander_ranger_background.create.m.BadEnding
     {
         en = "With the decline of the %companyname% readily obvious, %name% the ranger departed from the company and returned to game hunting. Unfortunately, a hunting trip with a nobleman went awry when the lord was gored through both cheeks by a boar. The hunter, fearing %they%'d be blamed, shot by the nobleman and his guard and fled through the forests on %their% own. %They% has not been seen since."
-        ru = ""
+        ru = "Когда упадок %companyname% стал совершенно очевиден, рейнджер %name% покинул отряд и вернулся к охоте на дичь. К несчастью, охота со знатным господином пошла не так, когда кабан проткнул лорду обе щеки. Охотник, боясь, что его обвинят, был подстрелен дворянином и его стражей и бежал через леса один. С тех пор его никто не видел."
     }
     // context: legend_commander_ranger_background.onBuildDescription
     {
         en = "This is your commander, when %they% dies the company ends. {Without %their% father around, %name%'s mother taught %them% how to shoot a bow, and how to feed the rest of %their% family. | Born in the hinterlands of %randomtown%, %name% has spent much of %their% life stalking the beasts amongst the trees. | %name% once took a bet to shoot an apple off a pig's head. %They% missed. With a belly full of bacon, %they% became determined to never miss again - unless it meant more bacon, of course. | Early in %their% life, %name% liked to traipse about the forests. When a rabid fox attacked %them%, %they% learned to take a bow. When a devilish eagle clawed %their% face, %they% learned to shoot it.} {Once employed by local royalty, a disastrous boar hunt ended with a gored baron and all the blame - and blood - on %name%'s hands. | The hunter hid the thought well, but for the longest time %they% wondered what it would be like to hunt the ultimate game: man. | Sadly, a bad game of peasant-roulette forced the deer hunter into seeking other means of income. | Unfortunately, %they% is not nearly as good at cooking deer as %they% is at shooting them. A dinner consisting of undercooked meats poisoned %their% entire family. %their% desperation for a new life is understandable. | After an arduous trip to town to sell meats and leathers, %they% followed the call of mercenary work. | War drove the game out of the forests, and the hunt out of %name%. Now %they% seeks another line of work. | When %their% %partner% fell ill, %they% could not heal her with hunted meat. Needing to earn crowns to pay for treatment, %they% took up the vocation of sellswords - or sellbows, as it were.} {Any outfit could use a deadeye such as this %person%. | Not entirely without faults, %name% is a professional bowman nonetheless. | A quick demonstration is offered: %name% shoots one arrow high into the sky, and with another %they% knocks it out. Impressive. | %name% looks like %they% has something to prove - just make sure %they% does it at range. When first given a sword, %they% grabbed it at the wrong end. Yes, that end. | The hunter wields %their% bow like another limb, and shoots %their% arrows like a preacher does words.}"
-        ru = ""
+        ru = "Это ваш командир: когда он погибнет, отряд прекратит существование. {Без отца рядом мать %name% научила его стрелять из лука и добывать пропитание для остальной семьи. | Рождённый в глуши близ %randomtown%, %name% провёл большую часть жизни, выслеживая зверей среди деревьев. | Однажды %name% поспорил, что собьёт яблоко с головы свиньи. Он промахнулся. Набив брюхо беконом, он решил никогда больше не промахиваться — если только это не сулило ещё бекона, конечно. | В юности %name% любил бродить по лесам. Когда на него напала бешеная лиса, он научился брать в руки лук. Когда хищный орёл вцепился когтями ему в лицо, он научился стрелять и в него.} {Некогда служивший местной знати, он стал участником гибельной охоты на кабана: барон был пронзён, а вся вина — и кровь — легла на руки %name%. | Охотник хорошо скрывал эту мысль, но долго гадал, каково это — охотиться на высшую дичь: человека. | К сожалению, неудачная партия в 'крестьянскую рулетку' вынудила охотника на оленей искать другие источники дохода. | К несчастью, он не так хорош в приготовлении оленей, как в стрельбе по ним. Ужин из недожаренного мяса отравил всю его семью. Его отчаянное желание начать новую жизнь понять можно. | После трудной поездки в город, чтобы продать мясо и кожи, он откликнулся на зов наёмной работы. | Война выгнала дичь из лесов, а охоту — из %name%. Теперь он ищет другое ремесло. | Когда его %partner% заболела, он не мог вылечить её охотничьим мясом. Нуждаясь в кронах на лечение, он взялся за ремесло наёмных мечей — вернее, наёмных луков.} {Любому отряду пригодился бы такой меткий стрелок. | Не без недостатков, но %name% всё же профессиональный лучник. | Он быстро демонстрирует мастерство: %name% выпускает одну стрелу высоко в небо и другой сбивает её. Впечатляет. | Похоже, %name% есть что доказывать — только позаботьтесь, чтобы он делал это на расстоянии. Когда ему впервые дали меч, он схватил его не за тот конец. Да, за тот самый. | Охотник держит лук, как ещё одну конечность, и выпускает стрелы, словно проповедник — слова.}"
     }
     // FILE: scripts\skills\backgrounds\legend_companion_melee_background.nut
     // context: legend_companion_melee_background.create.m.BackgroundDescription
     {
         en = "This one has lost all interest in glory and gold. With nothing else to prove but to %themselves%."
-        ru = ""
+        ru = "Этот спутник потерял всякий интерес к славе и золоту. Доказывать больше нечего, разве что самому себе."
     }
     // context: legend_companion_melee_background.create.m.GoodEnding
     {
         en = "After {not much  more time | much more time later | a lifetime adrift | a short while | a few more months} after your retirement, %name% found {interest | %their% calling with | some hope with | work with} a {preacher | thief | vagabond | wildman | wise woman | crusader | odd trio of kids | haughty nobleman | ranger | people's militia | cultist band | northern raiding party | group of escaped slaves | hunting party of manhunters}, %their% time with you taught %them% {everything | most of what | all | a bit of what} %they% needed to survive in %their% new employment. %They% never spoke your name, but {%their% memory of you never faded | %they% go on to greater things in your memory}."
-        ru = ""
+        ru = "Спустя {немного времени | гораздо больше времени | целую жизнь скитаний | короткое время | ещё несколько месяцев} после вашего ухода на покой %name% нашёл {интерес | своё призвание | некоторую надежду | работу} рядом с {проповедником | вором | бродягой | дикарём | знахаркой | крестоносцем | странной троицей детей | надменным дворянином | следопытом | народным ополчением | бандой культистов | северным отрядом налётчиков | группой беглых рабов | охотничьим отрядом ловчих}, и время, проведённое с вами, дало ему {всё | большую часть того | всё | малую толику того}, что было нужно для выживания на новой службе. Вашего имени они так и не называли, но {память о вас в них не угасла | в вашей памяти они добились большего}."
     }
     // context: legend_companion_melee_background.create.m.BadEnding
     {
         en = "Does it matter what happens to a single %person%? As skilled as %name% was, %they% never made %their% mark with your early departure from %companyname%."
-        ru = ""
+        ru = "Имеет ли значение, что станет с одним-единственным человеком? Как бы ни был искусен %name%, из-за вашего раннего ухода из %companyname% оставить свой след так и не удалось."
     }
     // context: legend_companion_melee_background.onBuildDescription
     {
         en = "{Unnaturally skilled, | Born almost a master already, | Skilled enough to be considered supernatural,} {%name% has worked hard to refine their natural talent. | %name% has managed to stay above ground by honing their natural skill. | %name% claims their skill is as natural as yours.} {Eitherway, %they% demonstrates a honed mind and body to match. | They twirl a blade with an ease that would take years for you to learn yourself. | Hailing from %randomtown%, they have gone far and wide to test their skills. | Urged by %their% parents to stay away from knights and mercenaries, they took time to travel and see the world. | One thing has led to another, %they% can barely recall what led them here in the first place.} {With no interest in work for crowns, %name% has found it fitting to join you on your journey. | Likely to be used as fodder, bait or a shield made of flesh by any mercenary company, %name% decided to stick with you instead. | %name% has much more to learn still, and your journey through the lands is the best way to test their skills.}"
-        ru = ""
+        ru = "{Сверхъестественно одарён, | Рождён почти мастером, | Настолько искусен, что кажется сверхъестественным,} {%name% упорно трудился, оттачивая свой природный талант. | %name% удалось удержаться на плаву, шлифуя врождённое мастерство. | %name% утверждает, что владеет клинком так же естественно, как и вы.} {В любом случае, отточенный разум и тело под стать мастерству. | Крутит клинок с такой лёгкостью, что вам понадобились бы годы, чтобы этому научиться. | Родом из %randomtown%, он исходил немало земель, проверяя своё мастерство. | Родители уговаривали его держаться подальше от рыцарей и наёмников, но он взял время, чтобы поездить по миру. | Одно цепляло другое, и он едва помнит, что привело его сюда в первую очередь.} {Не имея интереса работать за кроны, %name% счёл уместным присоединиться к вам в дороге. | Любая наёмная рота наверняка использовала бы его как пушечное мясо, приманку или живой щит, поэтому %name% решил остаться с вами. | %name% ещё многому предстоит научиться, и ваше странствие по землям — лучший способ проверить его мастерство.}"
     }
     // FILE: scripts\skills\backgrounds\legend_companion_ranged_background.nut
     // context: legend_companion_ranged_background.onBuildDescription
     {
         en = "{Unnaturally skilled, | Born almost a master already, | Skilled enough to be considered supernatural,} {%name% has worked hard to refine their natural talent. | %name% has managed to stay above ground by honing their natural skill. | %name% claims their skill is as natural as yours.} {Eitherway, %they% demonstrates a honed mind and body to match. | They pull and notch their bowstring with an ease that would take years for you to learn yourself. | Hailing from %randomtown%, they have gone far and wide to test their skills. | Urged by %their% parents to stay away from knights and mercenaries, they took time to travel and see the world. | One thing has led to another, %they% can barely recall what led them here in the first place.} {With no interest in work for crowns, %name% has found it fitting to join you on your journey. | Likely to be used as fodder, bait or a shield made of flesh by any mercenary company, %name% decided to stick with you instead. | %name% has much more to learn still, and your journey through the lands is the best way to test their skills.}"
-        ru = ""
+        ru = "{Сверхъестественно одарён, | Рождён почти мастером, | Настолько искусен, что кажется сверхъестественным,} {%name% упорно трудился, оттачивая свой природный талант. | %name% удалось удержаться на плаву, шлифуя врождённое мастерство. | %name% утверждает, что владеет оружием так же естественно, как и вы.} {В любом случае, отточенный разум и тело под стать мастерству. | Он натягивает и закрепляет тетиву лука с такой лёгкостью, что вам понадобились бы годы, чтобы этому научиться. | Родом из %randomtown%, он исходил немало земель, проверяя своё мастерство. | Родители уговаривали его держаться подальше от рыцарей и наёмников, но он взял время, чтобы поездить по миру. | Одно цепляло другое, и он едва помнит, что привело его сюда в первую очередь.} {Не имея интереса работать за кроны, %name% счёл уместным присоединиться к вам в дороге. | Любая наёмная рота наверняка использовала бы его как пушечное мясо, приманку или живой щит, поэтому %name% решил остаться с вами. | %name% ещё многому предстоит научиться, и ваше странствие по землям — лучший способ проверить его мастерство.}"
     }
     // FILE: scripts\skills\backgrounds\legend_conscript_background.nut
     // context: legend_conscript_background.create.m.BackgroundDescription
     {
         en = "Better trained and equipped than northern militia, conscripts are the rank and file of the southern military."
-        ru = ""
+        ru = "Призывники лучше обучены и оснащены, чем северное ополчение, и составляют рядовой состав южной армии."
     }
     // context: legend_conscript_background.create.m.GoodEnding
     {
         en = "The nomad %name% left the %companyname% a few months after yourself. He apparently traveled south and now leads what they're calling the 'City on Legs,' a huge band of peoples that roam the deserts. It is apparently so rich and successful a society that the Viziers worry their own people will flock to it."
-        ru = ""
+        ru = "Кочевник %name% покинул %companyname% через несколько месяцев после вас. Судя по всему, он отправился на юг и теперь возглавляет то, что называют 'Городом на ногах' — огромное объединение племён, кочующее по пустыням. Это общество, по-видимому, настолько богато и успешно, что визири опасаются, как бы их собственный народ не хлынул туда."
     }
     // context: legend_conscript_background.create.m.BadEnding
     {
         en = "You learned that %name% the nomad departed the company with the hope of finding new plains to roam. Apparently, he got the idea in his head that he would travel far to the north and land cozily with the barbarians there. To his credit, the barbarians and nomads share a similar lifestyle, culture, language, religion, laws, struggles, conflicts, and general appearances aside. The nomad was butchered almost instantly upon entrance to a barbarian encampment and his remains eaten in a warrior ritual."
-        ru = ""
+        ru = "Вы узнали, что кочевник %name% покинул роту в надежде найти новые равнины для странствий. По-видимому, ему взбрело в голову отправиться далеко на север и уютно устроиться среди тамошних варваров. Надо отдать ему должное, у варваров и кочевников схожи образ жизни, культура, язык, религия, законы, тяготы и конфликты — разве что внешность у них разная. Кочевника прирезали почти сразу же при входе в лагерь варваров, а его останки съели во время воинского ритуала."
     }
     // context: legend_conscript_background.create.m.Titles
     {
         en = "the Conscript"
-        ru = ""
+        ru = "Призывник"
     }
     // context: legend_conscript_background.onBuildDescription
     {
         en = "{Like many southerners, %name% is someone who grew up in the desert, however they were destined to not stray far from the city walls. | Born into a military family, %name% took up the tradiation of service to the Vizier from an early age. | %name% family has had a foothold in this area for some time — begging, trading and eventually carving out a life for their children on the backs of their own toil. | Nomads often wander, while conscripts like %name% wanted the adventure without the walking. | %name% rarely speaks of their time under the banner, but you get the impression that they find much of the work required of them below their expectations.} {Politics are differant here in the south, and you find %name% always treats you with respect and reverence — even if you suspect it is not sincere. | %name% had a recent falling out with their commanding officer — something about a mortar, a goat and a half dozen buckets of rice. | %name% narrowly avoided execution when they were found with several bottles of wine in their tent. The life of a conscript has not appealed to them since. | %name% always carries a set of 'lucky' dice around — which have not been working correctly so far, based on how many questions they asked you about their pay. | After a greenskin ambush, %name% managed to survive by hiding in the barrel of a mortar, gently cooking themselves in the desert heat until they were found and warned for their cowardice.} {Mounting debts has caused them to seek a new path — either to escape their debtors or to earn enough coin to buy their way out of trouble. | While better trained and drilled than other militia, %name% does have some rough edges that could be rounded off — assuming you can get them away from the bottle. | A life of steel, gunpowder and searing heat is enough for anyone to want a change, and %name% intends to do just that. | %name% thought about running with some nomads for a while, but given the strength of the Vizier's army in which they saw first hand has made them reconsider and seek more legitimate employment. | While not as experienced as a professional soldier, %name% can stand alone and tall against almost any threat.}"
-        ru = ""
+        ru = "{Как и многие южане, %name% вырос в пустыне, но судьба предначертала ему не уходить далеко от городских стен. | %name% родился в военной семье и с ранних лет перенял традицию служения визирю. | Семья %name% давно обосновалась в этих краях — нищенствовала, торговала и в конце концов собственным горбом выбила жизнь для своих детей. | Кочевники часто скитаются, а призывники вроде %name% хотели приключений, но без долгой ходьбы. | %name% редко говорит о времени, проведённом под знаменем, но у вас складывается впечатление, что большая часть требуемой работы была ниже его ожиданий.} {На юге политика иная, и вы замечаете, что %name% всегда относится к вам с уважением и почтением — даже если подозреваете, что это неискренне. | %name% недавно серьёзно повздорил с командиром — что-то насчёт миномёта, козы и полудюжины мешков риса. | %name% едва избежал казни, когда в его палатке нашли несколько бутылок вина. С тех пор жизнь призывника его не прельщает. | %name% всегда носит с собой набор 'счастливых' костей — которые пока что не работают как надо, судя по тому, сколько вопросов он задал вам о своём жалованье. | После засады зеленокожих %name% умудрился выжить, спрятавшись в стволе миномёта и медленно подрумяниваясь на пустынной жаре, пока его не нашли и не отчитали за трусость.} {Растущие долги заставили его искать новый путь — либо сбежать от кредиторов, либо заработать достаточно монет, чтобы откупиться от беды. | Хотя он обучен и вымуштрован лучше прочего ополчения, у %name% есть шероховатости, которые можно было бы сгладить, — при условии, что его удастся оторвать от бутылки. | Жизни среди стали, пороха и палящего зноя достаточно, чтобы кто угодно захотел перемен, и %name% намерен их добиться. | %name% подумывал какое-то время пойти с кочевниками, но, увидев воочию мощь армии визиря, он передумал и решил искать более законную службу. | Хотя ему далеко до опытного солдата, %name% способен в одиночку твёрдо и гордо противостоять почти любой угрозе.}"
     }
     // FILE: scripts\skills\backgrounds\legend_dervish_background.nut
     // context: legend_dervish_background.create.m.BackgroundDescription
     {
         en = "The dervish is a religious background that enters an almost trance-like state in combat."
-        ru = ""
+        ru = "Дервиш — религиозная предыстория, чей носитель в бою впадает в состояние, близкое к трансу."
     }
     // context: legend_dervish_background.create.m.GoodEnding
     {
         en = "Although the life of excess was not the way of the dervish, %name% took the money given to them and set it aside, accumulating a Vizier's fortune of crowns. %name% donated this money to local widows and shelters for the poor before selling what they were wearing and wandering back into the streets, just as they were found."
-        ru = ""
+        ru = "Хотя жизнь в роскоши была не по пути дервишу, %name% взял данные ему деньги и отложил их, скопив состояние в кронах, достойное визиря. Эти деньги %name% отдал местным вдовам и приютам для бедняков, а затем продал то, что было на нём, и снова ушёл бродить по улицам — точно таким же, каким его и нашли."
     }
     // context: legend_dervish_background.create.m.BadEnding
     {
         en = "The life of a mercenary sated the brutal needs of %name%, but allowed their spiritual nature to become corrupt and twisted. %name% turned to a life of mercenary work fully, becoming greedy and dining on the pleasures of excess. In turn they made many enemies and disgusted their former peers. Through unknown methods %name% was found poisoned a few seasons later."
-        ru = ""
+        ru = "Жизнь наёмника утолила грубые потребности %name%, но позволила его духовной природе испортиться и извратиться. %name% полностью посвятил себя наёмному делу, стал жаден и предался излишествам. В ответ он нажил много врагов и внушил отвращение прежним товарищам. Спустя несколько сезонов %name% нашли отравленным — как именно, неизвестно."
     }
     // context: legend_dervish_background.onAdded.actor.setTitle()
     {
         en = "the Dervish"
-        ru = ""
+        ru = "Дервиш"
     }
     // context: legend_dervish_background.onBuildDescription
     {
         en = "{%name% is a mixed character - you have never seen someone so violent yet so calm at the same time. | %name% says it is down to years of training and prayer that steadies the commitment of a person - however you suspect that the reason is more animalistic and simple than %they% let on.} {The dedication and aggression from %name% dwarfs that of the monks in the north. | %name% sleeps under the overhang of a market stall and walks the city during the daytime, often in bare feet and dressed in little more than rags. | This spartan martial lifestyle has left %name% with a strong body and a stronger mind. | %Their% sanity is still up for debate however. } {When you first heard of %name% %they% sounded like your typical mercenary - loud, strong and with an unhealthy interest in all things that could kill a man. | Upon closer inspection %they% seem more alike a zealous beggar than anything else - dressed in shabby clothing and preaching wherever they go. } {%name% speaks, acts, eats, sleeps and a manner of other things as any religious southerner would do. | However %their% demeanour changes significantly whenever you put a weapon in %their% hand, showing a combination of ornate flourishes that seem more like a dance than a practical combat style. | While it would take the eye out of any man or creature close enough, %their% resolve is above and beyond %their% peers.}"
-        ru = ""
+        ru = "{%name% — противоречивая натура: вы никогда не видели человека, столь же свирепого и одновременно столь спокойного. | %name% говорит, что многолетние тренировки и молитвы укрепляют приверженность человека, но вы подозреваете, что причина куда более звериная и простая, чем показывают.} {Преданность и агрессия %name% затмевают то, что есть у северных монахов. | %name% спит под навесом рыночного прилавка и днём ходит по городу, часто босиком и в одних лохмотьях. | Такой спартанский воинский образ жизни оставил %name% с сильным телом и ещё более сильным разумом. | Впрочем, его душевное здоровье всё ещё под вопросом. } {Когда вы впервые услышали о %name%, он звучал как типичный наёмник — шумный, сильный и с нездоровым интересом ко всему, что может убить человека. | При ближайшем рассмотрении он больше похож на фанатичного нищего, чем на кого-либо ещё: одет в ветхое тряпьё и проповедует, куда бы ни шёл. } {%name% говорит, действует, ест, спит и делает многое другое так же, как любой набожный южанин. | Однако его поведение заметно меняется, стоит вложить ему в руку оружие: он являет сочетание витиеватых росчерков, больше похожих на танец, чем на практичный боевой стиль. | Хотя это вышибло бы глаз любому человеку или твари, подошедшим слишком близко, его решимость выше, чем у сверстников.}"
     }
     // FILE: scripts\skills\backgrounds\legend_donkey_background.nut
     // context: legend_donkey_background.create.m.BackgroundDescription
     {
         en = "Donkeys are generally patient and deliberate in their actions. Can't use weapons, shields, ammunition or armor. The donkey does not seem bothered by these limitations. %They% has a huge appetite and will eat anything. Better bring extra provisions and expect %them% to leave fast if you ever run out of provisions entirely."
-        ru = ""
+        ru = "Ослы обычно терпеливы и неторопливы в своих действиях. Не могут использовать оружие, щиты, боеприпасы или доспехи. Осла, похоже, эти ограничения ничуть не смущают. У него огромный аппетит, и он съест что угодно. Лучше берите лишние припасы и готовьтесь к тому, что осёл быстро уйдёт, если припасы у вас когда-нибудь закончатся."
     }
     // context: legend_donkey_background.create.m.GoodEnding
     {
         en = "%name% the donkey retired to a lovely green paddock. %They% spent their days loafing about and eating carrots fed to %them% by local children."
-        ru = ""
+        ru = "Осёл %name% удалился на покой на прелестное зелёное пастбище. Дни напролёт он бездельничал и ел морковь, которую приносили местные дети."
     }
     // context: legend_donkey_background.create.m.BadEnding
     {
         en = "%name% the donkey was sold to a foul-tempered trader who did not spare the rod. Their caravan was attacked by orcs and the remains of %name% were never found."
-        ru = ""
+        ru = "Осла %name% продали вспыльчивому торговцу, который не жалел розги. Его караван атаковали орки, и останки %name% так и не нашли."
     }
     // context: legend_donkey_background.create.m.Titles
     {
         en = "the Ass"
-        ru = ""
+        ru = "Ишак"
     }
     // context: legend_donkey_background.create.m.Titles
     {
         en = "the Donkey"
-        ru = ""
+        ru = "Осёл"
     }
     // context: legend_donkey_background.create.m.Titles
     {
         en = "the Jackass"
-        ru = ""
+        ru = "Упрямый осёл"
     }
     // context: legend_donkey_background.getTooltip.ret.push().text
     {
         en = "Cannot use any equipment"
-        ru = ""
+        ru = "Не может пользоваться экипировкой"
     }
     // context: legend_donkey_background.getTooltip.ret.push().text
     {
         en = "Eats more than a regular person"
-        ru = ""
+        ru = "Ест больше обычного человека"
     }
     // context: legend_donkey_background.getTooltip.ret.push().text
     {
         en = "Is content for with being in reserve"
-        ru = ""
+        ru = "Его устраивает быть в резерве"
     }
     // context: legend_donkey_background.getTooltip.ret.push().text
     {
         // text = "Donkeys provide [color=%positive%]+" + stashModifier + "[/color] stash space, [color=%positive%]+" + modifiers.Ammo + "[/color] maximum ammunition storage, [color=%positive%]+" + modifiers.Meds + "[/color] maximum medicine capacity,  [color=%positive%]+" + modifiers.ArmorParts + "[/color] maximum armor parts. These can be increased with perks (may take a moment for the increases to register). "
         mode = "pattern"
-        en = "Donkeys provide [color=%positive%]+<stashModifier>[/color] stash space, [color=%positive%]+<modifiers.Ammo>[/color] maximum ammunition storage, [color=%positive%]+<modifiers.Meds>[/color] maximum medicine capacity,  [color=%positive%]+<modifiers.ArmorParts>[/color] maximum armor parts. These can be increased with perks (may take a moment for the increases to register). "
-        ru = ""
+        en = "Donkeys provide [color=%positive%]+<stashModifier:val>[/color] stash space, [color=%positive%]+<ammo:val>[/color] maximum ammunition storage, [color=%positive%]+<meds:val>[/color] maximum medicine capacity,  [color=%positive%]+<armorParts:val>[/color] maximum armor parts. These can be increased with perks (may take a moment for the increases to register). "
+        ru = "Ослы дают [color=%positive%]+<stashModifier>[/color] мест в обозе, [color=%positive%]+<ammo>[/color] к максимуму боеприпасов, [color=%positive%]+<meds>[/color] к максимуму лекарств и [color=%positive%]+<armorParts>[/color] к максимуму деталей брони. Это можно увеличить навыками (изменения могут отобразиться не сразу)."
     }
     // context: legend_donkey_background.onBuildDescription
     {
         en = "{%name% was raised to pull plows on a farm, but was eventually sold to a wandering trader. |  %name% was reared from young days by a traveling merchant. | A donkey's life is tough and %name% has been used for hauling many wares. | Though the work is dangerous, being a caravan donkey allowed %name% to see the world. | When her former owner died, %name% was put up for sale and bought for caravan work. | Hardy and resolute, %name% was the pick of the bunch when local merchants needed new beasts of burden. | Sold from owner to owner, %name% has worked for more caravans than most traders.} {Unfortunately, her most recent owner turned out to be abusive, nary a whip away from being a slave driver. A kindly farmer bought %name% to free her, but when feed became too costly, she was sold once again. | One day, valuable goods went missing. Unfairly blamed for ruining the cargo her her time with the caravan has come to an abrupt end. | The caravans need protection, as an ambush by the hill brigands proved. Amidst the chaos of the attack, %name% barely made it out alive. | Years on the road went without a hitch until a new caravan master died on the road and %name% was left tied to a wagon without food until rescued by a passerby. | Trading caravans are frequent targets for brigands, and in one such raid, as the caravan hands fell, %name% fled into the night. | Sadly, an expanding destroyed local trade routes. With profits drying up, %name% was sold off as the merchants retired their wagons. | After witnessing a terrifying attack of direwolves on their caravan, %name% bolted on her way to in search of a new owner. | When war deprived the merchants of stock, the caravan drivers took to selling the pack animals.  %name% was among the last to be auctioned off. | Tragically, her handlers turned to selling human chattel. While the profits were enormous, it drew the ire of a local militia - and their pitchforks soon followed. After a successful ambush, %name% was running for her life.} {A donkey like %name% is no stranger to danger, making her a good fit for any mercenary group. | With her caravan days behind her, working for a sellsword is just another avenue for oats. | In %name%'s mind, accompanying mercenaries is a lot like hauling goods a for caravanners with more carrots as a kicker. | Well versed in long-distance traveling, %name% is a natural fit for the hardships of mercenary life. | Years of road travel have molded %name% into a durable pack animal, which any company would be lucky to have.}"
-        ru = ""
+        ru = "{%name% вырос на ферме, где тянул плуг, но в конце концов его продали бродячему торговцу. | С юных дней %name% воспитывал странствующий купец. | Жизнь осла тяжела, и %name% использовали для перевозки всякой всячины. | Хоть работа и опасна, но, будучи караванным ослом, %name% повидал мир. | Когда прежний хозяин умер, %name% выставили на продажу и купили для работы в караване. | Выносливый и упорный, %name% был лучшим в упряжке, когда местным торговцам понадобились новые вьючные животные. | Продаваемый от хозяина к хозяину, %name% работал в большем числе караванов, чем большинство торговцев.} {К сожалению, последний хозяин оказался жестоким — в одном ударе кнута от работорговца. Добрый фермер купил %name%, чтобы освободить его, но когда корм стал слишком дорогим, его снова продали. | Однажды пропали ценные товары. Его несправедливо обвинили в порче груза, и время в караване для %name% резко закончилось. | Караванам нужна охрана, что и доказала засада горных разбойников. В суматохе нападения %name% едва выбрался живым. | Годы в дороге шли без происшествий, пока новый караванщик не умер в пути, и %name% не остался привязанным к телеге без корма, пока его не спас прохожий. | Торговые караваны — частая цель разбойников, и во время одного такого налёта, когда караванщики пали, %name% сбежал в ночь. | К сожалению, разрастающаяся война разрушила местные торговые пути. Доходы иссякли, и %name% продали, когда торговцы поставили свои телеги на прикол. | После того как %name% стал свидетелем ужасного нападения лютоволков на караван, он сорвался с места в поисках нового хозяина. | Когда война лишила торговцев товаров, погонщики караванов взялись продавать вьючных животных. %name% был одним из последних, кого выставили на торги. | По трагическому стечению обстоятельств его хозяева занялись торговлей людьми. Хотя прибыль была огромной, это вызвало гнев местного ополчения — и вскоре последовали вилы. После удачной засады %name% бежал, спасая жизнь.} {Такому ослу, как %name%, опасность не в новинку, поэтому он отлично подходит для любой наёмной роты. | Когда караванные дни позади, работа на наёмника — лишь ещё один способ раздобыть овса. | По мнению %name%, сопровождать наёмников — почти то же самое, что возить товары для караванщиков, только моркови в награду больше. | Хорошо знакомый с дальними странствиями, %name% естественно вписывается в тяготы наёмной жизни. | Годы дорожных скитаний превратили %name% в выносливое вьючное животное, каким любая рота была бы счастлива обзавестись.}"
     }
     // FILE: scripts\skills\backgrounds\legend_druid_background.nut
     // context: legend_druid_background.create.m.BackgroundDescription
     {
         en = "Druids are from the wild lands and are ardent defenders of nature."
-        ru = ""
+        ru = "Друиды приходят из диких земель и являются ярыми защитниками природы."
     }
     // context: legend_druid_background.create.m.GoodEnding
     {
         en = "Eventually, being away from the woods became too much for %name%, they eventually found their way back home with tales from the world outside and beyond the trees. The throws of nature were not healed, but they were mending - which is sometimes all one person can do to make a difference."
-        ru = ""
+        ru = "В конце концов разлука с лесом стала для %name% невыносимой, и он в итоге нашёл дорогу домой, унося с собой истории о внешнем мире — мире по ту сторону деревьев. Недуги природы не были исцелены, но затягивались — а порой это всё, что один человек может сделать ради перемен."
     }
     // context: legend_druid_background.create.m.BadEnding
     {
         en = "%name% eventually became disillusioned with the world you brought %them% into - seeking home shortly after your departure from %companyname%, they found themselves terrified by what met them. Something had swept through the forest in their absence and stripped the resources from the land. Animals were burnt in piles and trees had been burnt, destroyed or smashed down. %name% never did find home, or another place like it."
-        ru = ""
+        ru = "В конце концов %name% разочаровался в мире, в который вы его привели. Отправившись домой вскоре после вашего ухода из %companyname%, он пришёл в ужас от увиденного. Что-то пронеслось по лесу в его отсутствие и опустошило землю. Животные лежали сожжёнными в кучах, а деревья были сожжены, разрушены или повалены. %name% так и не нашёл дома или другого похожего места."
     }
     // context: legend_druid_background.create.m.Titles
     {
         en = "the Green thumb"
-        ru = ""
+        ru = "Зелёная рука"
     }
     // context: legend_druid_background.create.m.Titles
     {
         en = "Oakheart"
-        ru = ""
+        ru = "Дубовое Сердце"
     }
     // context: legend_druid_background.create.m.Titles
     {
         en = "Treebeard"
-        ru = ""
+        ru = "Древобород"
     }
     // context: legend_druid_background.create.m.Titles
     {
         en = "the flower"
-        ru = ""
+        ru = "Цветок"
     }
     // context: legend_druid_background.create.m.Titles
     {
         en = "the Pollenator"
-        ru = ""
+        ru = "Опылитель"
     }
     // context: legend_druid_background.create.m.Titles
     {
         en = "Nature's Wrath"
-        ru = ""
+        ru = "Гнев Природы"
     }
     // context: legend_druid_background.create.m.Titles
     {
         en = "the Sapling"
-        ru = ""
+        ru = "Росток"
     }
     // context: legend_druid_background.onBuildDescription
     {
         en = "{For some, the wild is a refuge. | It is said that woman is born with the wilderness in her, and that she does wrong by turning her back on it. | Civilization is a stain, one prolonged arming of every next-generation to better battle the ultimate enemy: Mother Nature herself. | In a time of war, it's not surprising that many once again seek refuge in the wild. | Some people flee from town to town. Others stop in between, disappearing into the tranquil forests.} {%name% once found a safe register amongst the trees, but that time is over. | Once a mysterious figure to hunters - the famed masskewatsthat - %name% now returns to civilization for reasons unknown. | %name%'s got the hands of a blacksmith, but the hygiene of a pigsty. | Maybe it was spurned love, or maybe just war, but %name% has spent the last decade far from the rest of mankind. | Possibly a poacher who settled where she hunted, %name%'s lived amongst the trees for untold years. | With cleverly stitched garb, %name%'s atavistic appearance perhaps belies a past as a tailor or tanner.} {There is an obvious language barrier with the druid, but for some reason she seems very willing to fight. Let's hope his newfound 'calling' doesn't have a darker purpose behind it. | Colorful and permanent ritual rites circle about her body. When asked why she wishes to join a band of mercenaries, she hoots and, with a crooked finger, replicates one of her fleshen arts across the sky. | Wounds, old and fresh, dot her already mottled body. And they are not superficial - this woman had been fighting something fierce in the wild. | One has to wonder if the calamities which chased her into the forests have come to chase her back out. | Judging by her wild grunting, it's doubtful she's here to rejoin civilization. | Years as a recluse haven't made the woman forget what a few crowns can get you. The question is, why did she come back? | She has the strength to wrestle a boar - and her many scars makes you wonder if perhaps she did.}"
-        ru = ""
+        ru = "{Для некоторых дикая природа — убежище. | Говорят, что женщина рождается с дикой природой внутри и поступает дурно, отворачиваясь от неё. | Цивилизация — это пятно, одно долгое вооружение каждого следующего поколения, чтобы лучше сражаться с извечным врагом: самой Матерью-Природой. | Во время войны неудивительно, что многие вновь ищут убежища в дикой природе. | Одни бегут из города в город. Другие останавливаются на полпути, исчезая в тихих лесах.} {%name% однажды обрела безопасный приют среди деревьев, но то время прошло. | Когда-то загадочная фигура для охотников — пресловутый маскьюатстат — %name% теперь возвращается к цивилизации по неизвестной причине. | У %name% руки кузнеца, но гигиена свинарника. | Возможно, виной тому отвергнутая любовь, а может, просто война, но %name% провела последнее десятилетие вдали от остального человечества. | Похоже, это браконьер, осевшая там, где охотилась: %name% живёт среди деревьев несчётные годы. | С умело сшитой одеждой атавистическая внешность %name% скрывает, возможно, прошлое портного или кожевника.} {С друидом очевиден языковой барьер, но почему-то она, кажется, очень хочет сражаться. Будем надеяться, что за её новообретённым 'призванием' не кроется более тёмный умысел. | Цветные и несмываемые ритуальные узоры покрывают её тело. Когда её спрашивают, зачем она хочет присоединиться к отряду наёмников, она ухает и кривым пальцем повторяет в небе один из своих телесных узоров. | Раны, старые и свежие, усеивают её и без того пятнистое тело. И они не поверхностные — эта женщина сражалась с чем-то свирепым в дикой природе. | Поневоле задумаешься, не вернулись ли те беды, что загнали её в леса, чтобы теперь выгнать обратно. | Судя по её дикому ворчанию, вряд ли она здесь, чтобы вновь присоединиться к цивилизации. | Годы затворничества не заставили женщину забыть, что можно купить за несколько крон. Вопрос в том, почему она вернулась. | У неё хватит силы побороться с кабаном — и множество шрамов наводит на мысль, что она, возможно, это и делала.}"
     }
     // context: legend_druid_background.onBuildDescription
     {
         en = "{For some, the wild is a refuge. | It is said that man is born with the wilderness in him, and that he does wrong by turning his back on it. | Civilization is a stain, one prolonged arming of every next-generation to better battle the ultimate enemy: Mother Nature herself. | In a time of war, it's not surprising that many once again seek refuge in the wild. | Some people flee from town to town. Others stop in between, disappearing into the tranquil forests.} {%name% once found a safe register amongst the trees, but that time is over. | Once a mysterious figure to hunters - the famed masskewatsthat - %name% now returns to civilization for reasons unknown. | %name%'s got the hands of a blacksmith, but the hygiene of a pigsty. | Maybe it was spurned love, or maybe just war, but %name% has spent the last decade far from the rest of mankind. | Possibly a poacher who settled where he hunted, %name%'s lived amongst the trees for untold years. | With cleverly stitched garb, %name%'s atavistic appearance perhaps belies a past as a tailor or tanner.} {There is an obvious language barrier with the druid, but for some reason he seems very willing to fight. Let's hope his newfound 'calling' doesn't have a darker purpose behind it. | Colorful and permanent ritual rites circle about his body. When asked why he wishes to join a band of mercenaries, he hoots and, with a crooked finger, replicates one of his fleshen arts across the sky. | Wounds, old and fresh, dot his already mottled body. And they are not superficial - this man had been fighting something fierce in the wild. | One has to wonder if the calamities which chased him into the forests have come to chase him back out. | Judging by his wild grunting, it's doubtful he's here to rejoin civilization. | Years as a recluse haven't made the man forget what a few crowns can get you. The question is, why did he come back? | He has the strength to wrestle a boar - and his many scars makes you wonder if perhaps he did.}"
-        ru = ""
+        ru = "{Для некоторых дикая природа — убежище. | Говорят, что мужчина рождается с дикой природой внутри и поступает дурно, отворачиваясь от неё. | Цивилизация — это пятно, одно долгое вооружение каждого следующего поколения, чтобы лучше сражаться с извечным врагом: самой Матерью-Природой. | Во время войны неудивительно, что многие вновь ищут убежища в дикой природе. | Одни бегут из города в город. Другие останавливаются на полпути, исчезая в тихих лесах.} {%name% однажды обрёл безопасный приют среди деревьев, но то время прошло. | Когда-то загадочная фигура для охотников — пресловутый маскьюатстат — %name% теперь возвращается к цивилизации по неизвестной причине. | У %name% руки кузнеца, но гигиена свинарника. | Возможно, виной тому отвергнутая любовь, а может, просто война, но %name% провёл последнее десятилетие вдали от остального человечества. | Похоже, это браконьер, осевший там, где охотился: %name% живёт среди деревьев несчётные годы. | С умело сшитой одеждой атавистическая внешность %name% скрывает, возможно, прошлое портного или кожевника.} {С друидом очевиден языковой барьер, но почему-то он, кажется, очень хочет сражаться. Будем надеяться, что за его новообретённым 'призванием' не кроется более тёмный умысел. | Цветные и несмываемые ритуальные узоры покрывают его тело. Когда его спрашивают, зачем он хочет присоединиться к отряду наёмников, он ухает и кривым пальцем повторяет в небе один из своих телесных узоров. | Раны, старые и свежие, усеивают его и без того пятнистое тело. И они не поверхностные — этот мужчина сражался с чем-то свирепым в дикой природе. | Поневоле задумаешься, не вернулись ли те беды, что загнали его в леса, чтобы теперь выгнать обратно. | Судя по его дикому ворчанию, вряд ли он здесь, чтобы вновь присоединиться к цивилизации. | Годы затворничества не заставили мужчину забыть, что можно купить за несколько крон. Вопрос в том, почему он вернулся. | У него хватит силы побороться с кабаном — и множество шрамов наводит на мысль, что он, возможно, это и делал.}"
     }
     // FILE: scripts\skills\backgrounds\legend_foot_soldier_background.nut
     // context: legend_foot_soldier_background.onBuildDescription
     {
         en = "%name% is not known to be a big talker, but %they% has every right to be. {%They're% saved the lives of many of the company. | %They% once spared you from an orc's wicked chain. | An assassin would have killed the local noble in a pub were it not for this %person%. | A misfired crossbow nearly took out your eye - hadn't %name%'s shield been there to stop it. | %They% once pushed two men off a cliff using only %their% shield and two strong legs. | %They% learned how to fight from %their% father, a vanguard at the Battle of Many Names. | Sacrificing %their% family's heirloom - an old shield of wood and studded iron - %they% saved the local noble's life. | A %person% of rather consistent heroism, %they% pulled a drunken captain from a pub fire. | Faced with a horde of goblins, %they% used %their% shield and strength to push a hole in their lines, opening the way for the rest of %their% company to kill them all.} With quick whirls and whips of %their% shield, the %person%'s deflected all manner of mortal danger. Although rather quiet, you've found %name%'s place in a shield-wall to be rather indispensable."
-        ru = ""
+        ru = "%name% не слывёт болтуном, но у него есть все основания говорить. {%Он спас жизни многих в роте. | Однажды он спас вас от злодейской цепи орка. | Убийца прикончил бы местного дворянина в таверне, если бы не этот человек. | Неудачно разрядившийся арбалет едва не лишил вас глаза — если бы щит %name% не остановил болт. | Однажды он столкнул двух мужчин с обрыва, используя лишь свой щит и две сильные ноги. | Он научился сражаться у своего отца, бывшего в авангарде в Битве многих имён. | Пожертвовав семейной реликвией — старым щитом из дерева с железными заклёпками — он спас жизнь местному дворянину. | Проявив настоящий героизм, он вытащил пьяного капитана из горящей таверны. | Столкнувшись с ордой гоблинов, он щитом и силой пробил брешь в их строю, открыв путь остальной своей роте, чтобы прикончить их всех.} Быстрыми кругами и взмахами щита этот боец отражал всевозможные смертельные опасности. Хотя %name% довольно молчалив, его место в стене щитов оказалось поистине незаменимым."
     }
     // FILE: scripts\skills\backgrounds\legend_gladiator_prizefighter_background.nut
     // context: legend_gladiator_prizefighter_background.create.m.BackgroundDescription
     {
         en = "Gladiator Prizefighters cost a lot of coin, but their time exchanging punches in the arena has made them tough as nails and fit as a butcher's dog."
-        ru = ""
+        ru = "Гладиаторы-профессионалы стоят немало монет, но время, проведённое за обменом ударами на арене, сделало их крепкими, как гвозди, и выносливыми, как мясницкая собака."
     }
     // FILE: scripts\skills\backgrounds\legend_guild_master_background.nut
     // context: legend_guild_master_background.create.m.Name
     {
         en = "Guild Master"
-        ru = ""
+        ru = "Глава гильдии"
     }
     // context: legend_guild_master_background.create.m.BackgroundDescription
     {
         en = "An aging master slayer of a local guild, time has taken their youth but their skills still surpass those they train."
-        ru = ""
+        ru = "Стареющий мастер-истребитель местной гильдии: время забрало его молодость, но его навыки всё ещё превосходят умения тех, кого он обучает."
     }
     // context: legend_guild_master_background.create.m.GoodEnding
     {
         en = "%name% retired from the company and bought the deed to an abandoned castle. There %they% commands a troop of fellow beast slayers who journey the land protecting it from monsters. Last you spoke to %them% %they% had a raven-haired lady friend who did not take kindly to your presence, nor the presence of anyone else for that matter. You're sure %they're% happy."
-        ru = ""
+        ru = "%name% покинул роту и купил грамоту на заброшенный замок. Там он командует отрядом собратьев-истребителей чудовищ, которые разъезжают по земле, защищая её от монстров. В последний раз, когда вы с ним говорили, у него была черноволосая подруга, не слишком любезно относившаяся к вашему присутствию — впрочем, как и к присутствию кого бы то ни было ещё. Вы уверены, что он счастлив."
     }
     // context: legend_guild_master_background.create.m.BadEnding
     {
         en = "After leaving the %companyname%, %name% retired from beast slaying altogether and last you heard %they% fathered an albino daughter. Unfortunately, rumors spread quickly about the girl having supernatural powers and her mother was executed by fire. The father and child were never caught nor seen again."
-        ru = ""
+        ru = "Покинув %companyname%, %name% вовсе оставил истребление чудовищ, и последнее, что вы слышали, — он стал отцом девочки-альбиноса. К сожалению, слухи о сверхъестественных способностях девочки быстро разлетелись, и её мать казнили на костре. Отца с ребёнком так и не поймали и больше не видели."
     }
     // context: legend_guild_master_background.setGender.m.BadEnding
     {
         en = "After leaving the %companyname%, %name% retired from beast slaying altogether and last you heard %they% was mother to an albino daughter. Unfortunately, rumors spread quickly about the girl having supernatural powers and her father was executed by fire. The mother and child were never caught nor seen again."
-        ru = ""
+        ru = "Покинув %companyname%, %name% вовсе оставила истребление чудовищ, и последнее, что вы слышали, — она стала матерью девочки-альбиноса. К сожалению, слухи о сверхъестественных способностях девочки быстро разлетелись, и её отца казнили на костре. Мать с ребёнком так и не поймали и больше не видели."
     }
     // context: legend_guild_master_background.onBuildDescription
     {
         en = "{Old age has finally caught up with %name% | Once a proficient slayer, %name% has slowly withered to old age. | %name% has a long list of stories to tell, but is old enough to tell them with honesty. | %name%'s reputation precedes them, but %they% are much weaker in person that in the tales you were told as a child.} {Many battles and minor injuries have worn down %name%'s health to the point where %they% were forced into retirement. | %name% kept %their% village safe as a child, but as the expectations of %them% grew, %they% quickly found %themselves% burnt out. | %name% was a pathfinder during the battle of many names, on the eve of a battle a messenger advised a noble not much younger than %them% to not send calvary into the swamp against the greenskins. The noble declined, and the massacre that ensued has haunted %them% ever since. | %Their% last contract involved hunting a beast that stole and slaughtered sheep near %randomtown%, only to find that the wolves were starving refugees who left %them% with a nasty scar. | %name% turned to teaching how to slay monsters, but found %their% students more eager to slay each other. | %name% was a famous slayer, killing all manner of beasts across the realm. However, %they% found %themselves% in the middle of a riot and was run through by a boy with a pitchfork, leaving a gruesome scar on %their% back. | Others may not feel it, but there is something strange in the woods - something far worse than the wolves, giants and spiders %name% is used to. | %They% pledged %themselves% to keep the commonfolk safe and the wilds tame, but time has made %them% realise that %they% have more in common with what %they% kills than what %they% protects. | %name% does not feel %they% has much longer in this world, and wants to pass on as much as %they% can before it's too late. | People are becoming more desperate, irrational even. Those on the fringes of society are always the first to be targeted, which would explain why %name% is seeking the safety of like-minded slayers. | Despite all the trophies %they% has gathered, %name% never had time for a family. Now %their% family are those %they% can fight beside - you can't tell if %they% can see the tragedy in that yet. | All of %their% past students lay dead or missing - and it's something %they% rather you not dredge up in the future.}"
-        ru = ""
+        ru = "{Старость наконец настигла %name% | Когда-то умелый истребитель, %name% мало-помалу одряхлел от старости. | У %name% длинный список историй, но он достаточно стар, чтобы рассказывать их честно. | Репутация %name% опережает его самого, но в жизни он куда слабее, чем в сказках, которые вам рассказывали в детстве.} {Многие битвы и мелкие ранения подорвали здоровье %name% настолько, что он был вынужден уйти на покой. | В детстве %name% оберегал свою деревню, но по мере того как ожидания росли, он быстро перегорел. | %name% был проводником во время Битвы многих имён: накануне сражения гонец отговаривал дворянина, ненамного младшего, от отправки конницы в болото против зеленокожих. Дворянин отказался, и последовавшая резня с тех пор преследует его. | Последний контракт %name% был на охоту за зверем, который крал и резал овец близ %randomtown%; оказалось, что волками были голодающие беженцы, оставившие ему отвратительный шрам. | %name% занялся обучением тому, как убивать монстров, но обнаружил, что его ученики охотнее убивают друг друга. | %name% был знаменитым истребителем, убивавшим всевозможных тварей по всему королевству. Однако судьба занесла его в середину бунта, где его пронзил вилами мальчишка, оставив ужасный шрам на спине. | Другие, может, и не чувствуют этого, но в лесу творится нечто странное — нечто куда худшее, чем волки, великаны и пауки, к которым привык %name%. | Он поклялся оберегать простой люд и держать дикие земли в узде, но время заставило его понять, что у него больше общего с тем, кого он убивает, чем с тем, кого защищает. | %name% чувствует, что ему осталось немного в этом мире, и хочет передать как можно больше, пока не поздно. | Люди становятся всё отчаяннее, даже неразумнее. Те, кто на обочине общества, всегда первые становятся мишенью — этим и объясняется, почему %name% ищет безопасности среди единомышленников-истребителей. | Несмотря на все собранные трофеи, у %name% никогда не было времени на семью. Теперь его семья — те, с кем он может бок о бок сражаться; не разобрать, видит ли он в этом трагедию. | Все его прежние ученики мертвы или пропали без вести — и он предпочёл бы, чтобы вы не ворошили это в будущем.}"
     }
     // FILE: scripts\skills\backgrounds\legend_herbalist_background.nut
     // context: legend_herbalist_background.create.m.BackgroundDescription
     {
         en = "Herbalists and Apothecaries are skilled with a sickle, harvesting herbs for use in medicine"
-        ru = ""
+        ru = "Травники и аптекари искусно владеют серпом, собирая травы для приготовления лекарств."
     }
     // context: legend_herbalist_background.create.m.GoodEnding
     {
         en = "%name% the herbalist left to start an Apothecary in the wetlands, business is good and remedies abound. Last you heard %name% had discovered a cure for bunions and people traveled from far and wide to try the soup"
-        ru = ""
+        ru = "Травник %name% ушёл, чтобы открыть аптеку в болотах: дела идут хорошо, а лекарств хоть отбавляй. В последний раз вы слышали, что %name% открыл средство от шишек на ногах, и люди съезжались со всех краёв, чтобы попробовать суп."
     }
     // context: legend_herbalist_background.create.m.BadEnding
     {
         en = "%name% went off to become a herbalist again, but the cures didn't work and they soon got a reputation as a quack. Looking for more potent cures, %name% poisoned %themselves% and never recovered."
-        ru = ""
+        ru = "%name% снова ушёл в травники, но его снадобья не действовали, и вскоре он прослыл шарлатаном. В поисках более сильных средств %name% отравился и так и не оправился."
     }
     // context: legend_herbalist_background.create.m.Titles
     {
         en = "the Gentle"
-        ru = ""
+        ru = "Кроткий"
     }
     // context: legend_herbalist_background.create.m.Titles
     {
         en = "the Soothsayer"
-        ru = ""
+        ru = "Провидец"
     }
     // context: legend_herbalist_background.create.m.Titles
     {
         en = "the Healer"
-        ru = ""
+        ru = "Целитель"
     }
     // context: legend_herbalist_background.create.m.Titles
     {
         en = "the Apothecary"
-        ru = ""
+        ru = "Аптекарь"
     }
     // context: legend_herbalist_background.onBuildDescription
     {
         en = "{After raiders murdered %their% family, %name% retreated into the swamp and became a herbalist. | Rarely traveling, %name% preferred the company of the birds. | %name%, has searched far and wide for curative ingredients. | A wandering herbalist, %name% used to traverse the wild landscapes near %randomtown%. | Abandoned to a river, %name% grew up in the wildlands, and learned how to make use of natural ingredients. | Trying to heal a land of ruin, %name% became a herbalist. | Always an unruly child, %name%'s parents let %them% run wild in the woods where %they% eventually learned to love the plants more than humans.} {Unfortunately, %their% master's liking for youth and fleshen things led to a terrible scandal. %name% fled to preserve %their% life. | But %their% faith was irreversibly damaged as a hellacious attack by raiders left men castrated, women raped, and children skewered on spits. | Though a believer in the old gods, the herbalist could not stand the world of men. The herbalist eventually left to seek spirituality on %their% own terms. | As the world's suffering grew, %name%'s abbot requested that %they% go out and heal the people of the earth - or kill those who did them wrong. | Cults of death, beasts of nightmare, and men of cruelty. %name% left the halls of %their% temple to purify them all. | But seeing the horrible things humans wrought, %name% abandoned the city, seeking out survival by other means. | Unfortunately, %their% herbs could not save others from slaughter. %name% realized that %their% herbs were better invested in looking out for oneself than muttering to some so-called god. | Always fiery, %name% left the safety of the wetlands to go out and heal the world. | One of the few literate men around, %name% abandoned %their% ascetic life to learn more of the world and, hopefully, to cure that which sickened it. | But one night a woman %they% bedded convinced %them% to consider the plight of others,  and they never returned to the swamp. | But %they% used %their% trusted position for ill-gotten gains, stealing from the apothecary's treasury. It didn't take long for the scandal to drive %them% out. | Unfortunately, there were accusations of witchcraft. Nobody knows the truth behind the story, but %name% did not last much longer at the church. | One night, witnessing a terrible event in the beloved wetlands. Not long after, %name% quickly left the swamp, never quite saying what was discovered.} {The herbalist hardly knows a thing about fighting, but is very skilled at slicing mushrooms quickly and accurately. | Years of solitude and prayer have left %name% out of shape, but it is %their% quick hands that is of most value. | Perhaps never really content with %their% life, it's difficult to entirely know why someone like %name% would join a band of mercenaries. | Maybe there are too many illnesses in the world, or too many inside, but you don't question why %name% wishes to join a band of sellswords. | Medicine won't cleave a greenskin, but a sickle might. | %name%'s stated desire to rid the world of 'the sickness' is almost scary in its determination. | While %name%'s knowledge of secret things is to be commended, the constant mutterings to the old gods are a bit annoying. | While %name% may not be used to armor and shields, few mercenaries have the skill with a blade. | A bundle of herbs in hand, %name% has sought the company of sellswords. | The pestle %they% carries is thick enough to be used as a shield, but %name% looks absolutely horrified when you say as much out loud. | Perhaps with a romantic view of mercenaries in need of a a remedy, %name% seeks to accompany sellswords. | Once having read of warrior priests, %name% now wishes to emulate those brave, unwavering soldiers of faith. | You get the feeling %name% wants release from this sickened world. If that's the truth then this is the right place.}"
-        ru = ""
+        ru = "{После того как налётчики убили его семью, %name% укрылся в болоте и стал травником. | Редко путешествуя, %name% предпочитал общество птиц. | %name% исходил вдоль и поперёк земли в поисках целебных снадобий. | Странствующий травник, %name% обычно бродил по диким краям близ %randomtown%. | Брошенный у реки, %name% вырос в диких землях и научился использовать дары природы. | Пытаясь исцелить разорённую землю, %name% стал травником. | Всегда непослушным ребёнком, %name% отпускали бегать по лесу, где он в конце концов полюбил растения больше людей.} {К сожалению, пристрастие его наставника к молодёжи и плотским утехам привело к ужасному скандалу. %name% бежал, чтобы спасти жизнь. | Но его вера была непоправимо подорвана, когда чудовищное нападение налётчиков оставило мужчин оскоплёнными, женщин изнасилованными, а детей насаженными на вертела. | Хотя травник верил в старых богов, мира людей он не выносил. В конце концов травник ушёл искать духовность по-своему. | По мере того как росли страдания мира, аббат %name% попросил его выйти к людям и исцелять их — или убивать тех, кто причинял им зло. | Культы смерти, чудовища из кошмаров и жестокие люди. %name% покинул стены своего храма, чтобы очистить их всех. | Но увидев ужасные дела рук человеческих, %name% покинул город и стал искать выживания иными путями. | К сожалению, его травы не спасли других от резни. %name% понял, что травы лучше вложить в заботу о себе, чем шептать какому-то так называемому богу. | Всегда пылкий, %name% покинул безопасность болот, чтобы идти исцелять мир. | Один из немногих грамотных людей в округе, %name% оставил аскетичную жизнь, чтобы больше узнать о мире и, будем надеяться, вылечить то, что его поражает. | Но однажды ночью женщина, с которой он разделил ложе, убедила его задуматься о тяготах других, и он больше не вернулся на болото. | Но он воспользовался доверенным положением ради нечестно нажитого, обкрадывая казну аптекаря. Скандал не заставил себя ждать и выгнал его вон. | К несчастью, прозвучали обвинения в колдовстве. Никто не знает, что было правдой, но %name% продержался в церкви недолго. | Однажды ночью он стал свидетелем ужасного события в любимых болотах. Вскоре после этого %name% поспешно покинул топи, так и не рассказав, что именно обнаружил.} {Травник едва ли что-то знает о сражениях, зато виртуозно быстро и точно режет грибы. | Годы уединения и молитв оставили %name% не в форме, но ценнее всего его быстрые руки. | Возможно, он так и не был по-настоящему доволен своей жизнью; трудно понять, зачем кому-то вроде %name% присоединяться к отряду наёмников. | Может, в мире слишком много болезней — или слишком много внутри, — но вы не спрашиваете, зачем %name% хочет вступить в отряд наёмных мечей. | Лекарство не разрубит зеленокожего, а вот серп может. | Заявленное желание %name% избавить мир от 'хвори' почти пугает своей решимостью. | Хотя познания %name% в тайных вещах достойны похвалы, постоянное бормотание старым богам немного раздражает. | Хотя %name% может быть не привычен к броне и щитам, мало кто из наёмников так владеет клинком. | С пучком трав в руке %name% искал общества наёмных мечей. | Пест, который он носит с собой, достаточно толст, чтобы сойти за щит, но %name% выглядит в совершенном ужасе, когда вы говорите это вслух. | Возможно, с романтическим представлением о наёмниках, нуждающихся в снадобье, %name% стремится сопровождать их. | Прочитав однажды о воинах-жрецах, %name% теперь хочет подражать этим смелым, несгибаемым солдатам веры. | У вас складывается чувство, что %name% хочет освободиться от этого больного мира. Если так, то он попал в нужное место.}"
     }
     // FILE: scripts\skills\backgrounds\legend_horse_background.nut
     // context: legend_horse_background.create.m.BackgroundDescription
     {
         en = "Horses are used to long and exhausting travels."
-        ru = ""
+        ru = "Лошади привычны к долгим и изнурительным путешествиям."
     }
     // context: legend_horse_background.create.m.GoodEnding
     {
         en = "%name% the horse was retired to a lovely paddock and spent the days eating and carousing with other horses."
-        ru = ""
+        ru = "Лошадь %name% вышла на покой на прелестном пастбище и проводила дни, поедая корм и резвясь с другими лошадьми."
     }
     // context: legend_horse_background.create.m.BadEnding
     {
         en = "%name% the horse was sold to a trader, their caravan was attacked by orcs and the remains of %name% were never found"
-        ru = ""
+        ru = "Лошадь %name% продали торговцу; его караван атаковали орки, и останки %name% так и не нашли."
     }
     // context: legend_horse_background.onBuildDescription
     {
         en = "{  %name% was raised to pull plows on a farm. |  %name% was reared by a traveling merchant. | A horses's life is tough %name% has been used for many things. | Though the work is dangerous, being a caravan horse allowed %name% to see the world. | When her former owner died, %name% was put up for sale. | Hardy and resolute, %name% was the pick of the bunch. | Sold from owner to owner %name% has worked for more caravans than most traders.} {But the trader she worked for turned out to be abusive, nary a whip away from being a slave driver. A farmer bought %name% to free her, but eventually the cost got too great and she was sold again. | One day, goods went missing and she was blamed for it, promptly ending her time with the caravan. | But a caravan needs protection for a reason, and an ambush by brigands proved why. %name% barely made it out alive. | Years on the road went without a hitch until a new caravan master died on the road and %name% was left tied to a wagon without food until rescued. | Caravans are frequently attacked, and in one battle as the caravan hands fell %name% ran into the night. | Sadly, with the expanding war the caravan's profits were marginal. %name% was let go as the merchants retired their wagons. | After seeing the foul work of beasts on a their caravan, it didn't take long for %name% to find a new owner. | But war deprived the caravan of stock and soon its driver took to selling the donkeys.  %name% was among the last to be sold. | Sadly, her caravan began to sell human chattel. While the profits were enormous, it garnered the attention of a local militia - and their pitchforks. One ambush later and %name% was running for her life.} {Now %name% is being sold by a farmer for being too stubborn  | A horse like %name% is no stranger to danger, making her a good fit for any mercenary group. | With her caravan days behind her, working for a sellsword was just another avenue for oats. | In %name%'s mind, being a mercenary is a lot like being a caravanner. Just more carrots. | Well versed to traveling, %name% seems like a natural fit to the tasks already befit for a mercenary. | Years of road travel have molded %name% into quite the durable figure. Any group of mercenaries could use more horses like her.}"
-        ru = ""
+        ru = "{  %name% вырастили на ферме, чтобы тянуть плуг. | %name% воспитал странствующий торговец. | Жизнь лошади тяжела: %name% использовали для многого. | Хотя работа опасна, но, будучи караванной лошадью, %name% повидала мир. | Когда её прежний хозяин умер, %name% выставили на продажу. | Выносливая и решительная, %name% была лучшей в упряжке. | Продаваемая от хозяина к хозяину, %name% работала в большем числе караванов, чем большинство торговцев.} {Но торговец, на которого она работала, оказался жестоким — в одном ударе кнута от работорговца. Фермер купил %name%, чтобы освободить её, но в конце концов содержание стало слишком дорогим, и её снова продали. | Однажды пропали товары, и вину возложили на неё, что немедленно положило конец её службе в караване. | Но каравану нужна охрана не просто так, и засада разбойников это доказала. %name% едва спаслась. | Годы в дороге шли без происшествий, пока новый караванный мастер не умер в пути, а %name% не осталась привязанной к телеге без корма, пока её не спасли. | Караваны часто подвергаются нападениям, и в одном бою, когда караванщики пали, %name% умчалась в ночь. | К сожалению, с разрастающейся войной прибыли каравана стали мизерными. %name% отпустили, когда торговцы поставили телеги на прикол. | После того как %name% увидела гнусные дела тварей в их караване, ей не понадобилось много времени, чтобы найти нового хозяина. | Но война лишила караван товаров, и вскоре его погонщик принялся продавать ослов. %name% была среди последних проданных. | К сожалению, её караван занялся торговлей людьми. Хотя прибыль была огромной, это привлекло внимание местного ополчения — и его вил. После одной засады %name% бежала, спасая жизнь.} {Теперь %name% продаёт фермер за слишком строптивый нрав | Такая лошадь, как %name%, к опасности не в новинку, поэтому она отлично подходит для любой наёмной роты. | Когда караванные дни позади, работа на наёмника — лишь ещё один способ раздобыть овса. | По мнению %name%, быть наёмницей — почти то же самое, что быть караванщицей. Только моркови больше. | Хорошо привыкшая к странствиям, %name% будто создана для задач наёмника. | Годы дорожных скитаний превратили %name% в весьма выносливое создание. Любой отряд наёмников не отказался бы от ещё пары таких лошадей.}"
     }
     // FILE: scripts\skills\backgrounds\legend_horse_courser_background.nut
     // context: legend_horse_courser_background.create.m.BackgroundDescription
     {
         en = "Coursers are swift and strong horses well-suited for war, hunting and transportation."
-        ru = ""
+        ru = "Скакуны — быстрые и сильные лошади, отлично подходящие для войны, охоты и перевозок."
     }
     // context: legend_horse_courser_background.create.m.GoodEnding
     {
         en = "%name% the Courser was sold to a Lady of a Noble House as her coming-of-age present. Though its fighting skill dulled with age, it was well-loved and enjoyed the luxurious life of a Noble's steed."
-        ru = ""
+        ru = "Скакун %name% был продан знатной даме из благородного дома в подарок к её совершеннолетию. Хотя с годами его боевое мастерство притупилось, его любили, и он наслаждался роскошной жизнью коня знати."
     }
     // context: legend_horse_courser_background.create.m.BadEnding
     {
         en = "%name% the Courser didn't wear its warwounds with as much pride and dignity one could have hoped, and one time when the horse encountered a knight in the city, it went wild and started bucking. When the knight himself was unhorsed in the commotion, there was no mercy. %name% was put down."
-        ru = ""
+        ru = "Скакун %name% носил свои боевые раны не с той гордостью и достоинством, на которые можно было надеяться, и однажды, встретив в городе рыцаря, взбесился и начал брыкаться. Когда сам рыцарь в суматохе вылетел из седла, пощады не было. %name% пришлось усыпить."
     }
     // context: legend_horse_courser_background.onBuildDescription
     {
         en = "{%name% was raised as a fine riding horse.|%name% was reared by a Burgher.|Though the work is dangerous, being the steed of a Squire allowed %name% to see the world. | Fast as the lightning and sturdy as an oak, %name% was the pick of the bunch.|%name% has carried their owner to more important meetings than battles|%name% has an illustrious history of serving as the steed of notable Burghers, though none know why it has so often been sold on. | %name%'s swift speed has their owner's life numerous times. | More than once, %name% has stood steady as even men ran in fear, saving both the life and reputation of its owner. | When the former owner fell on hard times, %name% was put up for sale. | When its owner fell in battle, their comrades put %name% up for sale to help his widow | Though a fine a Courser as most others, the former owner still put %name% up for sale when he acquired an even finer steed. | Lost in a bet, %name% was put up for sale as the new owner was more interested in money than a steed.}"
-        ru = ""
+        ru = "{%name% вырастили как отличную верховую лошадь. | %name% воспитал богатый горожанин. | Хоть работа и опасна, но, будучи конём оруженосца, %name% повидал мир. | Быстрый, как молния, и крепкий, как дуб, %name% был лучшим в табуне. | %name% возил своего хозяина на большее число важных встреч, чем сражений. | %name% имеет славную историю службы конём знатных горожан, хотя никто не знает, почему его так часто перепродавали. | Быстрота %name% не раз спасала жизнь хозяина. | Не раз %name% стоял твёрдо, когда даже люди бежали в страхе, спасая и жизнь, и репутацию своего хозяина. | Когда прежний хозяин оказался в тяжёлом положении, %name% выставили на продажу. | Когда его хозяин пал в бою, товарищи выставили %name% на продажу, чтобы помочь его вдове. | Хотя %name% был не хуже большинства скакунов, прежний хозяин всё равно выставил его на продажу, когда приобрёл ещё лучшего коня. | Проигранный в споре, %name% был выставлен на продажу, поскольку новый владелец больше интересовался деньгами, чем конём.}"
     }
     // FILE: scripts\skills\backgrounds\legend_horse_destrier_background.nut
     // context: legend_horse_destrier_background.create.m.BackgroundDescription
     {
         en = "Despite being so highly prized by fighting men they are also called Great Horses, not all knights can afford them over courser, and rare indeed is the non-Noble riding one"
-        ru = ""
+        ru = "Хотя боевые лошади, которых также называют великими лошадьми, так высоко ценятся воинами, не все рыцари могут позволить себе дестриэ вместо скакуна, и поистине редкость, когда на таком коне ездит не дворянин."
     }
     // context: legend_horse_destrier_background.create.m.GoodEnding
     {
         en = "A marvel of a fighting horse, %name% the Destrier was retired to horse breeder, where he was treated lavishly as he helped father the next generation of living engines-of-war"
-        ru = ""
+        ru = "Настоящее чудо боевого коня, дестриэ %name% вышел на покой у коннозаводчика, где его баловали, пока он помогал производить следующее поколение живых боевых машин."
     }
     // context: legend_horse_destrier_background.onBuildDescription
     {
         en = "{%name% was raised to batter men into submission through sheer size and strength. |  %name% was reared by a skilled and rich horse breeder. | A Destrier's life is bloody, and %name% has trampled many men underneath his hooves. | Though the work is dangerous, being the steed of an infamous Robber Knight allowed %name% to see the world, and kill its people. | The size of a wagon and able to carry any man, %name%'s first owner paid a fortune to acquire him. | %name% carried his owner through many a both battle and tourney. | %name% was there when a cavalry charge broke the spine of a rampaging horde of Greenskins. | With an ornery streak a mile wide, %name% has cost many a stableboy their hand. | Rumors have swirled that %name% owner fed him on human flesh, though they never told to the owner's face. | While most horses would never dream of charging into battle and flee at the first sign of danger, not so for %name%. He seems to almost be gleeful when shattering humans beneath his weight. | When an errant lance-stroke hit his owner in the neck and killed him, %name% was taken as loot and put up for sale. | As useful as a Destrier is on the battlefield, they are of no use against an assassin's blade in the night, such as the one that claimed %name%'s prior owner. | Since then, %name% has bucked and trampled many a prospective owner, respecting only the strongest of riders. }"
-        ru = ""
+        ru = "{%name% выращивали, чтобы сбивать людей с ног и подчинять их одной лишь мощью и силой. | %name% воспитал умелый и богатый коннозаводчик. | Жизнь дестриэ кровава, и %name% топтал многих людей своими копытами. | Хотя работа опасна, но, будучи конём печально известного Рыцаря-разбойника, %name% смог повидать мир — и убивать его жителей. | Размером с телегу и способный везти любого человека, %name% обошёлся первому владельцу в целое состояние. | %name% возил своего хозяина и на многие битвы, и на многие турниры. | %name% был там, когда кавалерийская атака сломала хребет несущейся орде зеленокожих. | Обладая своенравным характером шириной в милю, %name% лишил рук многих конюхов. | Ходили слухи, что хозяин %name% кормил его человечиной, хотя никогда не говорили этого в лицо владельцу. | Хотя большинство лошадей и не мечтают о бое и бегут при первом признаке опасности, это не про %name%. Кажется, он чуть ли не радуется, сокрушая людей под своей тяжестью. | Когда случайный удар копья попал его хозяину в шею и убил его, %name% забрали как добычу и выставили на продажу. | Как бы ни был полезен дестриэ на поле боя, против клинка убийцы в ночи они бесполезны — такого, какой забрал жизнь прежнего владельца %name%. | С тех пор %name% сбрасывал и топтал многих потенциальных владельцев, уважая лишь самых сильных наездников. }"
     }
     // FILE: scripts\skills\backgrounds\legend_horse_rouncey_background.nut
     // context: legend_horse_rouncey_background.create.m.BackgroundDescription
     {
         en = "Rounceys are primarily packhorses used to long and exhausting travels, though they are able to be trained for battle"
-        ru = ""
+        ru = "Ронси — прежде всего вьючные лошади, привычные к долгим и изнурительным путешествиям, хотя их можно обучить и для боя."
     }
     // context: legend_horse_rouncey_background.onBuildDescription
     {
         en = "{%name% was raised to pull plows on a farm. |  %name% was reared by a traveling merchant. | A workhorse's life is tough %name% has been used for many things. | Though the work is dangerous, being a packhorse for a caravan allowed %name% to see the world. | When her former owner died, %name% was put up for sale. | Sold from owner to owner %name% has worked for more caravans than most traders. s| But the trader she worked for turned out to be abusive, nary a whip away from being a slave driver. A farmer bought %name% to free her, but eventually the cost got too great and she was sold again. | One day, goods went missing and she was blamed for it, promptly ending her time with the caravan. | But a caravan needs protection for a reason, and an ambush by brigands proved why. %name% barely made it out alive. | Years on the road went without a hitch until a new caravan master died on the road and %name% was left tied to a wagon without food until rescued. | Caravans are frequently attacked, and in one battle as the caravan hands fell %name% ran into the night. | Sadly, with the expanding war the caravan's profits were marginal. %name% was let go as the merchants retired their wagons. | After seeing the foul work of beasts on a their caravan, it didn't take long for %name% to find a new owner. | But war deprived the caravan of stock and soon its driver took to selling the animals.  %name% was among the last to be sold. | Sadly, her caravan began to sell human chattel. While the profits were enormous, it garnered the attention of a local militia - and their pitchforks. One ambush later and %name% was running for her life. | Now %name% is being sold by a farmer too deep in debt | With her caravan days behind her, working for a sellsword was just another avenue for oats. |  Well versed to traveling, %name% seems like a natural fit to the tasks already befit for a mercenary.}"
-        ru = ""
+        ru = "{%name% выросла на ферме, где тянула плуг. | %name% воспитал странствующий торговец. | Жизнь рабочей лошади тяжела: %name% использовали для многого. | Хотя работа опасна, но, будучи вьючной лошадью каравана, %name% повидала мир. | Когда её прежний хозяин умер, %name% выставили на продажу. | Продаваемая от хозяина к хозяину, %name% работала в большем числе караванов, чем большинство торговцев. | Но торговец, на которого она работала, оказался жестоким — в одном ударе кнута от работорговца. Фермер купил %name%, чтобы освободить её, но в конце концов содержание стало слишком дорогим, и её снова продали. | Однажды пропали товары, и вину возложили на неё, что немедленно положило конец её службе в караване. | Но каравану нужна охрана не просто так, и засада разбойников это доказала. %name% едва спаслась. | Годы в дороге шли без происшествий, пока новый караванный мастер не умер в пути, а %name% не осталась привязанной к телеге без корма, пока её не спасли. | Караваны часто подвергаются нападениям, и в одном бою, когда караванщики пали, %name% умчалась в ночь. | К сожалению, с разрастающейся войной прибыли каравана стали мизерными. %name% отпустили, когда торговцы поставили телеги на прикол. | После того как %name% увидела гнусные дела тварей в их караване, ей не понадобилось много времени, чтобы найти нового хозяина. | Но война лишила караван товаров, и вскоре его погонщик принялся продавать животных. %name% была среди последних проданных. | К сожалению, её караван занялся торговлей людьми. Хотя прибыль была огромной, это привлекло внимание местного ополчения — и его вил. После одной засады %name% бежала, спасая жизнь. | Теперь %name% продаёт фермер, увязший в долгах | Когда караванные дни позади, работа на наёмника — лишь ещё один способ раздобыть овса. | Хорошо привыкшая к странствиям, %name% будто создана для задач наёмника.}"
     }
     // FILE: scripts\skills\backgrounds\legend_horserider_background.nut
     // context: legend_horserider_background.onBuildDescription
     {
         en = "{  %name% was raised to pull plows on a farm. |  %name% was reared by a traveling merchant. | A donkey's life is tough %name% has been used for many things. | Though the work is dangerous, being a caravan donkey allowed %name% to see the world. | When her former owner died, %name% was put up for sale. | Hardy and resolute, %name% was the pick of the bunch. | Sold from owner to owner %name% has worked for more caravans than most traders.} {But the trader she worked for turned out to be abusive, nary a whip away from being a slave driver. A farmer bought %name% to free her, but eventually the cost got too great and she was sold again. | One day, goods went missing and she was blamed for it, promptly ending her time with the caravan. | But a caravan needs protection for a reason, and an ambush by brigands proved why. %name% barely made it out alive. | Years on the road went without a hitch until a new caravan master died on the road and %name% was left tied to a wagon without food until rescued. | Caravans are frequently attacked, and in one battle as the caravan hands fell %name% ran into the night. | Sadly, with the expanding war the caravan's profits were marginal. %name% was let go as the merchants retired their wagons. | After seeing the foul work of beasts on a their caravan, it didn't take long for %name% to find a new owner. | But war deprived the caravan of stock and soon its driver took to selling the donkeys.  %name% was among the last to be sold. | Sadly, her caravan began to sell human chattel. While the profits were enormous, it garnered the attention of a local militia - and their pitchforks. One ambush later and %name% was running for her life.} {Now %name% is being sold by a farmer for being too stubborn  | A donkey like %name% is no stranger to danger, making her a good fit for any mercenary group. | With her caravan days behind her, working for a sellsword was just another avenue for oats. | In %name%'s mind, being a mercenary is a lot like being a caravanner. Just more carrots. | Well versed to traveling, %name% seems like a natural fit to the tasks already befit for a mercenary. | Years of road travel have molded %name% into quite the durable figure. Any group of mercenaries could use more donkeys like her.}"
-        ru = ""
+        ru = "{%name% вырос на ферме, где тянул плуг, но в конце концов его продали бродячему торговцу. | С юных дней %name% воспитывал странствующий купец. | Жизнь осла тяжела, и %name% использовали для перевозки всякой всячины. | Хоть работа и опасна, но, будучи караванным ослом, %name% повидал мир. | Когда прежний хозяин умер, %name% выставили на продажу и купили для работы в караване. | Выносливый и упорный, %name% был лучшим в упряжке, когда местным торговцам понадобились новые вьючные животные. | Продаваемый от хозяина к хозяину, %name% работал в большем числе караванов, чем большинство торговцев.} {К сожалению, последний хозяин оказался жестоким — в одном ударе кнута от работорговца. Добрый фермер купил %name%, чтобы освободить его, но когда корм стал слишком дорогим, его снова продали. | Однажды пропали ценные товары. Его несправедливо обвинили в порче груза, и время в караване для %name% резко закончилось. | Караванам нужна охрана, что и доказала засада горных разбойников. В суматохе нападения %name% едва выбрался живым. | Годы в дороге шли без происшествий, пока новый караванщик не умер в пути, и %name% не остался привязанным к телеге без корма, пока его не спас прохожий. | Торговые караваны — частая цель разбойников, и во время одного такого налёта, когда караванщики пали, %name% сбежал в ночь. | К сожалению, разрастающаяся война разрушила местные торговые пути. Доходы иссякли, и %name% продали, когда торговцы поставили свои телеги на прикол. | После того как %name% стал свидетелем ужасного нападения лютоволков на караван, он сорвался с места в поисках нового хозяина. | Когда война лишила торговцев товаров, погонщики караванов взялись продавать ослов. %name% был одним из последних, кого выставили на торги. | По трагическому стечению обстоятельств его хозяева занялись торговлей людьми. Хотя прибыль была огромной, это вызвало гнев местного ополчения — и вскоре последовали вилы. После удачной засады %name% бежал, спасая жизнь.} {Теперь %name% продаёт фермер за слишком строптивый нрав | Такому ослу, как %name%, опасность не в новинку, поэтому он отлично подходит для любой наёмной роты. | Когда караванные дни позади, работа на наёмника — лишь ещё один способ раздобыть овса. | По мнению %name%, сопровождать наёмников — почти то же самое, что возить товары для караванщиков, только моркови в награду больше. | Хорошо знакомый с дальними странствиями, %name% естественно вписывается в тяготы наёмной жизни. | Годы дорожных скитаний превратили %name% в весьма выносливое создание. Любой отряд наёмников не отказался бы от ещё пары таких ослов.}"
     }
     // context: legend_horserider_background.onSetAppearance.Sprites
-    {
-        en = "shield"
-        ru = ""
-    }
+    // en = "shield"  // имя спрайта (внутренний идентификатор)
     // context: legend_horserider_background.onSetAppearance.Sprites
-    {
-        en = "quiver"
-        ru = ""
-    }
+    // en = "quiver"  // имя спрайта (внутренний идентификатор)
     // FILE: scripts\skills\backgrounds\legend_house_guard_background.nut
     // context: legend_house_guard_background.create.m.BackgroundDescription
     {
         en = "Noble House Warriors are drawn from peasant backgrounds, then trained in two handed weapons and heavy armor"
-        ru = ""
+        ru = "Воины благородных домов набираются из крестьян, а затем обучаются владению двуручным оружием и тяжёлым доспехам."
     }
     // context: legend_house_guard_background.onBuildDescription
     {
         en = "Brooding and at times suicidal, it's no surprise that %name% is frequently found diving into battle with nothing more than a large two-hander. {Clothed in murderous intent, you once saw %them% cleave a man in two - top to bottom. | It is said that %they% once cleaved a warrior orc in two, leaving the trunk of its legs still standing. | The %person% is known to ignore the fragility of %their% own mortality just to end the life of another. | %They% thrives being in the thick of battle where %they% can swing %their% weapons with little regard for safety or accuracy. | Supposedly, %they% once won a jousting tournament, but had to flee after bedding a watching nobleman's wife. | The %person% is not a murderer, but %they% would have made a fine one. | Seemingly unstoppable at times, you are glad to have the %person% on your side. | In a fit of bloodthirsty rage %they% once impaled two goblins on one pike. | A strong brute, you once saw %name% kill someone just on %their% backswing.} %They%'ll use any weapon you give %them%, but %name% has a proclivity towards those that can make calamitous ruin out of a man's body."
-        ru = ""
+        ru = "Угрюмый и порой склонный к самоубийству, %name% неудивительно часто бросается в бой, имея при себе лишь большой двуручник. {Преисполненный убийственных намерений, вы однажды видели, как он разрубил человека надвое — сверху донизу. | Говорят, он однажды разрубил орка-воина надвое, так что туловище на ногах осталось стоять. | Этот человек известен тем, что не обращает внимания на хрупкость собственной жизни, лишь бы прервать чужую. | Он расцветает в гуще боя, где может размахивать оружием почти не заботясь о безопасности или точности. | Предположительно, он однажды победил на турнире, но пришлось бежать после того, как затащил в постель жену наблюдавшего дворянина. | Этот человек не убийца, но из него вышел бы отличный убийца. | Порой кажущийся неостановимым, вы рады, что этот человек на вашей стороне. | В припадке кровожадной ярости он однажды насадил двух гоблинов на одно копьё. | Сильный громила, вы однажды видели, как %name% убил кого-то просто обратным замахом.} Он возьмёт любое оружие, которое вы ему дадите, но у %name% есть склонность к тому, что способно обратить тело человека в катастрофическую груду обломков."
     }
     // FILE: scripts\skills\backgrounds\legend_husk_background.nut
     // context: legend_husk_background.create.m.BackgroundDescription
     {
         en = "Once imbued with the will of a dead god, the departing of said god left this one...unpredictable."
-        ru = ""
+        ru = "Некогда исполненный воли мёртвого бога, он после ухода этого бога стал... непредсказуемым."
     }
     // context: legend_husk_background.onBuildDescription
     {
         en = "{With a mind torn in half and nowhere else to go, %name% is a mess of gibbering voices and flailing fists at unseen attackers. | %They% clutch at imaginary insects and brush at unseen horrors crawling over %their% skin. | Their face an ever shifting soup of expressions. | Clothed in rags and decayed metal %they% stamp and struggle as if the earth was trying to swallow %them% whole. | Words are carved into %their% hands, face and any other virgin flesh available. | %name% spits and chitters at seemly mundane items as if every one of %them% were made from %their% own flesh. | The only constant in all this madness is a singular phrase, as you approach %them% you recite the words ingrained into your mind...} \"Davkul awaits\" you announce. %name% recomposes %themselves% instantly. \"Davkul awaits us all\" %they% reply, with perfect cadence."
-        ru = ""
+        ru = "{С разумом, разорванным пополам, и больше некуда идти, %name% — это мешанина бормочущих голосов и колотящих кулаков по невидимым врагам. | Он хватает воображаемых насекомых и смахивает невидимых тварей, ползущих по его коже. | Его лицо — вечно меняющаяся похлёбка из выражений. | Одетый в лохмотья и истлевший металл, он топает и бьётся, словно земля пытается проглотить его целиком. | Слова вырезаны на его руках, лице и любой другой нетронутой плоти. | %name% плюётся и стрекочет на, казалось бы, обыденные предметы, будто каждый из них сделан из его собственной плоти. | Единственная постоянная вещь во всём этом безумии — одна фраза; приближаясь к нему, вы произносите слова, врезавшиеся вам в память...} 'Давкул ждёт' — объявляете вы. %name% мгновенно приходит в себя. 'Давкул ждёт всех нас' — отвечает он с безупречной размеренностью."
     }
     // context: legend_husk_background.getTooltip.ret.push().text
     {
         en = "Will never be sacrificed to Davkul"
-        ru = ""
+        ru = "Никогда не будет принесён в жертву Давкулу"
     }
     // FILE: scripts\skills\backgrounds\legend_illusionist_background.nut
     // context: legend_illusionist_background.create.m.Titles
     {
         en = "the Enthralling"
-        ru = ""
+        ru = "Пленительный"
     }
     // context: legend_illusionist_background.create.m.Titles
     {
         en = "the Fascinating"
-        ru = ""
+        ru = "Обворожительный"
     }
     // context: legend_illusionist_background.create.m.Titles
     {
         en = "the Dreamer"
-        ru = ""
+        ru = "Мечтатель"
     }
     // context: legend_illusionist_background.create.m.Titles
     {
         en = "the Clairvoyant"
-        ru = ""
+        ru = "Ясновидец"
     }
     // context: legend_illusionist_background.create.m.Titles
     {
         en = "the Diviner"
-        ru = ""
+        ru = "Прорицатель"
     }
     // context: legend_illusionist_background.onBuildDescription
     {
         en = "{ %name% is an expert in deception. |  %name% has an alluring gaze, as if knowing more than is apparent. | %name%'s eyes glint in any light.  | Not much is known about %name%, not for sure. Everything is an indiscernible mix of truths and untruths. | Where ever the greatest story is told, %name% makes an appearance. | The brooches on %name%'s cloak seem to swirl and dance like midnight in a jug. | %name%'s true feelings are rarely known, everything is an act, designed to create an appearance of truth | %name%'s way with words is beguiling, you find yourself being drawn into conversation even when you have better things to be doing.} {Little is known of %their% history. | %Their% past is a mystery to most. | Some say %they% peered deep into the cup of stars and emerged with the ability to shape reality, others just say its all darned lies. | Who can say what is true in the past of one so good at spinning tales? | History of %name% is subjective, each person you ask tells a different tale with complete honesty in their eyes, but none of them align. | One rumor says she traveled the land as a spell weaver. | Rumors of magic surround the %person%, though some incredulous cynics are hardly impressed. | One rumor is that %they% was a conman, and another is that %they're% a sorcerer. You're not sure which you prefer. | With rumors of old magics stirring, the %person%'s magical proclamation just might be true. | Some say %they% sees the scenes of fate and weaves new futures.} {You ask %name% a lot of questions, hearing an enthralling set of answers that seem to be very convincing. But when you think longer on the matter: have you even asked the questions at all? | %name% produces a dove from %their% sleeve. An old trick that no one fancies - until it turns in the air, returning to %them% as a crow. | %name% has shown the ability to shoot smoke from %their% mouth. It's not fire, but it's close, and has people talking in hushed tones. | %name% floats a gold coin into the air. An amazing display that leaves the %person% too tired to attempt it again. | Predictions of the weather are common, but %name% seems to be able to control it. | %name% asks to read your palms. You decline. %Their% presence alone is as close as you're willing to go. | %name% suggests that the stars are a roadmap to another world. %They% seems to know a lot about the heavens above. | %name% suggests that the heavens above are in fact just endless streams of giant hungry eternal beings, continuing on for eons. What a jest! | %name% points to one star in the sky and seems to suggest that is where %they% came from. You don't ask for a clarification on the matter.}"
-        ru = ""
+        ru = "{ %name% — мастер обмана. |  %name% обладает притягательным взглядом, словно знает больше, чем кажется. |  Глаза %name% поблёскивают при любом свете.  | О %name% известно немногое, и то не наверняка. Всё это — неразличимая смесь правды и лжи. | Где бы ни рассказывали великую историю, %name% непременно появляется. | Броши на плаще %name% кружатся и пляшут, словно полночь в кувшине. | Истинные чувства %name% редко кому известны: всё это — игра, рассчитанная на видимость правды. | Речь %name% обольстительна: вы сами не замечаете, как втягиваетесь в разговор, даже когда есть дела поважнее.} {О прошлом известно немного. | Прошлое — загадка для большинства. | Одни говорят, будто %name% заглянул в чашу звёзд и вышел оттуда с даром менять реальность; другие считают всё это проклятым враньём. | Кто скажет, что правда в прошлом того, кто так искусно плетёт небылицы? | История %name% субъективна: каждый, кого ни спроси, рассказывает свою повесть с абсолютной искренностью во взгляде, но ни одна не сходится с другой. | Ходит слух, что он странствовал по землям как ткач заклинаний. | Слухи о колдовстве окружают этого человека, хотя иные недоверчивые циники лишь пожимают плечами. | Одни говорят, что он мошенник, другие — что колдун. Вы ещё не решили, какой вариант вам больше по душе. | Когда вновь пошли толки о древней магии, колдовские заявления этого человека вполне могут оказаться правдой. | Некоторые говорят, будто он видит полотна судьбы и ткёт новые грядущие.} {Вы задаёте %name% множество вопросов и слышите череду пленительных ответов, звучащих весьма убедительно. Но, поразмыслив подольше, спрашиваете себя: а задавали ли вы эти вопросы вообще? | %name% вытаскивает из рукава голубя. Старый фокус, никому не милый, — пока птица не перевернётся в воздухе и не вернётся к нему вороном. | %name% продемонстрировал умение выдыхать дым изо рта. Это не огонь, но близко к тому, и люди уже говорят об этом шёпотом. | %name% заставляет золотую монету парить в воздухе. Удивительное зрелище, которое выматывает его настолько, что повторить фокус он уже не в силах. | Предсказывать погоду умеют многие, но %name%, кажется, способен ею управлять. | %name% просит погадать вам по ладони. Вы отказываетесь. Одного его присутствия рядом вы уже готовы терпеть — и то едва. | %name% утверждает, что звёзды — это карта пути в иной мир. О небесах он, похоже, знает немало. | %name% утверждает, что небеса на самом деле — бесконечные потоки гигантских голодных вечных сущностей, длящихся эпохами. Что за шутка! | %name% указывает на одну звезду в небе и, похоже, намекает, что оттуда он и родом. Уточнять вы не стали.}"
     }
     // FILE: scripts\skills\backgrounds\legend_inventor_background.nut
     // context: legend_inventor_background.create.m.BackgroundDescription
     {
         en = "Inventors are trenchant problem solvers, fueled by a burning passion for knowledge."
-        ru = ""
+        ru = "Изобретатели — проницательные решатели проблем, движимые жгучей страстью к знаниям."
     }
     // context: legend_inventor_background.create.m.GoodEnding
     {
         en = "%name% initially did not fit in well with %companyname%, but given time everyone saw %their% value in setting both weapons and joints back together. %They% took their small fortune and set up a workshop to call %their% own, accidentally creating a mortar that did not fire up in the air, but rather directly at the enemy."
-        ru = ""
+        ru = "%name% поначалу плохо прижился в %companyname%, но со временем все оценили его умение латать и оружие, и суставы. На небольшое состояние он завёл собственную мастерскую и там случайно создал мортиру, которая стреляла не вверх, а прямо по неприятелю."
     }
     // context: legend_inventor_background.create.m.BadEnding
     {
         en = "%name% was a misfit from the start, %their% lack of skill on the battlefield held %them% back compared to %their% stronger mercenary counterparts. %Their% journey ironically ended not on the battlefield but instead in %their% workshop, which now stands only a charred ruin."
-        ru = ""
+        ru = "%name% с самого начала был не ко двору: нехватка боевого мастерства не давала ему тягаться с более сильными собратьями-наёмниками. Ирония судьбы: его путь оборвался не на поле боя, а в собственной мастерской, от которой теперь остались лишь обугленные руины."
     }
     // context: legend_inventor_background.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+20%[/color] Experience Gain"
-        ru = ""
+        ru = "[color=%positive%]+20%[/color] к получению опыта"
     }
     // context: legend_inventor_background.onBuildDescription
     {
         en = "{Having spent most of %their% life in and around %townname%, covered in books, conducting various experiments and creating all sort of contraptions, %name% eventually turned %their% eyes towards knights, soldiers, sellswords, brigands and others that live and die by the sword. Perhaps %their% knowledge could be applied to their circumstances? Could %they% possibly become a great fighter %themselves%? Tempted and intrigued by %their% own thoughts, %they% wasted no time setting out to look for a mercenary company that would consider taking %them% in. What could go wrong?}"
-        ru = ""
+        ru = "{Проведя большую часть жизни в %townname% и его окрестностях, среди книг, опытов и всевозможных хитроумных устройств, %name% в конце концов обратил взор к рыцарям, солдатам, наёмникам, разбойникам и прочим, кто живёт и умирает с мечом в руках. Быть может, его знания пригодятся и на их поприще? Не сможет ли он сам стать великим воином? Заинтригованный собственными мыслями, он не стал мешкать и отправился искать наёмную компанию, готовую его принять. Что могло пойти не так?}"
     }
     // FILE: scripts\skills\backgrounds\legend_ironmonger_background.nut
     // context: legend_ironmonger_background.create.m.BackgroundDescription
     {
         en = "Ironmongers are stronger than average and good at maintaining equipment."
-        ru = ""
+        ru = "Торговцы железом сильнее среднего и хорошо умеют поддерживать снаряжение в порядке."
     }
     // context: legend_ironmonger_background.create.m.GoodEnding
     {
         en = "A more reliable sellsword than most, %name%'s background as an ironmonger helped %them% to keep the %companyname%'s equipment functioning. Having saved more than enough crowns, %name% retired and returned to blacksmithing, learning from a true master and becoming a paragon of the craft. Last you heard of %them% %they% was living in luxury, making custom weapons and armor for nobles."
-        ru = ""
+        ru = "Более надёжный наёмник, чем многие, %name% благодаря своему ремеслу торговца железом помогал держать снаряжение %companyname% в исправности. Накопив с избытком крон, %name% отошёл от дел и вернулся к кузнечному ремеслу, учился у настоящего мастера и стал образцом мастерства. Последнее, что вы о нём слышали, — он жил в роскоши, изготовляя на заказ оружие и доспехи для знати."
     }
     // context: legend_ironmonger_background.create.m.BadEnding
     {
         en = "%name% the ironmonger stayed with the %companyname% for some time after your departure, but after a particularly nasty stretch of bad luck %they% saw the rot for what it was and jumped ship. Bad luck seemed to follow %them%, however, and %they% never managed to settle down. He burned through his leftover crowns in a few years. He died in poverty one winter, freezing overnight."
-        ru = ""
+        ru = "%name%, торговец железом, ещё некоторое время оставался в %companyname% после вашего ухода, но после особенно мерзкой череды неудач разглядел гниль и сбежал с корабля. Однако невезение, похоже, преследовало его по пятам, и он так и не смог осесть на месте. Оставшиеся кроны он спустил за несколько лет. Одной зимой он умер в нищете, замёрзнув за ночь."
     }
     // context: legend_ironmonger_background.create.m.Titles
     {
         en = "the Ironmonger"
-        ru = ""
+        ru = "Торговец железом"
     }
     // context: legend_ironmonger_background.create.m.Titles
     {
         en = "the Farrier"
-        ru = ""
+        ru = "Кузнец-подковщик"
     }
     // context: legend_ironmonger_background.create.m.Titles
     {
         en = "the Scavenger"
-        ru = ""
+        ru = "Старьёвщик"
     }
     // context: legend_ironmonger_background.create.m.Titles
     {
         en = "the Iron-shaper"
-        ru = ""
+        ru = "Железных дел мастер"
     }
     // context: legend_ironmonger_background.create.m.Titles
     {
         en = "the Scrounger"
-        ru = ""
+        ru = "Добытчик"
     }
     // context: legend_ironmonger_background.onBuildDescription
     {
         en = "{When one needs tools repaired but cannot afford a blacksmith, they seek out their local ironmonger. | A self taught smith working from scrap metal, the ironmonger works mostly with farm tools and horseshoes.} {No ironmonger can compare to the skills of a full fledged blacksmith, but it can be a lucrative profession in smaller villages. | Though lacking the skills of a fully trained blacksmith, ironmongers are vital for some settlements, too small or remote to merit a resident blacksmith.} {%name% was an ironmonger in %townname%. | %name% served for many years as an ironmonger in %townname%. | %name% was an ironmonger, like %their% father. | Urged by %their% parents to join the craft, %name% was an ironmonger for many years. | Not to be outdone by %their% overachieving militia sister, %name% learned to smith and served as the local ironmonger.} {Unfortunately, a trained blacksmith arrived in town, and %name%'s skills were quickly rendered obsolete. Facing poverty, %they% left home to join a company of sellswords. | %name%'s clients eventually dried up, and %they% was forced to leave home and seek new work. | %name% eventually left home due to a tragedy that %they% refused to speak of. Face grim, %they% seeks new employment.}"
-        ru = ""
+        ru = "{Когда нужно починить инструменты, а заплатить настоящему кузнецу не по карману, обращаются к местному торговцу железом. | Кузнец-самоучка, работающий с металлоломом, торговец железом в основном ладит сельскохозяйственный инвентарь и подковывает лошадей.} {Ни один торговец железом не сравнится с мастерством настоящего кузнеца, но в небольших деревнях это ремесло может быть прибыльным. | Хотя им недостаёт мастерства обученного кузнеца, торговцы железом жизненно важны для поселений, слишком маленьких или отдалённых, чтобы держать своего кузнеца.} {%name% был торговцем железом в %townname%. | %name% много лет служил торговцем железом в %townname%. | %name% был торговцем железом, как и его отец. | Поддавшись на уговоры родителей заняться ремеслом, %name% много лет был торговцем железом. | Чтобы не отстать от своей слишком успешной сестры-ополченки, %name% выучился кузнечному делу и служил местным торговцем железом.} {К несчастью, в город приехал обученный кузнец, и навыки %name% быстро устарели. Спасаясь от нищеты, он покинул дом и примкнул к отряду наёмников. | Клиенты %name% в конце концов перевелись, и он был вынужден оставить дом в поисках нового заработка. | В конце концов %name% покинул дом из-за трагедии, о которой отказывался говорить. С мрачным лицом он ищет новую работу.}"
     }
     // FILE: scripts\skills\backgrounds\legend_leech_peddler_background.nut
     // context: legend_leech_peddler_background.create.m.BackgroundDescription
     {
         en = "Leech peddlers are of questionable mindset at the best of times, but their unusual remedies often help those who cannot afford a real healer."
-        ru = ""
+        ru = "Продавцы пиявок вызывают сомнения в здравости ума даже в лучшие времена, но их необычные снадобья часто выручают тех, кто не может заплатить настоящему лекарю."
     }
     // context: legend_leech_peddler_background.create.m.GoodEnding
     {
         en = "%name% continued %their% bizarre adventure after you left %companyname%, soon after %they% made %their% way back to the swamps in search of new 'pets'. %They% happened to bump into a {wildwoman | wildman} who was almost as deranged as %they% is. %They% quickly formed a bond and it is said %they% adopted children and now leave peacefully in the swamp. However you suspect said children are really just more leeches."
-        ru = ""
+        ru = "%name% продолжил свои странные похождения после того, как вы покинули %companyname%, и вскоре вернулся в болота за новыми 'питомцами'. Там он случайно наткнулся на {дикарку | дикаря} — существо, почти столь же безумное, как он сам. Они быстро спелись, и говорят, что они усыновили детей и теперь мирно живут в болоте. Впрочем, вы подозреваете, что эти дети на самом деле — просто ещё больше пиявок."
     }
     // context: legend_leech_peddler_background.create.m.BadEnding
     {
         en = "%name% went off to join another mercenary company in a large city somewhere. %They% traveled with what is said to be a witch hunter and a small boy. What became of %name% is unknown at that point - some say they were killed... or worse."
-        ru = ""
+        ru = "%name% отправился в другой наёмный отряд в каком-то большом городе. Говорят, он путешествовал с охотником на ведьм и каким-то мальчишкой. Что сталось с %name% дальше — неизвестно; поговаривают, его убили... или того хуже."
     }
     // context: legend_leech_peddler_background.create.m.Titles
     {
         en = "the Unhinged"
-        ru = ""
+        ru = "Тронутый"
     }
     // context: legend_leech_peddler_background.create.m.Titles
     {
         en = "the Slimy"
-        ru = ""
+        ru = "Скользкий"
     }
     // context: legend_leech_peddler_background.create.m.Titles
     {
         en = "the Unsound"
-        ru = ""
+        ru = "Неуравновешенный"
     }
     // context: legend_leech_peddler_background.create.m.Titles
     {
         en = "the Jarman"
-        ru = ""
+        ru = "Банкарь"
     }
     // context: legend_leech_peddler_background.onBuildDescription
     {
         en = "{%name% is an odd sort - clearly unhinged enough to go hunting for bloodsucking worms but also to treat them as %their% own children. | If you look closely, %name% will stroke a small jar of leeches under %their% arm and 'play' with them - as if playing with an infant. | If you listen carefully, you can make out %name% pressing %their% lips to the glass jar of angry leeches and whispering to them about this and that. | No matter the weather, the leeches must be cared and accounted for. | %name% will frequently dive into pools of murky water for more leeches. The location or current situation they perform this in seems to have no impact on them. | If you look closely, you can make out that the leeches are scared of %name% and, under no circumstances, attempt to feed off %them%. Makes you wonder if they know something you don't... | Everyone needs a hobby, and %name% managed to make %their% dreams become reality - even if that means wading waist deep through cold, murky water. | In a time of war, healers are always needed. However the profession can be somewhat...muddy at times. Often requiring mercenaries to look for alternative methods for healing.} {%name% talks at length about how to catch and care for leeches, often three or four times a day. Everyone normally zones out during these times however, so what %name% says could well be gibberish. | %name% assures you %they% is of sound mind - often saying that %they% worked for nobles. However the fact that %they% is still wading through water looking for bloodsucking worms may say a lot about that venture. | %name% sometimes breaks into a weep - going into detail about how %they% once sold leeches and never forgave %themselves% for it. Someone normally has to hug %them% to stop the flow of tears and sobbing. | %Their% background is somewhat a mystery - %they% lives as a hermit would but is educated like a scribe would be. Perhaps %they% wasn't always like this? | %They% offers you a fat leech, one of the largest you have ever seen. You shake your head sideways. Dejected they kiss the leech on where it's forehead would be, before pushing it gently back in the jar. | %name% sometimes goes in depth about how %they% was once in love. However at the end of the story you still have doubts as if this mystery lover is a person or a leech. | The peddler assures you that all %their% leeches have names. %They% presses %their% finger against the razor maw of each leech pushing angrily against their glass prison but you interject in time to say that won't be needed. Somehow %they% still seems happy. | %name% says that this job puts food on the table for their family. You eye the jar of leeches and ask where they live. But you think you already know what %they% mean.} {It didn't take long for war and famine to find %name%'s village, but instead of being forced out %they% made a tidy sum offering 'leech based services' to the dying locals. %They% also refuses to say what became of all of them. | %name% is always happy to find a bountiful harvest - however you suspect they do not mean crops or other things normal people would mean by that. | %name% was captured by bandits a few nights ago. Where any other %person% would've been beaten, killed or worse, the bandits instead decided to let %them% go. Looking at the way %they% strokes that jar, you can see why. | %name% says %they% founded a cult just outside of %randomtown%, %they% asks you if you'd like to guess as to what they worshipped. But you suspect you know the answer already. | When asked as to why %they% would join a band of militia, %name% simply stares over your shoulder, occasionally breaking character to check if %their% leeches are still okay. | %name% says they tried to be a merchant at one point in life, but it turns out everyone else is 'too uneducated' to appreciate the value of leech companions.}"
-        ru = ""
+        ru = "{%name% — странный тип: явно достаточно безумен, чтобы охотиться на кровососущих червей, но при этом обращается с ними как с собственными детьми. | Приглядитесь — и заметите, как %name% гладит небольшую банку с пиявками под мышкой и 'играет' с ними, словно с младенцем. | Прислушайтесь — и услышите, как %name% прижимается губами к стеклянной банке с разъярёнными пиявками и шепчет им о том о сём. | В любую погоду о пиявках нужно заботиться и следить, чтобы все были в сборе. | %name% то и дело ныряет в мутные лужи за новыми пиявками. Кажется, место и обстановка для этого его ничуть не смущают. | Приглядитесь — и поймёте, что пиявки боятся %name% и ни за что не пытаются им полакомиться. Невольно задумаешься, не знают ли они то, чего не знаете вы... | Каждому нужно хобби, и %name% удалось воплотить свои мечты в жизнь — пусть для этого и приходится бродить по пояс в холодной мутной воде. | Во времена войны лекари нужны всегда. Но эта профессия порой бывает... мутноватой. Наёмникам нередко приходится искать иные способы исцеления.} {%name% подолгу рассказывает, как ловить пиявок и ухаживать за ними, часто по три-четыре раза в день. Обычно все в такие минуты отключаются, так что его речи вполне могут быть бессвязным бредом. | %name% уверяет вас, что пребывает в здравом уме, и часто говорит, что работал на знатных господ. Впрочем, то, что он до сих пор бродит по воде в поисках кровососущих червей, многое говорит об этом предприятии. | Порой %name% заливается слезами и подробно рассказывает, как однажды продал пиявок и так и не простил себе этого. Обычно кому-то приходится обнимать его, чтобы остановить поток слёз и рыданий. | Его прошлое — отчасти загадка: живёт он отшельником, но образован как писец. Быть может, он не всегда был таким? | Он предлагает вам жирную пиявку, одну из самых крупных, каких вы когда-либо видели. Вы качаете головой. Огорчившись, он целует пиявку туда, где у той был бы лоб, и осторожно заталкивает её обратно в банку. | Иногда %name% обстоятельно рассказывает, как был некогда влюблён. Но в конце истории вы всё равно сомневаетесь, был ли этот загадочный возлюбленный человеком или пиявкой. | Коробейник уверяет, что у всех его пиявок есть имена. Он прижимает палец к бритвенной пасти каждой пиявки, злобно напирающей на стеклянную темницу, но вы вовремя вмешиваетесь и говорите, что в этом нет нужды. Как ни странно, он всё равно выглядит довольным. | %name% говорит, что эта работа приносит его семье хлеб на стол. Вы смотрите на банку с пиявками и спрашиваете, где они живут. Но, кажется, уже понимаете, что он имеет в виду.} {Война и голод не заставили долго ждать деревню %name%, но вместо того, чтобы уйти, он сколотил неплохое состояние, предлагая 'услуги на основе пиявок' умирающим односельчанам. При этом он отказывается рассказывать, что со всеми ними сталось. | %name% всегда радуется богатому урожаю, но, подозреваете вы, имеет в виду не посевы и не то, что обычно подразумевают под этим словом нормальные люди. | Несколько ночей назад %name% попался разбойникам. Там, где любого другого избили бы, убили или того хуже, разбойники решили его отпустить. Глядя на то, как он поглаживает свою банку, вы понимаете почему. | %name% говорит, что основал культ неподалёку от %randomtown%, и спрашивает, не хотите ли вы угадать, чему там поклонялись. Но вы уже подозреваете ответ. | Когда его спрашивают, зачем он пошёл в отряд ополчения, %name% просто смотрит мимо вас, время от времени выходя из образа, чтобы проверить, всё ли в порядке с его пиявками. | %name% говорит, что одно время пытался стать торговцем, но оказалось, что все остальные 'слишком необразованны', чтобы оценить пользу пиявок-компаньонов.}"
     }
     // FILE: scripts\skills\backgrounds\legend_legion_auxiliary_background.nut
     // context: legend_legion_auxiliary_background.create.m.BackgroundDescription
     {
         en = "Pressed onto service by some means or another, the Auxiliary serves their masters in exchange for a promise of a better life."
-        ru = ""
+        ru = "Принудительно призванный на службу тем или иным способом, ауксиларий служит своим хозяевам в обмен на обещание лучшей жизни."
     }
     // context: legend_legion_auxiliary_background.onBuildDescription
     {
         en = "{Having been recruited by the Legion after falling to a plague, %name% believed their fighting days were soundly finished. Now, new battles await, and this call to violence cannot be refused. | %name% is no stranger to battle considering the myriad cuts, crushes, and fractures that dot their husked frame. While death may grant reprieve for some, in the Legion, it merely ensures your everlasting service. | Death in battle is no excuse to rest, and %name% knows this all too well. Being pressed into the Legion's auxiliary ranks, a violent destruction is all but assured unless their knowledge of wars past guides them through another day. | Brought in under the illusion of imperial citizenship and the promise of steady work, %name% know finds themselves an agent of the Legion's restless war machine, the completion of their service always one more campaign away | Dragged from their restful death, %name% fills the unenviable role of a front line skirmisher in the resurgent legion. Now a new lifetime of war and carnage await, with them tossed into the maelstrom at the Emperor's command.} {Skilled in various forms of combat, this auxiliary is pressed to bolster the legion's ranks through skirmishes and mixed support. Whether they 'survive' to fight another day is frankly, optional. | Primed to fill gaps in the front lines, the role of an auxiliary is often short-lived and underappreciated, if they make it out intact, a new battle is always on the horizon. | Scouting, mapping, trapping, and killing- the work of an imperial auxiliary is one of constant peril and exertion. Should one survive an ordeal, a fresh danger always lingers behind every tree and over every hill, for the empire's enemies are plentiful and relentless. | Often sent in waves of bone and bronze to buy opportunities for more valuable troops, auxiliaries can depend on receiving the most dangerous orders, with little interest as to their success or destruction. If they kill a foe or two, even better, if not, there are always more bodies. | The first to fight and often to fall, auxiliaries are routinely used to probe enemy formations to find weaknesses for more important soldiers, often boasting strong skirmishing skills. While some find success on the front lines, most are expected to soften the enemy before their inevitable destruction.} {Though they have heard little of this legion or the emperor it serves, %name% now serves through a confused mix of fear and admiration for their work, and hopes to carve out a better status within it. The horrors of their doomed station have not yet dawned on them, or perhaps they are simply wilfully blind to them. | Seemingly undisturbed by their station or the perils it entails, %name% wields a drive and thoroughness that would undoubtedly secure advancement anywhere else in the legion. At the front however, they might be lucky to last half a campaign... | If %name% still had flesh to plaster their cracked skull, it would undoubtedly paint a face of terror for all to see. The prospect of death in battle or at the hands of disappointed superiors disturbs this auxiliary on the regular, driving them to more reckless fights in hopes of escaping this cycle of horror. | An ardent believer in the empire and legion's mission, %name% hopes that their brief stint in the auxiliary troop will ensure their recognition and swift promotion to a station that befits their loyalty. Whether they make it that far remains to be seen... | Nervous and ever paranoid that they are being judged by their peers, %name% makes up for a lifetime of indecision through reckless abandon for their new unlife, seeking to prove %themselves% and make the best of their peculiar new position within the legion.}"
-        ru = ""
+        ru = "{Завербованный в Легион после того, как свалился от чумы, %name% считал, что его боевые дни окончательно позади. Теперь же его ждут новые битвы, и от этого призыва к насилию нельзя отказаться. | %name% не новичок в бою, судя по бесчисленным порезам, размозжениям и переломам, испещряющим его иссохший остов. Если смерть кому-то и дарует передышку, то в Легионе она лишь обеспечивает вечную службу. | Смерть в бою — ещё не повод для отдыха, и %name% знает это слишком хорошо. Загнанный в ряды легионных ауксилариев, он почти наверняка обречён на насильственную гибель, если только знание прошлых войн не поможет ему протянуть ещё один день. | Привлечённый иллюзией имперского гражданства и обещанием постоянной работы, %name% теперь стал винтиком неугомонной военной машины Легиона, и до окончания его службы всегда остаётся ещё один поход. | Вырванный из покойной смерти, %name% занимает незавидную роль застрельщика передовой в возрождённом легионе. Теперь его ждёт новая жизнь, полная войны и резни, и по воле Императора он брошен в самый водоворот.} {Искусный в разных видах боя, этот ауксиларий призван укреплять ряды легиона стычками и смешанной поддержкой. Удастся ли ему 'выжить', чтобы сражаться дальше, — откровенно говоря, необязательно. | Предназначенная для того, чтобы закрывать бреши в передовых линиях, роль ауксилария часто недолговечна и недооценена; если он выйдет из боя целым, на горизонте всегда новая битва. | Разведка, составление карт, устройство ловушек и убийства — работа имперского ауксилария полна постоянной опасности и напряжения. Если ему удаётся пережить одно испытание, новая угроза всегда таится за каждым деревом и за каждым холмом, ибо врагов империи много и они неумолимы. | Часто отправляемые волнами костей и бронзы, чтобы добыть возможности для более ценных войск, ауксиларии могут рассчитывать лишь на самые опасные приказы — и мало кого волнует, добьются ли они успеха или погибнут. Убьют пару врагов — тем лучше; если нет, тел всегда найдётся ещё. | Первые, кто вступает в бой, и часто первые, кто падает: ауксилариев обычно используют, чтобы прощупать вражеские порядки и найти слабые места для более важных солдат. Они часто отличаются хорошими навыками застрельщиков. Хотя некоторым и удаётся преуспеть на передовой, от большинства ждут лишь того, что они ослабят врага до неизбежной гибели.} {Хотя %name% слышал немногое об этом легионе и служащем ему императоре, теперь он служит, движимый смутной смесью страха и восхищения их делами, и надеется выбить себе положение получше. Ужас своего обречённого положения он ещё не осознал — а может, просто намеренно закрывает на него глаза. | Кажется, его ничуть не тревожит собственное положение и связанные с ним опасности: %name% проявляет напор и основательность, которые несомненно обеспечили бы продвижение в любом другом месте легиона. Но на передовой ему, пожалуй, повезёт, если он протянет половину кампании... | Если бы у %name% ещё оставалась плоть, чтобы обтянуть потрескавшийся череп, она наверняка изобразила бы для всех лицо ужаса. Перспектива погибнуть в бою или от рук разочарованных начальников регулярно терзает этого ауксилария, толкая его на всё более безрассудные схватки в надежде вырваться из этого круга ужаса. | Горячий приверженец империи и замысла легиона, %name% надеется, что краткая служба в отряде ауксилариев принесёт ему признание и быстрое повышение до положения, подобающего его верности. Удастся ли ему зайти так далеко — ещё вопрос... | Нервный и вечно опасающийся, что товарищи его оценивают, %name% искупает целую жизнь нерешительности безрассудной отчаянностью в своей новой нежизни, стараясь проявить себя и извлечь лучшее из своего странного нового положения в легионе.}"
     }
     // FILE: scripts\skills\backgrounds\legend_legion_background.nut
     // context: legend_legion_background.getTooltip.ret.extend().text
     {
         en = "Immune to Bleeding, poison and most fresh injuries"
-        ru = ""
+        ru = "Иммунитет к кровотечению, яду и большинству свежих травм."
     }
     // context: legend_legion_background.getTooltip.ret.extend().text
     {
         en = "Recovers hitpoints at only 20% of the normal rate and requires no food. and has resistance to piercing type attacks"
-        ru = ""
+        ru = "Восстанавливает ОЗ лишь на 20% от обычной скорости. Не нуждается в еде и устойчив к колющим атакам."
     }
     // context: legend_legion_background.getTooltip.ret.extend().text
     {
         en = "Has resistance to piercing type attacks"
-        ru = ""
+        ru = "Устойчив к колющим атакам."
     }
     // context: legend_legion_background.getTooltip.ret.extend().text
     {
         en = "Effected by fatigue at 10% normal rate"
-        ru = ""
+        ru = "Усталость накапливается лишь на 10% от обычной скорости."
     }
     // context: legend_legion_background.getTooltip.ret.extend().text
     {
         en = "Not affected by morale checks or allies fleeing and dying"
-        ru = ""
+        ru = "Не подвержен проверкам боевого духа, а также бегству и гибели союзников."
     }
     // FILE: scripts\skills\backgrounds\legend_legion_centurion_background.nut
     // context: legend_legion_centurion_background.create.m.BackgroundDescription
     {
         en = "A leader of many, a slave to a few."
-        ru = ""
+        ru = "Вождь для многих, раб для немногих."
     }
     // context: legend_legion_centurion_background.onBuildDescription
     {
         en = "{%name% had once given a lifetime of service to the Empire. In this new life, and new Legion, they pledge their undying loyalty to the Emperor as one of the finest military leaders of their time. | Hailing from the finest noble stock, %name% rose through the Legion's leadership and achieved senior command. Back from beyond, the mission has changed, but their zeal to serve persists. | Few would suspect %name%'s humble roots given their status as one of the finest commanders in the Empire. What life they had before however is long gone, and now, only the Legion remains. | Few would suspect %name%'s humble roots given their status as one of the finest commanders in the Empire. What life they had before however is long gone, and now, only the Legion remains. | Death could not stop %name%. As one of the Empire's most decorated commanders, in ages past their reputation would precede them. Now, they seek to restore their fearsome title as both a leader and killer of men. | To plan, execute, adapt, and triumph in the face of great adversity is %name%'s specialty. Having whet their teeth against some of the Empire's toughest foes, they answer the call for one final mission.} {Even in undeath, %name% wears numerous scars down to the bone. | %name% wears their armour as if it were a second skin. | %name% has an aura of authority about them. | %name% has a commanding presence, even when not on the battlefield. | %name% has witnessed many battles with the scars to prove it.} {Leading from the front, this centurion stands as an inspiring beacon to the Legion, and a terrible demon to its foes. Leading groups of soldiers in extended combats, they can be trusted to fight to the end, and beyond. | Centurions are responsible for commanding troops in battle. Seasoned, grizzled, and beyond loyal, they represent the best of the Empire's fighting troops. Death has little chance of stopping them. | The life of a centurion is one of mixed administration and combat leadership. From directing work around camp, to launching a raid on the enemy's, a centurion's work is dynamic and vital to the Legion's success. | Few men have the mettle for what being a Legion centurion entails. An artist on the battlefield, they paint with troop movements and battle tactics, creating masterpieces of imperial ingenuity, signed with a swathe of enemy dead. | Soldiers need orders. The centurion provides direction and determination to the ranks, leading battles and facing the enemy head-on. | They keep a keen view on who exists and enters camp, even in death where spies would be obvious, they still act as if any newcomer could be an infiltrator. | They always keep several legionaries perpetually building fortifications. Many of which are pointless given the situation — from latrines to irrigation wells.} {They are always pacing around camp, ordering legionaries in charge of logistics to buy more grain. The legionaries pile the grain in the tent, but none touch it thereafter. | Upbeat even in spite of their skeletal form, %name% clearly relishes the opportunity to lead their troops once more. When moods sour and times get tough, they're the first to rally the men into a beaming fervour. | One can tell that %name% worked their way through the Legion's ranks, even if a lifetime ago. They aren't afraid to help with the donkey's work around camp or reminisce with old brothers in arms, sharing tales of their lives and deaths. | A mean streak to boot, and a taste for order that would give the Emperor pause, %name% manifests the rugged discipline of the Legion's finest. They strive for absolute excellence, and expect nothing less from their men. | %name%'s death was a mercy for both their men and the enemy. %name%'s cruel genius exacted a heavy toll from all who dared to stand against them. Now, with a new life and mission, all will find death's mercy was but a temporary reprieve. | Fear is as alien a concept to %name% as defeat is. Their unsettlingly calm demeanour against seemingly insurmountable odds betrays them as one of the Legion's most dauntless leaders.}"
-        ru = ""
+        ru = "{%name% когда-то отдал всю жизнь службе Империи. В новой жизни и новом Легионе он приносит Императору клятву вечной верности как один из лучших полководцев своего времени. | Выходец из знатнейшего рода, %name% поднялся по ступеням легионного командования и достиг высокого чина. Вернувшись с того света, он видит, что задача изменилась, но его рвение служить осталось прежним. | Немногие заподозрили бы скромное происхождение %name%, зная его положение одного из лучших командиров Империи. Однако прежняя жизнь давно позади, и теперь остался только Легион. | Немногие заподозрили бы скромное происхождение %name%, зная его положение одного из лучших командиров Империи. Однако прежняя жизнь давно позади, и теперь остался только Легион. | Смерть не смогла остановить %name%. Как один из самых заслуженных командиров Империи, в былые века он пользовался громкой славой. Теперь он стремится вернуть себе грозное звание полководца и истребителя людей. | Планировать, исполнять, приспосабливаться и побеждать вопреки величайшим трудностям — вот стихия %name%. Отточив зубы на сильнейших врагах Империи, он откликается на зов о последнем задании.} {Даже в нежизни %name% носит на себе бесчисленные шрамы до самых костей. | %name% носит доспехи, словно вторую кожу. | От %name% исходит аура власти. | У %name% повелительный вид даже вне поля боя. | %name% видел множество битв, и шрамы тому подтверждение.} {Возглавляя атаку из первых рядов, этот центурион — вдохновляющий маяк для Легиона и ужасный демон для его врагов. Ведя отряды солдат в затяжных боях, он не подведёт и будет сражаться до конца — и даже после него. | Центурионы отвечают за командование войсками в бою. Закалённые, седые и безгранично преданные, они воплощают лучших бойцов Империи. Смерти вряд ли удастся их остановить. | Жизнь центуриона — смесь управления и боевого командования. От распределения работ в лагере до набега на вражеский лагерь — труд центуриона многогранен и жизненно важен для успеха Легиона. | Мало у кого хватит духу на то, что требует служба центуриона Легиона. Художник на поле боя, он пишет движениями войск и тактическими ходами, создавая шедевры имперской изобретательности и подписывая их полосой вражеских трупов. | Солдатам нужны приказы. Центурион задаёт рядам направление и решимость, ведёт их в бой и встречает врага лицом к лицу. | Он зорко следит за тем, кто входит в лагерь и кто вообще находится рядом: даже после смерти, когда шпион был бы очевиден, он по-прежнему ведёт себя так, будто любой новичок может оказаться лазутчиком. | Он постоянно держит нескольких легионеров за постройкой укреплений. Многие из них бессмысленны в нынешних обстоятельствах — от отхожих ям до оросительных колодцев.} {Он вечно расхаживает по лагерю и приказывает легионерам, отвечающим за снабжение, закупать ещё зерна. Легионеры складывают зерно в шатре, но после этого никто к нему не прикасается. | Бодрый вопреки своему скелетообразному облику, %name% явно наслаждается возможностью вновь вести войска в бой. Когда настроение падает и наступают тяжёлые времена, он первым зажигает людей сияющим воодушевлением. | Заметно, что %name% прошёл все ступени легионной службы, пусть и целую жизнь тому назад. Он не гнушается ослиной работы в лагере и не прочь вспомнить былое со старыми товарищами по оружию, делясь историями своих жизней и смертей. | Обладая к тому же крутым нравом и такой любовью к порядку, что сам Император бы призадумался, %name% воплощает суровую дисциплину лучших сынов Легиона. Он стремится к абсолютному совершенству и от своих людей ждёт не меньшего. | Смерть %name% была милостью и для его людей, и для врага. Его жестокая гениальность дорого обходилась всем, кто осмеливался встать у него на пути. Теперь, с новой жизнью и новым заданием, все поймут, что милость смерти оказалась лишь временной отсрочкой. | Страх %name% так же чужд, как и поражение. Его пугающе спокойный вид перед лицом, казалось бы, непреодолимых трудностей выдаёт в нём одного из самых бесстрашных командиров Легиона.}"
     }
     // FILE: scripts\skills\backgrounds\legend_legion_gladiator_background.nut
     // context: legend_legion_gladiator_background.create.m.BackgroundDescription
     {
         en = "A leader to few, a slave of many."
-        ru = ""
+        ru = "Вождь для немногих, раб для многих."
     }
     // context: legend_legion_gladiator_background.onBuildDescription
     {
         en = "{Although scarred and worn, %name% frequently stands out of place in the wider display of the legion. | After completing their contract at their gladiator school, %name% sought to apply their skills to the Legion. Eagerly accepted, they now seek to carve their name into the minds of their foes as well as fans. | Having been defeated in the arena, %name% believed their career to be over. After being found by the Legion however, a new opportunity for redemption and glory presents itself, one that will not be ignored. | %name% comes from one of the many imperial fighting pits, a slave-made-soldier in the blood sport industry. When the Legion came through, they saw the perfect opportunity to make a better name for themselves. | Killing can be made art in the right hands. %name% commanded the respect and admiration of much of the Empire at their zenith; now they serve the Legion, another faceless agent of carnage. | %name% led a once prestigious gladiator school, but time has since erased both from the world's memory. Now, they practice their trade of vicious combat in the rugged Legion, a far cry from days past. | The experience of fighting both man and beast has given %name% unique talents on the battlefield — preferring to trap their targets rather than forming shield walls or pike lines. | Despite the unusual methods of %name%, they fit well into the legion. | While different from the rest of the legion, %name% provides a skill set that many of the other legionaries could not hold a candle to.} {They prefer to wear a lighter set of armour, still dodging with uncanny speed despite their appearance. | Excelling at brutal and flashy bouts of violence, this gladiator is at home in the fighting pits. In the Legion, they will have to adapt their theatrical skills of arms if they hope to survive the harsher reality of real war. | Laying waste to beasts, slaves, and the condemned criminals of the empire, this gladiator boasts impressive martial skills, albeit with limited experience in larger scale combat. |  Better suited to dramatic and performative combat than rigid formation warfare, this gladiator promises a strong martial foundation, if they can adapt to life outside the pits. | Skilled in nets, lassos, whips, tridents, and other unconventional weapons of war, this gladiator presents a remarkable proficiency in adaptable combat. Whether they can transfer these skills to the Legion remains to be seen. | This imperial gladiator boasts intimate experience in slaying the myriad monsters of the world with ceremonial flair. Time will tell if their pit knowledge transfers well against human prey. | As the rest of the camp sharpens weapons, %they% fixes their nets for beasts and soldiers alike. | Often opting for unconventional weapons, %name% managed to fill a role within the legion that few can match, which is to say, working alone. | They have a habit of pacing around the camp's edge, watching for trespassers on two legs or more. | %name% has a supernatural amount in finesse about them, often outperforming their fellow fights in speed and precision.} {Years of training and hardship endure in what remains of them, even in death they are still little more than a slave. | On the whole, they are not far detached from the camp slaves or auxiliaries — often spending more time in quiet communion with them than the other groups. | Despite their clear strength, the years have taken a toll on them, showing confusion when claws of beasts do not draw blood, or jaws that would rip their skin merely clamp on their bones. | Boastful and loud, %name% practically demands attention at every moment. Perhaps forgetting their position in the Legion, they are quick to suffer reprimands from their superiors. | %name%'s hollow face shows a clear mourning for their old position in the fighting pits. When the order comes to fight, they put their old experience to use, perhaps remembering better days. | %name% spends much of their time in confused sparring matches against vanquished foes centuries past. Whether %they% believes %themselves% still in the arena, or seeking a desperate attempt to relive old glories is uncertain. | Not all gladiators miss their old trade, and %name% seems to one of them. Eager to work with their new brothers in arms in collaboration instead of contest, they now fight and die for the Legion. | Perhaps lamenting the new chain of command they're beholden to, %name% appears crestfallen and underappreciated. While killing might be celebrated in the arena, in the Legion, it's just part of the job.}"
-        ru = ""
+        ru = "{Пусть израненный и потрёпанный, %name% частенько выделяется среди остальных легионеров. | Завершив обучение в гладиаторской школе, %name% решил применить свои навыки в Легионе. Его с радостью приняли, и теперь он стремится врезать своё имя в память не только врагов, но и поклонников. | Потерпев поражение на арене, %name% считал свою карьеру оконченной. Однако после того, как его нашёл Легион, перед ним открылась новая возможность для искупления и славы, и он не станет её упускать. | %name% родом из одной из многочисленных имперских ям для боёв, солдат, сделанный из раба в кровавом спорте. Когда пришёл Легион, он увидел идеальную возможность прославиться по-настоящему. | В умелых руках убийство может стать искусством. На пике славы %name% пользовался уважением и восхищением большей части Империи; теперь он служит Легиону — ещё один безликий посланник резни. | Когда-то %name% возглавлял прославленную гладиаторскую школу, но время стёрло из памяти мира и его, и школу. Теперь он занимается своим ремеслом жестокого боя в суровом Легионе — совсем не то, что в былые дни. | Опыт боёв и с людьми, и со зверями дал %name% особые таланты на поле боя: он предпочитает ловить своих противников в ловушки, а не строить стены щитов или пиковые линии. | Несмотря на необычные методы %name%, он хорошо вписывается в легион. | Хотя %name% отличается от прочих легионеров, его набор навыков многим из них и не снился.} {Он предпочитает более лёгкий доспех и, несмотря на свой облик, по-прежнему уклоняется с невероятной скоростью. | Превосходно владея грубым и эффектным насилием, этот гладиатор как рыба в воде в бойцовских ямах. В Легионе ему придётся приспособить свои театральные приёмы владения оружием, если он надеется выжить в более суровой реальности настоящей войны. | Сражая зверей, рабов и приговорённых преступников империи, этот гладиатор обладает внушительными боевыми навыками, пусть и с ограниченным опытом крупномасштабных сражений. | Он больше создан для зрелищного и показного боя, чем для строгого строевого, но этот гладиатор обещает прочную боевую основу — если сумеет приспособиться к жизни вне ям. | Искусный в обращении с сетями, арканами, хлыстами, трезубцами и прочим необычным оружием войны, этот гладиатор показывает замечательное умение подстраиваться под бой. Сумеет ли он перенести эти навыки в Легион — покажет время. | Этот имперский гладиатор имеет богатый опыт истребления бесчисленных чудовищ мира с церемониальной пышностью. Время покажет, пригодятся ли его знания арены против человеческой добычи. | Пока остальные в лагере точат оружие, он чинит свои сети — и для зверей, и для солдат. | Часто выбирая необычное оружие, %name% сумел занять в легионе место, с которым мало кто сравнится, — иными словами, работать в одиночку. | У него есть привычка расхаживать по краю лагеря и высматривать нарушителей на двух или более ногах. | В %name% словно сверхъестественно много изящества: он часто превосходит товарищей по бою в скорости и точности.} {Годы обучения и лишений читаются в том, что от него осталось: даже в смерти он всё ещё немногим больше раба. | В целом он недалеко ушёл от лагерных рабов или ауксилариев и часто проводит время в тихом общении с ними, а не с остальными. | Несмотря на очевидную силу, годы взяли своё: он путается, когда когти зверей не пускают кровь, а пасти, которые разорвали бы плоть, лишь смыкаются на костях. | Хвастливый и громкий, %name% буквально требует внимания в любой момент. Быть может, забывая о своём положении в Легионе, он то и дело получает выговоры от начальства. | Пустое лицо %name% ясно тоскует по прежнему положению на бойцовских аренах. Когда раздаётся приказ сражаться, он пускает в ход старый опыт, быть может, вспоминая лучшие дни. | %name% проводит немало времени в путаных поединках против поверженных врагов, павших века назад. Неясно, верит ли он, что всё ещё находится на арене, или это отчаянная попытка вновь пережить былую славу. | Не все гладиаторы скучают по старому ремеслу, и %name%, похоже, из их числа. Готовый сотрудничать с новыми товарищами по оружию, а не состязаться с ними, он теперь сражается и умирает за Легион. | Быть может, сетуя на новую цепочку начальства, которой он подчинён, %name% выглядит понурым и недооценённым. Если на арене убийство могли чествовать, то в Легионе это просто часть работы.}"
     }
     // FILE: scripts\skills\backgrounds\legend_legion_honour_guard_background.nut
     // context: legend_legion_honour_guard_background.create.m.BackgroundDescription
     {
         en = "A veteran of hundreds of battles, the honour guard is rewarded for their luck and prowess with ever increasing danger."
-        ru = ""
+        ru = "Ветеран сотен битв, этот почётный страж получает в награду за удачу и доблесть лишь всё возрастающую опасность."
     }
     // context: legend_legion_honour_guard_background.onBuildDescription
     {
         en = "{Decades of campaigning and violence have only cemented %name%'s reputation in the Legion as an avatar of war. Their very presence instils confidence in their troop's fighting odds. | Some %name% are born to grant others death. %name% answered this calling alongside his duty to the Emperor, and has carved a path through their many enemies, with little sign of stopping. | %name%'s war never ended. Found amongst a battlefield surrounded by felled foes, they were only too eager to take up arms again in service of the Emperor and his Legion. | %name% sought the Legion out on their own, having felt the call to serve the Emperor through honourable combat. Offered a prestigious position as one of the Legion's best, they stand as both shield and sword against the Empire's many enemies. | Few can compare to %name%'s martial prowess and imposing presence, even in death. Quickly proving their knack for violence, they secured a place in the Legion's honour guard.} {When the lines break, it inevitably falls to this honour guard to hold the line and salvage the day. Unmatched in close combat, they can be trusted to make any enemy pay in rivers of blood. | Perfectly suited to breaking enemy lines and reforming allied ones, this honour guard stands stalwart as a decisive actor on the battlefield. Enemies and allies alike fear their skill of arms. | When the day seems lost, it falls to an honour guard to turn the tide and achieve glory for the Empire. Masterfully applied violence and a feverish loyalty to the mission bolster the Legion's capabilities on and off the battlefield. | The perfect weapon in the Legion, this honour guard is the solution to throw at almost any problem that stands against the Emperor's will. Single-minded in violence, the Empire's enemies tremble at the very sight of this paragon of imperial martial excellence. | Violence made art. Killing made a science. This honour guard is no stranger to war, and can be relied upon to demonstrate the ancient mastery of imperial war to those in the Legion, and those who dare oppose it.} {Cold, reserved and unmistakably absent-minded in camp, %name%'s mind clearly lives on the battlefield. The lulls between battle seem only to send this agent of war into a placated stasis, awaiting the next call to action... | Death comes easy for some. %name% appears aware of their undeath, occasionally spotted admiring their skeletal form. Despite what some might consider horrific, they relish the opportunity to relive the art of killing. Again, and again, and again. | %name% relishes their new undead station in the Legion, eagerly flexing their status against their inferiors, and often failing to hide their glee for their curse of unlife. At least someone is having fun in death. | Bouts of confused stupors quickly give way to an unquestionable discipline practised and perfected over countless years. Though %name% is sometimes spotted pensive and disturbed by their undead company, the order to form ranks quickly sweeps such self-awareness away... | %name% lived and died and now lives again for the Legion. Eagerly taking up the opportunity to serve the Emperor once more, they vow never to never again fall in battle.}"
-        ru = ""
+        ru = "{Десятилетия походов и насилия лишь укрепили репутацию %name% в Легионе как воплощения войны. Одно его присутствие вселяет в отряд уверенность в собственных силах. | Иные, вроде %name%, рождены, чтобы дарить другим смерть. %name% откликнулся на этот зов наряду с долгом перед Императором и проложил путь сквозь полчища врагов, не выказывая желания остановиться. | Война %name% так и не закончилась. Найденный посреди поля брани в окружении поверженных врагов, он с готовностью вновь взялся за оружие на службе Императору и его Легиону. | %name% сам пришёл в Легион, почувствовав призыв служить Императору через достойную битву. Получив почётное место среди лучших воинов Легиона, он стал и щитом, и мечом против многочисленных врагов Империи. | Мало кто сравнится с боевым мастерством и внушительным видом %name% даже после смерти. Быстро доказав свой талант к насилию, он заслужил место в почётной страже Легиона.} {Когда строй рушится, именно этому почётному стражу неизбежно выпадает удержать линию и спасти день. Непревзойдённый в ближнем бою, он не подведёт и заставит любого врага заплатить реками крови. | Идеально приспособленный к тому, чтобы ломать вражеские порядки и восстанавливать союзные, этот почётный страж стоит твёрдо как решающая сила на поле боя. И враги, и союзники равно страшатся его ратного мастерства. | Когда день, кажется, уже проигран, именно почётному стражу выпадает переломить ход событий и добыть славу Империи. Виртуозно применённое насилие и лихорадочная преданность делу укрепляют возможности Легиона как на поле боя, так и вне его. | Совершенное оружие Легиона, этот почётный страж — решение почти для любой проблемы, вставшей на пути воли Императора. Непреклонный в насилии, он воплощает собой образец имперского ратного совершенства, при виде которого враги Империи трепещут. | Насилие, обращённое в искусство. Убийство, возведённое в науку. Этот почётный страж не чужд войне, и на него можно положиться: он явит древнее мастерство имперской войны как соратникам по Легиону, так и тем, кто осмелится ему противостоять.} {Холодный, замкнутый и явно рассеянный в лагере, %name% мыслями определённо живёт на поле боя. Затишья между битвами лишь погружают этого слугу войны в умиротворённый ступор в ожидании нового призыва к действию... | Для некоторых смерть приходит легко. %name%, похоже, осознаёт свою нежизнь и порой, как замечают, любуется своим скелетообразным телом. Вопреки тому, что иные сочли бы ужасным, он наслаждается возможностью вновь и вновь переживать искусство убийства. Снова, и снова, и снова. | %name% наслаждается своим новым нежизненным положением в Легионе, с удовольствием кичится своим статусом перед нижестоящими и часто не может скрыть восторга от своего проклятия нежизни. Хоть кто-то получает удовольствие от смерти. | Приступы растерянного оцепенения быстро сменяются бесспорной дисциплиной, отточенной и доведённой до совершенства за бесчисленные годы. Хотя %name% иногда и замечают задумчивым и встревоженным обществом нежити, приказ строиться быстро сметает это самосознание... | %name% жил, умер и вновь живёт для Легиона. С готовностью воспользовавшись возможностью ещё раз послужить Императору, он клянётся никогда больше не пасть в бою.}"
     }
     // FILE: scripts\skills\backgrounds\legend_legion_legate_background.nut
     // context: legend_legion_legate_background.create.m.BackgroundDescription
     {
         en = "A military figure of great experience and prowess, the legate has risen through the ranks with bloody blade in hand."
-        ru = ""
+        ru = "Военачальник огромного опыта и доблести, легат поднялся по служебной лестнице с окровавленным клинком в руке."
     }
     // context: legend_legion_legate_background.getTooltip.ret.push().text
     {
         en = "Can directly command a single unit that is not another Legate"
-        ru = ""
+        ru = "Может напрямую командовать одним бойцом, если это не другой легат"
     }
     // context: legend_legion_legate_background.onBuildDescription
     {
         en = "{%name% was destined for leadership since they were a child — their family marking them out for something greater. | Initially struggling in life, %name% went through several prestigious military schools. | %name% never wished to be in command. A simple legionary in the beginning, they killed their commanding officer and was awarded with their rank after investigations found them to be a traitor. | In the heat of a losing battle, %name% rose to the occasion to become the man of the hour — turning the tide from a crushing defeat into a pyrrhic victory.} {Feeling underwhelmed by their rank, they took to taking a more active role in the field. | Tired with battle reports, meetings and strategy — they frequently absconded from their duties. | Taking the rank in their stride, %name% did what they could to serve the Empire.}"
-        ru = ""
+        ru = "{%name% был предназначен для руководства ещё с детства: семья прочила ему нечто большее. | Поначалу жизнь давалась ему нелегко, и %name% прошёл несколько престижных военных школ. | %name% никогда не желал командовать. Поначалу простой легионер, он убил своего командира, и после расследования, признавшего того предателем, ему пожаловали его чин. | В разгар проигрышной битвы %name% возвысился до момента и стал героем часа, обернув сокрушительное поражение пирровой победой.} {Не впечатлённый своим чином, он взялся играть более активную роль на поле боя. | Устав от боевых донесений, совещаний и стратегий, он частенько сбегал от своих обязанностей. | Приняв свой чин как должное, %name% делал всё, что мог, чтобы служить Империи.}"
     }
     // FILE: scripts\skills\backgrounds\legend_legion_legionary_background.nut
     // context: legend_legion_legionary_background.create.m.BackgroundDescription
     {
         en = "The backbone of the Empire, the legionary sees horrors far and wide — and now travels those lands as one."
-        ru = ""
+        ru = "Опора Империи, легионер видит ужасы повсюду — и теперь сам странствует по тем землям как один из них."
     }
     // context: legend_legion_legionary_background.onBuildDescription
     {
         en = "{Hailing from a long line of soldiers, %name% joined the Legion eager to serve the Emperor through force of arms. | With few prospects in civilian life, %name% turned to a career in the military as a rank and file soldier. After falling into the Legion, they have dedicated their new life to perfecting their martial skills in hopes of one day finding peace. | Having signed a short military contract to pay off debts, %name% found their service extended indefinitely upon being drafted into the Legion. While they still hope to one day complete their contract, for now- duty calls. | With a choice between punishment in a penal colony, or a shorter sentence in the Legion, %name% figured the latter would be safer and better for their personal growth. Wrong on both counts and bound by eternal service, the Legion is the only place they have left. | Found amongst an old battlefield by the Legion, %name% was all too eager to link up with their new unit upon hearing their mission. With new companions and a purpose renewed, they promise a strong presence in the ranks.} {Confidently filling the ranks of the fighting Legion, this legionary is well versed in formation fighting and sustained combat- through years of training, they're well equipped to deliver death to the Emperor's foes. | Killing men is this legionary's specialty, able to maintain pike ranks with relentless discipline and lead charges in shield formation. With men needing killing more than ever, the front might just be this legionary's best chance at it. | Between battles, the endless apparatus of the Legion is maintained by its many skilled troops. This legionary in particular assists in the logistics and camp works before whetting their blade on the Emperor's foes. | When orders are given, you need strong and devoted men to obey them. This legionary follows the call of duty without question, and is invaluable in any formation, whether protecting their comrades or slaying the enemy.} {Stoic and reserved, %name% dedicates what's left of their humanity to quiet reflection, and is often seen reflecting on the minutia of their daily observations. Whether they're still lucid enough to understand or appreciate them is another matter. | %name% brings a loud and haughty personality to the ranks that betrays a deep satisfaction in their station. While simple to some, they enjoy the honest routine that comes from their position. | Thriving on a diet of violence and honourable service, %name% relishes each encounter with the enemy as a fresh opportunity to see their foes vanquished and the Empire's glory bolstered. | %name% avoids their fellow soldiers when they can, muttering nonsense about the dead not staying dead. While peculiar at times, they remain a strong and loyal soldier to the Emperor. | Between the cynical mockery of their station and cheek often bordering on insubordinate, %name% is as devoted to the Emperor as they come, and is ready to lay down their life for their mission when the time comes.}"
-        ru = ""
+        ru = "{Выходец из длинного рода солдат, %name% вступил в Легион, горя желанием служить Императору силой оружия. | Не имея почти никаких перспектив в мирной жизни, %name% подался в военные и стал рядовым солдатом. Попав в Легион, он посвятил новую жизнь совершенствованию боевого мастерства в надежде однажды обрести покой. | Подписав короткий военный контракт, чтобы расплатиться с долгами, %name% обнаружил, что его служба продлена бессрочно после того, как его зачислили в Легион. Он всё ещё надеется однажды завершить контракт, но пока — долг зовёт. | Выбирая между наказанием в исправительной колонии и более коротким сроком в Легионе, %name% рассудил, что второе безопаснее и полезнее для личностного роста. Ошибся он по обоим пунктам и, связанный вечной службой, теперь не имеет другого места, кроме Легиона. | Найденный Легионом на старом поле брани, %name% с радостью присоединился к новому подразделению, услышав о его задаче. С новыми товарищами и обновлённой целью он обещает стать крепким бойцом в рядах.} {Уверенно занимая место в рядах воюющего Легиона, этот легионер хорошо разбирается в строевом бою и затяжных схватках: годы подготовки сделали его готовым нести смерть врагам Императора. | Убивать людей — его призвание: он способен удерживать пиковый строй с неумолимой дисциплиной и вести в атаку в составе щитового построения. А так как убивать людей нужно как никогда, передовая — пожалуй, лучший шанс для этого легионера. | Между битвами бесконечный механизм Легиона поддерживают его многочисленные умелые бойцы. Этот легионер, в частности, помогает в снабжении и лагерных работах, прежде чем наточить клинок на врагов Императора. | Когда отдают приказы, нужны сильные и преданные люди, чтобы их исполнять. Этот легионер безоговорочно следует зову долга и бесценен в любом построении — защищает ли он товарищей или разит врага.} {Стоический и замкнутый, %name% посвящает остатки своей человечности тихим размышлениям и часто погружается в мельчайшие подробности повседневных наблюдений. Сохранил ли он ещё достаточно ясности, чтобы понимать и ценить их, — вопрос другой. | %name% вносит в ряды громкую и надменную натуру, выдающую глубокую удовлетворённость своим положением. Пусть она и кажется кому-то простой, ему по душе честный распорядок, который даёт его служба. | Питаясь насилием и достойной службой, %name% наслаждается каждой встречей с врагом как новой возможностью увидеть поверженных противников и приумноженную славу Империи. | %name% по возможности избегает сослуживцев, бормоча всякий вздор о том, что мёртвые не остаются мёртвыми. Пусть порой он и странен, но остаётся сильным и верным солдатом Императора. | Меж циничных насмешек над своим положением и дерзости, порой граничащей с неповиновением, %name% предан Императору, как никто другой, и готов отдать жизнь за своё дело, когда придёт время.}"
     }
     // FILE: scripts\skills\backgrounds\legend_legion_prefect_background.nut
     // context: legend_legion_prefect_background.create.m.BackgroundDescription
     {
         en = "An official or administrator with some standing to someone who's name and title is unknown to you."
-        ru = ""
+        ru = "Чиновник или управляющий, имеющий некоторое положение при особе, чьё имя и титул вам неизвестны."
     }
     // context: legend_legion_prefect_background.onBuildDescription
     {
         en = "{Having completed their academic training quicker than their peers, %name% was fingered for a role in the Legion as one of its administrative clerks. Though the task is daunting, they eagerly accepted to serve the Empire on the battlefield of ink and paper. | Having served on various campaigns in the past, %name% was eager to rise from their grave to conduct the administrative duties of the resurgent Legion. Tome in hand, they swear their new life to the Emperor once more. | Few %people_name% truly excel at the art of shifting numbers. %name% handily stands out as unmatched in their discipline, taking their smarts from the imperial academy and applying it to a real cause. | The third child of a major royal house, %name% had earned their laurels serving in the Legion's administrative divisions centuries past, and rises once more to ensure none forget their name.} {Through a talented regime of both carrot and stick, this prefect understands the importance of motivation amongst the troops. %They_name% keep a bony finger on the pulse of the Legion, quelling dissent before it festers. | Others fight with sword and axe. This prefect favours the quill and inkwell. When poor coordination, logistics, morale, and vision pose a lethal threat to the Legion, this champion of ink rises to strike them down. | Managing numbers, collating reports, amassing intel, and possessing the disparate limbs of the Legion into one united amalgam, this prefect is a master of coordination and clerical planning. | Some prefects content themselves to a life strapped to a desk. This prefect however thrives right behind the battle lines, allocating tactical support and skilfully manoeuvering the Legion's many martial assets. | Although the Legion doesn't march on its stomach like in ages past, this prefect ensures that the men remain content, efficient, and honed to fight at a moments notice. Although often unseen, their work oils the ever-turning wheels of the Legion's war machine.} {%name% seemingly delights in their undeath. Whilst the peons waste time to eat and sleep, the lack of bodily upkeep allows this erudite scribe to endlessly log and detail the Legion's activities and many triumphs. | There is much to do, and %name% is rarely seen outside of the officer's tent, endlessly slaving away to maintain the Legion and its warriors. When others do see them, it's often with a look of scholarly smugness, and a fresh ream of paper under-arm. | In the rare moments of quiet, %name% appears to panic upon the fresh realisation of their undeath. Only through constant occupation of their fierce and brilliant mind can they quiet the horrors that surround them. | %name% isn't afraid to debase their station through eager interaction with their subordinates. While unorthodox, their methods allow enhanced observation of the Legion's morale and attitudes — a scroll rarely leaving their hand. | The scholarly and inquisitive %name% took quite nicely to their new form, eager to explore its implications and potential. When not balancing Legion books, they can be seen furiously scribbling in their own private tomes.}"
-        ru = ""
+        ru = "{Завершив обучение быстрее сверстников, %name% был выбран на должность одного из административных писарей Легиона. Хоть задача и пугала, он с радостью согласился служить Империи на поле брани чернил и бумаги. | В прошлом участвовавший в разных походах, %name% с готовностью восстал из могилы, чтобы исполнять административные обязанности возрождённого Легиона. С томом в руке он вновь посвящает новую жизнь Императору. | Мало кто по-настоящему искусен в передвижении чисел. %name% явно выделяется, не зная себе равных в своей дисциплине: знания, полученные в имперской академии, он применяет к настоящему делу. | Третий ребёнок в большом царственном доме, %name% ещё века назад заслужил лавры на службе в административных подразделениях Легиона и восстаёт вновь, чтобы никто не забыл его имени.} {Умело сочетая пряник и кнут, этот префект понимает важность мотивации в войсках. Он держит костлявый палец на пульсе Легиона, подавляя недовольство, прежде чем оно успеет разрастись. | Другие сражаются мечом и топором. Этот префект предпочитает перо и чернильницу. Когда плохая координация, снабжение, боевой дух и недальновидность становятся смертельной угрозой для Легиона, этот поборник чернил поднимается, чтобы сразить их. | Управляя числами, сводя донесения, собирая сведения и объединяя разрозненные части Легиона в единое целое, этот префект — мастер координации и канцелярского планирования. | Некоторые префекты довольствуются жизнью, прикованной к письменному столу. Этот же префект процветает прямо за линией боя, распределяя тактическую поддержку и умело маневрируя многочисленными военными силами Легиона. | Хотя Легион, в отличие от былых веков, уже не марширует на собственном желудке, этот префект следит, чтобы люди оставались довольны, деятельны и готовы сражаться по первому сигналу. Хотя его труд часто невидим, он смазывает вечно вращающиеся колёса военной машины Легиона.} {%name%, похоже, наслаждается своей нежизнью. Пока простая братия тратит время на еду и сон, отсутствие телесных нужд позволяет этому учёному писцу без конца записывать и расписывать деяния и многочисленные победы Легиона. | Дел много, и %name% редко выбирается из офицерского шатра, без конца корпя над поддержанием Легиона и его воинов. Когда его всё же видят, то обычно с выражением учёного самодовольства и свежей стопкой бумаги под мышкой. | В редкие минуты покоя %name%, кажется, впадает в панику, заново осознавая свою нежизнь. Лишь постоянная работа яростного и блестящего ума может утихомирить ужасы, окружающие его. | %name% не боится ронять своё достоинство, с готовностью общаясь с подчинёнными. Пусть методы и неортодоксальны, они позволяют ему лучше наблюдать за боевым духом и настроениями Легиона — свиток почти не покидает его руки. | Учёный и любознательный %name% весьма удачно освоился в новом облике, с нетерпением изучая его последствия и возможности. Когда он не сводит баланс легионных книг, его можно застать яростно строчащим в собственных личных томах.}"
     }
     // FILE: scripts\skills\backgrounds\legend_legion_slave_background.nut
     // context: legend_legion_slave_background.create.m.BackgroundDescription
     {
         en = "Taken from a distant land lost to time, this slave still fights for their master."
-        ru = ""
+        ru = "Похищенный из далёкой земли, затерянной во времени, этот раб всё ещё сражается за своего хозяина."
     }
     // context: legend_legion_slave_background.onBuildDescription
     {
         en = "{%name% hunches and hobbles along as though %their% bone frame was still burdened by calloused flesh and aching muscles. | %name% appears oblivious to %their% undeath, limping and lamenting %their% station, ever fearful of %their% superiors overhearing and adding to %their% misfortunes. | Wearing the scars of decades of servitude at the bottom of the Legion, %name%'s bony frame threatens to crumble under the weight of more orders. | March. Dig. Cook. Build. March. Kill. March. The endless labours of %name% persist even in the face of %their% undeath. | With a bony frame that portrays weakness and years of backbreaking work even after death, %name% shuffles with a stiffness that betrays %their% battered state.} {A slave in the Legion, %their% station affords %them% an excessive regime of endless work. Digging trenches, stripping corpses, and making said corpses dominate the daily unlife of this walking cadaver. | Filling the disposable ranks of the Legion's many slaves, %their% work is dominated with manual and violent tasks to ensure the unimpeded task of the machine-like Legion. | As one of many faceless slaves within the Legion, %they% fills the role of the disposable body to throw at problems — fighting, carrying of supplies, and %their% eventual destruction are vital parts of %their% role. | Providing comforts to the rest of the Legion at the expense of %their% own, the work of a Legion slave is one of never-ending toil and torment. | The often unseen labour behind the Legion's frightening efficiency, the labouring slave shares no glory and wins no accolades for its success, but is first to suffer setbacks both on and off the battlefield.} {If %name%'s face had any flesh or human features left, it would betray unspeakable sadness and desperation in the face of %their% endless torment. Instead, a cold and hollow skull hides such inconveniences, only presenting as ready for more orders. | Despite their station, %name% wears a misplaced enthusiasm to serve and better %their% situation, tricked by %their% own delusion that eventually, %their% toils will end, and %they% will rise through the Legion as a respected figure. | Fearing the ever-present judgement of their betters, %name% toils with a fervour that threatens to break apart %their% fragile frame. | The resignation to %their% fate is clear in how %name% carries %themselves%. Aware of %their% nature within the Legion's endless campaign, %they% seemingly awaits %their% destruction to return %them% to the earth, were %they% so lucky. | Having spent little time in %their% station, the almost eager demeanour of %name% is likely to be short lived. With the weight of the Legion's endless orders upon %their% hollow shoulders, one must wonder how long they'll last before crumbling into dust...}"
-        ru = ""
+        ru = "{%name% сутулится и ковыляет так, словно его костяной остов всё ещё отягощён мозолистой плотью и ноющими мышцами. | %name%, кажется, не ведает о своей нежизни: хромает, оплакивая своё положение, и вечно боится, что начальство услышит его и добавит новых бед. | Неся на себе шрамы десятилетий рабства на самом дне Легиона, костяной остов %name% вот-вот рухнет под тяжестью новых приказов. | Марш. Копать. Готовить. Строить. Марш. Убивать. Марш. Бесконечные труды %name% не прекращаются даже в нежизни. | С костяным остовом, выдающим слабость и годы каторжного труда даже после смерти, %name% шаркает с одеревенелостью, обличающей его истрёпанное состояние.} {Раб в Легионе, он обречён на непомерный режим бесконечной работы. Рытьё траншей, обдирание трупов и изготовление тех самых трупов занимают всю повседневную нежизнь этого ходячего мертвеца. | Пополняя расходные ряды многочисленных рабов Легиона, он занят в основном ручным и кровавым трудом, обеспечивающим бесперебойную работу Легиона-машины. | Как один из многих безликих рабов Легиона, он исполняет роль расходного тела, которое бросают на решение проблем: сражаться, носить припасы и в конце концов погибнуть — жизненно важные части его задачи. | Обеспечивая удобства остальному Легиону за счёт собственных, труд легионного раба — это бесконечная каторга и муки. | Часто невидимый труд, стоящий за пугающей эффективностью Легиона: раб не делит славы и не получает наград за успех, но первым терпит неудачи как на поле боя, так и вне его.} {Если бы на лице %name% осталась хоть капля плоти или человеческих черт, она выдала бы невыразимую печаль и отчаяние перед лицом бесконечных мучений. Вместо этого холодный пустой череп скрывает подобные неудобства и лишь выражает готовность принять новые приказы. | Несмотря на своё положение, %name% выказывает неуместный энтузиазм, желая служить и улучшить свою участь, обманутый собственным заблуждением, будто однажды его труды закончатся и он поднимется по ступеням Легиона до уважаемой фигуры. | Боясь неусыпного суда вышестоящих, %name% трудится с таким рвением, что оно грозит разорвать его хрупкий остов. | Смирение с судьбой ясно видно в том, как %name% держится. Осознавая свою природу в бесконечном походе Легиона, он, похоже, ждёт уничтожения, которое вернуло бы его земле, — если ему так повезёт. | Пробыв в своём положении совсем недолго, %name% ещё чуть ли не с рвением держится, но это вряд ли продлится долго. С грузом бесконечных приказов Легиона на пустых плечах остаётся лишь гадать, сколько он продержится, прежде чем рассыплется в прах...}"
     }
     // FILE: scripts\skills\backgrounds\legend_lone_wolf_background.nut
     // context: legend_lone_wolf_background.create.m.BackgroundDescription
     {
         en = "You've come this far. Is it worth it? What are a few more heads on the pile in the pursuit of satisfaction?"
-        ru = ""
+        ru = "Вы зашли так далеко. Стоит ли оно того? Что значат ещё несколько голов в груде на пути к удовлетворению?"
     }
     // context: legend_lone_wolf_background.create.m.Titles
     {
         en = "Butcher of %townname%"
-        ru = ""
+        ru = "Мясник из %townname%"
     }
     // context: legend_lone_wolf_background.onBuildDescription
     {
         en = "{You've come so far that you forgot where you came from and how it all started. Distant memories of gold grew into fame. But what point is fame and gold to those who are mortal? If you want to create a legacy you'll need to prove yourself first - but years spent alone training for battles that never came will make it hard for anyone to notice you outside of a tournament.}"
-        ru = ""
+        ru = "{Вы зашли так далеко, что забыли, откуда пришли и с чего всё началось. Далёкие воспоминания о золоте переросли в славу. Но какой прок смертным от славы и золота? Если хотите оставить наследие, сначала придётся доказать свою ценность, но годы одиноких тренировок ради битв, которые так и не наступили, сделают так, что вне турнира вас вряд ли кто-то заметит.}"
     }
     // FILE: scripts\skills\backgrounds\legend_lurker_background.nut
     // context: legend_lurker_background.create.m.BackgroundDescription
     {
         en = "This one is unsettling, even for a cultist. Ever quiet and brooding, but with eyes as keen as that of a vengeful god."
-        ru = ""
+        ru = "Этот внушает тревогу даже культисту. Вечно молчаливый и угрюмый, он обладает глазами столь же острыми, как у мстительного бога."
     }
     // context: legend_lurker_background.onBuildDescription
     {
         en = "{%name% has always been a quiet sort, preferring to observe rather than act impulsively. | %name% gravitates to the darkest places possible and has no problem marching through difficult terrain. | Shot in the head by a bolt at close range, %name% was pulled from a shallow grave far in the southern sands by a healer, now %they% seek reprisal. | Clothed in rags, %name% is surprisingly at ease with their surroundings, ever watchful of potential predators...or prey. | %name% carries a myriad of makeshift arrows, some bone and others metal. However a few shafts and arrowheads seem more otherworldly than the others... | Looking at %name% you can't help but feel that you have met one another before. A familial bond links the two of you together as if you have known each other a lifetime before.} %They% places a finger on %their% lips and your thoughts evaporate. \"Davkul awaits us all, chosen one\"."
-        ru = ""
+        ru = "{%name% всегда был тихоней и предпочитал наблюдать, а не действовать сгоряча. | %name% тянется в самые мрачные места и без труда проходит сквозь труднопроходимую местность. | Простреленный в голову из арбалета в упор, %name% был вытащен целителем из неглубокой могилы далеко в южных песках; теперь он ищет расплаты. | Одетый в лохмотья, %name% на удивление спокойно чувствует себя в окружающем мире, вечно высматривая возможных хищников... или добычу. | %name% носит великое множество самодельных стрел — костяных и металлических. Однако несколько древков и наконечников кажутся более потусторонними, чем остальные... | Глядя на %name%, вы невольно чувствуете, что уже встречались прежде. Родственная связь соединяет вас, словно вы знали друг друга ещё целую жизнь назад.} Он прикладывает палец к губам, и ваши мысли рассеиваются. \"Давкул ждёт нас всех, избранник\"."
     }
     // FILE: scripts\skills\backgrounds\legend_magister_background.nut
     // context: legend_magister_background.create.m.BackgroundDescription
     {
         en = "Magisters are a unique breed of insane. While among the ranks of the insane they preside over, their quiet madness eclipses all and causes the rest to fall in line."
-        ru = ""
+        ru = "Магистры — особый род безумцев. Среди безумцев, над которыми они властвуют, их тихое сумасшествие затмевает всё и заставляет остальных повиноваться."
     }
     // context: legend_magister_background.create.m.GoodEnding
     {
         en = "The cultist, %name%, left the company with a band of cloaked converts. You know not what became of the fanatic, but every so often %they% appear in your dreams. Often standing alone in a great void and there is always someone, or something, lingering in the black beyond. Every night, this image gets a little more clear, and each night you find yourself staying up later and later just to avoid dreaming at all."
-        ru = ""
+        ru = "Культист %name% покинул отряд вместе с бандой обращённых в плащах. Вам неведомо, что сталось с фанатиком, но время от времени он появляется в ваших снах. Часто он стоит один в великой пустоте, а кто-то или что-то всегда таится в черноте за её пределами. С каждой ночью этот образ становится всё чётче, и с каждой ночью вы ложитесь всё позже, лишь бы вовсе не видеть снов."
     }
     // context: legend_magister_background.onBuildDescription
     {
         en = "{Magisters are a conduit of evil in the world, seemingly sucking up all the suffering around them and directing it upon whoever they please.} {%name% is wreathed in fabrics that seem to obey a different set of rules to the rest of the world. | %name% occasionally turns their head as if an unseen force was whispering to them, nodding and whispering back to the unseen force in kind, almost as if affirming their own madness. | %name% whispers into their weapon and nods in agreement with it, almost as if conversing with a long lost friend. | %name% tracks and nods towards unseen figures like a ringmaster for a ghostly parade. | The look in the eyes of %name% reveals little, aside from the fact that the more you look at %them% the more you notice the irregularities, having a smaller, second pupil for instance. | %name% stands with a a crooked posture, as if holding up a heavy and unseen burden.} \"Davkul awaits us all\" %they% parrot. You are not certain, but you feel a second voice repeat those words in unison from deep inside your mind."
-        ru = ""
+        ru = "{Магистры — проводники зла в этом мире: они, кажется, вбирают в себя все страдания вокруг и обрушивают их на любого, кого пожелают.} {%name% укутан в ткани, которые, похоже, подчиняются совсем иным законам, чем остальной мир. | %name% время от времени поворачивает голову, словно незримая сила что-то ему шепчет; он кивает и так же шёпотом отвечает ей, будто подтверждая собственное безумие. | %name% шепчет своему оружию и согласно кивает ему, словно беседует с давно потерянным другом. | %name% следит за невидимыми фигурами и кивает им, как распорядитель призрачного парада. | Взгляд %name% мало что выдаёт, разве что чем дольше вы на него смотрите, тем сильнее замечаете странности — например, второй, меньший зрачок. | %name% стоит с искривлённой осанкой, словно удерживает тяжкое и незримое бремя.} \"Давкул ждёт нас всех\" — вторит он. Вы не уверены, но вам кажется, будто второй голос повторяет эти слова в унисон где-то глубоко в вашем сознании."
     }
     // FILE: scripts\skills\backgrounds\legend_man_at_arms_background.nut
     // context: legend_man_at_arms_background.create.m.BackgroundDescription
     {
         en = "An old soldier, maimed by some forgettable past conflict, waits for another war that may never come."
-        ru = ""
+        ru = "Старый солдат, искалеченный в какой-то позабытой прошлой войне, ждёт новой войны, которая, быть может, никогда не придёт."
     }
     // context: legend_man_at_arms_background.create.m.GoodEnding
     {
         en = "A former militia recruit such as %name% eventually left the %companyname%. Traveling the lands, visiting villages and helping %them% establish credible militias with which to defend %themselves%. Finding success in an increasingly dangerous world, %name% eventually came to be a known name, called upon as a sort of 'fixer' to come and ensure these villages would remain safe. Last you heard, %name% had purchased a plot of land and was raising a family far from the strife of the world."
-        ru = ""
+        ru = "Бывший рекрут ополчения %name% в конце концов покинул ряды %companyname%. Он странствовал по землям, заходил в деревни и помогал жителям создавать боеспособное ополчение, чтобы те могли защитить себя. Добившись успеха во всё более опасном мире, %name% со временем стал известен: к нему обращались как к своего рода 'решателю проблем', чтобы обеспечить деревням безопасность. В последний раз вы слышали, что %name% купил участок земли и растит семью вдали от мирских распрей."
     }
     // context: legend_man_at_arms_background.create.m.BadEnding
     {
         en = "%name% left the collapsing company and returned to the village. Back in the militia, it wasn't long until {greenskins | raiders} attacked and the militia was called to action. It's said that %name% stood tall, rallying the defense while slaying through countless enemies before succumbing to mortal wounds. When you visited the village, you found children playfighting beneath a statue made in the %name%'s image."
-        ru = ""
+        ru = "%name% покинул разваливающийся отряд и вернулся в родную деревню. Снова вступив в ополчение, он недолго жил спокойно: вскоре напали {зеленокожие | налётчики}, и ополчение созвали на бой. Говорят, %name% стоял до конца, сплачивая защитников и перебив несметное множество врагов, пока сам не пал от смертельных ран. Когда вы посетили деревню, то увидели, как дети играют в войну у подножия статуи, изваянной по образу %name%."
     }
     // context: legend_man_at_arms_background.setGender.m.Name
     {
         en = "Woman-At-Arms"
-        ru = ""
+        ru = "Воительница"
     }
     // context: legend_man_at_arms_background.onBuildDescription
     {
         en = "{Years ago, %name% decided to join the local militia. The pay was good and the job was easy. At first. | %name% had no talents in %their% youth, but quickly found %their% calling when defending %their% home from bandits. | When the living dead swarmed into town one cold night years ago, %name% was one of the few who took up arms to protect %their% home - which bought precious time for others to flee. | %name% was never destined for greatness - %they% quickly found %themselves% content in protecting an otherwise sleepy village outside of %randomtown% with a handful of others. | Bored of farming, %name% used %their% talents of stabbing and hammering to protect the village %they% grew up in.} {%name% is largely self taught, practising %their% combat skills on the occasional lost undead or meek bandit raid. Although %their% current injuries suggest that at one time %they% still had a lot to learn. | %name% has fought alongside farmers, mercenaries and even nobles. However %their% inability to gain fame led %them% to age past %their% prime - and pick up an injury along the way. | The injury %name% carries is quite evident, however %they% assure you that %they% can fight just as well as any mercenary could. Only time will tell how much of a lie this might be. | %name%'s injury was unrelated to %their% duties protecting %their% home. Instead %they% recite the tale of 'The cat, the witchling and the cupboard'. Which you find works well as a way to fall asleep on your feet.} {With the writing on the wall that %name% may have a long and painful death ahead of %them%, %they% decided to do what %they% always dreamed of - fighting in a real battle. | Years have not been kind to %name%, however %their% longer than usual time spent training has gifted %them% with a much broader skillset than your average militia. | %name% has outlived enemies and allies alike, and now finds %themselves% completely alone in a world full of strangers. | %name%'s experience and determination in the face of danger is a skill that is rare, even among more hardened professions.}"
-        ru = ""
+        ru = "{Годы назад %name% решил вступить в местное ополчение. Жалованье было хорошим, а служба — лёгкой. Поначалу. | В юности %name% не блистал талантами, но быстро нашёл своё призвание, защищая родной дом от разбойников. | Когда много лет назад холодной ночью в город хлынули восставшие мертвецы, %name% был одним из немногих, кто взялся за оружие, чтобы защитить родной дом, — и это подарило другим драгоценное время, чтобы бежать. | %name% никогда не был предназначен для величия — он быстро обрёл довольство, охраняя вместе с горсткой других сонную деревушку под %randomtown%. | Устав от крестьянского труда, %name% применил свои таланты колоть и бить молотом для защиты деревни, в которой вырос.} {%name% в основном самоучка: боевые навыки он оттачивал на редких заблудших мертвецах и робких разбойничьих налётах. Впрочем, нынешние раны намекают, что когда-то ему ещё многому предстояло научиться. | %name% сражался плечом к плечу с крестьянами, наёмниками и даже дворянами. Однако неспособность стяжать славу привела к тому, что он вышел из лучших лет — и по пути получил рану. | Рана %name% весьма очевидна, но он уверяет вас, что может драться не хуже любого наёмника. Время покажет, насколько это ложь. | Рана %name% не связана с его обязанностями защитника родного дома. Вместо этого он рассказывает историю 'Кот, ведьмочка и буфет', которая, по вашему мнению, отлично помогает заснуть на ходу.} {Видя недобрые знаки, что впереди у %name% может быть долгая и мучительная смерть, он решил сделать то, о чём всегда мечтал, — сразиться в настоящей битве. | Годы не пощадили %name%, однако необычно долгая тренировка одарила его куда более широким набором навыков, чем у обычного ополченца. | %name% пережил и врагов, и союзников и теперь чувствует себя совершенно одиноким в мире, полном чужих людей. | Опыт и решимость %name% перед лицом опасности — редкое качество даже среди более закалённых профессий.}"
     }
     // FILE: scripts\skills\backgrounds\legend_master_archer_background.nut
     // context: legend_master_archer_background.create.m.BackgroundDescription
     {
         en = "Master Archers have spent years honing their craft in hunting, sport and war."
-        ru = ""
+        ru = "Мастера-лучники провели годы, оттачивая своё мастерство на охоте, в состязаниях и на войне."
     }
     // context: legend_master_archer_background.create.m.GoodEnding
     {
         en = "While the %companyname% continued on with great success, %name% the master archer eventually saw fit to leave it all behind. %They% returned to the life of an archer, working for whoever paid the best. %They% rarely showed the grim reality of hunting humans, but you have to imagine they'd just rather stop doing it. As far as you know, %they% is doing well these days. %They% purchased a bit of land and helps guide nobles on pricey hunting trips."
-        ru = ""
+        ru = "Пока %companyname% продолжала добиваться больших успехов, %name%, мастер-лучник, в конце концов решил оставить всё это позади. Он вернулся к жизни лучника, работая на того, кто больше заплатит. Он редко показывал мрачную изнанку охоты на людей, но, надо думать, просто предпочёл перестать этим заниматься. Насколько вам известно, сейчас у него всё хорошо. Он купил небольшой участок земли и водит дворян на дорогие охоты."
     }
     // context: legend_master_archer_background.create.m.BadEnding
     {
         en = "With the decline of the %companyname% readily obvious, %name% the master archer departed from the company and returned to archery contests. Unfortunately, a shoot off went awry while shooting apples off each other's heads. %They% was the better shot, but being better does not help if you're dead."
-        ru = ""
+        ru = "Когда упадок %companyname% стал очевиден, %name%, мастер-лучник, покинул отряд и вернулся к состязаниям лучников. К несчастью, финальная перестрелка пошла не так, когда они сбивали яблоки с голов друг друга. Он стрелял лучше, но это не поможет, если ты мёртв."
     }
     // context: legend_master_archer_background.create.m.Titles
     {
         en = "Target Finder"
-        ru = ""
+        ru = "Искатель цели"
     }
     // context: legend_master_archer_background.create.m.Titles
     {
         en = "the Accurate"
-        ru = ""
+        ru = "Меткий"
     }
     // context: legend_master_archer_background.create.m.Titles
     {
         en = "the Archer"
-        ru = ""
+        ru = "Лучник"
     }
     // context: legend_master_archer_background.create.m.Titles
     {
         en = "Arrowsplitter"
-        ru = ""
+        ru = "Стрелокол"
     }
     // FILE: scripts\skills\backgrounds\legend_muladi_background.nut
     // context: legend_muladi_background.create.m.Name
     {
         en = "Muladí"
-        ru = ""
+        ru = "Мулади"
     }
     // context: legend_muladi_background.create.m.BackgroundDescription
     {
         en = "A muladi is accustomed to the south, although not entirely accepted by the locals."
-        ru = ""
+        ru = "Мулади привычен к югу, хотя местные его не вполне принимают."
     }
     // context: legend_muladi_background.create.m.GoodEnding
     {
         en = "Ever an outcast, %name% returned home and used the crowns gained from %their% adventures to buy a home far away from those who scorned %them% in the past. The link between nature and %name% strengthened, acting a safe haven for those wronged or on the run."
-        ru = ""
+        ru = "Вечный изгой, %name% вернулся домой и на кроны, добытые в странствиях, купил жилище вдали от тех, кто прежде презирал его. Связь природы и %name% окрепла и стала надёжным приютом для обиженных и беглецов."
     }
     // context: legend_muladi_background.create.m.BadEnding
     {
         en = "Living on the divide was a dangerous business, in attempting to return home %they% were driven out by northern militia on a border town with the desert. Alone, hungry and desperate. %name% was easy prey for the wild animals %they% once called kin."
-        ru = ""
+        ru = "Жизнь на рубеже была опасным делом: когда он пытался вернуться домой, его прогнало северное ополчение пограничного городка на краю пустыни. Одинокий, голодный и отчаявшийся, %name% стал лёгкой добычей для диких зверей, которых когда-то звал братьями."
     }
     // context: legend_muladi_background.onBuildDescription
     {
         en = "{Despite the clothing and language of the south, %name% has always been regarded with contempt by %their% fellow southerners who prefer to name them 'outsider' than anything else. | Life on the edge of society taught %name% about a lot of things - self reliance, animal kinship, and how to effectively fell a man at 30 paces with an arrow. } {Once a northerner, %name% dresses, speaks and acts in all southern customs. Much to the irritation of some of the local inhabitants. | %name%'s presence is seen as a threat by some and an abomination by others. | %name% assures you that this way of life is not as painful as it may seem, despite the occasional insults from the locals. } {%name% stands out to everyone around them - at a glance %they% appears to be your typical nomad wandering the streets or moving across the dunes, but on closer inspection many will recognise %their% face has not been gilded by the sun and is missing the darker hair common in this region.  | %name% is a self appointed outcast, or perhaps a victim of shifting territories and warring cultures. } {%name%'s existence is quite simple - life at the rim of society allows %them% to appreciate the more natural things in life. Nature, landscapes and the occasional holy war far off on the horizon. | The aggression and violence of humanity is what led %name% to adopt more of the southern customs, perhaps feeling that trading multiple tyrants for a singular one would be a favourable transaction. | %name% remarks %they% moved only for the food, but you suspect %they% came for a little bit more than that.}"
-        ru = ""
+        ru = "{Несмотря на южную одежду и язык, %name% всегда встречал презрение со стороны собратьев-южан, которые предпочитают называть его 'чужаком', а не как-либо иначе. | Жизнь на краю общества научила %name% многому: полагаться на себя, родству с животными и тому, как сразить человека стрелой с тридцати шагов.} {Когда-то северянин, %name% одевается, говорит и держится по всем южным обычаям. Ко вящему раздражению части местных жителей. | Присутствие %name% одни считают угрозой, а другие — мерзостью. | %name% уверяет вас, что такой образ жизни не так горек, как может показаться, несмотря на редкие оскорбления местных.} {%name% выделяется среди всех вокруг: на первый взгляд он — обычный кочевник, бродящий по улицам или пересекающий дюны, но при ближайшем рассмотрении многие замечают, что его лицо не позолотило солнце и что у него нет тёмных волос, обычных для этих краёв. | %name% — изгой по собственной воле или, быть может, жертва меняющихся границ и враждующих культур.} {Жизнь %name% весьма проста: существование на обочине общества позволяет ему ценить более естественные вещи. Природу, пейзажи и редкие священные войны где-то далеко на горизонте. | Именно людская агрессия и жестокость побудили %name% перенять больше южных обычаев — возможно, он счёл, что обменять множество тиранов на одного будет выгодной сделкой. | %name% замечает, что перебрался только ради еды, но вы подозреваете, что он пришёл за чем-то большим.}"
     }
     // context: legend_muladi_background.onAdded.actor.setTitle()
     {
         en = "the Muladi"
-        ru = ""
+        ru = "Мулади"
     }
     // FILE: scripts\skills\backgrounds\legend_necromancer_background.nut
     // context: legend_necromancer_background.onBuildDescription
     {
         en = "{Clothed in strange black robes, %name% appears to be more of an ambassador of the dark than a man of flesh and blood. | A curious fellow, %name% carries a slumped posture, as if he is weighted by otherworldly knowledge. | %name%'s face is hidden well inside the dark of his cowl, a crescent of yellow teeth the only notion that a man dwells within. | Not much is known about %name%, but strange rumors of sorcery and dark arts follow him. | Wherever animals mysteriously begin to die, %name% makes an appearance. | The brooches on %name%'s cloak seem to swirl and dance like midnight in a jug. | %name%'s hands are rare to see, only coming out as if to portray the feelings of his face which lies hidden deep in his hood. | %name%'s eyes could be mistaken for a cat's one day and for a blind man's the next.} {Little is known about whence he came. | From where he hails is but a mystery to most. | Some say he traveled deep into the northern foothills, returning with unspoken knowledge. | Ostensibly, the dark arts are his heritage, or so he puts on. | The man's past is kept from all. Maybe it's just uninteresting, or maybe just the opposite. | One rumor of the man says he traveled the land as a magician. | Rumors of magic surround the man, though some incredulous cynics are hardly impressed. | One rumor is that he was a conman, and another is that he's a sorcerer. You're not sure which you prefer. | With rumors of dark arts being practiced once more, the man's magical proclamation just might be true. | Some say he eats toads for breakfast and black cats for dinner.} {You ask %name% a lot of questions, but through some handwaves and nods, you realize you have forgotten his answers. Or did you ask the questions at all? | %name% produces a dove from his sleeve. An old trick that fancies no one - until it turns in the air, returning to him as a crow. | %name% has shown the ability to shoot smoke from his mouth. It's not fire, but it's close, and has people talking in hushed tones. | %name% floats a gold coin into the air. An amazing display that leaves the man too tired to attempt it again. | Predictions of the weather are common, but %name% is unusually accurate with his own. | %name% asks to read your palms. You decline. His presence alone is as close as you're willing to go. | %name% suggests that the stars are a roadmap to another world. He seems to know a lot about the heavens above. | %name% suggests that the heavens above are in fact just endless streams of beings, continuing on for eons. What a jest! | %name% points to one star in the sky and seems to suggest that is where he came from. You don't ask for a clarification on the matter.}"
-        ru = ""
+        ru = "{Облачённый в странные чёрные одеяния, %name% кажется скорее посланцем тьмы, чем человеком из плоти и крови. | Странный тип: %name% ходит сгорбившись, словно его тяготит знание из иного мира. | Лицо %name% надёжно скрыто в темноте капюшона; полумесяц жёлтых зубов — единственное свидетельство того, что внутри обитает человек. | О %name% известно немного, но за ним следуют странные слухи о колдовстве и тёмных искусствах. | Где бы животные таинственно ни начинали умирать, там появляется %name%. | Броши на плаще %name% словно кружатся и пляшут, как полночь в кувшине. | Руки %name% видны редко: они появляются лишь затем, чтобы изобразить чувства лица, скрытого глубоко под капюшоном. | Глаза %name% однажды можно принять за кошачьи, а на следующий день — за глаза слепца.} {О его происхождении известно мало. | Откуда он родом — загадка почти для всех. | Говорят, он забирался глубоко в северные предгорья и вернулся с невыразимым знанием. | По-видимому, тёмные искусства — его наследие, или, по крайней мере, он так себя подаёт. | Прошлое этого человека скрыто от всех. Может, оно просто скучно, а может, ровно наоборот. | Один слух гласит, что он странствовал по земле как фокусник. | Вокруг него витают слухи о магии, хотя некоторых недоверчивых скептиков этим не пронять. | Один слух говорит, что он был мошенником, другой — что он колдун. Не знаете, какой вам больше по душе. | Раз уж о тёмных искусствах снова ходят слухи, заявления этого человека о магии вполне могут быть правдой. | Говорят, на завтрак он ест жаб, а на ужин — чёрных кошек.} {Вы задаёте %name% множество вопросов, но из-за каких-то взмахов рукой и кивков понимаете, что забыли его ответы. Или вы вообще их задавали? | %name% вытаскивает из рукава голубя. Старый фокус, который никого не впечатляет, — пока голубь не переворачивается в воздухе и не возвращается к нему вороном. | %name% продемонстрировал умение выпускать дым изо рта. Это не огонь, но близко к тому, и люди говорят об этом шёпотом. | %name% заставляет золотую монету парить в воздухе. Удивительное представление, после которого он слишком измотан, чтобы повторить его. | Предсказывать погоду — дело обычное, но %name% необычайно точен в своих прогнозах. | %name% просит погадать вам по ладоням. Вы отказываетесь. Одного его присутствия с вас достаточно. | %name% утверждает, что звёзды — это карта путей в иной мир. Кажется, он много знает о небесах. | %name% полагает, что небеса на самом деле — бесконечные потоки существ, сменяющих друг друга на протяжении эонов. Что за шутка! | %name% указывает на одну звезду в небе и, кажется, намекает, что явился оттуда. Вы не просите уточнить.}"
     }
     // FILE: scripts\skills\backgrounds\legend_necrosavant_background.nut
     // context: legend_necrosavant_background.create.m.Titles
     {
         en = "the Gruesome"
-        ru = ""
+        ru = "Жуткий"
     }
     // context: legend_necrosavant_background.create.m.Titles
     {
         en = "the Bloody"
-        ru = ""
+        ru = "Кровавый"
     }
     // context: legend_necrosavant_background.create.m.Titles
     {
         en = "the Vile"
-        ru = ""
+        ru = "Мерзкий"
     }
     // context: legend_necrosavant_background.create.m.Titles
     {
         en = "The Leech"
-        ru = ""
+        ru = "Пиявка"
     }
     // context: legend_necrosavant_background.create.m.Titles
     {
         en = "the Bat"
-        ru = ""
+        ru = "Летучая мышь"
     }
     // FILE: scripts\skills\backgrounds\legend_nightwatch_background.nut
     // context: legend_nightwatch_background.create.m.BackgroundDescription
     {
         en = "The night watch are an unlucky few chosen to break up fights and keep towns lawful at the worst time of the day."
-        ru = ""
+        ru = "Ночная стража — это горстка невезучих, избранных разнимать драки и блюсти порядок в городах в самое худшее время суток."
     }
     // context: legend_nightwatch_background.create.m.GoodEnding
     {
         en = "%name% found themselves quite comfortable within the darkness, mingling with the company and learning many valuable skills. After %they% retired from service, %they% joined with a group of beast hunters that sought to hunt down the horrors of the night. Last you heard, %they% have been doing quite well for themselves. Able to spot and expel an alp from a village without breaking a sweat."
-        ru = ""
+        ru = "%name% вполне уютно устроился во тьме, сдружился с отрядом и освоил немало ценных навыков. После ухода со службы он присоединился к группе охотников на зверей, которые выслеживали ночных чудовищ. В последний раз вы слышали, что дела у него идут весьма неплохо: он способен заметить демона-альпа и изгнать его из деревни, даже не вспотев."
     }
     // context: legend_nightwatch_background.create.m.BadEnding
     {
         en = "After many sleepless nights, remembering the horrors %they% faced within the company, %Name% returned to %their% village and became a night watchman once more. Unfortunately, a few days later %they% were found dead at their post. %Their% eyes shut, yet face contorted into a look of horror. Not a single villager heard any commotion during the night, but one reported seeing a pale figure stalking off in the moonlight."
-        ru = ""
+        ru = "После многих бессонных ночей, вспоминая ужасы, с которыми он столкнулся в отряде, %Name% вернулся в родную деревню и снова стал ночным стражем. К несчастью, несколько дней спустя его нашли мёртвым на посту. Глаза закрыты, но лицо искажено ужасом. Ни один житель не слышал ночью никакого шума, но один рассказал, что видел бледную фигуру, уходившую в лунном свете."
     }
     // context: legend_nightwatch_background.onBuildDescription
     {
         en = "{Never one to fear the night, %name%'s path in life lead them to the mantle of watchman. | With pale skin and bloodshot eyes, %name% carries the 'look' of a night watchman. | %name% carries an old lantern attached to a stick over their shoulder. An eerie smile on their face as they stare you down. | With their bellowing voice and keen eyes, it's no wonder %name% was selected as %townname%'s watchwoman. | %name% was assigned to watchman duty as punishment for falling asleep during the day. Cursed to a dark, and lonely service in the local militia. | %name% was forced into the duty of night watchman as a punishment after being accused for a string of night robberies within %townname%.} {Living a quiet life in the night became quite a lonely and soul crushing experience for %name%. They sought something more, hanging up their lantern and looking to join a band of wandering mercenaries. | After falling asleep at an inopportune time, which ended up with two children being kidnapped right out of their homes. %name% sought to escape persecution for the failure in any way they could. | After a string of haunting visions in the night, %name% found themselves unable to cope with such. Resigning immediately and looking for a new avenue of employment.} {Night watchman has molded them into a pale and wiry figure. But still a somewhat capable fighter. | With all the horrors that stalk the night, %name% seems like a fitting member to keep around. | %name% looks like they haven't slept in days. But they assure you they get plenty of rest, and their odd sleep patterns will not be an issue. | %name%'s keen eyes will be /very/ useful in the coming days. Having someone to watch you while you sleep is a blessing considering what roams in the dark.}"
-        ru = ""
+        ru = "{%name% никогда не боялся ночи, и жизненный путь привёл его к роли ночного стража. | Бледная кожа и налитые кровью глаза — у %name% типичная 'внешность' ночного стража. | %name% несёт на плече старый фонарь, привязанный к палке. На лице — жуткая ухмылка, пока он сверлит вас взглядом. | С таким зычным голосом и зоркими глазами неудивительно, что %name% выбрали ночной стражницей в %townname%. | %name% назначили в ночную стражу в наказание за то, что он заснул днём. Так он был обречён на тёмную и одинокую службу в местном ополчении. | %name% заставили служить ночным стражником в наказание после того, как его обвинили в череде ночных краж в %townname%.} {Тихая ночная жизнь обернулась для %name% горьким одиночеством, выматывающим душу. Он искал большего, поэтому повесил фонарь на гвоздь и решил примкнуть к бродячему отряду наёмников. | После того как он заснул в самый неподходящий момент и двух детей похитили прямо из их домов, %name% пытался любым способом избежать преследования за этот провал. | После череды преследующих его ночных видений %name% больше не мог с этим мириться. Он тут же уволился и стал искать новый путь заработка.} {Ночная стража вылепила из него бледную и жилистую фигуру. Но драться он всё ещё более-менее способен. | Со всеми ужасами, что рыщут по ночам, %name% кажется подходящим членом отряда. | Кажется, %name% не спал несколько дней. Но он уверяет, что отдыхает вдоволь и что его странный режим сна не станет проблемой. | Зоркие глаза %name% будут /очень/ полезны в ближайшие дни. Иметь кого-то, кто последит за вами, пока вы спите, — настоящее благо, учитывая, что бродит в темноте.}"
     }
     // context: legend_nightwatch_background.onBuildDescription
     {
         en = "{Never one to fear the night, %name%'s path in life lead them to the mantle of watchman. | With pale skin and bloodshot eyes, %name% carries the 'look' of a night watchman. | %name% carries an old lantern attached to a stick over their shoulder. An eerie smile on their face as they stare you down. | With their bellowing voice and keen eyes, it's no wonder %name% was selected as %townname%'s watchman. | %name% was assigned to watchman duty as punishment for falling asleep during the day. Cursed to a dark, and lonely service in the local militia. | %name% was forced into the duty of night watchman as a punishment after being accused for a string of night robberies within %townname%.} {Living a quiet life in the night became quite a lonely and soul crushing experience for %name%. They sought something more, hanging up their lantern and looking to join a band of wandering mercenaries. | After falling asleep at an inopportune time, which ended up with two children being kidnapped right out of their homes. %name% sought to escape persecution for the failure in any way they could. | After a string of haunting visions in the night, %name% found themselves unable to cope with such. Resigning immediately and looking for a new avenue of employment.} {Night watchman has molded them into a pale and wiry figure. But still a somewhat capable fighter. | With all the horrors that stalk the night, %name% seems like a fitting member to keep around. | %name% looks like they haven't slept in days. But they assure you they get plenty of rest, and their odd sleep patterns will not be an issue. | %name%'s keen eyes will be /very/ useful in the coming days. Having someone to watch you while you sleep is a blessing considering what roams in the dark.}"
-        ru = ""
+        ru = "{%name% никогда не боялся ночи, и жизненный путь привёл его к роли ночного стража. | Бледная кожа и налитые кровью глаза — у %name% типичная 'внешность' ночного стража. | %name% несёт на плече старый фонарь, привязанный к палке. На лице — жуткая ухмылка, пока он сверлит вас взглядом. | С таким зычным голосом и зоркими глазами неудивительно, что %name% выбрали ночным стражем в %townname%. | %name% назначили в ночную стражу в наказание за то, что он заснул днём. Так он был обречён на тёмную и одинокую службу в местном ополчении. | %name% заставили служить ночным стражником в наказание после того, как его обвинили в череде ночных краж в %townname%.} {Тихая ночная жизнь обернулась для %name% горьким одиночеством, выматывающим душу. Он искал большего, поэтому повесил фонарь на гвоздь и решил примкнуть к бродячему отряду наёмников. | После того как он заснул в самый неподходящий момент и двух детей похитили прямо из их домов, %name% пытался любым способом избежать преследования за этот провал. | После череды преследующих его ночных видений %name% больше не мог с этим мириться. Он тут же уволился и стал искать новый путь заработка.} {Ночная стража вылепила из него бледную и жилистую фигуру. Но драться он всё ещё более-менее способен. | Со всеми ужасами, что рыщут по ночам, %name% кажется подходящим членом отряда. | Кажется, %name% не спал несколько дней. Но он уверяет, что отдыхает вдоволь и что его странный режим сна не станет проблемой. | Зоркие глаза %name% будут /очень/ полезны в ближайшие дни. Иметь кого-то, кто последит за вами, пока вы спите, — настоящее благо, учитывая, что бродит в темноте.}"
     }
     // FILE: scripts\skills\backgrounds\legend_pilgrim_background.nut
     // context: legend_pilgrim_background.create.m.BackgroundDescription
     {
         en = "Dirty and tired, these disciples of the old gods look for clarity and power in their teachings."
-        ru = ""
+        ru = "Грязные и усталые, эти последователи старых богов ищут ясности и силы в их учении."
     }
     // context: legend_pilgrim_background.create.m.GoodEnding
     {
         en = "%name% began %their% journey with you as a victim of circumstance, at odds with the rest of the world in %their% newfound predicament. Although they were not paid much %name% continued to spread your teachings to all who would listen. Seasons from then %they% would join the same holy order after it's monastery was burned down, setting out with like minded companions as a crusader."
-        ru = ""
+        ru = "%name% начал свой путь с вами жертвой обстоятельств, в разладе со всем миром из-за своего нового положения. Хотя платили ему немного, %name% продолжал нести ваше учение всем, кто готов был слушать. Спустя несколько сезонов он вступил в тот самый святой орден, после того как сожгли монастырь ордена, и отправился в крестовый поход с единомышленниками."
     }
     // context: legend_pilgrim_background.create.m.BadEnding
     {
         en = "With your retirement from the company, %name% set out to spread the word of your teachings. Many did not take kindly to %their% words and often found %themselves% driven out of towns and into the wilderness. After one such instance %name% took shelter in an abandoned crypt, which quickly turned out to not be abandoned at all..."
-        ru = ""
+        ru = "После вашего ухода из отряда %name% отправился разносить слово вашего учения. Многие недобро встречали его речи, и его часто выгоняли из городов в глушь. После одного такого случая %name% укрылся в заброшенном склепе, который, как быстро выяснилось, был вовсе не заброшен..."
     }
     // context: legend_pilgrim_background.create.m.Titles
     {
         en = "the Holy"
-        ru = ""
+        ru = "Святой"
     }
     // context: legend_pilgrim_background.create.m.Titles
     {
         en = "the Martyr"
-        ru = ""
+        ru = "Мученик"
     }
     // context: legend_pilgrim_background.create.m.Titles
     {
         en = "the Devout"
-        ru = ""
+        ru = "Благочестивый"
     }
     // context: legend_pilgrim_background.create.m.Titles
     {
         en = "the Zealous"
-        ru = ""
+        ru = "Ревностный"
     }
     // context: legend_pilgrim_background.getTooltip.ret.push().text
     {
         en = "No morale check triggered for non-pilgrim allies upon dying"
-        ru = ""
+        ru = "При смерти не вызывает проверку боевого духа у союзников, не являющихся паломниками"
     }
     // context: legend_pilgrim_background.onBuildDescription
     {
         en = "{%name% has walked long and hard to almost all the holy sites. | As a shepherd's wife of a rural farm out in the hinterlands, %name% often dealt with trespassers. One day a budding necromancer and his three apprentices took the farm for herself. Her husband was slain and still wanders someplace between the world of the living and the dead. Ever since %name% has been looking for a way to avenge her husband's death and purge the land of the undead. | A fight with an innkeeper over the rates that they were charging for beds quickly escalated into a brawl. After the night watch broke up and took all of %name%'s crowns for 'services', they did what they could to find safe passage to her last designation. Thats where you come in. | A northerner with a hefty and well known family name marked %name% as a target the moment they set foot on the road alone with little more than a staff and good intentions. Bandits quickly descended upon her. Without passes and forms to prove her status as a pilgrim %name% had all but given up hope of ever getting out on the road again. | %name% talks at great lengths about her vocation as a missionary and woman of god. However a large stash of valuables they accumulate leads to to believe something more sinister is afoot.}"
-        ru = ""
+        ru = "{%name% долго и упорно странствовала почти по всем святым местам. | Будучи женой пастуха на глухой ферме в захолустье, %name% часто имела дело с нарушителями границ. Однажды начинающий некромант со своими тремя подмастерьями захватили ферму себе. Её мужа убили, и он до сих пор бродит где-то между миром живых и мёртвых. С тех пор %name% ищет способ отомстить за смерть мужа и очистить землю от нежити. | Ссора с трактирщиком из-за платы за ночлег быстро переросла в драку. После того как ночная стража разняла дерущихся и забрала все кроны %name% за 'услуги', она сделала всё возможное, чтобы безопасно добраться до места своего последнего назначения. Тут-то и появляетесь вы. | Северянин с громкой и знатной фамилией выбрал %name% мишенью, как только она ступила на дорогу одна, имея при себе лишь посох и добрые намерения. Разбойники быстро напали на неё. Без пропусков и бумаг, подтверждающих её статус паломницы, %name% уже почти потеряла надежду когда-либо снова выйти на дорогу. | %name% пространно рассказывает о своём призвании миссионерки и женщины божьей. Однако крупный запас ценностей, который она накапливает, заставляет подозревать нечто более зловещее.}"
     }
     // context: legend_pilgrim_background.onBuildDescription
     {
         en = "{%name% has walked long and hard to almost all the holy sites. | As a farmhand in an orchard around the border towns of the south and north %name% lived a peaceful life until a throng of ancient dead swept through the village and burnt everything to the ground. Ever since a fire has burned in his heart to clean the land of the dead that still walk the earth. | Once a billman in service to a local lord, %name% quickly fell out of service when said lord was drowned in the river by an angry mob. Now with a target painted on his back, %name% tries to blend in to the crowd as a pilgrim. They say they always wanted to give 'this holy lark' a 'fair shake' anyway. | Born a bastard to a local lord, %name% lived most of his life in the countryside as a farmhand. One day a messenger arrived, escorted by a dozen or so footmen 'requesting' that they come pay respects to a new lord of the land. Sensing a trap %name% made a break for it and spends his time far away from the nobility as possible. | %name% is lucky to be alive, if the tales are true then they are one of the few survivors of a small hamlet in the north swarming with undead. A local necromancer has since seized the hamlet for himself. Wanting to do more and reclaim his home, he now searches for the wisdom of the old gods to fight back.}"
-        ru = ""
+        ru = "{%name% долго и упорно странствовал почти по всем святым местам. | Работая батраком в саду близ пограничных городков между югом и севером, %name% жил мирно, пока толпа древних мертвецов не прошла по деревне и не сожгла всё дотла. С тех пор в его сердце горит огонь — очистить землю от ходячих мертвецов. | Некогда билльмен на службе у местного лорда, %name% быстро лишился места, когда разъярённая толпа утопила этого лорда в реке. Теперь с мишенью на спине %name% пытается затесаться в толпу под видом паломника. Он говорит, что всё равно всегда хотел 'по-честному испробовать эту святую авантюру'. | Рождённый бастардом местного лорда, %name% провёл большую часть жизни в деревне, работая батраком. Однажды прибыл гонец в сопровождении дюжины пеших воинов с 'просьбой' явиться и засвидетельствовать почтение новому господину земли. Почуяв ловушку, %name% пустился наутёк и теперь держится подальше от знати. | %name% повезло остаться в живых: если рассказы правдивы, он один из немногих выживших в маленькой северной деревушке, кишащей нежитью. Местный некромант с тех пор захватил деревню себе. Желая сделать больше и вернуть родной дом, %name% теперь ищет мудрости старых богов, чтобы дать отпор.}"
     }
     // FILE: scripts\skills\backgrounds\legend_preserver_background.nut
     // context: legend_preserver_background.create.m.BackgroundDescription
     {
         en = "Preservers practice the art of anatomy over resurrection - taking a more scientific approach to how dead things work."
-        ru = ""
+        ru = "Хранители занимаются искусством анатомии, а не воскрешения, и подходят к тому, как устроены мёртвые, более научно."
     }
     // context: legend_preserver_background.create.m.GoodEnding
     {
         en = "As time went on, %name% found work not too far from where they once grew up. The local village needed a new herbalist to heal the sick and tend to the wounded coming back from the wars. %name% occasionally recognised some of the casualties that ended up in her hut as a few of those who got away in the past. Thankfully they did not have the same attention to detail."
-        ru = ""
+        ru = "Шло время, и %name% нашла работу неподалёку от места, где выросла. Местной деревне требовалась новая травница, чтобы лечить больных и ухаживать за ранеными, возвращавшимися с войн. Время от времени %name% узнавала среди пострадавших, попавших в её лачугу, некоторых из тех, кто когда-то ускользнул от неё. К счастью, они не отличались такой же внимательностью к деталям."
     }
     // context: legend_preserver_background.create.m.BadEnding
     {
         en = "%name% continued to move with the company for some time. As time went on their interest in the sciences around the dead shifted more from the living and further towards the dead. Living in a graveyard with a few puppets for company, %name% was eventually subdued and burnt at the stake by a mercenary company sent to clear the graveyard."
-        ru = ""
+        ru = "%name% ещё некоторое время продолжала двигаться вместе с отрядом. Шло время, и её интерес к наукам о мёртвых всё больше уходил от живых и обращался к мёртвым. Живя на кладбище в компании нескольких марионеток, %name% в конце концов была усмирена и сожжена на костре отрядом наёмников, посланным очистить кладбище."
     }
     // context: legend_preserver_background.onBuildDescription
     {
         en = "{After being raised as a peasant girl in a backwater town, %name% took a shine to gathering herbs with their mother. | %name% did not get far in later life, often failing to gather what was asked of her by local herbalists. | %name% became more interested in how to kill rather than heal, which lead to them being run out of the village as a young girl after exhuming a fresh grave. | %name% wandered far and wide, often around %randomtown% until they had an outbreak of living dead from the nearby graveyard. | After being led into the forest and left to die by her parents, %name% found a local Hexe hiding amonst the ruins of an old hut. The tale goes that %name% slew the hag by pushing her into her own boiling pot. Like anyone would believe that.} {Regardless of their path, all roads led to %name% discovering a lone necromancer on the road. Who offered to take her in and teach her how to reach her full potential.}"
-        ru = ""
+        ru = "{С детства росшая крестьянской девочкой в захолустном городке, %name% пристрастилась к сбору трав вместе с матерью. | В дальнейшей жизни %name% не преуспела: ей часто не удавалось собрать то, что у неё просили местные травники. | %name% стала больше интересоваться тем, как убивать, а не лечить, из-за чего её, ещё девочкой, выгнали из деревни, когда она раскопала свежую могилу. | %name% бродила далеко и широко, часто около %randomtown%, пока там не вспыхнула эпидемия живых мертвецов с ближайшего кладбища. | После того как родители завели её в лес и оставили умирать, %name% обнаружила местную ведьму, прячущуюся среди развалин старой хижины. Говорят, %name% убила старуху, столкнув её в собственный кипящий котёл. Будто кто-то в это поверит.} {Как бы ни лежал её путь, все дороги привели %name% к одинокому некроманту на тракте. Он предложил приютить её и научить раскрыть весь её потенциал.}"
     }
     // FILE: scripts\skills\backgrounds\legend_puppet_background.nut
     // context: legend_puppet_background.create.m.BackgroundDescription
     {
         en = "A corpse in varying forms of decay. While slow on the uptake, it makes for a frightening opponent to most. You can also pick any name you like!"
-        ru = ""
+        ru = "Труп в той или иной степени разложения. Хоть он и тугодум, для большинства он — пугающий противник. А ещё ему можно дать любое имя на ваш вкус!"
     }
     // context: legend_puppet_background.create.m.GoodEnding
     {
         en = "There is no beginning or end for %name%. Like any feral animal %they% simply wander around - occasionally following hordes of like minded dead, being adopted by a new master and slain, only to get back up again and wander some more. %name% repeats this cycle until one day the blow will be fatal. Is this a curse of a blessing? To cheat death is such a manner many would kill for. But %name% does not care. There is only hunger."
-        ru = ""
+        ru = "Для %name% нет ни начала, ни конца. Как всякий дикий зверь, он просто бродит вокруг — иногда идёт следом за ордами таких же мертвецов, обретает нового хозяина и погибает, лишь чтобы снова подняться и бродить дальше. %name% повторяет этот круг, пока однажды удар не станет смертельным. Проклятие это или благословение? Обмануть смерть таким образом многие готовы были бы убить. Но %name% всё равно. Есть только голод."
     }
     // context: legend_puppet_background.onBuildDescription
     {
         en = "{Where %name% comes from is a mystery - %their% original name has been lost to time or washed away on an ancient gravestone far, far away. | Who this creature one was matters little. %They% serve and obey. That is all that matters. | This one is marked with cuts and nail marks, and still surprisingly fresh. | Come rain, snow or sandstorm %name% happily goes where %they% please. A truely free soul in a world of toil and dispair. If the world had more people like %name%, it would be a much better place. | This one is marked with stab wounds and cuts across %their% whole body. Many of which seem ancient in origin. | %name% is marked with wounds, many of which are fatal but have been carefully stitched shut or cauterized - suggesting that at some point, someone cared for this poor fark after death. Who the caretaker was will forever be a mystery however. | This one seems a little older than most, with barely any forms of battle damage across its carcass. Maybe this one died in a peaceful manner? Such things are rare in this world. | This one bares little evidence of a violent death, save for the noose marks around its throat. | With the rampant war and famile across the land, corpses like %name% turn up in droves these days. Mass graves remain uncovered, graveyards barely watched over. Perfect marketplaces to hone the dark arts. | The war of many names created a treaure trove of unliving recruits for necromancers. %name% is one such product of the conflict, seeminly a little more astute and reactive to orders than the average corpse - not that expectations are set very high or anything... | This one was bound and thrown into a river, however the main cause of death seems to be the dozens of arrows pocked across its body. The work of poachers, bored brigands or a vengeful feud come to an end.}{ Don't let the exterior fool you, when fresh game is involved %name% acts with sudden alacrity unbecoming %their% form. | The presence of anything living will drive this animal into a frenzy, no matter the size. | This corpse also comes with a small satchel of rusted coins, which are going to waste in %their% current state. You are sure it won't miss %them% anyway... | %name% lazily swings a rusted shortsword around as %they% plod aimlessly. | %name% is a fitting name, don't you think? It captures the struggle of this creature well. | While undead, these creatures are more like wild animals than brutal killers. | You poke %name% on what remains of its arm. It turns to look at you, then moves past you to chase a stray dog. You like this one. | %name% is still covered in clods of earth, sand and what else. This also gives you an idea... | The lifeless stare still takes some getting used to. The harder you look the more it feels like something is still in there. Something still human...} {You wonder how long it would take to teach this corpse to best a knight in battle. On second thoughts you aren't sure if you have that much time. | A victim of violence, %name% seems eager to continue the cycle of suffering. Perfect. | While clumsy, this create will make a fine addition to any collector looking to bulk out %their% macabre hobby. | You get the impression %name% would've been an interesting person to know when %they% were alive. Oh well. | A victim of murder, lyncing or witchcraft, maybe %name% was just in the wrong place at the wrong time? | %name% almost seems to enjoy %their% new existance in unlife. | After all, who needs tiring muscles, decent pay and moments of sheer panic? Not this one. | Weathered and beaten, this one will make a fine addition to the collection. | Sometimes you feel guilty to treat these creatures as personal servants.} {Despite everything, the body is willing and the flesh is weak. But you get the impression this won't be a problem. | You jokingly hand the corpse a contract, and it looks at the parchment with some familiarity... | While cheap labour, you really hope you don't need to scrub out any armour it might end up wearing. | You push %name% and it manages to stay standing, which is more impressive than it sounds by walking corpse standards. | But with sharp teeth like that, who needs weapons? | %name% drops to %their% knees and attempts to eat the critters crawling in the dirt. This will be a long and fruitful relationship. | If anything, %name% will make a decent pack mule for all the things you don't want to carry. | The poor thing looks hungry. | On second thought, maybe %name% isn't memorable enough. Surely you can do better...}"
-        ru = ""
+        ru = "{Откуда взялся %name% — загадка: его настоящее имя стёрло время или смыло с древнего надгробия где-то далеко-далеко. | Кем было это существо когда-то, неважно. Оно служит и повинуется. Только это и важно. | Этот весь в порезах и царапинах от ногтей и, на удивление, всё ещё свеж. | Дождь, снег или песчаная буря — %name% с радостью идёт, куда пожелает. Поистине свободная душа в мире тяжкого труда и отчаяния. Было бы в мире больше таких, как %name%, он стал бы куда лучше. | Этот покрыт колотыми ранами и порезами по всему телу. Многие из них, похоже, очень древние. | %name% покрыт ранами, многие из которых смертельны, но их аккуратно зашили или прижгли — значит, когда-то кто-то позаботился об этом бедняге после смерти. Кем был тот попечитель, навсегда останется тайной. | Этот выглядит чуть старше остальных, а на его теле почти нет боевых повреждений. Может, он умер мирно? Такое в этом мире редкость. | Этот почти не носит следов насильственной смерти, если не считать следов петли на шее. | Из-за повсеместных войн и голода трупы вроде %name% теперь попадаются целыми грудами. Братские могилы остаются непогребёнными, за кладбищами почти не следят. Идеальные рынки для оттачивания тёмных искусств. | Война многих имён создала для некромантов настоящий клад из неживых рекрутов. %name% — один из порождений этого конфликта, по-видимому, чуть более смышлёный и отзывчивый на приказы, чем средний труп, — не то чтобы требования были очень высоки... | Этого связали и бросили в реку, однако главной причиной смерти, похоже, стали десятки стрел, усеявших всё тело. Работа браконьеров, скучающих разбойников или чья-то кровавая месть, подошедшая к концу.}{ Не дайте внешности себя обмануть: когда поблизости есть свежая добыча, %name% действует с внезапной прытью, не присталой его облику. | Присутствие любого живого существа, какого бы размера оно ни было, вгоняет этого зверя в исступление. | При этом трупе имеется небольшой мешочек ржавых монет, которые в его нынешнем состоянии только пропадают зря. Уверены, он всё равно по ним не заплачет... | %name% лениво размахивает ржавым коротким мечом, бесцельно бредя вперёд. | %name% — подходящее имя, не правда ли? Оно хорошо отражает борьбу этого существа. | Хотя они нежить, эти создания больше похожи на диких зверей, чем на жестоких убийц. | Вы тыкаете %name% в то, что осталось от его руки. Он оборачивается, смотрит на вас, а затем проходит мимо, погнавшись за бродячей собакой. Этот вам нравится. | %name% всё ещё покрыт комьями земли, песка и мало ли чего ещё. Это тоже наводит на мысль... | К этому безжизненному взгляду всё ещё трудно привыкнуть. Чем дольше смотришь, тем сильнее кажется, что там всё ещё что-то есть. Что-то ещё человеческое...} {Вы задумываетесь, сколько времени понадобится, чтобы научить этот труп побеждать в бою рыцаря. Впрочем, вы не уверены, что у вас столько времени есть. | Жертва насилия, %name% словно жаждет продолжить круговорот страданий. Прекрасно. | Хоть он и неуклюж, это создание станет отличным пополнением коллекции любого собирателя, желающего расширить своё мрачное хобби. | У вас складывается впечатление, что при жизни %name% был бы интересным человеком. Ну что ж. | Жертва убийства, самосуда или колдовства — может, %name% просто оказался не в том месте и не в то время? | Кажется, %name% почти наслаждается своим новым существованием в нежизни. | В конце концов, кому нужны усталые мышцы, приличное жалованье и мгновения нескончаемой паники? Точно не этому. | Потрёпанный и битый, этот станет отличным пополнением коллекции. | Иногда вы чувствуете вину, обращаясь с этими созданиями как с личными слугами.} {Несмотря ни на что, тело готово, а плоть слаба. Но, кажется, вас это не обеспокоит. | Вы в шутку протягиваете трупу контракт, и он смотрит на пергамент с некоторой узнаваемостью... | Хоть это и дешёвая рабочая сила, вы очень надеетесь, что вам не придётся отскребать доспех, который он, возможно, наденет. | Вы толкаете %name%, и он умудряется устоять — для ходячего трупа это впечатляет сильнее, чем звучит. | Но с такими острыми зубами кому нужно оружие? | %name% падает на колени и пытается съесть букашек, ползающих в грязи. Это будут долгие и плодотворные отношения. | В любом случае %name% станет неплохим вьючным мулом для всего, что вы не хотите тащить сами. | Бедняга выглядит голодным. | С другой стороны, может, %name% недостаточно запоминающееся имя. Уверены, вы придумаете получше...}"
     }
     // FILE: scripts\skills\backgrounds\legend_puppet_master_background.nut
     // context: legend_puppet_master_background.create.m.BackgroundDescription
     {
         en = "Puppet masters are warlocks in training. While they do not understand the raising or preservation of the dead, they do excel at controlling them."
-        ru = ""
+        ru = "Мастера марионеток — это чернокнижники в обучении. Хотя они не понимают, как поднимать или сохранять мёртвых, зато отлично умеют ими управлять."
     }
     // context: legend_puppet_master_background.create.m.GoodEnding
     {
         en = "%name% continued to practice their control over immortal objects for some time after mastering the basics from their time with the company. Given time they slowly strayed further and further from mortal company and surrounded themselves with marionettes of their own making — it didn't take long for them to muster a court of silent friends and comrades that agreed with their every word and whim. %name% had found a place where they could belong, even if the road to get here was paved with darker intentions."
-        ru = ""
+        ru = "Освоив основы за время службы в отряде, %name% ещё какое-то время продолжал упражняться в управлении бессмертными созданиями. Со временем он всё дальше и дальше отходил от общества смертных и окружал себя марионетками собственного изготовления — не прошло много времени, как он собрал вокруг себя двор безмолвных друзей и товарищей, соглашавшихся с каждым его словом и прихотью. %name% нашёл место, которому мог принадлежать, пусть дорога сюда и была вымощена более тёмными намерениями."
     }
     // context: legend_puppet_master_background.create.m.BadEnding
     {
         en = "%name% gradually detached from reality as their powers grew, forming their own as the world around them fell apart. Living or dead — it no longer mattered to him. %name% left quietly one night with a small group of his puppets, only to realise that when you are cold and alone, a brutal overseer has few friends when he needs them most."
-        ru = ""
+        ru = "По мере роста сил %name% постепенно отрывался от реальности, создавая собственную, пока окружающий мир разваливался. Живые или мёртвые — ему было уже всё равно. Однажды ночью %name% тихо ушёл с небольшой группой своих марионеток и лишь потом понял, что, когда тебе холодно и одиноко, у жестокого надзирателя мало друзей, когда они нужнее всего."
     }
     // context: legend_puppet_master_background.create.m.Titles
     {
         en = "the Schemer"
-        ru = ""
+        ru = "Интриган"
     }
     // context: legend_puppet_master_background.create.m.Titles
     {
         en = "the Director"
-        ru = ""
+        ru = "Распорядитель"
     }
     // context: legend_puppet_master_background.onBuildDescription
     {
         en = "{Chronically lazy, %name% was the son of a noble that had little interest in fencing, archery or diplomacy. They instead preferred to watch people move around like little ants from up high and command them as if they were the gilder themselves. | When a political rival ousted their father from power, %name% was forced into exile. | %name% was born a titan of a baby, already outmatching his siblings in strength and size. His natural gifts were never put to much use however. | %name% never had much discipline as a child, they would frequently cause mischief around their father's' estate. They discovered their dark gifts on accident while poking a living corpse trapped in the arches of the watermill, and the rest just fell into place. | %name% never understood why everyone was running around and so angry all the time. To them life is about relaxation and enjoying things, even if that involves having a small army of shuffling corpses to bring you drinks and clear the weeds from the herb garden. | %name% discovered their gifts early into their development. At first it was an accident involving a stray dog, but that experience quickly grew into an art form for %name% until they were exiled for their interests. | %name% was a child without a purpose. Born into nobility they spent their days as a child crushing ants and poking dead animals in the courtyard. Nothing interested %name% until they met an old man performing macabre tricks for the royal court...} {%name% always considered the old master to be their true father. With the death of the master the lowly pupil feels like a dark light has been extinguished from the world. Is it truly worth going on anymore?}"
-        ru = ""
+        ru = "{Хронически ленивый %name% был сыном дворянина, не проявлявшим интереса ни к фехтованию, ни к стрельбе из лука, ни к дипломатии. Вместо этого он предпочитал наблюдать сверху за людьми, снующими, как муравьишки, и повелевать ими, словно сам был Златоликим. | Когда политический соперник сверг его отца с трона, %name% был вынужден уйти в изгнание. | %name% родился настоящим титаном-младенцем и уже превосходил братьев и сестёр силой и размером. Однако его природные дарования так и не нашли большого применения. | В детстве у %name% не было особой дисциплины: он часто шалил в имении отца. Свои тёмные способности он открыл случайно, когда тыкал палочкой живой труп, застрявший в арках водяной мельницы, а дальше всё пошло само собой. | %name% никак не мог понять, почему все вокруг вечно бегают и так злятся. Для него жизнь — это отдых и удовольствие, даже если для этого нужна небольшая армия шаркающих трупов, приносящих напитки и выпалывающих сорняки в травяном саду. | %name% открыл свои дарования ещё в раннем возрасте. Поначалу это была случайность с бродячей собакой, но этот опыт быстро превратился для него в настоящее искусство, пока за свои интересы он не был изгнан. | %name% был ребёнком без цели. Родившись в знатной семье, он проводил дни, давя муравьёв и тыкая в мёртвых животных во дворе. Ничто не интересовало %name%, пока он не встретил старика, показывавшего мрачные фокусы при королевском дворе...} {%name% всегда считал старого мастера своим настоящим отцом. Со смертью мастера ничтожный ученик чувствует, будто в мире погас тёмный свет. Стоит ли вообще жить дальше?}"
     }
     // FILE: scripts\skills\backgrounds\legend_reanimator_background.nut
     // context: legend_reanimator_background.create.m.BackgroundDescription
     {
         en = "Summoners practice raising the dead from the earth, what they do after that is anyone's guess..."
-        ru = ""
+        ru = "Призыватели упражняются в искусстве поднимать мёртвых из земли; а что они делают потом — остаётся только гадать..."
     }
     // context: legend_reanimator_background.create.m.GoodEnding
     {
         en = "%name% continued to look for a cure to their ailments after you left the company. A few years later they would wander into the woods and meet a witch who was more than happy to help at the cost of some protection. %name% and the witch lived out most of their lives away from prying eyes, surrounded by ever shifting rings of undead patrolling the perimiter."
-        ru = ""
+        ru = "После вашего ухода из отряда %name% продолжал искать лекарство от своих хворей. Несколько лет спустя он забрёл в лес и встретил ведьму, которая с радостью согласилась помочь в обмен на некоторую защиту. %name% и ведьма прожили большую часть жизни вдали от любопытных глаз, в окружении вечно сменяющихся колец нежити, патрулирующих периметр."
     }
     // context: legend_reanimator_background.create.m.BadEnding
     {
         en = "Seeing their affliction as a permanent problem that wouldn't go away, %name% split from the company shorting after your departure. They took a different approach and looked for cures closer to the grave, allowing a puppet of their own correction to bite them. Upon taking their own life shortly after, %name% did not rise as coherent as they intended - instead as a spectator to their own body's actions. They remained trapped and decaying until a mercenary company cut them down outside of a nameless hamlet."
-        ru = ""
+        ru = "Сочтя свой недуг вечной, неискоренимой напастью, %name% покинул отряд вскоре после вашего ухода. Он пошёл иным путём и стал искать исцеления ближе к могиле, позволив укусить себя марионетке собственного изготовления. Вскоре после этого он покончил с собой, но восстал не таким разумным, как рассчитывал, — лишь зрителем действий собственного тела. Он оставался в ловушке и гнил, пока отряд наёмников не прикончил его у безымянной деревушки."
     }
     // context: legend_reanimator_background.create.m.Titles
     {
         en = "the Raiser"
-        ru = ""
+        ru = "Воскреситель"
     }
     // context: legend_reanimator_background.create.m.Titles
     {
         en = "the Summoner"
-        ru = ""
+        ru = "Призыватель"
     }
     // context: legend_reanimator_background.onBuildDescription
     {
         en = "{Born sick and lame, %name% grew up in %randomtown% not far from the frozen north. Their sickness often caused them to be shunned by their own community and they quickly turned to the gravestones as a means to keep company. | By curious gift or freak of nature, %name% discovered that they could make arms, fingers and toes of corpses twitch from the corpses of the mass graves in their village. The first step on the road to where they are now. | %name% attempts to hide their face and skin as much as possible. Their skin is pocked with rashes and weeping sores that never heal. Once blood starts to flow from their body, it never stops. | %name% has always had an affinity with the dead. They do not attack him and often gravitate towards his presence. Controlling them has proved difficult however. | %name% coughs and wheezes with every other breath, almost as if they were treading the line closer between life and death than anyone else would be able to manage. | %name% could easily manipulate the dead from a young age and would often visit the mass graves left by soldiers outside of town. | %name% was chronically ill as a child and continues to be so. Their condition forced them out of society and they spent many an evening talking to the hanged men outside of town.} {%name% only had one outcome in life - to serve a greater necromancer. He found %name% taking shelter in an old ruin outside of %randomtown%. Whatever he saw, it had potential.}"
-        ru = ""
+        ru = "{Рождённый больным и хромым, %name% вырос в %randomtown% недалеко от студёного севера. Из-за болезни община часто сторонилась его, и он быстро пристрастился к обществу надгробий. | Волею странного дара или причуды природы %name% обнаружил, что может заставлять дёргаться руки, пальцы и ступни трупов из братских могил своей деревни. Первый шаг на пути к тому, кем он стал теперь. | %name% старается как можно сильнее скрывать лицо и кожу. Его кожа покрыта сыпью и сочащимися язвами, которые никогда не заживают. Стоит крови начать течь из его тела — и она уже не остановится. | %name% всегда имел сродство с мёртвыми. Они не нападают на него и часто тянутся к его присутствию. Однако управлять ими оказалось непросто. | %name% кашляет и хрипит на каждом втором вдохе, словно подошёл ближе к грани между жизнью и смертью, чем кто-либо ещё способен выдержать. | %name% с ранних лет легко управлялся с мёртвыми и часто наведывался к братским могилам, оставленным солдатами за городом. | %name% с детства страдал хронической болезнью и страдает по сей день. Его состояние вынудило его покинуть общество, и он проводил многие вечера, беседуя с повешенными за городом.} {%name% было уготовано лишь одно поприще в жизни — служить более могущественному некроманту. Тот нашёл %name% укрывающимся в старых развалинах под %randomtown%. Что бы он ни увидел, в этом был потенциал.}"
     }
     // FILE: scripts\skills\backgrounds\legend_seer_background.nut
     // context: legend_seer_background.create.m.Titles
     {
         en = "the Cunning"
-        ru = ""
+        ru = "Хитрая"
     }
     // context: legend_seer_background.create.m.Titles
     {
         en = "the White"
-        ru = ""
+        ru = "Белая"
     }
     // context: legend_seer_background.create.m.Titles
     {
         en = "the Curse Lifter"
-        ru = ""
+        ru = "Снимающая проклятие"
     }
     // context: legend_seer_background.create.m.Titles
     {
         en = "the Conjurer"
-        ru = ""
+        ru = "Чародейка"
     }
     // context: legend_seer_background.create.m.Titles
     {
         en = "the Witch"
-        ru = ""
+        ru = "Ведьма"
     }
     // context: legend_seer_background.create.m.Titles
     {
         en = "the Wise Woman"
-        ru = ""
+        ru = "Ведунья"
     }
     // context: legend_seer_background.create.m.Titles
     {
         en = "the Evoker"
-        ru = ""
+        ru = "Воплотительница"
     }
     // context: legend_seer_background.onBuildDescription
     {
         en = "{ %name% is a knower of the wise ways. |  %name% carries a distant look, as if distracted by otherworldly events. | %name%'s face is seems lined by years | Not much is known about %name%, but she is said to know the secret ways. | Wherever there is a birth, %name% makes an appearance to guide the mother. | The brooches on %name%'s cloak seem to swirl and dance like midnight in a jug. | %name%'s hands are rare to see, only coming out as if to portray the feelings of a face which lies hidden deep in its hood. | %name%'s eyes could be mistaken for a cat's one day and for a blind man's the next.} {Little is known of their history | their past i but a mystery to most. | Some say they traveled deep into the northern foothills, returning with unspoken knowledge. | Ostensibly, the cunning ways are their heritage, or so it seems. | Their past is kept from all. Maybe it's just uninteresting, or maybe just the opposite. | One rumor says she traveled the land as a spellweaver. | Rumors of magic surround the woman, though some incredulous cynics are hardly impressed. | One rumor is that she was a conman, and another is that she's a sorcerer. You're not sure which you prefer. | With rumors of dark arts being practiced once more, the woman's magical proclamation just might be true. | Some say she eats toads for breakfast and black cats for dinner.} {You ask %name% a lot of questions, but through some handwaves and nods, you realize you have forgotten her answers. Or did you ask the questions at all? | %name% produces a dove from her sleeve. An old trick that fancies no one - until it turns in the air, returning to her as a crow. | %name% has shown the ability to shoot smoke from her mouth. It's not fire, but it's close, and has people talking in hushed tones. | %name% floats a gold coin into the air. An amazing display that leaves the woman too tired to attempt it again. | Predictions of the weather are common, but %name% is unusually accurate with her own. | %name% asks to read your palms. You decline. Her presence alone is as close as you're willing to go. | %name% suggests that the stars are a roadmap to another world. She seems to know a lot about the heavens above. | %name% suggests that the heavens above are in fact just endless streams of beings, continuing on for eons. What a jest! | %name% points to one star in the sky and seems to suggest that is where she came from. You don't ask for a clarification on the matter.}"
-        ru = ""
+        ru = "{ %name% — сведущая в мудрых путях. | У %name% отрешённый взгляд, словно её отвлекают события из иного мира. | Лицо %name%, кажется, изборождено годами. | О %name% известно немного, но говорят, что она знает тайные тропы. | Где бы ни происходили роды, %name% появляется, чтобы направить мать. | Броши на плаще %name% словно кружатся и пляшут, как полночь в кувшине. | Руки %name% видны редко: они появляются лишь затем, чтобы изобразить чувства лица, скрытого глубоко под капюшоном. | Глаза %name% однажды можно принять за кошачьи, а на следующий день — за глаза слепца.} {О её прошлом известно мало. | Её прошлое — загадка почти для всех. | Говорят, она забиралась глубоко в северные предгорья и вернулась с невыразимым знанием. | По-видимому, хитроумные искусства — её наследие, или, по крайней мере, так кажется. | Своё прошлое она скрывает ото всех. Может, оно просто скучно, а может, ровно наоборот. | Один слух гласит, что она странствовала по земле как плетельщица чар. | Вокруг женщины витают слухи о магии, хотя некоторых недоверчивых скептиков этим не пронять. | Один слух говорит, что она была мошенницей, другой — что она колдунья. Не знаете, какой вам больше по душе. | Раз уж о тёмных искусствах снова ходят слухи, заявления этой женщины о магии вполне могут быть правдой. | Говорят, на завтрак она ест жаб, а на ужин — чёрных кошек.} {Вы задаёте %name% множество вопросов, но из-за каких-то взмахов рукой и кивков понимаете, что забыли её ответы. Или вы вообще их задавали? | %name% вытаскивает из рукава голубя. Старый фокус, который никого не впечатляет, — пока голубь не переворачивается в воздухе и не возвращается к ней вороном. | %name% продемонстрировала умение выпускать дым изо рта. Это не огонь, но близко к тому, и люди говорят об этом шёпотом. | %name% заставляет золотую монету парить в воздухе. Удивительное представление, после которого женщина слишком измотана, чтобы повторить его. | Предсказывать погоду — дело обычное, но %name% необычайно точна в своих прогнозах. | %name% просит погадать вам по ладоням. Вы отказываетесь. Одного её присутствия с вас достаточно. | %name% утверждает, что звёзды — это карта путей в иной мир. Кажется, она много знает о небесах. | %name% полагает, что небеса на самом деле — бесконечные потоки существ, сменяющих друг друга на протяжении эонов. Что за шутка! | %name% указывает на одну звезду в небе и, кажется, намекает, что явилась оттуда. Вы не просите уточнить.}"
     }
     // FILE: scripts\skills\backgrounds\legend_shieldmaiden_background.nut
     // context: legend_shieldmaiden_background.create.m.BackgroundDescription
     {
         en = "Shieldmaidens are fierce female warriors from the northern settlements."
-        ru = ""
+        ru = "Девы щита — свирепые воительницы из северных поселений."
     }
     // context: legend_shieldmaiden_background.create.m.GoodEnding
     {
         en = "The shieldmaiden, %name% stayed with %companyname% a little longer after your departure, netting herself a small horde of crowns. Nobody truly knew what happened to her next, but she was last seen hiring other women as fighters not far from where you picked her up so long ago."
-        ru = ""
+        ru = "Дева щита %name% пробыла в %companyname% ещё немного после вашего ухода, накопив небольшую гору крон. Никто так и не узнал, что с ней случилось дальше, но в последний раз её видели за наёмом других женщин в воительницы неподалёку от того места, где вы её когда-то подобрали."
     }
     // context: legend_shieldmaiden_background.create.m.BadEnding
     {
         en = "As %companyname% declined in strength, %name% was one of the first to take charge. Her defensive nature led to inaction and ended up with most of the company being whittled down by goblin arrows in a swamp, many with their shields still clutched in their hands under the never-ending rain of projectiles."
-        ru = ""
+        ru = "Когда %companyname% теряла силы, %name% одной из первых взяла командование на себя. Её оборонительный склад характера привёл к бездействию, и большую часть отряда в итоге перебили стрелами гоблинов в болоте; многие умерли, всё ещё сжимая щиты в руках под нескончаемым дождём снарядов."
     }
     // context: legend_shieldmaiden_background.create.m.Titles
     {
         en = "the Shieldmaiden"
-        ru = ""
+        ru = "Дева щита"
     }
     // context: legend_shieldmaiden_background.create.m.Titles
     {
         en = "the White Death"
-        ru = ""
+        ru = "Белая Смерть"
     }
     // context: legend_shieldmaiden_background.create.m.Titles
     {
         en = "the Wall"
-        ru = ""
+        ru = "Стена"
     }
     // context: legend_shieldmaiden_background.create.m.Titles
     {
         en = "the Ironside"
-        ru = ""
+        ru = "Железнобокий"
     }
     // context: legend_shieldmaiden_background.onBuildDescription
     {
         en = "{%name% was born to a family with a long history of female warriors. | %name% hails from the distant north, where ideas about the fairer sex tend to be far rougher. | %name% claims to have once been the personal protector of a great jarl, but was exiled from her home for reasons that she seems hesitant to speak of. | %name% caught your eye by flexing her scarred bicep, and she claims that every cut is another man killed. | %name% talks of distant climes and frozen lands that, from her description, you can hardly imagine man could be cursed to walk. | You met %name% in a local tavern, drinking enough to kill most men and challenging anyone who passed to a fight. | %name% has the farthest thing you can imagine from a pretty face, but she makes up for that with a spear and shield that have both clearly seen their share of war.} {Despite whatever hangups many have about women warriors, %name% speaks of a thousand battles you've never heard of yet sound plenty dangerous to you, and she bears enough scars to confirm their veracity. | She proudly displays an old shield that seems more crack than wood, and claims that it was gifted to her from a great warrior that she had killed herself. | When a local bruiser challenged her he decided to spend the first moments of the fight gloating to his friends, only to receive a swift punch leading to a broken jaw. | She doesn't say much, but those few words she does say speak thousands about the strange places she's seen and the stranger things she's killed there.} {%name% spits on the ground as she sees a merchant claiming to be selling the hides of Unhold, and says she's killed baby ones at twice the size. | You have no idea how many of her stories are fabricated, but %name% seems to know how to swing a sword well enough. | When one of your men made a pass on her it took two others to drag her off of the nearly unconscious mercenary. | When you ask her to demonstrate her skill, she grabs one of your men and pulls him to the ground in a headlock before you can stop her. She's brave, at least. | You're not sure if the woman's entirely all there, but she seems like she knows a shieldwall well enough. | You met her in the tavern after a brawl. It was a bad one, but %name% was the only one—besides you—left standing. | You can tell by the look in her eyes that this woman has seen her fair share of war.}"
-        ru = ""
+        ru = "{%name% родилась в семье с давней традицией женщин-воительниц. | %name% родом с далёкого севера, где представления о прекрасном поле куда суровее. | %name% утверждает, что когда-то была личной телохранительницей великого ярла, но её изгнали из родных мест по причинам, о которых она говорит неохотно. | %name% привлекла ваше внимание, напрягнув покрытый шрамами бицепс, и утверждает, что каждый порез — ещё один убитый мужчина. | %name% рассказывает о далёких краях и мёрзлых землях, по её описанию — таких, что трудно представить, будто человек проклят бродить по ним. | Вы встретили %name% в местной таверне: она пила столько, что хватило бы убить большинство мужчин, и вызывала на бой каждого прохожего. | Лицо %name% — меньше всего то, что можно назвать миловидным, но это с лихвой искупают копьё и щит, которые явно немало повидали на войне.} {Как бы многие ни предвзято относились к женщинам-воительницам, %name% рассказывает о тысяче битв, о которых вы никогда не слышали, но которые звучат весьма опасно, и шрамов на ней достаточно, чтобы подтвердить их правдивость. | Она с гордостью показывает старый щит, в котором, кажется, больше трещин, чем дерева, и утверждает, что его подарил ей великий воин, которого она убила собственными руками. | Когда местный громила вызвал её на бой, он решил первые мгновения схватки похвастаться перед друзьями — и получил стремительный удар, сломавший ему челюсть. | Она немногословна, но те немногие слова, что она произносит, говорят о тысячах странных мест, которые она видела, и ещё более странных тварях, убитых там.} {%name% сплёвывает на землю, увидев торговца, который якобы продаёт шкуры троллей, и говорит, что убивала детёнышей вдвое крупнее. | Вы понятия не имеете, сколько из её историй выдумано, но %name%, похоже, вполне умеет обращаться с мечом. | Когда один из ваших людей к ней пристал, понадобились ещё двое, чтобы оттащить её от почти потерявшего сознание наёмника. | Когда вы просите её показать своё умение, она хватает одного из ваших бойцов и валит его на землю захватом за голову, прежде чем вы успеваете её остановить. По крайней мере, она храбра. | Вы не уверены, что эта женщина в здравом уме, но, похоже, она неплохо знает, что такое стена щитов. | Вы встретили её в таверне после драки. Драка выдалась серьёзной, но %name% оказалась единственной, кроме вас, кто остался на ногах. | По взгляду её глаз видно, что эта женщина немало повидала на войне.}"
     }
     // FILE: scripts\skills\backgrounds\legend_surgeon_background.nut
     // context: legend_surgeon_background.create.m.BackgroundDescription
     {
         en = "A learned surgeon from the south, their knowledge of medicine outstrips those of the oldest monks and witches."
-        ru = ""
+        ru = "Учёный хирург с юга, чьи познания в медицине превосходят знания даже самых древних монахов и ведьм."
     }
     // context: legend_surgeon_background.create.m.GoodEnding
     {
         en = "After finding near limitless work with %companyname%, %name% managed to hone their craft with every battle that passed. Their experience on the battlefield and cutting open more 'animated' subjects left them with new ideas, which culminated in a book that was printed and reprinted for many years after %their% passing."
-        ru = ""
+        ru = "Найдя в %companyname% почти неограниченную работу, %name% смог отточить своё мастерство с каждым прошедшим боем. Опыт на поле боя и вскрытие более 'живых' субъектов навели его на новые идеи, которые вылились в книгу, которую печатали и перепечатывали много лет после его смерти."
     }
     // context: legend_surgeon_background.create.m.BadEnding
     {
         en = "%name% was a quick learner, but not qucker than the arrows, bolts, shrapnel and other assortment of dangers on the battlefield. After you left, %they% steadily accumulated injury after injury. Interrupted by expermintation on themselves to restore their mind and body. After one injury too many, they drank every mixture they could prepare to numb the pain. It worked, but not as %they% intended..."
-        ru = ""
+        ru = "Учёба давалась %name% легко, но не быстрее стрел, болтов, шрапнели и прочих опасностей поля боя. После вашего ухода одна травма следовала за другой, прерываемая опытами над собственным телом и разумом ради их восстановления. После одной лишней травмы было выпито всё, что только можно было приготовить, чтобы притупить боль. Это сработало, но не так, как задумывалось..."
     }
     // context: legend_surgeon_background.create.m.Titles
     {
         en = "the Study"
-        ru = ""
+        ru = "Кабинет"
     }
     // context: legend_surgeon_background.create.m.Titles
     {
         en = "the Hacksaw"
-        ru = ""
+        ru = "Ножовка"
     }
     // context: legend_surgeon_background.onBuildDescription
     {
         en = "{Some women are born to be feared. %name% is not one of them. | Relatively normal in stature, %name% garners little attention from passers by. | Years of study and 'practical' research has left %them% with a good understanding on how to make or unmake a man.} {The surgeon spent many a day tending to the Vizier's men, until the camp as overrun by northern armies. | Never intending to be a crownling, %name% finds themselves with little choice after wandering in the desert looking for help. | While %they% have never been in a serious fight in %their% life, %name% knows their way around cutting tools and isn't afraid of a little gore. | When ordered to kill the wounded who could not walk, %name% refused and found themselves thrown out of the camp. | After being captured by and tending to wounded nomads, %name% found some hospitality and provisions before they left %them% on the road.} {The war has made the worst come out from both sides, with her stuck in the middle.}"
-        ru = ""
+        ru = "{Некоторые женщины рождены, чтобы внушать страх. %name% не из их числа. | %name% довольно обычного роста и почти не привлекает внимания прохожих. | Годы учёбы и 'практических' исследований научили её тому, как собрать человека или разобрать его на части.} {Хирург провела немало дней, выхаживая людей визиря, пока лагерь не захватили северные войска. | Никогда не стремившаяся стать наёмницей, %name% оказалась перед небогатым выбором, побродив по пустыне в поисках помощи. | Хотя ей никогда не доводилось всерьёз драться, %name% умело обращается с режущими инструментами и не боится вида крови. | Когда ей приказали добить раненых, которые не могли идти, %name% отказалась, и её вышвырнули из лагеря. | После того как её захватили кочевники и она выходила их раненых, %name% получила немного гостеприимства и припасов, прежде чем её отпустили на дорогу.} {Война вытащила наружу худшее с обеих сторон, а она оказалась зажата между ними.}"
     }
     // context: legend_surgeon_background.onBuildDescription
     {
         en = "{Some men are born to be feared. %name% is not one of them. | Relatively normal in stature, %name% garners little attention from passers by. | Years of study and 'practical' research has left %them% with a good understanding on how to make or unmake a man.} {The surgeon spent many a day tending to the Vizier's men, until the camp as overrun by northern armies. | Never intending to be a crownling, %name% finds themselves with little choice after wandering in the desert looking for help. | While %they% have never been in a serious fight in %their% life, %name% knows their way around cutting tools and isn't afraid of a little gore. | When ordered to kill the wounded who could not walk, %name% refused and found themselves thrown out of the camp. | After being captured by and tending to wounded nomads, %name% found some hospitality and provisions before they left %them% on the road.} {The war has made the worst come out from both sides, with him stuck in the middle.}"
-        ru = ""
+        ru = "{Некоторые мужчины рождены, чтобы внушать страх. %name% не из их числа. | %name% довольно обычного роста и почти не привлекает внимания прохожих. | Годы учёбы и 'практических' исследований научили его тому, как собрать человека или разобрать его на части.} {Хирург провёл немало дней, выхаживая людей визиря, пока лагерь не захватили северные войска. | Никогда не стремившийся стать наёмником, %name% оказался перед небогатым выбором, побродив по пустыне в поисках помощи. | Хотя ему никогда не доводилось всерьёз драться, %name% умело обращается с режущими инструментами и не боится вида крови. | Когда ему приказали добить раненых, которые не могли идти, %name% отказался, и его вышвырнули из лагеря. | После того как его захватили кочевники и он выходил их раненых, %name% получил немного гостеприимства и припасов, прежде чем его отпустили на дорогу.} {Война вытащила наружу худшее с обеих сторон, а он оказался зажат между ними.}"
     }
     // FILE: scripts\skills\backgrounds\legend_taxidermist_background.nut
     // context: legend_taxidermist_background.create.m.BackgroundDescription
     {
         en = "Taxidermists are good at gutting beasts, but not fighting them."
-        ru = ""
+        ru = "Таксидермисты хорошо умеют потрошить зверей, но не сражаться с ними."
     }
     // context: legend_taxidermist_background.create.m.GoodEnding
     {
         en = "What was a taxidermist doing in a mercenary company? A good question, but %name% got so much practice collecting trophies he became one of the most skilled taxidermists in the land. After a few good years in the company, he eventually left to start up a business creating trinkets from rare beasts. His name is world-renowned, well, the known-world-renowned, and he gets so much business he's making a very different killing these days."
-        ru = ""
+        ru = "Что делал таксидермист в наёмном отряде? Хороший вопрос, но %name% так набил руку на сборе трофеев, что стал одним из самых умелых таксидермистов в стране. Проведя несколько добрых лет в отряде, он в конце концов ушёл, чтобы открыть дело по изготовлению безделушек из редких зверей. Его имя известно всему миру — ну, всему известному миру — и заказов у него столько, что теперь он наживается совсем иначе."
     }
     // context: legend_taxidermist_background.create.m.BadEnding
     {
         en = "A taxidermist at heart, it didn't take much to compel %name% to bail from the quickly sinking company. He left to go start a business, but was kidnapped along the way by a group of brigands. When they threatened to kill him, he pretended to be a simple and weak taxidermist and showed his talents in creating trinkets. Impressed, the superstitious outlaws took him into their band. A few days later they were all dead and this 'meek' man walked out of their camp with a bit of red on him. He started his business a week later and is doing well to this day."
-        ru = ""
+        ru = "Таксидермист в душе, %name% легко согласился покинуть быстро идущий ко дну отряд. Он ушёл, чтобы открыть своё дело, но по дороге его похитила шайка разбойников. Когда ему пригрозили смертью, он притворился простым и слабым таксидермистом и показал своё умение делать безделушки. Впечатлённые суеверные разбойники приняли его в свою шайку. Через несколько дней все они были мертвы, а этот 'кроткий' человек вышел из их лагеря слегка перепачканный кровью. Через неделю он открыл своё дело и процветает по сей день."
     }
     // context: legend_taxidermist_background.create.m.Titles
     {
         en = "the Stuffer"
-        ru = ""
+        ru = "Набивщик"
     }
     // context: legend_taxidermist_background.create.m.Titles
     {
         en = "the Trophy Taker"
-        ru = ""
+        ru = "Собиратель трофеев"
     }
     // context: legend_taxidermist_background.create.m.Titles
     {
         en = "the Trinket Maker"
-        ru = ""
+        ru = "Мастер безделушек"
     }
     // context: legend_taxidermist_background.create.m.Titles
     {
         en = "the Collector"
-        ru = ""
+        ru = "Коллекционер"
     }
     // context: legend_taxidermist_background.onBuildDescription
     {
         en = "{%name% was always curious about trinkets, seeing more science in the remains of beasts than {a diviner would in the sands of the desert. | a tailor would in a sheet of cloth. | an alchemist would in a mortar and pestle.} | %name% was always an odd boy growing up, cutting up toads and snails. | Son to a {tailor | squire | knight | miller}, %name%'s turn toward fashioning trinkets was a surprise to all. | While %name%'s sisters fancied being warriors and heroes, %name% thought of himself as a future trophy hunter. | %name% spent much of his youth chasing down rare creatures, but not for the reasons one might think. | %name% always fancied animals, particularly how they would look as a good coat or scarf. | As trophies and trinkets grew popular, %name% turned to taxidermy to make a crown or two. | With a surge in potion popularity, %name% went from being a tanner to a taxidermist to make more money. | %name% hails from a faraway land where what a man takes down is more important than how he fights. | Taxidermy is the science of components and entrails, by which standards %name% is renowned. | Good with measuring and calculating, %name% turned his mathematical prowess to taxidermy to earn as much as he could. | %name%'s career in taxidermy started when his mother pushed him into the vocation to dodge a passing noble's conscription. | %name% took up taxidermy to honor his father, a taxidermist who was killed by an unhappy customer. | Widowed by war, %name%'s mother taught him how to put his hands to better use in taxidermy instead of killing.} {When raiders attacked his home, %name% dressed everyone up as stuffed animals. The town was destroyed, but not a soul was lost. | He spent many years preparing trophies for royalty until a fashion faux pas led his being exiled. | Unfortunately, a man collecting parts of dead animals, as %name% is wont to do, left the taxidermist ostracized from many a village. | He tried to make his break in the big cities, but sadly he just could not compete with the other taxidermists. | When a lord organized an army, %name% handled the trinkets, giving the soldiers wards and potions. | But a fierce competition between taxidermists led to a preserved and stuffed deadman and %name% coincidentally leaving his shop behind. | Sadly, robbers ransacked his shop and, with the wars going on, it would be impossible to restock. | But when he sheared a sheep that did not belong to him, %name% was kicked out of town. | He once choked out a would-be thief with a cord of measuring wire. So he says, anyway. | But working for unlikeable and unfriendly nobility eventually {bored him. | wore on him.} | Once tasked with stuffing a particularly impressive beast, %name% wondered what the outside world was really like. | Designing a trophy adorned with teh results of {epic quests | epic feats}, %name% wondered if maybe he should be the one they wove stories about.} Now the taxidermist looks for a new life, no matter where it takes him. {Maybe he can create trophies to protect the unit, or something. | He's particular and peculiar, peppering everyone with questions about their trophies. | He's no natural soldier, but he appraises each kill as if assessing it to hang on a wall. | The way he measures and calculates for trophies, it's too bad %name% wasn't a siege engineer. | While hardly a soldier, %name%'s familiarity with gutting beasts should come in handy. | %name%'s knowledge of beasts is seriously impressive. | A bit on the nimbly-pimbly side, %name% has the gut cutting skills of swordfighter, but the swordfighting of a soft breeze. | %name% would seem very out of place in a suit of armor, but boy is he going to need one. | As it turns out, %name% can in fact make a silk purse out of a sow's ear. | Don't let his vocation fool you, %name% is more deft with his hands than some {cardsharks | jugglers | pickpockets}. | Taxidermists don't seem fit for combat, but then again neither do most of the men you run across these days. | A taxidermist seems ill-fit for combat, but cutting up beasts is an uncommon skill. | With an eye {for beast innards | for trophies}, %name% is a lot smarter than he lets on at first glance.}"
-        ru = ""
+        ru = "{%name% всегда интересовался безделушками и видел в останках зверей больше науки, чем {прорицатель увидел бы в песках пустыни. | портной увидел бы в куске ткани. | алхимик увидел бы в ступке с пестиком.} | В детстве %name% был странным мальчиком и вечно потрошил жаб и улиток. | Сын {портного | оруженосца | рыцаря | мельника}, %name% удивил всех, когда занялся изготовлением безделушек. | Пока сёстры %name% мечтали стать воительницами и героинями, он видел себя будущим охотником за трофеями. | Большую часть юности %name% гонялся за редкими тварями, но вовсе не по тем причинам, о которых можно подумать. | %name% всегда любил животных — особенно представлял, как они будут смотреться в виде добротного пальто или шарфа. | Когда трофеи и безделушки вошли в моду, %name% занялся таксидермией, чтобы заработать крону-другую. | С ростом популярности зелий %name% перешёл от кожевенного дела к таксидермии, чтобы больше зарабатывать. | %name% родом из далёких земель, где важнее то, что человек одолел, а не то, как он сражается. | Таксидермия — это наука о внутренностях и составных частях; по её меркам %name% — признанный мастер. | Ловко управляясь с мерками и расчётами, %name% направил свои математические таланты в таксидермию, чтобы заработать как можно больше. | Карьера %name% в таксидермии началась, когда мать подтолкнула его к этому ремеслу, чтобы избежать призыва в армию проезжавшего мимо дворянина. | %name% занялся таксидермией в память об отце, тоже таксидермисте, которого убил недовольный клиент. | Овдовев из-за войны, мать %name% научила его лучше применять свои руки в таксидермии, а не для убийства.} {Когда налётчики напали на его дом, %name% нарядил всех чучелами зверей. Город был разрушен, но ни одна душа не погибла. | Много лет он готовил трофеи для знати, пока один модный промах не стоил ему изгнания. | К сожалению, привычка %name% собирать части мёртвых животных оставила таксидермиста изгоем во многих деревнях. | Он пытался пробиться в больших городах, но, увы, не смог составить конкуренцию другим таксидермистам. | Когда один лорд собрал армию, %name% отвечал за безделушки и раздавал солдатам обереги и зелья. | Но яростное соперничество таксидермистов привело к тому, что один покойник был забальзамирован и набит, а %name% заодно оставил свою лавку. | К сожалению, грабители разорили его лавку, а из-за продолжающихся войн пополнить запасы было невозможно. | Но когда он постриг овцу, которая ему не принадлежала, %name% выгнали из города. | Однажды он придушил вора-неудачника шнуром для измерений. Так он, во всяком случае, рассказывает. | Но работа на неприятную и негостеприимную знать в конце концов {ему наскучила. | его измучила.} | Однажды, получив заказ набить особенно впечатляющего зверя, %name% задумался, каков на самом деле мир за пределами его края. | Создавая трофей, украшенный плодами {эпических походов | эпических подвигов}, %name% задумался: а может, именно о нём стоит слагать истории.} Теперь таксидермист ищет новую жизнь — куда бы она его ни привела. {Может, он сумеет делать трофеи, защищающие отряд, или что-то в этом роде. | Он привередлив и чудаковат, засыпает всех вопросами об их трофеях. | Он не прирождённый солдат, но каждую добычу оценивает так, словно прикидывает, годится ли она для стены. | Судя по тому, как он вымеряет и высчитывает всё для трофеев, жаль, что %name% не стал осадным инженером. | Хотя он вряд ли солдат, умение %name% потрошить зверей наверняка пригодится. | Познания %name% о зверях поистине впечатляют. | Он несколько хрупок и деликатен: потрошит %name% с мастерством фехтовальщика, но в бою на мечах подобен лёгкому ветерку. | %name% будет выглядеть весьма неуместно в доспехах, но ох как они ему понадобятся. | Как выясняется, %name% и вправду умеет сделать шёлковый кошелёк из свиного уха. | Пусть его ремесло вас не обманывает: руки %name% проворнее, чем у иных {шулеров | жонглёров | карманников}. | Таксидермисты, кажется, не годятся для боя, но, с другой стороны, большинство нынешних встречных мужчин тоже. | Таксидермист выглядит непригодным для боя, но умение разделывать зверей встречается нечасто. | Обладая чутьём {к звериным внутренностям | к трофеям}, %name% гораздо умнее, чем кажется на первый взгляд.}"
     }
     // FILE: scripts\skills\backgrounds\legend_vala_background.nut
     // context: legend_vala_background.create.m.BackgroundDescription
     {
         en = "A Vala is a travelling seer, shaman and sorceress."
-        ru = ""
+        ru = "Вёльва — странствующая провидица, шаманка и колдунья."
     }
     // context: legend_vala_background.create.m.Titles
     {
         en = "the Vala"
-        ru = ""
+        ru = "Вёльва"
     }
     // context: legend_vala_background.getTooltip.ret.extend().text
     {
         en = "Most of the Vala's skills require her staff and scale in one way or another with the strength of her Resolve. Chants are sorcerous incantations delivered by song. These affect an area around the Vala and last until the start of her next turn. Trances are altered states entered into by the Vala. She will remain in these until her task is either completed or interrupted. Receiving damage of any kind, or becoming too fatigued to continue, will drop the Vala out of an active trance."
-        ru = ""
+        ru = "Большинство умений вёльвы требуют её посоха и так или иначе усиливаются с ростом её решимости. Песни — это колдовские заклинания, исполняемые пением. Они действуют на область вокруг вёльвы и держатся до начала её следующего хода. Трансы — это изменённые состояния, в которые входит вёльва. Она остаётся в них, пока её задача не будет выполнена или прервана. Получение урона любого вида или слишком сильная усталость, не позволяющая продолжать, выводят вёльву из активного транса."
     }
     // context: legend_vala_background.getTooltip.ret.extend().text
     {
         en = "Can inscribe weapons, shields, helmets and armor provided the company has Uncut Gems."
-        ru = ""
+        ru = "Может наносить руны на оружие, щиты, шлемы и доспехи, если у отряда есть неогранённые самоцветы."
     }
     // context: legend_vala_background.getTooltip.ret.push().text
     {
         en = "The Vala has become a master of the intricate and lost art of inscribing signs and sigils. Increases the speed at which she can craft runes by [color=%positive%]30%[/color]"
-        ru = ""
+        ru = "Вёльва овладела сложным и утраченным искусством начертания знаков и сигил. Повышает скорость создания рун на [color=%positive%]30%[/color]"
     }
     // context: legend_vala_background.onBuildDescription
     {
         en = "{%name% is a travelling seer, shaman and sorceress. Besides the ability to inscribe objects with magical rune sigils she also knows sorcerous incantations in the form of chants, and can induce trance states through which she may perceive and interact with the spirit world and the spirits therein.}"
-        ru = ""
+        ru = "{%name% — странствующая провидица, шаманка и колдунья. Помимо умения наносить на предметы магические рунные сигилы, она знает колдовские заклинания в виде песней и умеет вводить себя в состояния транса, позволяющие ей воспринимать мир духов и взаимодействовать с ним и с обитающими в нём духами.}"
     }
     // FILE: scripts\skills\backgrounds\legend_warden_background.nut
     // context: legend_warden_background.create.m.BackgroundDescription
     {
         en = "Rangers are expert trackers and marksman, used to hunting prey of any kind"
-        ru = ""
+        ru = "Рейнджеры — опытные следопыты и меткие стрелки, привыкшие охотиться на любую дичь."
     }
     // context: legend_warden_background.create.m.GoodEnding
     {
         en = "While the %companyname% continued on with great success, %name% the ranger eventually saw fit to leave it all behind. %They% returned to the forests and fields, hunting deer and small game. %They% rarely showed the grim reality of hunting humans, but you have to imagine %they%'d just rather stop doing it. As far as you know, %they%'s doing well for %themselves% these days. %They% purchased a bit of land and helps guide nobles on pricy hunting trips."
-        ru = ""
+        ru = "Пока %companyname% продолжала пожинать успехи, %name%, рейнджер, в конце концов счёл нужным оставить всё это позади. Он вернулся в леса и поля, охотясь на оленей и мелкую дичь. Он редко показывал мрачную реальность охоты на людей, но, надо думать, просто предпочёл этим больше не заниматься. Насколько вам известно, сейчас он вполне преуспевает. Он приобрёл немного земли и помогает знати на дорогостоящих охотничьих вылазках."
     }
     // context: legend_warden_background.create.m.BadEnding
     {
         en = "With the decline of the %companyname% readily obvious, %name% the ranger departed from the company and returned to game hunting. Unfortunately, a hunting trip with a nobleman went awry when the lord was gored through both cheeks by a boar. The hunter, feeling %they%'d be blamed, shot the nobleman and his guard and fled through the forests on %their% own. %They% has not been seen since."
-        ru = ""
+        ru = "Когда упадок %companyname% стал очевиден, %name%, рейнджер, покинул отряд и вернулся к охоте на дичь. К сожалению, охота с одним дворянином пошла не так, когда кабан пропорол лорду обе щеки. Опасаясь, что его обвинят, охотник застрелил дворянина и его стражу и в одиночку скрылся в лесах. С тех пор его больше не видели."
     }
     // FILE: scripts\skills\backgrounds\legend_youngblood_background.nut
     // context: legend_youngblood_background.create.m.BackgroundDescription
     {
         en = "Youngbloods are students who have yet to prove themselves as capable witchhunters."
-        ru = ""
+        ru = "Молодая кровь — ученики, которым ещё предстоит доказать, что они способны стать охотниками на ведьм."
     }
     // context: legend_youngblood_background.create.m.GoodEnding
     {
         en = "The time %name% spent in %companyname% was not something %they% was prepared for - for years %they% had learnt about the hidden horrors of the world in great detail, but seeing them come off the page and jump at %them% firsthand was an entirely new experience. Regardless, %they% thrived in %their% new practical studies and made a name for %themselves%, eventually retiring to a nameless hamlet of only a dozen people where %they% would take the occasional small contract to keep %their% skills sharp."
-        ru = ""
+        ru = "Время, проведённое %name% в %companyname%, оказалось совсем не таким, к какому он был готов: долгие годы он подробно изучал скрытые ужасы мира по книгам, но увидеть, как они сходят со страниц и бросаются прямо на него, оказалось совершенно новым опытом. Тем не менее %name% преуспел в новых практических занятиях и заслужил себе имя, а в конце концов удалился в безымянную деревушку всего на десяток жителей, где изредка брал мелкие заказы, чтобы не растерять навыки."
     }
     // context: legend_youngblood_background.create.m.BadEnding
     {
         en = "%name% was a quick learner, but the divergence from theory to practice posed great difficulty. Although %they% did not now it, %they% struggled keeping pace with %companyname% and left shortly after you did. On %their% first night %they% found shelter from the elements in what %they% thought was an old cave - only to find out too late that it was a safe haven for hemovores."
-        ru = ""
+        ru = "Учёба давалась %name% легко, но переход от теории к практике оказался куда труднее. Хотя %name% и не осознавал этого, он с трудом поспевал за %companyname% и ушёл вскоре после вас. В первую же ночь он нашёл укрытие от непогоды в том, что принял за старую пещеру, но слишком поздно понял, что это было безопасное убежище для кровососов."
     }
     // context: legend_youngblood_background.create.m.Titles
     {
         en = "Alp Slayer"
-        ru = ""
+        ru = "Истребитель альпов"
     }
     // context: legend_youngblood_background.create.m.Titles
     {
         en = "Hagbane"
-        ru = ""
+        ru = "Погибель ведьм"
     }
     // context: legend_youngblood_background.create.m.Titles
     {
         en = "the Fang Collector"
-        ru = ""
+        ru = "Коллекционер клыков"
     }
     // context: legend_youngblood_background.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+10[/color] Resolve at morale checks against fear, panic or mind control effects and can craft wooden stakes for use against vampires"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к решимости в проверках боевого духа против страха, паники или эффектов контроля разума, а также умеет изготавливать деревянные колья для борьбы с вампирами"
     }
     // context: legend_youngblood_background.onBuildDescription
     {
         en = "{%name% has always been a strange child, | %name% has had an odd upbringing, | %name% is a curious sort,} {so young but equally unswayed by the advances of either sex. | quiet and calculating, %they% often reacts indifferently to the pulls of glory and gold. | often forgoing the basic needs of most mercenaries almost as a form of penance.} {A few years ago, %they% shadowed two older witchhunters who taught %them% how to hunt a variety of horrors. | Picked up from %townname% at a young age, %they% had a different childhood to most. While other children heard about the horrors that would come for them while they slept, %name% was told how to kill them. | When %randomtown% was sacked by the undead, %name% stood proud and using a sling managed to kill a dozen of the dead, sitting out of their reach on a rooftop for several nights. | Led into the woods by %their% parents to die, %name% stumbled into an altercation involving a beasthunter and a witch, which started %their% reputation as a hag slayer. | At a young age, %they% left home in the middle of the night to live in the woods, shortly after %they% was picked up by a hunting party of witchhunters who used %them% as bait for a witch. %name% never felt so alive.} {Unfortunately, %their% tutorship was cut short when an unknown force destroyed the order %they% had been training under. While not a fully fledged witchhunter, %they% can still become one of the best - given time. | Being suddenly awoken from a hard day of study and training by a raging fire, %name% fled the order's stronghold with a few other students - who were gradually picked off in the wilderness. | %name% was almost killed during the siege on the order's stronghold, narrowly escaping from the burning fire and crumbling towers.'}"
-        ru = ""
+        ru = "{%name% всегда был странным ребёнком. | %name% вырос в необычной обстановке. | %name% — любопытная натура.} {Столь юный, он всё же одинаково равнодушен к заигрываниям обоих полов. | Тихий и расчётливый, %name% часто не поддаётся соблазнам славы и золота. | Он часто отказывает себе в элементарных удобствах, к которым привыкли почти все наёмники, едва ли не в знак покаяния.} {Несколько лет назад %name% ходил в тени двух старших охотников на ведьм, которые научили его выслеживать всевозможных чудовищ. | Подобранный в %townname% ещё ребёнком, %name% провёл детство не так, как большинство. Пока другие дети слушали сказки об ужасах, которые придут за ними, пока они спят, %name% объясняли, как их убивать. | Когда нежить разорила %randomtown%, %name% гордо держался и с помощью пращи сумел убить десяток мертвецов, несколько ночей просидев на крыше вне их досягаемости. | Отведённый родителями в лес на смерть, %name% наткнулся на стычку между охотником на зверей и ведьмой, с которой и началась его репутация истребителя ведьм. | Ещё ребёнком %name% ушёл из дома посреди ночи, чтобы жить в лесу, но вскоре его подобрал отряд охотников на ведьм и использовал как приманку для ведьмы. %name% ещё никогда не чувствовал себя таким живым.} {К сожалению, обучение прервалось, когда неизвестная сила уничтожила орден, в котором %name% постигал науку. Пока ещё не полноправный охотник на ведьм, %name% всё же может стать одним из лучших — было бы время. | Внезапно пробуждённый среди ночи после тяжёлого дня учёбы и тренировок буйным пожаром, %name% бежал из крепости ордена вместе с несколькими другими учениками, которых одного за другим перебили в глуши. | Во время осады крепости ордена %name% едва не погиб, чудом вырвавшись из пожара и рушащихся башен.}"
     }
     // FILE: scripts\skills\effects\legend_alp_realm_of_shadow_effect.nut
     // context: legend_alp_realm_of_shadow_effect.::inherit().create.m.Description
@@ -104650,179 +104644,173 @@ local pairs = [
     // context: legend_rsa_endurance_effect.create.m.Description
     {
         en = "Rune Sigil: Endurance"
-        ru = ""
+        ru = "Рунная сигила: Стойкость"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsa_resilience_effect.nut
     // context: legend_rsa_resilience_effect.create.m.Description
     {
         en = "Rune Sigil: Resilience"
-        ru = ""
+        ru = "Рунная сигила: Упорство"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsa_safety_effect.nut
     // context: legend_rsa_safety_effect.create.m.Description
     {
         en = "Rune Sigil: Safety"
-        ru = ""
+        ru = "Рунная сигила: Безопасность"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsh_bravery_effect.nut
     // context: legend_rsh_bravery_effect.create.m.Description
     {
         en = "Rune Sigil: Bravery"
-        ru = ""
+        ru = "Рунная сигила: Отвага"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsh_clarity_effect.nut
     // context: legend_rsh_clarity_effect.create.m.Description
     {
         en = "Rune Sigil: Clarity"
-        ru = ""
+        ru = "Рунная сигила: Ясность"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsh_luck_effect.nut
     // context: legend_rsh_luck_effect.create.m.Description
     {
         en = "Rune Sigil: Luck"
-        ru = ""
+        ru = "Рунная сигила: Удача"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsh_patience_effect.nut
     // context: legend_rsh_patience_effect.create.m.Description
     {
         en = "Rune Sigil: Patience"
-        ru = ""
+        ru = "Рунная сигила: Терпение"
     }
     // FILE: scripts\skills\rune_sigils\legend_rss_defense_effect.nut
     // context: legend_rss_defense_effect.create.m.Description
     {
         en = "Rune Sigil: Defense"
-        ru = ""
+        ru = "Рунная сигила: Защита"
     }
     // FILE: scripts\skills\rune_sigils\legend_rss_durability_effect.nut
     // context: legend_rss_durability_effect.create.m.Description
     {
         en = "Rune Sigil: Durability"
-        ru = ""
+        ru = "Рунная сигила: Прочность"
     }
     // FILE: scripts\skills\rune_sigils\legend_rss_radiance_blind_effect.nut
     // context: legend_rss_radiance_blind_effect.create.m.Description
     {
         en = "This character is blinded by a radiant light."
-        ru = ""
+        ru = "Этот персонаж ослеплён ярким сиянием."
     }
     // context: legend_rss_radiance_blind_effect.getTooltip.text
     {
-        // text = "[color=%positive%]-" + this.m.MeleeSkillMalus + "%[/color] Melee skill.\n" + "[color=%positive%]-" + this.m.MeleeDefMalus + "%[/color] Melee defense."
         mode = "pattern"
-        en = "[color=%positive%]-<this.m.MeleeSkillMalus>%[/color] Melee skill.\n[color=%positive%]-<this.m.MeleeDefMalus>%[/color] Melee defense."
-        ru = ""
+        en = "[color=%positive%]-<skillMalus:int>%[/color] Melee skill.\n[color=%positive%]-<defMalus:int>%[/color] Melee defense."
+        ru = "[color=%positive%]-<skillMalus>%[/color] к навыку ближнего боя.\n[color=%positive%]-<defMalus>%[/color] к защите в ближнем бою."
     }
     // FILE: scripts\skills\rune_sigils\legend_rss_radiance_effect.nut
     // context: legend_rss_radiance_effect.create.m.Description
     {
         en = "Rune Sigil: Radiance"
-        ru = ""
+        ru = "Рунная сигила: Сияние"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsw_accuracy_effect.nut
     // context: legend_rsw_accuracy_effect.create.m.Description
     {
         en = "Rune Sigil: Accuracy"
-        ru = ""
+        ru = "Рунная сигила: Точность"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsw_blazing_effect.nut
     // context: legend_rsw_blazing_effect.create.m.Description
     {
         en = "Rune Sigil: Blazing"
-        ru = ""
+        ru = "Рунная сигила: Пламя"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsw_bleeding_bleed_effect.nut
     // context: legend_rsw_bleeding_bleed_effect.getDescription
     {
         en = "This character is bleeding profusely from a recently received wound."
-        ru = ""
+        ru = "У этого персонажа сильно кровоточит недавно полученная рана."
     }
     // FILE: scripts\skills\rune_sigils\legend_rsw_bleeding_effect.nut
     // context: legend_rsw_bleeding_effect.create.m.Description
     {
         en = "Rune Sigil: Bleeding"
-        ru = ""
+        ru = "Рунная сигила: Кровотечение"
     }
     // context: legend_rsw_bleeding_effect.onTargetHit.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_targetEntity) + " is bleeding.");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_targetEntity)> is bleeding."
-        ru = ""
+        en = "<entity:str_tag> is bleeding."
+        ru = "<entity> истекает кровью."
     }
     // FILE: scripts\skills\rune_sigils\legend_rsw_feeding_effect.nut
     // context: legend_rsw_feeding_effect.create.m.Description
     {
         en = "Rune Sigil: Feeding"
-        ru = ""
+        ru = "Рунная сигила: Насыщение"
     }
     // context: legend_rsw_feeding_effect.onTargetHit.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " recovers " + ::Math.ceil(_damageInflictedHitpoints * drain) + " fatigue.");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> recovers <::Math.ceil(_damageInflictedHitpoints*drain)> fatigue."
-        ru = ""
+        en = "<actor:str_tag> recovers <fatigue:int> fatigue."
+        ru = "<actor> восстанавливает <fatigue> выносливости."
     }
     // FILE: scripts\skills\rune_sigils\legend_rsw_poison_effect.nut
     // context: legend_rsw_poison_effect.create.m.Description
     {
         en = "Rune Sigil: Poison"
-        ru = ""
+        ru = "Рунная сигила: Яд"
     }
     // context: legend_rsw_poison_effect.onTargetHit.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_targetEntity) + " is poisoned.");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_targetEntity)> is poisoned."
-        ru = ""
+        en = "<entity:str_tag> is poisoned."
+        ru = "<entity> отравлен."
     }
     // FILE: scripts\skills\rune_sigils\legend_rsw_poison_poison_effect.nut
     // context: legend_rsw_poison_poison_effect.getDescription
     {
-        // return "This character has poison running through his veins. His vision is blurred, his speech slurred and it takes a great deal of effort for him to move in a coordinated fashion. The effect will slowly wear off over [color=%negative%]" + this.m.TurnsLeft + "[/color] more turn(s).";
         mode = "pattern"
-        en = "This character has poison running through his veins. His vision is blurred, his speech slurred and it takes a great deal of effort for him to move in a coordinated fashion. The effect will slowly wear off over [color=%negative%]<this.m.TurnsLeft>[/color] more turn(s)."
-        ru = ""
+        plural = "turns"
+        en = "This character has poison running through his veins. His vision is blurred, his speech slurred and it takes a great deal of effort for him to move in a coordinated fashion. The effect will slowly wear off over [color=%negative%]<turns:int>[/color] more turn(s)."
+        n1 = "Яд течёт по венам этого персонажа. Зрение мутнеет, речь заплетается, а согласованные движения даются с огромным трудом. Эффект будет постепенно проходить ещё [color=%negative%]<turns>[/color] ход."
+        n2 = "Яд течёт по венам этого персонажа. Зрение мутнеет, речь заплетается, а согласованные движения даются с огромным трудом. Эффект будет постепенно проходить ещё [color=%negative%]<turns>[/color] хода."
+        n5 = "Яд течёт по венам этого персонажа. Зрение мутнеет, речь заплетается, а согласованные движения даются с огромным трудом. Эффект будет постепенно проходить ещё [color=%negative%]<turns>[/color] ходов."
     }
     // context: legend_rsw_poison_poison_effect.getTooltip.text
     {
-        // text = "[color=%negative%]-" + 1 * this.m.TurnsLeft + "[/color] Action Points"
         mode = "pattern"
-        en = "[color=%negative%]-<1*this.m.TurnsLeft>[/color] Action Points"
-        ru = ""
+        en = "[color=%negative%]-<turns:int>[/color] Action Points"
+        ru = "[color=%negative%]-<turns>[/color] ОД"
     }
     // context: legend_rsw_poison_poison_effect.getTooltip.text
     {
-        // text = "[color=%negative%]-" + 1 * this.m.TurnsLeft + "[/color] Vision"
         mode = "pattern"
-        en = "[color=%negative%]-<1*this.m.TurnsLeft>[/color] Vision"
-        ru = ""
+        en = "[color=%negative%]-<turns:int>[/color] Vision"
+        ru = "[color=%negative%]-<turns>[/color] к обзору"
     }
     // context: legend_rsw_poison_poison_effect.getTooltip.text
     {
-        // text = "[color=%negative%]-" + this.getBonus() * this.m.TurnsLeft + "[/color] Initiative"
         mode = "pattern"
-        en = "[color=%negative%]-<this.getBonus()*this.m.TurnsLeft>[/color] Initiative"
-        ru = ""
+        en = "[color=%negative%]-<initMalus:int>[/color] Initiative"
+        ru = "[color=%negative%]-<initMalus>[/color] к инициативе"
     }
     // context: legend_rsw_poison_poison_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%negative%]-" + (this.m.TurnsLeft) + "[/color] " + ::Legends.Text.inlineIcons(["action_points", "vision"]) + ", [color=%negative%]-" + this.getBonus() + "[/color] " + ::Legends.Text.inlineIcons("initiative");
         mode = "pattern"
-        en = "[color=%negative%]-<this.m.TurnsLeft>[/color] <::Legends.Text.inlineIcons([action_points, vision])>, [color=%negative%]-<this.getBonus()>[/color] <::Legends.Text.inlineIcons(initiative)>"
-        ru = ""
+        en = "[color=%negative%]-<turns:int>[/color] <icons:str>, [color=%negative%]-<bonus:int>[/color] <initIcon:str>"
+        ru = "[color=%negative%]-<turns>[/color] <icons> к ОД и обзору, [color=%negative%]-<bonus>[/color] <initIcon> к инициативе"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsw_power_effect.nut
     // context: legend_rsw_power_effect.create.m.Description
     {
         en = "Rune Sigil: Power"
-        ru = ""
+        ru = "Рунная сигила: Сила"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsw_unbreaking_effect.nut
     // context: legend_rsw_unbreaking_effect.create.m.Description
     {
         en = "Rune Sigil: Unbreaking"
-        ru = ""
+        ru = "Рунная сигила: Неразрушимость"
     }
     // FILE: scripts\skills\special\legend_rain_effect.nut
     // context: legend_rain_effect.create.m.Description
