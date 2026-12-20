@@ -666,7 +666,7 @@ def cmd_split(args):
         sys.exit(f"{out} уже содержит партии; убери/слиянь их или укажи --forzar")
     bs = [b for b in load_corpus() if not b.ru and classify(b.texto) == "drop"]
     if args.files:
-        filtros = [s.strip().lower() for s in args.files.split(",") if s.strip()]
+        filtros = [s.strip().lower().replace("\\", "/") for s in args.files.split(",") if s.strip()]
         bs = [b for b in bs if any(f in b.file.replace("\\", "/").lower() for f in filtros)]
     glosario = [t for t in leer_glosario(GLOSSARY) if t.ru]
     es_idx = es_index()
@@ -684,6 +684,8 @@ def cmd_split(args):
             actual.append(b); palabras += n
     if actual:
         lotes.append(actual)
+    if not lotes:
+        sys.exit("нет непереведённых пар под указанный фильтр")
     out.mkdir(parents=True, exist_ok=True)
     for n, lote in enumerate(lotes, start=1):
         texto = render_lote(n, lote, glosario, es_idx)

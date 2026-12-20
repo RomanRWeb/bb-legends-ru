@@ -69904,686 +69904,665 @@ local pairs = [
     // context: campaign.::Legends.Mod.ModSettings.addPage()
     {
         en = "Campaign Options"
-        ru = ""
+        ru = "Настройки кампании"
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "Water"
-        ru = ""
+        ru = "Вода"
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "Determines the amount of water on the map. Default is 50."
-        ru = ""
+        ru = "Определяет количество воды на карте. По умолчанию 50."
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "Snowline"
-        ru = ""
+        ru = "Снеговая линия"
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "Determines where the snowline is generated. Default is 85. This value is inverted. A value of 10 would mean the top 90% of the map is snow."
-        ru = ""
+        ru = "Определяет, где проходит снеговая линия. По умолчанию 85. Значение инвертировано: при 10 верхние 90% карты будут покрыты снегом."
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "Settlements"
-        ru = ""
+        ru = "Поселения"
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "Maximum number of settlements. Depending on map size, this will try to add the number of settlements on the slider. It will keep the same ratio of settlement types as default Battle Brothers maps. Minimum distance between settlements is 12 tiles. Vanilla default is 19."
-        ru = ""
+        ru = "Максимальное количество поселений. В зависимости от размера карты игра постарается добавить указанное на ползунке число поселений. Соотношение типов поселений сохранится как на стандартных картах Battle Brothers. Минимальное расстояние между поселениями — 12 клеток. В оригинальной игре по умолчанию 19."
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "Factions"
-        ru = ""
+        ru = "Фракции"
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "Maximum number of Factions to try and generate. Depending on map size, this may not add all the factions on the slider."
-        ru = ""
+        ru = "Максимальное количество фракций, которое игра постарается создать. В зависимости от размера карты может добавиться не всё указанное на ползунке число фракций."
     }
     // context: addNCSetting().::MSU.Class.SettingsSpacer()
-    {
-        en = "Spacer1t"
-        ru = ""
-    }
+    // en = "Spacer1t"  // внутренний идентификатор spacer/divider
     // context: addNCSetting().::MSU.Class.SettingsDivider()
-    {
-        en = "Divider1"
-        ru = ""
-    }
+    // en = "Divider1"  // внутренний идентификатор spacer/divider
     // context: addNCSetting().::MSU.Class.SettingsSpacer()
-    {
-        en = "Spacer1b"
-        ru = ""
-    }
+    // en = "Spacer1b"  // внутренний идентификатор spacer/divider
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "Player Female Character %"
-        ru = ""
+        ru = "Доля женщин среди персонажей игрока, %"
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "The higher the value, the more player female characters will appear in the game. Default at 25%. Some characters are locked as male or female only and are not affected by this setting."
-        ru = ""
+        ru = "Чем выше значение, тем чаще в игре будут появляться персонажи-женщины. По умолчанию 25%. Некоторые персонажи жёстко закреплены как мужчины или женщины, и на них эта настройка не влияет."
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "NPC Female Character %"
-        ru = ""
+        ru = "Доля женщин среди NPC, %"
     }
     // context: addNCSetting().::MSU.Class.RangeSetting()
     {
         en = "The higher the value, the more female NPCs will appear in the game. Default at 25%. Some characters are locked as male or female only and are not affected by this setting."
-        ru = ""
+        ru = "Чем выше значение, тем чаще в игре будут появляться NPC-женщины. По умолчанию 25%. Некоторые персонажи жёстко закреплены как мужчины или женщины, и на них эта настройка не влияет."
     }
     // context: addNCSetting().::MSU.Class.EnumSetting()
     {
         en = "Enabled"
-        ru = ""
+        ru = "Включено"
     }
     // context: addNCSetting().::MSU.Class.EnumSetting()
     {
         en = "Disabled (Cosmetic)"
-        ru = ""
+        ru = "Отключено (косметически)"
     }
     // context: addNCSetting().::MSU.Class.EnumSetting()
     {
         en = "Gender Stat Difference"
-        ru = ""
+        ru = "Разница характеристик по полу"
     }
     // context: addNCSetting().::MSU.Class.EnumSetting()
     {
         en = "When enabled female characters receive +10 fatigue, but -10 hit points.\n\n[u]Enabled[/u]\nBeing female has gameplay effects.\n\n[u]Disabled (Cosmetic)[/u]\nBeing female has no effect on stats."
-        ru = ""
+        ru = "При включении женские персонажи получают +10 к выносливости, но -10 к ОЗ.\n\n[u]Включено[/u]\nПол влияет на игровые характеристики.\n\n[u]Отключено (косметически)[/u]\nПол не влияет на характеристики."
     }
     // context: addNCSetting().::MSU.Class.EnumSetting()
     {
         en = "Random"
-        ru = ""
+        ru = "Случайно"
     }
     // context: addNCSetting().::MSU.Class.EnumSetting()
     {
         en = "Male"
-        ru = ""
+        ru = "Мужской"
     }
     // context: addNCSetting().::MSU.Class.EnumSetting()
     {
         en = "Commander Avatar Gender"
-        ru = ""
+        ru = "Пол командующего-аватара"
     }
     // context: addNCSetting().::MSU.Class.EnumSetting()
     {
         en = "Sets the gender of the commander in scenarios with an avatar present (Random Solo included, but not the other random scenarios). Leave at random to have it follow the percentage specified in Female Character % setting."
-        ru = ""
+        ru = "Задаёт пол командующего в сценариях с аватаром (включая «Случайного одиночку», но не другие случайные сценарии). Оставьте «Случайно», чтобы пол следовал проценту из настройки «Доля женщин среди персонажей игрока, %»."
     }
     // context: addNCSetting().::MSU.Class.SettingsSpacer()
-    {
-        en = "Spacer2t"
-        ru = ""
-    }
+    // en = "Spacer2t"  // внутренний идентификатор spacer/divider
     // context: addNCSetting().::MSU.Class.SettingsDivider()
-    {
-        en = "Divider2"
-        ru = ""
-    }
+    // en = "Divider2"  // внутренний идентификатор spacer/divider
     // context: addNCSetting().::MSU.Class.SettingsSpacer()
-    {
-        en = "Spacer2b"
-        ru = ""
-    }
+    // en = "Spacer2b"  // внутренний идентификатор spacer/divider
     // context: addNCSetting().::MSU.Class.BooleanSetting()
     {
         en = "Decked Out Citadels"
-        ru = ""
+        ru = "Цитадели со всеми постройками"
     }
     // context: addNCSetting().::MSU.Class.BooleanSetting()
     {
         en = "If enabled, every Citadel will start with all those building attachments map scummers are re-rolling for."
-        ru = ""
+        ru = "Если включено, каждая цитадель начнёт со всеми теми улучшениями построек, которые любители пересоздавать карты обычно пытаются выбить рероллом."
     }
     // context: addNCSetting().::MSU.Class.BooleanSetting()
     {
         en = "All trade buildings available"
-        ru = ""
+        ru = "Все торговые постройки доступны"
     }
     // context: addNCSetting().::MSU.Class.BooleanSetting()
     {
         en = "If enabled, ensures there is at least one of each trade location building on the map."
-        ru = ""
+        ru = "Если включено, на карте гарантированно будет хотя бы по одной постройке каждого торгового типа."
     }
     // context: addNCSetting().::MSU.Class.BooleanSetting()
     {
         en = "Skip Camp Tutorial"
-        ru = ""
+        ru = "Пропустить обучение лагерю"
     }
     // context: addNCSetting().::MSU.Class.BooleanSetting()
     {
         en = "If disabled, you will gradually unlock camping activities by visiting towns. Useful for first playthroughs. \n\n Detail: skips the camp unlock events and ambition, you still need to buy upgrades."
-        ru = ""
+        ru = "Если отключено, вы будете постепенно открывать лагерные занятия, посещая города. Полезно для первого прохождения. \n\n Подробнее: пропускает события и амбицию открытия лагеря, но улучшения всё равно придётся покупать."
     }
     // context: general.::Legends.Mod.ModSettings.addPage()
     {
         en = "General"
-        ru = ""
+        ru = "Общие"
     }
     // context: general.addTitle()
     {
         en = "Gameplay"
-        ru = ""
+        ru = "Геймплей"
     }
     // context: general.addElement().::MSU.Class.RangeSetting()
     {
         en = "Minimum hitchance"
-        ru = ""
+        ru = "Минимальный шанс попадания"
     }
     // context: general.addElement().::MSU.Class.RangeSetting()
     {
         en = "Slider for minimum hitchance percentage. Pushing this slider too far will result in no chance to hit for anyone."
-        ru = ""
+        ru = "Ползунок минимального шанса попадания в процентах. Если сдвинуть его слишком далеко, шанса попасть не будет ни у кого."
     }
     // context: general.addElement().::MSU.Class.RangeSetting()
     {
         en = "Maximum hitchance"
-        ru = ""
+        ru = "Максимальный шанс попадания"
     }
     // context: general.addElement().::MSU.Class.RangeSetting()
     {
         en = "Slider for maximum hitchance percentage. Pushing this slider too far back will result in no chance to hit for anyone."
-        ru = ""
+        ru = "Ползунок максимального шанса попадания в процентах. Если сдвинуть его слишком далеко, шанса попасть не будет ни у кого."
     }
     // context: myEnumTooltip
     {
         en = "Define AI Rotation rules: 'Default' is the Vanilla behaviour, AI is free to rotate itself and your bros as long as the skill allows; 'Limited' AI can only rotate itself, but not your bros (unless they have the Twirl Perk); 'Disabled' disable AI Rotation entirely"
-        ru = ""
+        ru = "Правила поворота для ИИ: 'По умолчанию' — поведение оригинальной игры, ИИ может поворачивать себя и ваших братьев, если позволяет умение; 'Ограниченно' — ИИ может поворачивать только себя, но не ваших братьев (если у них нет навыка 'Пируэт'); 'Отключено' — полностью отключает повороты для ИИ"
     }
     // context: general.addElement().::MSU.Class.EnumSetting()
     {
         en = "Limited"
-        ru = ""
+        ru = "Ограниченно"
     }
     // context: general.addElement().::MSU.Class.EnumSetting()
     {
         en = "Disabled"
-        ru = ""
+        ru = "Отключено"
     }
     // context: general.addElement().::MSU.Class.EnumSetting()
     {
         en = "AI Rotation Rules"
-        ru = ""
+        ru = "Правила поворота для ИИ"
     }
     // context: general.addTitle()
     {
         en = "Pause"
-        ru = ""
+        ru = "Пауза"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Pause On Enemy Sighted"
-        ru = ""
+        ru = "Пауза при обнаружении врага"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Game pause when new enemy group is sighted"
-        ru = ""
+        ru = "Игра ставится на паузу при обнаружении новой вражеской группы"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Pause On Events"
-        ru = ""
+        ru = "Пауза на событиях"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Pause on events, encounters, ambitions"
-        ru = ""
+        ru = "Пауза при событиях, встречах и амбициях"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Pause Every Daybreak While Camping"
-        ru = ""
+        ru = "Пауза на рассвете в лагере"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Pause every daybreak while camping (useful for entering towns)"
-        ru = ""
+        ru = "Пауза каждое утро в лагере (удобно для захода в города)"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Pause Every Noon While Camping"
-        ru = ""
+        ru = "Пауза в полдень в лагере"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Pause every noon while camping (useful for certain mechanics that reset on a new day)."
-        ru = ""
+        ru = "Пауза каждый полдень в лагере (удобно для механик, сбрасывающихся с новым днём)."
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Pause on Movement Stop"
-        ru = ""
+        ru = "Пауза при остановке"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Pause gameplay every time you stop moving"
-        ru = ""
+        ru = "Ставить игру на паузу каждый раз, когда вы останавливаетесь"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Resume on Movement Start"
-        ru = ""
+        ru = "Снятие паузы при начале движения"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Resume gameplay every time you start moving"
-        ru = ""
+        ru = "Снимать паузу каждый раз, когда вы начинаете движение"
     }
     // context: general.addTitle()
     {
         en = "QoL"
-        ru = ""
+        ru = "Удобство"
     }
     // context: general.addTitle()
     {
         en = "Quality of Life"
-        ru = ""
+        ru = "Удобство игры"
     }
     // context: myEnumTooltip
     {
         en = "Define how Blueprints are shown: 'All Ingredients Available' is the Vanilla behavior; 'One Ingredient Available' shows recipes when one ingredient is fully satisfied; 'Always' shows all recipes at all time"
-        ru = ""
+        ru = "Как показывать чертежи: 'Все ингредиенты в наличии' — поведение оригинальной игры; 'Один ингредиент в наличии' — рецепты видны, когда полностью выполнен хотя бы один ингредиент; 'Всегда' — показывать все рецепты всегда"
     }
     // context: general.addElement().::MSU.Class.EnumSetting()
     {
         en = "All Ingredients Available"
-        ru = ""
+        ru = "Все ингредиенты в наличии"
     }
     // context: general.addElement().::MSU.Class.EnumSetting()
     {
         en = "One Ingredient Available"
-        ru = ""
+        ru = "Один ингредиент в наличии"
     }
     // context: general.addElement().::MSU.Class.EnumSetting()
     {
         en = "Always"
-        ru = ""
+        ru = "Всегда"
     }
     // context: general.addElement().::MSU.Class.EnumSetting()
     {
         en = "Show Blueprints when"
-        ru = ""
+        ru = "Показывать чертежи, когда"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show Stat Potential On Bars"
-        ru = ""
+        ru = "Показывать потенциал характеристик на полосах"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show brother stat potential at level 12 directly on bars."
-        ru = ""
+        ru = "Показывать потенциал характеристик брата на 12 уровне прямо на полосах."
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show Stat Potential On Items"
-        ru = ""
+        ru = "Показывать потенциал характеристик предметов"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show named items stat potential on named properties."
-        ru = ""
+        ru = "Показывать потенциал характеристик именных предметов у именных свойств."
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show Stat Potential On Recruits"
-        ru = ""
+        ru = "Показывать потенциал характеристик новобранцев"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show brother stat potential (ranges) on recruits. Defaults to active when Size Them Up profession is picked."
-        ru = ""
+        ru = "Показывать потенциал характеристик (диапазоны) у новобранцев. По умолчанию включается при выборе профессии 'Оценка на глаз'."
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Faster Camping Preset Switch"
-        ru = ""
+        ru = "Быстрое переключение пресетов лагеря"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Clicking on the camping preset slot immediately applies the preset"
-        ru = ""
+        ru = "Клик по ячейке пресета лагеря сразу применяет пресет"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Sell Famed Dialog"
-        ru = ""
+        ru = "Диалог продажи знаменитых предметов"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Should confirmation dialog appear when selling famed items?"
-        ru = ""
+        ru = "Показывать диалог подтверждения при продаже знаменитых предметов?"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Planner Contrast Mode"
-        ru = ""
+        ru = "Контрастный режим планировщика"
     }
     // context: general.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Display perk and profession planners in high contrast colors."
-        ru = ""
+        ru = "Отображать планировщики навыков и профессий в контрастных цветах."
     }
     // context: general.addTitle()
     {
         en = "Saves"
-        ru = ""
+        ru = "Сохранения"
     }
     // context: general.addElement().::MSU.Class.RangeSetting()
     {
         en = "Autosave Slots"
-        ru = ""
+        ru = "Ячейки автосохранения"
     }
     // context: general.addElement().::MSU.Class.RangeSetting()
     {
         en = "Number of autosave slots the game cycles through."
-        ru = ""
+        ru = "Количество ячеек автосохранения, по которым циклически идёт игра."
     }
     // context: general.addElement().::MSU.Class.RangeSetting()
     {
         en = "Quicksave Slots"
-        ru = ""
+        ru = "Ячейки быстрого сохранения"
     }
     // context: general.addElement().::MSU.Class.RangeSetting()
     {
         en = "Number of quicksave slots the game cycles through."
-        ru = ""
+        ru = "Количество ячеек быстрого сохранения, по которым циклически идёт игра."
     }
     // context: tooltip.::Legends.Mod.ModSettings.addPage()
     {
         en = "Tooltips / UI"
-        ru = ""
+        ru = "Подсказки / интерфейс"
     }
     // context: tooltip.addTitle()
     {
         en = "Tooltips - Combat"
-        ru = ""
+        ru = "Подсказки — Бой"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Enhanced Enemy Tooltips"
-        ru = ""
+        ru = "Расширенные подсказки противников"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Enemy tooltips in tactical battles will show more information, like perks and statuses"
-        ru = ""
+        ru = "Подсказки противников в тактических боях будут показывать больше информации: навыки, состояния и т. п."
     }
     // context: tooltip.addTitle()
     {
         en = "Tooltips - Inventory"
-        ru = ""
+        ru = "Подсказки — Инвентарь"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show Armor/Fatigue Efficiency"
-        ru = ""
+        ru = "Показывать эффективность брони/выносливости"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show the Armor value gained per unit of Fatigue cost of an Armor/Helmet Piece/Layer in the Tooltip when the player mouses over an individual Armor/Helmet Piece/Layer.\n\nUseful for people who like to buy their groceries based on price per unit weight"
-        ru = ""
+        ru = "Показывать в подсказке значение брони на единицу затрачиваемой выносливости для отдельной части или слоя брони/шлема при наведении на неё.\n\nПолезно тем, кто любит выбирать покупки по цене за единицу веса"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Expanded Armor Layer Tooltips"
-        ru = ""
+        ru = "Подробные подсказки слоёв брони"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show the Armor value and Fatigue cost of each Armor/Helmet layer in the Tooltip when the player mouses over a combined Armor/Helmet set.\n\nDisabling this may help reduce the Tooltip length to fit better on lower resolution screens"
-        ru = ""
+        ru = "Показывать в подсказке значение брони и затраты выносливости каждого слоя брони/шлема при наведении на собранный комплект.\n\nОтключение может сократить длину подсказки, чтобы она лучше помещалась на экранах с низким разрешением"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show Item Trade History"
-        ru = ""
+        ru = "Показывать историю торговли предмета"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show the trade history of items, such as where they were produced or imported from.\n\nHas no effect if World Economy is disabled"
-        ru = ""
+        ru = "Показывать историю торговли предметов: где они произведены или откуда привезены.\n\nНе действует, если отключена «Мировая экономика»"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show Crafting Uses"
-        ru = ""
+        ru = "Показывать применение в ремесле"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show on an item's tooltip what it can be crafted into."
-        ru = ""
+        ru = "Показывать в подсказке предмета, что из него можно изготовить."
     }
     // context: tooltip.addTitle()
     {
         en = "Tooltips - Character"
-        ru = ""
+        ru = "Подсказки — Персонаж"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show fatality on skill tooltip"
-        ru = ""
+        ru = "Показывать летальность в подсказке умения"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Shows the fatality chance for each skill when hovering.\n\nUseful to understand if you can Decapitate or Smash an enemy's head to in example prevent resurrection."
-        ru = ""
+        ru = "Показывает шанс летального исхода для каждого умения при наведении.\n\nПолезно, чтобы понять, можно ли Обезглавить или размозжить врагу голову, например чтобы предотвратить воскрешение."
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show Character Background Types"
-        ru = ""
+        ru = "Показывать типы предысторий персонажей"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show a character's Background Types in Tooltips.\n\nUseful when playing Origins with additional gameplay mechanics based on Background Types"
-        ru = ""
+        ru = "Показывать типы предысторий персонажа в подсказках.\n\nПолезно при игре за происхождения с дополнительными механиками, основанными на типах предысторий"
     }
     // context: tooltip.addTitle()
     {
         en = "Tooltips - World Map"
-        ru = ""
+        ru = "Подсказки — Карта мира"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Exact engagement numbers"
-        ru = ""
+        ru = "Точное число противников"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Display exact engagement numbers."
-        ru = ""
+        ru = "Отображать точное число противников."
     }
     // context: tooltip.addTitle()
     {
         en = "Jimmy's Tooltips"
-        ru = ""
+        ru = "Подсказки Джимми"
     }
     // context: tooltip.addTitle()
     {
         en = "Edit what you see on the Tactical Tooltip"
-        ru = ""
+        ru = "Настройка содержимого тактической подсказки"
     }
     // context: tooltip.addTitle()
     // en = "TooltipUI"  // внутренний ключ
     // context: tooltip.addTitle()
     {
         en = "UI"
-        ru = ""
+        ru = "Интерфейс"
     }
     // context: cpLight.tooltip.addElement().::MSU.Class.ColorPickerSetting()
     {
         en = "Highlighted Text (Light Background)"
-        ru = ""
+        ru = "Выделенный текст (светлый фон)"
     }
     // context: cpLight.tooltip.addElement().::MSU.Class.ColorPickerSetting()
     {
         en = "Customize the color for special highlighted text occurring in light backgrounds, such as in tooltips"
-        ru = ""
+        ru = "Настройка цвета особого выделенного текста на светлом фоне, например в подсказках"
     }
     // context: cpDark.tooltip.addElement().::MSU.Class.ColorPickerSetting()
     {
         en = "Highlighted Text (Dark Background)"
-        ru = ""
+        ru = "Выделенный текст (тёмный фон)"
     }
     // context: cpDark.tooltip.addElement().::MSU.Class.ColorPickerSetting()
     {
         en = "Customize the color of special highlighted text occurring in dark backgrounds, such as in events"
-        ru = ""
+        ru = "Настройка цвета особого выделенного текста на тёмном фоне, например в событиях"
     }
     // context: cpFade.tooltip.addElement().::MSU.Class.ColorPickerSetting()
     {
         en = "Faded Text (Dark Background)"
-        ru = ""
+        ru = "Блёклый текст (тёмный фон)"
     }
     // context: cpFade.tooltip.addElement().::MSU.Class.ColorPickerSetting()
     {
         en = "Customize the color of faded text occurring in dark backgrounds, such as in events"
-        ru = ""
+        ru = "Настройка цвета блёклого текста на тёмном фоне, например в событиях"
     }
     // context: tooltip.addElement().::MSU.Class.EnumSetting()
     {
         en = "Middle"
-        ru = ""
+        ru = "По центру"
     }
     // context: tooltip.addElement().::MSU.Class.EnumSetting()
     {
         en = "Left"
-        ru = ""
+        ru = "Слева"
     }
     // context: tooltip.addElement().::MSU.Class.EnumSetting()
     {
         en = "Right"
-        ru = ""
+        ru = "Справа"
     }
     // context: tooltip.addElement().::MSU.Class.EnumSetting()
     {
         en = "Contract Category Icon Alignment"
-        ru = ""
+        ru = "Выравнивание значка категории контракта"
     }
     // context: tooltip.addElement().::MSU.Class.EnumSetting()
     {
         en = "Adjust the position of the Contract Category icon at the bottom of Contracts in the Settlement screen"
-        ru = ""
+        ru = "Настройка положения значка категории контракта внизу карточек контрактов на экране поселения"
     }
     // context: tooltip.addTitle()
     {
         en = "Debug"
-        ru = ""
+        ru = "Отладка"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show resources"
-        ru = ""
+        ru = "Показывать ресурсы"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Display exact party resources."
-        ru = ""
+        ru = "Показывать точные ресурсы отряда."
     }
     // context: betterobituary.::Legends.Mod.ModSettings.addPage()
     {
         en = "Obituary"
-        ru = ""
+        ru = "Некролог"
     }
     // context: betterobituary.addElement().::MSU.Class.EnumSetting()
     {
         en = "Skills Displayed"
-        ru = ""
+        ru = "Отображаемые навыки"
     }
     // context: betterobituary.addBooleanSetting()
     {
         en = "Swaps the position of first 4 stats (hp, fatigue, initiative, bravery) with the last 4 (attack / defense)."
-        ru = ""
+        ru = "Меняет местами первые 4 характеристики (ОЗ, выносливость, инициатива, отвага) с последними 4 (атака/защита)."
     }
     // context: betterobituary.addDivider()
     // en = "Divider"  // внутренний ключ
     // context: betterobituary.addBooleanSetting()
     {
         en = "Hide Dismiss Option"
-        ru = ""
+        ru = "Скрыть опцию увольнения"
     }
     // context: betterobituary.addBooleanSetting()
     {
         en = "Hide the checkbox option for adding a bro to the obituary when dismissing them."
-        ru = ""
+        ru = "Скрыть флажок добавления брата в некролог при увольнении."
     }
     // context: betterobituary.addRangeSetting()
     {
         en = "Background specific fates"
-        ru = ""
+        ru = "Судьбы для конкретных предысторий"
     }
     // context: betterobituary.addRangeSetting()
     {
         en = "Chance of getting a background specific message when dismissing a bro, as opposed to a generic message.\n\ne.g. Crusader:\n 'Continued their righteous war' vs 'Parted amicably' \n\nSet to 0 to disable and only use generic messaging."
-        ru = ""
+        ru = "Вероятность получить сообщение для конкретной предыстории при увольнении брата вместо общего сообщения.\n\nНапример, для крестоносца:\n 'Продолжил свою праведную войну' против 'Расстались полюбовно'\n\nУстановите 0, чтобы отключить и использовать только общие сообщения."
     }
     // context: betterobituary.addTitle()
     {
         en = "Display Limit (Icons shrink beyond defaults)"
-        ru = ""
+        ru = "Лимит отображения (значки уменьшаются сверх стандартного)"
     }
     // context: betterobituary.addTitle()
     {
         en = "Tooltip Settings"
-        ru = ""
+        ru = "Настройки подсказок"
     }
     // context: betterobituary.addColorPickerSetting()
     {
         en = "Hotkey Text Colour"
-        ru = ""
+        ru = "Цвет текста горячих клавиш"
     }
     // context: logging.::Legends.Mod.ModSettings.addPage()
     {
         en = "Logging"
-        ru = ""
+        ru = "Логирование"
     }
     // context: logging.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Log Outfits"
-        ru = ""
+        ru = "Логировать наряды"
     }
     // context: logging.addElement().::MSU.Class.BooleanSetting()
     {
         en = "An option for fashion submissions which will log the entire outfit someone is wearing when you hover it, used to add custom outfits in Legends."
-        ru = ""
+        ru = "Опция для конкурса модников: логирует весь наряд персонажа при наведении курсора; используется для добавления новых нарядов в Legends."
     }
     // context: logging.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Condensed Logging"
-        ru = ""
+        ru = "Сжатое логирование"
     }
     // context: logging.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Condense the log lines to not include put newlines between any messages."
-        ru = ""
+        ru = "Сжимать строки лога, не вставляя переносы строк между сообщениями."
     }
     // context: ::Legends.Mod.Keybinds.addSQKeybind()
-    {
-        en = "tab"
-        ru = ""
-    }
+    // en = "tab"  // идентификатор привязки клавиш
     // context: ::Legends.Mod.Keybinds.addSQKeybind()
     {
         en = "Toggle to see loot chance"
-        ru = ""
+        ru = "Переключить показ шанса добычи"
     }
     // context: ::Legends.Mod.Keybinds.addSQKeybind()
     {
         en = "Press this keybind to display expanded effect descriptions"
-        ru = ""
+        ru = "Нажмите эту клавишу, чтобы показать расширенные описания эффектов"
     }
     // FILE: mod_legends\register\tooltips.nut
     // context: ::Legends.getEncounterUIData.title
