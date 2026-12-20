@@ -818,8 +818,12 @@ def cmd_merge(args):
             errores.append(f"{donde}: {motivo}")
             continue
         en = campos["en"]
+        def _solo_texto(s: str) -> str:
+            return re.sub(r"\s+", " ", re.sub(r"<[^>]*>", " ", s)).strip()
+
         conversion = (re.search(r"<|%s(?!\w)", o.en) and "mode" in campos
-                      and _esqueleto(o.en, re.compile(r"<[^>]*>|%s(?!\w)")) == _esqueleto(en, re.compile(r"<\w+:\w+>")))
+                      and (_esqueleto(o.en, re.compile(r"<[^>]*>|%s(?!\w)")) == _esqueleto(en, re.compile(r"<\w+:\w+>"))
+                           or (("<" in o.en) and _solo_texto(o.en) == _solo_texto(en))))
         if en != o.en and not conversion:
             errores.append(f"{donde}: `en` изменён")
             continue

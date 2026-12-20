@@ -57253,7 +57253,7 @@ local pairs = [
     // context: raiders_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_135.png[/img][/p][p]For all your adult life you have been raiding and pillaging in these lands. But with the local peasantry poor as mice, you may want to finally expand into the profitable field of mercenary work - that is, if your potential employers are willing to forgive your past transgressions.\n[color=#bcad8c]Warband:[/color] Start with three experienced barbarians, and increased chance of finding [color=#c90000]bloodthirsty brutes, barbarians, killers and assassins[/color].\n[color=#bcad8c]Pillagers:[/color] [color=%positive%]15%[/color] chance to get any items from slain enemies, that might not otherwise be available to loot.\n[color=#bcad8c]Outlaws:[/color] Start with [color=#c90000]perks for hunting civilians[/color], bad relations to most human factions, only other outlaws are keen to work for you.[/p]"
-        ru = "[p=c][img]gfx/ui/events/event_135.png[/img][/p][p]Всю взрослую жизнь вы разоряли и грабили эти земли. Но местные крестьяне бедны как мыши, так что, возможно, пора наконец податься в прибыльное ремесло наёмника — если, конечно, ваши потенциальные наниматели готовы простить прошлые прегрешения.\n[color=#bcad8c]Боевая ватага:[/color] Начинаете с тремя опытными варварами, а шанс встретить [color=#c90000]кровожадных громил, варваров, убийц и ассасинов[/color] повышен.\n[color=#bcad8c]Грабители:[/color] [color=%positive%]15%[/color] шанс получить любые предметы с убитых врагов, которые иначе могли бы не попасть в добычу.\n[color=#bcad8c]Изгои:[/color] Начинаете с [color=#c90000]навыками охоты на мирных жителей[/color], плохими отношениями с большинством человеческих фракций; работать на вас готовы только другие изгои.[/p]"
+        ru = "[p=c][img]gfx/ui/events/event_135.png[/img][/p][p]Всю взрослую жизнь вы разоряли и грабили эти земли. Но местные крестьяне бедны как мыши, так что, возможно, пора наконец податься в прибыльное ремесло наёмника — если, конечно, ваши потенциальные наниматели готовы простить прошлые прегрешения.\n[color=#bcad8c]Боевая ватага:[/color] Начинаете с тремя опытными варварами, а шанс встретить [color=#c90000]кровожадных громил, варваров, душегубов и убийц[/color] повышен.\n[color=#bcad8c]Грабители:[/color] [color=%positive%]15%[/color] шанс получить любые предметы с убитых врагов, которые иначе могли бы не попасть в добычу.\n[color=#bcad8c]Изгои:[/color] Начинаете с [color=#c90000]навыками охоты на мирных жителей[/color], плохими отношениями с большинством человеческих фракций; работать на вас готовы только другие изгои.[/p]"
     }
     // context: raiders_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
@@ -57398,17 +57398,17 @@ local pairs = [
     // context: tutorial_scenario.o.create.m.Name
     {
         en = "(Tutorial)"
-        ru = ""
+        ru = "(Обучение)"
     }
     // context: tutorial_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_21.png[/img][/p][p]You are second-in-command in a mercenary company that has been tracking a brigand named Hoggart for some time now. An unexpected turn of events leaves the company in shatters, and you in charge to rebuild it to its former glory.\n\n[color=#bcad8c]Recommended for new players as it includes some helpful guidance in the beginning.[/color][/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_21.png[/img][/p][p]Вы — заместитель командира наёмной компании, которая уже какое-то время преследует разбойника по имени Хоггарт. Неожиданный поворот событий разбивает компанию вдребезги, и вы остаётесь во главе, чтобы возродить её былую славу.\n\n[color=#bcad8c]Рекомендуется новичкам: в начале вас ждут полезные подсказки.[/color][/p]"
     }
     // context: tutorial_scenario.o.onSpawnAssets.bro.worsenMood()
     {
         en = "Lost most of the company"
-        ru = ""
+        ru = "Потерял почти всю компанию"
     }
     // FILE: mod_legends\hooks\skills\actives\aimed_shot.nut
     // context: aimed_shot.o.getTooltip.tooltip.push().text
@@ -69459,421 +69459,353 @@ local pairs = [
     // context: ::Legends.Scenarios.addGroup()
     {
         en = "Of Flesh and Faith+"
-        ru = ""
+        ru = "Плоть и вера+"
     }
     // FILE: mod_legends\patch\offplus\scenarios\world\explorers_scenario.nut
     // context: explorers_scenario.create.::mods_getMember()
-    {
-        en = "create"
-        ru = ""
-    }
+    // en = "create"  // внутренний идентификатор члена класса
     // context: explorers_scenario.::mods_override().bros[0].getBackground().m.RawDescription
     {
         en = "%name% spent %their% life in the wilds, isolated from civilization. %They% might be there still, were it not for the veins in %their% arms turning black one day, and a fateful encounter with two escaped prisoners who shared a similar condition."
-        ru = ""
+        ru = "%name% провёл жизнь в глуши, вдали от цивилизации. Он, возможно, был бы там до сих пор, если бы однажды вены на его руках не почернели и он не встретил бы двух беглых заключённых с тем же недугом."
     }
     // context: explorers_scenario.::mods_override().bros[1].getBackground().m.RawDescription
     {
         en = "%name% was once an ambitious %noble% with a bright future in the courts ahead of %them%. Then one morning %they% awoke coughing up blackened blood, and the court physician informed %them% - at a distance - of the Pillager Rot. Most of %their% allies abandoned %them% outright. The rest were turned away by rumors that %they% contracted the malady during a highly illegal tryst with a stable of whores, or from pagan rituals undertaken with heretical cultists. Cast out and left with only %their% sword and what %they% could carry with %them%, %they% now seeks to find a cure at any cost and reclaim the life that was stolen from %them%."
-        ru = ""
+        ru = "%name% когда-то был честолюбивым дворянином с блестящим будущим при дворе. Но однажды утром он проснулся, кашляя почерневшей кровью, и придворный лекарь — на расстоянии — сообщил ему о Гнили грабителя. Большинство союзников просто отвернулись от него. Остальные отшатнулись после слухов о том, что он подхватил болезнь на весьма незаконном свидании с конюшней шлюх или во время языческих обрядов с еретиками-культистами. Изгнанный и оставшийся лишь со своим мечом и тем, что смог унести, он теперь ищет лекарство любой ценой и хочет вернуть украденную у него жизнь."
     }
     // context: explorers_scenario.::mods_override().bros[1].worsenMood()
     {
-        // bros[1].worsenMood(0.5, "Misses the power and comfort of " + ::Const.LegendMod.getPronoun(bros[1].getGender(), "their") + " life in court");
         mode = "pattern"
-        en = "Misses the power and comfort of <::Const.LegendMod.getPronoun(bros[1].getGender(), their)> life in court"
-        ru = ""
+        en = "Misses the power and comfort of <p1:word> life in court"
+        ru = "Скучает по власти и уюту придворной жизни"
     }
     // context: explorers_scenario.::mods_override().bros[1].improveMood()
     {
         en = "Excited to have a lead to follow"
-        ru = ""
+        ru = "Рад, что появилась зацепка"
     }
     // context: explorers_scenario.::mods_override().bros[2].getBackground().m.RawDescription
     {
         en = "Once an innkeeper, %name% found %themselves% forced into the courier's vocation when %they% contracted the Rot. A stoic %person%, %they% took the change in stride, deciding it provided a good opportunity to explore the world and perhaps find a cure in far-flung places. You met %them% when you were both imprisoned by the fleshmen in the Wellspring of Blood, and together the two of you managed to escape. %They%'s been traveling with you ever since."
-        ru = ""
+        ru = "Когда-то трактирщик, %name% оказался вынужден стать курьером, когда подхватил Гниль. Стоический человек, он принял перемену стойко, решив, что это хорошая возможность повидать мир и, возможно, найти лекарство в далёких краях. Вы встретили его, когда оба были заключены людьми из плоти в Источнике Крови, и вместе сумели сбежать. С тех пор он путешествует с вами."
     }
     // context: explorers_scenario.::mods_override().bros[2].worsenMood()
     {
-        // bros[2].worsenMood(0.5, "Still scarred by " + ::Const.LegendMod.getPronoun(bros[2].getGender(), "their") + " experiences at the Wellspring of Blood");
         mode = "pattern"
-        en = "Still scarred by <::Const.LegendMod.getPronoun(bros[2].getGender(), their)> experiences at the Wellspring of Blood"
-        ru = ""
+        en = "Still scarred by <p1:word> experiences at the Wellspring of Blood"
+        ru = "До сих пор хранит шрамы от пережитого в Источнике Крови"
     }
     // context: explorers_scenario.::mods_override().bros[2].improveMood()
     {
         en = "Happy to be exploring the wilderness again"
-        ru = ""
+        ru = "Рад снова исследовать дикую природу"
     }
     // context: explorers_intro_event.screen.Text
     {
-        // screen.Text = "[img]gfx/ui/events/event_133.png[/img]{You nestle closer to the feeble campfire, trying not to remember more comfortable days long gone. You glance at %disowned%, sure the disgraced noble is doing much the same, and %wildman%, wholly unsure what runs through the wild" + ::Const.LegendMod.getPronoun(brothers[0].getGender(), "person") + "'s mind. The three of you sit there, dour as all victims of the PIllager Rot are, until your fourth and final companion, %messenger%, comes in from the gloom. " + ::Const.LegendMod.getPronoun(brothers[2].getGender(), "They") + " waves a sheaf of parchment at you.%SPEECH_ON%Was all the usual hogwash, 'cept this. The expedition notes of Arnold of Stohlfeste, some noble that went on a punitive crusade into the frontier after the Battle of Many Names. Whole thing ended in failure, of course, but see on this page here where he describes a tree with human faces standing in a pool of water. Their camp was raided before he could get a closer look, and afterwards he couldn't find it again.%SPEECH_OFF%%disowned% reads the passage briefly.%SPEECH_ON%That's the third account of this thing we've seen. Maybe it is truly the fountain of youth, maybe not, but it surely exists and it surely can't be any worse than getting corralled into leper colonies or chased out of healing houses. I say we find it ourselves!%SPEECH_OFF%The others agree. Mounting an expedition into the wilderness is no mean feat, however. You'll need supplies, crowns, and most importantly fighters. You make up your mind.%SPEECH_ON%We'll form a mercenary company. Plenty'll risk getting the Rot for the promise of exploring the unknown, and for enough crowns. We'll gather warriors and supplies and conquer the whole damned wilds if that's what it takes!%SPEECH_OFF%}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_133.png[/img]{You nestle closer to the feeble campfire, trying not to remember more comfortable days long gone. You glance at %disowned%, sure the disgraced noble is doing much the same, and %wildman%, wholly unsure what runs through the wild<::Const.LegendMod.getPronoun(brothers[0].getGender(), person)>'s mind. The three of you sit there, dour as all victims of the PIllager Rot are, until your fourth and final companion, %messenger%, comes in from the gloom. <::Const.LegendMod.getPronoun(brothers[2].getGender(), They)> waves a sheaf of parchment at you.%SPEECH_ON%Was all the usual hogwash, 'cept this. The expedition notes of Arnold of Stohlfeste, some noble that went on a punitive crusade into the frontier after the Battle of Many Names. Whole thing ended in failure, of course, but see on this page here where he describes a tree with human faces standing in a pool of water. Their camp was raided before he could get a closer look, and afterwards he couldn't find it again.%SPEECH_OFF%%disowned% reads the passage briefly.%SPEECH_ON%That's the third account of this thing we've seen. Maybe it is truly the fountain of youth, maybe not, but it surely exists and it surely can't be any worse than getting corralled into leper colonies or chased out of healing houses. I say we find it ourselves!%SPEECH_OFF%The others agree. Mounting an expedition into the wilderness is no mean feat, however. You'll need supplies, crowns, and most importantly fighters. You make up your mind.%SPEECH_ON%We'll form a mercenary company. Plenty'll risk getting the Rot for the promise of exploring the unknown, and for enough crowns. We'll gather warriors and supplies and conquer the whole damned wilds if that's what it takes!%SPEECH_OFF%}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_133.png[/img]{You nestle closer to the feeble campfire, trying not to remember more comfortable days long gone. You glance at %disowned%, sure the disgraced noble is doing much the same, and %wildman%, wholly unsure what runs through the wild<p1:word>'s mind. The three of you sit there, dour as all victims of the PIllager Rot are, until your fourth and final companion, %messenger%, comes in from the gloom. <p2:word> waves a sheaf of parchment at you.%SPEECH_ON%Was all the usual hogwash, 'cept this. The expedition notes of Arnold of Stohlfeste, some noble that went on a punitive crusade into the frontier after the Battle of Many Names. Whole thing ended in failure, of course, but see on this page here where he describes a tree with human faces standing in a pool of water. Their camp was raided before he could get a closer look, and afterwards he couldn't find it again.%SPEECH_OFF%%disowned% reads the passage briefly.%SPEECH_ON%That's the third account of this thing we've seen. Maybe it is truly the fountain of youth, maybe not, but it surely exists and it surely can't be any worse than getting corralled into leper colonies or chased out of healing houses. I say we find it ourselves!%SPEECH_OFF%The others agree. Mounting an expedition into the wilderness is no mean feat, however. You'll need supplies, crowns, and most importantly fighters. You make up your mind.%SPEECH_ON%We'll form a mercenary company. Plenty'll risk getting the Rot for the promise of exploring the unknown, and for enough crowns. We'll gather warriors and supplies and conquer the whole damned wilds if that's what it takes!%SPEECH_OFF%}"
+        ru = "[img]gfx/ui/events/event_133.png[/img]{Вы придвигаетесь ближе к чахлому костру, стараясь не вспоминать о более уютных днях, что давно минули. Вы бросаете взгляд на %disowned% — наверняка опальный дворянин думает о том же, — и на %wildman%, совершенно не понимая, что творится в голове у этого дикаря. Вы втроём сидите в мрачном молчании, как и все жертвы Гнили грабителя, пока ваш четвёртый и последний спутник, %messenger%, не выходит из мрака и не машет вам пачкой пергамента.%SPEECH_ON%Всё та же обычная чушь, кроме вот этого. Походные записки Арнольда из Штольфесте — какого-то дворянина, что отправился в карательный поход на границу после Битвы многих имён. Всё кончилось провалом, конечно, но смотрите, вот здесь он описывает дерево с человеческими лицами, стоящее в водоёме. Их лагерь разграбили, прежде чем он успел подойти поближе, а потом он так и не смог найти это место снова.%SPEECH_OFF%%disowned% быстро пробегает отрывок глазами.%SPEECH_ON%Это уже третье свидетельство об этой штуке, которое мы видели. Может, это и вправду источник вечной молодости, а может, и нет, но он точно существует и уж точно не хуже, чем угодить в лепрозорий или быть выгнанным из лечебниц. Говорю вам: найдём его сами!%SPEECH_OFF%Остальные соглашаются. Однако снарядить экспедицию в глушь — дело нешуточное. Понадобятся припасы, кроны и, главное, бойцы. Вы принимаете решение.%SPEECH_ON%Мы создадим наёмную компанию. Многие рискнут подхватить Гниль ради обещания увидеть неизведанное — и ради достаточных крон. Соберём воинов и припасы и покорим всю эту проклятую глушь, если потребуется!%SPEECH_OFF%}"
     }
     // context: bros_contract_rot_event.screen.Text
     {
         en = "[img]gfx/ui/events/event_18.png[/img]{You meander through camp to take stock of the company, and to your dismay find that the Rot has taken firmer hold of the %companyname%. %randombrother% is vomiting %their% guts out in a corner, black bile spewing onto the ground, and a number of the others have had a truly depressing variety of new rashes, maladies, and ailments manifest. The company is understandably glum. | %randombrother% enters your tent, stifling a cough as %they% does.%SPEECH_ON%Sir, you should come take a look at this.%SPEECH_OFF%Around the camp mercenaries are wailing and groaning, scratching their throats and retching and generally existing in a state of newfound misery. It seems the Rot has claimed more victims. | It seems the Pillager Rot has lived up to its name once again, having picked the %companyname%'s camp as the target for its latest raid. You find the company incapacitated to varying degrees, doubled over and scratching themselves furiously and drenched in sweat, and mysterious black boils have broken out on %randombrother%'s skin. Some of them are definitely regretting the choices that led them here, and mood in the camp is generally dour. | You find %randombrother% wheezing uncontrollably. %They% looks at you, attempting to form a sentence, but can't get the words out. Giving up, %they% points you to a nearby tent where you find several of the others are writhing on the ground, nursing ailments and plagues that came over them in the night. Your fears are confirmed when you see blackened veins pulsate under the skin of one; the Rot has come for the %companyname% again.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_18.png[/img]{Вы бродите по лагерю, осматривая компанию, и к своему ужасу обнаруживаете, что Гниль всё крепче держит %companyname%. %randombrother% извергает внутренности в углу, чёрная желчь льётся на землю, а у многих других объявились воистину удручающие новые сыпи, хвори и недуги. Компания, понятное дело, приуныла. | %randombrother% входит к вам в шатёр, сдерживая кашель.%SPEECH_ON%Сэр, вам стоит на это взглянуть.%SPEECH_OFF%По лагерю наёмники стонут и воют, скребя горло, блюют и в целом пребывают в состоянии обретённого убожества. Похоже, Гниль нашла новых жертв. | Похоже, Гниль грабителя вновь оправдала своё имя, выбрав лагерь %companyname% целью очередного налёта. Вы находите компанию в разной степени немощи: согнувшиеся пополам, яростно скребущие себя и обливающиеся потом, а на коже %randombrother% вскочили загадочные чёрные нарывы. Некоторые явно сожалеют о выборе, что привёл их сюда, и настроение в лагере в целом мрачное. | Вы находите %randombrother%, задыхающегося без остановки. Он смотрит на вас, пытаясь составить фразу, но слова не выходят. Сдавшись, он указывает вам на соседний шатёр, где несколько других корчатся на земле, борясь с хворями и язвами, напавшими на них за ночь. Ваши страхи подтверждаются, когда вы видите, как под кожей одного пульсируют почерневшие вены: Гниль снова пришла за %companyname%.}"
     }
     // context: explorers_anatomist_joins_event.screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "%name% joined you, %they% claims, to better study the Pillager Rot up close. The %person% has a tendency both to unnerve and to get on the nerves of the rest of the company, but when all's said and done you can't fault the %person%'s bravery or %their% dedication to %their% craft. Few would risk contracting the Rot, knowing it like %name% does."
-        ru = ""
+        ru = "%name% присоединился к вам, как он утверждает, чтобы лучше изучить Гниль грабителя вблизи. Этот человек имеет склонность и нервировать, и действовать на нервы остальной компании, но в конечном счёте вы не можете упрекнуть его ни в храбрости, ни в преданности своему делу. Немногие рискнули бы подхватить Гниль, зная о ней столько же, сколько знает %name%."
     }
     // context: explorers_anatomist_joins_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_184.png[/img]{A peculiar " + ::Const.LegendMod.getPronoun(gender, "person") + " a bit up the road calls out to you and shambles in your direction. Scrolls and potions and journals practically spill out of " + ::Const.LegendMod.getPronoun(gender, "their") + " pockets, and one would almost think " + ::Const.LegendMod.getPronoun(gender, "them") + " some sort of scalpel monger, so many adorn " + ::Const.LegendMod.getPronoun(gender, "their") + " packs and bags. Slightly out of breath from " + ::Const.LegendMod.getPronoun(gender, "their") + " ambling, " + ::Const.LegendMod.getPronoun(gender, "they") + " addresses you directly.%SPEECH_ON%Ah, you must be the captain of the %companyname%. I have been seeking you out for some time. You are the mercenary company afflicted by the malady colloquially known as the Pillager Rot, yes?%SPEECH_OFF%You grunt a confirmation, but put a hand on your sword. You're in no mood for another lecture on how the Rot is righteous punishment for some imagined transgression - or whatever other theories the imagination puts forth. The " + ::Const.LegendMod.getPronoun(gender, "person") + " either doesn't notice or doesn't care.%SPEECH_ON%Excellent, excellent. My name is %anatomist%, an anatomist. Most of my colleagues remain locked away in their laboratories, but the most hardy - like myself - are more resourceful in our studies. I myself have some experience as a barber surgeon, and if I say so myself I'm rather good with a scalpel, well any blade really, even thrown-%SPEECH_OFF%You interrupt and tell " + ::Const.LegendMod.getPronoun(gender, "them") + " to cut to the chase. " + ::Const.LegendMod.getPronoun(gender, "They") + " awkwardly coughs.%SPEECH_ON%I wish to study you. The Rot is a dread disease because it is so poorly understood, and it is exceedingly difficult to find live specimens-er, carriers, yes, carriers, in the halls of academia. No qualified researcher has yet taken up the mantle of field work, either, and so the affliction remains firmly in the realm of superstition and fantasy. I wish to change that. If you allow me to examine you and your men, I'm prepared to offer you what care I can and even fight for you, provided of course I am given a fair wage, board, proper research space, materials...%SPEECH_OFF%You tune out the growing list of material requirements and consider the offer.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_184.png[/img]{A peculiar <::Const.LegendMod.getPronoun(gender, person)> a bit up the road calls out to you and shambles in your direction. Scrolls and potions and journals practically spill out of <::Const.LegendMod.getPronoun(gender, their)> pockets, and one would almost think <::Const.LegendMod.getPronoun(gender, them)> some sort of scalpel monger, so many adorn <::Const.LegendMod.getPronoun(gender, their)> packs and bags. Slightly out of breath from <::Const.LegendMod.getPronoun(gender, their)> ambling, <::Const.LegendMod.getPronoun(gender, they)> addresses you directly.%SPEECH_ON%Ah, you must be the captain of the %companyname%. I have been seeking you out for some time. You are the mercenary company afflicted by the malady colloquially known as the Pillager Rot, yes?%SPEECH_OFF%You grunt a confirmation, but put a hand on your sword. You're in no mood for another lecture on how the Rot is righteous punishment for some imagined transgression - or whatever other theories the imagination puts forth. The <::Const.LegendMod.getPronoun(gender, person)> either doesn't notice or doesn't care.%SPEECH_ON%Excellent, excellent. My name is %anatomist%, an anatomist. Most of my colleagues remain locked away in their laboratories, but the most hardy - like myself - are more resourceful in our studies. I myself have some experience as a barber surgeon, and if I say so myself I'm rather good with a scalpel, well any blade really, even thrown-%SPEECH_OFF%You interrupt and tell <::Const.LegendMod.getPronoun(gender, them)> to cut to the chase. <::Const.LegendMod.getPronoun(gender, They)> awkwardly coughs.%SPEECH_ON%I wish to study you. The Rot is a dread disease because it is so poorly understood, and it is exceedingly difficult to find live specimens-er, carriers, yes, carriers, in the halls of academia. No qualified researcher has yet taken up the mantle of field work, either, and so the affliction remains firmly in the realm of superstition and fantasy. I wish to change that. If you allow me to examine you and your men, I'm prepared to offer you what care I can and even fight for you, provided of course I am given a fair wage, board, proper research space, materials...%SPEECH_OFF%You tune out the growing list of material requirements and consider the offer.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_184.png[/img]{A peculiar <p1:word> a bit up the road calls out to you and shambles in your direction. Scrolls and potions and journals practically spill out of <p2:word> pockets, and one would almost think <p3:word> some sort of scalpel monger, so many adorn <p4:word> packs and bags. Slightly out of breath from <p5:word> ambling, <p6:word> addresses you directly.%SPEECH_ON%Ah, you must be the captain of the %companyname%. I have been seeking you out for some time. You are the mercenary company afflicted by the malady colloquially known as the Pillager Rot, yes?%SPEECH_OFF%You grunt a confirmation, but put a hand on your sword. You're in no mood for another lecture on how the Rot is righteous punishment for some imagined transgression - or whatever other theories the imagination puts forth. The <p7:word> either doesn't notice or doesn't care.%SPEECH_ON%Excellent, excellent. My name is %anatomist%, an anatomist. Most of my colleagues remain locked away in their laboratories, but the most hardy - like myself - are more resourceful in our studies. I myself have some experience as a barber surgeon, and if I say so myself I'm rather good with a scalpel, well any blade really, even thrown-%SPEECH_OFF%You interrupt and tell <p8:word> to cut to the chase. <p9:word> awkwardly coughs.%SPEECH_ON%I wish to study you. The Rot is a dread disease because it is so poorly understood, and it is exceedingly difficult to find live specimens-er, carriers, yes, carriers, in the halls of academia. No qualified researcher has yet taken up the mantle of field work, either, and so the affliction remains firmly in the realm of superstition and fantasy. I wish to change that. If you allow me to examine you and your men, I'm prepared to offer you what care I can and even fight for you, provided of course I am given a fair wage, board, proper research space, materials...%SPEECH_OFF%You tune out the growing list of material requirements and consider the offer.}"
+        ru = "[img]gfx/ui/events/event_184.png[/img]{Странный человек чуть дальше по дороге окликает вас и ковыляет в вашу сторону. Из карманов у него буквально вываливаются свитки, зелья и журналы, а сумки и мешки так увешаны всякой всячиной, что его легко принять за какого-нибудь торговца скальпелями. Чуть запыхавшись от своей семенящей походки, он обращается прямо к вам.%SPEECH_ON%Ах, вы, должно быть, капитан %companyname%. Я уже некоторое время вас разыскиваю. Это ведь ваша наёмная компания поражена недугом, в просторечии именуемым Гнилью грабителя, верно?%SPEECH_OFF%Вы угрюмо подтверждаете, но кладёте руку на меч. Вам не до очередной лекции о том, что Гниль — праведная кара за какой-то мнимый проступок или за что-то ещё, что подскажет фантазия. Незнакомец либо не замечает, либо не обращает внимания.%SPEECH_ON%Превосходно, превосходно. Моё имя %anatomist%, я анатом. Большинство моих коллег по-прежнему заперты в лабораториях, но самые стойкие — вроде меня — более изобретательны в своих исследованиях. Я и сам имею некоторый опыт как цирюльник-хирург и, смею сказать, весьма неплох со скальпелем, да и вообще с любым клинком, даже метательным...%SPEECH_OFF%Вы перебиваете и просите перейти к делу. Он неловко кашляет.%SPEECH_ON%Я желаю вас изучать. Гниль — страшная болезнь, потому что она так плохо изучена, а найти живых образцов — то есть носителей, да, носителей, — в академических залах чрезвычайно трудно. Ни один квалифицированный исследователь ещё не взял на себя мантию полевой работы, и потому недуг прочно пребывает в царстве суеверий и вымысла. Я хочу это изменить. Если позволите мне осматривать вас и ваших людей, я готов предложить вам ту помощь, какую смогу, и даже сражаться за вас — при условии, разумеется, справедливого жалованья, стола, надлежащего места для исследований, материалов...%SPEECH_OFF%Вы пропускаете мимо ушей растущий список материальных требований и обдумываете предложение.}"
     }
     // context: explorers_anatomist_joins_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_184.png[/img]{You interrupt the " + ::Const.LegendMod.getPronoun(gender, "person") + " and explain that if " + ::Const.LegendMod.getPronoun(gender, "they") + " travels with you it's almost guaranteed " + ::Const.LegendMod.getPronoun(gender, "they") + "'ll take on the Rot too. " + ::Const.LegendMod.getPronoun(gender, "They") + " looks you square in the eye.%SPEECH_ON%Field work comes with risk, that is why most avoid it - and precisely why it is so important. I'm prepared for what is to come, Captain.%SPEECH_OFF%You shrug and offer your hand to welcome " + ::Const.LegendMod.getPronoun(gender, "them") + " aboard. " + ::Const.LegendMod.getPronoun(gender, "They") + " shakes it without hesitation.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_184.png[/img]{You interrupt the <::Const.LegendMod.getPronoun(gender, person)> and explain that if <::Const.LegendMod.getPronoun(gender, they)> travels with you it's almost guaranteed <::Const.LegendMod.getPronoun(gender, they)>'ll take on the Rot too. <::Const.LegendMod.getPronoun(gender, They)> looks you square in the eye.%SPEECH_ON%Field work comes with risk, that is why most avoid it - and precisely why it is so important. I'm prepared for what is to come, Captain.%SPEECH_OFF%You shrug and offer your hand to welcome <::Const.LegendMod.getPronoun(gender, them)> aboard. <::Const.LegendMod.getPronoun(gender, They)> shakes it without hesitation.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_184.png[/img]{You interrupt the <p1:word> and explain that if <p2:word> travels with you it's almost guaranteed <p3:word>'ll take on the Rot too. <p4:word> looks you square in the eye.%SPEECH_ON%Field work comes with risk, that is why most avoid it - and precisely why it is so important. I'm prepared for what is to come, Captain.%SPEECH_OFF%You shrug and offer your hand to welcome <p5:word> aboard. <p6:word> shakes it without hesitation.}"
+        ru = "[img]gfx/ui/events/event_184.png[/img]{Вы перебиваете незнакомца и объясняете, что если он пойдёт с вами, то почти наверняка подхватит Гниль. Он смотрит вам прямо в глаза.%SPEECH_ON%Полевая работа связана с риском — потому большинство её и избегает, и именно поэтому она так важна. Я готов к тому, что грядёт, капитан.%SPEECH_OFF%Вы пожимаете плечами и протягиваете руку, приглашая его в отряд. Он без колебаний пожимает её.}"
     }
     // context: explorers_paladin_mob_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_180.png[/img]{You put your hands on your hips, hock a gob of spit at the zealot's feet, and stand your ground.%SPEECH_ON%Well? Bring him out. I'm ready to be smote.%SPEECH_OFF%The man's crazed grin widens, and he wordlessly motions his champion forward from the crowd. A huge man clad head-to-toe in trophy-adorned armor steps forward, his weapons held at the ready.%SPEECH_ON%And Young Anselm said, 'Suffer not the plague in y-%SPEECH_OFF%The man is cut off mid-sentence by a high-pitched, inhuman scream as a blur you vaguely recognize to be %oathtaker% the oathtaker dashes forward. " + ::Const.LegendMod.getPronoun(gender, "They") + " is upon the very-surprised Oathbringer in an instant, and in another instant " + ::Const.LegendMod.getPronoun(gender, "they") + " has caved the man's head in and is madly pulverizing it into a squelching red mist.\n\nThe mob, even more perturbed than you are, backs away slowly before scattering like the wind. You and %randombrother% manage to pull the screaming Oathtaker off the body before " + ::Const.LegendMod.getPronoun(gender, "they") + " can fully destroy it, and by the time " + ::Const.LegendMod.getPronoun(gender, "they") + "'s calmed down it seems whatever fire stirred in the laity has died down. There are no signs of life in the village beyond nervous glances peeking out from boarded up windows. An almost normal reception for a mercenary company, if one ignores the ruined body on the street. You tell the men to try to salvage the Oathbringer's armor and continue on your way.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_180.png[/img]{You put your hands on your hips, hock a gob of spit at the zealot's feet, and stand your ground.%SPEECH_ON%Well? Bring him out. I'm ready to be smote.%SPEECH_OFF%The man's crazed grin widens, and he wordlessly motions his champion forward from the crowd. A huge man clad head-to-toe in trophy-adorned armor steps forward, his weapons held at the ready.%SPEECH_ON%And Young Anselm said, 'Suffer not the plague in y-%SPEECH_OFF%The man is cut off mid-sentence by a high-pitched, inhuman scream as a blur you vaguely recognize to be %oathtaker% the oathtaker dashes forward. <::Const.LegendMod.getPronoun(gender, They)> is upon the very-surprised Oathbringer in an instant, and in another instant <::Const.LegendMod.getPronoun(gender, they)> has caved the man's head in and is madly pulverizing it into a squelching red mist.\n\nThe mob, even more perturbed than you are, backs away slowly before scattering like the wind. You and %randombrother% manage to pull the screaming Oathtaker off the body before <::Const.LegendMod.getPronoun(gender, they)> can fully destroy it, and by the time <::Const.LegendMod.getPronoun(gender, they)>'s calmed down it seems whatever fire stirred in the laity has died down. There are no signs of life in the village beyond nervous glances peeking out from boarded up windows. An almost normal reception for a mercenary company, if one ignores the ruined body on the street. You tell the men to try to salvage the Oathbringer's armor and continue on your way.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_180.png[/img]{You put your hands on your hips, hock a gob of spit at the zealot's feet, and stand your ground.%SPEECH_ON%Well? Bring him out. I'm ready to be smote.%SPEECH_OFF%The man's crazed grin widens, and he wordlessly motions his champion forward from the crowd. A huge man clad head-to-toe in trophy-adorned armor steps forward, his weapons held at the ready.%SPEECH_ON%And Young Anselm said, 'Suffer not the plague in y-%SPEECH_OFF%The man is cut off mid-sentence by a high-pitched, inhuman scream as a blur you vaguely recognize to be %oathtaker% the oathtaker dashes forward. <p1:word> is upon the very-surprised Oathbringer in an instant, and in another instant <p2:word> has caved the man's head in and is madly pulverizing it into a squelching red mist.\n\nThe mob, even more perturbed than you are, backs away slowly before scattering like the wind. You and %randombrother% manage to pull the screaming Oathtaker off the body before <p3:word> can fully destroy it, and by the time <p4:word>'s calmed down it seems whatever fire stirred in the laity has died down. There are no signs of life in the village beyond nervous glances peeking out from boarded up windows. An almost normal reception for a mercenary company, if one ignores the ruined body on the street. You tell the men to try to salvage the Oathbringer's armor and continue on your way.}"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{Вы упираете руки в бока, сплёвываете комок слюны к ногам фанатика и остаётесь на месте.%SPEECH_ON%Ну? Выводи его. Я готов принять кару.%SPEECH_OFF%Безумная ухмылка мужчины становится шире, и он молча манит своего чемпиона из толпы. Вперёд выступает огромный человек, с ног до головы закованный в броню, украшенную трофеями, с оружием наготове.%SPEECH_ON%И сказал Юный Ансельм: «Не терпите язву в сво...%SPEECH_OFF%Фразу прерывает высокий нечеловеческий вопль: размытое пятно, в котором вы смутно узнаёте %oathtaker%, клятвенника, бросается вперёд. Он мгновенно настигает весьма удивлённого Клятвоносца и в следующее мгновение проламывает ему голову, яростно превращая её в хлюпающий красный туман.\n\nТолпа, потрясённая даже сильнее вас, медленно пятится, а затем разбегается, как ветер. Вы и %randombrother% успеваете оттащить вопящего Клятвенника от тела, прежде чем он успевает его полностью уничтожить, а когда он успокаивается, кажется, будто огонь, разжёгший мирян, погас. В деревне нет признаков жизни, кроме нервных взглядов из-за заколоченных окон. Почти обычный приём для наёмной компании, если не считать изуродованного тела на улице. Вы велите людям попытаться снять с Клятвоносца доспехи и продолжаете путь.}"
     }
     // context: explorers_paladin_mob_event.screen.start.List.push().text
     {
-        // List.push( { id = 16, icon = "ui/icons/initiative.png", text = _event.m.Oathtaker.getName() + " gains [color=" + ::Const.UI.Color.PositiveEventValue + "]+4[/color] Initiative" } );
         mode = "pattern"
-        en = "<_event.m.Oathtaker.getName()> gains [color=<::Const.UI.Color.PositiveEventValue>]+4[/color] Initiative"
-        ru = ""
+        en = "<actor:str> gains [color=<color:word>]+4[/color] Initiative"
+        ru = "<actor> получает [color=<color>]+4[/color] к инициативе"
     }
     // context: explorers_paladin_mob_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_180.png[/img]{%monk% the monk steps forward and asks the peasant's muscle to do the same. A large " + ::Const.LegendMod.getPronoun(gender, "person") + " clad in fantastic looking armor comes forth.%SPEECH_ON%I apologize, mercenaries, but I have taken an Oath to protect the troubled, as these villagers are, and on Young Anselm's honor I cannot renege my duty. Please, leave in peace.%SPEECH_OFF%%monk% nods thoughtfully and counters the Oathtaker.%SPEECH_ON%A noble duty, to be sure. Consider, however, that if the Old Gods truly wished us gone, they could see it done without mortal intervention. No, I believe that this disease which afflicts us is a challenge, a test of our faith, for all things happen under their intent. Our meeting must be no different. We seek a cure to our condition, and the elimination of the Rot would safeguard more than just these villagers. Why not join us? Surely a follower of Young Anselm would find this a worthy goal?%SPEECH_OFF%The " + ::Const.LegendMod.getPronoun(gender, "person") + " thinks about it for not very long at all and claps %monk% on the back.%SPEECH_ON%A fine point, friend! I believe I shall join you on this quest of yours! An auspicious turn of events indeed!%SPEECH_OFF%}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_180.png[/img]{%monk% the monk steps forward and asks the peasant's muscle to do the same. A large <::Const.LegendMod.getPronoun(gender, person)> clad in fantastic looking armor comes forth.%SPEECH_ON%I apologize, mercenaries, but I have taken an Oath to protect the troubled, as these villagers are, and on Young Anselm's honor I cannot renege my duty. Please, leave in peace.%SPEECH_OFF%%monk% nods thoughtfully and counters the Oathtaker.%SPEECH_ON%A noble duty, to be sure. Consider, however, that if the Old Gods truly wished us gone, they could see it done without mortal intervention. No, I believe that this disease which afflicts us is a challenge, a test of our faith, for all things happen under their intent. Our meeting must be no different. We seek a cure to our condition, and the elimination of the Rot would safeguard more than just these villagers. Why not join us? Surely a follower of Young Anselm would find this a worthy goal?%SPEECH_OFF%The <::Const.LegendMod.getPronoun(gender, person)> thinks about it for not very long at all and claps %monk% on the back.%SPEECH_ON%A fine point, friend! I believe I shall join you on this quest of yours! An auspicious turn of events indeed!%SPEECH_OFF%}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_180.png[/img]{%monk% the monk steps forward and asks the peasant's muscle to do the same. A large <p1:word> clad in fantastic looking armor comes forth.%SPEECH_ON%I apologize, mercenaries, but I have taken an Oath to protect the troubled, as these villagers are, and on Young Anselm's honor I cannot renege my duty. Please, leave in peace.%SPEECH_OFF%%monk% nods thoughtfully and counters the Oathtaker.%SPEECH_ON%A noble duty, to be sure. Consider, however, that if the Old Gods truly wished us gone, they could see it done without mortal intervention. No, I believe that this disease which afflicts us is a challenge, a test of our faith, for all things happen under their intent. Our meeting must be no different. We seek a cure to our condition, and the elimination of the Rot would safeguard more than just these villagers. Why not join us? Surely a follower of Young Anselm would find this a worthy goal?%SPEECH_OFF%The <p2:word> thinks about it for not very long at all and claps %monk% on the back.%SPEECH_ON%A fine point, friend! I believe I shall join you on this quest of yours! An auspicious turn of events indeed!%SPEECH_OFF%}"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{%monk% монах выходит вперёд и просит силача селян сделать то же самое. Вперёд выступает крупный человек в великолепных доспехах.%SPEECH_ON%Прошу прощения, наёмники, но я принёс Клятву защищать страждущих, каковы и эти селяне, и честью Юного Ансельма не могу отступить от долга. Прошу, уйдите с миром.%SPEECH_OFF%%monk% задумчиво кивает и возражает Клятвеннику.%SPEECH_ON%Бесспорно, благородный долг. Однако подумайте: если бы Старые Боги действительно желали нашего ухода, они могли бы устроить это без вмешательства смертных. Нет, я верю, что эта болезнь, поразившая нас, — испытание, проверка нашей веры, ибо всё свершается по их воле. И наша встреча не исключение. Мы ищем лекарство от нашего недуга, и уничтожение Гнили защитило бы не только этих селян. Почему бы не присоединиться к нам? Неужели последователь Юного Ансельма не счёл бы эту цель достойной?%SPEECH_OFF%Незнакомец думает совсем недолго и хлопает %monk% по спине.%SPEECH_ON%Отличная мысль, друг! Пожалуй, я присоединюсь к вашему походу! Воистину благоприятный поворот событий!%SPEECH_OFF%}"
     }
     // context: explorers_paladin_mob_event.screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "You met %name% in a small, backwards village where a local clergyman tried to use the Oathtaker to scare the %companyname% off. Hearing of your quest, %they% instead decided to join the company. The %person% gives endless sermons about Young Anselm's virtues and some sort of 'Oath of Illness', which wears a little thin, but you've no complaints about %their% skills as a fighter."
-        ru = ""
+        ru = "Вы встретили %name% в маленькой захолустной деревушке, где местный священник пытался с помощью Клятвенника отпугнуть %companyname%. Услышав о вашем походе, он вместо этого решил присоединиться к компании. Этот человек читает бесконечные проповеди о добродетелях Юного Ансельма и о какой-то «Клятве недуга», что слегка приедается, но на его бойцовские навыки у вас жалоб нет."
     }
     // context: explorers_paladin_mob_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_180.png[/img]{You inform the " + ::Const.LegendMod.getPronoun(gender, "person") + " of your decision and there's an awkward pause before %monk% interjects again.%SPEECH_ON%It wouldn't do for you to catch our affliction as well, you see. We can cover more ground if we split up.%SPEECH_OFF%This seems to satisfy the Oathtaker's honor and " + ::Const.LegendMod.getPronoun(gender, "they") + " nods eagerly in agreement before promptly leaving. The mob awkwardly stands there, unsure what to do. The leader coughs nervously.%SPEECH_ON%Er, uh, this is clearly a sign from the gods that your condition has a purpose. We, er, of course welcome those touched by such divine provenance.%SPEECH_OFF%The man quickly walks away, glancing over his shoulder to check if you're following. Without their leader, the rest of the mob quickly disperses.}"
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_180.png[/img]{You inform the <::Const.LegendMod.getPronoun(gender, person)> of your decision and there's an awkward pause before %monk% interjects again.%SPEECH_ON%It wouldn't do for you to catch our affliction as well, you see. We can cover more ground if we split up.%SPEECH_OFF%This seems to satisfy the Oathtaker's honor and <::Const.LegendMod.getPronoun(gender, they)> nods eagerly in agreement before promptly leaving. The mob awkwardly stands there, unsure what to do. The leader coughs nervously.%SPEECH_ON%Er, uh, this is clearly a sign from the gods that your condition has a purpose. We, er, of course welcome those touched by such divine provenance.%SPEECH_OFF%The man quickly walks away, glancing over his shoulder to check if you're following. Without their leader, the rest of the mob quickly disperses.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_180.png[/img]{You inform the <p1:word> of your decision and there's an awkward pause before %monk% interjects again.%SPEECH_ON%It wouldn't do for you to catch our affliction as well, you see. We can cover more ground if we split up.%SPEECH_OFF%This seems to satisfy the Oathtaker's honor and <p2:word> nods eagerly in agreement before promptly leaving. The mob awkwardly stands there, unsure what to do. The leader coughs nervously.%SPEECH_ON%Er, uh, this is clearly a sign from the gods that your condition has a purpose. We, er, of course welcome those touched by such divine provenance.%SPEECH_OFF%The man quickly walks away, glancing over his shoulder to check if you're following. Without their leader, the rest of the mob quickly disperses.}"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{Вы сообщаете незнакомцу о своём решении, и повисает неловкая пауза, прежде чем %monk% снова вмешивается.%SPEECH_ON%Вам ведь не годится тоже подхватить наш недуг, понимаете. Мы покроем больше земли, если разделимся.%SPEECH_OFF%Похоже, это удовлетворяет честь Клятвенника, и он поспешно кивает в знак согласия, после чего сразу уходит. Толпа неловко стоит, не зная, что делать. Главарь нервно кашляет.%SPEECH_ON%Э-э, это явно знамение богов, что ваш недуг имеет цель. Мы, э-э, конечно, приветствуем отмеченных столь божественным промыслом.%SPEECH_OFF%Мужчина быстро уходит, оглядываясь через плечо — не идёте ли вы следом. Без главаря остальная толпа быстро рассеивается.}"
     }
     // context: explorers_paladin_mob_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_64.png[/img]{%raider% the raider steps forward and spits at the monk.%SPEECH_ON%What fools. Aye, we've the Rot, but it doesn't stop us from fighting. We'll be fine. But you, you lot are living closer to death than we are. When the men and beasts in the hills come for you, and some farker puts an axehead in your back or a wolf tears out your lungs, remember how you drove away the sellswords that could have killed them. You can be sure word'll spread fast of a village too good to hire protection.%SPEECH_OFF%The " + ::Const.LegendMod.getPronoun(gender, "person") + " stalks out of the village, and you and the rest of the company follow suit. The mob hurls jeers and insults at your backs, but you can tell the raider's words struck a nerve. At the edge of town one of the local guildmasters sidles up to you furtively, a pouch of crowns jangling in his hands.%SPEECH_ON%Your " + ::Const.LegendMod.getPronoun(gender, "person") + " has the right of it, as you and I both know. Give me some time to dispell that zealot's notions from their heads. We have no feud with sellswords, regardless of their...condition, so long as they're reliable and get the job done. You're a business man, I'm sure you understand. Here, a show of good faith. Give me time!%SPEECH_OFF%The man practically shoves the pouch into your hands before dashing off. %randombrother% looks at you and shrugs.}"
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_64.png[/img]{%raider% the raider steps forward and spits at the monk.%SPEECH_ON%What fools. Aye, we've the Rot, but it doesn't stop us from fighting. We'll be fine. But you, you lot are living closer to death than we are. When the men and beasts in the hills come for you, and some farker puts an axehead in your back or a wolf tears out your lungs, remember how you drove away the sellswords that could have killed them. You can be sure word'll spread fast of a village too good to hire protection.%SPEECH_OFF%The <::Const.LegendMod.getPronoun(gender, person)> stalks out of the village, and you and the rest of the company follow suit. The mob hurls jeers and insults at your backs, but you can tell the raider's words struck a nerve. At the edge of town one of the local guildmasters sidles up to you furtively, a pouch of crowns jangling in his hands.%SPEECH_ON%Your <::Const.LegendMod.getPronoun(gender, person)> has the right of it, as you and I both know. Give me some time to dispell that zealot's notions from their heads. We have no feud with sellswords, regardless of their...condition, so long as they're reliable and get the job done. You're a business man, I'm sure you understand. Here, a show of good faith. Give me time!%SPEECH_OFF%The man practically shoves the pouch into your hands before dashing off. %randombrother% looks at you and shrugs.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_64.png[/img]{%raider% the raider steps forward and spits at the monk.%SPEECH_ON%What fools. Aye, we've the Rot, but it doesn't stop us from fighting. We'll be fine. But you, you lot are living closer to death than we are. When the men and beasts in the hills come for you, and some farker puts an axehead in your back or a wolf tears out your lungs, remember how you drove away the sellswords that could have killed them. You can be sure word'll spread fast of a village too good to hire protection.%SPEECH_OFF%The <p1:word> stalks out of the village, and you and the rest of the company follow suit. The mob hurls jeers and insults at your backs, but you can tell the raider's words struck a nerve. At the edge of town one of the local guildmasters sidles up to you furtively, a pouch of crowns jangling in his hands.%SPEECH_ON%Your <p2:word> has the right of it, as you and I both know. Give me some time to dispell that zealot's notions from their heads. We have no feud with sellswords, regardless of their...condition, so long as they're reliable and get the job done. You're a business man, I'm sure you understand. Here, a show of good faith. Give me time!%SPEECH_OFF%The man practically shoves the pouch into your hands before dashing off. %randombrother% looks at you and shrugs.}"
+        ru = "[img]gfx/ui/events/event_64.png[/img]{%raider% налётчик выходит вперёд и плюёт в сторону монаха.%SPEECH_ON%Вот дурачьё. Да, у нас Гниль, но это не мешает нам драться. Мы справимся. А вы, вы куда ближе к смерти, чем мы. Когда люди и звери из холмов придут за вами и какой-нибудь ублюдок всадит вам топор в спину или волк вырвет вам лёгкие, вспомните, как вы прогнали наёмников, которые могли бы их перебить. Будьте уверены, быстро разнесётся слух о деревне, слишком хорошей, чтобы нанимать охрану.%SPEECH_OFF%Незнакомец выходит из деревни, и вы с остальной компанией следуете за ним. Толпа швыряет вам в спину насмешки и оскорбления, но вы замечаете, что слова налётчика задели за живое. На краю городка к вам крадучись подходит один из местных гильдмастеров, в руках у него позвякивает кошель с кронами.%SPEECH_ON%Ваш человек прав, и мы оба это знаем. Дайте мне время выбить из их голов эти фанатичные бредни. У нас нет вражды к наёмникам, каким бы ни было их... состояние, лишь бы они были надёжны и делали работу. Вы человек дела, уверен, вы понимаете. Вот, в знак доброй воли. Дайте мне время!%SPEECH_OFF%Мужчина чуть ли не всовывает кошель вам в руки и убегает. %randombrother% смотрит на вас и пожимает плечами.}"
     }
     // FILE: mod_legends\patch\offplus\scenarios\world\oathtakers_scenario.nut
     // context: oathtakers_scenario.::mods_override().bros[0].getBackground().m.RawDescription
     {
         en = "{%name% is rather old, nigh on decrepit, a rarity amongst the militant and doubly so amongst the Oathtakers. Few throw themselves into danger with the reckless abandon of Young Anselm's paladins, and to grow old in their number requires great skill indeed. Though age has dulled some of %their% natural abilities, %they% still commands much respect from %their% fellow Oathtakers. Seeing %them% bellow as %they% cleaves through the order's foes, you can see why. | %name% is a walker of many spirits, having wandered the world in the shell of soldier, farmer, sellsword, and more. %They% has never divulged what events saw %them% join the Oathtakers, but in the years since %they% has proven one of the most ardent followers of the Oaths. When schism tore the group asunder, none questioned %name%'s right to safeguard Young Anselm's skull.}"
-        ru = ""
+        ru = "{%name% довольно стар, почти дряхл — редкость среди воинов и вдвойне редкость среди Клятвенников. Мало кто бросается в опасность с безрассудной отвагой паладинов Юного Ансельма, и дожить до старости в их рядах под силу лишь истинному мастеру. Хотя возраст притупил часть природных способностей, %name% всё ещё пользуется глубоким уважением товарищей-Клятвенников. Глядя, как %name% ревёт, прорубаясь сквозь врагов ордена, понимаешь почему. | %name% — странник, сменивший немало обличий: он бродил по миру солдатом, фермером, наёмником и многими другими. Он так и не открыл, какие события привели его к Клятвенникам, но за минувшие годы доказал, что является одним из самых ревностных последователей Клятв. Когда раскол разорвал орден надвое, никто не усомнился в праве %name% хранить череп Юного Ансельма.}"
     }
     // context: oathtakers_scenario.::mods_override().bros[1].getBackground().m.RawDescription
     {
         en = "{Orphaned by a brigand raid, %name% was taken in and raised by a traveling group of Oathtakers. The eclectic warriors taught %them% how to survive on the road, how to fight, and most importantly how to follow Young Anselm's Oaths. Though now a grown %person%, %they% has yet to let the world's horrors and grind wear %them% down. In moments of honesty, %they% reminds you of yourself. In moments of reflection, you realize that %they% will likely one day resemble you as you are now. But until then, %their% earnest nature is a nice change of pace from the cynicism typical of sellswords.}"
-        ru = ""
+        ru = "{Осиротев после разбойничьего набега, %name% был принят и воспитан странствующей группой Клятвенников. Эти необычные воины научили его выживать в дороге, сражаться и, что важнее всего, следовать Клятвам Юного Ансельма. Хотя теперь он уже взрослый человек, ужасы и тяготы мира ещё не успели его сломить. В минуты откровенности он напоминает вам вас самих. В минуты раздумий вы понимаете, что однажды он, вероятно, станет похож на вас нынешнего. Но до тех пор его искренняя натура — приятная перемена после обычного для наёмников цинизма.}"
     }
     // context: oathtakers_ruined_priory_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_40.png[/img]{You tell the monk your company can pass whatever test he has. He ponders a moment.%SPEECH_ON%The Oath of Righteousness calls on men to address the evil of unlife, and to set aside worldly matters in pursuit of its correction. Yet the Oath of Vengeance harkens to the more pressing dangers of the greenskin menace. After all, it was orcs and goblins, not undead, that broke our lands those many years ago. So why doesn't every Oathtaker follow the Oath of Vengeance and eschew the pursuit of lesser threats?%SPEECH_OFF%The company whisper amongst themselves until %oathtaker% steps up and speaks with confidence.%SPEECH_ON%'Tis a false choice! The Oath of Righteousness is a light to illuminate the crypt and the necropolis, while the Oath of Vengeance is a guide through wild and warcamp. Too often is the threat of the orc masked by the horrors of undeath, or the profanity of the necromancer given purchase because the fear of pillaging goblins. The pursuit of one Oath stumbles without the other, and so we must heed them with equal focus.%SPEECH_OFF%The priest smiles warmly.%SPEECH_ON%A fine answer, " + (gender == 0 ? "lad" : "lass") + ". I'm glad to see the order hasn't lost its way.%SPEECH_OFF%He disappears into the ruin and returns a moment later carrying a valuable looking tome.%SPEECH_ON%Here, from the vault. I have no need of it, and I would be honored if Anselm's faithful put it to good use.%SPEECH_OFF%You thank the man graciously and have " + Const.LegendMod.getPronoun(gender, "their") + " gift put in inventory.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_40.png[/img]{You tell the monk your company can pass whatever test he has. He ponders a moment.%SPEECH_ON%The Oath of Righteousness calls on men to address the evil of unlife, and to set aside worldly matters in pursuit of its correction. Yet the Oath of Vengeance harkens to the more pressing dangers of the greenskin menace. After all, it was orcs and goblins, not undead, that broke our lands those many years ago. So why doesn't every Oathtaker follow the Oath of Vengeance and eschew the pursuit of lesser threats?%SPEECH_OFF%The company whisper amongst themselves until %oathtaker% steps up and speaks with confidence.%SPEECH_ON%'Tis a false choice! The Oath of Righteousness is a light to illuminate the crypt and the necropolis, while the Oath of Vengeance is a guide through wild and warcamp. Too often is the threat of the orc masked by the horrors of undeath, or the profanity of the necromancer given purchase because the fear of pillaging goblins. The pursuit of one Oath stumbles without the other, and so we must heed them with equal focus.%SPEECH_OFF%The priest smiles warmly.%SPEECH_ON%A fine answer, lad. I'm glad to see the order hasn't lost its way.%SPEECH_OFF%He disappears into the ruin and returns a moment later carrying a valuable looking tome.%SPEECH_ON%Here, from the vault. I have no need of it, and I would be honored if Anselm's faithful put it to good use.%SPEECH_OFF%You thank the man graciously and have <Const.LegendMod.getPronoun(gender, their)> gift put in inventory.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_40.png[/img]{You tell the monk your company can pass whatever test he has. He ponders a moment.%SPEECH_ON%The Oath of Righteousness calls on men to address the evil of unlife, and to set aside worldly matters in pursuit of its correction. Yet the Oath of Vengeance harkens to the more pressing dangers of the greenskin menace. After all, it was orcs and goblins, not undead, that broke our lands those many years ago. So why doesn't every Oathtaker follow the Oath of Vengeance and eschew the pursuit of lesser threats?%SPEECH_OFF%The company whisper amongst themselves until %oathtaker% steps up and speaks with confidence.%SPEECH_ON%'Tis a false choice! The Oath of Righteousness is a light to illuminate the crypt and the necropolis, while the Oath of Vengeance is a guide through wild and warcamp. Too often is the threat of the orc masked by the horrors of undeath, or the profanity of the necromancer given purchase because the fear of pillaging goblins. The pursuit of one Oath stumbles without the other, and so we must heed them with equal focus.%SPEECH_OFF%The priest smiles warmly.%SPEECH_ON%A fine answer, lad. I'm glad to see the order hasn't lost its way.%SPEECH_OFF%He disappears into the ruin and returns a moment later carrying a valuable looking tome.%SPEECH_ON%Here, from the vault. I have no need of it, and I would be honored if Anselm's faithful put it to good use.%SPEECH_OFF%You thank the man graciously and have <p1:word> gift put in inventory.}"
+        ru = "[img]gfx/ui/events/event_40.png[/img]{Вы говорите монаху, что ваша компания выдержит любое его испытание. Тот ненадолго задумывается.%SPEECH_ON%Клятва праведности призывает людей противостоять злу нежизни и отринуть мирские дела ради его искоренения. Однако Клятва возмездия взывает к более насущным опасностям — угрозе зеленокожих. В конце концов, именно орки и гоблины, а не нежить, разорили наши земли много лет назад. Так почему же не каждый Клятвенник следует Клятве возмездия и не отказывается от погони за меньшими угрозами?%SPEECH_OFF%Компания перешёптывается, пока вперёд не выходит %oathtaker% и не начинает уверенно говорить.%SPEECH_ON%Это ложный выбор! Клятва праведности — свет, озаряющий склеп и некрополь, а Клятва возмездия — проводник по диким землям и военному лагерю. Слишком часто угрозу орков скрывают ужасы нежизни, а кощунство некроманта получает простор из-за страха перед грабящими гоблинами. Следование одной Клятве спотыкается без другой, а потому мы должны чтить их с равным усердием.%SPEECH_OFF%Священник тепло улыбается.%SPEECH_ON%Славный ответ, юноша. Рад видеть, что орден не сбился с пути.%SPEECH_OFF%Он исчезает в руинах и вскоре возвращается с ценным на вид томом.%SPEECH_ON%Вот, из хранилища. Мне он ни к чему, и я почту за честь, если верные Ансельма найдут ему доброе применение.%SPEECH_OFF%Вы сердечно благодарите его и велите положить подарок в инвентарь.}"
     }
     // context: oathtakers_ruined_priory_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_40.png[/img]{You tell the monk your company can pass whatever test he has. He ponders a moment.%SPEECH_ON%The Oath of Righteousness calls on men to address the evil of unlife, and to set aside worldly matters in pursuit of its correction. Yet the Oath of Vengeance harkens to the more pressing dangers of the greenskin menace. After all, it was orcs and goblins, not undead, that broke our lands those many years ago. So why doesn't every Oathtaker follow the Oath of Vengeance and eschew the pursuit of lesser threats?%SPEECH_OFF%The company whisper amongst themselves until %oathtaker% steps up and speaks with confidence.%SPEECH_ON%'Tis a false choice! The Oath of Righteousness is a light to illuminate the crypt and the necropolis, while the Oath of Vengeance is a guide through wild and warcamp. Too often is the threat of the orc masked by the horrors of undeath, or the profanity of the necromancer given purchase because the fear of pillaging goblins. The pursuit of one Oath stumbles without the other, and so we must heed them with equal focus.%SPEECH_OFF%The priest smiles warmly.%SPEECH_ON%A fine answer, " + (gender == 0 ? "lad" : "lass") + ". I'm glad to see the order hasn't lost its way.%SPEECH_OFF%He disappears into the ruin and returns a moment later carrying a valuable looking tome.%SPEECH_ON%Here, from the vault. I have no need of it, and I would be honored if Anselm's faithful put it to good use.%SPEECH_OFF%You thank the man graciously and have " + Const.LegendMod.getPronoun(gender, "their") + " gift put in inventory.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_40.png[/img]{You tell the monk your company can pass whatever test he has. He ponders a moment.%SPEECH_ON%The Oath of Righteousness calls on men to address the evil of unlife, and to set aside worldly matters in pursuit of its correction. Yet the Oath of Vengeance harkens to the more pressing dangers of the greenskin menace. After all, it was orcs and goblins, not undead, that broke our lands those many years ago. So why doesn't every Oathtaker follow the Oath of Vengeance and eschew the pursuit of lesser threats?%SPEECH_OFF%The company whisper amongst themselves until %oathtaker% steps up and speaks with confidence.%SPEECH_ON%'Tis a false choice! The Oath of Righteousness is a light to illuminate the crypt and the necropolis, while the Oath of Vengeance is a guide through wild and warcamp. Too often is the threat of the orc masked by the horrors of undeath, or the profanity of the necromancer given purchase because the fear of pillaging goblins. The pursuit of one Oath stumbles without the other, and so we must heed them with equal focus.%SPEECH_OFF%The priest smiles warmly.%SPEECH_ON%A fine answer, lass. I'm glad to see the order hasn't lost its way.%SPEECH_OFF%He disappears into the ruin and returns a moment later carrying a valuable looking tome.%SPEECH_ON%Here, from the vault. I have no need of it, and I would be honored if Anselm's faithful put it to good use.%SPEECH_OFF%You thank the man graciously and have <Const.LegendMod.getPronoun(gender, their)> gift put in inventory.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_40.png[/img]{You tell the monk your company can pass whatever test he has. He ponders a moment.%SPEECH_ON%The Oath of Righteousness calls on men to address the evil of unlife, and to set aside worldly matters in pursuit of its correction. Yet the Oath of Vengeance harkens to the more pressing dangers of the greenskin menace. After all, it was orcs and goblins, not undead, that broke our lands those many years ago. So why doesn't every Oathtaker follow the Oath of Vengeance and eschew the pursuit of lesser threats?%SPEECH_OFF%The company whisper amongst themselves until %oathtaker% steps up and speaks with confidence.%SPEECH_ON%'Tis a false choice! The Oath of Righteousness is a light to illuminate the crypt and the necropolis, while the Oath of Vengeance is a guide through wild and warcamp. Too often is the threat of the orc masked by the horrors of undeath, or the profanity of the necromancer given purchase because the fear of pillaging goblins. The pursuit of one Oath stumbles without the other, and so we must heed them with equal focus.%SPEECH_OFF%The priest smiles warmly.%SPEECH_ON%A fine answer, lass. I'm glad to see the order hasn't lost its way.%SPEECH_OFF%He disappears into the ruin and returns a moment later carrying a valuable looking tome.%SPEECH_ON%Here, from the vault. I have no need of it, and I would be honored if Anselm's faithful put it to good use.%SPEECH_OFF%You thank the man graciously and have <p1:word> gift put in inventory.}"
+        ru = "[img]gfx/ui/events/event_40.png[/img]{Вы говорите монаху, что ваша компания выдержит любое его испытание. Тот ненадолго задумывается.%SPEECH_ON%Клятва праведности призывает людей противостоять злу нежизни и отринуть мирские дела ради его искоренения. Однако Клятва возмездия взывает к более насущным опасностям — угрозе зеленокожих. В конце концов, именно орки и гоблины, а не нежить, разорили наши земли много лет назад. Так почему же не каждый Клятвенник следует Клятве возмездия и не отказывается от погони за меньшими угрозами?%SPEECH_OFF%Компания перешёптывается, пока вперёд не выходит %oathtaker% и не начинает уверенно говорить.%SPEECH_ON%Это ложный выбор! Клятва праведности — свет, озаряющий склеп и некрополь, а Клятва возмездия — проводник по диким землям и военному лагерю. Слишком часто угрозу орков скрывают ужасы нежизни, а кощунство некроманта получает простор из-за страха перед грабящими гоблинами. Следование одной Клятве спотыкается без другой, а потому мы должны чтить их с равным усердием.%SPEECH_OFF%Священник тепло улыбается.%SPEECH_ON%Славный ответ, девица. Рад видеть, что орден не сбился с пути.%SPEECH_OFF%Он исчезает в руинах и вскоре возвращается с ценным на вид томом.%SPEECH_ON%Вот, из хранилища. Мне он ни к чему, и я почту за честь, если верные Ансельма найдут ему доброе применение.%SPEECH_OFF%Вы сердечно благодарите его и велите положить подарок в инвентарь.}"
     }
     // context: oathtakers_intro_event.screen.Text
     {
         en = "[img]gfx/ui/events/event_180.png[/img]{It's been some time since you left the Oathtakers, and you've not regretted it for a day. The Oaths were stifling and constant, you never even got to hold Young Anselm's skull, and last you heard some debacle saw an Oathbringer steal off with the lad's preeminent jaw. Needless to say, you were none too happy when you opened the door this morning and were greeted by two Oathtakers, %oathtaker1% and %oathtaker2%.\n\nInitially you thought them assassins sent to avenge some imagined apostasy you commited by leaving, but the younger of the two offers you a bag of gold before you can draw your sword.%SPEECH_ON%The order has fallen on dark times. Evil stalks every corner of the world and we two cannot stamp it out alone. The Oathtakers need more men, but these few crowns are all we have. Our talents are fit only for mercenary work, yet we've no aptitude for the dark dealings of elder's halls and noble's chambers. We need help.%SPEECH_OFF%You inspect the gold. It's a respectable sum for an individual, but meager funds with which to fund an entire sellsword company. The older of the two paladins then produces a leather-wrapped bundle of parchment - the so-called Book of Oaths, though its damned contents seem slimmer than you remember -  and a familiar polished skull. Young Anselm. You've lost touch with the organization, but seeing that lad's dumb dome still brings a stir in your heart.%SPEECH_ON%The few Oaths we could safeguard, and our order's most treasured relic. With their guidance and your shrewdness, surely our venture shall succeed!%SPEECH_OFF%You have only one condition: you will take the Oath of Captaincy, which means all the battling and rough roading will be done by others. The Oathtakers agree without pause, and with that, you're off.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_180.png[/img]{С тех пор как вы покинули Клятвенников, прошло немало времени, и вы ни разу об этом не пожалели. Клятвы были душными и беспрестанными, вам даже не довелось подержать череп Юного Ансельма, а последнее, что вы слышали, — какая-то передряга, в которой Клятвоносец сбежал с главной челюстью парня. Разумеется, вы не слишком обрадовались, когда этим утром открыли дверь и увидели двух Клятвенников, %oathtaker1% и %oathtaker2%.\n\nСначала вы приняли их за убийц, посланных отомстить за мнимое отступничество, совершённое вашим уходом, но младший из двоих протягивает вам мешок с золотом, прежде чем вы успеваете взяться за меч.%SPEECH_ON%Орден пал в тёмные времена. Зло крадётся по всем уголкам мира, и нам вдвоём его не одолеть. Клятвенникам нужно больше людей, но эти несколько крон — всё, что у нас есть. Наши дарования годятся лишь для наёмного дела, а вот к тёмным интригам залов старейшин и покоев знати мы неприспособлены. Нам нужна помощь.%SPEECH_OFF%Вы осматриваете золото. Для одного человека сумма почтенная, но для целой наёмной компании средств жалко. Тут старший из двух паладинов достаёт обёрнутый кожей свёрток пергамента — так называемую Книгу клятв, хотя её проклятое содержимое, кажется, похудело с тех пор, как вы её помните, — и знакомый отполированный череп. Юный Ансельм. Вы давно потеряли связь с орденом, но вид этой глупой башки всё ещё всколыхивает сердце.%SPEECH_ON%Те немногие Клятвы, что мы смогли сберечь, и самую драгоценную реликвию нашего ордена. С их наставлением и вашей смекалкой наше начинание непременно увенчается успехом!%SPEECH_OFF%У вас лишь одно условие: вы примете Клятву капитана, а значит, все бои и тяготы дороги достанутся другим. Клятвенники соглашаются не раздумывая, и вы отправляетесь в путь.}"
     }
     // context: oathtaker_brings_oaths_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_180.png[/img]{A " + Const.LegendMod.getPronoun(gender, "person") + " strides into camp escorted by %randombrother%, " + Const.LegendMod.getPronoun(gender, "their") + " head held high. In " + Const.LegendMod.getPronoun(gender, "their") + " hand " + Const.LegendMod.getPronoun(gender, "they") + " clutches a leather-bound folio. " + Const.LegendMod.getPronoun(gender, "They") + " comes up to you and opens it to reveal a sheaf of remarkably pristine papers.%SPEECH_ON%'Tis an unusual chimera you have here, captain, to marry oathtaking and sellswording so. I've heard tell of your company from laity and villain alike, however, and their words suggest you answer well to both callings.%SPEECH_OFF%" + Const.LegendMod.getPronoun(gender, "They") + " beholds the camp and company with a searching look, then gestures at the folio and smiles.%SPEECH_ON%I'm heartened that my eyes perceive the same. I've come on behalf of the order to deliver these Oaths, that your men might know creeds of virtue to match their skill. I quest to uphold them myself, but the words are ingrained in my heart and I've no need of the papers to hear Young Anselm's issuance.%SPEECH_OFF%Among the documents, your eye is caught in particular by two that detail honor and courage in combat. You transfer them all to the Book of Oaths and return to address the " + Const.LegendMod.getPronoun(gender, "person") + ".}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_180.png[/img]{A <Const.LegendMod.getPronoun(gender, person)> strides into camp escorted by %randombrother%, <Const.LegendMod.getPronoun(gender, their)> head held high. In <Const.LegendMod.getPronoun(gender, their)> hand <Const.LegendMod.getPronoun(gender, they)> clutches a leather-bound folio. <Const.LegendMod.getPronoun(gender, They)> comes up to you and opens it to reveal a sheaf of remarkably pristine papers.%SPEECH_ON%'Tis an unusual chimera you have here, captain, to marry oathtaking and sellswording so. I've heard tell of your company from laity and villain alike, however, and their words suggest you answer well to both callings.%SPEECH_OFF%<Const.LegendMod.getPronoun(gender, They)> beholds the camp and company with a searching look, then gestures at the folio and smiles.%SPEECH_ON%I'm heartened that my eyes perceive the same. I've come on behalf of the order to deliver these Oaths, that your men might know creeds of virtue to match their skill. I quest to uphold them myself, but the words are ingrained in my heart and I've no need of the papers to hear Young Anselm's issuance.%SPEECH_OFF%Among the documents, your eye is caught in particular by two that detail honor and courage in combat. You transfer them all to the Book of Oaths and return to address the <Const.LegendMod.getPronoun(gender, person)>.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_180.png[/img]{A <p1:word> strides into camp escorted by %randombrother%, <p2:word> head held high. In <p3:word> hand <p4:word> clutches a leather-bound folio. <p5:word> comes up to you and opens it to reveal a sheaf of remarkably pristine papers.%SPEECH_ON%'Tis an unusual chimera you have here, captain, to marry oathtaking and sellswording so. I've heard tell of your company from laity and villain alike, however, and their words suggest you answer well to both callings.%SPEECH_OFF%<p6:word> beholds the camp and company with a searching look, then gestures at the folio and smiles.%SPEECH_ON%I'm heartened that my eyes perceive the same. I've come on behalf of the order to deliver these Oaths, that your men might know creeds of virtue to match their skill. I quest to uphold them myself, but the words are ingrained in my heart and I've no need of the papers to hear Young Anselm's issuance.%SPEECH_OFF%Among the documents, your eye is caught in particular by two that detail honor and courage in combat. You transfer them all to the Book of Oaths and return to address the <p7:word>.}"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{%randombrother% сопровождает в лагерь необычного гостя: тот шагает с высоко поднятой головой. В руке гость сжимает переплетённый кожей фолиант. Подойдя к вам, он раскрывает его, и взору предстаёт стопка на удивление чистых листов.%SPEECH_ON%Диковинная вы химера, капитан: так сочетать клятвы и наёмничество. Впрочем, я слышал о вашей компании и от мирян, и от злодеев, и их слова говорят, что вы верно служите обоим призваниям.%SPEECH_OFF%Он окидывает лагерь и компанию испытующим взглядом, затем указывает на фолиант и улыбается.%SPEECH_ON%Мне отрадно, что глаза мои видят то же самое. Я пришёл от имени ордена, чтобы передать эти Клятвы — пусть ваши люди узнают заповеди добродетели вровень с их умением. Я сам стремлюсь следовать им, но слова эти врезались мне в сердце, и бумаги мне ни к чему, чтобы услышать наставления Юного Ансельма.%SPEECH_OFF%Среди бумаг ваше внимание особенно привлекают две, где говорится о чести и отваге в бою. Вы переносите все их в Книгу клятв и снова обращаетесь к гостю.}"
     }
     // context: oathtaker_brings_oaths_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_180.png[/img]{%randombrother% steps into your tent.%SPEECH_ON%There's an Oathtaker here to see you, sir. Says " + Const.LegendMod.getPronoun(gender, "they") + " has something you'll want to see.%SPEECH_OFF%You set aside your quill and enter the camp to find a tall " + Const.LegendMod.getPronoun(gender, "person") + " clad in armor with " + Const.LegendMod.getPronoun(gender, "their") + " hands tented over the hilt of a weapon. " + Const.LegendMod.getPronoun(gender, "They") + " speaks up as you approach.%SPEECH_ON%Greetings, captain. I am " + _event.m.Dude.getName() + ", chosen warden of the Oaths of combat. It was shrewd to steer a band of Oathtakers towards mercenary work. In my own pursuit of the Oaths I've found myself in many a sellswording band, and the work offers ample opportunity to prove one's worth in battle.%SPEECH_OFF%" + Const.LegendMod.getPronoun(gender, "They") + " produces a parcel from " + Const.LegendMod.getPronoun(gender, "their") + " pack and hands it over. You open it. Inside is a collection of papers and holy scripts, some aged and dogeared, others stained with flecks of blood.%SPEECH_ON%I confer to your company these Oaths. Myself and the rest of the order have deemed your lot worthy of their keeping. It is a privilege, but also a gift - any of your company would do well to dedicate themselves to the first Oathtaker's treatises on combat.%SPEECH_OFF%You delicately place them into the Book of Oaths and thank the " + Const.LegendMod.getPronoun(gender, "person") + ".}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_180.png[/img]{%randombrother% steps into your tent.%SPEECH_ON%There's an Oathtaker here to see you, sir. Says <Const.LegendMod.getPronoun(gender, they)> has something you'll want to see.%SPEECH_OFF%You set aside your quill and enter the camp to find a tall <Const.LegendMod.getPronoun(gender, person)> clad in armor with <Const.LegendMod.getPronoun(gender, their)> hands tented over the hilt of a weapon. <Const.LegendMod.getPronoun(gender, They)> speaks up as you approach.%SPEECH_ON%Greetings, captain. I am <_event.m.Dude.getName()>, chosen warden of the Oaths of combat. It was shrewd to steer a band of Oathtakers towards mercenary work. In my own pursuit of the Oaths I've found myself in many a sellswording band, and the work offers ample opportunity to prove one's worth in battle.%SPEECH_OFF%<Const.LegendMod.getPronoun(gender, They)> produces a parcel from <Const.LegendMod.getPronoun(gender, their)> pack and hands it over. You open it. Inside is a collection of papers and holy scripts, some aged and dogeared, others stained with flecks of blood.%SPEECH_ON%I confer to your company these Oaths. Myself and the rest of the order have deemed your lot worthy of their keeping. It is a privilege, but also a gift - any of your company would do well to dedicate themselves to the first Oathtaker's treatises on combat.%SPEECH_OFF%You delicately place them into the Book of Oaths and thank the <Const.LegendMod.getPronoun(gender, person)>.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_180.png[/img]{%randombrother% steps into your tent.%SPEECH_ON%There's an Oathtaker here to see you, sir. Says <p1:word> has something you'll want to see.%SPEECH_OFF%You set aside your quill and enter the camp to find a tall <p2:word> clad in armor with <p3:word> hands tented over the hilt of a weapon. <p4:word> speaks up as you approach.%SPEECH_ON%Greetings, captain. I am <name:str>, chosen warden of the Oaths of combat. It was shrewd to steer a band of Oathtakers towards mercenary work. In my own pursuit of the Oaths I've found myself in many a sellswording band, and the work offers ample opportunity to prove one's worth in battle.%SPEECH_OFF%<p5:word> produces a parcel from <p6:word> pack and hands it over. You open it. Inside is a collection of papers and holy scripts, some aged and dogeared, others stained with flecks of blood.%SPEECH_ON%I confer to your company these Oaths. Myself and the rest of the order have deemed your lot worthy of their keeping. It is a privilege, but also a gift - any of your company would do well to dedicate themselves to the first Oathtaker's treatises on combat.%SPEECH_OFF%You delicately place them into the Book of Oaths and thank the <p7:word>.}"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{%randombrother% заходит в ваш шатёр.%SPEECH_ON%К вам пришёл Клятвенник, сэр. Говорит, у него есть то, на что вы захотите взглянуть.%SPEECH_OFF%Вы откладываете перо и выходите в лагерь. Там стоит высокий человек в доспехах, сложив руки на рукояти оружия. Завидев вас, он заговаривает.%SPEECH_ON%Приветствую, капитан. Я — <name>, избранный хранитель Клятв боевого искусства. Мудро было направить отряд Клятвенников на наёмное поприще. Следуя Клятвам, я и сам немало побывал в наёмных отрядах, и такая работа даёт довольно возможностей доказать свою ценность в бою.%SPEECH_OFF%Он достаёт свёрток из мешка и протягивает его вам. Вы разворачиваете его. Внутри — собрание бумаг и священных писаний: одни потемнели от времени и обтрёпались, другие испещрены пятнами крови.%SPEECH_ON%Я передаю вашей компании эти Клятвы. Я и остальные члены ордена сочли вашу братию достойной их хранить. Это привилегия, но также и дар: любой в вашей компании поступит верно, посвятив себя трактатам первого Клятвенника о боевом искусстве.%SPEECH_OFF%Вы бережно кладёте их в Книгу клятв и благодарите гостя.}"
     }
     // context: oathtaker_brings_oaths_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_180.png[/img]{A curious visitor has made their way into camp. What was surely once a hail and hearty Oathtaker now stands doubled over before you, winded and bruised, leaning on " + Const.LegendMod.getPronoun(gender, "their") + " weapon for support. When " + Const.LegendMod.getPronoun(gender, "they") + " speaks, however, " + Const.LegendMod.getPronoun(gender, "their") + " voice is strong and even toned.%SPEECH_ON%Good tidings, captain. I come bearing gifts from the order.%SPEECH_OFF%" + Const.LegendMod.getPronoun(gender, "They") + " shakily proffers a collection of loose papers and scrolls.%SPEECH_ON%The Oaths pertaining to the flesh. Truly a worthy set of aspirations for any Oathtaker to follow, and a keen reminder that though the body be bruised and battered, the quest goes on. While my own trials continue, it is time for your company to benefit from Young Anselm's wisdom.%SPEECH_OFF%You question how much wisdom there can truly be in a codex built on self-torture, but you accept them out of concern it would harm the " + Const.LegendMod.getPronoun(gender, "person") + " to require further use of " + Const.LegendMod.getPronoun(gender, "their") + " limbs. You collect them into the Book of Oaths, making note that a handful of the scripts might do more good than ill if followed, then turn back to your beleaguered visitor. }";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_180.png[/img]{A curious visitor has made their way into camp. What was surely once a hail and hearty Oathtaker now stands doubled over before you, winded and bruised, leaning on <Const.LegendMod.getPronoun(gender, their)> weapon for support. When <Const.LegendMod.getPronoun(gender, they)> speaks, however, <Const.LegendMod.getPronoun(gender, their)> voice is strong and even toned.%SPEECH_ON%Good tidings, captain. I come bearing gifts from the order.%SPEECH_OFF%<Const.LegendMod.getPronoun(gender, They)> shakily proffers a collection of loose papers and scrolls.%SPEECH_ON%The Oaths pertaining to the flesh. Truly a worthy set of aspirations for any Oathtaker to follow, and a keen reminder that though the body be bruised and battered, the quest goes on. While my own trials continue, it is time for your company to benefit from Young Anselm's wisdom.%SPEECH_OFF%You question how much wisdom there can truly be in a codex built on self-torture, but you accept them out of concern it would harm the <Const.LegendMod.getPronoun(gender, person)> to require further use of <Const.LegendMod.getPronoun(gender, their)> limbs. You collect them into the Book of Oaths, making note that a handful of the scripts might do more good than ill if followed, then turn back to your beleaguered visitor. }"
-        ru = ""
+        en = "[img]gfx/ui/events/event_180.png[/img]{A curious visitor has made their way into camp. What was surely once a hail and hearty Oathtaker now stands doubled over before you, winded and bruised, leaning on <p1:word> weapon for support. When <p2:word> speaks, however, <p3:word> voice is strong and even toned.%SPEECH_ON%Good tidings, captain. I come bearing gifts from the order.%SPEECH_OFF%<p4:word> shakily proffers a collection of loose papers and scrolls.%SPEECH_ON%The Oaths pertaining to the flesh. Truly a worthy set of aspirations for any Oathtaker to follow, and a keen reminder that though the body be bruised and battered, the quest goes on. While my own trials continue, it is time for your company to benefit from Young Anselm's wisdom.%SPEECH_OFF%You question how much wisdom there can truly be in a codex built on self-torture, but you accept them out of concern it would harm the <p5:word> to require further use of <p6:word> limbs. You collect them into the Book of Oaths, making note that a handful of the scripts might do more good than ill if followed, then turn back to your beleaguered visitor. }"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{В лагерь забрёл странный гость. Тот, кто некогда был бодрым и крепким Клятвенником, теперь стоит перед вами согнувшись, запыхавшийся и в синяках, опираясь на оружие. Однако голос звучит твёрдо и ровно.%SPEECH_ON%Добрые вести, капитан. Я принёс дары от ордена.%SPEECH_OFF%Он протягивает дрожащими руками стопку разрозненных листов и свитков.%SPEECH_ON%Клятвы, касающиеся плоти. Поистине достойные устремления для любого Клятвенника и верное напоминание, что даже избитое и израненное тело не останавливает поиск. Пока мои собственные испытания продолжаются, пришло время вашей компании извлечь пользу из мудрости Юного Ансельма.%SPEECH_OFF%Вы сомневаетесь, много ли мудрости может быть в кодексе, построенном на самоистязании, но принимаете их, опасаясь, что требовать от гостя новых усилий будет ему во вред. Вы складываете листы в Книгу клятв, отмечая про себя, что некоторые из писаний принесут скорее пользу, чем вред, если им следовать, и вновь обращаетесь к измученному посетителю. }"
     }
     // context: oathtaker_brings_oaths_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_180.png[/img]{Before you in camp stands perhaps the least subtle " + Const.LegendMod.getPronoun(gender, "person") + " you've ever seen. Clad in gleaming, polished armor, plastered all over with miscellaneous trophies and sigils, and clutching a stack of Young Anselm's writings, you have a feeling you could see the " + Const.LegendMod.getPronoun(gender, "person") + " and recognize " + Const.LegendMod.getPronoun(gender, "them") + " as an Oathtaker from a mile away.%SPEECH_ON%Ho there, captain! The order bid me relinquish these Oaths to your safeguard, in recognition of your accomplishments thus far.%SPEECH_OFF%" + Const.LegendMod.getPronoun(gender, "They") + " absentmindedly polishes a buckle as " + Const.LegendMod.getPronoun(gender, "they") + " hands you the texts.%SPEECH_ON%After all, was it not our own founder who said, \'and let every man be given lease to prove his own worth?\' My own questing can continue without need to hoard his writings to my own.%SPEECH_OFF%You add them to the Book of Oaths and return your attention back to the " + Const.LegendMod.getPronoun(gender, "person") + ", who appears to be adjusting some medal to make it more obvious.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_180.png[/img]{Before you in camp stands perhaps the least subtle <Const.LegendMod.getPronoun(gender, person)> you've ever seen. Clad in gleaming, polished armor, plastered all over with miscellaneous trophies and sigils, and clutching a stack of Young Anselm's writings, you have a feeling you could see the <Const.LegendMod.getPronoun(gender, person)> and recognize <Const.LegendMod.getPronoun(gender, them)> as an Oathtaker from a mile away.%SPEECH_ON%Ho there, captain! The order bid me relinquish these Oaths to your safeguard, in recognition of your accomplishments thus far.%SPEECH_OFF%<Const.LegendMod.getPronoun(gender, They)> absentmindedly polishes a buckle as <Const.LegendMod.getPronoun(gender, they)> hands you the texts.%SPEECH_ON%After all, was it not our own founder who said, 'and let every man be given lease to prove his own worth?' My own questing can continue without need to hoard his writings to my own.%SPEECH_OFF%You add them to the Book of Oaths and return your attention back to the <Const.LegendMod.getPronoun(gender, person)>, who appears to be adjusting some medal to make it more obvious.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_180.png[/img]{Before you in camp stands perhaps the least subtle <p1:word> you've ever seen. Clad in gleaming, polished armor, plastered all over with miscellaneous trophies and sigils, and clutching a stack of Young Anselm's writings, you have a feeling you could see the <p2:word> and recognize <p3:word> as an Oathtaker from a mile away.%SPEECH_ON%Ho there, captain! The order bid me relinquish these Oaths to your safeguard, in recognition of your accomplishments thus far.%SPEECH_OFF%<p4:word> absentmindedly polishes a buckle as <p5:word> hands you the texts.%SPEECH_ON%After all, was it not our own founder who said, 'and let every man be given lease to prove his own worth?' My own questing can continue without need to hoard his writings to my own.%SPEECH_OFF%You add them to the Book of Oaths and return your attention back to the <p6:word>, who appears to be adjusting some medal to make it more obvious.}"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{Перед вами в лагере стоит, пожалуй, самый заметный человек, какого вы только видели: облачённый в сияющие, начищенные доспехи, сплошь увешанные всевозможными трофеями и знаками, и сжимающий стопку писаний Юного Ансельма. Вы почти уверены, что узнали бы в нём Клятвенника за милю.%SPEECH_ON%Здорово, капитан! Орден велел мне передать эти Клятвы под вашу защиту в знак признания ваших нынешних заслуг.%SPEECH_OFF%Он рассеянно полирует пряжку, протягивая вам тексты.%SPEECH_ON%В конце концов, разве не наш собственный основатель сказал: 'и пусть каждому будет дано право доказать собственную ценность'? Мой поиск может продолжаться и без того, чтобы прятать его писания при себе.%SPEECH_OFF%Вы добавляете их в Книгу клятв и переводите взгляд обратно на гостя, который, кажется, поправляет какую-то медаль, чтобы она стала заметнее.}"
     }
     // context: oathtaker_brings_oaths_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_180.png[/img]{%randombrother% comes jogging up to you in camp.%SPEECH_ON%Cap, we've got a visitor. Think you ought to come.%SPEECH_OFF%Your guest turns out to be an Oathtaker. " + Const.LegendMod.getPronoun(gender, "They") + " scowls at the company, and the camp, and even the sky with an unnerving intensity. The dirt caked on " + Const.LegendMod.getPronoun(gender, "their") + " boots and garb betray familiarity with the road, and the various trophies that adorn " + Const.LegendMod.getPronoun(gender, "them") + " betray a penchant for battle against exotic foes. The terseness of " + Const.LegendMod.getPronoun(gender, "their") + " manner, in turn, betrays little care for the niceties of society.%SPEECH_ON%Captain. Finally. The order bid me confer to you these Oaths, that you and your company might take up arms in our great crusade as well.%SPEECH_OFF%" + Const.LegendMod.getPronoun(gender, "They") + " hands you a bundle of scrolls, blackened by age and stained by blood and sweat and tears and all the fluids men tend to shed in moments of fear.%SPEECH_ON%I myself have been devoted to the undoing of those that would undo us, a task I must return to forthwith, for ever in the recesses of the world does evil spawn.%SPEECH_OFF%You thank the " + Const.LegendMod.getPronoun(gender, "person") + " and add the papers to the Book of Oaths.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_180.png[/img]{%randombrother% comes jogging up to you in camp.%SPEECH_ON%Cap, we've got a visitor. Think you ought to come.%SPEECH_OFF%Your guest turns out to be an Oathtaker. <Const.LegendMod.getPronoun(gender, They)> scowls at the company, and the camp, and even the sky with an unnerving intensity. The dirt caked on <Const.LegendMod.getPronoun(gender, their)> boots and garb betray familiarity with the road, and the various trophies that adorn <Const.LegendMod.getPronoun(gender, them)> betray a penchant for battle against exotic foes. The terseness of <Const.LegendMod.getPronoun(gender, their)> manner, in turn, betrays little care for the niceties of society.%SPEECH_ON%Captain. Finally. The order bid me confer to you these Oaths, that you and your company might take up arms in our great crusade as well.%SPEECH_OFF%<Const.LegendMod.getPronoun(gender, They)> hands you a bundle of scrolls, blackened by age and stained by blood and sweat and tears and all the fluids men tend to shed in moments of fear.%SPEECH_ON%I myself have been devoted to the undoing of those that would undo us, a task I must return to forthwith, for ever in the recesses of the world does evil spawn.%SPEECH_OFF%You thank the <Const.LegendMod.getPronoun(gender, person)> and add the papers to the Book of Oaths.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_180.png[/img]{%randombrother% comes jogging up to you in camp.%SPEECH_ON%Cap, we've got a visitor. Think you ought to come.%SPEECH_OFF%Your guest turns out to be an Oathtaker. <p1:word> scowls at the company, and the camp, and even the sky with an unnerving intensity. The dirt caked on <p2:word> boots and garb betray familiarity with the road, and the various trophies that adorn <p3:word> betray a penchant for battle against exotic foes. The terseness of <p4:word> manner, in turn, betrays little care for the niceties of society.%SPEECH_ON%Captain. Finally. The order bid me confer to you these Oaths, that you and your company might take up arms in our great crusade as well.%SPEECH_OFF%<p5:word> hands you a bundle of scrolls, blackened by age and stained by blood and sweat and tears and all the fluids men tend to shed in moments of fear.%SPEECH_ON%I myself have been devoted to the undoing of those that would undo us, a task I must return to forthwith, for ever in the recesses of the world does evil spawn.%SPEECH_OFF%You thank the <p6:word> and add the papers to the Book of Oaths.}"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{%randombrother% подбегает к вам в лагере.%SPEECH_ON%Капитан, к нам посетитель. Думаю, вам стоит выйти.%SPEECH_OFF%Ваш гость — Клятвенник. Он хмурится, глядя на компанию, лагерь и даже небо с тревожной пристальностью. Грязь, засохшая на сапогах и одежде, выдаёт долгую дорогу, а многочисленные трофеи — склонность к битвам с диковинными врагами. Отрывистость манер, в свою очередь, говорит о малой заботе о тонкостях светского обращения.%SPEECH_ON%Капитан. Наконец-то. Орден велел передать вам эти Клятвы, чтобы вы и ваша компания также взялись за оружие в нашем великом походе.%SPEECH_OFF%Он протягивает вам связку свитков, почерневших от времени и покрытых пятнами крови, пота, слёз и всех прочих жидкостей, какие человек обычно оставляет в минуты страха.%SPEECH_ON%Я сам посвятил себя уничтожению тех, кто хотел бы уничтожить нас, и к этому делу я должен вскоре вернуться, ибо зло непрестанно порождает себя в укромных уголках мира.%SPEECH_OFF%Вы благодарите гостя и кладёте бумаги в Книгу клятв.}"
     }
     // context: oathtaker_brings_oaths_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_180.png[/img]{The " + Const.LegendMod.getPronoun(gender, "person") + " ponders your offer for not very long at all, then clasps your hand in an uncomfortably firm handshake.%SPEECH_ON%Aye, as Oathtakers!%SPEECH_OFF% | The Oathtaker doesn't even stop to think before accepting.%SPEECH_ON%Aye, let us bring glory to Young Anselm's name together!%SPEECH_OFF% | " + Const.LegendMod.getPronoun(gender, "They") + " stares at you with an intensity you've grown accustomed to expect from " + Const.LegendMod.getPronoun(gender, "their") + " cult.%SPEECH_ON%So it shall be.%SPEECH_OFF%And then, much more loudly.%SPEECH_ON%And death to the Oathbringers!%SPEECH_OFF%The rest of the company cheer with " + Const.LegendMod.getPronoun(gender, "them") + ", although you suspect some more from surprise at the abruptness of " + Const.LegendMod.getPronoun(gender, "their") + " outburst than from its content. | The Oathtaker doesn't say anything. " + Const.LegendMod.getPronoun(gender, "They") + " just shakes your hand and falls in with the ranks, as though it were the most natural thing " + Const.LegendMod.getPronoun(gender, "they") + " could do. | The " + Const.LegendMod.getPronoun(gender, "person") + " bellows out a hearty laugh.%SPEECH_ON%A fine notion! Very well, captain, as Oathtakers!%SPEECH_OFF% | The " + Const.LegendMod.getPronoun(gender, "person") + " bellows out a hearty laugh.%SPEECH_ON%A fine notion! Very well, captain, for Young Anselm!%SPEECH_OFF% | " + Const.LegendMod.getPronoun(gender, "They") + " strokes " + Const.LegendMod.getPronoun(gender, "their") + " chin thoughtfully for a moment.%SPEECH_ON%I can think of no better company than your own in which to pursue the Oaths and bring steel to the flesh of Oathbringer scum. Very well!%SPEECH_OFF%Well, all right.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_180.png[/img]{The <Const.LegendMod.getPronoun(gender, person)> ponders your offer for not very long at all, then clasps your hand in an uncomfortably firm handshake.%SPEECH_ON%Aye, as Oathtakers!%SPEECH_OFF% | The Oathtaker doesn't even stop to think before accepting.%SPEECH_ON%Aye, let us bring glory to Young Anselm's name together!%SPEECH_OFF% | <Const.LegendMod.getPronoun(gender, They)> stares at you with an intensity you've grown accustomed to expect from <Const.LegendMod.getPronoun(gender, their)> cult.%SPEECH_ON%So it shall be.%SPEECH_OFF%And then, much more loudly.%SPEECH_ON%And death to the Oathbringers!%SPEECH_OFF%The rest of the company cheer with <Const.LegendMod.getPronoun(gender, them)>, although you suspect some more from surprise at the abruptness of <Const.LegendMod.getPronoun(gender, their)> outburst than from its content. | The Oathtaker doesn't say anything. <Const.LegendMod.getPronoun(gender, They)> just shakes your hand and falls in with the ranks, as though it were the most natural thing <Const.LegendMod.getPronoun(gender, they)> could do. | The <Const.LegendMod.getPronoun(gender, person)> bellows out a hearty laugh.%SPEECH_ON%A fine notion! Very well, captain, as Oathtakers!%SPEECH_OFF% | The <Const.LegendMod.getPronoun(gender, person)> bellows out a hearty laugh.%SPEECH_ON%A fine notion! Very well, captain, for Young Anselm!%SPEECH_OFF% | <Const.LegendMod.getPronoun(gender, They)> strokes <Const.LegendMod.getPronoun(gender, their)> chin thoughtfully for a moment.%SPEECH_ON%I can think of no better company than your own in which to pursue the Oaths and bring steel to the flesh of Oathbringer scum. Very well!%SPEECH_OFF%Well, all right.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_180.png[/img]{The <p1:word> ponders your offer for not very long at all, then clasps your hand in an uncomfortably firm handshake.%SPEECH_ON%Aye, as Oathtakers!%SPEECH_OFF% | The Oathtaker doesn't even stop to think before accepting.%SPEECH_ON%Aye, let us bring glory to Young Anselm's name together!%SPEECH_OFF% | <p2:word> stares at you with an intensity you've grown accustomed to expect from <p3:word> cult.%SPEECH_ON%So it shall be.%SPEECH_OFF%And then, much more loudly.%SPEECH_ON%And death to the Oathbringers!%SPEECH_OFF%The rest of the company cheer with <p4:word>, although you suspect some more from surprise at the abruptness of <p5:word> outburst than from its content. | The Oathtaker doesn't say anything. <p6:word> just shakes your hand and falls in with the ranks, as though it were the most natural thing <p7:word> could do. | The <p8:word> bellows out a hearty laugh.%SPEECH_ON%A fine notion! Very well, captain, as Oathtakers!%SPEECH_OFF% | The <p9:word> bellows out a hearty laugh.%SPEECH_ON%A fine notion! Very well, captain, for Young Anselm!%SPEECH_OFF% | <p10:word> strokes <p11:word> chin thoughtfully for a moment.%SPEECH_ON%I can think of no better company than your own in which to pursue the Oaths and bring steel to the flesh of Oathbringer scum. Very well!%SPEECH_OFF%Well, all right.}"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{Наш гость раздумывает над вашим предложением совсем недолго, а затем сжимает вашу руку в до боли крепком рукопожатии.%SPEECH_ON%Да, станем Клятвенниками!%SPEECH_OFF% | Клятвенник даже не задумывается, прежде чем согласиться.%SPEECH_ON%Да, вместе прославим имя Юного Ансельма!%SPEECH_OFF% | Он смотрит на вас с той пристальностью, какую вы привыкли ожидать от его братии.%SPEECH_ON%Да будет так.%SPEECH_OFF%А затем, гораздо громче:%SPEECH_ON%И смерть Клятвоносцам!%SPEECH_OFF%Остальные в компании подхватывают крик, хотя вы подозреваете, что некоторые — скорее от неожиданности от его внезапной вспышки, чем из согласия с её смыслом. | Клятвенник ничего не говорит. Он просто пожимает вам руку и встаёт в строй, словно это самое естественное дело на свете. | Наш гость разражается от души смехом.%SPEECH_ON%Славная мысль! Что ж, капитан, станем Клятвенниками!%SPEECH_OFF% | Наш гость разражается от души смехом.%SPEECH_ON%Славная мысль! Что ж, капитан, за Юного Ансельма!%SPEECH_OFF% | Он задумчиво поглаживает подбородок.%SPEECH_ON%Не могу представить лучшей компании, чем ваша, чтобы следовать Клятвам и обрушить сталь на плоть отродья Клятвоносцев. Что ж, решено!%SPEECH_OFF%Что ж, ладно.}"
     }
     // context: oathtaker_brings_oaths_event.screen.start.List.push().text
     {
-        // List.push( { id = 10, icon = "ui/items/" + item.getIcon(), text = "You gain " + Const.Strings.getArticle(item.getName()) + item.getName() } );
         mode = "pattern"
-        en = "You gain <Const.Strings.getArticle(item.getName()) + item.getName()>"
-        ru = ""
+        en = "You gain <article:word> <item:str>"
+        ru = "Вы получаете <item:t>"
     }
     // context: oathtaker_brings_oaths_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_180.png[/img]{The visitor turns to leave, but stops short.%SPEECH_ON%Oh, I almost forgot. Here, take this. The armor of %randomoathtakername%. I'm sure a member of the order as famous as him needs no introduction. May his shell serve you better than it did him.%SPEECH_OFF%You nod as if you know all about %randomoathtakername% and his exploits and take the armor. The " + Const.LegendMod.getPronoun(gender, "person") + " flashes some Oathtaker sign of solidarity with " + Const.LegendMod.getPronoun(gender, "their") + " hand and you awkwardly mimic it as " + Const.LegendMod.getPronoun(gender, "they") + " turns and leaves. | The " + Const.LegendMod.getPronoun(gender, "person") + " produces a small chest you failed to notice before. You've no idea where " + Const.LegendMod.getPronoun(gender, "they") + " hid the thing or how " + Const.LegendMod.getPronoun(gender, "they") + " lugged it on " + Const.LegendMod.getPronoun(gender, "their") + " own.%SPEECH_ON%One more thing. The order sent you proper armor. It won't do for your men to go oathtaking in whatever recreant garb you'll find in a marketplace.%SPEECH_OFF%You inspect the contents of the chest and it is, indeed, a cut above what you typically get hawked in towns. You turn to thank the " + Const.LegendMod.getPronoun(gender, "person") + " but " + Const.LegendMod.getPronoun(gender, "they") + "'s already striding off, pursuing " + Const.LegendMod.getPronoun(gender, "their") + " next task. | %SPEECH_ON%The Oaths are not the only gift I come bearing. Here.%SPEECH_OFF%He grabs a heavy bundle from his pack and tosses it at you. You stagger a bit from its weight and quickly pass it off to %randombrother%.%SPEECH_ON%Proper armor, forged and sanctified under the auspice of %randomoathtakername% himself. May it serve you well.%SPEECH_OFF% | The " + Const.LegendMod.getPronoun(gender, "person") + " starts, suddenly remembering something.%SPEECH_ON%Oh! I nearly forgot. Here, one more boon, a set of armor. I'd wager you'd be hard pressed to find its like elsewhere.%SPEECH_OFF%You take it and immediately wonder how the " + Const.LegendMod.getPronoun(gender, "person") + " could have forgotten " + Const.LegendMod.getPronoun(gender, "they") + " carried such a heavy load. | %SPEECH_ON%One more thing.%SPEECH_OFF%The Oathtaker produces a heavy package and hands it to you.%SPEECH_ON%The order bade me give you this armor. An Oathtaker without a carapace to protect him from the world's evils is as naked as a sellsword without a weapon, no?%SPEECH_OFF%You have %randombrother% put the package in inventory and see the visitor off.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_180.png[/img]{The visitor turns to leave, but stops short.%SPEECH_ON%Oh, I almost forgot. Here, take this. The armor of %randomoathtakername%. I'm sure a member of the order as famous as him needs no introduction. May his shell serve you better than it did him.%SPEECH_OFF%You nod as if you know all about %randomoathtakername% and his exploits and take the armor. The <Const.LegendMod.getPronoun(gender, person)> flashes some Oathtaker sign of solidarity with <Const.LegendMod.getPronoun(gender, their)> hand and you awkwardly mimic it as <Const.LegendMod.getPronoun(gender, they)> turns and leaves. | The <Const.LegendMod.getPronoun(gender, person)> produces a small chest you failed to notice before. You've no idea where <Const.LegendMod.getPronoun(gender, they)> hid the thing or how <Const.LegendMod.getPronoun(gender, they)> lugged it on <Const.LegendMod.getPronoun(gender, their)> own.%SPEECH_ON%One more thing. The order sent you proper armor. It won't do for your men to go oathtaking in whatever recreant garb you'll find in a marketplace.%SPEECH_OFF%You inspect the contents of the chest and it is, indeed, a cut above what you typically get hawked in towns. You turn to thank the <Const.LegendMod.getPronoun(gender, person)> but <Const.LegendMod.getPronoun(gender, they)>'s already striding off, pursuing <Const.LegendMod.getPronoun(gender, their)> next task. | %SPEECH_ON%The Oaths are not the only gift I come bearing. Here.%SPEECH_OFF%He grabs a heavy bundle from his pack and tosses it at you. You stagger a bit from its weight and quickly pass it off to %randombrother%.%SPEECH_ON%Proper armor, forged and sanctified under the auspice of %randomoathtakername% himself. May it serve you well.%SPEECH_OFF% | The <Const.LegendMod.getPronoun(gender, person)> starts, suddenly remembering something.%SPEECH_ON%Oh! I nearly forgot. Here, one more boon, a set of armor. I'd wager you'd be hard pressed to find its like elsewhere.%SPEECH_OFF%You take it and immediately wonder how the <Const.LegendMod.getPronoun(gender, person)> could have forgotten <Const.LegendMod.getPronoun(gender, they)> carried such a heavy load. | %SPEECH_ON%One more thing.%SPEECH_OFF%The Oathtaker produces a heavy package and hands it to you.%SPEECH_ON%The order bade me give you this armor. An Oathtaker without a carapace to protect him from the world's evils is as naked as a sellsword without a weapon, no?%SPEECH_OFF%You have %randombrother% put the package in inventory and see the visitor off.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_180.png[/img]{The visitor turns to leave, but stops short.%SPEECH_ON%Oh, I almost forgot. Here, take this. The armor of %randomoathtakername%. I'm sure a member of the order as famous as him needs no introduction. May his shell serve you better than it did him.%SPEECH_OFF%You nod as if you know all about %randomoathtakername% and his exploits and take the armor. The <p1:word> flashes some Oathtaker sign of solidarity with <p2:word> hand and you awkwardly mimic it as <p3:word> turns and leaves. | The <p4:word> produces a small chest you failed to notice before. You've no idea where <p5:word> hid the thing or how <p6:word> lugged it on <p7:word> own.%SPEECH_ON%One more thing. The order sent you proper armor. It won't do for your men to go oathtaking in whatever recreant garb you'll find in a marketplace.%SPEECH_OFF%You inspect the contents of the chest and it is, indeed, a cut above what you typically get hawked in towns. You turn to thank the <p8:word> but <p9:word>'s already striding off, pursuing <p10:word> next task. | %SPEECH_ON%The Oaths are not the only gift I come bearing. Here.%SPEECH_OFF%He grabs a heavy bundle from his pack and tosses it at you. You stagger a bit from its weight and quickly pass it off to %randombrother%.%SPEECH_ON%Proper armor, forged and sanctified under the auspice of %randomoathtakername% himself. May it serve you well.%SPEECH_OFF% | The <p11:word> starts, suddenly remembering something.%SPEECH_ON%Oh! I nearly forgot. Here, one more boon, a set of armor. I'd wager you'd be hard pressed to find its like elsewhere.%SPEECH_OFF%You take it and immediately wonder how the <p12:word> could have forgotten <p13:word> carried such a heavy load. | %SPEECH_ON%One more thing.%SPEECH_OFF%The Oathtaker produces a heavy package and hands it to you.%SPEECH_ON%The order bade me give you this armor. An Oathtaker without a carapace to protect him from the world's evils is as naked as a sellsword without a weapon, no?%SPEECH_OFF%You have %randombrother% put the package in inventory and see the visitor off.}"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{Посетитель уже разворачивается, чтобы уйти, но вдруг останавливается.%SPEECH_ON%Ох, чуть не забыл. Вот, возьмите. Доспех %randomoathtakername%. Уверен, член ордена, столь прославленный, как он, не нуждается в представлении. Пусть его панцирь послужит вам лучше, чем служил ему.%SPEECH_OFF%Вы киваете, словно вам прекрасно известны %randomoathtakername% и его подвиги, и принимаете доспех. Гость вскидывает руку в каком-то клятвенническом знаке единения, и вы неловко повторяете его, пока гость разворачивается и уходит. | Гость достаёт небольшой сундук, которого вы раньше не заметили. Вы понятия не имеете, где он его прятал и как тащил в одиночку.%SPEECH_ON%И ещё кое-что. Орден прислал вам достойные доспехи. Негоже вашим людям приносить клятвы в каких-то жалких обносках, какие только и найдёшь на рынке.%SPEECH_OFF%Вы осматриваете содержимое сундука, и оно и вправду лучше того, чем обычно торгуют в городах. Вы оборачиваетесь, чтобы поблагодарить гостя, но тот уже шагает прочь по своим делам. | %SPEECH_ON%Клятвы — не единственный дар, что я принёс. Держите.%SPEECH_OFF%Он выхватывает из мешка тяжёлый тюк и бросает вам. Вы пошатываетесь от тяжести и поспешно передаёте его %randombrother%.%SPEECH_ON%Достойные доспехи, выкованные и освящённые под покровительством самого %randomoathtakername%. Пусть сослужат вам добрую службу.%SPEECH_OFF% | Гость вздрагивает, внезапно что-то вспомнив.%SPEECH_ON%Ох! Я чуть не забыл. Вот ещё один дар — комплект доспехов. Держу пари, в другом месте вы вряд ли сыщете подобное.%SPEECH_OFF%Вы берёте его и сразу же задумываетесь: как гость мог забыть, что несёт такую тяжёлую ношу? | %SPEECH_ON%И ещё одно.%SPEECH_OFF%Клятвенник достаёт тяжёлый свёрток и протягивает вам.%SPEECH_ON%Орден велел передать вам эти доспехи. Клятвенник без панциря, защищающего его от зол мира, так же наг, как наёмник без оружия, не так ли?%SPEECH_OFF%Вы велите %randombrother% положить свёрток в инвентарь и провожаете посетителя.}"
     }
     // context: oathtakers_book_copied_event.screen.Text
     {
         en = "[img]gfx/ui/events/event_15.png[/img]{You're writing in your journal when you hear a commotion in camp. Exiting your tent to investigate, you find the company formed into two opposing groups around the fire. You grab %randombrother% by the collar and demand an explanation.%SPEECH_ON%It's a disaster, sir! There are two Oath books! Two of 'em! There's only supposed to be one! Got the men accusing each other of being Oathbringers and trying to pervert the Oaths!%SPEECH_OFF%You step between the factions and demand to see both books. They hand them over and you flip through them. Able to find no meaningful difference between them, you pick one at random and toss it into the fire.You hold up the remaining book and shout above the ensuing hubbub.%SPEECH_ON%There has only ever been one Book of Oaths, and so shall it remain! Brothers, don't be deceived by treachery! This is surely some Oathbringer plot meant to divide us. Do not give them the satisfaction!%SPEECH_OFF%The company grumble and grouse, but both groups have already decided theirs was the book not cast into flame and forgotten exactly who was in which camp. Morale will be low for some time as the company recovers from this scandal, but better fragile than broken.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]{Вы делаете записи в журнале, когда в лагере поднимается переполох. Выйдя из шатра, вы застаёте компанию разделившейся на два враждующих лагеря у костра. Вы хватаете %randombrother% за ворот и требуете объяснений.%SPEECH_ON%Беда, сэр! Есть две книги клятв! Две! А должна быть только одна! Люди уже обвиняют друг друга в том, что они Клятвоносцы и пытаются извратить Клятвы!%SPEECH_OFF%Вы встаёте между сторонами и требуете показать обе книги. Вам их отдают, и вы перелистываете страницы. Не найдя между ними никакой существенной разницы, вы наугад берёте одну и бросаете в огонь. Оставшуюся книгу вы поднимаете над головой и перекрикиваете поднявшийся гвалт.%SPEECH_ON%Книга клятв всегда была одна, и так оно и останется! Братья, не дайте себя обмануть предательством! Это наверняка козни Клятвоносцев, задуманные, чтобы расколоть нас. Не доставляйте им удовольствия!%SPEECH_OFF%В компании ворчат и брюзжат, но обе стороны уже решили, что их книга и была той, которую не бросили в огонь, и позабыли, кто к какой стороне относился. Боевой дух ещё долго будет низким, пока компания оправляется от этого скандала, но лучше хрупкий, чем сломленный.}"
     }
     // context: oathtakers_book_missing_event.screen.Text
     {
         en = "[img]gfx/ui/events/event_15.png[/img]{You step out of your tent to find the company in a furor. Apparently one of them found the Book of Oaths discarded along the side of the road, rather than safely ensconced in inventory. Naturally, they're upset and the transgression already has them pointing fingers at one another for who bears ultimate responsibility.\n\nThinking fast, you interject that it must have been a thief who failed to realize the true value of the book and threw it away. The explanation seems to satisfy the oathtakers and direct their hostility away from each other - and more importantly, you - but the debacle has left them on edge nonetheless. It will be some time before morale recovers fully.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]{Вы выходите из шатра и застаёте компанию в смятении. Оказывается, кто-то нашёл Книгу клятв валяющейся у дороги, а не в целости и сохранности в инвентаре. Разумеется, все расстроены, и этот проступок уже заставил их указывать пальцем друг на друга: кто несёт за это окончательную ответственность.\n\nБыстро сообразив, вы вмешиваетесь и говорите, что это, должно быть, вор, который не понял истинной ценности книги и выбросил её. Объяснение, похоже, удовлетворяет Клятвенников и направляет их враждебность прочь друг от друга — и, что важнее, прочь от вас, — но передряга всё же заставила их нервничать. Пройдёт немало времени, прежде чем боевой дух полностью восстановится.}"
     }
     // context: oathtakers_skull_copied_event.screen.Text
     {
         en = "[img]gfx/ui/events/event_plus_01.png[/img]{You exit your tent to the sound of the company making a great commotion. You hurry over to the source of the sound and quickly find its cause: in the middle of camp lies not just Young Anselm's skull, but its duplicate. The two are identical, down to the shape and size of the mark on the first Oathtaker's forehead. The only conclusion to draw is that one - or both - are forgeries, and the companies' more faithful are frothing at the mouth.\n\nBefore you can even begin to placate them, the Oathtakers of the company grab one of the skulls and promptly march out of the camp. You think to stop them, but the look in their eyes tells you they'd kill anyone who got in their way.\n\nThe rest of the men are understandably sullen and a dour mood takes over the camp. You glance at the skull that remains, unsure if it's the true artifact or a mere copy, or if either of them were ever real. You gaze into its empty sockets and realize you'll never know for certain.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_plus_01.png[/img]{Вы выходите из шатра на шум — компания подняла великий переполох. Вы спешите к источнику звука и быстро находите причину: посреди лагеря лежит не только череп Юного Ансельма, но и его двойник. Оба одинаковы вплоть до формы и размера отметины на лбу первого Клятвенника. Остаётся лишь заключить, что один — или оба — подделка, и самые набожные в компании уже брызжут слюной от ярости.\n\nНе успеваете вы начать их успокаивать, как Клятвенники из компании хватают один из черепов и решительно уходят из лагеря. Вы думаете было остановить их, но взгляд их глаз говорит, что они убьют любого, кто встанет на пути.\n\nОстальные, понятное дело, мрачны, и уныние овладевает лагерем. Вы смотрите на оставшийся череп, не зная наверняка, подлинная ли это реликвия или всего лишь копия, и были ли они вообще когда-нибудь настоящими. Вы всматриваетесь в пустые глазницы и понимаете, что уже никогда не узнаете этого наверняка.}"
     }
     // context: oathtakers_skull_missing_event.screen.Text
     {
         en = "[img]gfx/ui/events/event_plus_01.png[/img]{You exit your tent to take stock of the company and find them ringing a stool in stony silence. Upon the stool sits the skull of Young Anselm, its gaping eye sockets seeming to point at you regardless of where you stand. %randombrother% comes up to you and explains that one of them found the skull on the ground some ways away from camp, rather than safely in inventory. The implications are obvious.\n\nFortunately, the Oathtakers of the company are too cooperative to begin accusing others of heresy, choosing to believe that it was instead some accident that saw their founder's remains tossed aside. Unfortunately, even the least superstitious among them sees this as an ill-omen of immense proportions. Their morale will not recover for some time.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_plus_01.png[/img]{Вы выходите из шатра, чтобы осмотреть компанию, и видите, что люди молча обступили табурет. На табурете покоится череп Юного Ансельма, и его зияющие глазницы, кажется, следят за вами, где бы вы ни стояли. %randombrother% подходит к вам и объясняет, что кто-то нашёл череп на земле неподалёку от лагеря, а не в целости в инвентаре. Последствия очевидны.\n\nК счастью, Клятвенники в компании слишком дружны, чтобы начать обвинять других в ереси, и предпочитают верить, что останки их основателя были выброшены по какой-то случайности. К несчастью, даже самые несуеверные из них видят в этом дурное предзнаменование огромной важности. Их боевой дух не восстановится ещё долгое время.}"
     }
     // context: oathbreaker_event.screen.start.List.push().text
     {
-        // List.push({ id = 10, icon = "ui/icons/asset_money.png", text = "You gain [color=" + Const.UI.Color.PositiveEventValue + "]3[/color] Crowns" });
         mode = "pattern"
-        en = "You gain [color=<Const.UI.Color.PositiveEventValue>]3[/color] Crowns"
-        ru = ""
+        en = "You gain [color=<color:word>]3[/color] Crowns"
+        ru = "Вы получаете [color=<color>]3[/color] короны"
     }
     // context: oathbreaker_event.screen.start.bro.worsenMood()
     {
         en = "Encountered an Oathbreaker and saw him punished"
-        ru = ""
+        ru = "Встретил Клятвопреступника и увидел, как его покарали"
     }
     // context: oathbreaker_event.screen.start.List.push().text
     {
-        // List.push({ id = 16, icon = "ui/icons/bravery.png", text = _event.m.Oathtaker.getName() + " gains [color=" + Const.UI.Color.PositiveEventValue + "]+1[/color] Resolve" });
         mode = "pattern"
-        en = "<_event.m.Oathtaker.getName()> gains [color=<Const.UI.Color.PositiveEventValue>]+1[/color] Resolve"
-        ru = ""
+        en = "<actor:str> gains [color=<color:word>]+1[/color] Resolve"
+        ru = "<actor> получает [color=<color>]+1[/color] к решимости"
     }
     // context: oathbreaker_event.screen.start.bro.positiveMood()
     {
-        // bro.positiveMood(0.0, "Was compelled to redouble " + Const.LegendMod.getPronoun(bro.getGender(), "their") + " efforts to follow the oaths");
         mode = "pattern"
-        en = "Was compelled to redouble <Const.LegendMod.getPronoun(bro.getGender(), their)> efforts to follow the oaths"
-        ru = ""
+        en = "Was compelled to redouble <p1:word> efforts to follow the oaths"
+        ru = "Пришлось удвоить усилия, чтобы следовать клятвам"
     }
     // FILE: mod_legends\patch\offplus\scenarios\world\runeknights_scenario.nut
     // context: runeknights_scenario.::mods_override().bros[1].getBackground().m.RawDescription
     {
-        // bros[1].getBackground().m.RawDescription = "Before being taken as a thrall, %name% served as a squire to a southern lord. While years have passed since the %person% adopted the northern culture as %their% own, it seems old habits die hard. When " + bros[0].getName() + " slaughtered the rest of %their% clan, %they% asked to be spared that %they% might serve as the chosen's second in battle and see " + ::Const.LegendMod.getPronoun(bros[0].getGender(), "their") + " deeds under Ironhand's guidance reach their full potential. An unusual pact for a northerner to take on, but taken on it was, and %they% has served faithfully since.";
         mode = "pattern"
-        en = "Before being taken as a thrall, %name% served as a squire to a southern lord. While years have passed since the %person% adopted the northern culture as %their% own, it seems old habits die hard. When <bros[0].getName()> slaughtered the rest of %their% clan, %they% asked to be spared that %they% might serve as the chosen's second in battle and see <::Const.LegendMod.getPronoun(bros[0].getGender(), their)> deeds under Ironhand's guidance reach their full potential. An unusual pact for a northerner to take on, but taken on it was, and %they% has served faithfully since."
-        ru = ""
+        en = "Before being taken as a thrall, %name% served as a squire to a southern lord. While years have passed since the %person% adopted the northern culture as %their% own, it seems old habits die hard. When <name:str> slaughtered the rest of %their% clan, %they% asked to be spared that %they% might serve as the chosen's second in battle and see <p1:word> deeds under Ironhand's guidance reach their full potential. An unusual pact for a northerner to take on, but taken on it was, and %they% has served faithfully since."
+        ru = "Прежде чем стать трэллом, %name% служил оруженосцем у южного лорда. С тех пор прошли годы, и %name% перенял северную культуру как родную, но старые привычки, как видно, не умирают. Когда <name> перебил остальных его сородичей, %name% попросил оставить ему жизнь, чтобы стать вторым при избраннике в бою и увидеть, как под наставничеством Железнорука деяния избранника раскрываются в полную силу. Необычный договор для северянина, но он был заключён, и с тех пор %name% служит верно."
     }
     // context: death_knight_confrontation_event.screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "%name% is a true chosen, acting on visions granted by Old Ironhand to go mete out the god's judgement upon the world. He holds no doubts as to his purpose, and seeks the true end in all he does. This has done no favors to the man's personality, but one can't deny his skill as a warrior."
-        ru = ""
+        ru = "%name% — истинный избранник, действующий по видениям, дарованным Старым Железноруком, чтобы вершить суд бога над миром. Он не сомневается в своём предназначении и во всём ищет истинный конец. Это не пошло на пользу его характеру, но в боевом мастерстве ему не откажешь."
     }
     // context: death_knight_confrontation_event.screen.start.Text
     {
-        // Text = "{%terrainImage%%champion% steps up, ready to fight. " + ::Const.LegendMod.getPronoun(gender, "They") + " locks eyes with the barbarian for a moment, then lunges forward. There's a flash of metal and a spurt of blood and, to your shock, you see the mercenary's decapitated head soar through the air before landing with a clunk. The stranger relaxes his stance and bows his head.%SPEECH_ON%A fine strike and a true warrior. Were I not guided by the cloaked will, it would be mine death this day and not " + ::Const.LegendMod.getPronoun(gender, "theirs") + ". Let a rune be carved.%SPEECH_OFF%The company, though clearly disturbed by the the death of a comrade, are somewhat mollified by this display of respect. Some of the more devout in the company even seem to be inspired by the rune knight's adherence to the old ways. You order a rune carved for %champion%, and the stranger takes up a place in the ranks.%SPEECH_ON%I would visit mine death upon Ironhand's foes under your command, captain. I can see that the warriors you travel with serve his will admirably, and I assure you that you won't find my skills wanting for a place in your renewed band.%SPEECH_OFF%Seeing as how the %companyname% just lost one of its most veteran fighters, you agree to his request, provided he understands that you're in charge. He nods.%SPEECH_ON%Of course. Ironhand saw fit that you should receive his talon not once, but twice. It's a privilege to follow such a favored chosen.%SPEECH_OFF%}";
         mode = "pattern"
-        en = "{%terrainImage%%champion% steps up, ready to fight. <::Const.LegendMod.getPronoun(gender, They)> locks eyes with the barbarian for a moment, then lunges forward. There's a flash of metal and a spurt of blood and, to your shock, you see the mercenary's decapitated head soar through the air before landing with a clunk. The stranger relaxes his stance and bows his head.%SPEECH_ON%A fine strike and a true warrior. Were I not guided by the cloaked will, it would be mine death this day and not <::Const.LegendMod.getPronoun(gender, theirs)>. Let a rune be carved.%SPEECH_OFF%The company, though clearly disturbed by the the death of a comrade, are somewhat mollified by this display of respect. Some of the more devout in the company even seem to be inspired by the rune knight's adherence to the old ways. You order a rune carved for %champion%, and the stranger takes up a place in the ranks.%SPEECH_ON%I would visit mine death upon Ironhand's foes under your command, captain. I can see that the warriors you travel with serve his will admirably, and I assure you that you won't find my skills wanting for a place in your renewed band.%SPEECH_OFF%Seeing as how the %companyname% just lost one of its most veteran fighters, you agree to his request, provided he understands that you're in charge. He nods.%SPEECH_ON%Of course. Ironhand saw fit that you should receive his talon not once, but twice. It's a privilege to follow such a favored chosen.%SPEECH_OFF%}"
-        ru = ""
+        en = "{%terrainImage%%champion% steps up, ready to fight. <p1:word> locks eyes with the barbarian for a moment, then lunges forward. There's a flash of metal and a spurt of blood and, to your shock, you see the mercenary's decapitated head soar through the air before landing with a clunk. The stranger relaxes his stance and bows his head.%SPEECH_ON%A fine strike and a true warrior. Were I not guided by the cloaked will, it would be mine death this day and not <p2:word>. Let a rune be carved.%SPEECH_OFF%The company, though clearly disturbed by the the death of a comrade, are somewhat mollified by this display of respect. Some of the more devout in the company even seem to be inspired by the rune knight's adherence to the old ways. You order a rune carved for %champion%, and the stranger takes up a place in the ranks.%SPEECH_ON%I would visit mine death upon Ironhand's foes under your command, captain. I can see that the warriors you travel with serve his will admirably, and I assure you that you won't find my skills wanting for a place in your renewed band.%SPEECH_OFF%Seeing as how the %companyname% just lost one of its most veteran fighters, you agree to his request, provided he understands that you're in charge. He nods.%SPEECH_ON%Of course. Ironhand saw fit that you should receive his talon not once, but twice. It's a privilege to follow such a favored chosen.%SPEECH_OFF%}"
+        ru = "{%terrainImage%%champion% выходит вперёд, готовый к бою. Незнакомец на миг встречается взглядом с варваром, затем бросается вперёд. Сверкает металл, брызжет кровь, и, к вашему ужасу, отрубленная голова наёмника взлетает в воздух и падает с глухим стуком. Незнакомец ослабляет стойку и склоняет голову.%SPEECH_ON%Славный удар и истинный воин. Если бы мной не руководила сокрытая воля, сегодня смерть ждала бы меня, а не этого воина. Да будет вырезана руна.%SPEECH_OFF%Компания, явно потрясённая гибелью товарища, всё же несколько смягчается, видя такое проявление уважения. Некоторые из самых набожных в компании, кажется, даже воодушевлены тем, как рыцарь рун чтит старые обычаи. Вы приказываете вырезать руну для %champion%, и незнакомец занимает место в строю.%SPEECH_ON%Под вашим началом я хотел бы нести смерть врагам Железнорука, капитан. Я вижу, что воины, с которыми вы идёте, достойно служат его воле, и уверяю, моё умение не посрамит место в вашем обновлённом отряде.%SPEECH_OFF%Видя, что %companyname% только что потеряла одного из самых опытных бойцов, вы соглашаетесь принять его, при условии, что он понимает: здесь командуете вы. Он кивает.%SPEECH_ON%Разумеется. Железнорук счёл нужным, чтобы вы получили его коготь не один, а дважды. Быть последователем столь любимого избранника — честь.%SPEECH_OFF%}"
     }
     // context: ironhand_dream_01_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_39.png[/img]{You sit in camp in front of the fire, your hands tented atop your sword, and you stare into the flames and they stare back at you. You feel yourself pulled into them, then under them, deep into the earth, under the winding roots and the bugs and the dirt until you find yourself in a vast nothing.\n\n%randombarbarianname%, your first true friend, bars the way in front of you. You fight. You win. A smile on his face, your first time carving a rune, the tears of joy and sorrow and victory clouding your vision, the sense of completeness as you took his rune into you and felt his strength course through your veins.\n\nYou look up and there is Old Ironhand, hunched over his gnarled staff and cowled, pointing a bony finger to the horizon. You turn to the direction he points and see a swirling blue light, infinitely distant, yet just out of reach. Now the Scorched Tribe stands in your way, now Hafgufa the Chosen, now the sacking of %randomtown% - every conquest, every death, every rune brings you closer to that light, yet you cannot fathom what distance remains. The only constant is Old Ironhand, his wizened body and his pointed finger, urging you to ever greater heights.\n\nYou awake slowly, deliberately, allowing the haze of the vision to fall away gradually as you return to the surface. The fire is long dead, ash in its place. %chosen% comes up to you excitedly and tells you " + ::Const.LegendMod.getPronoun(gender, "they") + " saw a vision from Old Ironhand himself, a sure sign that the %companyname% are his favored chosen. You smile and tell " + ::Const.LegendMod.getPronoun(gender, "them") + " you saw it too, and soon the whole company is speaking of dreams and good omens.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_39.png[/img]{You sit in camp in front of the fire, your hands tented atop your sword, and you stare into the flames and they stare back at you. You feel yourself pulled into them, then under them, deep into the earth, under the winding roots and the bugs and the dirt until you find yourself in a vast nothing.\n\n%randombarbarianname%, your first true friend, bars the way in front of you. You fight. You win. A smile on his face, your first time carving a rune, the tears of joy and sorrow and victory clouding your vision, the sense of completeness as you took his rune into you and felt his strength course through your veins.\n\nYou look up and there is Old Ironhand, hunched over his gnarled staff and cowled, pointing a bony finger to the horizon. You turn to the direction he points and see a swirling blue light, infinitely distant, yet just out of reach. Now the Scorched Tribe stands in your way, now Hafgufa the Chosen, now the sacking of %randomtown% - every conquest, every death, every rune brings you closer to that light, yet you cannot fathom what distance remains. The only constant is Old Ironhand, his wizened body and his pointed finger, urging you to ever greater heights.\n\nYou awake slowly, deliberately, allowing the haze of the vision to fall away gradually as you return to the surface. The fire is long dead, ash in its place. %chosen% comes up to you excitedly and tells you <::Const.LegendMod.getPronoun(gender, they)> saw a vision from Old Ironhand himself, a sure sign that the %companyname% are his favored chosen. You smile and tell <::Const.LegendMod.getPronoun(gender, them)> you saw it too, and soon the whole company is speaking of dreams and good omens.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_39.png[/img]{You sit in camp in front of the fire, your hands tented atop your sword, and you stare into the flames and they stare back at you. You feel yourself pulled into them, then under them, deep into the earth, under the winding roots and the bugs and the dirt until you find yourself in a vast nothing.\n\n%randombarbarianname%, your first true friend, bars the way in front of you. You fight. You win. A smile on his face, your first time carving a rune, the tears of joy and sorrow and victory clouding your vision, the sense of completeness as you took his rune into you and felt his strength course through your veins.\n\nYou look up and there is Old Ironhand, hunched over his gnarled staff and cowled, pointing a bony finger to the horizon. You turn to the direction he points and see a swirling blue light, infinitely distant, yet just out of reach. Now the Scorched Tribe stands in your way, now Hafgufa the Chosen, now the sacking of %randomtown% - every conquest, every death, every rune brings you closer to that light, yet you cannot fathom what distance remains. The only constant is Old Ironhand, his wizened body and his pointed finger, urging you to ever greater heights.\n\nYou awake slowly, deliberately, allowing the haze of the vision to fall away gradually as you return to the surface. The fire is long dead, ash in its place. %chosen% comes up to you excitedly and tells you <p1:word> saw a vision from Old Ironhand himself, a sure sign that the %companyname% are his favored chosen. You smile and tell <p2:word> you saw it too, and soon the whole company is speaking of dreams and good omens.}"
+        ru = "[img]gfx/ui/events/event_39.png[/img]{Вы сидите в лагере перед костром, положив руки на рукоять меча, и смотрите в пламя — а оно смотрит в ответ. Вас словно втягивает в огонь, затем под него, глубоко в землю, мимо извилистых корней, жуков и грязи, пока вы не оказываетесь в огромном ничто.\n\n%randombarbarianname%, ваш первый настоящий друг, преграждает вам путь. Вы сражаетесь. Вы побеждаете. Улыбка на его лице, ваше первое вырезание руны, слёзы радости, печали и победы застилают взор, ощущение завершённости, когда вы принимаете его руну в себя и чувствуете, как его сила разливается по венам.\n\nВы поднимаете взгляд, и перед вами Старый Железнорук — сгорбленный, с узловатым посохом, в капюшоне, указывает костлявым пальцем на горизонт. Вы поворачиваетесь туда, куда он указывает, и видите клубящийся синий свет — бесконечно далёкий, но всё же недосягаемый. Вот на вашем пути встаёт Сожжённое племя, вот Хафгуфа Избранный, вот разорение %randomtown% — каждое завоевание, каждая смерть, каждая руна приближают вас к тому свету, но вы не можете постичь, какое ещё расстояние осталось. Неизменно лишь присутствие Старого Железнорука — его высохшее тело и указующий перст, влекущие вас ко всё большим высотам.\n\nВы просыпаетесь медленно, нарочно позволяя дымке видения постепенно рассеяться, пока возвращаетесь на поверхность. Костёр давно погас, остался лишь пепел. %chosen% возбуждённо подбегает к вам и рассказывает, что ему было видение от самого Старого Железнорука — верный знак, что %companyname% — его любимые избранники. Вы улыбаетесь и отвечаете, что вам оно тоже было, и вскоре вся компания начинает толковать о снах и добрых знамениях.}"
     }
     // context: ironhand_dream_02_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_39.png[/img]{You once again find yourself in front of the fire, its flickering light casting the shadows of men into the world. You look at it with pity, knowing how it struggles, knowing what true flames look like, knowing how it wishes it could char your flesh instead of merely warm it.\n\nFew understand that this is the true nature of fire, despite your attempts to teach them. You remember the Scorched Tribe and their mewling adherence to rituals and castes, to pointless sacrifice and to wanton banditry. All a smokescreen to hide the fear behind all they did. Fear of cold, fear of hunger, fear of man, fear of death. Old Ironhand bid you remind them the origin of their savage little games, show them the reason they turn to savagery in the first place. He bid you show them the fire that produced the smoke.\n\nBut they had spent too long in the cold, and none of them could stand the heat of Ironhand's hearth. Nothing of them now remains, the place their village once stood a blackened scar on the land and even their name lost to the fire. Yet even then other northmen villages learned nothing, instead speaking of them in hushed tones, dubbing them the Scorched and giving them a legend their end did not deserve.\n\nThe southerners are even worse, so desperately clutching at life that they have neglected death. They live not even in smoke, but in an endless winter that belies their warm lands, given purpose and life only by the sputtering of conflicts that might as well be candles. And then there are the dream men, standing in gilded halls you have never seen, who were so cold they sought to never die at all, to spend the rest of eternity in an endless vacuum without heat or purpose, and you sneer at their memory, and the old bearded man who you know but don't know stares at you with that same disappointment as ever, and your fingers begin to tingle with pain, and then %chosen% pulls your hand out of the fire and the trance is broken.%SPEECH_ON%I see it too, but do not despair, captain. These false fires will give way to Old Ironhand's hearth in time. We'll see to it.%SPEECH_OFF%You give the " + ::Const.LegendMod.getPronoun(gender, "person") + " a nod in thanks, and the two of you return to your ruminations. Sleep does not come, and the fire eventually dies, but the one inside burns bright yet.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_39.png[/img]{You once again find yourself in front of the fire, its flickering light casting the shadows of men into the world. You look at it with pity, knowing how it struggles, knowing what true flames look like, knowing how it wishes it could char your flesh instead of merely warm it.\n\nFew understand that this is the true nature of fire, despite your attempts to teach them. You remember the Scorched Tribe and their mewling adherence to rituals and castes, to pointless sacrifice and to wanton banditry. All a smokescreen to hide the fear behind all they did. Fear of cold, fear of hunger, fear of man, fear of death. Old Ironhand bid you remind them the origin of their savage little games, show them the reason they turn to savagery in the first place. He bid you show them the fire that produced the smoke.\n\nBut they had spent too long in the cold, and none of them could stand the heat of Ironhand's hearth. Nothing of them now remains, the place their village once stood a blackened scar on the land and even their name lost to the fire. Yet even then other northmen villages learned nothing, instead speaking of them in hushed tones, dubbing them the Scorched and giving them a legend their end did not deserve.\n\nThe southerners are even worse, so desperately clutching at life that they have neglected death. They live not even in smoke, but in an endless winter that belies their warm lands, given purpose and life only by the sputtering of conflicts that might as well be candles. And then there are the dream men, standing in gilded halls you have never seen, who were so cold they sought to never die at all, to spend the rest of eternity in an endless vacuum without heat or purpose, and you sneer at their memory, and the old bearded man who you know but don't know stares at you with that same disappointment as ever, and your fingers begin to tingle with pain, and then %chosen% pulls your hand out of the fire and the trance is broken.%SPEECH_ON%I see it too, but do not despair, captain. These false fires will give way to Old Ironhand's hearth in time. We'll see to it.%SPEECH_OFF%You give the <::Const.LegendMod.getPronoun(gender, person)> a nod in thanks, and the two of you return to your ruminations. Sleep does not come, and the fire eventually dies, but the one inside burns bright yet.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_39.png[/img]{You once again find yourself in front of the fire, its flickering light casting the shadows of men into the world. You look at it with pity, knowing how it struggles, knowing what true flames look like, knowing how it wishes it could char your flesh instead of merely warm it.\n\nFew understand that this is the true nature of fire, despite your attempts to teach them. You remember the Scorched Tribe and their mewling adherence to rituals and castes, to pointless sacrifice and to wanton banditry. All a smokescreen to hide the fear behind all they did. Fear of cold, fear of hunger, fear of man, fear of death. Old Ironhand bid you remind them the origin of their savage little games, show them the reason they turn to savagery in the first place. He bid you show them the fire that produced the smoke.\n\nBut they had spent too long in the cold, and none of them could stand the heat of Ironhand's hearth. Nothing of them now remains, the place their village once stood a blackened scar on the land and even their name lost to the fire. Yet even then other northmen villages learned nothing, instead speaking of them in hushed tones, dubbing them the Scorched and giving them a legend their end did not deserve.\n\nThe southerners are even worse, so desperately clutching at life that they have neglected death. They live not even in smoke, but in an endless winter that belies their warm lands, given purpose and life only by the sputtering of conflicts that might as well be candles. And then there are the dream men, standing in gilded halls you have never seen, who were so cold they sought to never die at all, to spend the rest of eternity in an endless vacuum without heat or purpose, and you sneer at their memory, and the old bearded man who you know but don't know stares at you with that same disappointment as ever, and your fingers begin to tingle with pain, and then %chosen% pulls your hand out of the fire and the trance is broken.%SPEECH_ON%I see it too, but do not despair, captain. These false fires will give way to Old Ironhand's hearth in time. We'll see to it.%SPEECH_OFF%You give the <p1:word> a nod in thanks, and the two of you return to your ruminations. Sleep does not come, and the fire eventually dies, but the one inside burns bright yet.}"
+        ru = "[img]gfx/ui/events/event_39.png[/img]{Вы вновь оказываетесь перед костром, чей мерцающий свет отбрасывает тени людей в мир. Вы смотрите на него с жалостью, зная, как он борется, зная, каким бывает истинное пламя, зная, как ему хочется опалить вашу плоть, а не просто согреть её.\n\nНемногие понимают, в чём истинная природа огня, несмотря на все ваши попытки их научить. Вы вспоминаете Сожжённое племя с его скулёжным служением обрядам и кастам, бессмысленным жертвам и разнузданному разбою. Всё это — дымовая завеса, скрывающая страх, стоявший за каждым их поступком. Страх перед холодом, перед голодом, перед человеком, перед смертью. Старый Железнорук велел вам напомнить им, откуда взялись их дикарские забавы, показать причину, по которой они вообще обратились к варварству. Он велел явить им огонь, породивший дым.\n\nНо они слишком долго пробыли на холоде, и никто из них не вынес жара очага Железнорука. Ныне от них ничего не осталось: место, где стояла их деревня, — чёрный шрам на земле, а само их имя утрачено в огне. И всё же другие северные деревни ничему не научились и лишь шептались о них, прозвав их Сожжёнными и подарив им легенду, которой их конец не заслуживал.\n\nЮжане ещё хуже: они так отчаянно цепляются за жизнь, что пренебрегли смертью. Они живут даже не в дыму, а в бесконечной зиме, противоречащей их тёплым землям, и смысл и жизнь им дают лишь чахнущие распри, которые, по сути, не более чем свечи. А ещё есть люди сновидений, стоящие в позолоченных залах, которых вы никогда не видели; они были так холодны, что стремились вообще никогда не умирать, провести остаток вечности в бесконечной пустоте без тепла и цели. Вы усмехаетесь их памяти, и старик с бородой — знакомый и в то же время чужой — смотрит на вас с тем же разочарованием, что и всегда, и пальцы начинают неметь от боли, а затем %chosen% выдёргивает вашу руку из огня, и транс прерывается.%SPEECH_ON%Я тоже это вижу, но не отчаивайтесь, капитан. Эти ложные огни со временем уступят место очагу Старого Железнорука. Мы об этом позаботимся.%SPEECH_OFF%Вы благодарно киваете этому человеку, и вы оба возвращаетесь к раздумьям. Сон не приходит, и костёр в конце концов гаснет, но огонь внутри ещё горит ярко.}"
     }
     // context: ironhand_dream_03_event.screen.Text
     {
         en = "[img]gfx/ui/events/event_39.png[/img]{You're unable to sleep. After tossing and turning for a time you admit defeat and get up, only to find that outside your tent is not the camp, but a desolate heath bathed in dusk. Plumes of smoke rise on the horizon, and all around you see the enemies of man. Shadowy creatures running from knoll to knoll on all fours, rabid hunger in their eyes. Orc war parties blighting the lands upon which they walk while goblins stalk the sidelines. Gross approximations of men rise from the ground, bone and rotting flesh and mindless drive. Old Ironhand sits down on a stoop beside you.%SPEECH_ON%Mine enemies and mine folly. Each held such promise, each delivered such disappointment.%SPEECH_OFF%He sweeps a bony arm across the heath.%SPEECH_ON%Once I thought that beasts could inherit mine will, so singular and savage are they. Yet granting them purpose was only hunger, hunger and fear. The many-legs cowered and ran, the tree-men shut their ears, and the giants thought their own schemes more important.\n\nThe green-man could hath taken on the burden, but he lacked fortitude of mind. Not a creature of fear, no, but of complete selfishness. He hath no ambition beyond what he sees in the world hither, no concept of the greater plan.%SPEECH_OFF%Ironhand begins to tremble with anger.%SPEECH_ON%And worst, the dead-but-living. Once I thought them the truest strength, a death everlasting, yet I found only betrayal and treason in the old bones, loyalty to one who hath long lost right!%SPEECH_OFF%He turns to you suddenly, his un-pupiled eyes flashing from white to red to white, his beard swaying, his body wracked with anger.%SPEECH_ON%Tis only thee, mine chosen, that inherits mine will! Tis only thee that understands the purpose of life, the power of death! Tis only thee that can serve the greater plan! Go now! Visit thine death upon mine foes, and in thine death make them see the wrath of Ironhand!%SPEECH_OFF%You awaken with a start. You find a number of the company had similar visions, a newfound rage for the old god's enemies burning within them.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_39.png[/img]{Вы не можете уснуть. Проворочавшись какое-то время, вы сдаётесь и встаёте, но за шатром обнаруживаете не лагерь, а пустынную степь в сумерках. На горизонте поднимаются столбы дыма, и повсюду вокруг вы видите врагов человека. Теневые твари на четырёх лапах снуют от холма к холму, в их глазах — безумный голод. Отряды орков оскверняют земли, по которым идут, а гоблины крадутся по сторонам. Из-под земли поднимаются мерзкие подобия людей — кости, гниющая плоть и бездумное стремление вперёд. Старый Железнорук садится на крыльцо рядом с вами.%SPEECH_ON%Враги мои и безумие моё. Каждый подавал такую надежду, и каждый принёс такое разочарование.%SPEECH_OFF%Он проводит костлявой рукой по степи.%SPEECH_ON%Когда-то я думал, что звери смогут унаследовать волю мою — столь они одиноки и свирепы. Но даровать им цель означало лишь голод, голод и страх. Многоногие съёживались и убегали, древолюди затыкали уши, а великаны полагали собственные замыслы важнее.\n\nЗеленокожий мог бы взять на себя эту ношу, но ему не хватало твёрдости духа. Он не тварь страха, о нет, он — воплощение полного себялюбия. У него нет стремлений сверх того, что он видит в этом мире, нет понятия о великом замысле.%SPEECH_OFF%Железнорук начинает дрожать от гнева.%SPEECH_ON%А хуже всего — мёртвые, но живые. Когда-то я считал их истинной силой, вечной смертью, но в старых костях нашёл лишь предательство и измену, верность тому, кто давно лишился права!%SPEECH_OFF%Он внезапно поворачивается к вам; его глаза без зрачков вспыхивают белым, красным, снова белым, борода колышется, тело сотрясается от гнева.%SPEECH_ON%Лишь ты один, избранник мой, наследуешь волю мою! Лишь ты понимаешь цель жизни, силу смерти! Лишь ты можешь служить великому замыслу! Ступай же! Неси смерть моим врагам и самой смертью своей заставь их узреть гнев Железнорука!%SPEECH_OFF%Вы резко просыпаетесь. Оказывается, нескольким в компании также привиделись похожие видения, и в них загорелась новая ярость к врагам старого бога.}"
     }
     // context: ironhand_dream_04_event.screen.start.Text
     {
-        // Text = "[img]gfx/ui/events/event_39.png[/img]{As the company settles around the campfire, a sudden weariness falls upon you. You make your way to your tent, but on the way you bump into %chosen%. " + ::Const.LegendMod.getPronoun(gender, "They") + "'s got something in " + ::Const.LegendMod.getPronoun(gender, "their") + " hands you can't see.%SPEECH_ON%Oh, captain, there you are. I wanted to show you this. It's the darndest thing.%SPEECH_OFF%" + ::Const.LegendMod.getPronoun(gender, "They") + " hands you what looks like some kind of black rock, and the instant you touch it the whole world falls away. You find yourself in a scorched wasteland, bits of charred grass and dead trees breaking up the otherwise featureless hills. In front of you wanders a herd not of sheep but of gray, dying wolves, led by a cloaked shepherd tossing out seeds on the ground.\n\nYou fill with rage at the sight of the farce. You think to confront the shepherd, to berate him for sowing a barren land and herding not livestock but predators. You think to rip away the notion of a peaceful land sustained by farming, to compel the shepherd to take up arms and slay the wolves and feast on their meat, to give meaning to his struggle and give it purpose and thus death.\n\nBut the words do not come, and instead see the shepherd's bearded face begin to squirm and morph, and he turns to you and you see a face you recognize for a moment but then his mouth opens and laughs and keeps opening and the maw consumes him whole, and underneath the hood you can now see nothing but teeth, teeth affixed in an evil smile that is reflected by the teeth in the starless, empty void of the sky, and the shepherd's staff twists and warps and turns and an axehead appears at its tip and the cackling fills your ears and the wolves have the faces of men and you stare at one and it is your face.%SPEECH_ON%Death and purpose indeed, 'mine chosen'. I await thee.%SPEECH_OFF%The cackling grows louder still, piercing you, and you double over in pain, and you are back in camp with %chosen% and the black rock is gone.%SPEECH_ON%Captain, are you alright? You've gone pale.%SPEECH_OFF%You remember nothing. You were feeling tired and headed to your tent, but the fatigue is gone, replaced only with an empty, gnawing doubt. The rest of the company feel it too, but none can put a finger on why. Something just feels...wrong.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_39.png[/img]{As the company settles around the campfire, a sudden weariness falls upon you. You make your way to your tent, but on the way you bump into %chosen%. <::Const.LegendMod.getPronoun(gender, They)>'s got something in <::Const.LegendMod.getPronoun(gender, their)> hands you can't see.%SPEECH_ON%Oh, captain, there you are. I wanted to show you this. It's the darndest thing.%SPEECH_OFF%<::Const.LegendMod.getPronoun(gender, They)> hands you what looks like some kind of black rock, and the instant you touch it the whole world falls away. You find yourself in a scorched wasteland, bits of charred grass and dead trees breaking up the otherwise featureless hills. In front of you wanders a herd not of sheep but of gray, dying wolves, led by a cloaked shepherd tossing out seeds on the ground.\n\nYou fill with rage at the sight of the farce. You think to confront the shepherd, to berate him for sowing a barren land and herding not livestock but predators. You think to rip away the notion of a peaceful land sustained by farming, to compel the shepherd to take up arms and slay the wolves and feast on their meat, to give meaning to his struggle and give it purpose and thus death.\n\nBut the words do not come, and instead see the shepherd's bearded face begin to squirm and morph, and he turns to you and you see a face you recognize for a moment but then his mouth opens and laughs and keeps opening and the maw consumes him whole, and underneath the hood you can now see nothing but teeth, teeth affixed in an evil smile that is reflected by the teeth in the starless, empty void of the sky, and the shepherd's staff twists and warps and turns and an axehead appears at its tip and the cackling fills your ears and the wolves have the faces of men and you stare at one and it is your face.%SPEECH_ON%Death and purpose indeed, 'mine chosen'. I await thee.%SPEECH_OFF%The cackling grows louder still, piercing you, and you double over in pain, and you are back in camp with %chosen% and the black rock is gone.%SPEECH_ON%Captain, are you alright? You've gone pale.%SPEECH_OFF%You remember nothing. You were feeling tired and headed to your tent, but the fatigue is gone, replaced only with an empty, gnawing doubt. The rest of the company feel it too, but none can put a finger on why. Something just feels...wrong.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_39.png[/img]{As the company settles around the campfire, a sudden weariness falls upon you. You make your way to your tent, but on the way you bump into %chosen%. <p1:word>'s got something in <p2:word> hands you can't see.%SPEECH_ON%Oh, captain, there you are. I wanted to show you this. It's the darndest thing.%SPEECH_OFF%<p3:word> hands you what looks like some kind of black rock, and the instant you touch it the whole world falls away. You find yourself in a scorched wasteland, bits of charred grass and dead trees breaking up the otherwise featureless hills. In front of you wanders a herd not of sheep but of gray, dying wolves, led by a cloaked shepherd tossing out seeds on the ground.\n\nYou fill with rage at the sight of the farce. You think to confront the shepherd, to berate him for sowing a barren land and herding not livestock but predators. You think to rip away the notion of a peaceful land sustained by farming, to compel the shepherd to take up arms and slay the wolves and feast on their meat, to give meaning to his struggle and give it purpose and thus death.\n\nBut the words do not come, and instead see the shepherd's bearded face begin to squirm and morph, and he turns to you and you see a face you recognize for a moment but then his mouth opens and laughs and keeps opening and the maw consumes him whole, and underneath the hood you can now see nothing but teeth, teeth affixed in an evil smile that is reflected by the teeth in the starless, empty void of the sky, and the shepherd's staff twists and warps and turns and an axehead appears at its tip and the cackling fills your ears and the wolves have the faces of men and you stare at one and it is your face.%SPEECH_ON%Death and purpose indeed, 'mine chosen'. I await thee.%SPEECH_OFF%The cackling grows louder still, piercing you, and you double over in pain, and you are back in camp with %chosen% and the black rock is gone.%SPEECH_ON%Captain, are you alright? You've gone pale.%SPEECH_OFF%You remember nothing. You were feeling tired and headed to your tent, but the fatigue is gone, replaced only with an empty, gnawing doubt. The rest of the company feel it too, but none can put a finger on why. Something just feels...wrong.}"
+        ru = "[img]gfx/ui/events/event_39.png[/img]{Когда компания устраивается у костра, на вас внезапно накатывает усталость. Вы направляетесь к шатру, но по дороге натыкаетесь на %chosen%. В руках у него что-то, чего вы не видите.%SPEECH_ON%О, капитан, вот вы где. Я хотел вам это показать. Презабавнейшая вещь.%SPEECH_OFF%Он протягивает вам нечто, похожее на чёрный камень, и в тот же миг, как вы его касаетесь, весь мир исчезает. Вы оказываетесь в выжженной пустоши, где редкие клочки обугленной травы и мёртвые деревья разнообразят однообразные холмы. Перед вами бродит стадо — не овец, а серых умирающих волков; ведёт их пастух в капюшоне, разбрасывающий по земле семена.\n\nВас захлёстывает ярость при виде этого фарса. Вам хочется подойти к пастуху, отчитать его за то, что он засевает бесплодную землю и пасёт не скот, а хищников. Вам хочется сорвать покров мирной земли, поддерживаемой земледелием, заставить пастуха взяться за оружие, убить волков и пировать их мясом, придать его борьбе смысл, дать ей цель и тем самым смерть.\n\nНо слова не идут, и вместо этого вы видите, как бородатое лицо пастуха начинает корчиться и меняться; он поворачивается к вам, и на миг вы узнаёте это лицо, но потом его рот раскрывается, смеётся и раскрывается всё шире, и пасть поглощает его целиком, а под капюшоном теперь видны одни лишь зубы, зубы в злобной улыбке, отражённой зубами в беззвёздной пустой бездне неба; посох пастуха извивается, кривится, переворачивается, и на его конце появляется лезвие топора, и хихиканье заполняет ваши уши, и у волков лица людей, и вы всматриваетесь в одно, и это ваше лицо.%SPEECH_ON%И смерть, и цель, воистину, 'мой избранник'. Я жду тебя.%SPEECH_OFF%Хихиканье становится ещё громче, пронзая вас, вы сгибаетесь от боли — и вот вы снова в лагере с %chosen%, а чёрного камня уже нет.%SPEECH_ON%Капитан, вы в порядке? Вы побледнели.%SPEECH_OFF%Вы ничего не помните. Вам было устало, и вы шли к шатру, но усталость прошла, сменившись лишь пустым, гложущим сомнением. Остальные в компании тоже его чувствуют, но никто не может объяснить почему. Что-то просто ощущается... неправильным.}"
     }
     // context: runeseeker_joins_event.screen.start.Text
     {
-        // Text = "%terrainImage%{A lone " + ::Const.LegendMod.getPronoun(gender, "person") + " approaches you from the wilderness. You look " + ::Const.LegendMod.getPronoun(gender, "them") + " up and down. " + ::Const.LegendMod.getPronoun(gender, "They") + " hulks like a beast, adorned in furs and tribal symbols, yet seems tiny and featureless against the expanse of the northern wastes. " + ::Const.LegendMod.getPronoun(gender, "They") + " stops several paces away and speaks in a voice that sounds like it's never been used.%SPEECH_ON%Old Ironhand's chosen?%SPEECH_OFF%You nod, subtly motioning for the company to make ready for a fight. Even among the northerners, those who know Ironhand's name rarely bear good intent towards his followers. " + ::Const.LegendMod.getPronoun(gender, "They") + " shows no hostility, however, instead lowering " + ::Const.LegendMod.getPronoun(gender, "their") + " head slightly.%SPEECH_ON%I seek the end. It is proper to seek alongside a rune carver, lest I fall in obscurity. Will you have me?%SPEECH_OFF% | Barbarians are a dangerous folk, even to their own kind. This holds doubly true for those who besmirch the ancestors in favor of their own glory, as Old Ironhand's followers are oft accused of. As such, you're not quite sure what to expect when a northerner stops you on the road, but as you reach for your sword " + ::Const.LegendMod.getPronoun(gender, "they") + " surprises you with a parley.%SPEECH_ON%You follow the rune god. He spoke of you, and said that if I died in your company you would do me the honor of granting the rune rite. Are such omens true? Will you allow me to fight with you?%SPEECH_OFF%}";
         mode = "pattern"
-        en = "%terrainImage%{A lone <::Const.LegendMod.getPronoun(gender, person)> approaches you from the wilderness. You look <::Const.LegendMod.getPronoun(gender, them)> up and down. <::Const.LegendMod.getPronoun(gender, They)> hulks like a beast, adorned in furs and tribal symbols, yet seems tiny and featureless against the expanse of the northern wastes. <::Const.LegendMod.getPronoun(gender, They)> stops several paces away and speaks in a voice that sounds like it's never been used.%SPEECH_ON%Old Ironhand's chosen?%SPEECH_OFF%You nod, subtly motioning for the company to make ready for a fight. Even among the northerners, those who know Ironhand's name rarely bear good intent towards his followers. <::Const.LegendMod.getPronoun(gender, They)> shows no hostility, however, instead lowering <::Const.LegendMod.getPronoun(gender, their)> head slightly.%SPEECH_ON%I seek the end. It is proper to seek alongside a rune carver, lest I fall in obscurity. Will you have me?%SPEECH_OFF% | Barbarians are a dangerous folk, even to their own kind. This holds doubly true for those who besmirch the ancestors in favor of their own glory, as Old Ironhand's followers are oft accused of. As such, you're not quite sure what to expect when a northerner stops you on the road, but as you reach for your sword <::Const.LegendMod.getPronoun(gender, they)> surprises you with a parley.%SPEECH_ON%You follow the rune god. He spoke of you, and said that if I died in your company you would do me the honor of granting the rune rite. Are such omens true? Will you allow me to fight with you?%SPEECH_OFF%}"
-        ru = ""
+        en = "%terrainImage%{A lone <p1:word> approaches you from the wilderness. You look <p2:word> up and down. <p3:word> hulks like a beast, adorned in furs and tribal symbols, yet seems tiny and featureless against the expanse of the northern wastes. <p4:word> stops several paces away and speaks in a voice that sounds like it's never been used.%SPEECH_ON%Old Ironhand's chosen?%SPEECH_OFF%You nod, subtly motioning for the company to make ready for a fight. Even among the northerners, those who know Ironhand's name rarely bear good intent towards his followers. <p5:word> shows no hostility, however, instead lowering <p6:word> head slightly.%SPEECH_ON%I seek the end. It is proper to seek alongside a rune carver, lest I fall in obscurity. Will you have me?%SPEECH_OFF% | Barbarians are a dangerous folk, even to their own kind. This holds doubly true for those who besmirch the ancestors in favor of their own glory, as Old Ironhand's followers are oft accused of. As such, you're not quite sure what to expect when a northerner stops you on the road, but as you reach for your sword <p7:word> surprises you with a parley.%SPEECH_ON%You follow the rune god. He spoke of you, and said that if I died in your company you would do me the honor of granting the rune rite. Are such omens true? Will you allow me to fight with you?%SPEECH_OFF%}"
+        ru = "%terrainImage%{Одинокий путник выходит к вам из дикой глуши. Вы оглядываете гостя с ног до головы. Этот человек огромен, как зверь, увешан мехами и племенными знаками, но кажется крошечным и невзрачным на фоне бескрайних северных пустошей. Он останавливается в нескольких шагах и говорит голосом, кажется, никогда прежде не знавшим употребления.%SPEECH_ON%Избранник Старого Железнорука?%SPEECH_OFF%Вы киваете, незаметно подавая компании знак готовиться к бою. Даже среди северян те, кто знает имя Железнорука, редко питают добрые намерения к его последователям. Однако гость не выказывает враждебности и лишь слегка опускает голову.%SPEECH_ON%Я ищу конец. Искать его подобает рядом с резчиком рун, чтобы не пасть в безвестности. Примете ли вы меня?%SPEECH_OFF% | Варвары — опасный народ, даже по отношению к собственному роду. Это вдвойне верно для тех, кто поносит предков ради собственной славы, в чём часто обвиняют последователей Старого Железнорука. Так что вы не совсем уверены, чего ожидать, когда северянин останавливает вас на дороге, но, когда вы тянетесь к мечу, он удивляет вас предложением переговоров.%SPEECH_ON%Вы следуете за богом рун. Он говорил о вас и сказал, что если я погибну в вашей компании, вы окажете мне честь, проведя обряд рун. Правдивы ли такие знамения? Позволите ли мне сражаться с вами?%SPEECH_OFF%}"
     }
     // context: runeseeker_joins_event.screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "It was in the barren north, surrounded by forgotten men sacrificed in the names of their ancestors, that %name% first heard Old Ironhand's call. %They% has wandered the lands ever since, guided by the old god's quiet whispers, searching for those who know the secret of the rune rite. It wasn't long before %they% found %their% way into the %companyname%."
-        ru = ""
+        ru = "Именно на бесплодном севере, среди забытых людей, принесённых в жертву во имя их предков, %name% впервые услышал зов Старого Железнорука. С тех пор %name% скитается по землям, ведомый тихим шёпотом старого бога, в поисках тех, кто знает тайну рунного обряда. Вскоре %name% нашёл дорогу в %companyname%."
     }
     // context: runeseeker_joins_event.screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "Often sickly, %name% was told one day by %their% tribe's shaman that %they% had but a few years left to live. Rather than waste it worshipping the ancestors who failed to guard %them% from the ailment, %they% set off to find %their% own glory. Hearing of Old Ironhand's rune rite, %they% now seeks the company of warriors whose aspirations reach beyond their own deaths."
-        ru = ""
+        ru = "Часто хворавшему %name% однажды шаман племени сказал, что жить ему осталось всего несколько лет. Вместо того чтобы тратить их на поклонение предкам, не уберёгшим его от недуга, %name% отправился искать собственную славу. Услышав о рунном обряде Старого Железнорука, он теперь ищет компанию воинов, чьи стремления простираются за пределы их собственной смерти."
     }
     // context: runeseeker_joins_event.screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "With a glare as hard as steel and as cold as the northern lands %they% once called home, %name% cuts an imposing figure. You don't know what drove the barbarian into Old Ironhand's flock, but %they% fights like a %person% possessed and is wholly unconcerned about living to see the next day's dawn. A model warrior, truly."
-        ru = ""
+        ru = "С взглядом твёрдым, как сталь, и холодным, как северные земли, которые %name% некогда называл домом, %name% производит внушительное впечатление. Вы не знаете, что привело этого варвара в стадо Старого Железнорука, но он сражается, словно одержимый, и совершенно не заботится о том, чтобы дожить до следующего рассвета. Истинный образец воина."
     }
     // context: trickster_god_emissary_event.screen.start.Text
     {
-        // Text = "{%terrainImage%%barbarian% the barbarian steps forward.%SPEECH_ON%I recognize that man. He was kin. We thought him lost to a blizzard years ago.%SPEECH_OFF%The " + ::Const.LegendMod.getPronoun(gender, "person") + "'s face takes on a plaintive aspect as " + ::Const.LegendMod.getPronoun(gender, "they") + " observes the madman murmuring to himself, walking about in a strange, looping pattern.%SPEECH_ON%Captain, let's take him with us. He was chosen when I knew him, and even in this state he'll be a valuable addition to the %companyname%.%SPEECH_OFF%The strange man freezes in his tracks and stares at you both, a rope of drool hanging from his mouth, eyes full of fear and wonder and malice and yet vacant at the same time.}";
         mode = "pattern"
-        en = "{%terrainImage%%barbarian% the barbarian steps forward.%SPEECH_ON%I recognize that man. He was kin. We thought him lost to a blizzard years ago.%SPEECH_OFF%The <::Const.LegendMod.getPronoun(gender, person)>'s face takes on a plaintive aspect as <::Const.LegendMod.getPronoun(gender, they)> observes the madman murmuring to himself, walking about in a strange, looping pattern.%SPEECH_ON%Captain, let's take him with us. He was chosen when I knew him, and even in this state he'll be a valuable addition to the %companyname%.%SPEECH_OFF%The strange man freezes in his tracks and stares at you both, a rope of drool hanging from his mouth, eyes full of fear and wonder and malice and yet vacant at the same time.}"
-        ru = ""
+        en = "{%terrainImage%%barbarian% the barbarian steps forward.%SPEECH_ON%I recognize that man. He was kin. We thought him lost to a blizzard years ago.%SPEECH_OFF%The <p1:word>'s face takes on a plaintive aspect as <p2:word> observes the madman murmuring to himself, walking about in a strange, looping pattern.%SPEECH_ON%Captain, let's take him with us. He was chosen when I knew him, and even in this state he'll be a valuable addition to the %companyname%.%SPEECH_OFF%The strange man freezes in his tracks and stares at you both, a rope of drool hanging from his mouth, eyes full of fear and wonder and malice and yet vacant at the same time.}"
+        ru = "{%terrainImage%%barbarian% варвар выходит вперёд.%SPEECH_ON%Я узнаю этого человека. Он был мне роднёй. Мы думали, его погубила метель много лет назад.%SPEECH_OFF%Лицо гостя принимает скорбный вид, пока он наблюдает за безумцем, бормочущим себе под нос и расхаживающим странным, петляющим шагом.%SPEECH_ON%Капитан, возьмём его с собой. Когда я знал его, он был избранником, и даже в таком состоянии он станет ценным пополнением для %companyname%.%SPEECH_OFF%Странный человек замирает на месте и смотрит на вас обоих; изо рта у него свисает нить слюны, а глаза полны страха, удивления, злобы и в то же время пусты.}"
     }
     // context: trickster_god_emissary_event.screen.start._event.m.Barbarian.getMoodChanges()[1].Text
     {
-        // _event.m.Barbarian.getMoodChanges()[1].Text = "Found " + ::Const.LegendMod.getPronoun(_event.m.Barbarian.getGender(), "their") + " long-lost kin " + _event.m.Dude.getName();
         mode = "pattern"
-        en = "Found <::Const.LegendMod.getPronoun(_event.m.Barbarian.getGender(), their)> long-lost kin <_event.m.Dude.getName()>"
-        ru = ""
+        en = "Found <p1:word> long-lost kin <name:str>"
+        ru = "Нашёл давно потерянного родственника <name>"
     }
     // context: trickster_god_emissary_event.screen.start.Text
     {
-        // Text = "{%terrainImage%You tell the " + ::Const.LegendMod.getPronoun(gender, "person") + " no. There are enough madmen in the company already, and you're not looking to add what seems to be a deranged lunatic to the mix - even a deranged lunatic with a strange rune. The barbarian is clearly disappointed, but accepts your decision in stony silence.\n\nYou tell the company to move on, glancing back at the crazed man. He's still standing there, frozen in place, eyes full and vacant. Then his face breaks into another wide grin and he runs off, whooping and hollering and cackling with a joy that only those free of sanity's shackles possess.}";
         mode = "pattern"
-        en = "{%terrainImage%You tell the <::Const.LegendMod.getPronoun(gender, person)> no. There are enough madmen in the company already, and you're not looking to add what seems to be a deranged lunatic to the mix - even a deranged lunatic with a strange rune. The barbarian is clearly disappointed, but accepts your decision in stony silence.\n\nYou tell the company to move on, glancing back at the crazed man. He's still standing there, frozen in place, eyes full and vacant. Then his face breaks into another wide grin and he runs off, whooping and hollering and cackling with a joy that only those free of sanity's shackles possess.}"
-        ru = ""
+        en = "{%terrainImage%You tell the <p1:word> no. There are enough madmen in the company already, and you're not looking to add what seems to be a deranged lunatic to the mix - even a deranged lunatic with a strange rune. The barbarian is clearly disappointed, but accepts your decision in stony silence.\n\nYou tell the company to move on, glancing back at the crazed man. He's still standing there, frozen in place, eyes full and vacant. Then his face breaks into another wide grin and he runs off, whooping and hollering and cackling with a joy that only those free of sanity's shackles possess.}"
+        ru = "{%terrainImage%Вы говорите гостю нет. В компании и без того хватает безумцев, и вам не хочется добавлять в этот набор ещё и явного сумасшедшего — пусть даже у него странная руна. Варвар явно разочарован, но мрачно молчит, принимая ваше решение.\n\nВы велите компании идти дальше, оглядываясь на безумца. Он всё ещё стоит на месте, застывший, с полными и в то же время пустыми глазами. Затем его лицо расплывается в очередной широкой ухмылке, и он убегает, ухая, крича и хихикая от радости, какая бывает лишь у свободных от оков рассудка.}"
     }
     // context: trickster_god_emissary_event.screen.start._event.m.Barbarian.getMoodChanges()[0].Text
     {
-        // _event.m.Barbarian.getMoodChanges()[0].Text = "You refused to take in " + ::Const.LegendMod.getPronoun(gender, "their") + " long-lost kin";
         mode = "pattern"
-        en = "You refused to take in <::Const.LegendMod.getPronoun(gender, their)> long-lost kin"
-        ru = ""
+        en = "You refused to take in <p1:word> long-lost kin"
+        ru = "Вы отказались принять давно потерянного родственника"
     }
     // context: runeknights_intro_event.screen.Text
     {
         en = "[img]gfx/ui/events/event_145.png[/img]{%deadbro% is at the base of the tree, propped up by the heavy javelin impaling him to its trunk. The shaft of the weapon loses all form where it meets flesh, its head obscured by an ocean of blood whose tides steadily pump the warrior's life onto the ground.\n\nIt's a good wound - and quite mortal - earned by the many slain foes littering the area around him. You're proud of the man, and tell him so. His eyes flicker. You order %death_knight% to transcribe a rune for him. The eyes close and do not open again. As the last vestiges of life escape from his fleshen vessel, you motion for the others to collect the bodies and build a pyre.\n\nThe corpse smoke fills yours eyes, then your lungs, then finally your mind, and there he is. Ironhand's cloaked, wizened form is hunched in front of you, as frail and as formidable as ever. He points a bony finger and speaks in his fathomless tongue.%SPEECH_ON%I hath need of thine skills elsewhere, mine chosen. The green-men plot beyond the passes, the dead stir in their graves below, and now the dead-but-living skulk in the shadows of civilization itself. Waste not thineself hither - hie you to visit thine death upon mine foes.%SPEECH_OFF%The vision fades and you see the pyre, now a smoldering mound of ash and bone. You've heard tell of sellswords, men who are paid to fight and roam the world - an ideal profession from which to mete out the old god's judgement further afield than these northern wastes. You give the edict to the band and tell them to gather their supplies.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_145.png[/img]{%deadbro% лежит у подножия дерева, пригвождённый к стволу тяжёлым дротиком. Древко оружия теряет всякую форму там, где входит в плоть, а наконечник скрыт океаном крови, чьи приливы размеренно выкачивают жизнь воина на землю.\n\nРана хороша — и весьма смертельна, — добытая ценой множества поверженных врагов, усеявших землю вокруг. Вы гордитесь этим человеком и говорите ему об этом. Его глаза трепещут. Вы приказываете %death_knight% вырезать для него руну. Глаза закрываются и больше не открываются. Когда последние остатки жизни покидают его бренную оболочку, вы подаёте знак остальным собрать тела и сложить погребальный костёр.\n\nДым от трупов наполняет глаза, затем лёгкие и наконец разум, и вот он здесь. Закутанная в плащ, высохшая фигура Железнорука сгорбилась перед вами — такая же хрупкая и столь же грозная, как всегда. Он указывает костлявым пальцем и говорит на своём непостижимом языке.%SPEECH_ON%Мне нужны твои умения в иных краях, избранник мой. Зеленокожие строят козни за перевалами, мёртвые шевелятся в своих могилах внизу, а ныне и мёртвые-но-живые таятся в тени самой цивилизации. Не трать себя понапрасну здесь — ступай и неси смерть врагам моим.%SPEECH_OFF%Видение тает, и вы видите погребальный костёр — теперь тлеющий холм пепла и костей. Вы слыхали о наёмниках — людях, которым платят за то, чтобы они сражались и скитались по миру. Идеальное ремесло, чтобы вершить суд старого бога куда дальше этих северных пустошей. Вы отдаёте приказ отряду и велите собирать припасы.}"
     }
     // FILE: mod_legends\patch\offplus\scenarios\world\southern_assassins_scenario.nut
     // context: southern_assassins_scenario.::mods_override().bros[0].getBackground().m.RawDescription
     {
         en = "%name% is your most talented pupil, a truly rare combination of skilled, efficient, and professional. You've never quite been able to get a read on the %person%, but you know %their% skills will be invaluable to the %companyname%, and when you asked %them% to join you in exile %they% agreed without a moment's hesitation. If only more were like %them%."
-        ru = ""
+        ru = "%name% — ваш самый талантливый ученик, поистине редкое сочетание умения, расторопности и профессионализма. Вы так и не сумели как следует разгадать этого человека, но знаете, что его навыки будут бесценны для %companyname%, а когда вы попросили его отправиться с вами в изгнание, он согласился без малейших колебаний. Если бы побольше было таких, как он."
     }
     // context: southern_assassins_scenario.::mods_override().bros[1].getBackground().m.RawDescription
     {
         en = "%name% is a peculiar sort, even by the abnormal standards of the guilds. Assassins prefer the certainty afforded by melee weapons almost as a rule, yet the %person% seems downright uncomfortable unless %they% has a bow in %their% hands. Similarly, most of the guild opt for a spartan life with few comforts so as to not stand out, yet %name% would live in hedonism to rival the viziers, could %they% afford it. These eccentricities might concern you more were %they% not also one of the most deadly killers in the south, with dozens of arrow-riddled corpses to %their% name. You decide you're willing to overlook a few quirks, and not just because %they% agreed to join you in exile."
-        ru = ""
+        ru = "%name% — странная личность, даже по ненормальным меркам гильдий. Убийцы почти как правило предпочитают надёжность, которую даёт оружие ближнего боя, однако этот человек, похоже, чувствует себя совершенно не в своей тарелке, если в руках у него нет лука. Точно так же большинство в гильдии выбирают спартанскую жизнь с малым числом удобств, чтобы не выделяться, но %name% жил бы в гедонизме, соперничающем с визирями, если бы только мог себе это позволить. Эти чудачества беспокоили бы вас сильнее, если бы он не был также одним из самых смертоносных убийц юга, с десятками утыканных стрелами трупов на своём счету. Вы решаете, что готовы закрыть глаза на пару причуд, и не только потому, что он согласился отправиться с вами в изгнание."
     }
     // context: assassin_master_follower.::mods_override().m.Requirements.Text
     {
         en = "You are a trusted assassin of the Southern guilds"
-        ru = ""
+        ru = "Вы — доверенный убийца южных гильдий"
     }
     // context: assassins_poison_sickness_event.textToReplaceIndex.screenText.find()
-    {
-        en = "the men"
-        ru = ""
-    }
+    // en = "the men"  // аргумент поиска в коде события (не отображается)
     // context: assassins_poison_sickness_event.screenText
-    {
-        // screenText = screenText.slice(0, textToReplaceIndex) + "the company" + screenText.slice(textToReplaceIndex + 7);
-        mode = "pattern"
-        en = "<screenText.slice(0, textToReplaceIndex)>the company<screenText.slice(textToReplaceIndex + 7)>"
-        ru = ""
-    }
+    // en = "<screenText.slice(0, textToReplaceIndex)>the company<screenText.slice(textToReplaceIndex + 7)>"  // динамическая сборка текста события (не отдельная строка UI)
     // context: assassins_training_accident_event.textToReplaceIndex.screenText.find()
-    {
-        en = "other men"
-        ru = ""
-    }
+    // en = "other men"  // аргумент поиска в коде события (не отображается)
     // context: assassins_training_accident_event.screenText
-    {
-        // screenText = screenText.slice(0, textToReplaceIndex) + "others" + screenText.slice(textToReplaceIndex + 9);
-        mode = "pattern"
-        en = "<screenText.slice(0, textToReplaceIndex)>others<screenText.slice(textToReplaceIndex + 9)>"
-        ru = ""
-    }
+    // en = "<screenText.slice(0, textToReplaceIndex)>others<screenText.slice(textToReplaceIndex + 9)>"  // динамическая сборка текста события (не отдельная строка UI)
     // context: assassins_training_accident_event.textToReplaceIndex.screenText.find()
-    {
-        en = "a man"
-        ru = ""
-    }
+    // en = "a man"  // аргумент поиска в коде события (не отображается)
     // context: assassins_training_accident_event.screenText
-    {
-        // screenText = screenText.slice(0, textToReplaceIndex) + "one" + screenText.slice(textToReplaceIndex + 5);
-        mode = "pattern"
-        en = "<screenText.slice(0, textToReplaceIndex)>one<screenText.slice(textToReplaceIndex + 5)>"
-        ru = ""
-    }
+    // en = "<screenText.slice(0, textToReplaceIndex)>one<screenText.slice(textToReplaceIndex + 5)>"  // динамическая сборка текста события (не отдельная строка UI)
     // context: assassins_training_accident_event.textToReplaceIndex.screenText.find()
-    {
-        en = "One man"
-        ru = ""
-    }
+    // en = "One man"  // аргумент поиска в коде события (не отображается)
     // context: assassins_training_accident_event.screenText
-    {
-        // screenText = screenText.slice(0, textToReplaceIndex) + "One" + screenText.slice(textToReplaceIndex + 7);
-        mode = "pattern"
-        en = "<screenText.slice(0, textToReplaceIndex)>One<screenText.slice(textToReplaceIndex + 7)>"
-        ru = ""
-    }
+    // en = "<screenText.slice(0, textToReplaceIndex)>One<screenText.slice(textToReplaceIndex + 7)>"  // динамическая сборка текста события (не отдельная строка UI)
     // FILE: mod_legends\patch\offplus\skills\effects\oath_of_endurance_completed_effect.nut
     // context: recover_skill.::mods_override().ret.push().text
     {
@@ -96290,102 +96222,102 @@ local pairs = [
     // context: legends_assassin_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_51.png[/img][/p][p] An assassin down on their luck with limited supplies. \n\n[color=#bcad8c]Dirty Deeds:[/color] You will grant the Backstabber perk to anyone who joins you. \n[color=#bcad8c]Underworld:[/color] You have a small chance of finding other Assassins for hire. Outlaws are 50% cheaper to hire and maintain, all other backgrounds are the same cost.\n[color=#bcad8c]Avatar:[/color] Begin alone. If you die, it is game over.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_51.png[/img][/p][p] Убийца, которого преследуют неудачи, с ограниченными припасами. \n\n[color=#bcad8c]Грязные делишки:[/color] Вы даруете навык «Удар в спину» каждому, кто к вам присоединится. \n[color=#bcad8c]Преступный мир:[/color] У вас есть небольшой шанс встретить других Убийц для найма. Изгоев можно нанять и содержать на 50% дешевле, остальные предыстории обходятся в ту же цену.\n[color=#bcad8c]Аватар:[/color] Начинаете в одиночку. Если вы погибнете, игра окончена.[/p]"
     }
     // context: legends_assassin_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Is uncomfortable with joining an assassin"
-        ru = ""
+        ru = "Неуютно от того, что пришлось присоединиться к убийце"
     }
     // context: legends_assassin_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "Is excited at becoming part of outlaw company"
-        ru = ""
+        ru = "Рад стать частью отряда изгоев"
     }
     // FILE: scripts\scenarios\world\legends_beggar_scenario.nut
     // context: legends_beggar_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_70.png[/img][/p][p]A lowly unskilled beggar, you witnessed something in an alley and now a noble house wants you dead. This is a challenge run with a very weak starting character. \n\n[color=#bcad8c]Knows Too Much:[/color] All noble houses hate you.\n[color=#bcad8c]Begin alone Avatar[/color]: If the beggar dies, the campaign ends.\n[color=#bcad8c]Dirty Peasant[/color]: You can only hire lowerborn backgrounds.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_70.png[/img][/p][p]Жалкий нищий без всяких навыков, вы стали свидетелем чего-то в переулке, и теперь знатный дом желает вашей смерти. Это испытательное прохождение с очень слабым стартовым персонажем. \n\n[color=#bcad8c]Знает слишком много:[/color] Все знатные дома ненавидят вас.\n[color=#bcad8c]Начинаете в одиночку. Аватар[/color]: Если нищий погибнет, кампания закончится.\n[color=#bcad8c]Грязный крестьянин[/color]: Вы можете нанимать только низкородные предыстории.[/p]"
     }
     // context: legends_beggar_scenario.onSpawnAssets.bro.worsenMood()
     {
         en = "Saw something awful"
-        ru = ""
+        ru = "Увидел нечто ужасное"
     }
     // context: legends_beggar_scenario.onSpawnPlayer.f.addPlayerRelation()
     {
         en = "You know too much"
-        ru = ""
+        ru = "Вы знаете слишком много"
     }
     // context: legends_beggar_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Fell sick after joining you"
-        ru = ""
+        ru = "Заболел после того, как присоединился к вам"
     }
     // FILE: scripts\scenarios\world\legends_berserker_scenario.nut
     // context: legends_berserker_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_139.png[/img][/p][p]You are a barbarian berserker, driven by an unbound rage. Watching your family be slaughtered drove you into a self-destructive frenzy of violence and revenge.\n\n[color=#bcad8c]Berserker Madness:[/color] Unlock powerful abilities that allow you to fight naked and bare-handed.\n[color=#bcad8c]Infectious Rage:[/color] Only the insane, violent or desperate will join you. You will grant the Berserk perk to anyone who joins you in battle. You have a tiny chance of finding other berserkers for hire.\n[color=#bcad8c]Avatar:[/color] Begin alone. If you die, it is game over.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_139.png[/img][/p][p]Вы — варвар-берсерк, движимый безудержной яростью. Вид убитой семьи вверг вас в саморазрушительное безумие насилия и мести.\n\n[color=#bcad8c]Безумие берсерка:[/color] Откройте мощные способности, позволяющие сражаться нагишом и голыми руками.\n[color=#bcad8c]Заразительная ярость:[/color] К вам присоединятся только безумные, жестокие или отчаявшиеся. Вы даруете навык «Берсерк» каждому, кто присоединится к вам в бою. У вас крошечный шанс встретить других берсерков для найма.\n[color=#bcad8c]Аватар:[/color] Начинаете в одиночку. Если вы погибнете, игра окончена.[/p]"
     }
     // context: legends_berserker_scenario.onSpawnPlayer.houses[i].Faction.addPlayerRelation()
     {
         en = "You are considered a barbarian"
-        ru = ""
+        ru = "Вас считают варваром"
     }
     // context: legends_berserker_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Disturbed by your wild and erratic nature"
-        ru = ""
+        ru = "Тревожится из-за вашей дикой и непредсказуемой натуры"
     }
     // context: legends_berserker_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "Excited by your lust for battle"
-        ru = ""
+        ru = "Воодушевлён вашей жаждой боя"
     }
     // context: legends_berserker_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "Learned a new skill"
-        ru = ""
+        ru = "Выучил новый навык"
     }
     // FILE: scripts\scenarios\world\legends_crusader_scenario.nut
     // context: legends_crusader_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_35.png[/img][/p][p]Sent on a holy quest to rid the world of undead, you walk a righteous path. \n\n[color=#bcad8c]Pure of Heart:[/color] You cannot recruit outlaw backgrounds, while pious recruits and squires cost less.\n[color=#bcad8c]Strict Sermons:[/color] You will grant the Fortified Mind perk to any pious background that joins you. Find Pilgrims to aid you on your journey.\n[color=#bcad8c]Avatar:[/color] If your crusader dies, the campaign ends.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_35.png[/img][/p][p]Отправленный в святой поход, чтобы очистить мир от нежити, вы идёте праведным путём. \n\n[color=#bcad8c]Чистый сердцем:[/color] Вы не можете нанимать предыстории изгоев, а набожные новобранцы и оруженосцы обходятся дешевле.\n[color=#bcad8c]Строгие проповеди:[/color] Вы даруете навык «Укреплённый разум» любой набожной предыстории, которая к вам присоединится. Ищите Паломников, чтобы они помогли вам в пути.\n[color=#bcad8c]Аватар:[/color] Если ваш крестоносец погибнет, кампания закончится.[/p]"
     }
     // context: legends_crusader_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "Joined a righteous cause"
-        ru = ""
+        ru = "Присоединился к праведному делу"
     }
     // context: legends_crusader_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Dislikes your sermons"
-        ru = ""
+        ru = "Не любит ваши проповеди"
     }
     // FILE: scripts\scenarios\world\legends_custom_scenario.nut
     // context: legends_custom_scenario.create.m.Name
     {
         en = "Build your own "
-        ru = ""
+        ru = "Своё происхождение"
     }
     // context: legends_custom_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_80.png[/img][/p]Build and customize your company roster (Your very own pick and choose adventure!)"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_80.png[/img][/p]Создайте и настройте состав своей компании (ваше собственное приключение, где всё выбираете вы!)"
     }
     // FILE: scripts\scenarios\world\legends_debug_scenario.nut
     // context: legends_debug_scenario.create.m.Name
     {
         en = "(Developer Debug)"
-        ru = ""
+        ru = "(Отладка разработчика)"
     }
     // context: legends_debug_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_80.png[/img][/p]Debug mode for legends developers"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_80.png[/img][/p]Режим отладки для разработчиков Legends"
     }
     // context: legends_debug_scenario.onSpawnAssets.weapons
     // en = "bardiche"  // отладочный лог
@@ -96409,557 +96341,555 @@ local pairs = [
     // context: legends_escaped_slaves_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_166.png[/img][/p][p]You lead a group of slaves trying to escape their cruel fate, but you cannot run forever. Can you keep your band intact and start a new life as mercenaries?\n\n[color=#bcad8c]Escapees:[/color] Start with five escaped Indebted and find others held in captivity.\n[color=#bcad8c]Brothers in Chains:[/color] Your newfound family of Indebted are stronger together and gain skill based on how many you field.\n[color=#bcad8c]Downtrodden and Discarded:[/color] Good relations with any faction decay 15% faster and bad relations recover 15% slower.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_166.png[/img][/p][p]Вы ведёте группу рабов, пытающихся вырваться из жестокой судьбы, но бежать вечно невозможно. Сможете ли вы сохранить свой отряд и начать новую жизнь в качестве наёмников?\n\n[color=#bcad8c]Беглецы:[/color] Начинаете с пятью беглыми Должниками и находите других, томящихся в неволе.\n[color=#bcad8c]Братья по кандалам:[/color] Ваша новообретённая семья Должников сильнее вместе и становится искуснее в зависимости от того, сколько их выставляется в бой.\n[color=#bcad8c]Угнетённые и отвергнутые:[/color] Хорошие отношения с любой фракцией ухудшаются на 15% быстрее, а плохие улучшаются на 15% медленнее.[/p]"
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "%name% was a sellsword like yourself before being enslaved and made a pit fighter. The arena was where you first met, the two of you saving each other several times in a bout against an unhold. You have been as close as siblings ever since. When you escaped, %name% was the first to pick up arms and follow and you know %name% will be the last to put them down, too."
-        ru = ""
+        ru = "Прежде чем попасть в рабство и стать бойцом на арене, %name% был наёмником, как и вы. Вы впервые встретились на арене, где не раз спасали друг друга в схватке с троллем. С тех пор вы близки, как братья и сёстры. Когда вы бежали, %name% первым взялся за оружие и пошёл за вами, и вы знаете: он же последним его опустит."
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.bros[0].improveMood()
     {
         en = "Escaped a life of slavery"
-        ru = ""
+        ru = "Вырвался из рабской жизни"
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "A truly massive figure, %name% hulks like a boulder and has a face about as pretty. The night you escaped, you personally witnessed the savage rip a nomad's arm out of its socket and beat an ifrit to rubble with it. When you asked the barbarian what the newly-earned freedom meant, %name% simply responded  'I must slay a god. Fight with you for now.' You decided it was prudent not to press for details."
-        ru = ""
+        ru = "Поистине огромная фигура, %name% громаден, как валун, и лицом столь же красив. В ночь побега вы своими глазами видели, как этот дикарь вырвал руку кочевнику из плечевого сустава и ею же разнёс ифрита в щебень. Когда вы спросили варвара, что для него значит новообретённая свобода, %name% лишь ответил: 'Я должен убить бога. Пока что сражаюсь с вами.' Вы решили, что благоразумнее не выпытывать подробности."
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.potentialTitles
     {
         en = "the Reticent"
-        ru = ""
+        ru = "Молчаливый"
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.potentialTitles
     {
         en = "the Cursed"
-        ru = ""
+        ru = "Проклятый"
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "Formerly a gunner in a city-state regiment, %name% has never quite fit in with the rest of the Indebted. Cast out of the army and branded a heretic for some religious slight %name% refuses to talk about. The gunner was relegated to a disdained social strata and never managed to truly lose that distaste. Regardless, %name% is one of you now and shows enough talent that you are willing to overlook that personality."
-        ru = ""
+        ru = "Бывший стрелок полка одного из городов-государств, %name% так и не сумел по-настоящему сойтись с остальными Должниками. Изгнанный из армии и заклеймённый еретиком за какую-то религиозную провинность, о которой %name% отказывается говорить. Стрелок был низведён до презираемого сословия и так и не сумел до конца изжить это отвращение. Как бы то ни было, теперь %name% один из вас и выказывает достаточно таланта, чтобы вы были готовы закрыть глаза на его характер."
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.bros[2].worsenMood()
     {
         en = "Misses life in the army"
-        ru = ""
+        ru = "Скучает по армейской жизни"
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "If you had to describe %name% in one word, it would be 'ornery.' Bitter about life before becoming indebted, bitter about life as a slave, and now bitter about life on the run. Perhaps that bitterness is what compels %name% to cling to life so, having taken enough lashings and beatings for three men, endured punishments meant to kill and even gotten back up after catching an ifrit toss square in the chest. %name% is pretty bitter about that one, too."
-        ru = ""
+        ru = "Если бы вас попросили описать %name% одним словом, это было бы 'сварливый'. Озлоблен на жизнь до того, как стал должником, озлоблен на жизнь раба, а теперь озлоблен на жизнь в бегах. Быть может, именно эта озлобленность заставляет %name% так цепляться за жизнь: он вынес столько плетей и побоев, сколько хватило бы на троих, пережил наказания, рассчитанные на то, чтобы убить, и даже поднялся после того, как получил удар ифритом прямо в грудь. %name% изрядно озлоблен и из-за этого тоже."
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.bros[3].worsenMood()
     {
         en = "Feels he deserves better in life"
-        ru = ""
+        ru = "Считает, что заслуживает в жизни большего"
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.bros[4].getBackground().m.RawDescription
     {
         en = "A scholar in a previous life, %name% was cast into slavery for research that was deemed offensive to the Gilder. The scholar accepted a new life with a grace few can muster. When the opportunity came to escape with you however, there was no hesitation, simply stating that this was the next fated path to take. It does not really make sense to you, but you do not care to debate after seeing the gruesome death of the conscript whose equipment %name% now wears."
-        ru = ""
+        ru = "В прошлой жизни учёный, %name% был обращён в рабство за исследования, сочтённые оскорбительными для Златоликого. Учёный принял новую жизнь с изяществом, доступным немногим. Однако когда представилась возможность бежать вместе с вами, он не колебался ни мгновения и лишь сказал, что это следующий предопределённый путь. Вам это не совсем понятно, но спорить не хочется после того, как вы увидели жуткую смерть призывника, чьё снаряжение %name% теперь носит."
     }
     // context: legends_escaped_slaves_scenario.onSpawnAssets.bros[4].setTitle()
     {
         en = "the Sage"
-        ru = ""
+        ru = "Мудрец"
     }
     // context: legends_escaped_slaves_scenario.onSpawnPlayer.cityStateFaction.addPlayerRelation()
     {
         en = "You escaped before repaying your debts to the Gilder"
-        ru = ""
+        ru = "Вы бежали, не расплатившись с долгами перед Златоликим"
     }
     // context: legends_escaped_slaves_scenario.onSpawnPlayer.c.addPlayerRelation()
     {
         en = "You are rumored to be escaped Indebted"
-        ru = ""
+        ru = "Ходят слухи, что вы беглые Должники"
     }
     // context: legends_escaped_slaves_scenario.setRetireText._bro.getBackground().m.GoodEnding
     {
         en = "You freed the indebted %name% and helped them find a new life as a sellsword. %name% did become an effective fighter, no doubt believing it was better to fight and live free than to fight and die. After your departure, you heard that the %companyname% traveled south on a campaign and the indebted got a good chance to exact a fair bit of revenge on a number of enemies from the past. You count yourself lucky to have served in the same company."
-        ru = ""
+        ru = "Вы освободили должника %name% и помогли ему найти новую жизнь в качестве наёмника. %name% действительно стал умелым бойцом, несомненно полагая, что лучше сражаться и жить свободным, чем сражаться и умирать. После вашего ухода вы слышали, что %companyname% отправилась на юг в поход, и должник получил хороший шанс сполна отомстить ряду старых врагов. Вы считаете себя счастливчиком, что служили в одной компании с ним."
     }
     // context: legends_escaped_slaves_scenario.setRetireText._bro.getBackground().m.BadEnding
     {
         en = "You found %name% as an indebted and after your retiring, they went on with the %companyname%. Word of the mercenary band's problems have trickled in, but nothing about the indebted's current situation. Knowing how this world works, the slave has either been put into the vanguard as fodder or forced out to distract manhunters on the company's trail. Either way, the world isn't easy on a sellsword, and it isn't easy on an indebted, and this mercenary is unfortunately both."
-        ru = ""
+        ru = "Вы нашли %name% должником, и после вашего ухода со службы он остался в %companyname%. До вас доходили слухи о трудностях наёмного отряда, но ничего о нынешнем положении должника. Зная, как устроен этот мир, раб либо попал в авангард как пушечное мясо, либо был вынужден уйти, чтобы отвлечь охотников за головами, идущих по следу компании. Так или иначе, этот мир неласков к наёмникам и неласков к должникам, а этот наёмник, к несчастью, и тот и другой."
     }
     // context: legends_escaped_slaves_scenario.setRetireText._bro.getBackground().m.GoodEnding
     {
         en = "%name% the indebted has had a rough life and you've both contributed to that and helped alleviate it in some way. You found them as a slave, far from family and home, and put them to work as a sellsword. After you left the %companyname%, they stayed on and has been rising through its ranks ever since. You hear they were so ferocious in a battle with manhunters that the city-states have reconsidered sending men after the company at all, fearing what might happen if %name% took the fight to them more directly."
-        ru = ""
+        ru = "Должник %name% прожил тяжёлую жизнь, и вы отчасти способствовали этому, а отчасти помогли её облегчить. Вы нашли его рабом далеко от семьи и дома и дали ему работу наёмника. После того как вы покинули %companyname%, он остался и с тех пор поднимается по её ступеням. Вы слышали, что в бою с охотниками за головами он был столь свиреп, что города-государства пересмотрели решение вообще посылать людей за компанией, опасаясь, что будет, если %name% перенесёт борьбу прямо на них."
     }
     // context: legends_escaped_slaves_scenario.setRetireText._bro.getBackground().m.BadEnding
     {
         en = "With your retiring from the unsuccessful %companyname%, %name% the indebted from the north carried on with the company for a time. You got wind that the mercenary band ran into troubles with manhunters and had to leave behind both 'man and material' to escape. %name%'s time with the company presumably ended sometime there. You hope %name%'s time as a slave never started again."
-        ru = ""
+        ru = "После вашего ухода из неудачливой %companyname% должник с севера %name% ещё какое-то время оставался в компании. До вас дошли вести, что наёмный отряд столкнулся с неприятностями из-за охотников за головами и, чтобы спастись, был вынужден оставить и 'людей, и имущество'. По-видимому, служба %name% в компании на этом и закончилась. Вы надеетесь, что рабство для %name% так и не началось заново."
     }
     // context: legends_escaped_slaves_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "Joined a mercenary company of freed slaves"
-        ru = ""
+        ru = "Присоединился к наёмной компании освобождённых рабов"
     }
     // context: legends_escaped_slaves_scenario.onHiredByScenario._bro.worsenMood()
     {
-        // _bro.worsenMood(2.0, "You hired " + _bro.getNameOnly() + " the manhunter");
         mode = "pattern"
-        en = "You hired <_bro.getNameOnly()> the manhunter"
-        ru = ""
+        en = "You hired <name:word> the manhunter"
+        ru = "Вы наняли охотника за головами <name>"
     }
     // FILE: scripts\scenarios\world\legends_free_company_scenario.nut
     // context: legends_free_company_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_65.png[/img][/p][p]No desperate circumstances or fates to be rewritten. Take control of a successful mercenary company on the brink of becoming famous. \n[color=#bcad8c]Professional Army:[/color] Start with a roster of 5 experienced fighters in a well rounded company.\n[color=#bcad8c]Almost famous:[/color] Start with a larger roster size and professional renown.\n[color=#bcad8c]Soldiers of fortune:[/color] Can recruit everyone except unique backgrounds from other origins. No effect on trade, recruiting or upkeep.\n[color=#bcad8c]Recommended for newer players fresh from vanilla or who want a jump start.[/color][/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_65.png[/img][/p][p]Никаких отчаянных обстоятельств и судеб, которые нужно переписать. Возьмите под контроль успешную наёмную компанию на пороге славы. \n[color=#bcad8c]Профессиональная армия:[/color] Начинаете с отрядом из 5 опытных бойцов в сбалансированной компании.\n[color=#bcad8c]Почти знамениты:[/color] Начинаете с увеличенным размером отряда и профессиональной славой.\n[color=#bcad8c]Солдаты удачи:[/color] Можете нанимать всех, кроме уникальных предысторий из других происхождений. Без влияния на торговлю, наём и содержание.\n[color=#bcad8c]Рекомендуется новичкам, недавно пришедшим из ванилы или желающим быстро начать.[/color][/p]"
     }
     // FILE: scripts\scenarios\world\legends_horse_scenario.nut
     // context: legends_horse_scenario.create.m.Name
     {
         en = "Horse party"
-        ru = ""
+        ru = "Конный отряд"
     }
     // context: legends_horse_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_41.png[/img][/p][p]You are running a small trading caravan and have most of your crowns invested into trading goods. But the roads have become dangerous - brigands and greenskins lay in ambush, and there are rumors of even worse things out there.\n\n[color=#bcad8c]Caravan:[/color] Start with a trader and a donkey.\n[color=#bcad8c]Trader:[/color] Get 10% better prices for buying and selling.\n[color=#bcad8c]Not a Warrior:[/color] Start with no renown, and gain renown at half the normal rate.\n[color=#bcad8c]Bribery:[/color] Pay off human enemies instead of fighting them[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_41.png[/img][/p][p]Вы ведёте небольшой торговый караван, и большая часть ваших крон вложена в товары. Но дороги стали опасны — разбойники и зеленокожие устраивают засады, а слухи говорят и о вещах похуже.\n\n[color=#bcad8c]Караван:[/color] Начинаете с торговцем и ослом.\n[color=#bcad8c]Торговец:[/color] Получаете на 10% лучшие цены при покупке и продаже.\n[color=#bcad8c]Не воин:[/color] Начинаете без славы и получаете славу вдвое медленнее обычного.\n[color=#bcad8c]Подкуп:[/color] Откупайтесь от врагов-людей вместо того, чтобы сражаться с ними[/p]"
     }
     // FILE: scripts\scenarios\world\legends_inquisition_scenario.nut
     // context: legends_inquisition_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_40.png[/img][/p]There is a great evil in the world, the undead walk the earth and cultists hide in every town. The holy must purge the filth.\n\n[color=#bcad8c]Endless Dead:[/color] Begins with the Undead Crisis already underway, and it can repeat \n\n[color=#bcad8c]Righteous Cause:[/color] Can't recruit outlaw backgrounds but more holy backgrounds available to hire\n[color=#bcad8c]Penitence:[/color] Anyone you hire gains the Mind over Body perk.\n"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_40.png[/img][/p]В мире царит великое зло: нежить бродит по земле, а культисты прячутся в каждом городе. Святые должны очистить мир от скверны.\n\n[color=#bcad8c]Нескончаемые мертвецы:[/color] Начинается с уже идущего Нашествия нежити, и оно может повториться \n\n[color=#bcad8c]Праведное дело:[/color] Нельзя нанимать предыстории изгоев, зато доступно больше святых предысторий для найма\n[color=#bcad8c]Епитимья:[/color] Любой нанятый вами получает навык «Разум над телом».\n"
     }
     // context: legends_inquisition_scenario.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{%name% has no greater joy than suffering in the name of the old gods. Pain and pleasure and intimately linked, just as creation and desctruction are intwined. Each lash of the whip is like the caress of an angel, and their belief is that in only through suffering can we find salvation. Few laymen understand this viewpoint, but it is respected by other servants of the old gods.}"
-        ru = ""
+        ru = "{%name% не знает большей радости, чем страдания во имя старых богов. Боль и удовольствие тесно связаны, как связаны созидание и разрушение. Каждый удар хлыста подобен ласке ангела, и он верит, что только через страдания можно обрести спасение. Немногие миряне понимают такой взгляд, но другие слуги старых богов его уважают.}"
     }
     // context: legends_inquisition_scenario.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{%name% has seen well the damage magic can bring to the world. The witches who steal the minds of men, the nightmares that end lives, and the necromancers who bring them back again. Hunting these foul creatures is the duty of all who serve the good of the gods. If the war is to be won, %name% will need a witch hunter army.}"
-        ru = ""
+        ru = "{%name% хорошо видел, какой вред магия может принести миру. Ведьмы, похищающие разум людей, кошмары, отнимающие жизни, и некроманты, возвращающие их обратно. Охота на этих мерзких тварей — долг всех, кто служит благу богов. Чтобы выиграть эту войну, %name% понадобится армия охотников на ведьм.}"
     }
     // context: legends_inquisition_scenario.onSpawnAssets.bros[1].improveMood()
     {
         en = "Recently purged the unworthy"
-        ru = ""
+        ru = "Недавно очистил мир от недостойных"
     }
     // context: legends_inquisition_scenario.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "{%name% is a huge figure, who spent many years in a temple healing and carrying the sick, learning the power of both strength and compassion. It was clear the ills of the world must be sought out and healed at their source. While healing a witch hunter, %name% was convinced to join the hunt to heal the world. }"
-        ru = ""
+        ru = "{%name% — огромная фигура, проведшая много лет в храме, где лечил и выхаживал больных, постигая силу как физической мощи, так и сострадания. Было ясно, что недуги мира нужно отыскивать и исцелять у их истока. Вылечив одного охотника на ведьм, %name% убедился, что должен присоединиться к охоте, чтобы исцелить мир. }"
     }
     // FILE: scripts\scenarios\world\legends_necro_scenario.nut
     // context: legends_necro_scenario.create.m.Name
     {
         en = "The Cabal"
-        ru = ""
+        ru = "Кабал"
     }
     // context: legends_necro_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_29.png[/img][/p][p] Death is no barrier, others flee from its yawning abyss, but we embrace the other side. \n\n[color=#bcad8c]Dark Arts:[/color] Start with three apprentice necromancers, each with their own strengths and weaknesses. Killed fighters in your employ have a chance to survive as undead.\n[color=#bcad8c]Blood magic:[/color] Cultists, gravediggers and similar  backgrounds will cost 25% less to maintain and gain +10 melee skill. Gravediggers and graverobbers will aid you more in gathering corpses. Cannot hire pious backgrounds. Everyone else costs 20% more to upkeep.\n[color=#bcad8c]Avatars:[/color] If all three necromancers die, the spell is broken and the story ends.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_29.png[/img][/p][p] Смерть — не преграда: другие бегут от её зияющей бездны, а мы принимаем иную сторону. \n\n[color=#bcad8c]Тёмные искусства:[/color] Начинаете с тремя некромантами-учениками, у каждого свои сильные и слабые стороны. Убитые бойцы на вашей службе имеют шанс выжить в облике нежити.\n[color=#bcad8c]Кровавая магия:[/color] Культисты, могильщики и похожие предыстории обходятся на 25% дешевле в содержании и получают +10 к навыку ближнего боя. Могильщики и грабители могил лучше помогают вам собирать трупы. Нельзя нанимать набожные предыстории. Содержание всех остальных обходится на 20% дороже.\n[color=#bcad8c]Аватары:[/color] Если все три некроманта погибнут, чары разрушатся, и история закончится.[/p]"
     }
     // context: legends_necro_scenario.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "Once a proud necromancer, %name% took three pupils under their wing to train the next generation of great necromancers. What %name% did not seeing coming is a heart attack - one that left them like a corpse like they used to command. With this macabre irony in mind, they now serve their students in unlife as little more than fodder."
-        ru = ""
+        ru = "Некогда гордый некромант, %name% взял под крыло трёх учеников, чтобы воспитать новое поколение великих некромантов. Чего %name% никак не ожидал, так это сердечного приступа — того самого, что оставил его таким же трупом, какими он прежде повелевал. С этой мрачной иронией он ныне служит своим ученикам в нежизни, став не более чем пушечным мясом."
     }
     // context: legends_necro_scenario.onCombatFinished.bro.getBackground().m.RawDescription
     {
         en = "{While a death like any other, %name% cannot help but feel a greater sense of loss at their fallen friend - should we raise them like we do everyone else? How are we supposed to know? One thing is for sure, this time it feels differant... }"
-        ru = ""
+        ru = "{Хотя это смерть, как и любая другая, %name% не может не чувствовать более острой утраты из-за павшего друга: поднять ли его, как мы делаем со всеми остальными? Откуда нам знать? Одно ясно наверняка — на этот раз ощущается иначе... }"
     }
     // context: legends_necro_scenario.onCombatFinished.bro.getBackground().m.RawDescription
     {
         en = "{And then there was one, alone and adrift in a merciless world. %name% mourns the passing of their two closest friends. Maybe they weren't cut out for this...maybe none of them were? What if this is just one giant mistake?}"
-        ru = ""
+        ru = "{И остался один, одинокий и потерянный в безжалостном мире. %name% скорбит о кончине двух самых близких друзей. Быть может, они были не созданы для этого... а может, и никто из них? Что, если всё это — одна огромная ошибка?}"
     }
     // context: legends_necro_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "These people really understand me!"
-        ru = ""
+        ru = "Эти люди действительно меня понимают!"
     }
     // context: legends_necro_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Something doesn't feel right here..."
-        ru = ""
+        ru = "Что-то здесь не так..."
     }
     // context: legends_necro_scenario.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "[color=%positive%]+10[/color] Melee Skill from being in a necromancer's employ"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к навыку ближнего боя за службу у некроманта"
     }
     // FILE: scripts\scenarios\world\legends_noble_scenario.nut
     // context: legends_noble_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_96.png[/img][/p][p] You are a noble on the run from your house with your retainers. \n\n[color=#bcad8c]Usurper:[/color] Can unlock noble contracts from the start.\n[color=#bcad8c]Highborn:[/color] Nobles will cost 25% less, lowborns will cost 50% more, can't hire outlaws\n[color=#bcad8c]Trained leader:[/color] Your studies at the academy gave tactical skills, everyone begins with Tactical Maneuvers and future hires have Tactical Maneuvers as well.\n[color=#bcad8c]Avatar:[/color] if your character dies, it is game over.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_96.png[/img][/p][p] Вы — дворянин, бежавший из своего дома вместе со своими слугами. \n\n[color=#bcad8c]Узурпатор:[/color] Позволяет открывать знатные контракты с самого начала.\n[color=#bcad8c]Высокородный:[/color] Дворяне обойдутся на 25% дешевле, низкородные — на 50% дороже, изгоев нанимать нельзя.\n[color=#bcad8c]Обученный лидер:[/color] Ваши занятия в академии дали тактические навыки: все начинают с навыком 'Тактические манёвры', и у будущих новобранцев он тоже есть.\n[color=#bcad8c]Аватар:[/color] Если ваш персонаж погибнет, игра окончена.[/p]"
     }
     // context: legends_noble_scenario.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "Though a lowly foot soldier %name% has one of the most upbeat outlooks on life you've ever encountered. Unfortunately that extends to an over evaluation of self worth, expecting more pay than most."
-        ru = ""
+        ru = "Хотя %name% всего лишь простой пехотинец, у него один из самых жизнерадостных взглядов на жизнь, какие вы только встречали. К несчастью, это распространяется и на завышенное мнение о собственной значимости: он ожидает большего жалованья, чем большинство."
     }
     // context: legends_noble_scenario.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "%name% is a hulking figure, both upward and outward. Not much of a talker, but a big eater."
-        ru = ""
+        ru = "%name% — громадная фигура, и ввысь, и вширь. Не слишком разговорчив, зато большой едок."
     }
     // context: legends_noble_scenario.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "%name%'s parents both served your family, it runs in the blood. While %name% is dependable in a fight and would never dream of leaving you, it also reduces their %name%'s ambition and drive"
-        ru = ""
+        ru = "Оба родителя %name% служили вашей семье — это у них в крови. Хотя %name% надёжен в бою и никогда не помыслит вас покинуть, это также притупляет его честолюбие и стремления."
     }
     // context: legends_noble_scenario.onSpawnAssets.bros[4].getBackground().m.RawDescription
     {
         en = "%name% has been a servant in your family for 5 generations now, it is unclear how anyone has survived this long, but there are no indications of the old coot giving up any time soon."
-        ru = ""
+        ru = "%name% служит вашей семье уже 5 поколений; непонятно, как кому-то удалось прожить так долго, но старый хрыч явно не собирается сдаваться в ближайшее время."
     }
     // context: legends_noble_scenario.onSpawnAssets.bros[5].getBackground().m.RawDescription
     {
         en = "%name% has won the house archery contest several years running, but never shuts up about it. The constant stream of narration makes the great aim easy to dodge."
-        ru = ""
+        ru = "%name% несколько лет подряд побеждает на состязании по стрельбе из лука среди слуг дома, но никак не заткнётся об этом. Из-за непрерывного потока рассказов его меткие выстрелы легко предугадать."
     }
     // context: legends_noble_scenario.onSpawnPlayer.f.addPlayerRelation()
     {
         en = "You chose the wrong faction"
-        ru = ""
+        ru = "Вы выбрали не ту фракцию"
     }
     // context: legends_noble_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "Supports your cause as a usurper, will cost less to maintain."
-        ru = ""
+        ru = "Поддерживает ваше дело как узурпатора; обойдётся дешевле в содержании."
     }
     // context: legends_noble_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Resents you as nobility, will try to squeeze money from you."
-        ru = ""
+        ru = "Недолюбливает вас как дворянина и попытается вытянуть из вас деньги."
     }
     // FILE: scripts\scenarios\world\legends_nomad_scenario.nut
     // context: legends_nomad_scenario.create.m.Name
     {
         en = "Nomad Tribe"
-        ru = ""
+        ru = "Кочевое племя"
     }
     // context: legends_nomad_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_170.png[/img][/p][p]Displaced from your land, take control of 4 nomads and a conscript in the desert. \n[color=#bcad8c]Hunted:[/color] Start in the desert away from civilisation. City States will start and remain hostile. Northern Nobles will have a cold relationship with you but will not decline. Other Nomads are friendly to you.\n[color=#bcad8c]Nomadic:[/color] Vision radius is increased by 30% on the world map. Steppe settlements may contain Nomads displaced from their lands willing to fight for you. Nomads, Muladis, Indebted and Bladedancers cost 25% less to hire and upkeep.\n[color=#bcad8c]The Path of the Interloper:[/color] Nomads and Muladis gain the 'Wind Reader' perk when recruited. Bladedancers gain the 'Dodge' perk. Indebted gain 'Colossus'.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_170.png[/img][/p][p]Изгнанные с родной земли, возьмите под контроль 4 кочевников и призывника в пустыне. \n[color=#bcad8c]Гонимые:[/color] Начинаете в пустыне вдали от цивилизации. Города-государства с самого начала будут враждебны и останутся такими. Северная знать будет относиться к вам холодно, но не станет ухудшать отношения. Другие кочевники дружелюбны к вам.\n[color=#bcad8c]Кочевой уклад:[/color] Радиус обзора на карте мира увеличен на 30%. В поселениях степи могут встречаться кочевники, изгнанные со своих земель и готовые сражаться за вас. Кочевники, Мулади, Должники и Танцоры клинков обходятся на 25% дешевле при найме и содержании.\n[color=#bcad8c]Путь Пришлеца:[/color] Кочевники и Мулади при найме получают навык 'Чтец ветра'. Танцоры клинков получают навык 'Уклонение'. Должники получают 'Колосс'.[/p]"
     }
     // context: legends_nomad_scenario.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{%name% is someone who you have known since they were a child. They always had a keen eye but had more interest in shooting things point blank with their sling instead. Their discovery of maces and swords changed their world for the better.}"
-        ru = ""
+        ru = "{%name% — тот, кого вы знаете ещё с детства. У него всегда был зоркий глаз, но гораздо больше его интересовало стрелять в упор из пращи. Открытие для себя булав и мечей изменило его мир к лучшему.}"
     }
     // context: legends_nomad_scenario.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{%name% came from another tribe that merged with yours not too long ago. Their family was butched in the night by 'skin men' who could travel thirty paces in a blink of the eye. While many think them unsettled by what appears to be a raid, you can't help but notice how they always sleep closest to the fire every night.}"
-        ru = ""
+        ru = "{%name% пришёл из другого племени, которое недавно слилось с вашим. Его семью ночью вырезали 'кожаные люди', которые могли пройти тридцать шагов в мгновение ока. Многие считают его просто потрясённым этим набегом, но вы не можете не замечать, что каждую ночь он спит ближе всех к огню.}"
     }
     // context: legends_nomad_scenario.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "{This outsider was close to death when you found them in the sands. While they lack the mindset and resolve you have come to expect from others, their training from the City States makes %them% a useful weapon to use against them.}"
-        ru = ""
+        ru = "{Этот чужак был при смерти, когда вы нашли его в песках. Хотя ему недостаёт образа мыслей и решимости, которых вы ждёте от других, обучение в городах-государствах делает его полезным оружием против них самих.}"
     }
     // context: legends_nomad_scenario.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "{You know little about %name%, they prefer to stay quiet and keep to themselves. However their loyalty to the tribe has never come into question.}"
-        ru = ""
+        ru = "{Вы мало знаете о %name%: он предпочитает молчать и держаться особняком. Однако его верность племени никогда не ставилась под сомнение.}"
     }
     // context: legends_nomad_scenario.onSpawnAssets.bros[4].getBackground().m.RawDescription
     {
         en = "{Be it rabbit, snake or hyena - little stands a chance against %name% who readily hits their target with all the same precision. The change to conscripts over wildlife came as a challenge at first until they realised they just needed to aim slightly high than usual.}"
-        ru = ""
+        ru = "{Кролик, змея или гиена — мало у кого есть шанс против %name%, который одинаково точно поражает любую цель. Переход от дичи к призывникам поначалу дался нелегко, пока он не понял, что целиться нужно лишь чуть выше обычного.}"
     }
     // context: legends_nomad_scenario.onSpawnPlayer.n.addPlayerRelation()
     {
         en = "You are an outlaw to the City States"
-        ru = ""
+        ru = "Для городов-государств вы изгой"
     }
     // context: legends_nomad_scenario.onSpawnPlayer.n.addPlayerRelation()
     {
         en = "You walk the same path, but should not be seeing this message"
-        ru = ""
+        ru = "Вы идёте тем же путём, но не должны видеть это сообщение"
     }
     // context: legends_nomad_scenario.onSpawnPlayer.n.addPlayerRelation()
     {
         en = "You are considered an outlaw"
-        ru = ""
+        ru = "Вас считают изгоем"
     }
     // context: legends_nomad_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "I walk with those on the path of the Interloper"
-        ru = ""
+        ru = "Я иду с теми, кто следует Пути Пришлеца"
     }
     // context: legends_nomad_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "I was emancipated!"
-        ru = ""
+        ru = "Меня освободили!"
     }
     // context: legends_nomad_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Nomadic life isn't for me..."
-        ru = ""
+        ru = "Кочевая жизнь не для меня..."
     }
     // FILE: scripts\scenarios\world\legends_party_scenario.nut
     // context: legends_party_scenario.create.m.Name
     {
         en = "Adventuring Party"
-        ru = ""
+        ru = "Отряд искателей приключений"
     }
     // context: legends_party_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_134.png[/img][/p][p]After an unlikely meeting in a tavern, an unlikely group of strangers has formed an adventuring party. They have set out in search of both dragons and dungeons.\n\n[color=#bcad8c]A party of six overpowered adventurers, each with their own skills and increased chances of encountering hostile champions[/color][/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_134.png[/img][/p][p]После маловероятной встречи в таверне столь же необычная группа незнакомцев собралась в отряд искателей приключений. Они отправились на поиски и драконов, и подземелий.\n\n[color=#bcad8c]Отряд из шести сверхмощных искателей приключений, у каждого свои навыки, а шанс встретить враждебных чемпионов повышен[/color][/p]"
     }
     // context: legends_party_scenario.onSpawnAssets.bro.improveMood()
     {
         en = "Joined an adventuring party"
-        ru = ""
+        ru = "Присоединился к отряду искателей приключений"
     }
     // context: legends_party_scenario.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{%name% was drunk when they agreed to join the party, now that they have sobered up you are not sure if hiring this brute was a good idea. The mercenary seems disturbed, unstable and prone to extreme violence. On the other hand, that could be very useful.}"
-        ru = ""
+        ru = "{%name% был пьян, когда согласился присоединиться к отряду; теперь, протрезвев, вы уже не уверены, что нанять этого громилу было хорошей идеей. Наёмник кажется встревоженным, неуравновешенным и склонным к крайней жестокости. С другой стороны, это может оказаться весьма полезным.}"
     }
     // context: legends_party_scenario.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{%name% was acting weird when you met the hooded figure. After some time traveling with your party you found out %name% was hired to assassinate a local lord. %name% wanted to use your company as a temporary disguise but decided to stay.}"
-        ru = ""
+        ru = "{%name% странно себя вёл, когда вы встретили фигуру в капюшоне. Проведя некоторое время в пути с вашим отрядом, вы узнали, что %name% наняли убить местного лорда. %name% хотел использовать вашу компанию как временное прикрытие, но решил остаться.}"
     }
     // context: legends_party_scenario.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "{%name% is a righteous fighter, constantly chanting religious hymns and psalms. The crusader exists to fight the undead and has a burning passion against any kind of necromancy. How the holy warrior ever agreed to join forces with those who do not share a similar zeal remains a mystery.}"
-        ru = ""
+        ru = "{%name% — праведный боец, постоянно распевающий религиозные гимны и псалмы. Крестоносец живёт, чтобы сражаться с нежитью, и пылает ненавистью к любому некромантскому искусству. Как этот святой воин вообще согласился объединиться с теми, кто не разделяет его пыла, остаётся загадкой.}"
     }
     // context: legends_party_scenario.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "{Druids are from the wild lands and are ardent defenders of nature.}"
-        ru = ""
+        ru = "{Друиды приходят из диких земель и являются ярыми защитниками природы.}"
     }
     // context: legends_party_scenario.onSpawnAssets.bros[4].getBackground().m.RawDescription
     {
         en = "{You can tell %name% is nobleborn from a thousand yards. The posture, the upper class mannerisms and the uncanny ability to never get as dirty as the rest of the party. A conniving, selfish liar with a silver tongue to boot, like any noble. Despite this, the blue-blood denies all connections to nobility and claims to be a commoner like everyone else.}"
-        ru = ""
+        ru = "{Вы можете распознать в %name% дворянина с тысячи шагов: осанка, аристократические манеры и поразительная способность никогда не пачкаться так, как остальные в отряде. К тому же лживый и себялюбивый интриган с хорошо подвешенным языком, как и всякий дворянин. Несмотря на это, аристократ отрицает всякую связь со знатью и утверждает, что такой же простолюдин, как все остальные.}"
     }
     // context: legends_party_scenario.onSpawnAssets.bros[5].getBackground().m.RawDescription
     {
         en = "{There is a quiet calm to %name%, with an intense gaze that seems to see more details than anyone else. A person of few words, it is clear the ranger holds a deep affinity with the land and sees orcs as a symbol of all that is wrong with the world.}"
-        ru = ""
+        ru = "{От %name% веет спокойствием, а его пристальный взгляд, кажется, замечает больше подробностей, чем у кого-либо ещё. Этот немногословный рейнджер явно глубоко связан с землёй, а орков видит символом всего, что не так в этом мире.}"
     }
     // FILE: scripts\scenarios\world\legends_random_3_scenario.nut
     // context: legends_random_3_scenario.create.m.Name
     {
         en = "Random Trio"
-        ru = ""
+        ru = "Случайное трио"
     }
     // context: legends_random_3_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]Having fled a raid, three fellows decide to forge out a new path.\n\n[color=#bcad8c]Random Backgrounds:[/color] The backgrounds are different each time you start.\n[color=#bcad8c]Random equipment:[/color] The equipment you begin with is different each time.\n[color=#bcad8c]Random perks:[/color] The abilities of your mercenaries will be different each time.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]Спасаясь от набега, трое товарищей решают проложить новый путь.\n\n[color=#bcad8c]Случайные предыстории:[/color] Предыстории каждый раз разные.\n[color=#bcad8c]Случайное снаряжение:[/color] Снаряжение, с которым вы начинаете, каждый раз разное.\n[color=#bcad8c]Случайные навыки:[/color] Способности ваших наёмников каждый раз будут разными.[/p]"
     }
     // FILE: scripts\scenarios\world\legends_random_party_scenario.nut
     // context: legends_random_party_scenario.create.m.Name
     {
         en = "Random Party"
-        ru = ""
+        ru = "Случайный отряд"
     }
     // context: legends_random_party_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]A wild new adventure each time, 1-6 party members randomly chosen from all backgrounds.\n\n[color=#bcad8c]Random Backgrounds:[/color] The backgrounds are different each time you start.\n[color=#bcad8c]Random equipment:[/color] The equipment you begin with is different each time.\n[color=#bcad8c]Random perks:[/color] The abilities of your mercenaries will be different each time.\n[color=#bcad8c]Random supplies:[/color] Randomly get 3 times less to 3 times more money, tools, meds and ammo.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]Каждый раз новое дикое приключение: от 1 до 6 членов отряда, случайно выбранных из всех предысторий.\n\n[color=#bcad8c]Случайные предыстории:[/color] Предыстории каждый раз разные.\n[color=#bcad8c]Случайное снаряжение:[/color] Снаряжение, с которым вы начинаете, каждый раз разное.\n[color=#bcad8c]Случайные навыки:[/color] Способности ваших наёмников каждый раз будут разными.\n[color=#bcad8c]Случайные припасы:[/color] Случайно получаете в 3 раза меньше или в 3 раза больше денег, инструментов, медикаментов и боеприпасов.[/p]"
     }
     // FILE: scripts\scenarios\world\legends_random_solo_scenario.nut
     // context: legends_random_solo_scenario.create.m.Name
     {
         en = "Random Solo"
-        ru = ""
+        ru = "Случайный одиночка"
     }
     // context: legends_random_solo_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_35.png[/img][/p][p]Striking out on your own, who knows what the world has in store?\n\n[color=#bcad8c]Random Backgrounds:[/color] Your background will be different each time you start.\n[color=#bcad8c]Random Equipment:[/color] The equipment you begin with is different each time.\n[color=#bcad8c]Avatar:[/color] If you die, it is game over.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_35.png[/img][/p][p]Отправляясь в путь в одиночку, кто знает, что приготовил этот мир?\n\n[color=#bcad8c]Случайные предыстории:[/color] Ваша предыстория каждый раз будет разной.\n[color=#bcad8c]Случайное снаряжение:[/color] Снаряжение, с которым вы начинаете, каждый раз разное.\n[color=#bcad8c]Аватар:[/color] Если вы погибнете, игра окончена.[/p]"
     }
     // FILE: scripts\scenarios\world\legends_rangers_scenario.nut
     // context: legends_rangers_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_115.png[/img][/p][p]Originally hailing from far afield, the rangers are sworn to protect their ancestral woodlands. Increasing intrusions have led the rangers to these lands. \n\n[color=#bcad8c]Outdoorsmen:[/color] Not everyone is cut out for the Rangers, some love nature and are eager to join, others will need more coin to convince. Outdoor recruits gain Pathfinder.\n[color=#bcad8c]Expert Scouts:[/color] You move faster on the campaign map and can always get a scouting report for any enemies near you.\n[color=#bcad8c]Guardians:[/color] If your ranger and druid die, its game over.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_115.png[/img][/p][p]Родом издалека, рейнджеры поклялись защищать свои родовые леса. Растущие вторжения привели их в эти земли. \n\n[color=#bcad8c]Любители природы:[/color] Не все созданы для Рейнджеров: одни любят природу и рады присоединиться, другим нужно больше монет для убеждения. Новобранцы, привыкшие к природе, получают 'Следопыт'.\n[color=#bcad8c]Опытные разведчики:[/color] Вы быстрее двигаетесь по карте кампании и всегда можете получить разведдонесение о любых врагах поблизости.\n[color=#bcad8c]Хранители:[/color] Если ваши рейнджер и друид погибнут, игра окончена.[/p]"
     }
     // context: legends_rangers_scenario.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{%name% grew up in the rangers and was taught the ways of the forest by veteran foresters. Running through the woods for a lifetime has made %name% particularly good at tracking enemies, or tumbling into the homes of wild druids trying to escape from the modern world}"
-        ru = ""
+        ru = "{%name% вырос среди рейнджеров, и опытные лесники обучили его лесным премудростям. Беготня по лесам всю жизнь сделала %name% особенно искусным в выслеживании врагов — или в том, чтобы вваливаться в жилища диких друидов, пытающихся сбежать от современного мира}"
     }
     // context: legends_rangers_scenario.onSpawnAssets.bros[0].improveMood()
     {
         en = "Narrowly escaped a bear"
-        ru = ""
+        ru = "Едва спасся от медведя"
     }
     // context: legends_rangers_scenario.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{%name% was the bastard of a noblewoman who left them in a ditch at the edge of the forest to be taken by wolves. It worked, but instead left %name% being cared for by a wolfmother with no cubs of her own. When the she-wolf was slain by vengeful poachers %name% took it upon themselves to be as far away from society as possible. Right up until a certain ranger fell headfirst into their hovel}"
-        ru = ""
+        ru = "{%name% был бастардом дворянки, которая оставила его в канаве на опушке леса, чтобы его забрали волки. Так и вышло, но %name% вместо этого попал на попечение волчицы, у которой не было собственных детёнышей. Когда волчицу убили мстительные браконьеры, %name% решил держаться как можно дальше от общества. Ровно до тех пор, пока один рейнджер не свалился головой вперёд в его лачугу}"
     }
     // context: legends_rangers_scenario.onSpawnAssets.bros[1].worsenMood()
     {
         en = "Had his home destroyed by a clumsy intruder"
-        ru = ""
+        ru = "Его жилище разрушил неуклюжий незваный гость"
     }
     // context: legends_rangers_scenario.onCombatFinished.bro.getBackground().m.RawDescription
     {
         en = "{We didn't start on the best of terms but I feel as if I have lost a part of myself. The forest is quiet and the nights are darker without my companion...}"
-        ru = ""
+        ru = "{Мы не с самого начала ладили, но я чувствую, будто потерял часть себя. Лес безмолвен, и ночи стали темнее без моего спутника...}"
     }
     // context: legends_rangers_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "Supports the ranger cause"
-        ru = ""
+        ru = "Поддерживает дело рейнджеров"
     }
     // context: legends_rangers_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Does not like sleeping in the woods"
-        ru = ""
+        ru = "Не любит спать в лесу"
     }
     // FILE: scripts\scenarios\world\legends_risen_legion_scenario.nut
     // context: legends_risen_legion_scenario.create.m.Name
     {
         en = "Risen Legion"
-        ru = ""
+        ru = "Восставший легион"
     }
     // context: legends_risen_legion_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_73.png[/img][/p]An ancient legion risen from the dead with orders to reclaim the world.\n\n[color=#bcad8c]Dreaded:[/color] All towns will begin and stay hostile to you.\n[color=#bcad8c]Fighting Legion:[/color] Higher than average marching speed across difficult terrain, begin with 8 fighters and field up to 25.\n[color=#bcad8c]Dead Walking:[/color] You cannot hire in towns, but you may find recruits by patrolling near Mass graves, Sunken Castles and The Monolith. Ancient dead are allied to you.\n"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_73.png[/img][/p]Древний легион, восставший из мёртвых с приказом вернуть себе мир.\n\n[color=#bcad8c]Внушающие ужас:[/color] Все города с самого начала будут враждебны к вам и останутся такими.\n[color=#bcad8c]Боевой легион:[/color] Повышенная скорость передвижения по труднопроходимой местности; начинаете с 8 бойцами и можете выставлять до 25.\n[color=#bcad8c]Ходячие мертвецы:[/color] Вы не можете нанимать в городах, но можете находить новобранцев, патрулируя рядом с Братскими могилами, Затонувшими замками и Монолитом. Древние мертвецы являются вашими союзниками.\n"
     }
     // context: legends_risen_legion_scenario.onSpawnPlayer.n.addPlayerRelation()
     {
         en = "For the empire!"
-        ru = ""
+        ru = "За империю!"
     }
     // FILE: scripts\scenarios\world\legends_seer_scenario.nut
     // context: legends_seer_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_120.png[/img][/p][p]After studying alchemy and mystic secrets for years, you have set out to confront the evils of the world \n\n[color=#bcad8c]Bookworm:[/color] Educated people want to work for you, the uneducated find you boring to be around.\n[color=#bcad8c]Teacher[/color] Anyone you fight with gains the Student perk.\n[color=#bcad8c]Avatar:[/color] If your seer dies, the campaign ends.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_120.png[/img][/p][p]Годами изучая алхимию и мистические тайны, вы отправились противостоять злу этого мира \n\n[color=#bcad8c]Книжный червь:[/color] Образованные люди хотят работать на вас, а необразованным с вами скучно.\n[color=#bcad8c]Учитель[/color] Каждый, кто сражается вместе с вами, получает навык 'Ученик'.\n[color=#bcad8c]Аватар:[/color] Если ваш провидец погибнет, кампания закончится.[/p]"
     }
     // context: legends_seer_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "Excited to study from you"
-        ru = ""
+        ru = "Рад учиться у вас"
     }
     // context: legends_seer_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Wishes you would stop using big words"
-        ru = ""
+        ru = "Хотел бы, чтобы вы перестали говорить заумными словами"
     }
     // context: legends_seer_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "Keen to learn from a master"
-        ru = ""
+        ru = "Стремится учиться у мастера"
     }
     // context: legends_seer_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Thinks you are a boring nerd"
-        ru = ""
+        ru = "Считает вас скучным занудой"
     }
     // FILE: scripts\scenarios\world\legends_sisterhood_scenario.nut
     // context: legends_sisterhood_scenario.create.m.Name
     {
         en = "Sisterhood"
-        ru = ""
+        ru = "Сестринство"
     }
     // context: legends_sisterhood_scenario.create.m.Description
     {
-        // this.m.Description = "[p=c][img]gfx/ui/events/event_91.png[/img][/p][p]Born into a world dominated by kings and bishops, you have studied the old ways of the wise women. Now you lead a band of powerful women shaping their own destinies. \n\n[color=#bcad8c]Sisterhood:[/color] You can only hire women and each gains the [color=" + ::Const.UI.Color.Perk + "]Resillient[/color] perk.\n[color=#bcad8c]Threads of fate:[/color] Your chants and trances alter the minds of your allies and enemies.\n[color=#bcad8c]Rune stones:[/color] You can craft powerful items imbued with ancient runes.\n[color=#bcad8c]Avatar:[/color] If you die, it is game over.[/p]";
         mode = "pattern"
-        en = "[p=c][img]gfx/ui/events/event_91.png[/img][/p][p]Born into a world dominated by kings and bishops, you have studied the old ways of the wise women. Now you lead a band of powerful women shaping their own destinies. \n\n[color=#bcad8c]Sisterhood:[/color] You can only hire women and each gains the [color=<::Const.UI.Color.Perk>]Resillient[/color] perk.\n[color=#bcad8c]Threads of fate:[/color] Your chants and trances alter the minds of your allies and enemies.\n[color=#bcad8c]Rune stones:[/color] You can craft powerful items imbued with ancient runes.\n[color=#bcad8c]Avatar:[/color] If you die, it is game over.[/p]"
-        ru = ""
+        en = "[p=c][img]gfx/ui/events/event_91.png[/img][/p][p]Born into a world dominated by kings and bishops, you have studied the old ways of the wise women. Now you lead a band of powerful women shaping their own destinies. \n\n[color=#bcad8c]Sisterhood:[/color] You can only hire women and each gains the [color=<color:word>]Resillient[/color] perk.\n[color=#bcad8c]Threads of fate:[/color] Your chants and trances alter the minds of your allies and enemies.\n[color=#bcad8c]Rune stones:[/color] You can craft powerful items imbued with ancient runes.\n[color=#bcad8c]Avatar:[/color] If you die, it is game over.[/p]"
+        ru = "[p=c][img]gfx/ui/events/event_91.png[/img][/p][p]Рождённый в мире, которым правят короли и епископы, вы изучили старые обычаи мудрых женщин. Теперь вы ведёте отряд сильных женщин, творящих собственную судьбу. \n\n[color=#bcad8c]Сестринство:[/color] Вы можете нанимать только женщин, и каждая получает навык [color=<color>]Стойкий[/color].\n[color=#bcad8c]Нити судьбы:[/color] Ваши песнопения и трансы меняют разум союзников и врагов.\n[color=#bcad8c]Рунные камни:[/color] Вы можете создавать мощные предметы, наделённые древними рунами.\n[color=#bcad8c]Аватар:[/color] Если вы погибнете, игра окончена.[/p]"
     }
     // context: legends_sisterhood_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "Joined the righteous cause of the Sisterhood"
-        ru = ""
+        ru = "Присоединился к праведному делу Сестринства"
     }
     // FILE: scripts\scenarios\world\legends_solo_necro_scenario.nut
     // context: legends_solo_necro_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_29.png[/img][/p][p] What is there to do when you have reached the top? Perhaps more dangers and intrigue await? \n\n[color=#bcad8c]Dark Sway:[/color] Start with a master necromancer, two undead and three mortals. The master necromancer gains experience faster, but the story ends if he dies. Puppets under your control gain bonus health..\n[color=#bcad8c]Morbid Company:[/color] Cultists, Gravediggers, Graverobbers and Anatomists will flock to join you and gain the 'Siphon' skill. Cannot hire pious backgrounds and other mortals will get sick under your command.There is a chance mortals in your party will be risen again as undead if killed.\n[color=#bcad8c]A Terrible Reputation:[/color] Recruits cannot hate undead, relationships are poor with all factions and degrade slowly each day. Undead are passive towards you, and will steadily gain in relationship over time if betrayed.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_29.png[/img][/p][p] Что делать, когда достиг вершины? Быть может, впереди ждут новые опасности и интриги? \n\n[color=#bcad8c]Тёмное влияние:[/color] Начинаете с мастером-некромантом, двумя мертвецами и тремя смертными. Мастер-некромант получает опыт быстрее, но история заканчивается, если он погибнет. Марионетки под вашим контролем получают бонус к ОЗ..\n[color=#bcad8c]Мрачная компания:[/color] Культисты, могильщики, грабители могил и анатомы будут стекаться к вам и получат навык 'Сифон'. Нельзя нанимать набожные предыстории, а остальные смертные под вашим началом будут болеть. Есть шанс, что убитые смертные в вашем отряде восстанут как нежить.\n[color=#bcad8c]Ужасная репутация:[/color] Наёмники не способны ненавидеть нежить, отношения со всеми фракциями плохи и медленно ухудшаются с каждым днём. Нежить пассивна к вам и со временем будет постепенно улучшать отношения, если её предать.[/p]"
     }
     // context: legends_solo_necro_scenario.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "You found %name% down on their luck behind an Inn in the middle of nowhere... they had long since fallen alseep from the dagger between their ribs. But you took pity and offered them a place in your latest scheme. They would be a fool to refuse, after all."
-        ru = ""
+        ru = "Вы нашли %name% в беде за какой-то таверной посреди глуши... он уже давно уснул навеки из-за кинжала между рёбер. Но вы сжалились и предложили ему место в своей очередной затее. В конце концов, отказаться было бы глупо."
     }
     // context: legends_solo_necro_scenario.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "%name% is a character of stunning vocal range - when you heard them sing in that graveyard you couldn't resist to allure them with the promise of fame and glory on the stage!"
-        ru = ""
+        ru = "%name% — персонаж с поразительным диапазоном голоса. Когда вы услышали, как он поёт на том кладбище, то не смогли удержаться и сманили его обещанием славы и триумфа на сцене!"
     }
     // context: legends_solo_necro_scenario.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "A loyal servant and helper, you tasked %name% with keeping and distributing the 'wages' for the actors. Until recently this was an easy task."
-        ru = ""
+        ru = "Верный слуга и помощник, %name% получил от вас задачу хранить и распределять 'жалованье' для актёров. До недавних пор это было простой задачей."
     }
     // context: legends_solo_necro_scenario.onSpawnPlayer.n.addPlayerRelation()
     {
         en = "Wary of necromancers"
-        ru = ""
+        ru = "Насторожен по отношению к некромантам"
     }
     // context: legends_solo_necro_scenario.onSpawnPlayer.n.addPlayerRelation()
     {
         en = "To whom it may concern, my nuts hang"
-        ru = ""
+        ru = "К сведению всех заинтересованных: мои яйца болтаются"
     }
     // context: legends_solo_necro_scenario.onHiredByScenario._bro.improveMood()
     {
         en = "I feel strange...but better!"
-        ru = ""
+        ru = "Мне странно... но лучше!"
     }
     // context: legends_solo_necro_scenario.onHiredByScenario._bro.worsenMood()
     {
         en = "Feels very sick all of a sudden..."
-        ru = ""
+        ru = "Внезапно ему стало очень дурно..."
     }
     // context: legends_solo_necro_scenario.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "[color=%positive%]+12[/color] Hitpoints due to being under the control of a powerful necromancer"
-        ru = ""
+        ru = "[color=%positive%]+12[/color] к ОЗ за то, что находится под контролем могущественного некроманта"
     }
     // FILE: scripts\scenarios\world\legends_troupe_scenario.nut
     // context: legends_troupe_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_26.png[/img][/p]The life of an artist is not an easy one, misunderstood and under appreciated. Perhaps performers will have more luck together, find an audience, travel the world, or at least stop having things thrown at you. \n\n[color=#bcad8c]Acrobatics:[/color] Anyone you hire gains the Leap ability \n[color=#bcad8c]Exposure:[/color] You will encounter more performers, and they will be cheaper to hire.\n[color=#bcad8c]Busking:[/color] You gain 10 crowns each day for each member of the troupe. Tavern rumors and drinks are cheaper."
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_26.png[/img][/p]Жизнь артиста нелегка: тебя не понимают и не ценят. Быть может, вместе исполнителям повезёт больше: они найдут публику, объедут мир или хотя бы перестанут ловить на себе брошенные вещи. \n\n[color=#bcad8c]Акробатика:[/color] Каждый нанятый вами получает умение 'Прыжок' \n[color=#bcad8c]Известность:[/color] Вам будет встречаться больше исполнителей, и нанимать их станет дешевле.\n[color=#bcad8c]Уличные выступления:[/color] Вы получаете 10 крон в день за каждого члена труппы. Слухи в тавернах и напитки обходятся дешевле."
     }
     // context: legends_troupe_scenario.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{%name% learned how to entertain on the streets, using slight of hand and magic tricks to dupe unwitting punters out of their coin. Illusion is easier with a distraction, so the choice to join others was easy.}"
-        ru = ""
+        ru = "{%name% научился развлекать людей на улицах, используя ловкость рук и фокусы, чтобы выманивать монеты у не подозревающих обмана простаков. Иллюзия проще, когда есть отвлечение, так что решение присоединиться к другим далось легко.}"
     }
     // context: legends_troupe_scenario.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{%name% worked providing entertainment at inns around the country, but the bar fights and road bandits make it no life for a solo artist. Joining with others was for safety as much as the show.}"
-        ru = ""
+        ru = "{%name% работал, развлекая гостей в трактирах по всей стране, но драки в тавернах и разбойники на дорогах делают жизнь артиста-одиночки невыносимой. Он присоединился к другим ради безопасности не меньше, чем ради представления.}"
     }
     // context: legends_troupe_scenario.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "{%name% has been in the court of a local noble for years, but the same audience every night grows tiresome. It was time to find a band, hit the road and find some new audiences for their art.}"
-        ru = ""
+        ru = "{%name% годами выступал при дворе местного дворянина, но одна и та же публика каждый вечер начинает надоедать. Пришло время найти труппу, отправиться в дорогу и обрести новую публику для своего искусства.}"
     }
     // context: legends_troupe_scenario.onSpawnAssets.bros[2].improveMood()
     {
         en = "Got the band back together"
-        ru = ""
+        ru = "Снова собрал труппу вместе"
     }
     // context: legends_troupe_scenario.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "{%name% was juggling and throwing knives in markets, and agreed to join the troupe to improve the show with the skills of others}"
-        ru = ""
+        ru = "{%name% жонглировал и метал ножи на рынках и согласился присоединиться к труппе, чтобы усовершенствовать представление с помощью умений других}"
     }
     // FILE: scripts\skills\actives\legend_alp_nightmare_manifestation_skill.nut
     // context: legend_alp_nightmare_manifestation_skill.onUse.type.::Legends.Array.rand()
