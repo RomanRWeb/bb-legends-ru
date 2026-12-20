@@ -34285,6182 +34285,6182 @@ local pairs = [
     // context: ::Const.Strings.ShipNames
     {
         en = "Summer Daze"
-        ru = ""
+        ru = "Летний дурман"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Merry Mist"
-        ru = ""
+        ru = "Весёлый туман"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Howl of the Sea"
-        ru = ""
+        ru = "Вой моря"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Coral Secret"
-        ru = ""
+        ru = "Коралловая тайна"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Sandy Bay"
-        ru = ""
+        ru = "Песчаная бухта"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Lady of the Sea"
-        ru = ""
+        ru = "Владычица моря"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Solitaire"
-        ru = ""
+        ru = "Солитер"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Comet"
-        ru = ""
+        ru = "Комета"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Tetrarch"
-        ru = ""
+        ru = "Тетрарх"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Lofjord"
-        ru = ""
+        ru = "Лофьорд"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Autumn Wind"
-        ru = ""
+        ru = "Осенний ветер"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Poundmaker"
-        ru = ""
+        ru = "Паундмейкер"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Brakel"
-        ru = ""
+        ru = "Бракел"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Seven Stars"
-        ru = ""
+        ru = "Семь звёзд"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Dark Omen"
-        ru = ""
+        ru = "Тёмное знамение"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Concord"
-        ru = ""
+        ru = "Согласие"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Albatros"
-        ru = ""
+        ru = "Альбатрос"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Golden Horse"
-        ru = ""
+        ru = "Золотой конь"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Sea Nymph"
-        ru = ""
+        ru = "Морская нимфа"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Twisted Fate"
-        ru = ""
+        ru = "Превратная судьба"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "King's Bounty"
-        ru = ""
+        ru = "Королевская награда"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Bald Monk"
-        ru = ""
+        ru = "Лысый монах"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Golden Sun"
-        ru = ""
+        ru = "Золотое солнце"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Vanity"
-        ru = ""
+        ru = "Тщеславие"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Brazen"
-        ru = ""
+        ru = "Медянка"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Tiger's Claw"
-        ru = ""
+        ru = "Тигриный коготь"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Sycamore"
-        ru = ""
+        ru = "Сикамор"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Noble Runner"
-        ru = ""
+        ru = "Благородный бегун"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Bleak Moon"
-        ru = ""
+        ru = "Унылая луна"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Clansman"
-        ru = ""
+        ru = "Соплеменник"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Whale's Voyage"
-        ru = ""
+        ru = "Путешествие кита"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Quickmatch"
-        ru = ""
+        ru = "Быстрожгут"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Blackfly"
-        ru = ""
+        ru = "Чёрная мушка"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Ejnar Erikson"
-        ru = ""
+        ru = "Эйнар Эрикссон"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Supreme"
-        ru = ""
+        ru = "Высшая"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Griffon"
-        ru = ""
+        ru = "Грифон"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Axford"
-        ru = ""
+        ru = "Аксфорд"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Seagull"
-        ru = ""
+        ru = "Чайка"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Belzebub"
-        ru = ""
+        ru = "Вельзевул"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Kelvin"
-        ru = ""
+        ru = "Кельвин"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "The Aldenham"
-        ru = ""
+        ru = "Альденхэм"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Dauntless"
-        ru = ""
+        ru = "Неустрашимая"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "The Upright"
-        ru = ""
+        ru = "Прямодушная"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Admiral Adam"
-        ru = ""
+        ru = "Адмирал Адам"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Seaskipper"
-        ru = ""
+        ru = "Морской прыгун"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Indomitable"
-        ru = ""
+        ru = "Несгибаемая"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Loyal Express"
-        ru = ""
+        ru = "Верный экспресс"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Madam Alberta"
-        ru = ""
+        ru = "Мадам Альберта"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Mimic"
-        ru = ""
+        ru = "Мим"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Prosperity"
-        ru = ""
+        ru = "Процветание"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Waukin"
-        ru = ""
+        ru = "Воукин"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Final Saga"
-        ru = ""
+        ru = "Последняя сага"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Gilded Oars"
-        ru = ""
+        ru = "Золочёные вёсла"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Cheerful Sturgeon"
-        ru = ""
+        ru = "Весёлый осётр"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Mistpiercer"
-        ru = ""
+        ru = "Туманорез"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Pequod"
-        ru = ""
+        ru = "Пекод"
     }
     // context: ::Const.Strings.ShipNames
     {
         en = "Oceanroad"
-        ru = ""
+        ru = "Океанский путь"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Iron Ravens"
-        ru = ""
+        ru = "Железные вороны"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Golden Order"
-        ru = ""
+        ru = "Золотой орден"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Swords of the South"
-        ru = ""
+        ru = "Мечи Юга"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Wolves of Bleak Forest"
-        ru = ""
+        ru = "Волки Унылого леса"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Black Shields"
-        ru = ""
+        ru = "Чёрные щиты"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Iron Crown Company"
-        ru = ""
+        ru = "Рота Железной короны"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Radobrecht's Swords"
-        ru = ""
+        ru = "Мечи Радобрехта"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Whistling Arrows"
-        ru = ""
+        ru = "Свистящие стрелы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Azure Boars"
-        ru = ""
+        ru = "Лазурные вепри"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Fang and Coin"
-        ru = ""
+        ru = "Клык и монета"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Red Legion"
-        ru = ""
+        ru = "Красный легион"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Hungry Hounds"
-        ru = ""
+        ru = "Голодные псы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Crimson Daggers"
-        ru = ""
+        ru = "Малиновые кинжалы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "King's End Company"
-        ru = ""
+        ru = "Рота «Конец короля»"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Black Company"
-        ru = ""
+        ru = "Чёрная рота"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Second Sons"
-        ru = ""
+        ru = "Вторые сыновья"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Walther's Fellowship"
-        ru = ""
+        ru = "Товарищество Вальтера"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Grudgebringers"
-        ru = ""
+        ru = "Несущие злобу"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Bernhard's Bears"
-        ru = ""
+        ru = "Медведи Бернхарда"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Silver Claw"
-        ru = ""
+        ru = "Серебряный коготь"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Iron Brotherhood"
-        ru = ""
+        ru = "Железное братство"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Orcbane Company"
-        ru = ""
+        ru = "Рота «Погибель орков»"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Iron Covenant"
-        ru = ""
+        ru = "Железный завет"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Unbroken Third"
-        ru = ""
+        ru = "Несломленный третий"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Dogs of War"
-        ru = ""
+        ru = "Псы войны"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Falkenberg's Legion"
-        ru = ""
+        ru = "Легион Фалькенберга"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Free Men"
-        ru = ""
+        ru = "Вольные люди"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Lords of War"
-        ru = ""
+        ru = "Владыки войны"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Northern Company"
-        ru = ""
+        ru = "Северная рота"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Forsaken Returned"
-        ru = ""
+        ru = "Возвратившиеся отверженные"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "White Company"
-        ru = ""
+        ru = "Белая рота"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Widowmakers"
-        ru = ""
+        ru = "Вдоводелы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Cold Hearts Company"
-        ru = ""
+        ru = "Рота холодных сердец"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Burning Sun Company"
-        ru = ""
+        ru = "Рота палящего солнца"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Chosen Few"
-        ru = ""
+        ru = "Избранные немногие"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Dead Men"
-        ru = ""
+        ru = "Мертвецы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Bronzeheads"
-        ru = ""
+        ru = "Бронзовоголовые"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Markland Pikes"
-        ru = ""
+        ru = "Пики Маркланда"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Hammerguard"
-        ru = ""
+        ru = "Стража молота"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Crowntakers"
-        ru = ""
+        ru = "Забирающие короны"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Silverreach Spears"
-        ru = ""
+        ru = "Копья Серебряного предела"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Iron Pact"
-        ru = ""
+        ru = "Железный пакт"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Blood Bound"
-        ru = ""
+        ru = "Связанные кровью"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Dawn's March"
-        ru = ""
+        ru = "Марш рассвета"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Sons of Winter"
-        ru = ""
+        ru = "Сыны зимы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Company of the River House"
-        ru = ""
+        ru = "Рота Речного дома"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Flaming Comet Company"
-        ru = ""
+        ru = "Рота пылающей кометы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Grand Company"
-        ru = ""
+        ru = "Великая рота"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Rightful Ravagers"
-        ru = ""
+        ru = "Справедливые разорители"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Forsaken Brigade"
-        ru = ""
+        ru = "Бригада отверженных"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Battle's Chosen"
-        ru = ""
+        ru = "Избранники битвы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Bringers of Peace"
-        ru = ""
+        ru = "Несущие мир"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Shields of the Night"
-        ru = ""
+        ru = "Щиты ночи"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Mongrels"
-        ru = ""
+        ru = "Ублюдки"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Bone Wardens"
-        ru = ""
+        ru = "Костяные стражи"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Lost Legion"
-        ru = ""
+        ru = "Затерянный легион"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Only Ones"
-        ru = ""
+        ru = "Единственные"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Volk's Vipers"
-        ru = ""
+        ru = "Гадюки Фолька"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Bock's Band"
-        ru = ""
+        ru = "Банда Бока"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Clapping Gauntlets"
-        ru = ""
+        ru = "Гремящие рукавицы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Singing Spears"
-        ru = ""
+        ru = "Поющие копья"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Crowned Stag Company"
-        ru = ""
+        ru = "Рота коронованного оленя"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Diamond Claw Company"
-        ru = ""
+        ru = "Рота алмазного когтя"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Endermen"
-        ru = ""
+        ru = "Крайние"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Swiftblades"
-        ru = ""
+        ru = "Быстрые клинки"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Red Crown Mint"
-        ru = ""
+        ru = "Монета Красной короны"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Rocktower Host"
-        ru = ""
+        ru = "Войско Каменной башни"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Golden Handshake"
-        ru = ""
+        ru = "Золотое рукопожатие"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Blood Covenant"
-        ru = ""
+        ru = "Кровавый завет"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Swords of Silas"
-        ru = ""
+        ru = "Мечи Силаса"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Terror From Steel"
-        ru = ""
+        ru = "Ужас из стали"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "We Faithful Few"
-        ru = ""
+        ru = "Мы, немногие верные"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Armed and Unbroken"
-        ru = ""
+        ru = "Вооружённые и несломленные"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Young and the Bold"
-        ru = ""
+        ru = "Юные и дерзкие"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Stormwolves"
-        ru = ""
+        ru = "Штормовые волки"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Bonebiters"
-        ru = ""
+        ru = "Костогрызы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Wicked Champions"
-        ru = ""
+        ru = "Злые чемпионы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Law of the Land"
-        ru = ""
+        ru = "Закон земли"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Highcloak Company"
-        ru = ""
+        ru = "Рота высоких плащей"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Raging Thunder"
-        ru = ""
+        ru = "Яростный гром"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Nightforge Company"
-        ru = ""
+        ru = "Рота ночной кузни"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Thunderwell"
-        ru = ""
+        ru = "Громовой колодец"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Highguards"
-        ru = ""
+        ru = "Высокая стража"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Broken Brigade"
-        ru = ""
+        ru = "Разбитая бригада"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Dawnhorns"
-        ru = ""
+        ru = "Рассветные рога"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Blessed Boys"
-        ru = ""
+        ru = "Благословенные парни"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Prime Order"
-        ru = ""
+        ru = "Высший орден"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Crimson Contract"
-        ru = ""
+        ru = "Малиновый контракт"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Trusty Troops"
-        ru = ""
+        ru = "Надёжные войска"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Red Regiment"
-        ru = ""
+        ru = "Красный полк"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Invincibles"
-        ru = ""
+        ru = "Непобедимые"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Order of the Fist"
-        ru = ""
+        ru = "Орден Кулака"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "The Swiftshards"
-        ru = ""
+        ru = "Быстрые осколки"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "The Bulwark"
-        ru = ""
+        ru = "Оплот"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "The Youngbloods"
-        ru = ""
+        ru = "Молодая кровь"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Iron Hands"
-        ru = ""
+        ru = "Железные руки"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Hagbane Company"
-        ru = ""
+        ru = "Рота «Погибель ведьм»"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Silver Hands"
-        ru = ""
+        ru = "Серебряные руки"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Kingslayer Company"
-        ru = ""
+        ru = "Рота «Цареубийца»"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "The Lucky Few"
-        ru = ""
+        ru = "Счастливчики"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Crypt Keepers"
-        ru = ""
+        ru = "Смотрители склепов"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Mossy Men"
-        ru = ""
+        ru = "Мшистые люди"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Children of the Stones"
-        ru = ""
+        ru = "Дети камней"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Might and Mayhem"
-        ru = ""
+        ru = "Сила и разрушение"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "The Black Mothers"
-        ru = ""
+        ru = "Чёрные матери"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "The Last Men"
-        ru = ""
+        ru = "Последние люди"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Grimmund"
-        ru = ""
+        ru = "Гриммунд"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Weilburg"
-        ru = ""
+        ru = "Вайльбург"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Armsberg"
-        ru = ""
+        ru = "Армсберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Gota"
-        ru = ""
+        ru = "Гота"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Eisenstein"
-        ru = ""
+        ru = "Айзенштайн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Grauwall"
-        ru = ""
+        ru = "Грауваль"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Rabenholt"
-        ru = ""
+        ru = "Рабенхольт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Sommerwein"
-        ru = ""
+        ru = "Зоммервайн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Winterhall"
-        ru = ""
+        ru = "Винтерхалль"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Ruhmolt"
-        ru = ""
+        ru = "Румольт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Adelreich"
-        ru = ""
+        ru = "Адельрайх"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Perowinger"
-        ru = ""
+        ru = "Перовингер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Eiglof"
-        ru = ""
+        ru = "Айглоф"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Gunbald"
-        ru = ""
+        ru = "Гунбальд"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Adelheim"
-        ru = ""
+        ru = "Адельхайм"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Ammondt"
-        ru = ""
+        ru = "Аммондт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Bartholin"
-        ru = ""
+        ru = "Бартолин"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Eberlin"
-        ru = ""
+        ru = "Эберлин"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Folsach"
-        ru = ""
+        ru = "Фользах"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Hedin"
-        ru = ""
+        ru = "Хедин"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Niedergard"
-        ru = ""
+        ru = "Нидергард"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Rosenving"
-        ru = ""
+        ru = "Розенвинг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Thurah"
-        ru = ""
+        ru = "Тура"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Kaltenborn"
-        ru = ""
+        ru = "Кальтенборн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Steinwall"
-        ru = ""
+        ru = "Штайнваль"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Harkon"
-        ru = ""
+        ru = "Харкон"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Osten"
-        ru = ""
+        ru = "Остен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Boswell"
-        ru = ""
+        ru = "Босуэлл"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Olfer"
-        ru = ""
+        ru = "Ольфер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Frankenmuth"
-        ru = ""
+        ru = "Франкенмут"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Koll"
-        ru = ""
+        ru = "Колль"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Grunndig"
-        ru = ""
+        ru = "Грюндиг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Hochsten"
-        ru = ""
+        ru = "Хохштен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Harper"
-        ru = ""
+        ru = "Харпер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Haringey"
-        ru = ""
+        ru = "Харингей"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Rottling"
-        ru = ""
+        ru = "Рёттлинг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Highwater"
-        ru = ""
+        ru = "Хайвотер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Brackenbury"
-        ru = ""
+        ru = "Бракенбери"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Silvertree"
-        ru = ""
+        ru = "Сильвертри"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Colter"
-        ru = ""
+        ru = "Коултер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Blackbridge"
-        ru = ""
+        ru = "Блэкбридж"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Goodburne"
-        ru = ""
+        ru = "Гудберн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Kasbaum"
-        ru = ""
+        ru = "Касбаум"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Von Fisk"
-        ru = ""
+        ru = "фон Фиск"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Roth"
-        ru = ""
+        ru = "Рот"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Dimer"
-        ru = ""
+        ru = "Димер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Moldenhauer"
-        ru = ""
+        ru = "Мольденхауэр"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Kraus"
-        ru = ""
+        ru = "Краус"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Brandt"
-        ru = ""
+        ru = "Брандт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Sauer"
-        ru = ""
+        ru = "Зауэр"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schult"
-        ru = ""
+        ru = "Шульт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Vegman"
-        ru = ""
+        ru = "Вегман"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Scharnbock"
-        ru = ""
+        ru = "Шарнбок"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Osterholz"
-        ru = ""
+        ru = "Остерхольц"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Moers"
-        ru = ""
+        ru = "Мёрс"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Recklinghausen"
-        ru = ""
+        ru = "Рекклингхаузен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Graf"
-        ru = ""
+        ru = "Граф"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Frey"
-        ru = ""
+        ru = "Фрай"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Ulbrich"
-        ru = ""
+        ru = "Ульбрих"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Mandred"
-        ru = ""
+        ru = "Мандред"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Leitdorf"
-        ru = ""
+        ru = "Лайтдорф"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Ludenhof"
-        ru = ""
+        ru = "Луденхоф"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Gausser"
-        ru = ""
+        ru = "Гауссер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Raukov"
-        ru = ""
+        ru = "Рауков"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Hertwig"
-        ru = ""
+        ru = "Хертвиг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Haupt"
-        ru = ""
+        ru = "Хаупт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Feuerbach"
-        ru = ""
+        ru = "Фойербах"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Aldrech"
-        ru = ""
+        ru = "Альдрех"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Gelt"
-        ru = ""
+        ru = "Гельт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Bogenberg"
-        ru = ""
+        ru = "Богенберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Bohrn"
-        ru = ""
+        ru = "Борн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Andechs"
-        ru = ""
+        ru = "Андехс"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Absberg"
-        ru = ""
+        ru = "Абсберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Ascania"
-        ru = ""
+        ru = "Аскания"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Augustenberg"
-        ru = ""
+        ru = "Аугустенберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Babenberg"
-        ru = ""
+        ru = "Бабенберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Bassewitz"
-        ru = ""
+        ru = "Бассевиц"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Battenberg"
-        ru = ""
+        ru = "Баттенберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Below"
-        ru = ""
+        ru = "Белов"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Bentheim"
-        ru = ""
+        ru = "Бентхайм"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Berenberg"
-        ru = ""
+        ru = "Беренберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Berg"
-        ru = ""
+        ru = "Берг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Biron"
-        ru = ""
+        ru = "Бирон"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Bleichroder"
-        ru = ""
+        ru = "Блайхродер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Brunoids"
-        ru = ""
+        ru = "Бруноиды"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Boeslager"
-        ru = ""
+        ru = "Бёслагер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Brunswick"
-        ru = ""
+        ru = "Брауншвейг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Buxhoeveden"
-        ru = ""
+        ru = "Буксхёведен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Castel"
-        ru = ""
+        ru = "Кастель"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Cirksena"
-        ru = ""
+        ru = "Цирксена"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Conradines"
-        ru = ""
+        ru = "Конрадины"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Dassel"
-        ru = ""
+        ru = "Дассель"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Decken"
-        ru = ""
+        ru = "Деккен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Ekkehardiner"
-        ru = ""
+        ru = "Эккехардинеры"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Eltz"
-        ru = ""
+        ru = "Эльц"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Erbach"
-        ru = ""
+        ru = "Эрбах"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Erlanger"
-        ru = ""
+        ru = "Эрлангер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Essen"
-        ru = ""
+        ru = "Эссен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Etichonid"
-        ru = ""
+        ru = "Этихониды"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Ezzonid"
-        ru = ""
+        ru = "Эццониды"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Falkenhausen"
-        ru = ""
+        ru = "Фалькенхаузен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Flemming"
-        ru = ""
+        ru = "Флемминг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Fugger"
-        ru = ""
+        ru = "Фуггер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Furstenberg"
-        ru = ""
+        ru = "Фюрстенберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Glucksburg"
-        ru = ""
+        ru = "Глюксбург"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Gutternberg"
-        ru = ""
+        ru = "Гуттернберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Hanover"
-        ru = ""
+        ru = "Ганновер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Hardenberg"
-        ru = ""
+        ru = "Харденберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Hattonid"
-        ru = ""
+        ru = "Хаттониды"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Henckel"
-        ru = ""
+        ru = "Хенкель"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Henneberg"
-        ru = ""
+        ru = "Хеннеберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Hohenlohe"
-        ru = ""
+        ru = "Гогенлоэ"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Hohenstaufen"
-        ru = ""
+        ru = "Гогенштауфен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Hatzfield"
-        ru = ""
+        ru = "Хатцфельд"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Humbolt"
-        ru = ""
+        ru = "Гумбольдт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Hunfidings"
-        ru = ""
+        ru = "Хунфидинги"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Isenberg"
-        ru = ""
+        ru = "Изенберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Kalckreuth"
-        ru = ""
+        ru = "Калькрейт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Kleist"
-        ru = ""
+        ru = "Клейст"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Knuth"
-        ru = ""
+        ru = "Кнут"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Leiningen"
-        ru = ""
+        ru = "Лайнинген"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Leuchtenberg"
-        ru = ""
+        ru = "Лойхтенберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Leyen"
-        ru = ""
+        ru = "Лайен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Lichnowsky"
-        ru = ""
+        ru = "Лихновски"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Limburg"
-        ru = ""
+        ru = "Лимбург"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Lippe"
-        ru = ""
+        ru = "Липпе"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Lowenstein"
-        ru = ""
+        ru = "Лёвенштайн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Luddendorff"
-        ru = ""
+        ru = "Луддендорф"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Luneberg"
-        ru = ""
+        ru = "Люнебург"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Maiziere"
-        ru = ""
+        ru = "Мезьер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Maltzahn"
-        ru = ""
+        ru = "Мальцан"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Mansfeld"
-        ru = ""
+        ru = "Мансфельд"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Marck"
-        ru = ""
+        ru = "Марк"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Marwitz"
-        ru = ""
+        ru = "Марвиц"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Matfriding"
-        ru = ""
+        ru = "Матфридинги"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Mechlenburg"
-        ru = ""
+        ru = "Мекленбург"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Mengden"
-        ru = ""
+        ru = "Менгден"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Merode"
-        ru = ""
+        ru = "Мероде"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Metternich"
-        ru = ""
+        ru = "Меттерних"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Moltke"
-        ru = ""
+        ru = "Мольтке"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Nassau"
-        ru = ""
+        ru = "Нассау"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Oettingen"
-        ru = ""
+        ru = "Эттинген"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Opel"
-        ru = ""
+        ru = "Опель"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Ottonian"
-        ru = ""
+        ru = "Оттоны"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Plettenberg"
-        ru = ""
+        ru = "Плеттенберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Puttkamer"
-        ru = ""
+        ru = "Путткамер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Raabs"
-        ru = ""
+        ru = "Рабс"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Rantzau"
-        ru = ""
+        ru = "Ранцау"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Rauch"
-        ru = ""
+        ru = "Раух"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Reuss"
-        ru = ""
+        ru = "Ройсс"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Reventlow"
-        ru = ""
+        ru = "Ревентлов"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Ribbentrop"
-        ru = ""
+        ru = "Риббентроп"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Richthofen"
-        ru = ""
+        ru = "Рихтхофен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Salian"
-        ru = ""
+        ru = "Салии"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Salm"
-        ru = ""
+        ru = "Сальм"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Saxe"
-        ru = ""
+        ru = "Саксен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schack"
-        ru = ""
+        ru = "Шак"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schauenberg"
-        ru = ""
+        ru = "Шауэнберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schirach"
-        ru = ""
+        ru = "Ширах"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schleswig"
-        ru = ""
+        ru = "Шлезвиг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schmitt"
-        ru = ""
+        ru = "Шмитт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schonaich"
-        ru = ""
+        ru = "Шёнайх"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schonburg"
-        ru = ""
+        ru = "Шёнбург"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schwarzburg"
-        ru = ""
+        ru = "Шварцбург"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schulenburg"
-        ru = ""
+        ru = "Шуленбург"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schwerin"
-        ru = ""
+        ru = "Шверин"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Solms"
-        ru = ""
+        ru = "Зольмс"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Sponheim"
-        ru = ""
+        ru = "Шпонхайм"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Stackelberg"
-        ru = ""
+        ru = "Штакельберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Stein"
-        ru = ""
+        ru = "Штайн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Stolberg"
-        ru = ""
+        ru = "Штольберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Torney"
-        ru = ""
+        ru = "Торни"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Straus"
-        ru = ""
+        ru = "Штраус"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Supplinburger"
-        ru = ""
+        ru = "Супплинбурги"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Tassis"
-        ru = ""
+        ru = "Тассис"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Varnhagen"
-        ru = ""
+        ru = "Фарнхаген"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Vianden"
-        ru = ""
+        ru = "Вианден"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Waldberg"
-        ru = ""
+        ru = "Вальдберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Waldeck"
-        ru = ""
+        ru = "Вальдек"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Walderdorff"
-        ru = ""
+        ru = "Вальдердорф"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Wassenberg"
-        ru = ""
+        ru = "Вассенберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Wedel"
-        ru = ""
+        ru = "Ведель"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Horstmann"
-        ru = ""
+        ru = "Хорстман"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Helbrass"
-        ru = ""
+        ru = "Хельбрасс"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Niederlitz"
-        ru = ""
+        ru = "Нидерлиц"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Weiltraub"
-        ru = ""
+        ru = "Вайльтрауб"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Baern"
-        ru = ""
+        ru = "Берн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Oldenhaller"
-        ru = ""
+        ru = "Ольденхаллер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Valgeir"
-        ru = ""
+        ru = "Вальгейр"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Draken"
-        ru = ""
+        ru = "Дракен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Teugenheim"
-        ru = ""
+        ru = "Тойгенхайм"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Helmuth"
-        ru = ""
+        ru = "Гельмут"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Scheinmeier"
-        ru = ""
+        ru = "Шайнмайер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Gruber"
-        ru = ""
+        ru = "Грубер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Bischof"
-        ru = ""
+        ru = "Бишоф"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Weissberg"
-        ru = ""
+        ru = "Вайсберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Heller"
-        ru = ""
+        ru = "Хеллер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Lohner"
-        ru = ""
+        ru = "Лонер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Kerevald"
-        ru = ""
+        ru = "Керевальд"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Stross"
-        ru = ""
+        ru = "Штросс"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Baer"
-        ru = ""
+        ru = "Бер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Toddbringer"
-        ru = ""
+        ru = "Тоддбрингер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Schaffer"
-        ru = ""
+        ru = "Шаффер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Erkstein"
-        ru = ""
+        ru = "Эркштайн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Berenstein"
-        ru = ""
+        ru = "Беренштайн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Widmann"
-        ru = ""
+        ru = "Видман"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Kenzig"
-        ru = ""
+        ru = "Кенциг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Scheidt"
-        ru = ""
+        ru = "Шайдт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Selzberg"
-        ru = ""
+        ru = "Зельцберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Freundlich"
-        ru = ""
+        ru = "Фройндлих"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Sheinfeld"
-        ru = ""
+        ru = "Шайнфельд"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Wernicke"
-        ru = ""
+        ru = "Вернике"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Stahlberg"
-        ru = ""
+        ru = "Штальберг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Bidhofen"
-        ru = ""
+        ru = "Бидхофен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Sierck"
-        ru = ""
+        ru = "Сирк"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Eggert"
-        ru = ""
+        ru = "Эггерт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Goetz"
-        ru = ""
+        ru = "Гётц"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Grimm"
-        ru = ""
+        ru = "Гримм"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Black"
-        ru = ""
+        ru = "Блэк"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Eisenhorn"
-        ru = ""
+        ru = "Айзенхорн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Gunn"
-        ru = ""
+        ru = "Ганн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Drachen"
-        ru = ""
+        ru = "Драхен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Talana"
-        ru = ""
+        ru = "Талана"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Von Rosen"
-        ru = ""
+        ru = "фон Розен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Krieger"
-        ru = ""
+        ru = "Кригер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Glaw"
-        ru = ""
+        ru = "Глау"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Soth"
-        ru = ""
+        ru = "Сот"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Blueblood"
-        ru = ""
+        ru = "Блюблад"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Silverhand"
-        ru = ""
+        ru = "Сильверхенд"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Falken"
-        ru = ""
+        ru = "Фалькен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Crownguard"
-        ru = ""
+        ru = "Краунгард"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Moon"
-        ru = ""
+        ru = "Мун"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Von Schmitt"
-        ru = ""
+        ru = "фон Шмитт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Steiner"
-        ru = ""
+        ru = "Штайнер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Strauss"
-        ru = ""
+        ru = "Штраус"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Kruger"
-        ru = ""
+        ru = "Крюгер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Draco"
-        ru = ""
+        ru = "Драко"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Talon"
-        ru = ""
+        ru = "Талон"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Von Kanitz"
-        ru = ""
+        ru = "фон Каниц"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Morgana"
-        ru = ""
+        ru = "Моргана"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Lance"
-        ru = ""
+        ru = "Ланс"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Raven"
-        ru = ""
+        ru = "Рейвен"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Wolfe"
-        ru = ""
+        ru = "Вольф"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Cairn"
-        ru = ""
+        ru = "Кэрн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Swan"
-        ru = ""
+        ru = "Суон"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Everwinter"
-        ru = ""
+        ru = "Эвервинтер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Ironcrest"
-        ru = ""
+        ru = "Айронкрест"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Montclair"
-        ru = ""
+        ru = "Монклер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Blackwood"
-        ru = ""
+        ru = "Блэквуд"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Fairchild"
-        ru = ""
+        ru = "Фэрчайлд"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Sterling"
-        ru = ""
+        ru = "Стерлинг"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Windermere"
-        ru = ""
+        ru = "Уиндермир"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Goldheart"
-        ru = ""
+        ru = "Голдхарт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Cresseau"
-        ru = ""
+        ru = "Крессо"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Montare"
-        ru = ""
+        ru = "Монтаре"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Chavalet"
-        ru = ""
+        ru = "Шавале"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Pellellac"
-        ru = ""
+        ru = "Пеллак"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Vellane"
-        ru = ""
+        ru = "Веллейн"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Aguelon"
-        ru = ""
+        ru = "Агелон"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Amber"
-        ru = ""
+        ru = "Эмбер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Troyes"
-        ru = ""
+        ru = "Труа"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Darkwater"
-        ru = ""
+        ru = "Даркуотер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Glotka"
-        ru = ""
+        ru = "Глотка"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Kingfisher"
-        ru = ""
+        ru = "Кингфишер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Griffin"
-        ru = ""
+        ru = "Гриффин"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Beaumont"
-        ru = ""
+        ru = "Бомонт"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Grey"
-        ru = ""
+        ru = "Грей"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Delacroix"
-        ru = ""
+        ru = "Делакруа"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "La Fayette"
-        ru = ""
+        ru = "Лафайет"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Winslow"
-        ru = ""
+        ru = "Уинслоу"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Fairfax"
-        ru = ""
+        ru = "Фэрфакс"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "van Amstel"
-        ru = ""
+        ru = "ван Амстел"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Godwin"
-        ru = ""
+        ru = "Годвин"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Karlov"
-        ru = ""
+        ru = "Карлов"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Luci"
-        ru = ""
+        ru = "Лючи"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Vandermere"
-        ru = ""
+        ru = "Вандермир"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Trante"
-        ru = ""
+        ru = "Транте"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Mallister"
-        ru = ""
+        ru = "Маллистер"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Cerwyn"
-        ru = ""
+        ru = "Сервин"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Pyke"
-        ru = ""
+        ru = "Пайк"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "de Frissac"
-        ru = ""
+        ru = "де Фриссак"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Redcliff"
-        ru = ""
+        ru = "Редклифф"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Saulx"
-        ru = ""
+        ru = "Соль"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Sturm"
-        ru = ""
+        ru = "Штурм"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Talbot"
-        ru = ""
+        ru = "Талбот"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Chass"
-        ru = ""
+        ru = "Шасс"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Sondar"
-        ru = ""
+        ru = "Сондар"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "Steel"
-        ru = ""
+        ru = "Стил"
     }
     // context: ::Const.Strings.NobleHouseNames
     {
         en = "de Avalos"
-        ru = ""
+        ru = "де Авалос"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Kabira"
-        ru = ""
+        ru = "Кабира"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Ras Sanan"
-        ru = ""
+        ru = "Рас Санан"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Tanwir"
-        ru = ""
+        ru = "Танвир"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Azim Shab"
-        ru = ""
+        ru = "Азим Шаб"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Tarwa"
-        ru = ""
+        ru = "Тарва"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Hakim Al Ramal"
-        ru = ""
+        ru = "Хаким аль-Рамаль"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Karrakan"
-        ru = ""
+        ru = "Карракан"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Al-Hazred"
-        ru = ""
+        ru = "аль-Хазред"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Al-Hazif"
-        ru = ""
+        ru = "аль-Хазиф"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Quadim"
-        ru = ""
+        ru = "Куадим"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Hikma"
-        ru = ""
+        ru = "Хикма"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "El-Hadet"
-        ru = ""
+        ru = "эль-Хадет"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Al-Anwar"
-        ru = ""
+        ru = "аль-Анвар"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Hadiqat Musawara"
-        ru = ""
+        ru = "Хадикат Мусавара"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Fakhar Jildur"
-        ru = ""
+        ru = "Фахар Джильдур"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Sharie"
-        ru = ""
+        ru = "Шари"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Biwatiqa"
-        ru = ""
+        ru = "Биватиква"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Sahat Almaerakat"
-        ru = ""
+        ru = "Сахат аль-Маэракат"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Sanaruk"
-        ru = ""
+        ru = "Санарук"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Makan Muqadas"
-        ru = ""
+        ru = "Макан Мукадас"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Zula"
-        ru = ""
+        ru = "Зула"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Nuqtat Alnakhas"
-        ru = ""
+        ru = "Нуктат аль-Нахас"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Ghalumsandis"
-        ru = ""
+        ru = "Галумсандис"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Lashiek"
-        ru = ""
+        ru = "Лашик"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Copher"
-        ru = ""
+        ru = "Кофер"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Numas"
-        ru = ""
+        ru = "Нумас"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Al Rahem"
-        ru = ""
+        ru = "Аль-Рахем"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Asad"
-        ru = ""
+        ru = "Асад"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Ka-Sabar"
-        ru = ""
+        ru = "Ка-Сабар"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Bakar"
-        ru = ""
+        ru = "Бакар"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Al-Haikk"
-        ru = ""
+        ru = "аль-Хайк"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Bani-Al-Akhtar"
-        ru = ""
+        ru = "Бани-аль-Ахтар"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Dhi-B"
-        ru = ""
+        ru = "Ди-Б"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Ghutani"
-        ru = ""
+        ru = "Гутани"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Kaheid"
-        ru = ""
+        ru = "Кахейд"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Malaluk"
-        ru = ""
+        ru = "Малалук"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Zandri"
-        ru = ""
+        ru = "Зандри"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "El-Kalabad"
-        ru = ""
+        ru = "эль-Калабад"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Muktarhin"
-        ru = ""
+        ru = "Муктахрин"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Muzil"
-        ru = ""
+        ru = "Музиль"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Nazir"
-        ru = ""
+        ru = "Назир"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Qurashi"
-        ru = ""
+        ru = "Кураши"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Turjuk"
-        ru = ""
+        ru = "Турджук"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Tayif"
-        ru = ""
+        ru = "Таиф"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Zamesi"
-        ru = ""
+        ru = "Замеси"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Aiir"
-        ru = ""
+        ru = "Айир"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Amhabal"
-        ru = ""
+        ru = "Амхабал"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Barrakeesh"
-        ru = ""
+        ru = "Барракиш"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Djambiya"
-        ru = ""
+        ru = "Джамбия"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "El-Khabbath"
-        ru = ""
+        ru = "эль-Хаббат"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Kust"
-        ru = ""
+        ru = "Куст"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Maknes"
-        ru = ""
+        ru = "Макнес"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Ras Karim"
-        ru = ""
+        ru = "Рас Карим"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Sadiz"
-        ru = ""
+        ru = "Садиз"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Sanaa"
-        ru = ""
+        ru = "Санаа"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Sud"
-        ru = ""
+        ru = "Суд"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Teshert"
-        ru = ""
+        ru = "Тешерт"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Akhaba"
-        ru = ""
+        ru = "Ахаба"
     }
     // context: ::Const.Strings.CityStateNames
     {
         en = "Madinat Alzamard"
-        ru = ""
+        ru = "Мадинат аль-Замард"
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "A dirt road originating from constant use by humans and animals."
-        ru = ""
+        ru = "Грунтовая дорога, протоптанная постоянным движением людей и животных."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "A primitive road consisting of tamped clay."
-        ru = ""
+        ru = "Примитивная дорога из утрамбованной глины."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "A cobblestone road used for carriages and larger vehicles."
-        ru = ""
+        ru = "Мощёная камнем дорога для повозок и крупного транспорта."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Short grass on flat and solid ground."
-        ru = ""
+        ru = "Короткая трава на ровной твёрдой земле."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Bare and flat earth with barely any vegetation."
-        ru = ""
+        ru = "Голая ровная земля почти без растительности."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Forest ground covered in a thick and soft mossy layer."
-        ru = ""
+        ru = "Лесная почва, покрытая толстым мягким мшистым слоем."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Dark and muddy earth."
-        ru = ""
+        ru = "Тёмная илистая земля."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Mostly firm ground covered in tall and soft grass."
-        ru = ""
+        ru = "Преимущественно твёрдая земля, поросшая высокой мягкой травой."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Shallow, murky water covering a soft and muddy ground."
-        ru = ""
+        ru = "Мелкая мутная вода над мягкой илистой почвой."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Flat and firm ground covered with dry and shriveled grass."
-        ru = ""
+        ru = "Ровная твёрдая земля с сухой пожухлой травой."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Hard patches of earth completely dried out by sun and heat."
-        ru = ""
+        ru = "Твёрдые участки земли, полностью иссушенные солнцем и зноем."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Flat and arid ground covered in rough grasses and weeds."
-        ru = ""
+        ru = "Ровная засушливая земля, поросшая жёсткими травами и сорняками."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Frozen ground covered in a thick layer of snow."
-        ru = ""
+        ru = "Мёрзлая земля под толстым слоем снега."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Frozen ground covered in a light layer of snow."
-        ru = ""
+        ru = "Мёрзлая земля под лёгким слоем снега."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Smooth stone ground granting a good footing."
-        ru = ""
+        ru = "Гладкая каменная поверхность, дающая надёжную опору ногам."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Rough stone ground."
-        ru = ""
+        ru = "Неровная каменистая земля."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Burning hot desert sand."
-        ru = ""
+        ru = "Раскалённый песок пустыни."
     }
     // context: ::Const.Strings.Tactical.TerrainDescription
     {
         en = "Clear and shallow water."
-        ru = ""
+        ru = "Чистая мелкая вода."
     }
     // context: ::Const.Strings.Terrain
     {
         en = "in the ocean"
-        ru = ""
+        ru = "в океане"
     }
     // context: ::Const.Strings.Terrain
     {
         en = "in the forest"
-        ru = ""
+        ru = "в лесу"
     }
     // context: ::Const.Strings.Terrain
     {
         en = "in the wastelands"
-        ru = ""
+        ru = "в пустошах"
     }
     // context: ::Const.Strings.Terrain
     {
         en = "in the steppe"
-        ru = ""
+        ru = "в степи"
     }
     // context: ::Const.Strings.Terrain
     {
         en = "on the shore"
-        ru = ""
+        ru = "на побережье"
     }
     // context: ::Const.Strings.Terrain
     {
         en = "in the wetlands"
-        ru = ""
+        ru = "на болотах"
     }
     // context: ::Const.Strings.TerrainAlternative
     {
         en = "on plains"
-        ru = ""
+        ru = "на равнинах"
     }
     // context: ::Const.Strings.TerrainAlternative
     {
         en = "in the swamp"
-        ru = ""
+        ru = "в болоте"
     }
     // context: ::Const.Strings.TerrainAlternative
     {
         en = "on a hill"
-        ru = ""
+        ru = "на холме"
     }
     // context: ::Const.Strings.TerrainAlternative
     {
         en = "on a mountain"
-        ru = ""
+        ru = "на горе"
     }
     // context: ::Const.Strings.TerrainAlternative
     {
         en = "on steppe"
-        ru = ""
+        ru = "в степи"
     }
     // context: ::Const.Strings.TerrainAlternative
     {
         en = "in wetlands"
-        ru = ""
+        ru = "на болотах"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "bay"
-        ru = ""
+        ru = "залив"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "plains"
-        ru = ""
+        ru = "равнины"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "swamp"
-        ru = ""
+        ru = "болото"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "hills"
-        ru = ""
+        ru = "холмы"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "forest"
-        ru = ""
+        ru = "лес"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "mountain"
-        ru = ""
+        ru = "гора"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "snow"
-        ru = ""
+        ru = "снега"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "wastelands"
-        ru = ""
+        ru = "пустоши"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "tundra"
-        ru = ""
+        ru = "тундра"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "steppe"
-        ru = ""
+        ru = "степь"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "shore"
-        ru = ""
+        ru = "побережье"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "desert"
-        ru = ""
+        ru = "пустыня"
     }
     // context: ::Const.Strings.TerrainShort
     {
         en = "wetlands"
-        ru = ""
+        ru = "болота"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Stormy Sea"
-        ru = ""
+        ru = "Штормовое море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Kraken's Refuge"
-        ru = ""
+        ru = "Убежище кракена"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "White Horses Sea"
-        ru = ""
+        ru = "Море белых коней"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Thousand Gulls Sea"
-        ru = ""
+        ru = "Море тысячи чаек"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Deep Depths"
-        ru = ""
+        ru = "Глубокие глубины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rainy Ocean"
-        ru = ""
+        ru = "Дождливый океан"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Unbound Ocean"
-        ru = ""
+        ru = "Нескованный океан"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Tempest Ocean"
-        ru = ""
+        ru = "Океан бурь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Thunder Sea"
-        ru = ""
+        ru = "Громовое море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Great Sea"
-        ru = ""
+        ru = "Великое море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Surging Sea"
-        ru = ""
+        ru = "Вздымающееся море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Pearl Sea"
-        ru = ""
+        ru = "Жемчужное море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Howling Sea"
-        ru = ""
+        ru = "Воющее море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Cruel Sea"
-        ru = ""
+        ru = "Жестокое море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Arching Tides Ocean"
-        ru = ""
+        ru = "Океан изгибающихся приливов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Whispering Waves Sea"
-        ru = ""
+        ru = "Море шепчущих волн"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Soft Ripple Sea"
-        ru = ""
+        ru = "Море мягкой ряби"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Green Sea"
-        ru = ""
+        ru = "Зелёное море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sea of Turning Tides"
-        ru = ""
+        ru = "Море переменчивых приливов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wailing Ocean"
-        ru = ""
+        ru = "Скорбный океан"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Foamy Shallows"
-        ru = ""
+        ru = "Пенистые отмели"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Murky Tide Ocean"
-        ru = ""
+        ru = "Океан мутного прилива"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Shimmering Expanse"
-        ru = ""
+        ru = "Мерцающий простор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Azure Expanse"
-        ru = ""
+        ru = "Лазурный простор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Raging Gulf"
-        ru = ""
+        ru = "Яростный залив"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Shimmering Depths"
-        ru = ""
+        ru = "Мерцающие глубины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Still Deep"
-        ru = ""
+        ru = "Тихая пучина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Crashing Main"
-        ru = ""
+        ru = "Рокочущая пучина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Deepwater"
-        ru = ""
+        ru = "Глубоководье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Coldwater"
-        ru = ""
+        ru = "Студёная вода"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Sea of Secrets"
-        ru = ""
+        ru = "Море тайн"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Mariner's Doom"
-        ru = ""
+        ru = "Погибель морехода"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ancient Deeps"
-        ru = ""
+        ru = "Древние глубины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Bright Currents"
-        ru = ""
+        ru = "Светлые течения"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Saltbrine Straits"
-        ru = ""
+        ru = "Соляной пролив"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Haunted Waves"
-        ru = ""
+        ru = "Проклятые волны"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grog of the Giants"
-        ru = ""
+        ru = "Грог великанов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Thresher Bay"
-        ru = ""
+        ru = "Залив молотильщика"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Swirling Sea"
-        ru = ""
+        ru = "Кружащее море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Black Reef"
-        ru = ""
+        ru = "Чёрный риф"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Biting Waters"
-        ru = ""
+        ru = "Кусачие воды"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Gulf of Masks"
-        ru = ""
+        ru = "Залив масок"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Devil's Deep"
-        ru = ""
+        ru = "Чёртова пучина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Screaming Ocean"
-        ru = ""
+        ru = "Кричащий океан"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sea of Baldur"
-        ru = ""
+        ru = "Море Бальдура"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Tunvald Bight"
-        ru = ""
+        ru = "Бухта Тунвальда"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Far Sea"
-        ru = ""
+        ru = "Далёкое море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Bitter Sea"
-        ru = ""
+        ru = "Горькое море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Boiling Sea"
-        ru = ""
+        ru = "Кипящее море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sea of Dusk"
-        ru = ""
+        ru = "Море сумерек"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sea of Dread"
-        ru = ""
+        ru = "Море ужаса"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sea of Beasts"
-        ru = ""
+        ru = "Море зверей"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sea of Claws"
-        ru = ""
+        ru = "Море когтей"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Depths"
-        ru = ""
+        ru = "Глубины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grey waters"
-        ru = ""
+        ru = "Серые воды"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Blue Depths"
-        ru = ""
+        ru = "Синие глубины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Crying Deep"
-        ru = ""
+        ru = "Плачущая пучина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Deadman Deep"
-        ru = ""
+        ru = "Пучина мертвеца"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Siren Sea"
-        ru = ""
+        ru = "Море сирен"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gulf of Monsters"
-        ru = ""
+        ru = "Залив чудовищ"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wide Bay"
-        ru = ""
+        ru = "Широкий залив"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bluewater"
-        ru = ""
+        ru = "Синеводье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Greenwater"
-        ru = ""
+        ru = "Зеленоводье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Greywater"
-        ru = ""
+        ru = "Сероводье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Blackwater"
-        ru = ""
+        ru = "Черноводье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Broad Sea"
-        ru = ""
+        ru = "Просторное море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Never Depths"
-        ru = ""
+        ru = "Пучина «Никогда»"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Evertide"
-        ru = ""
+        ru = "Вечный прилив"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Calling Sound"
-        ru = ""
+        ru = "Зовущий пролив"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Shouting Deeps"
-        ru = ""
+        ru = "Кричащие глубины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Widow's Bay"
-        ru = ""
+        ru = "Вдовий залив"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sailor's End"
-        ru = ""
+        ru = "Конец моряка"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Lost Anchor Bay"
-        ru = ""
+        ru = "Бухта потерянного якоря"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Stormwater"
-        ru = ""
+        ru = "Штормоводье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gentle Bay"
-        ru = ""
+        ru = "Тихий залив"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gull's Sea"
-        ru = ""
+        ru = "Чайкино море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Seal Ocean"
-        ru = ""
+        ru = "Океан тюленей"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Whale Sea"
-        ru = ""
+        ru = "Китовое море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hungry Sea"
-        ru = ""
+        ru = "Голодное море"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Yearning Gulf"
-        ru = ""
+        ru = "Залив тоски"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Quiet Expanse"
-        ru = ""
+        ru = "Тихий простор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Foggy Bay"
-        ru = ""
+        ru = "Туманный залив"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Endless Ocean"
-        ru = ""
+        ru = "Бескрайний океан"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Decker's Sound"
-        ru = ""
+        ru = "Пролив Деккера"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Vendland"
-        ru = ""
+        ru = "Вендланд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Speedwell Fields"
-        ru = ""
+        ru = "Поля вероники"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Plainshire"
-        ru = ""
+        ru = "Равнинный край"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Vinland"
-        ru = ""
+        ru = "Винланд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Lowlands"
-        ru = ""
+        ru = "Низины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Windlands"
-        ru = ""
+        ru = "Ветреные земли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wide Watch"
-        ru = ""
+        ru = "Широкий дозор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Glaucious Domain"
-        ru = ""
+        ru = "Сизые владения"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rich Meadows"
-        ru = ""
+        ru = "Богатые луга"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Markland"
-        ru = ""
+        ru = "Маркланд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Fast Clouds County"
-        ru = ""
+        ru = "Графство быстрых облаков"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Fairdale"
-        ru = ""
+        ru = "Прекрасная долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Fleetfeet's Range"
-        ru = ""
+        ru = "Пределы Быстронога"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wanderer's Boon"
-        ru = ""
+        ru = "Дар странника"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Valeshire"
-        ru = ""
+        ru = "Долинный край"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ridland"
-        ru = ""
+        ru = "Ридланд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Greenfold"
-        ru = ""
+        ru = "Зеленополье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hogfolk"
-        ru = ""
+        ru = "Свинолюдье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Durum"
-        ru = ""
+        ru = "Дурум"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Shallowford"
-        ru = ""
+        ru = "Мелкий брод"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Two Fields"
-        ru = ""
+        ru = "Два поля"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Kingmill"
-        ru = ""
+        ru = "Королевская мельница"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Minceacre"
-        ru = ""
+        ru = "Минсакр"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Glendale"
-        ru = ""
+        ru = "Глендейл"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Brillfold"
-        ru = ""
+        ru = "Бриллфолд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Kindon"
-        ru = ""
+        ru = "Киндон"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Greenmere"
-        ru = ""
+        ru = "Зелёное озеро"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mooseridge"
-        ru = ""
+        ru = "Лосиный хребет"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Altmark"
-        ru = ""
+        ru = "Альтмарк"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Neumark"
-        ru = ""
+        ru = "Ноймарк"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Fair Range"
-        ru = ""
+        ru = "Прекрасные пределы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Middlemark"
-        ru = ""
+        ru = "Миддлмарк"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grasslands"
-        ru = ""
+        ru = "Луга"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Moss Valley"
-        ru = ""
+        ru = "Мшистая долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wideacre"
-        ru = ""
+        ru = "Широкое поле"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Southbloom"
-        ru = ""
+        ru = "Южноцветье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dawnland"
-        ru = ""
+        ru = "Земля рассвета"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Oak Wood Meadows"
-        ru = ""
+        ru = "Луга Дубовой рощи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Southwind Acres"
-        ru = ""
+        ru = "Угодья южного ветра"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Meadowcove"
-        ru = ""
+        ru = "Луговой залив"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Willow's Fields"
-        ru = ""
+        ru = "Ивовые поля"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grand View Pastures"
-        ru = ""
+        ru = "Пастбища с великолепным видом"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Nightingale Valley"
-        ru = ""
+        ru = "Соловьиная долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Silversage Fields"
-        ru = ""
+        ru = "Поля серебряного шалфея"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Heartsong's Range"
-        ru = ""
+        ru = "Пределы Песни Сердца"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Open Howl"
-        ru = ""
+        ru = "Открытый вой"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Felden Broad"
-        ru = ""
+        ru = "Фелденский простор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Crossvale"
-        ru = ""
+        ru = "Крестовая долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Broadacre"
-        ru = ""
+        ru = "Широкое поле"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Westfield"
-        ru = ""
+        ru = "Вестфилд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Lyston"
-        ru = ""
+        ru = "Листон"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Meathcote"
-        ru = ""
+        ru = "Миткот"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Slang"
-        ru = ""
+        ru = "Сленг"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Priestfield"
-        ru = ""
+        ru = "Поле священника"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Nightmeadow"
-        ru = ""
+        ru = "Ночной луг"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hanging Field"
-        ru = ""
+        ru = "Виселичное поле"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Frontfield"
-        ru = ""
+        ru = "Передовое поле"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Cloverdale"
-        ru = ""
+        ru = "Клеверная долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Forge Fields"
-        ru = ""
+        ru = "Поля кузниц"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Blackwatch"
-        ru = ""
+        ru = "Чёрный дозор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Haggard"
-        ru = ""
+        ru = "Измождённый край"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Goldcrown"
-        ru = ""
+        ru = "Златовенец"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Lapwing"
-        ru = ""
+        ru = "Чибис"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Lunch"
-        ru = ""
+        ru = "Обед"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gibbet"
-        ru = ""
+        ru = "Виселица"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Green Valley"
-        ru = ""
+        ru = "Зелёная долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Downway"
-        ru = ""
+        ru = "Нижний путь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Butts"
-        ru = ""
+        ru = "Стрельбище"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bellrope Meadow"
-        ru = ""
+        ru = "Луг Колокольной верёвки"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wanderfold"
-        ru = ""
+        ru = "Скитальческий загон"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Chimney Gill"
-        ru = ""
+        ru = "Трубный овраг"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Onetree"
-        ru = ""
+        ru = "Одинокое дерево"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Breakheart"
-        ru = ""
+        ru = "Разбитое сердце"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Somerford"
-        ru = ""
+        ru = "Сомерфорд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Broadchalke"
-        ru = ""
+        ru = "Бродчок"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Cat Meadow"
-        ru = ""
+        ru = "Кошачий луг"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hop Hedge County"
-        ru = ""
+        ru = "Графство хмелевой изгороди"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Homer's Furlong"
-        ru = ""
+        ru = "Фарлонг Гомера"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Snarebush Range"
-        ru = ""
+        ru = "Пределы кустарника-ловушки"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Longhorse Pasture"
-        ru = ""
+        ru = "Пастбище Длинного коня"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Black Marshes"
-        ru = ""
+        ru = "Чёрные болота"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dead Ponds"
-        ru = ""
+        ru = "Мёртвые пруды"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Tar Fields"
-        ru = ""
+        ru = "Смоляные поля"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Peatfold"
-        ru = ""
+        ru = "Торфяник"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Suffocating Bog"
-        ru = ""
+        ru = "Удушливая топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Eerie Marshes"
-        ru = ""
+        ru = "Жуткие болота"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Black Morass"
-        ru = ""
+        ru = "Чёрная трясина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sticky Wallow"
-        ru = ""
+        ru = "Липкая топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dreaded Mire"
-        ru = ""
+        ru = "Ужасная трясина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Murky Swamplands"
-        ru = ""
+        ru = "Мутные болота"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mortun"
-        ru = ""
+        ru = "Мортун"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Blackfan"
-        ru = ""
+        ru = "Чёрный веер"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gallowsbog"
-        ru = ""
+        ru = "Виселичная топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dungslump"
-        ru = ""
+        ru = "Навозная топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Houndsmarsh"
-        ru = ""
+        ru = "Псовое болото"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Shipreath Marsh"
-        ru = ""
+        ru = "Болото кораблекрушений"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Cursed Lands"
-        ru = ""
+        ru = "Проклятые земли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grimdowns"
-        ru = ""
+        ru = "Мрачные холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Reeds"
-        ru = ""
+        ru = "Камыши"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Froghold"
-        ru = ""
+        ru = "Лягушачья крепость"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Spidergrove"
-        ru = ""
+        ru = "Паучья роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Duke's Demise"
-        ru = ""
+        ru = "Погибель герцога"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bottomless Pits"
-        ru = ""
+        ru = "Бездонные ямы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Poisonbreath Marshes"
-        ru = ""
+        ru = "Болота ядовитого дыхания"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Froglickers Grove"
-        ru = ""
+        ru = "Роща лягушачьих лизунов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Deadbottom"
-        ru = ""
+        ru = "Мертводонье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Wetlands"
-        ru = ""
+        ru = "Топи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Marshlands"
-        ru = ""
+        ru = "Болотистые земли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Black Mud"
-        ru = ""
+        ru = "Чёрная грязь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Desolate Moor"
-        ru = ""
+        ru = "Пустынный верещатник"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Black Fumes Polder"
-        ru = ""
+        ru = "Польдер чёрных испарений"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Endless Polder"
-        ru = ""
+        ru = "Бескрайний польдер"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Peat Basin"
-        ru = ""
+        ru = "Торфяная котловина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Riverland Glades"
-        ru = ""
+        ru = "Речные поляны"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Southland Bowels"
-        ru = ""
+        ru = "Южные недра"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Azure Marsh"
-        ru = ""
+        ru = "Лазурное болото"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Thousand Mirrors Bog"
-        ru = ""
+        ru = "Болото тысячи зеркал"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Narrow Quag"
-        ru = ""
+        ru = "Узкая трясина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Glades of Decay"
-        ru = ""
+        ru = "Поляны тлена"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ashen Wetlands"
-        ru = ""
+        ru = "Пепельные топи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Savage Bog"
-        ru = ""
+        ru = "Дикая топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mire of the Whisp"
-        ru = ""
+        ru = "Трясина блуждающего огонька"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Forbidden Waters"
-        ru = ""
+        ru = "Запретные воды"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dreadmoor"
-        ru = ""
+        ru = "Ужасная пустошь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Black Bog"
-        ru = ""
+        ru = "Чёрная топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Graywater"
-        ru = ""
+        ru = "Сероводье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Downbody Bog"
-        ru = ""
+        ru = "Нижняя топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Slow Marsh"
-        ru = ""
+        ru = "Медленное болото"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Underbog"
-        ru = ""
+        ru = "Нижняя топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mikkelswamp"
-        ru = ""
+        ru = "Миккельское болото"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Crow's Rest Swamp"
-        ru = ""
+        ru = "Болото вороньего привала"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Cruel Mire"
-        ru = ""
+        ru = "Жестокая трясина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Swallowing Fens"
-        ru = ""
+        ru = "Всепоглощающие топи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sludgemaw"
-        ru = ""
+        ru = "Иловая пасть"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dead Man's Marsh"
-        ru = ""
+        ru = "Болото мертвеца"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Sinking Fen"
-        ru = ""
+        ru = "Тонущая топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Hungry Pits"
-        ru = ""
+        ru = "Голодные ямы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ghostmoor"
-        ru = ""
+        ru = "Призрачная пустошь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Blackmoss"
-        ru = ""
+        ru = "Чёрный мох"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grey Fen"
-        ru = ""
+        ru = "Серая топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mudmoss"
-        ru = ""
+        ru = "Иломох"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wraithmud"
-        ru = ""
+        ru = "Призрачная грязь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Boneslop"
-        ru = ""
+        ru = "Костяная жижа"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Stink Mire"
-        ru = ""
+        ru = "Вонючая трясина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Clawing mud"
-        ru = ""
+        ru = "Цепкая грязь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Fenlands"
-        ru = ""
+        ru = "Топкие земли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Puddlestomp"
-        ru = ""
+        ru = "Грязетоп"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Footrot"
-        ru = ""
+        ru = "Гнилоножье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bogmoor"
-        ru = ""
+        ru = "Топяная пустошь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Muck"
-        ru = ""
+        ru = "Мерзкая жижа"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rotten Fen"
-        ru = ""
+        ru = "Гнилая топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dark Ponds"
-        ru = ""
+        ru = "Тёмные пруды"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Peaty Narrows"
-        ru = ""
+        ru = "Торфяные теснины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "General's End"
-        ru = ""
+        ru = "Конец генерала"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Stankfoot bog"
-        ru = ""
+        ru = "Болото вонючей ноги"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mudfolk burrows"
-        ru = ""
+        ru = "Норы болотного люда"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Plashy Moor"
-        ru = ""
+        ru = "Топкая пустошь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mud Glade"
-        ru = ""
+        ru = "Грязевая поляна"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wetland Hollow"
-        ru = ""
+        ru = "Низина топей"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Toad Hole"
-        ru = ""
+        ru = "Жабий угол"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Croaking Marsh"
-        ru = ""
+        ru = "Квакающее болото"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Burping Marsh"
-        ru = ""
+        ru = "Отрыгивающее болото"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Neverfound"
-        ru = ""
+        ru = "Небывалое"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Lost Boot Mire"
-        ru = ""
+        ru = "Трясина потерянного сапога"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Acrid Bog"
-        ru = ""
+        ru = "Едкая топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Stinking Swamp"
-        ru = ""
+        ru = "Вонючее болото"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Lost Bog"
-        ru = ""
+        ru = "Затерянная топь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Grimwalk"
-        ru = ""
+        ru = "Мрачная тропа"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bonefold Barrow"
-        ru = ""
+        ru = "Костяной курган"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Knight's Axe Hills"
-        ru = ""
+        ru = "Холмы Рыцарского топора"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Skullsbreath Mound"
-        ru = ""
+        ru = "Курган дыхания черепов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ancient Knolls"
-        ru = ""
+        ru = "Древние холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Oldlock Hills"
-        ru = ""
+        ru = "Холмы старого замка"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Hummocks"
-        ru = ""
+        ru = "Кочки"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Knowesfold"
-        ru = ""
+        ru = "Холмистый загон"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ancient Cairns"
-        ru = ""
+        ru = "Древние пирамиды из камней"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Humming Hills"
-        ru = ""
+        ru = "Гудящие холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sharp Rocks"
-        ru = ""
+        ru = "Острые скалы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Misty Barrows"
-        ru = ""
+        ru = "Туманные курганы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Boulderhills"
-        ru = ""
+        ru = "Валунные холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Scree Barrows"
-        ru = ""
+        ru = "Курганы осыпей"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bed Load Knolls"
-        ru = ""
+        ru = "Холмы речных наносов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ghost Hills"
-        ru = ""
+        ru = "Холмы призраков"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Banshee Mounds"
-        ru = ""
+        ru = "Курганы банши"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Shinglehumps"
-        ru = ""
+        ru = "Галечные бугры"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Earthwatch Hills"
-        ru = ""
+        ru = "Холмы земляного дозора"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Giant's Pebbles"
-        ru = ""
+        ru = "Камешки великана"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Buried Snake Hills"
-        ru = ""
+        ru = "Холмы погребённой змеи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Skullslide Hills"
-        ru = ""
+        ru = "Холмы черепного оползня"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rustcave Hills"
-        ru = ""
+        ru = "Холмы ржавой пещеры"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Witchmount Hills"
-        ru = ""
+        ru = "Холмы ведьминой горы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Juniper Hills"
-        ru = ""
+        ru = "Можжевеловые холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "White Goat Mounds"
-        ru = ""
+        ru = "Курганы белой козы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Barum"
-        ru = ""
+        ru = "Барум"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Reach"
-        ru = ""
+        ru = "Предел"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Whispering Hills"
-        ru = ""
+        ru = "Шепчущие холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Bronze Hills"
-        ru = ""
+        ru = "Бронзовые холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Willowshire Hillside"
-        ru = ""
+        ru = "Холмы Ивового края"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Scarlet Hills"
-        ru = ""
+        ru = "Алые холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Giant's Slopes"
-        ru = ""
+        ru = "Скаты великана"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Gloomy Hills"
-        ru = ""
+        ru = "Мрачные холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Collapsing Hills"
-        ru = ""
+        ru = "Осыпающиеся холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Cavehill"
-        ru = ""
+        ru = "Пещерный холм"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Whispering Rise"
-        ru = ""
+        ru = "Шепчущая возвышенность"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hangman's Hills"
-        ru = ""
+        ru = "Холмы висельника"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ned Hill"
-        ru = ""
+        ru = "Холм Неда"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Skeleton Hill"
-        ru = ""
+        ru = "Холм скелета"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Crying Hills"
-        ru = ""
+        ru = "Плачущие холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Picking Hills"
-        ru = ""
+        ru = "Кирковые холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Moaning Barrow"
-        ru = ""
+        ru = "Стонущий курган"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Helmann's Climb"
-        ru = ""
+        ru = "Подъём Хельманна"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Rise"
-        ru = ""
+        ru = "Возвышенность"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Jinx Hill"
-        ru = ""
+        ru = "Холм сглаза"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Witch's Hill"
-        ru = ""
+        ru = "Ведьмин холм"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Softslopes"
-        ru = ""
+        ru = "Мягкие скаты"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Runehills"
-        ru = ""
+        ru = "Рунные холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bleak Forest"
-        ru = ""
+        ru = "Унылый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dire Woods"
-        ru = ""
+        ru = "Страшный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dismal Woods"
-        ru = ""
+        ru = "Мрачный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dusky Forest"
-        ru = ""
+        ru = "Сумеречный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Scoundrels' Forest"
-        ru = ""
+        ru = "Лес мерзавцев"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Boar Woods"
-        ru = ""
+        ru = "Кабаний лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bandit's Rest"
-        ru = ""
+        ru = "Привал разбойника"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Splinterdale"
-        ru = ""
+        ru = "Трескучая долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Spiderwood"
-        ru = ""
+        ru = "Паучий лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Tickbrake"
-        ru = ""
+        ru = "Клещевая чаща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Druid's Grove"
-        ru = ""
+        ru = "Роща друида"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Brittle Branch Woods"
-        ru = ""
+        ru = "Лес хрупких ветвей"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "White Wolf's Home"
-        ru = ""
+        ru = "Дом белого волка"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ravenhold"
-        ru = ""
+        ru = "Вороний оплот"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Needlegrove"
-        ru = ""
+        ru = "Хвойная роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rustling Thicket"
-        ru = ""
+        ru = "Шелестящая чаща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mossy Pine Woods"
-        ru = ""
+        ru = "Мшистый сосновый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Crows Nest"
-        ru = ""
+        ru = "Воронье гнездо"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Black Forest"
-        ru = ""
+        ru = "Чёрный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Prowlers Woods"
-        ru = ""
+        ru = "Лес крадущихся"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gloomy Woods"
-        ru = ""
+        ru = "Угрюмый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wolfwood"
-        ru = ""
+        ru = "Волчий лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Black Woods"
-        ru = ""
+        ru = "Чёрный бор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Murmuring Woods"
-        ru = ""
+        ru = "Ропчущий лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dark Thorn Wilds"
-        ru = ""
+        ru = "Дебри тёмных шипов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hedgehog Thicket"
-        ru = ""
+        ru = "Ежовая чаща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Misty Covert"
-        ru = ""
+        ru = "Туманная чаща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Borderdale"
-        ru = ""
+        ru = "Приграничная долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Temple Grove"
-        ru = ""
+        ru = "Храмовая роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wretched Woods"
-        ru = ""
+        ru = "Жалкий лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Elder Woods"
-        ru = ""
+        ru = "Старолесье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Deep Covert"
-        ru = ""
+        ru = "Глухая чаща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Macaw Woods"
-        ru = ""
+        ru = "Лес ара"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hexenwald"
-        ru = ""
+        ru = "Ведьмин лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Crackbarks"
-        ru = ""
+        ru = "Трескокорье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sharptooth Woods"
-        ru = ""
+        ru = "Лес острых клыков"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Stalkwood"
-        ru = ""
+        ru = "Крадущийся лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Feywood"
-        ru = ""
+        ru = "Зачарованный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wolf Grove"
-        ru = ""
+        ru = "Волчья роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ghostwood"
-        ru = ""
+        ru = "Призрачный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mistwood"
-        ru = ""
+        ru = "Туманный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sapper's Covert"
-        ru = ""
+        ru = "Сапёрная чаща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wicked Woods"
-        ru = ""
+        ru = "Злой лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Jagged Grove"
-        ru = ""
+        ru = "Зубчатая роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Digwood"
-        ru = ""
+        ru = "Рытый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Laughing Woods"
-        ru = ""
+        ru = "Смеющийся лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Brokengrove"
-        ru = ""
+        ru = "Ломаная роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Catwood"
-        ru = ""
+        ru = "Кошачий лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hollow Wilds"
-        ru = ""
+        ru = "Полые дебри"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Narrow Wilds"
-        ru = ""
+        ru = "Узкие дебри"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ebonwood"
-        ru = ""
+        ru = "Эбеновый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Shadowood"
-        ru = ""
+        ru = "Теневой лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ancient Forest"
-        ru = ""
+        ru = "Древний лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ranger's Rest"
-        ru = ""
+        ru = "Привал рейнджера"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Valley of the Deer"
-        ru = ""
+        ru = "Долина оленей"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Oldgrowth"
-        ru = ""
+        ru = "Старолесье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rampants"
-        ru = ""
+        ru = "Буйные заросли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ironoak Grove"
-        ru = ""
+        ru = "Роща железного дуба"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hunter's Bosk"
-        ru = ""
+        ru = "Лесок охотника"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Royal Grounds"
-        ru = ""
+        ru = "Королевские угодья"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sylvan Woods"
-        ru = ""
+        ru = "Сильванский лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Fox and Hare Woods"
-        ru = ""
+        ru = "Лес лисы и зайца"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Snapping Twig Forest"
-        ru = ""
+        ru = "Лес хрустящих веток"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Antlerfold"
-        ru = ""
+        ru = "Олений загон"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Old Forest"
-        ru = ""
+        ru = "Старый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Greenwood Forest"
-        ru = ""
+        ru = "Зелёный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mossy Woods"
-        ru = ""
+        ru = "Мшистый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Misty Woods"
-        ru = ""
+        ru = "Туманные леса"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Sea of Trees"
-        ru = ""
+        ru = "Море деревьев"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Timberland"
-        ru = ""
+        ru = "Лесные угодья"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Whispering Groves"
-        ru = ""
+        ru = "Шепчущие рощи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grand Hare Woods"
-        ru = ""
+        ru = "Лес большого зайца"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Chestnut Grove"
-        ru = ""
+        ru = "Каштановая роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Snake's Covert"
-        ru = ""
+        ru = "Змеиная чаща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Blackwood Forest"
-        ru = ""
+        ru = "Чернолесье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Stormy Woods"
-        ru = ""
+        ru = "Штормовой лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gray Toad Woodlands"
-        ru = ""
+        ru = "Лес серой жабы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Treewalker Woodlands"
-        ru = ""
+        ru = "Лес древоходов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Jagged Woods"
-        ru = ""
+        ru = "Зубчатый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Stag's Grounds"
-        ru = ""
+        ru = "Угодья оленя"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Crowned Oak Forest"
-        ru = ""
+        ru = "Лес коронованного дуба"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Elderberry Woods"
-        ru = ""
+        ru = "Бузиновый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Elm Grove"
-        ru = ""
+        ru = "Вязовая роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Black Mole Woods"
-        ru = ""
+        ru = "Лес чёрного крота"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Brookwood"
-        ru = ""
+        ru = "Ручейный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Springwood"
-        ru = ""
+        ru = "Родниковый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Everwoods"
-        ru = ""
+        ru = "Вечнолесье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Glistening Woods"
-        ru = ""
+        ru = "Блестящий лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Buckthorn Woodlands"
-        ru = ""
+        ru = "Крушиновый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Talloak Wood"
-        ru = ""
+        ru = "Высокодубный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Venomwood"
-        ru = ""
+        ru = "Ядовитый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Verdantwood"
-        ru = ""
+        ru = "Изумрудный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hissing Forests"
-        ru = ""
+        ru = "Шипящие леса"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Eagledown Wood"
-        ru = ""
+        ru = "Орлиный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wise Spruce Woods"
-        ru = ""
+        ru = "Лес мудрой ели"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Red Worm Woods"
-        ru = ""
+        ru = "Лес красных червей"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Fiery Woods"
-        ru = ""
+        ru = "Огненный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Smoldering Woods"
-        ru = ""
+        ru = "Тлеющий лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ember Forest"
-        ru = ""
+        ru = "Лес углей"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Vibrant Grove"
-        ru = ""
+        ru = "Яркая роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Foxfold Forest"
-        ru = ""
+        ru = "Лисий загон"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Somerhurst"
-        ru = ""
+        ru = "Сомерхерст"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Fireander"
-        ru = ""
+        ru = "Фаэрандер"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bloodcut Growth"
-        ru = ""
+        ru = "Кровоточащие заросли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Burnend"
-        ru = ""
+        ru = "Жжёный край"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rustdroop"
-        ru = ""
+        ru = "Ржавый склон"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Blood Woods"
-        ru = ""
+        ru = "Кровавый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Blazing Forest"
-        ru = ""
+        ru = "Пылающий лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Vermillion Woods"
-        ru = ""
+        ru = "Червонный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Crimson Forest"
-        ru = ""
+        ru = "Малиновый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Auburn Woods"
-        ru = ""
+        ru = "Каштановый лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Redwood"
-        ru = ""
+        ru = "Краснолесье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Badger's Covert"
-        ru = ""
+        ru = "Барсучья чаща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Birch Timberland"
-        ru = ""
+        ru = "Берёзовые леса"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Waterwood Forest"
-        ru = ""
+        ru = "Водяной лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Pyrewood"
-        ru = ""
+        ru = "Погребальный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Beatroot Wilds"
-        ru = ""
+        ru = "Свекольные дебри"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bogwood Grove"
-        ru = ""
+        ru = "Болотная роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Yellowleaf's Range"
-        ru = ""
+        ru = "Пределы Жёлтого Листа"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bloodbloom Woods"
-        ru = ""
+        ru = "Лес кровавого цветения"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Redbark Forest"
-        ru = ""
+        ru = "Красноствольный лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Firerock Grove"
-        ru = ""
+        ru = "Огнекаменная роща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Crimson Covert"
-        ru = ""
+        ru = "Багровая чаща"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Sparkleaves"
-        ru = ""
+        ru = "Искролистье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Spine of the World"
-        ru = ""
+        ru = "Хребет мира"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sleeping Giants Back"
-        ru = ""
+        ru = "Спина спящего великана"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Jagged Spires"
-        ru = ""
+        ru = "Зубчатые шпили"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wall of the Gods"
-        ru = ""
+        ru = "Стена богов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dreaded Rocks"
-        ru = ""
+        ru = "Ужасные скалы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rocky Ridge"
-        ru = ""
+        ru = "Скалистый хребет"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Jagged Summit"
-        ru = ""
+        ru = "Зубчатая вершина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Silver Ridge"
-        ru = ""
+        ru = "Серебряный хребет"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Misty Summit"
-        ru = ""
+        ru = "Туманная вершина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Iron Mountains"
-        ru = ""
+        ru = "Железные горы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Goathorns"
-        ru = ""
+        ru = "Козьи рога"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dragonteeth"
-        ru = ""
+        ru = "Драконьи зубы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Highrise"
-        ru = ""
+        ru = "Высокогорье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Eagleflight"
-        ru = ""
+        ru = "Полёт орла"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grimroof"
-        ru = ""
+        ru = "Мрачная крыша"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dunspike"
-        ru = ""
+        ru = "Тёмный шпиль"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dreadhorn"
-        ru = ""
+        ru = "Ужасный рог"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ravensbeak"
-        ru = ""
+        ru = "Вороний клюв"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mount Bulkhead"
-        ru = ""
+        ru = "Гора-бастион"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Cloddheads"
-        ru = ""
+        ru = "Глыбоголовые"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Browslopes"
-        ru = ""
+        ru = "Надбровные скаты"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hero's Fall"
-        ru = ""
+        ru = "Падение героя"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Yawning Gaps"
-        ru = ""
+        ru = "Зияющие разломы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mammothshoulders"
-        ru = ""
+        ru = "Мамонтовы плечи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Swellpike Heights"
-        ru = ""
+        ru = "Высоты Вздутого пика"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bald Crown"
-        ru = ""
+        ru = "Лысая вершина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Cloudcrest"
-        ru = ""
+        ru = "Облачный гребень"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Evermist Mountains"
-        ru = ""
+        ru = "Вечнотуманные горы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Slaughtermount"
-        ru = ""
+        ru = "Гора бойни"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Rift"
-        ru = ""
+        ru = "Разлом"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Thundering Peaks"
-        ru = ""
+        ru = "Громовые пики"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Decayed Heights"
-        ru = ""
+        ru = "Обветшалые высоты"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Glistening Heights"
-        ru = ""
+        ru = "Блестящие высоты"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Deserted Rise"
-        ru = ""
+        ru = "Опустевшая возвышенность"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Vast Rise"
-        ru = ""
+        ru = "Необъятная возвышенность"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Moonlit Peaks"
-        ru = ""
+        ru = "Лунные пики"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Ashen Pinnacle"
-        ru = ""
+        ru = "Пепельный шпиль"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Bare Peaks"
-        ru = ""
+        ru = "Голые пики"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Shadow Mountains"
-        ru = ""
+        ru = "Теневые горы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grimestone Peaks"
-        ru = ""
+        ru = "Мрачнокаменные пики"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Brimstone Shoulders"
-        ru = ""
+        ru = "Серные плечи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Iron Peaks"
-        ru = ""
+        ru = "Железные пики"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Crackrock Peaks"
-        ru = ""
+        ru = "Тресканокаменные пики"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Giant's Castles"
-        ru = ""
+        ru = "Замки великана"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Deadstone Peaks"
-        ru = ""
+        ru = "Мертвокаменные пики"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Narrowfoot Tops"
-        ru = ""
+        ru = "Вершины узкой стопы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Thunderstruck Summit"
-        ru = ""
+        ru = "Поражённая громом вершина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Chincliffs"
-        ru = ""
+        ru = "Подбородочные утёсы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Neverending Ridge"
-        ru = ""
+        ru = "Бесконечный хребет"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Moaning Mountains"
-        ru = ""
+        ru = "Стонущие горы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Savage Summit"
-        ru = ""
+        ru = "Дикая вершина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Snapback Mountains"
-        ru = ""
+        ru = "Горы отдачи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Weston Range"
-        ru = ""
+        ru = "Вестонский хребет"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Cloud Heights"
-        ru = ""
+        ru = "Облачные высоты"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Cristies"
-        ru = ""
+        ru = "Кристи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Karwinn Peak"
-        ru = ""
+        ru = "Пик Карвинна"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Goldmist Rise"
-        ru = ""
+        ru = "Золототуманная возвышенность"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Topteeth"
-        ru = ""
+        ru = "Верхние зубы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hightooth Peaks"
-        ru = ""
+        ru = "Высокозубые пики"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Whitestone Highlands"
-        ru = ""
+        ru = "Белокаменное нагорье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mount Rigid"
-        ru = ""
+        ru = "Суровая гора"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sky Hunt Slopes"
-        ru = ""
+        ru = "Скаты небесной охоты"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Whitebear Rise"
-        ru = ""
+        ru = "Возвышенность белого медведя"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Arngeir's Apex"
-        ru = ""
+        ru = "Вершина Арнгейра"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Coldspear Tips"
-        ru = ""
+        ru = "Острия холодных копий"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Powdered Crown"
-        ru = ""
+        ru = "Порошковая корона"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sharpdrop Ridge"
-        ru = ""
+        ru = "Хребет крутого обрыва"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Totos"
-        ru = ""
+        ru = "Тото"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mount Rake"
-        ru = ""
+        ru = "Гора-грабли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Tempest's Rest"
-        ru = ""
+        ru = "Приют бури"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mount Knotstone"
-        ru = ""
+        ru = "Гора Узловатый Камень"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gray Fangs"
-        ru = ""
+        ru = "Серые клыки"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Devil's Claws"
-        ru = ""
+        ru = "Когти дьявола"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Kilgore Range"
-        ru = ""
+        ru = "Хребет Килгора"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Cloudmaker"
-        ru = ""
+        ru = "Творец облаков"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "White Waste"
-        ru = ""
+        ru = "Белая пустошь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Frozen Plains"
-        ru = ""
+        ru = "Мёрзлые равнины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sea of Snow"
-        ru = ""
+        ru = "Море снега"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "White Wilderness"
-        ru = ""
+        ru = "Белая глушь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Silver Plains"
-        ru = ""
+        ru = "Серебряные равнины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Howling Wastes"
-        ru = ""
+        ru = "Воющие пустоши"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Silver Flats"
-        ru = ""
+        ru = "Серебряные низины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Frozen North"
-        ru = ""
+        ru = "Студёный Север"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "World's Rim"
-        ru = ""
+        ru = "Край света"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Coldend"
-        ru = ""
+        ru = "Студёный край"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Wintermore"
-        ru = ""
+        ru = "Зимний простор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Icemark"
-        ru = ""
+        ru = "Ледяная марка"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Spikewind"
-        ru = ""
+        ru = "Колючий ветер"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Iceblade Dale"
-        ru = ""
+        ru = "Долина ледяного клинка"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Silversand Hold"
-        ru = ""
+        ru = "Серебрянопесчаная твердыня"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Frostfold"
-        ru = ""
+        ru = "Морозный загон"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Icehenge"
-        ru = ""
+        ru = "Ледяной хендж"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Frozen Burrows"
-        ru = ""
+        ru = "Мёрзлые норы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Aurora Flats"
-        ru = ""
+        ru = "Низины сияния"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Frostfinger's Realm"
-        ru = ""
+        ru = "Владения Морозного Пальца"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Nevermelting Hold"
-        ru = ""
+        ru = "Неоттаивающая твердыня"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Pale Expanse"
-        ru = ""
+        ru = "Бледный простор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Desert of Mirrors"
-        ru = ""
+        ru = "Пустыня зеркал"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Ghostly Plains"
-        ru = ""
+        ru = "Призрачные равнины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Chillwind Flatlands"
-        ru = ""
+        ru = "Равнины стылого ветра"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Glazed Valley"
-        ru = ""
+        ru = "Застекленевшая долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Howling Desert"
-        ru = ""
+        ru = "Воющая пустыня"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Powder Plains"
-        ru = ""
+        ru = "Порошковые равнины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Snowbank"
-        ru = ""
+        ru = "Снежный наст"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Whitegrave"
-        ru = ""
+        ru = "Белая могила"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Hoary Desert"
-        ru = ""
+        ru = "Седая пустыня"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Edge of the World"
-        ru = ""
+        ru = "Край света"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Heart of Winter"
-        ru = ""
+        ru = "Сердце зимы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Eye of the Cold"
-        ru = ""
+        ru = "Око стужи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Chittering Wastes"
-        ru = ""
+        ru = "Стрекочущие пустоши"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sharpwind Wilds"
-        ru = ""
+        ru = "Дебри резкого ветра"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Skadi"
-        ru = ""
+        ru = "Скади"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Icehowl"
-        ru = ""
+        ru = "Ледяной вой"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hardwater Plains"
-        ru = ""
+        ru = "Жёстководные равнины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Great Whitewater"
-        ru = ""
+        ru = "Великая белая вода"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Sliding Plains"
-        ru = ""
+        ru = "Скользящие равнины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Crystal Flats"
-        ru = ""
+        ru = "Хрустальные низины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Ghostly Polar"
-        ru = ""
+        ru = "Призрачный Полюс"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bonechill Hold"
-        ru = ""
+        ru = "Твердыня лютой стужи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grandfather Glacier"
-        ru = ""
+        ru = "Ледник Дедушки"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Permafrost"
-        ru = ""
+        ru = "Вечная мерзлота"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Shimmering Wilderness"
-        ru = ""
+        ru = "Мерцающая глушь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Skyless Tundra"
-        ru = ""
+        ru = "Безнебая тундра"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Winterman's Home"
-        ru = ""
+        ru = "Дом Зимнего человека"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Icebound Expanse"
-        ru = ""
+        ru = "Скованный льдом простор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Wailing Icelands"
-        ru = ""
+        ru = "Скорбные ледяные земли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Accursed Iceplains"
-        ru = ""
+        ru = "Проклятые ледяные равнины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Northmark"
-        ru = ""
+        ru = "Нортмарк"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Tablelands"
-        ru = ""
+        ru = "Плоскогорье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Scragglands"
-        ru = ""
+        ru = "Земли Скрагга"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Norshire"
-        ru = ""
+        ru = "Норшир"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Barescrub"
-        ru = ""
+        ru = "Голый кустарник"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Forefathers' Highlands"
-        ru = ""
+        ru = "Нагорье праотцев"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Skyreach"
-        ru = ""
+        ru = "Небесный предел"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Clan's Claim"
-        ru = ""
+        ru = "Родовое владение"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rugged Flats"
-        ru = ""
+        ru = "Пересечённые низины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Northern Clanlands"
-        ru = ""
+        ru = "Северные земли кланов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Northern Reaches"
-        ru = ""
+        ru = "Северные пределы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ragwilds"
-        ru = ""
+        ru = "Лохматые дебри"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Barrens"
-        ru = ""
+        ru = "Пустоши"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ragnar's Range"
-        ru = ""
+        ru = "Хребет Рагнара"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Pagan Heathland"
-        ru = ""
+        ru = "Языческая пустошь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ruffmuir"
-        ru = ""
+        ru = "Раффмюр"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Angbride"
-        ru = ""
+        ru = "Ангбрид"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Baleford"
-        ru = ""
+        ru = "Бейлфорд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bleakwolds"
-        ru = ""
+        ru = "Унылые холмы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Nordlands"
-        ru = ""
+        ru = "Нордланд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Glenmore Barrows"
-        ru = ""
+        ru = "Гленморские курганы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Woldwich"
-        ru = ""
+        ru = "Волдвич"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Kinmere"
-        ru = ""
+        ru = "Кинмир"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Northurst"
-        ru = ""
+        ru = "Нортерст"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Norenford"
-        ru = ""
+        ru = "Норенфорд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Holmburn"
-        ru = ""
+        ru = "Хольмберн"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Dreary Barrens"
-        ru = ""
+        ru = "Тоскливые пустоши"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Frostfire"
-        ru = ""
+        ru = "Морозный огонь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Frostheart"
-        ru = ""
+        ru = "Морозное сердце"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Outer Heavens"
-        ru = ""
+        ru = "Внешние небеса"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Herfiligrheimr"
-        ru = ""
+        ru = "Херфилигрхеймр"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Issfold"
-        ru = ""
+        ru = "Иссфолд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Snarehold"
-        ru = ""
+        ru = "Твердыня-ловушка"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Grimaland"
-        ru = ""
+        ru = "Грималанд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Overland Freehold"
-        ru = ""
+        ru = "Вольная земля Оверленда"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Longbone Flats"
-        ru = ""
+        ru = "Длиннокостные низины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Endaheimr"
-        ru = ""
+        ru = "Эндахеймр"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Brightmoon"
-        ru = ""
+        ru = "Светлая луна"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Irongardr"
-        ru = ""
+        ru = "Иронгардр"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Efstland"
-        ru = ""
+        ru = "Эфстланд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bitterfields"
-        ru = ""
+        ru = "Горькие поля"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ancestor's Counsel"
-        ru = ""
+        ru = "Совет предков"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Whitewalk"
-        ru = ""
+        ru = "Белая тропа"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Augaland"
-        ru = ""
+        ru = "Аугаланд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Radknott"
-        ru = ""
+        ru = "Радкнотт"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Runfold"
-        ru = ""
+        ru = "Рунфолд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Edgeguard"
-        ru = ""
+        ru = "Пограничная стража"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Littvegr"
-        ru = ""
+        ru = "Литтвегр"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Fjalsbjott"
-        ru = ""
+        ru = "Фьялсбьотт"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Kappfold"
-        ru = ""
+        ru = "Каппфолд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Scrublands"
-        ru = ""
+        ru = "Кустарниковые земли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Drylands"
-        ru = ""
+        ru = "Сухие земли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Torched Plains"
-        ru = ""
+        ru = "Выжженные равнины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Red Lowlands"
-        ru = ""
+        ru = "Красные низины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Scorching Shire"
-        ru = ""
+        ru = "Знойный край"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Golden Valley"
-        ru = ""
+        ru = "Золотая долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Southern Steppe"
-        ru = ""
+        ru = "Южная степь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Southmark"
-        ru = ""
+        ru = "Саусмарк"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Scald"
-        ru = ""
+        ru = "Ожог"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bleached Bone Dale"
-        ru = ""
+        ru = "Долина выбеленных костей"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Droughtshire"
-        ru = ""
+        ru = "Засушливый край"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sunpan"
-        ru = ""
+        ru = "Солнечная чаша"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Dryweeds"
-        ru = ""
+        ru = "Сухостои"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Thornvale"
-        ru = ""
+        ru = "Колючая долина"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Bronze Flats"
-        ru = ""
+        ru = "Бронзовые низины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dire Hold"
-        ru = ""
+        ru = "Лютый оплот"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Parcheim"
-        ru = ""
+        ru = "Пархейм"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Smallriver Hold"
-        ru = ""
+        ru = "Твердыня Малой реки"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Razorshrub"
-        ru = ""
+        ru = "Бритвенный куст"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gnarlheim"
-        ru = ""
+        ru = "Нарлхейм"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gritstone"
-        ru = ""
+        ru = "Песчаниковый камень"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Suderos"
-        ru = ""
+        ru = "Судерос"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Suderland"
-        ru = ""
+        ru = "Судерланд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Solsweald"
-        ru = ""
+        ru = "Солсвельд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rustyblade Mesa"
-        ru = ""
+        ru = "Столовая гора Ржавого клинка"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Muskena"
-        ru = ""
+        ru = "Мускена"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Solstein"
-        ru = ""
+        ru = "Зольштайн"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Southwatch"
-        ru = ""
+        ru = "Южный дозор"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sunreach"
-        ru = ""
+        ru = "Солнечный предел"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sandshear"
-        ru = ""
+        ru = "Песчаные ножницы"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Skauna"
-        ru = ""
+        ru = "Скауна"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Caskain"
-        ru = ""
+        ru = "Каскайн"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Maraman"
-        ru = ""
+        ru = "Мараман"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Jundland"
-        ru = ""
+        ru = "Джундланд"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Borderlands"
-        ru = ""
+        ru = "Пограничные земли"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Ashwild"
-        ru = ""
+        ru = "Пепельные дебри"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sanguine Frontier"
-        ru = ""
+        ru = "Кровавый рубеж"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Sly Barrens"
-        ru = ""
+        ru = "Лукавые пустоши"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Glassreach"
-        ru = ""
+        ru = "Стеклянный предел"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Hackenborne"
-        ru = ""
+        ru = "Хакенборн"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Ash Flats"
-        ru = ""
+        ru = "Пепельные низины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Croakstone"
-        ru = ""
+        ru = "Квакающий камень"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Craterhold"
-        ru = ""
+        ru = "Кратерная твердыня"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gizzarden"
-        ru = ""
+        ru = "Гиззарден"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Outwood"
-        ru = ""
+        ru = "Внешний лес"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Barrelweeds"
-        ru = ""
+        ru = "Бочкотравье"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sunsteppe Way"
-        ru = ""
+        ru = "Путь Солнечной степи"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Rork's Grift"
-        ru = ""
+        ru = "Расщелина Рорка"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Stirges Valley"
-        ru = ""
+        ru = "Долина кровососов"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Downmesa"
-        ru = ""
+        ru = "Нижняя меса"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Tan"
-        ru = ""
+        ru = "Бурая пустошь"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Silver Sands"
-        ru = ""
+        ru = "Серебряные пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dead Sands"
-        ru = ""
+        ru = "Мёртвые пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Golden Flats"
-        ru = ""
+        ru = "Золотые низины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Timeless Sands"
-        ru = ""
+        ru = "Безвременные пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Glittering Sands"
-        ru = ""
+        ru = "Сверкающие пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Scorching Desert"
-        ru = ""
+        ru = "Знойная пустыня"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Emptiness"
-        ru = ""
+        ru = "Пустота"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Burning Barrens"
-        ru = ""
+        ru = "Горящие пустоши"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Southern Sands"
-        ru = ""
+        ru = "Южные пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dusty Desert"
-        ru = ""
+        ru = "Пыльная пустыня"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sea of Sand"
-        ru = ""
+        ru = "Море песка"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Land of the Sun"
-        ru = ""
+        ru = "Земля Солнца"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Great Desert"
-        ru = ""
+        ru = "Великая пустыня"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Neverending Sands"
-        ru = ""
+        ru = "Бесконечные пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Southern Reach"
-        ru = ""
+        ru = "Южный предел"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Mumbling Sands"
-        ru = ""
+        ru = "Бормочущие пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Whispering Sands"
-        ru = ""
+        ru = "Шепчущие пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Shifting Sands"
-        ru = ""
+        ru = "Зыбучие пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Moaning Sands"
-        ru = ""
+        ru = "Стонущие пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Sparkling Sands"
-        ru = ""
+        ru = "Искрящиеся пески"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Glistening Flats"
-        ru = ""
+        ru = "Блестящие низины"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Dry Wastes"
-        ru = ""
+        ru = "Сухие пустоши"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "The Lost Oasis"
-        ru = ""
+        ru = "Затерянный оазис"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Green Shallows"
-        ru = ""
+        ru = "Зелёные отмели"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Emerald Bassin"
-        ru = ""
+        ru = "Изумрудный бассейн"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Pearl of the South"
-        ru = ""
+        ru = "Жемчужина Юга"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Fruitful Shallows"
-        ru = ""
+        ru = "Плодородные отмели"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Springs of Life"
-        ru = ""
+        ru = "Источники жизни"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Gift of God"
-        ru = ""
+        ru = "Дар Божий"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Prophet's Salvation"
-        ru = ""
+        ru = "Спасение пророка"
     }
     // FILE: mod_legends\hooks\config\tactical.nut
     // context: ::Const.Tactical.TerrainEffectTooltip.text
