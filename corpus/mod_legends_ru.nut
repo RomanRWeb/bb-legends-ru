@@ -48175,67 +48175,67 @@ local pairs = [
     // context: roaming_beasts_desert_contract.o.create.m.Name
     {
         en = "Desert Fangs"
-        ru = ""
+        ru = "Клыки пустыни"
     }
     // context: roaming_beasts_desert_contract.o.create.m.DescriptionTemplates
     {
         en = "Amid the burning sands, the gnawed bones of deceased travelers are starting to pile up."
-        ru = ""
+        ru = "Среди раскалённых песков начинают громоздиться обглоданные кости погибших путников."
     }
     // context: roaming_beasts_desert_contract.o.create.m.DescriptionTemplates
     {
         en = "The harsh desert trade routes are being made even more treacherous by hungry desert beasts."
-        ru = ""
+        ru = "Суровые пустынные торговые пути становятся ещё опаснее из-за голодных пустынных зверей."
     }
     // context: roaming_beasts_desert_contract.o.create.m.DescriptionTemplates
     {
         en = "Reports of a new pack of roaming desert predators have left travelers on edge."
-        ru = ""
+        ru = "Сообщения о новой стае бродячих пустынных хищников встревожили путников."
     }
     // context: roaming_beasts_desert_contract.o.create.m.DescriptionTemplates
     {
         en = "Being devoured by ferocious desert beasts was not high on your list of things to do today."
-        ru = ""
+        ru = "Быть сожранным свирепыми пустынными тварями не входило в ваши планы на сегодня."
     }
     // context: roaming_beasts_desert_contract.o.create.m.DescriptionTemplates
     {
         en = "Rumor is that a pack of fierce predators have been ambushing caravans in the desert."
-        ru = ""
+        ru = "Ходят слухи, что стая свирепых хищников устраивает засады на караваны в пустыне."
     }
     // context: roaming_beasts_desert_contract.o.create.m.DescriptionTemplates
     {
         en = "A fierce pack of sand beasts appear to have developed quite a taste for human flesh."
-        ru = ""
+        ru = "Свирепая стая песчаных зверей, похоже, распробовала человечину."
     }
     // context: roaming_beasts_desert_contract.o.create.m.DescriptionTemplates
     {
         en = "The Viziers seek crownling warriors to expend on quelling the sand beast threat."
-        ru = ""
+        ru = "Визири ищут воинов-кроновцев, которых можно бросить на подавление угрозы песчаных зверей."
     }
     // context: roaming_beasts_desert_contract.o.create.m.DescriptionTemplates
     {
         en = "Some kind of unnatural beasts have been haunting the shifting sands."
-        ru = ""
+        ru = "Какие-то неестественные твари терзают зыбучие пески."
     }
     // context: roaming_beasts_desert_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_162.png[/img]{You enter %employer%'s place to find %them_employer% standing over a fancy rug littered with human body parts. %They_employer% looks up at you.%SPEECH_ON%These were beast slayers, allegedly, and now here they are, recovered from the task at which they were directed.%SPEECH_OFF%The Vizier nods and a few helpers come over and roll up the rug. Flesh and guts flop and squeeze together and gush out the sides. The servants tilt the rug up, throw it onto their shoulders and march it out, with one dismembered hand flopping lazily from one end. %employer% claps %their_employer% hands.%SPEECH_ON%In the desert lives my problem, a collection of cruel beasts that are harvesting the locals. I've stared into the Eternal Fires and found guidance to seek a Crownling to help resolve this monstrous issue. Do you, Crownling, find %reward% crowns a suitable allotment to purchase your temporary allegiance?%SPEECH_OFF% | You walk into %employer%'s domicile, but a veritable wall of guards stop you from approaching any closer. %They_employer% stands at the base of a throne with a short staircase descending from it. %They_employer% walks down it with deliberation at every step, coming to the landing. A man looks back at %them_employer%, and the Vizier nods. The man looks back at you and hands you a scroll. It reads that creatures of an undetermined sort are wreaking havoc within the protectorate of %townname%. If you find and destroy said monsters you are to be rewarded in a manner suitable to the task, %reward% crowns. | %employer% is found surrounded by a harem of half-naked women. %They_employer% is holding up a severed hand which, surprisingly, the women seem more fascinated with than disgusted. As %they_employer% sees you, the Vizier drops the hand and wipes %their_employer% hand on the shoulder of one of the women, this time garnering a fair bit of disdain, albeit slavenly muted.\n\n%employer% snaps %their_employer% fingers at a servant who rushes over with a jar of wine. The Vizier sighs and shoos the servant away and snaps %their_employer% fingers once more. A second servant realizes he's been called and comes forward, hurriedly handing you a scroll and speaks its words aloud: monsters have been spotted near %townname% and they are to be destroyed posthaste.\n\n The reward for this is not spoken quite so loudly. Instead, the servant taps the page where a number has been written: %reward% crowns. | %employer% is standing over a map so enormous that it cannot fit on any table, but is instead parceled out and spread across the marbled floor. It seems unnecessary, as a map could be easily contained in proper resolution, but you keep this observation to yourself. The Vizier walks over the paper and points at a location.%SPEECH_ON%Beasts have set upon this part of the realm and are seeing to its destruction in a manner that I have not agreed to. I've more important matters to attend to there.%SPEECH_OFF%%They_employer% points to another area of the map which just looks like a bunch of empty desert. %They_employer% continues.%SPEECH_ON%So I need a man such as yourself, Crownling, to see these roaming monsters. Particular to your success, you will be rewarded %reward% crowns which should be more than suitable.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_162.png[/img]{Вы входите в покои %employer% и застаёте его стоящим над роскошным ковром, усеянным частями человеческих тел. Он поднимает на вас взгляд.%SPEECH_ON%Это были истребители чудовищ, якобы, а теперь вот они — извлечены из дела, на которое их направили.%SPEECH_OFF%Визирь кивает, и несколько помощников подходят, чтобы свернуть ковёр. Плоть и внутренности шлёпаются, сжимаются и хлещут через края. Слуги приподнимают ковёр, взваливают его на плечи и уносят, а с одного конца лениво свисает отрубленная кисть. %employer% хлопает в ладоши.%SPEECH_ON%В пустыне живёт моя проблема — скопище жестоких тварей, которые собирают жатву с местных жителей. Я всматривался в Вечные огни и получил указание найти Кроновца, чтобы помочь разрешить эту чудовищную задачу. Считаете ли вы, Кроновец, %reward% крон достойной платой за вашу временную верность?%SPEECH_OFF% | Вы входите в жилище %employer%, но настоящая стена стражников не подпускает вас ближе. Он стоит у подножия трона, от которого вниз ведёт короткая лестница. Он спускается по ней, размеренно ступая на каждой ступени, и останавливается на площадке. Какой-то человек оглядывается на него, и визирь кивает. Человек поворачивается к вам и протягивает свиток. В нём написано, что существа неопределённого вида бесчинствуют в пределах протектората %townname%. Если вы найдёте и уничтожите этих монстров, вам заплатят сообразно задаче — %reward% крон. | Вы застаёте %employer% в окружении гарема полуголых женщин. Он держит отрубленную кисть, которая, как ни странно, скорее восхищает женщин, чем отвращает. Завидев вас, визирь роняет кисть и вытирает руку о плечо одной из женщин, на сей раз снискав изрядную долю презрения, хотя и приглушённого рабской покорностью.\n\n%employer% щёлкает пальцами, и слуга подбегает с кувшином вина. Визирь вздыхает, отсылает слугу прочь и снова щёлкает пальцами. Второй слуга понимает, что позвали его, подходит, поспешно вручает вам свиток и зачитывает вслух: возле %townname% замечены монстры, и с ними надлежит разобраться без промедления.\n\n Слуга произносит награду не так громко. Вместо этого он указывает на страницу, где написано число: %reward% крон. | %employer% стоит над картой, столь огромной, что она не помещается ни на один стол, а разложена по мраморному полу кусками. Это кажется излишним — карту вполне можно было бы уместить в должном масштабе, — но своё наблюдение вы оставляете при себе. Визирь расхаживает по бумаге и указывает на одно место.%SPEECH_ON%Твари напали на эту часть владений и разрушают её образом, на который я не давал согласия. Там у меня есть дела поважнее.%SPEECH_OFF%Он указывает на другой участок карты, выглядящий просто как скопление пустой пустыни. Он продолжает.%SPEECH_ON%Так что мне нужен человек вроде вас, Кроновец, чтобы разобраться с этими бродячими монстрами. В случае успеха вы получите %reward% крон, что должно быть более чем достойно.%SPEECH_OFF%}"
     }
     // context: roaming_beasts_desert_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_162.png[/img]{%employer% is already outside %their_employer% palace when you return. %They_employer% has a few men in silken garb standing at %their_employer% side. When you deposit the hyenas' corpses, these men hurry the bodies away. The Vizier remains with a few guards at %their_employer% sides. %They_employer% snaps %their_employer% fingers and a servant hands you a chest of crowns. The Vizier nods.%SPEECH_ON%Well done, Crownling. We shall make good use of these parcels which you have delivered in good time.%SPEECH_OFF%Parcels? You thought you were here to help solve a monster menace. As guards hurry you out of the square, you eye one of the wise men using a protractor to start making measurements while another man sets up a pedestal and begins to paint. | %employer% stands at %their_employer% door, though you are kept at a good distance. %Their_employer% servants, instead, are the ones to greet you. They take the hyena scalps and loft them into silvered wheelbarrows. The servants scamper the goods back across the yard and disappear just as soon as they came. The Vizier whistles like a hawk bearing down on its prey. You twitch for a second, but all that comes is another pair of servants carrying a trove of crowns. One looks to the sky as he recites.%SPEECH_ON%Crownling, this job, you have done well, see to the chest, and you will find your purse swell.%SPEECH_OFF%The servant clicks his tongue and looks down, grinning wildly.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_162.png[/img]{%employer% уже стоит снаружи своего дворца, когда вы возвращаетесь. Рядом с ним несколько мужчин в шёлковых одеждах. Когда вы сваливаете туши гиен, эти люди поспешно уносят тела. Визирь остаётся с несколькими стражниками по бокам. Он щёлкает пальцами, и слуга вручает вам сундук с кронами. Визирь кивает.%SPEECH_ON%Отлично сделано, Кроновец. Мы славно воспользуемся этими посылками, которые вы доставили в срок.%SPEECH_OFF%Посылками? Вы думали, что пришли сюда помочь справиться с нашествием монстров. Пока стражники торопливо выводят вас с площади, вы замечаете, как один из мудрецов с помощью транспортира начинает измерения, а другой устанавливает пьедестал и принимается рисовать. | %employer% стоит в дверях своего дома, но вас держат на почтительном расстоянии. Вместо него вас приветствуют его слуги. Они забирают скальпы гиен и сваливают их в посеребрённые тачки. Слуги торопливо увозят товар через двор и исчезают так же быстро, как появились. Визирь свистит, словно ястреб, пикирующий на добычу. Вы вздрагиваете на миг, но появляются лишь ещё двое слуг с грудой крон. Один из них смотрит в небо, декламируя.%SPEECH_ON%Кроновец, с этой работой вы справились отлично; загляните в сундук и увидите, как ваш кошель разбух.%SPEECH_OFF%Слуга цокает языком, опускает глаза и широко ухмыляется.}"
     }
     // context: roaming_beasts_desert_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_162.png[/img]{%employer% welcomes you into %their_employer% throne room. It is filled to the brim with what looks like very important people, yet you are brought in anyway. Pausing briefly because you're not sure if the crowd can take it, you shrug and then spill out the nachzehrers' remains. The froth of blood and guts and heads puddles across the floor, but not a peep comes from the onlookers.\n\nAll you can hear is the soft steps of the Vizier walking over. %They_employer% stares at the remains, hands clasped before %them_employer% like some scientist, then %they_employer% snaps %their_employer% fingers and a horde of servants come over and clean up the mess. One man with a quill pen and papers makes notations. When all is said and done the Vizier returns to %their_employer% throne and sits in silence. The only other sound you hear is the chinky-chank of a treasure chest being dragged over. All %reward% crowns are handed to you as promised, then you are quietly urged to leave the room.\n\n Looking back, you see the crowd return their attention to the Vizier who starts into prayers. | A man stops you outside %employer%'s room. He has with him a few scrawny men with quill pens and ledgers. They descend upon your collection of nachzehrers and make attributions accordingly to their papers. Each one finishes and tears the page away and hands it to the first man who compares his notes. Satisfied, he hands you a purse of %reward% crowns.%SPEECH_ON%May your road be ever gilded, Crownling.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_162.png[/img]{%employer% приглашает вас в тронный зал. Он до отказа заполнен, по-видимому, очень важными людьми, но вас всё же вводят внутрь. Немного помедлив, не уверенный, выдержит ли толпа, вы пожимаете плечами и вываливаете останки нахцереров. Пенная кровь, внутренности и головы растекаются по полу, но от зевак не слышно ни звука.\n\nСлышны лишь мягкие шаги подходящего визиря. Он разглядывает останки, сцепив руки перед собой, словно учёный, затем щёлкает пальцами, и орда слуг бросается убирать беспорядок. Один человек с пером и бумагами делает пометки. Когда всё закончено, визирь возвращается на трон и садится в тишине. Единственный другой звук — скрип-лязг подтаскиваемого сундука с сокровищами. Вам вручают все %reward% крон, как и обещали, а затем тихо просят покинуть зал.\n\n Оглянувшись, вы видите, как толпа снова обращает внимание на визиря, который начинает молитвы. | У дверей комнаты %employer% вас останавливает какой-то человек. С ним несколько тощих писцов с перьями и журналами. Они набрасываются на вашу коллекцию нахцереров и вносят соответствующие записи в бумаги. Каждый заканчивает, вырывает страницу и передаёт первому мужчине, который сверяет свои заметки. Удовлетворённый, он вручает вам кошель с %reward% кронами.%SPEECH_ON%Пусть путь ваш всегда будет золочёным, Кроновец.%SPEECH_OFF%}"
     }
     // context: roaming_beasts_desert_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_162.png[/img]{You meet with employer in %their_employer% garden. %They_employer% stares at you with a pair of clipping scissors in hand.%SPEECH_ON%I take it the task is completed?%SPEECH_OFF%Nodding, you produce a serpent's head and throw it to the ground. It plops mutely and rolls to the Vizier's foot which slowly moves out of the way. %employer% looks at you sternly.%SPEECH_ON%Theatrics are not necessary, Crownling, it is the completion of the task itself which is suitable in impressing me. My guards will furnish your purse a weight of %reward% crowns, as agreed upon.%SPEECH_OFF% | You drag the serpent skins toward %employer%, but a man wearing a feathered turban stops you. He speaks in what sounds like gibberish, though the occasional word slips through. It seems he is in the employ of the Vizier, and he is taking the serpent's remains. You look to %employer% who nods to confirm that this is what is to happen. %They_employer% also seems to notice the signs of tension on your face as you worry about your payment. %They_employer% speaks loudly and proudly.%SPEECH_ON%Fear not, Crownling, the only snakes here are the ones you have brought to us.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_162.png[/img]{Вы встречаетесь с нанимателем в его саду. Он смотрит на вас, держа в руке садовые ножницы.%SPEECH_ON%Полагаю, дело выполнено?%SPEECH_OFF%Кивнув, вы достаёте голову змея и бросаете её на землю. Она глухо шлёпается и подкатывается к ноге визиря, которая медленно отодвигается. %employer% строго смотрит на вас.%SPEECH_ON%Театральность ни к чему, Кроновец; впечатление на меня производит само выполнение задачи. Мои стражники наполнят ваш кошель на вес %reward% крон, как и договаривались.%SPEECH_OFF% | Вы тащите змеиные шкуры к %employer%, но вас останавливает мужчина в пернатом тюрбане. Он говорит на чём-то вроде тарабарщины, хотя изредка проскакивают понятные слова. Похоже, он служит визирю и забирает останки змеев. Вы смотрите на %employer%, который кивает, подтверждая, что так и должно быть. Он также, кажется, замечает напряжение на вашем лице — вы беспокоитесь об оплате. Он говорит громко и гордо.%SPEECH_ON%Не бойтесь, Кроновец, единственные змеи здесь — те, что вы нам принесли.%SPEECH_OFF%}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\root_out_undead_contract.nut
     // context: root_out_undead_contract.o.create.m.Name
@@ -73140,140 +73140,136 @@ local pairs = [
     // context: legend_hunting_demon_alps_contract.create.m.Name
     {
         en = "Ending the Terror Demon (Legendary)"
-        ru = ""
+        ru = "Конец демону ужаса (Легендарный)"
     }
     // context: legend_hunting_demon_alps_contract.create.m.DescriptionTemplates
     {
         en = "Alps are nightmares made flesh, yet they can be beaten. These reports though... sound downright demonic."
-        ru = ""
+        ru = "Демоны-альпы — кошмары, обретшие плоть, но их можно одолеть. Однако эти сообщения... звучат поистине демонически."
     }
     // context: legend_hunting_demon_alps_contract.create.m.DescriptionTemplates
     {
         en = "Beware these souldrinkers, for they are cunning and elusive, wreathed in the flames of hell."
-        ru = ""
+        ru = "Остерегайтесь этих пожирателей душ: они хитры и неуловимы, окутаны пламенем ада."
     }
     // context: legend_hunting_demon_alps_contract.create.m.DescriptionTemplates
     {
         en = "Flamewalkers are creatures of darkness and despair, their very touch draining the life force from their victims."
-        ru = ""
+        ru = "Пламенные странники — создания тьмы и отчаяния; одно их прикосновение высасывает жизненную силу из жертв."
     }
     // context: legend_hunting_demon_alps_contract.start.names
     {
         en = "demons"
-        ru = ""
+        ru = "демоны"
     }
     // context: legend_hunting_demon_alps_contract.start.names
     {
         en = "dreameaters"
-        ru = ""
+        ru = "пожиратели снов"
     }
     // context: legend_hunting_demon_alps_contract.start.names
     {
         en = "souldrinkers"
-        ru = ""
+        ru = "пожиратели душ"
     }
     // context: legend_hunting_demon_alps_contract.start.names
     {
         en = "deathstalkers"
-        ru = ""
+        ru = "вестники смерти"
     }
     // context: legend_hunting_demon_alps_contract.start.names
     {
         en = "soulblights"
-        ru = ""
+        ru = "губители душ"
     }
     // context: legend_hunting_demon_alps_contract.start.names
     {
         en = "flamewalkers"
-        ru = ""
+        ru = "пламенные странники"
     }
     // context: legend_hunting_demon_alps_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
-        // "End the demons stalking " + this.Contract.m.Home.getName() + " at night"
         mode = "pattern"
-        en = "End the demons stalking <this.Contract.m.Home.getName()> at night"
-        ru = ""
+        en = "End the demons stalking <home:str> at night"
+        ru = "Покончить с демонами, преследующими <home> по ночам"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_68.png[/img]{The height of %employer%'s keep gives an impressive view of the surrounding country. From up here you could imagine yourself as lord of all you survey. Unfortunately, all you survey is not worth much. The people below you look haggard and sleep deprived. They shamble along like walking corpses, between burned out houses and blackened fields. A woman is howling in the distance, holding charred remains in a small blanket. %employer% joins you at the bannister and sighs heavily at the sight before you. He looks across the horizon for a time, like a stern man thinking through intense emotions. At last he speaks, a deep gruff voice in soft low tones. %SPEECH_ON%You look upon my father's lands. He carved this keep out of the raw earth, raised up a whole town for his kin. Then the night terrors came, in blood and fire they destroyed his dream. When he fought back, they destroyed him too.%SPEECH_OFF%The pain is obvious on %employer%'s face, but he turns away from the thought and towards you with iron determination. %SPEECH_ON%So, dream hunter, your arrival here so soon after the demons must not be a coincidence. I suppose you must have tracked the terrors here, in search of coin no doubt? Well, you shall have it. %SPEECH_OFF% His huge hand slaps you on the shoulder and he smiles as if finding dark humour in the situation. %SPEECH_ON% The nightmares have taken so much from me already, it seems only fitting that the rest should be taken by a dream hunter. If you return with a demon head, I will empty my coffers to you.%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_68.png[/img]{С высоты крепости %employer% открывается внушительный вид на окрестности. Отсюда можно вообразить себя владыкой всего, что видишь. Увы, всё, что вы видите, немного стоит. Люди внизу выглядят измождёнными и не выспавшимися. Они бредут, словно ходячие мертвецы, между выгоревшими домами и почерневшими полями. Вдалеке воет женщина, держа в маленьком одеяле обгоревшие останки. %employer% подходит к вам к перилам и тяжело вздыхает при виде открывшегося. Он некоторое время смотрит на горизонт, словно суровый человек, переживающий сильные чувства. Наконец он говорит — глубоким хриплым голосом, тихо и негромко. %SPEECH_ON%Вы смотрите на земли моего отца. Он вырубил эту крепость из голой земли, возвёл целый город для своих родичей. А потом пришли ночные ужасы и в крови и огне разрушили его мечту. Когда он дал им отпор, они уничтожили и его.%SPEECH_OFF%Боль очевидна на лице %employer%, но он отворачивается от этих мыслей и обращается к вам с железной решимостью. %SPEECH_ON%Итак, охотник за снами, ваш приход сюда вскоре после демонов не может быть совпадением. Полагаю, вы выследили ужасы до этих мест — несомненно, в поисках монеты? Что ж, вы её получите. %SPEECH_OFF% Его огромная рука хлопает вас по плечу, и он улыбается, словно находя в ситуации мрачную шутку. %SPEECH_ON% Кошмары уже отняли у меня так много, что, пожалуй, уместно, если остальное у меня заберёт охотник за снами. Если вернётесь с головой демона, я опустошу для вас свою казну.%SPEECH_OFF% }"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{How many crowns can you muster? | And how many coins are in that coffer? | What is the total? | How much is left?}"
-        ru = ""
+        ru = "{Сколько крон вы можете собрать? | И сколько монет в этой казне? | Какова общая сумма? | Сколько осталось?}"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{This doesn't sound like mercenary work. | This doesn't sound like our kind of work. | That's not the kind of work we're looking for.}"
-        ru = ""
+        ru = "{Это не похоже на наёмную работу. | Это не похоже на нашу работу. | Это не та работа, которую мы ищем.}"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Title
     {
         en = "Near %townname%..."
-        ru = ""
+        ru = "Рядом с %townname%..."
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_71.png[/img]{As you walk past the smouldering ruins of a farmhouse, you notice a young teenage girl curled up in a burned out doorway. She stares into the middle distance, seemingly through you, not at you. %randombrother% walks up and asks if she knows where to find those that did this. The girl keeps looking through you, but speaks softly through cracked lips. %SPEECH_ON%You don't find them. They find you. There is no hiding. Every night they come, and every night they take someone. %SPEECH_OFF% %randombrother% asks if there is anything the girl needs, but she has gone silent and will say no more. | While you're checking your map and getting a lay of the land, %randombrother% comes up with a little girl at his side. She looks barely old enough to talk, and yet it clear she want's to tell you something. You bend down and she whispers in your ear.%SPEECH_ON%They mostly come at night, mostly.%SPEECH_OFF%. With that she turns and runs off into a burned out orchard, cackling with fiendish glee. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_71.png[/img]{Проходя мимо тлеющих руин фермерского дома, вы замечаете юную девушку, свернувшуюся в выгоревшем дверном проёме. Она смотрит в пространство, словно сквозь вас, а не на вас. %randombrother% подходит и спрашивает, знает ли она, где найти тех, кто это сделал. Девушка всё так же смотрит сквозь вас, но тихо говорит потрескавшимися губами. %SPEECH_ON%Вы их не находите. Они находят вас. Укрыться невозможно. Каждую ночь они приходят, и каждую ночь забирают кого-то. %SPEECH_OFF% %randombrother% спрашивает, нужно ли девушке что-нибудь, но она замолкает и больше не произносит ни слова. | Пока вы сверяетесь с картой и осматриваете местность, %randombrother% подходит с маленькой девочкой рядом. Она выглядит едва ли достаточно взрослой, чтобы говорить, и всё же ясно, что она хочет вам что-то сказать. Вы наклоняетесь, и она шепчет вам на ухо.%SPEECH_ON%Они в основном приходят ночью, в основном.%SPEECH_OFF%. С этими словами она разворачивается и убегает в выгоревший сад, хихикая с дьявольским весельем. }"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Keep your eyes peeled. | We need to be ready for this. | Stay awake, people.}"
-        ru = ""
+        ru = "{Не спускайте глаз. | Нам нужно быть к этому готовыми. | Не спите, люди.}"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_demonalp.png[/img]{%randombrother% hurriedly comes to your side.%SPEECH_ON%Something's moving just yonder.%SPEECH_OFF%You take your eyes to the perimeter of the patrol. Whatever it is, it's not moving so much as slipping over the ground. It looks like a bloody skinned deer pacing backwards and its eyes leave streams of jet black behind as though to etch horror itself over the earth. You tell the men to grab their weapons. | Assessing your map by a torchlight, you suddenly see a black shape bounding through the darkness. It is a mess of limbs cartwheeling over the earth, flailing forward with unseemly speed. It stalks as low as a snake, yet you hear the choking snarl of someone dying in their sleep. You order the men to arms. | A dark red shape stalks the rim of the company's patrol. It crouches in the tall grass and stares at the company. Finally, you walk forward and hold your arms out and close your eyes. Immediately, %randombrother% calls out.%SPEECH_ON%Sir get back! Sir, oh by the gods there are more!%SPEECH_OFF%You open your eyes and nod. Finally, they've come.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_demonalp.png[/img]{%randombrother% поспешно подходит к вам.%SPEECH_ON%Там что-то движется.%SPEECH_OFF%Вы переводите взгляд на край патруля. Что бы это ни было, оно не столько движется, сколько скользит над землёй. Оно похоже на окровавленного ободранного оленя, пятящегося задом наперёд, а его глаза оставляют за собой струи чёрного, словно вырезая сам ужас на земле. Вы велите людям взяться за оружие. | Разглядывая карту при свете факела, вы внезапно видите чёрный силуэт, скачущий сквозь тьму. Это мешанина конечностей, кувыркающаяся по земле и несущаяся вперёд с непристойной скоростью. Оно крадётся низко, как змея, но вы слышите сдавленный рык кого-то, умирающего во сне. Вы приказываете людям взяться за оружие. | Тёмно-красный силуэт бродит по краю патруля компании. Он присел в высокой траве и смотрит на компанию. Наконец вы выходите вперёд, разводите руки и закрываете глаза. Тотчас же %randombrother% кричит.%SPEECH_ON%Сэр, назад! Сэр, о боги, их тут больше!%SPEECH_OFF%Вы открываете глаза и киваете. Наконец-то они пришли.}"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_demonalp_dead.png[/img]{The monsters are slain. You take your sword and hack into one's neck. The blade cuts through with complete ease and the head lolls off into the grass. Its eyesockets are barren and concave. There's nothing inside, no flesh, no muscle. Whatever. You tell the men to get ready for a return march to %employer%. | The demons lay in the grass and though you know you saw them hurt, their flesh seems to have healed over and they seem more slain by your resilience than any weapon. You take your sword to saw a head off, only to find the blade slides right through the skin and the neckhole puckers closed. You stab the body a few times, twisting the blade to rend the flesh unmendable. Sinews slither briefly before coming to rest in the wound's hole. Not sure what to make of that, you shovel the head into a bag and tell the men ready a return to %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_demonalp_dead.png[/img]{Чудовища убиты. Вы берёте меч и рубите шею одного из них. Клинок проходит с полной лёгкостью, и голова откатывается в траву. Глазницы пусты и вогнуты. Внутри ничего нет — ни плоти, ни мышц. Неважно. Вы велите людям готовиться к обратному маршу к %employer%. | Демоны лежат в траве; хотя вы уверены, что видели, как им было больно, их плоть, кажется, затянулась, и победила их скорее ваша стойкость, чем оружие. Вы пытаетесь отпилить голову мечом, но клинок проходит прямо сквозь кожу, а отверстие на шее сжимается. Вы несколько раз вонзаете клинок в тело, проворачивая его, чтобы сделать плоть неисцелимой. Сухожилия на миг извиваются, а затем замирают в ране. Не зная, что и думать, вы засовываете голову в мешок и велите людям готовиться к возвращению к %employer%.}"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Payment awaits."
-        ru = ""
+        ru = "Плата ждёт."
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%employer% asks to see the demon's remains. You take it out of the bag. The flesh has deflated and you hold the head more like a scalp than a skull. %employer% reaches out to touch it and the demon skin twists away like fire made solid. He asks how they fought %SPEECH_ON% Like the brimstone of hell itself, I pray we need not see another so brutal %SPEECH_OFF%The man nods slowly.%SPEECH_ON% That is a prayer I can second. Well, I am a man of my word, my treasury is yours%SPEECH_OFF% | You dump the alp's head onto %employer%'s desk. It flops over the wood until its maw rests wide, its emptied eyesockets drooping sadly at the world above. %employer% takes a fire iron and fishes around the skull before hanging its shapelessness in the air.%SPEECH_ON%What an awful thing this is. I should let you know that many folks came to me just hours ago stating they'd visions of fields being bathed in a glorious light. Like they'd dreamt the renewal of the world whole. So I don't know if every last one of these monsters is gone, but it seems %townname%'s plight has been well taken care of. I'll see to it that you get your reward as promised.%SPEECH_OFF% | %employer% meets you in his room and laughs at the knapsack you've brought. He shakes his head as he pours a drink.%SPEECH_ON%You need not show me that foul thing's face, sellsword. It visited me just hours ago, while I was sitting right there writing notes, an intrusion that was a dream, a sight of its death as though its spirit had been severed from mine and I was forced to see it go. And in its leaving I saw you standing there, sword in hand, victorious..%SPEECH_OFF%You nod and ask if you looked good. He laughs.%SPEECH_ON%You looked a slayer of worlds, certainly a slayer of that creature's world and, I must fear, perhaps a bit of mine as well. Stolen, permanently. Well, no matter, I as a man whole or a man sundered, I've promised you a good pay and here it is.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{%employer% просит показать останки демона. Вы достаёте их из мешка. Плоть опала, и голову вы держите скорее как скальп, чем как череп. %employer% тянется коснуться её, и демоническая кожа отпрядывает, словно огонь, ставший твёрдым. Он спрашивает, как они сражались.%SPEECH_ON% Словно сама сера ада; молюсь, чтобы нам не довелось увидеть ещё одного такого жестокого.%SPEECH_OFF%Мужчина медленно кивает.%SPEECH_ON% Эту молитву я готов поддержать. Что ж, я человек слова, моя казна ваша.%SPEECH_OFF% | Вы вываливаете голову альпа на стол %employer%. Она шлёпается на дерево и замирает с разинутой пастью, а опустевшие глазницы печально свисают к миру наверху. %employer% берёт кочергу и ковыряет ею в черепе, а затем подвешивает бесформенный ком в воздухе.%SPEECH_ON%Что за мерзкая тварь. Должен вам сказать, что всего несколько часов назад ко мне пришло множество людей с рассказами о видениях, где поля омыты славным светом. Словно им приснилось обновление всего мира. Так что я не знаю, все ли эти чудовища до последнего истреблены, но, похоже, беда %townname% как следует улажена. Я позабочусь о том, чтобы вы получили обещанную награду.%SPEECH_OFF% | %employer% встречает вас в своей комнате и смеётся, глядя на принесённый вами вещевой мешок. Он качает головой, наливая напиток.%SPEECH_ON%Можете не показывать мне лицо этой мерзкой твари, наёмник. Она навестила меня всего несколько часов назад, когда я сидел вон там и делал записи; это было вторжение-сон, видение её смерти, словно её дух отсекли от моего, и меня заставили увидеть её уход. А в миг её ухода я увидел вас — вы стояли с мечом в руке, победителем...%SPEECH_OFF%Вы киваете и спрашиваете, хорошо ли выглядели. Он смеётся.%SPEECH_ON%Вы выглядели как сокрушитель миров — уж точно сокрушитель мира этой твари и, боюсь, отчасти моего тоже. Украденного навсегда. Впрочем, неважно: цел я или расколот, я обещал вам хорошую плату, и вот она.%SPEECH_OFF%}"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of unnatural nightmares"
-        ru = ""
+        ru = "Избавил город от неестественных кошмаров"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Saviour of the lands"
-        ru = ""
+        ru = "Спаситель земель"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]{You wager the men have earned themselves a good rest and take a break in %townname%. The men spend the nap in slumbers so deep they might as well be dead. Awaking, the men stretch and yawn. Not a one has a dream or nightmare to speak of, the snooze but a brief touch of oblivion, and a much needed one at that.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]{Вы решаете, что люди заслужили хороший отдых, и устраиваете привал в %townname%. Они спят так глубоко, словно и вовсе мертвы. Проснувшись, люди потягиваются и зевают. Ни у кого нет ни сна, ни кошмара, о котором можно было бы рассказать: короткий сон стал лишь мимолётным прикосновением забвения — и как раз необходимым.}"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "I feel refreshed!"
-        ru = ""
+        ru = "Я чувствую себя отдохнувшим!"
     }
     // context: legend_hunting_demon_alps_contract.createScreens.m.Screens.push().start.bro.improveMood()
     {
         en = "Refreshed from having a great night's sleep"
-        ru = ""
+        ru = "Отдохнул после отличного ночного сна"
     }
     // context: legend_hunting_demon_alps_contract.onPrepareVariables._vars.push()
-    {
-        en = "enemy"
-        ru = ""
-    }
+    // en = "enemy"  // имя переменной шаблона контракта (не отображается)
     // FILE: scripts\contracts\contracts\legend_hunting_greenwood_schrats_contract.nut
     // context: legend_hunting_greenwood_schrats_contract.create.m.Name
     {
@@ -73370,99 +73366,98 @@ local pairs = [
     // context: legend_hunting_mummies_contract.create.m.Name
     {
         en = "The Ancient Dead"
-        ru = ""
+        ru = "Древние мертвецы"
     }
     // context: legend_hunting_mummies_contract.create.m.DescriptionTemplates
     {
         en = "The fleshed dead have been seen roaming the desert, their purpose long since lost to the sands of time."
-        ru = ""
+        ru = "В пустыне видели мертвецов с остатками плоти, чья цель давно утрачена в песках времени."
     }
     // context: legend_hunting_mummies_contract.create.m.DescriptionTemplates
     {
         en = "Amongst the shifting sands, the embalmed dead wander aimlessly, their mummified forms driven by an insatiable thirst for the life they lost centuries ago."
-        ru = ""
+        ru = "Среди зыбучих песков бесцельно бродят бальзамированные мертвецы; их мумифицированные тела движет ненасытная жажда жизни, утраченной века назад."
     }
     // context: legend_hunting_mummies_contract.create.m.DescriptionTemplates
     {
         en = "In the desolate wastes of the desert, the embalmed dead rise from ancient tombs, their preserved forms shuffling endlessly beneath the scorching sun."
-        ru = ""
+        ru = "В пустынных пустошах из древних гробниц поднимаются бальзамированные мертвецы; их сохранённые тела бесконечно бредут под палящим солнцем."
     }
     // context: legend_hunting_mummies_contract.create.m.DescriptionTemplates
     {
         en = "Beneath the burning sun, the embalmed dead roam the desert wastes, their empty eyes fixed on the horizon as they obey a long-forgotten command."
-        ru = ""
+        ru = "Под палящим солнцем бальзамированные мертвецы бродят по пустынным пустошам; их пустые глаза устремлены к горизонту, пока они исполняют давно забытый приказ."
     }
     // context: legend_hunting_mummies_contract.create.m.DescriptionTemplates
     {
         en = "In the desolate expanse of the desert, the embalmed dead march in silent procession, their mummified forms a grim reminder of the ancient curses that lie buried beneath the sand."
-        ru = ""
+        ru = "На пустынных просторах пустыни бальзамированные мертвецы шествуют безмолвной процессией; их мумифицированные тела — мрачное напоминание о древних проклятиях, погребённых под песком."
     }
     // context: legend_hunting_mummies_contract.create.m.DescriptionTemplates
     {
         en = "The desert holds secrets best left undisturbed, for the embalmed dead have recently risen from their ancient tombs to stalk the sands once more."
-        ru = ""
+        ru = "Пустыня хранит тайны, которые лучше не тревожить, ибо бальзамированные мертвецы недавно восстали из древних гробниц, чтобы вновь скитаться по пескам."
     }
     // context: legend_hunting_mummies_contract.create.m.DescriptionTemplates
     {
         en = "Travelers in the desert face a grave threat: the embalmed dead, risen from their ancient crypts to haunt the dunes and prey upon the living with their cursed touch."
-        ru = ""
+        ru = "Путников в пустыне подстерегает страшная угроза — бальзамированные мертвецы, восставшие из древних склепов, чтобы наводить ужас на дюны и губить живых своим проклятым прикосновением."
     }
     // context: legend_hunting_mummies_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
-        // "Hunt down the dead that roam the desert around " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Hunt down the dead that roam the desert around <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Hunt down the dead that roam the desert around <home:str>"
+        ru = "Выследить мертвецов, бродящих по пустыне в окрестностях <home>"
     }
     // context: legend_hunting_mummies_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_162.png[/img]{%employer% sits at a newly furnished table of gold and acacia, every facet is intricately hand carved and detailed, the corners are inlaid with gold and small jewels. On the surface however is more contradictory — a severed arm, roughly cut at the elbow, flops lifelessly on the ornate table.\n %employer% is surrounded by equally curious men who poke and prod at the limb like a child would poke at a dead dog with a stick. One of the servants taps the Vizier on the shoulder, where he promptly recomposes himself to seem as uninterested as possible in the diseased meat that is now emitting bile across his table.%SPEECH_ON%Now Crownling — I do have something quite special for you today. The fleshed dead have been seen in the desert, attacking my land and my servants. They are rarity around here, and one we feel should be dealt with immediately.%SPEECH_OFF%\n %employer% pyramids his fingers and leans back further into his chair, possibly to get as far away from the stench of the quickly festering arm. %employer% coughs and signals a servant to finish. The servant clears their throat and struggles the breathe %SPEECH_ON%On the authority of the...%SPEECH_OFF% He stops and coughs violently, taking a few steps away from the arm that is now dripping bile on the table while a guard carefully skewers it with his spear and takes it away at the full length of it.\n The servant recomposes himself and decides to skip to the important part. %SPEECH_ON%...you will be compensated with %reward% crowns.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_162.png[/img]{%employer% сидит за новым столом из золота и акации: каждая грань искусно вырезана вручную и проработана, углы инкрустированы золотом и мелкими камнями. На столешнице, однако, зрелище куда более противоречивое — отрубленная рука, грубо отрезанная по локоть, безжизненно лежит на роскошном столе.\n %employer% окружён столь же любопытными мужчинами, которые тычут и нажимают на конечность, словно ребёнок, тыкающий палкой в дохлую собаку. Один из слуг трогает визиря за плечо, и тот немедленно берёт себя в руки, стараясь казаться как можно более равнодушным к гниющему мясу, которое уже источает желчь по столу.%SPEECH_ON%Итак, Кроновец — сегодня у меня для вас кое-что особенное. В пустыне видели мертвецов с остатками плоти, нападающих на мои земли и слуг. Здесь они редкость, и, по нашему мнению, с ними следует разобраться немедленно.%SPEECH_OFF%\n %employer% складывает пальцы домиком и ещё сильнее откидывается в кресле, возможно, чтобы убраться подальше от вони быстро гниющей руки. %employer% кашляет и подаёт знак слуге закончить. Слуга прочищает горло и с трудом дышит.%SPEECH_ON%Властью...%SPEECH_OFF% Он замолкает, яростно кашляет и отступает на несколько шагов от руки, которая теперь капает желчью на стол, пока стражник осторожно накалывает её копьём и уносит на всю длину.\n Слуга приходит в себя и решает перейти к главному. %SPEECH_ON%...вы получите %reward% крон.%SPEECH_OFF%}"
     }
     // context: legend_hunting_mummies_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{I'm interested, go on. | Hunting down an enemy like this doesn't come cheap. | This is going to cost you. | Hunting the dead in the desert. What is there not to like. | The %companyname% can help, for the right price.}"
-        ru = ""
+        ru = "{Мне интересно, продолжайте. | Охота на такого врага обойдётся недёшево. | Это вам дорого обойдётся. | Охота на мертвецов в пустыне. Что тут может не понравиться? | %companyname% может помочь за подходящую цену.}"
     }
     // context: legend_hunting_mummies_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{This doesn't sound like our kind of work. | I won't lead the men on a wild goose chase through the desert. | I don't think so. | I say no. The men prefer known enemies of flesh and blood.}"
-        ru = ""
+        ru = "{Это не похоже на нашу работу. | Я не поведу людей на бесплодные поиски по пустыне. | Не думаю. | Я говорю нет. Люди предпочитают известных врагов из плоти и крови.}"
     }
     // context: legend_hunting_mummies_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_161.png[/img]{While tracking footprints across the sands you come upon another set of tracks, considerably more frantic and less purposeful than the ones you have followed thus far. The second set of tracks lead to a half dozen ancient grain silos constructed from mud brick and dry beams of wood.\n\n These structures have been here for some time and are clearly abandoned, signs of fire dot the foundations of where other buildings once stood. In the distance you hear a loud wailing — akin to a spirit or a dozen children crying.\n\n On the approach you notice a conscript covered in blood and gibbering incoherently, still wearing tattered armour and holding their spear as if they were about to fall from a high place. Suddenly noticing your presence the soldier jumps to his feet, hitting their head on the roof of the silo. They scream in pain and roll out of the doorway, bellowing to be left alone.\n\n Panic overtakes them and they thrust at you with their spear — you deftly dodge the clumsy thrust and push them. With a loud snap their spine and skull shatters on the soft sand — killing them near instantly.\n You are losing precious time and the sand is covering the more important set of tracks — you assemble a crude cairn for the body beneath the old silos and move on.\n\n As you leave, the mud brick monoliths stand silent, watching. Perhaps thankful for the company you have left them.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_161.png[/img]{Пока вы идёте по следам через пески, вам попадается другой набор отпечатков — гораздо более лихорадочный и менее осмысленный, чем те, по которым вы шли до сих пор. Второй след ведёт к полудюжине древних зерновых хранилищ из глиняного кирпича и сухих деревянных балок.\n\n Эти строения стоят здесь уже давно и явно заброшены; у оснований, где когда-то стояли другие здания, видны следы огня. Вдалеке слышен громкий вой — словно кричит дух или десяток детей.\n\n Приближаясь, вы замечаете призывника, перепачканного кровью и бессвязно бормочущего; на нём всё ещё рваные доспехи, а копьё он держит так, словно вот-вот упадёт с высоты. Внезапно заметив вас, солдат вскакивает, ударяясь головой о крышу хранилища. Он вскрикивает от боли, выкатывается за порог и ревёт, чтобы его оставили в покое.\n\n Паника овладевает им, и он тычет в вас копьём — вы ловко уклоняетесь от неуклюжего удара и толкаете его. С громким хрустом его позвоночник и череп ломаются на мягком песке, убивая его почти мгновенно.\n Вы теряете драгоценное время, а песок засыпает более важный след; вы складываете грубый курган для тела под старыми хранилищами и идёте дальше.\n\n Уходя, вы оставляете глиняные монолиты молча смотреть вам вслед. Быть может, они благодарны за оставленную им компанию.}"
     }
     // context: legend_hunting_mummies_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_153.png[/img]{After the long journey you finally arrive at the group of undead you have been tracking, curiously, the dead are covered in glistening gold and bronze. Swimming around in circles at the base of a dune the group has clearly become distracted by something nearby or have lost their intended target a few hours ago.\n\n An uneasy feeling builds in your stomach as one by one, the dead form up into a fighting line. Now motionless and attentive, the dead stand ready with their mantles, ear rings and adornments, a size too large, shifting loosely in the wind from their desiccated remains.\n\n A better decorated corpse lets out a mournful howl and the column of dried skin and gold begins to advance.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_153.png[/img]{После долгого пути вы наконец настигаете группу нежити, за которой шли; как ни странно, мертвецы покрыты блестящим золотом и бронзой. Кружа у подножия дюны, группа явно отвлеклась на что-то поблизости или несколько часов назад потеряла намеченную цель.\n\n В животе нарастает нехорошее чувство, когда мертвецы один за другим выстраиваются в боевой порядок. Теперь неподвижные и внимательные, они стоят наготове в своих плащах, серьгах и украшениях, великоватых им, которые свободно колышутся на ветру вокруг их высохших останков.\n\n Лучше украшенный труп издаёт скорбный вой, и колонна из сухой кожи и золота начинает наступать.}"
     }
     // context: legend_hunting_mummies_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_160.png[/img]{As the last of the embalmed are slain their jewelry jingles and chimes as they fall into the soft sand. A nauseating feeling comes over you, as if you have not slept for months or had water for days, your skin feels thinner and your bones creak and pull away at one another. After a few moments the feeling passes and your strength returns.\n\n Your concern now shifts to the dozen or so corpses littering the battlefield. The Vizier wanted proof and you will provide it with more than a mere arm. You find the most resplendent embalmed slumped in a pile and take off the head with a few precise cuts, headdress and all.\n Strapping it to your belt you begin to make the long journey home with your new prize — but not before taking some of the jewelry for the trouble.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_160.png[/img]{Когда последний из бальзамированных убит, их украшения звенят и бренчат, падая в мягкий песок. Вас охватывает тошнотворное чувство, словно вы не спали месяцами или не пили воды днями; кожа кажется тоньше, а кости скрипят и тянутся друг от друга. Через несколько мгновений это проходит, и силы возвращаются.\n\n Теперь ваше внимание переключается на десяток трупов, усеявших поле боя. Визирь хотел доказательство, и вы предоставите его — и не просто руку. Вы находите самого богато украшенного бальзамированного, свалившегося в кучу, и несколькими точными ударами отрубаете голову вместе с головным убором.\n Прикрепив её к поясу, вы отправляетесь в долгий путь домой с новым трофеем — но сначала снимаете часть украшений в счёт хлопот.}"
     }
     // context: legend_hunting_mummies_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_162.png[/img]{You stride into the Vizier's main chamber, dutifully placing the head on the table where the arm once sat. A servant in the far corner with a stained rag lets out a miserable sigh and exits the room. The Vizier inspects the head closely from their seat. %SPEECH_ON%It is done?%SPEECH_OFF% You nod in response.\n At another corner of the room, guards and servants briefly intermingle, swapping money and curses alike. %SPEECH_ON%I have not seen anything like this before crownling — but if the threat is dealt with then you may leave with your reward.%SPEECH_OFF% He motions you to leave and a servant hurriedly drops a pouch of crowns in your hands. A thought crosses your mind that the gold from the headdress was likely worth double than what you were paid.\n Meanwhile, a guard approaches the head and skewers it through the eye socket with their spear, carrying it off to the next room.\n As you begin to leave, you hear a loud curse and a dull thud of flesh on a hard floor, followed by girlish screams of nobles. You take the time to count your coins while eavesdropping on the dramatic events in the next room, then leave once you are satisfied with both.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_162.png[/img]{Вы входите в главный зал визиря и послушно кладёте голову на стол, где раньше лежала рука. Слуга в дальнем углу с испачканной тряпкой испускает жалобный вздох и выходит из комнаты. Визирь внимательно разглядывает голову со своего места. %SPEECH_ON%Всё кончено?%SPEECH_OFF% Вы киваете в ответ.\n В другом углу зала стражи и слуги ненадолго смешиваются, обмениваясь и деньгами, и проклятиями. %SPEECH_ON%Я прежде не видел ничего подобного, Кроновец, но если угроза устранена, можете уходить со своей наградой.%SPEECH_OFF% Он жестом велит вам уйти, и слуга поспешно роняет вам в руки кошель с кронами. Вам приходит в голову, что золото с головного убора, вероятно, стоило вдвое больше, чем вам заплатили.\n Тем временем стражник подходит к голове и накалывает её копьём через глазницу, унося в соседнюю комнату.\n Когда вы собираетесь уходить, раздаётся громкое проклятие и глухой стук плоти о твёрдый пол, а за ним — девичьи крики знати. Вы неспешно пересчитываете монеты, подслушивая драматические события в соседней комнате, и уходите, когда довольны и тем и другим.}"
     }
     // context: legend_hunting_mummies_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the city of the dead"
-        ru = ""
+        ru = "Избавил город от мертвецов"
     }
     // context: legend_hunting_mummies_contract.spawnEnemies.party.::World.FactionManager.getFactionOfType(::Const.FactionType.Zombies).spawnEntity()
     {
         en = "Embalmed"
-        ru = ""
+        ru = "Бальзамированные"
     }
     // context: legend_hunting_mummies_contract.spawnEnemies.party.setDescription()
     {
         en = "Glints of gold and heavy steps serve as a warning to all."
-        ru = ""
+        ru = "Блеск золота и тяжёлые шаги служат предупреждением всем."
     }
     // FILE: scripts\contracts\contracts\legend_hunting_redback_webknechts_contract.nut
     // context: legend_hunting_redback_webknechts_contract.create.m.Name
@@ -73561,149 +73556,148 @@ local pairs = [
     // context: legend_hunting_rock_unholds_contract.create.m.Name
     {
         en = "Hunting a Mountain (Legendary)"
-        ru = ""
+        ru = "Охота на гору (Легендарный)"
     }
     // context: legend_hunting_rock_unholds_contract.create.m.DescriptionTemplates
     {
         en = "Blundering mountains of hatred and rage are devastating the area. These are the largest Unholds you have ever seen."
-        ru = ""
+        ru = "Неуклюжие горы ненависти и ярости опустошают округу. Это самые огромные тролли, каких вы когда-либо видели."
     }
     // context: legend_hunting_rock_unholds_contract.create.m.DescriptionTemplates
     {
         en = "Colossal footsteps shake the earth. Buildings have been shattered, the very landscape torn apart by primal fury."
-        ru = ""
+        ru = "Исполинские шаги сотрясают землю. Здания разрушены, сам ландшафт разорван первобытной яростью."
     }
     // context: legend_hunting_rock_unholds_contract.create.m.DescriptionTemplates
     {
         en = "Rampaging unholds have left a trail of devastation for miles. You can hear their thunderous roars from here."
-        ru = ""
+        ru = "Неистовствующие тролли оставили за собой полосу разрушений на много миль. Их громовые рёвы слышны даже отсюда."
     }
     // context: legend_hunting_rock_unholds_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
-        // "Hunt down the Rock Unholds around " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Hunt down the Rock Unholds around <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Hunt down the Rock Unholds around <home:str>"
+        ru = "Выследить каменных троллей в окрестностях <home>"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{When you enter %employer%'s keep he runs out to greet you, he looks wracked with fear. He has clearly run too fast for his fat lungs and has to catch his breath before burbling out a slew of words.%SPEECH_ON%Thank the gods you came! The mountains have come alive! I have seen it, boulders the size of a house stirring up from their slumber, standing tall like a man and then crushing a horse in a single blow.%SPEECH_OFF% He throws you a huge lump of bluish crystalline rock, %employer% continues on %SPEECH_ON%My best men chopped this off the giant, that stone you hold is its flesh. The beast is so armored that most weapons glance right off. It took four men with axes to carve that tiny chunk off, and as soon as they had finished, the rock grew right back. The beast barely noticed we were there, it crushed three men in a single blow. We fled, and we know not where it hides now. Search the surrounding lands, it is slow and huge, so it should not be hard to track. My tracker tells me you specialise in hunting unholds, so undoubtedly you already have poison with you to stop the creature regenerating. Even so, this beast may be impossible to kill, worse than a dozen unholds. If you do manage to kill a mountain, I will reward you like a king.%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{Когда вы входите в крепость %employer%, он выбегает встречать вас, вид у него измученный страхом. Он явно бежал слишком быстро для своих тучных лёгких и должен перевести дух, прежде чем выпалить череду слов.%SPEECH_ON%Хвала богам, что вы пришли! Горы ожили! Я видел это: валуны размером с дом поднимаются от сна, встают во весь рост, словно человек, и одним ударом сокрушают лошадь.%SPEECH_OFF% Он бросает вам огромный кусок голубоватой кристаллической породы; %employer% продолжает.%SPEECH_ON%Мои лучшие люди откололи это от гиганта — этот камень, что вы держите, и есть его плоть. Тварь настолько бронирована, что большинство оружий отскакивает от неё. Четырём людям с топорами понадобилось немало труда, чтобы отрубить этот жалкий кусок, и как только они закончили, порода тут же отросла обратно. Тварь едва заметила, что мы там были: она раздавила трёх человек одним ударом. Мы бежали и не знаем, где она теперь прячется. Ищите в окрестных землях: она медлительна и огромна, так что выследить её не составит труда. Мой следопыт говорит, что вы специализируетесь на охоте на троллей, так что у вас наверняка уже есть яд, останавливающий регенерацию твари. И всё же эту тварь может быть невозможно убить — она хуже дюжины троллей. Если вам удастся убить гору, я награжу вас по-королевски.%SPEECH_OFF% }"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Fighting mountain giants won't come cheap. | The %companyname% can help for the right price. | Let's talk crowns.}"
-        ru = ""
+        ru = "{Битва с горными гигантами обойдётся недёшево. | %companyname% может помочь за подходящую цену. | Давайте поговорим о кронах.}"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_71.png[/img]{%randombrother% returns from scouting, he has a harrowed look of a man who has passed by death. %SPEECH_ON%I climbed a hill to survey the landscape, couldn't see it in any direction. Then the earth shook something powerful, I was thrown off my feet and slid down the side of the hill, landing in a bush. When I looked back up, the hill was gone and it was walking away.%SPEECH_OFF%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_71.png[/img]{%randombrother% возвращается с разведки с измученным видом человека, повстречавшего смерть. %SPEECH_ON%Я забрался на холм осмотреть окрестности и нигде его не увидел. Потом земля так мощно содрогнулась, что меня сбило с ног и я скатился по склону в кусты. Когда я поднял взгляд, холма уже не было — он уходил прочь.%SPEECH_OFF%.}"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "It can't have gotten far."
-        ru = ""
+        ru = "Оно не могло уйти далеко."
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{The mountain unhold is bent over, it looks for all the world like the rubble of a collapsed castle. Large boulders piled together, with plants growing from between the joins. The rocks shudder and move, grinding together in a horrific low screech. The low pile turns to face you, then stands to its full height, towering above you. It is gnawing on half a cow, and as it sees you approach it burbles a chortle, spraying rancid ichor all over you.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{Горный тролль сгорблен и выглядит точь-в-точь как развалины рухнувшего замка: огромные валуны навалены друг на друга, а между стыками растут растения. Камни вздрагивают и шевелятся, перетираясь с чудовищным низким скрежетом. Груда поворачивается к вам, затем выпрямляется во весь рост, возвышаясь над вами. Он гложет половину коровы, а завидев ваше приближение, издаёт булькающее хихиканье, осыпая вас зловонным ихором.}"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{As you put the men into formation, %shouter% goes running by you and right toward the unholds. He\'s hooting and hollering, his arms flailing like a sea cretin drawn up by the hook. The unholds pause and stare amongst one another. You\'re not sure whether this should be allowed to continue...}",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{As you put the men into formation, %shouter% goes running by you and right toward the unholds. He's hooting and hollering, his arms flailing like a sea cretin drawn up by the hook. The unholds pause and stare amongst one another. You're not sure whether this should be allowed to continue...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{Пока вы строите людей, %shouter% пробегает мимо вас прямо к троллям. Он ухает и кричит, размахивая руками, словно морской уродец, вытащенный на крюке. Тролли замирают и переглядываются. Вы не уверены, стоит ли позволять этому продолжаться...}"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Attack them!"
-        ru = ""
+        ru = "Атакуйте их!"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Options.Text
     {
         // Text = "%shouter% knows what he\'s doing.",
         mode = "pattern"
         en = "%shouter% knows what he's doing."
-        ru = ""
+        ru = "%shouter% знает, что делает."
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{Against your better judgment, you let %shouter% go. He doesn\'t stop for nothing, like he was chasing down a throng of beautiful women undressing just for him. Shockingly, the unholds take a step back. They start to retreat one by one until only a lone giant remains.\n\n%shouter% runs up to its feet like a yapping dog and lets forth some atavistic scream so hoarsely made that you wonder if every ancestor of the earth buried or otherwise had heard it. The unhold slings an arm before its face as though to shield it, then starts stepping back, further and further until it\'s gone! They\'re all gone!}",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{Against your better judgment, you let %shouter% go. He doesn't stop for nothing, like he was chasing down a throng of beautiful women undressing just for him. Shockingly, the unholds take a step back. They start to retreat one by one until only a lone giant remains.\n\n%shouter% runs up to its feet like a yapping dog and lets forth some atavistic scream so hoarsely made that you wonder if every ancestor of the earth buried or otherwise had heard it. The unhold slings an arm before its face as though to shield it, then starts stepping back, further and further until it's gone! They're all gone!}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{Вопреки здравому смыслу вы отпускаете %shouter%. Он не останавливается ни перед чем, словно гонится за толпой прекрасных женщин, раздевающихся ради него одного. Как ни удивительно, тролли отступают на шаг. Они начинают отходить один за другим, пока не остаётся лишь одинокий гигант.\n\n%shouter% подбегает к его ногам, словно тявкающий пёс, и издаёт некий атавистический вопль, столь хриплый, что вы задумываетесь, не услышали ли его все предки земли — погребённые и прочие. Тролль заслоняет лицо рукой, словно прикрываясь, затем начинает отступать — всё дальше и дальше, пока не исчезает! Они все ушли!}"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "And don't come back!"
-        ru = ""
+        ru = "И не возвращайтесь!"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().start.Contract.m.Dude.improveMood()
     {
         en = "Managed to drive off unholds all by himself"
-        ru = ""
+        ru = "Сумел в одиночку прогнать троллей"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{Against your better judgment, you let %shouter% go. He doesn\'t stop for nothing, like he was chasing down a throng of beautiful women undressing just for him. Shockingly, the unholds take a step back. They start to retreat one by one until only a lone giant remains.\n\n%shouter% runs up to its feet like a yapping dog and lets forth some atavistic scream so hoarsely made that you wonder if every ancestor of the earth buried or otherwise had heard it. The unhold slings an arm before its face and then throws it down and swats %shouter% away. The man goes cartwheeling through the air and his screams go with him like a rabbit stolen up by a hawk. His shouts somersault back to earth in an echo of dizzying whoops and he lands with a hardy thud. The giant jiggles with an earthen chuckle. It\'s amusement catches the attention of the departed unholds who all turn around and start to return.}",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{Against your better judgment, you let %shouter% go. He doesn't stop for nothing, like he was chasing down a throng of beautiful women undressing just for him. Shockingly, the unholds take a step back. They start to retreat one by one until only a lone giant remains.\n\n%shouter% runs up to its feet like a yapping dog and lets forth some atavistic scream so hoarsely made that you wonder if every ancestor of the earth buried or otherwise had heard it. The unhold slings an arm before its face and then throws it down and swats %shouter% away. The man goes cartwheeling through the air and his screams go with him like a rabbit stolen up by a hawk. His shouts somersault back to earth in an echo of dizzying whoops and he lands with a hardy thud. The giant jiggles with an earthen chuckle. It's amusement catches the attention of the departed unholds who all turn around and start to return.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_rock_unhold.png[/img]{Вопреки здравому смыслу вы отпускаете %shouter%. Он не останавливается ни перед чем, словно гонится за толпой прекрасных женщин, раздевающихся ради него одного. Как ни удивительно, тролли отступают на шаг. Они начинают отходить один за другим, пока не остаётся лишь одинокий гигант.\n\n%shouter% подбегает к его ногам, словно тявкающий пёс, и издаёт некий атавистический вопль, столь хриплый, что вы задумываетесь, не услышали ли его все предки земли — погребённые и прочие. Тролль заслоняет лицо рукой, затем опускает её и отшвыривает %shouter%. Человек кувыркается в воздухе, и его крик уносится вместе с ним, словно кролик, схваченный ястребом. Его вопли возвращаются на землю эхом головокружительных вскриков, и он приземляется с тяжёлым стуком. Гигант колышется от земляного смеха. Его веселье привлекает внимание ушедших троллей, которые все оборачиваются и начинают возвращаться.}"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "So much for that."
-        ru = ""
+        ru = "Вот и всё на этом."
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().start.List.push().text
     // en = "<this.Contract.m.Dude.getName()> suffers <injury1.getNameOnly()> and <injury2.getNameOnly()>"  // ключ шаблона/цвета
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().start.Contract.m.Dude.worsenMood()
     {
         en = "Failed to drive off unholds all by himself"
-        ru = ""
+        ru = "Не сумел в одиночку прогнать троллей"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_113.png[/img]{The giant lays broken, rocks and shattered crystals strewn across the ground. You order the men to begin hacking apart the body, you have big plans for these remains.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_113.png[/img]{Гигант лежит поверженный, камни и разбитые кристаллы разбросаны по земле. Вы велите людям начать разрубать тело: у вас большие планы на эти останки.}"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Time to get paid."
-        ru = ""
+        ru = "Пора получать плату."
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_113.png[/img]{With the giants slain, you get the men ready for a return to %employer%, but %randombrother% fetches your attention with a bit of quiver in his throat. You head on over to see him standing before one of the felled unholds. He points across its flesh which has been torn asunder in slices and hangs like the ears of a corn stalk. The damage is far beyond the ability of your own weaponry. The sellsword turns and looks past you with his eyes widening.%SPEECH_ON%What do you imagine did that?%SPEECH_OFF%Further along the skin are concave scars shaped like saucers with punctures rent right into the holes. You climb atop the unhold and crank your sword into one of these divots, wrenching free a tooth about the length of your forearm. Along its edges are barbs, teeth upon teeth it seems. The men see this and start muttering amongst themselves and you wished you'd never saw it at all for you've no sense to make of it.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_113.png[/img]{Когда гиганты повержены, вы готовите людей к возвращению к %employer%, но %randombrother% привлекает ваше внимание, и в горле у него дрожит. Вы подходите и видите, что он стоит перед одним из павших троллей. Он указывает на его плоть, изрезанную на лоскуты и свисающую, словно листья кукурузного стебля. Урон явно превосходит возможности вашего оружия. Наёмник оборачивается и смотрит мимо вас, расширив глаза.%SPEECH_ON%Как ты думаешь, что это сделало?%SPEECH_OFF%Дальше по коже видны вогнутые шрамы в форме блюдец с колотыми отверстиями прямо внутри. Вы взбираетесь на тролля и вонзаете меч в одну из таких впадин, вытаскивая зуб длиной примерно с ваше предплечье. По его краям — зазубрины, кажется, зуб на зубе. Люди видят это и начинают перешёптываться, а вы жалеете, что вообще это увидели, ибо не знаете, как это понять.}"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "The wilds are dark and full of terrors."
-        ru = ""
+        ru = "Глушь темна и полна ужасов."
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%employer% seems surprised when you return. %SPEECH_ON%If you have come back to ask for men to help, you are on your own. I already sent my best off to die, you will have to make do with what you have.%SPEECH_OFF%  You show him the remains of the giant and his eyes grow wide  %SPEECH_ON%How...  How did you?  Never mind, there will be songs written to tell the tale I am sure. For now let us feast, you have freed my lands of this horror and earned your reward.%SPEECH_OFF%  He gestures to his servants who cheer as one, then begin tending to your wounds, bringing over drinks, food, and a small chest full of crowns. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{%employer% выглядит удивлённым, когда вы возвращаетесь. %SPEECH_ON%Если вы вернулись просить людей в помощь, то вы предоставлены сами себе. Я уже отправил своих лучших на смерть, так что обходитесь тем, что имеете.%SPEECH_OFF%  Вы показываете ему останки гиганта, и его глаза расширяются.  %SPEECH_ON%Как... Как вы это?.. Неважно, уверен, об этом сложат песни. А пока будем пировать: вы освободили мои земли от этого ужаса и заслужили награду.%SPEECH_OFF%  Он подаёт знак слугам; те дружно ликуют, затем начинают обрабатывать ваши раны, принося напитки, еду и небольшой сундук с кронами. }"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of rock unholds"
-        ru = ""
+        ru = "Избавил город от каменных троллей"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]{%employer% drives his fingers up to the corners of his eye then fans them forward.%SPEECH_ON%Let me get this straight, one of your sellswords shouted the giants into a retreat?%SPEECH_OFF%You nod and tell him the direction they went which is, rather importantly, away from %townname%. The mayor leans back in his chair.%SPEECH_ON%Well. Alright then. I guess it ain't my problem now. Dead or gone, all the same I suppose.%SPEECH_OFF%He hands you a satchel, but holds his hand on it a moment.%SPEECH_ON%You know if you're lying and they come back I'll send every messenger bird I got to speak of your honor.%SPEECH_OFF%You stand up, draw your sword, and tell him they'll have his skull to rest in when they get there. The man nods and lets the coin go.%SPEECH_ON%No bother, sellsword, only business.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_79.png[/img]{%employer% подносит пальцы к уголкам глаз, а затем разводит их вперёд.%SPEECH_ON%Давайте уточним: один из ваших наёмников криком обратил гигантов в бегство?%SPEECH_OFF%Вы киваете и говорите, в каком направлении они ушли — что немаловажно, прочь от %townname%. Мэр откидывается в кресле.%SPEECH_ON%Что ж. Ладно тогда. Полагаю, теперь это не моя проблема. Мертвы или ушли — мне всё равно.%SPEECH_OFF%Он протягивает вам мешок, но на миг задерживает на нём руку.%SPEECH_ON%Знаете, если врёте и они вернутся, я разошлю всех своих почтовых птиц, чтобы рассказать о вашей чести.%SPEECH_OFF%Вы встаёте, обнажаете меч и говорите, что, когда они придут, у него будет их череп вместо пристанища. Мужчина кивает и отпускает монеты.%SPEECH_ON%Без обид, наёмник, только дела.%SPEECH_OFF%}"
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of unholds"
-        ru = ""
+        ru = "Избавил город от троллей"
     }
     // FILE: scripts\contracts\contracts\legend_hunting_skin_ghouls_contract.nut
     // context: legend_hunting_skin_ghouls_contract.create.m.Name
@@ -74458,193 +74452,185 @@ local pairs = [
     // context: legend_spider_abductions_contract.create.m.Name
     {
         en = "Horror In The Woods"
-        ru = ""
+        ru = "Ужас в лесу"
     }
     // context: legend_spider_abductions_contract.create.m.DescriptionTemplates
     {
         en = "Few things elicit such horror as the Webknechts, especially when they grow large enough to start abducting fully-grown townsfolk."
-        ru = ""
+        ru = "Мало что внушает такой ужас, как сетеплёты, особенно когда они вырастают настолько, что начинают похищать взрослых горожан."
     }
     // context: legend_spider_abductions_contract.create.m.DescriptionTemplates
     {
         en = "Spider abductions is yet another nightmare come to life, with local reports of hapless victims ensnared in webs being dragged away into the darkness."
-        ru = ""
+        ru = "Похищения пауками — ещё один кошмар, обретший плоть: местные сообщают, как запутавшихся в паутине бедолаг утаскивают во тьму."
     }
     // context: legend_spider_abductions_contract.create.m.DescriptionTemplates
     {
         en = "Disturbing reports of people being seized in the night by eight-legged horrors are the talk of the town."
-        ru = ""
+        ru = "Все в городе только и говорят о тревожных сообщениях: по ночам людей хватают восьминогие чудовища."
     }
     // context: legend_spider_abductions_contract.create.m.DescriptionTemplates
     {
         en = "For those who tread the forest paths, the threat of being ensnared in sticky silk and spirited away by arachnid fiends fills their waking hours with dread."
-        ru = ""
+        ru = "Тех, кто ходит лесными тропами, мысль о том, что их опутают липким шёлком и унесут паучьи твари, наполняет ужасом даже наяву."
     }
     // context: legend_spider_abductions_contract.create.m.DescriptionTemplates
     {
         en = "Spider abduction is a grim fate that befalls those who wander too far from safety, their screams drowned out by the cacophony of chirping crickets and rustling leaves as they are dragged away."
-        ru = ""
+        ru = "Похищение пауками — мрачная участь тех, кто забрёл слишком далеко от безопасного места: их крики тонут в стрекоте сверчков и шелесте листьев, когда их утаскивают прочь."
     }
     // context: legend_spider_abductions_contract.create.m.DescriptionTemplates
     {
         en = "Those taken by the webspinners into the trees never return, for the forest holds secrets darker than night."
-        ru = ""
+        ru = "Те, кого ткачи паутины уносят в лес, не возвращаются: лес хранит тайны темнее ночи."
     }
     // context: legend_spider_abductions_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
-        // "Find the Webknecht Nest where the abducted townsfolk from " + this.Contract.m.Home.getName() + " were taken to"
         mode = "pattern"
-        en = "Find the Webknecht Nest where the abducted townsfolk from <this.Contract.m.Home.getName()> were taken to"
-        ru = ""
+        en = "Find the Webknecht Nest where the abducted townsfolk from <home:str> were taken to"
+        ru = "Найти гнездо сетеплётов, куда утащили похищенных жителей <home>"
     }
     // context: legend_spider_abductions_contract.createStates.m.States.push().update.Contract.setScreen()
     // en = "Nest1"  // идентификатор экрана
     // context: legend_spider_abductions_contract.createStates.m.States.push().onDestinationAttacked.onPlayerDeployment.villager.setName()
     {
         en = "Abducted Villager"
-        ru = ""
+        ru = "Похищенный селянин"
     }
     // context: legend_spider_abductions_contract.createStates.m.States.push().onDestinationAttacked.onPlayerDeployment.entityTypes
     // en = "Egg"  // внутренний ключ
     // context: legend_spider_abductions_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
-        // "Return with the rescued townsfolk to " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Return with the rescued townsfolk to <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Return with the rescued townsfolk to <home:str>"
+        ru = "Вернуться с освобождёнными горожанами в <home>"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_62.png[/img]{You enter to find %employer% slumped down in %their_employer% chair as if the world were crushing down on %them_employer%. A small spider no bigger than half a crown begins to climb up their cup, only to be detected and sent flying, along with the cup, across the room. The cup bounces off a wall, spilling it's contents across the floor as the spider escapes, dazed yet unharmed, from the flood of wine now escaping from the vessel. %employer% locks %their_employer% gaze with yours, refusing to move any other part of %their_employer% body except %their_employer% eyes. You ask about the contract, and are met with a hand wave followed by a grunt. A steward quickly steps in, with rehearsed practice and precision. %SPEECH_ON%You must forgive %them_employer%, times have been tough with these nightmares scurrying about. I will keep this short for you - there is a nest somewhere nearby. Find it. Destroy it. Then bring anyone there back here ALIVE.%SPEECH_OFF% The steward made a special effort to draw attention to that last part, clearly after making the mistake of not doing so with a previous band of mercenaries... | A steward ushers you into a fine study, where %employer% sits in an ornate chair facing a crackling fireplace. %They_employer% doesn't seem to notice your arrival, apparently preoccupied with staring vacantly into the flames. You hesitate, unsure whether to approach or not. The steward realises your predicament and pointedly clears his throat. %SPEECH_ON%Ahem! The uhm, sellsword you asked for my Lord?%SPEECH_OFF% %employer% jolts out of %their_employer% reverie and rises to %their_employer% feet. As %they_employer% approaches, you recognise an emotion on %their_employer% face you see far too often with the people you deal with, grief. %SPEECH_ON%A sellsword captain? Yes, yes of course. You are here to deal with the problem. Six... just six days ago sellsword, my precious Imelda was out practice riding her pony when she was taken by the web creatures. We... we never found her and apparently there have been others. Many, many others recently...%SPEECH_OFF% %Their_employer% voice cracks, and %they_employer% suddenly grabs the front of your shirt. You reflexively reach for your absent sword, which a guard took from you before the meeting. %employer% seems not to notice. %SPEECH_ON%I knew! I knew they were a problem, sellsword! I ignored it... ignored it for far too long, so many other pressing problems you see. Now... this is my punishment.%SPEECH_OFF% A shadow passes over %their_employer% face and %they_employer% releases %their_employer% grip on you. This is just as well as you were thinking of going for the hidden dagger in your boot. %They_employer% turns away, idly running a hand through %their_employer% hair to master %their_employer% emotions. When %they_employer% faces you once again %their_employer% eyes and intent are firm. %SPEECH_ON%Find their nest. Burn it. Burn the whole forest for all I care if that's what it takes. Return any survivors you find and you will be handsomely rewarded.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_62.png[/img]{Вы входите и застаёте %employer% поникшим в кресле, словно мир давит на него всей тяжестью. Маленький паучок размером не больше половины кроны начинает взбираться по его чаше, но его замечают и вместе с чашей швыряют через всю комнату. Чаша отскакивает от стены, разливая содержимое по полу, а паучок, оглушённый, но невредимый, спасается от винного потока, хлынувшего из сосуда. %employer% встречается с вами взглядом, не двигая больше ничем, кроме глаз. Вы спрашиваете о контракте и получаете взмах руки с недовольным ворчанием. Вперёд поспешно выступает управляющий, отрепетированно и точно.%SPEECH_ON%Простите его — времена тяжёлые, эти кошмары повсюду снуют. Буду краток: неподалёку где-то есть гнездо. Найдите его. Уничтожьте. А затем приведите всех, кто там есть, обратно сюда ЖИВЫМИ.%SPEECH_OFF% Управляющий особо подчеркнул последние слова — явно наученный горьким опытом общения с предыдущим отрядом наёмников... | Управляющий провожает вас в прекрасный кабинет, где %employer% сидит в изящном кресле перед потрескивающим камином. Кажется, он не замечает вашего прихода, поглощённый пустым взглядом в огонь. Вы медлите, не зная, подходить ли. Управляющий понимает ваше затруднение и подчёркнуто прочищает горло.%SPEECH_ON%Кхм! Тот самый, э-э, наёмник, которого вы просили, милорд?%SPEECH_OFF% %employer% выходит из задумчивости и поднимается на ноги. Когда он приближается, вы узнаёте на его лице чувство, слишком часто встречающееся в ваших делах, — горе.%SPEECH_ON%Капитан наёмников? Да, да, конечно. Вы здесь, чтобы разобраться с проблемой. Шесть... всего шесть дней назад, наёмник, моя драгоценная Имельда выехала поупражняться на пони, когда её забрали паучьи твари. Мы... мы так её и не нашли, и, по-видимому, были и другие. Много, много других за последнее время...%SPEECH_OFF% Его голос срывается, и он внезапно хватает вас за ворот рубахи. Вы рефлекторно тянетесь к отсутствующему мечу, который забрал у вас стражник перед встречей. %employer% этого словно не замечает.%SPEECH_ON%Я знал! Я знал, что они — проблема, наёмник! Я закрывал на это глаза... слишком долго закрывал, видите ли, было много других неотложных дел. Теперь... это моё наказание.%SPEECH_OFF% Тень пробегает по его лицу, и он отпускает вашу рубаху. Это к лучшему: вы как раз думали о спрятанном в сапоге кинжале. Он отворачивается, рассеянно проводя рукой по волосам, чтобы совладать с чувствами. Когда он снова поворачивается к вам, его взгляд и намерения тверды.%SPEECH_ON%Найдите их гнездо. Сожгите его. Сожгите весь лес, если потребуется, мне всё равно. Верните выживших, и вы получите щедрую награду.%SPEECH_OFF%}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Attacking a Webknecht nest is dangerous. This better pay well. | How much are their lives worth to you? | We will rescue them if the pay is right.}"
-        ru = ""
+        ru = "{Нападать на гнездо сетеплётов опасно. Лучше бы за это хорошо заплатили. | Во сколько вы оцениваете их жизни? | Мы спасём их, если плата будет достойной.}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{This isn't worth it. | This sounds far too dangerous.}"
-        ru = ""
+        ru = "{Это того не стоит. | Звучит слишком опасно.}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Title
     {
         en = "At the Webknecht Nest..."
-        ru = ""
+        ru = "У гнезда сетеплётов..."
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_110.png[/img]{You are drawn to the muffled screams and sobbing prayers of those trapped within the shimmering field of webs. The sticky blanket covering the area is occasionally broken by clusters of eggs and wrapped animals struggling all the same. You pause for a moment, assessing the scene. Aside from the captives, the area seems to be clear of anything with more than four legs.\n\n Now could be your chance...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_110.png[/img]{Вас привлекают приглушённые крики и всхлипывающие молитвы тех, кто запутался в мерцающем поле паутины. Липкое покрывало, затянувшее всё вокруг, местами нарушают скопления яиц и замотанные животные, столь же отчаянно борющиеся. Вы на миг замираете, оценивая обстановку. Кроме пленников, здесь, похоже, нет ничего, у чего больше четырёх ног.\n\n Сейчас, быть может, ваш шанс...}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Rush in!}"
-        ru = ""
+        ru = "{Врывайтесь!}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.getResult
     // en = "Nest2"  // внутренний ключ
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{We'll come back later.}"
-        ru = ""
+        ru = "{Мы вернёмся позже.}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_110.png[/img]{You give the signal and %companyname% start to grimly advance towards the trapped victims, wading through webs and eggs along the way, some getting caught in the webs themselves and jumping over the larger clusters of eggs.\n\n The whole nest reverberates like a silent lyre string. At first this is just your movement, but then something further away pulls a different chord. Once, twice then thrice the smaller, faster notes are plucked. With mounting dread you feel the notes being played from a different direction and quickly draw your weapon. They are all around you now, in silent communion with one another as an excited, frantic song is played.\n\n They know you are here.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_110.png[/img]{Вы даёте сигнал, и %companyname% мрачно движется к пленникам, пробираясь сквозь паутину и яйца; некоторые сами запутываются в сети и перепрыгивают через крупные скопления яиц.\n\n Всё гнездо отзывается вибрацией, словно беззвучная струна лиры. Сначала это лишь ваши шаги, но затем что-то вдалеке задевает иную струну. Один, два, три раза звучат более быстрые и высокие ноты. С нарастающим ужасом вы замечаете, что музыка доносится из другого направления, и быстро обнажаете оружие. Теперь они повсюду — в безмолвном единении, пока играет взволнованная, неистовая песнь.\n\n Они знают, что вы здесь.}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Defend the townsfolk! | To arms! | Prepare for battle!}"
-        ru = ""
+        ru = "{Защищайте горожан! | К оружию! | Готовьтесь к бою!}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().ID
     // en = "Retreat"  // внутренний идентификатор
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Text
     {
         en = "{%companyname% abandons the townsfolk to their doom.}"
-        ru = ""
+        ru = "{%companyname% бросает горожан на верную гибель.}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Better them than us.}"
-        ru = ""
+        ru = "{Лучше они, чем мы.}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_123.png[/img]{As the last of the skittering nightmares falls silent, a firm calmness takes over the battlefield. The torn web covering the ground gently breaks apart and drifts to the wind, as if succumbing to its wounds just as its spinners did. A mixture of blood and venom pools under each of the sticky corpses as carrion birds gather nearby, patiently awaiting your departure.\n\n You order the %companyname% to clear out any eggs remaining in the nest and prepare to escort the survivors back to %townname%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_123.png[/img]{Когда последний из шуршащих кошмаров затихает, на поле боя воцаряется твёрдое спокойствие. Разорванная паутина, устилавшая землю, мягко распадается и уносится ветром, словно сдаваясь от ран, как и её ткачи. Под каждым липким трупом растекается смесь крови и яда, а рядом собираются падальщики, терпеливо дожидаясь вашего ухода.\n\n Вы велите %companyname% вычистить оставшиеся в гнезде яйца и готовиться сопровождать выживших в %townname%}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Let's get these poor souls back to safety. | We've seen enough here.}"
-        ru = ""
+        ru = "{Вернём этих бедолаг в безопасность. | Мы уже достаточно здесь видели.}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Title
     {
         en = "Upon your return..."
-        ru = ""
+        ru = "По вашем возвращении..."
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{The townsfolk of %townname% offer their gratitude, but %employer% barely registers your presence. %They_employer% paces the length of %their_employer% chambers, dictating a response to some fresh crisis to a scribe, who dutifully jots it all down on a lengthy roll of parchment. The steward quietly pulls you aside and presses a heavy purse into your hands, with no unnecessary words exchanged.\n\n Today's threat may be dealt with, but tomorrow will yield another. But that's just as well - without monsters to kill there'd be no coin to earn.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{Жители %townname% выражают благодарность, но %employer% едва замечает ваше присутствие. Он расхаживает по длине своих покоев, диктуя писцу ответ на какой-то новый кризис, и тот послушно записывает всё на длинном свитке пергамента. Управляющий тихо отводит вас в сторону и вкладывает в руки тяжёлый кошель, не тратя лишних слов.\n\n Сегодняшняя угроза, быть может, устранена, но завтра принесёт новую. Впрочем, это к лучшему — без монстров, которых надо убивать, не было бы и монет, которые можно заработать.}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{All in a day's work. | I hope to never see a spider again for the rest of my life.}"
-        ru = ""
+        ru = "{Обычное дело. | Надеюсь, больше никогда в жизни не увижу паука.}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rescued townsfolk from Webknechts"
-        ru = ""
+        ru = "Спас горожан от сетеплётов"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start.List.push().text.format()
     {
-        // text = format("You rescued %s out of %s Abducted Townsfolk", ::Const.UI.getColorized(survivorCount, survivorCount == 0 ? ::Const.UI.Color.NegativeEventValue : ::Const.UI.Color.PositiveEventValue), ::Const.UI.getColorized(this.Flags.get("NumAbductees"), ::Const.UI.Color.PositiveEventValue))
         mode = "pattern"
-        en = "You rescued <::Const.UI.getColorized(survivorCount, ::Const.UI.Color.NegativeEventValue)> out of <::Const.UI.getColorized(this.Flags.get(NumAbductees), ::Const.UI.Color.PositiveEventValue)> Abducted Townsfolk"
-        ru = ""
+        en = "You rescued <saved:str_tag> out of <total:str_tag> Abducted Townsfolk"
+        ru = "Вы спасли <saved> из <total> похищенных горожан"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start.List.push().text.format()
     // en = "You rescued <::Const.UI.getColorized(survivorCount, ::Const.UI.Color.PositiveEventValue)> out of <::Const.UI.getColorized(this.Flags.get(NumAbductees), ::Const.UI.Color.PositiveEventValue)> Abducted Townsfolk"  // ключ шаблона/цвета
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start
     {
         en = "{\n\nAs you leave the employer's chambers, the townsfolk you rescued gather around.%SPEECH_ON%They saved all of us! We thought we were all done for, but they kept us safe.\"\n\n\"And not a single one of us was left behind either!\"\n\n\"All shall hear of the %companyname%!\"\n\n\"Hear, hear!%SPEECH_OFF%}"
-        ru = ""
+        ru = "{\n\nПокидая покои нанимателя, вы видите, как спасённые горожане собираются вокруг.%SPEECH_ON%Они спасли всех нас! Мы думали, нам всем конец, но они нас сберегли.\n\nИ никого из нас не оставили позади!\n\nВсе услышат о %companyname%!\n\nСлушайте, слушайте!%SPEECH_OFF%}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{%employer% greets you upon your return to %townname%. The hopeful look on %their_employer% face quickly turns concern when %they_employer% notices the lack of rescued townsfolk among the %companyname%.%SPEECH_ON%Where are the people who were abducted? You brought them back with you, yes?%SPEECH_OFF%%randombrother% shifts %their_randombrother% weight comfortably, notably avoiding all eye contact with %employer%.\n\nAs you begin to explain what happened, %employer% cuts you off with a wave of %their_employer% hand.%SPEECH_ON%We hired you to bring those poor folks back. Surely it is not too much to ask for you to have brought at least one person back safely?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{%employer% встречает вас по возвращении в %townname%. Надежда на его лице быстро сменяется тревогой, когда он замечает, что среди %companyname% нет спасённых горожан.%SPEECH_ON%Где похищенные люди? Вы ведь привели их с собой, да?%SPEECH_OFF%%randombrother% удобно переминается с ноги на ногу, заметно избегая смотреть %employer% в глаза.\n\n Вы начинаете объяснять, что произошло, но %employer% прерывает вас взмахом руки.%SPEECH_ON%Мы наняли вас, чтобы вернуть этих бедолаг. Неужели так трудно было привести обратно хотя бы одного человека целым и невредимым?%SPEECH_OFF%}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Next time you try clearing out a Webknecht nest yourself. | It's a dangerous world. | At least we made it back alive ourselves.}"
-        ru = ""
+        ru = "{В следующий раз попробуйте сами вычистить гнездо сетеплётов. | Мир опасен. | По крайней мере, мы сами вернулись живыми.}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start
     {
         en = "\n\n{%employer% lets out a sigh.%SPEECH_ON%Fine, I shall pay half of the agreed payment for at least having destroyed the nest.%SPEECH_OFF%}"
-        ru = ""
+        ru = "\n\n{%employer% испускает вздох.%SPEECH_ON%Хорошо, я заплачу половину оговорённой суммы хотя бы за то, что гнездо уничтожено.%SPEECH_OFF%}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start
     {
         en = "\n\n{After a brief moment of consideration, %employer% hands you a paltry sum of crowns.%SPEECH_ON%I don't think you deserve this at all, but having risked your lives for this, perhaps you should get something for the trouble%SPEECH_OFF%}"
-        ru = ""
+        ru = "\n\n{После недолгого раздумья %employer% вручает вам жалкую горсть крон.%SPEECH_ON%Не думаю, что вы это заслужили, но раз уж рисковали жизнью, пожалуй, вам стоит получить что-то за хлопоты.%SPEECH_OFF%}"
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start.List.push().text.format()
     // en = "You rescued <::Const.UI.getColorized(0, ::Const.UI.Color.NegativeEventValue)> out of <::Const.UI.getColorized(this.Flags.get(NumAbductees), ::Const.UI.Color.PositiveEventValue)> Abducted Townsfolk"  // ключ шаблона/цвета
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start.List.push().text
-    {
-        // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]" + ::Math.round(this.Contract.m.Payment.getOnCompletion() * this.Contract.m.PaymentModifier) + "[/color] Crowns"
-        mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]<::Math.round(this.Contract.m.Payment.getOnCompletion()*this.Contract.m.PaymentModifier)>[/color] Crowns"
-        ru = ""
-    }
+    // en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]<::Math.round(this.Contract.m.Payment.getOnCompletion()*this.Contract.m.PaymentModifier)>[/color] Crowns"  // дубль правила 'You gain [color=<color:word>]<amount:val>[/color] Crowns'
     // FILE: scripts\crafting\blueprints\legend_heater_shield_blueprint.nut
     // context: legend_heater_shield_blueprint.create.m.PreviewCraftable.m.Name
     {
