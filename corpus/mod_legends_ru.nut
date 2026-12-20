@@ -10559,87 +10559,87 @@ local pairs = [
         // ::Const.Strings.PerkDescription.LegendZombieBite <- "\nBraaaains!\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Zombie Bite[/color] skill.\n\n• Bites the target dealing moderate damage.\n\n• Slain enemies will be revived as Wiedergangers.\n\n• Costs [color=%negative%]4[/color] AP and [color=%negative%]10[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nBraaaains!\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Zombie Bite[/color] skill.\n\n• Bites the target dealing moderate damage.\n\n• Slain enemies will be revived as Wiedergangers.\n\n• Costs [color=%negative%]4[/color] AP and [color=%negative%]10[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nМозги!..\n\n[color=%active%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Укус зомби[/color].\n\n• Кусает цель, нанося средний урон.\n\n• Убитые враги возрождаются как Восставшие.\n\n• Стоит [color=%negative%]4[/color] ОД и [color=%negative%]10[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseCharge
     {
         en = "\n[color=%active%][u]Active:[/u][/color]\n• Use the great weight and speed of the horse to charge forward. Move up to four spaces and attack an enemy.\n"
-        ru = ""
+        ru = "\n[color=%active%][u]Активно:[/u][/color]\n• Используй огромный вес и скорость лошади, чтобы ринуться вперёд. Переместись на расстояние до четырёх клеток и атакуй врага.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorsePirouette
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• Learning to turn quickly allows quick changes in direction required to escape enemies.\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Умение быстро разворачиваться позволяет резко менять направление, уходя от врагов.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseBitting
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• Getting a horse accustomed to the feel of a bit and a bridle, makes it easier to control the movements. This increases defenses in battle by 25% of the rider's Melee Defense.\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Приучение лошади к удилам и уздечке облегчает управление её движениями. Это повышает защиту в бою на 25% от защиты в ближнем бою всадника.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseDesensitization
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• Using loud noises and sudden movements, the horse is trained to not react to the sounds of battle until the rider tells it to. This increases melee attack in battle by 25% of the rider's melee attack\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Громкими звуками и резкими движениями лошадь приучают не реагировать на звуки боя, пока всадник ей не прикажет. Это повышает атаку в ближнем бою на 25% от атаки в ближнем бою всадника \n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseImpulsion
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• Effective leverage of equestrian physiology relaxes the spinal column and allows the hindquarters to engage effectively. Increases Initiative by 25%\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Умелое использование анатомии лошади расслабляет позвоночник и позволяет эффективно задействовать круп. Повышает инициативу на 25% \n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseLeadChange
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• A horse's lead leg can tire, by training a horse to swap legs it is possible to prevent the horse from tiring. Movement costs 25% less Fatigue.\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Ведущая нога лошади может уставать; если приучить лошадь менять ноги, можно предотвратить её утомление. Передвижение стоит на 25% меньше выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseLegControl
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• it is not possible to hold the reins while firing a bow. Horse and rider must learn to communicate through the rider's legs. Increases ranged attack in battle by 25%\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Держать поводья и одновременно стрелять из лука невозможно. Лошадь и всадник должны научиться общаться через ноги всадника. Повышает дальнюю атаку в бою на 25% \n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseLiberty
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• Though extensive roundpenning training, the horse gains trust in the movements of the rider. This increases Resolve in battle by 25% of the rider's Resolve\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Благодаря обширной тренировке на корде лошадь начинает доверять движениям всадника. Это повышает решимость в бою на 25% от решимости всадника \n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseLongeing
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• Time spent working on a long rope helps build trust between horse and rider. Increases Resolve by 25%\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Время, проведённое на длинной верёвке, помогает укрепить доверие между лошадью и всадником. Повышает решимость на 25% \n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseParthianShot
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• shooting from a moving horse is not easy, extensive practice is required to reliably achieve such a feat. Increases ranged attack by 25%\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Стрелять с движущейся лошади непросто; чтобы надёжно освоить это, нужна долгая практика. Повышает дальнюю атаку на 25% \n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorsePiaffe
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• Keeping a horse moving can retain their focus and prepare them for an oncoming battle. Increases melee attack in battle by 25%\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Поддержание движения лошади сохраняет её собранность и готовит к предстоящему бою. Повышает атаку в ближнем бою на 25% \n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseTempiChange
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• the most challenging form of lead change, a tempi change requires shifting back and forth between lead legs. This form of training can allow the horse to change lead leg according to the situation, useful when under fire. Increases Ranged Defense by 25%\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Самая сложная разновидность смены ноги — темповая смена — требует перехода с одной ведущей ноги на другую. Такая тренировка позволяет лошади менять ведущую ногу по обстановке, что полезно под огнём. Повышает защиту в дальнем бою на 25% \n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseCollection
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• By training the horse's posture, advanced movements become easier to perform and less draining. Increases Fatigue by 25%\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Тренировка осанки лошади облегчает выполнение сложных движений и делает их менее утомительными. Повышает выносливость на 25% \n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseFlyingChange
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• Changing lead legs at high speeds is an advanced move that can allow horses to cover much larger distances. Gain 1 action point.\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Смена ведущей ноги на высокой скорости — сложный приём, позволяющий лошади преодолевать куда большие расстояния. Даёт 1 очко действий.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorsePassage
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\n• Training the legs to raise higher and push harder can prepare horses for rough or muddy terrain. Decreases movement costs on rough terrain.\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Тренировка ног поднимать выше и толкаться сильнее готовит лошадей к пересечённой или грязной местности. Снижает затраты на передвижение по пересечённой местности.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendHorseMovement
     {
         en = "\n[color=%passive%][u]Passive:[/u][/color]\nMove like a horse, quickly across flat terrain, but slowly through bogs and mountains.\n"
-        ru = ""
+        ru = "\n[color=%passive%][u]Пассивно:[/u][/color]\n• Двигайся как лошадь: быстро по ровной местности, но медленно по топям и горам.\n"
     }
     // FILE: mod_legends\!!config\perks_defs.nut
     // context: ::Legends.Perks.defaultDef.ID.::format()
@@ -32599,277 +32599,277 @@ local pairs = [
         // ::Const.Strings.PerkDescription.Adrenaline <- "\nSeize the Initiative!\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Adrenaline[/color] skill which puts you first in the turn order for the next round, allowing you another turn before your enemies.\n\n• Costs [color=%negative%]1[/color] AP and [color=%negative%]20[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nSeize the Initiative!\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Adrenaline[/color] skill which puts you first in the turn order for the next round, allowing you another turn before your enemies.\n\n• Costs [color=%negative%]1[/color] AP and [color=%negative%]20[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nЗахвати инициативу!\n\n[color=%passive%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Адреналин[/color], которое ставит вас первым в порядке хода следующего раунда, давая ещё один ход раньше врагов.\n\n• Стоит [color=%negative%]1[/color] ОД и [color=%negative%]20[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.Anticipation
     {
         en = "\nWho saw that one com-, uh who saw where that came from?\n\n[color=%passive%][u]Passive:[/u][/color]\n• Reduce damage taken by [color=%positive%]1%[/color] for each point of Ranged Defense you have for the first few hits you take in combat.\n\n• The amount of anticipated attacks is determined by your Initiative at the start of combat, gaining [color=%positive%]1[/color] stack per 100 points of Initiative.\n\n• You will always start with at least 1 stack.\n"
-        ru = ""
+        ru = "\nКто это видел, э-э, кто видел, откуда это прилетело?\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Снижает получаемый урон на [color=%positive%]1%[/color] за каждую единицу защиты в дальнем бою для первых нескольких полученных вами в бою ударов.\n\n• Число ожидаемых атак определяется вашей инициативой в начале боя: [color=%positive%]1[/color] заряд за каждые 100 единиц инициативы.\n\n• Вы всегда начинаете как минимум с 1 зарядом.\n"
     }
     // context: ::Const.Strings.PerkDescription.Backstabber
     {
         en = "\nHonor doesn't win you fights, stabbing the enemy where it hurts does.\n\n[color=%passive%][u]Passive:[/u][/color]\n• The bonus to hitchance in melee is doubled to [color=%positive%]+10%[/color] for each ally surrounding and distracting your target."
-        ru = ""
+        ru = "\nЧесть не выигрывает бои — выигрывает удар в самое больное место.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Бонус к шансу попадания в ближнем бою удваивается до [color=%positive%]+10%[/color] за каждого союзника, окружающего и отвлекающего вашу цель.\n"
     }
     // context: ::Const.Strings.PerkDescription.BagsAndBelts
     {
         en = "\nExtra pockets.\n\n[color=%passive%][u]Passive:[/u][/color]\n•Unlocks two extra bag slots to carry all your favorite things.\n\n• Non-two-handed items placed in bags no longer give a penalty to Maximum Fatigue.\n"
-        ru = ""
+        ru = "\nДополнительные карманы.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n•Открывает две дополнительные ячейки для сумок, куда можно сложить все любимые вещи.\n\n• Не двуручные предметы в сумках больше не дают штраф к выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.BattleFlow
     {
         en = "\nGlide through battle like a leaf in a stream.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Once per turn, upon killing an opponent, reduce current Fatigue by [color=%negative%]10%[/color] of characters base maximum Fatigue (without modifiers or armor weight).\n"
-        ru = ""
+        ru = "\nСкользи по бою, как лист по ручью.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Раз за ход, убивая противника, снижаете текущую усталость на [color=%negative%]10%[/color] от базовой выносливости персонажа (без модификаторов и веса брони).\n"
     }
     // context: ::Const.Strings.PerkDescription.BattleForged
     {
         en = "\nSpecialize in heavy armor!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Armor damage taken is reduced by a percentage equal to 5% of the current total armor value of both body and head armor.\n\n• The heavier your armor and helmet the more you benefit. Damage taken cannot be reduced below 20% of the total value.\n\n• Does not affect damage from mental attacks or status effects.\n"
-        ru = ""
+        ru = "\nСпециализируйся на тяжёлой броне!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаемый урон броне снижается на процент, равный 5% от текущей суммарной прочности брони и шлема.\n\n• Чем тяжелее ваша броня и шлем, тем больше пользы. Получаемый урон нельзя снизить ниже 20% от общего значения.\n\n• Не влияет на урон от ментальных атак и эффектов состояний.\n"
     }
     // context: ::Const.Strings.PerkDescription.Berserk
     {
         en = "\nRAAARGH!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Once per turn, upon killing an enemy [color=%positive%]4[/color] Action Points are immediately restored.\n\n• Characters cannot regain more than their maximum Action Points.\n"
-        ru = ""
+        ru = "\nРРАААГХ!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Раз за ход при убийстве врага немедленно восстанавливаются [color=%positive%]4[/color] очка действий.\n\n• Персонаж не может восстановить больше своих максимальных очков действий.\n"
     }
     // context: ::Const.Strings.PerkDescription.Bullseye
     {
         // ::Const.Strings.PerkDescription.Bullseye <- "\nNailed it!\n\n[color=%passive%][u]Passive:[/u][/color]\n• The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from [color=%negative%]75%[/color] to [color=%negative%]25%[/color] for any ranged weapons and [color=%skill%]Aimed Shot[/color] will not have a penalty at all.\n\n• This Character's Vision is increased by [color=%positive%]+1[/color].\n";
         mode = "pattern"
         en = "\nNailed it!\n\n[color=%passive%][u]Passive:[/u][/color]\n• The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from [color=%negative%]75%[/color] to [color=%negative%]25%[/color] for any ranged weapons and [color=%skill%]Aimed Shot[/color] will not have a penalty at all.\n\n• This Character's Vision is increased by [color=%positive%]+1[/color].\n"
-        ru = ""
+        ru = "\nВ яблочко!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Штраф к шансу попадания при стрельбе по цели без прямой линии огня снижается с [color=%negative%]75%[/color] до [color=%negative%]25%[/color] для всего дальнобойного оружия, а [color=%skill%]Прицельный выстрел[/color] не получает штрафа вовсе.\n\n• Обзор этого персонажа повышается на [color=%positive%]+1[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.Brawny
     {
         en = "\nAll this exercise has you in great shape.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Fatigue is increased by [color=%positive%]25%[/color] of your Base Fatigue.\n\n• Offsets Weight Initiative penalties by [color=%positive%]25%[/color] of your Base Fatigue.\n\n• Weapons with extra Fatigue build-up on skills have this penalty reduced by [color=%negative%]1[/color]\n"
-        ru = ""
+        ru = "\nВсе эти упражнения держат тебя в отличной форме.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Выносливость повышается на [color=%positive%]25%[/color] от базовой выносливости.\n\n• Компенсирует штраф к инициативе за вес на [color=%positive%]25%[/color] от базовой выносливости.\n\n• У оружия с дополнительным накоплением выносливости на умениях этот штраф снижается на [color=%negative%]1[/color]\n"
     }
     // context: ::Const.Strings.PerkDescription.Colossus
     {
         // ::Const.Strings.PerkDescription.Colossus <- "\nBring it on!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Hitpoints are increased by [color=%positive%]25%[/color], which reduces the chance to sustain debilitating [color=%status%]Injuries[/color] on hit.\n";
         mode = "pattern"
         en = "\nBring it on!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Hitpoints are increased by [color=%positive%]25%[/color], which reduces the chance to sustain debilitating [color=%status%]Injuries[/color] on hit.\n"
-        ru = ""
+        ru = "\nДавай, налетай!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• ОЗ повышаются на [color=%positive%]25%[/color], что снижает шанс получить тяжёлые [color=%status%]Травмы[/color] при попадании.\n"
     }
     // context: ::Const.Strings.PerkDescription.CoupDeGrace
     {
         // ::Const.Strings.PerkDescription.CoupDeGrace <- "\nLike a beast of prey, you hunt the weak.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Inflict an additional [color=%positive%]20%[/color] damage against targets that are [color=%status%]Debilitated[/color], [color=%status%]Knocked Over[/color] or have sustained any injury effects, like a broken arm.\n\n• Also grants [color=%positive%]+10%[/color] damage against targets who suffer from any of the following effects: [color=%status%]Baffled[/color], [color=%status%]Dazed[/color], [color=%status%]Distracted[/color], [color=%status%]Grappled[/color], [color=%status%]Netted[/color], [color=%status%]Rooted[/color], [color=%status%]Shellshocked[/color], [color=%status%]Sleeping[/color], [color=%status%]Staggered[/color], [color=%status%]Stunned[/color], [color=%status%]Vulnerable[/color], [color=%status%]Webbed[/color], or [color=%status%]Withered[/color].\n";
         mode = "pattern"
         en = "\nLike a beast of prey, you hunt the weak.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Inflict an additional [color=%positive%]20%[/color] damage against targets that are [color=%status%]Debilitated[/color], [color=%status%]Knocked Over[/color] or have sustained any injury effects, like a broken arm.\n\n• Also grants [color=%positive%]+10%[/color] damage against targets who suffer from any of the following effects: [color=%status%]Baffled[/color], [color=%status%]Dazed[/color], [color=%status%]Distracted[/color], [color=%status%]Grappled[/color], [color=%status%]Netted[/color], [color=%status%]Rooted[/color], [color=%status%]Shellshocked[/color], [color=%status%]Sleeping[/color], [color=%status%]Staggered[/color], [color=%status%]Stunned[/color], [color=%status%]Vulnerable[/color], [color=%status%]Webbed[/color], or [color=%status%]Withered[/color].\n"
-        ru = ""
+        ru = "\nКак хищник, ты охотишься на слабых.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Наносите дополнительно [color=%positive%]20%[/color] урона по целям, которые [color=%status%]Ослаблены[/color], [color=%status%]Сбиты с ног[/color] или получили эффекты травм вроде сломанной руки.\n\n• Также даёт [color=%positive%]+10%[/color] урона по целям, страдающим от любого из следующих эффектов: [color=%status%]Озадачен[/color], [color=%status%]Выбит дух[/color], [color=%status%]Отвлечён[/color], [color=%status%]В захвате[/color], [color=%status%]В сети[/color], [color=%status%]Опутан корнями[/color], [color=%status%]Контужен[/color], [color=%status%]Спит[/color], [color=%status%]Пошатнулся[/color], [color=%status%]Оглушён[/color], [color=%status%]Уязвим[/color], [color=%status%]В паутине[/color] или [color=%status%]Иссушён[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.CripplingStrikes
     {
         // ::Const.Strings.PerkDescription.CripplingStrikes <- "\nCripple your enemies!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Lowers the threshold to inflict [color=%status%]Injuries[/color] by [color=%negative%]33%[/color] for both melee and ranged attacks.\n\n• Undead cannot be injured, but you gain [color=%positive%]+10%[/color] damage against them.\n";
         mode = "pattern"
         en = "\nCripple your enemies!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Lowers the threshold to inflict [color=%status%]Injuries[/color] by [color=%negative%]33%[/color] for both melee and ranged attacks.\n\n• Undead cannot be injured, but you gain [color=%positive%]+10%[/color] damage against them.\n"
-        ru = ""
+        ru = "\nКалечь врагов!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Снижает порог нанесения [color=%status%]Травм[/color] на [color=%negative%]33%[/color] для атак ближнего и дальнего боя.\n\n• Нежить нельзя ранить, но вы получаете [color=%positive%]+10%[/color] урона по ней.\n"
     }
     // context: ::Const.Strings.PerkDescription.DevastatingStrikes
     {
         en = "\nWhat could stand before you now?\n\n[color=%passive%][u]Passive:[/u][/color]\n• All damage inflicted is increased by [color=%positive%]10%[/color].\n"
-        ru = ""
+        ru = "\nЧто теперь может устоять перед тобой?\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Весь наносимый урон повышается на [color=%positive%]10%[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.Dodge
     {
         en = "\nToo fast for you!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]15%[/color] of this character's current Initiative as a bonus to Melee and Ranged Defense.\n\n• Gain a further [color=%positive%]15%[/color] bonus if your maximum Hitpoints are closer to 50. This additional bonus gradually drops as your maximum Hitpoints increase to 100.\n"
-        ru = ""
+        ru = "\nСлишком быстры для тебя!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаете [color=%positive%]15%[/color] от текущей инициативы персонажа в виде бонуса к защите в ближнем и дальнем бою.\n\n• Получаете ещё [color=%positive%]15%[/color] бонуса, если ваш максимум ОЗ ближе к 50. Этот дополнительный бонус постепенно снижается по мере роста максимума ОЗ до 100.\n"
     }
     // context: ::Const.Strings.PerkDescription.Duelist
     {
         // ::Const.Strings.PerkDescription.Duelist <- "\nBecome one with your weapon and go for the weak spots!\n\n[color=%passive%][u]Passive:[/u][/color]\n• When holding a Buckler in your offhand an extra [color=%positive%]+25%[/color] of damage ignores armor on Melee Attacks.\n\n[color=%passive%][u]Active:[/u][/color] Unlocks the [color=%skill%]Flourish[/color] skill, which will increase fatigue cost by [color=%positive%]75%[/color], Action Point Cost [color=%positive%]1[/color] and as long as you are faster than your target grants a chance on each attack to ignore armor completely based on the initiative difference between you and your target. As long as you are faster than the target, any attack that inflicts at least [color=%positive%]1[/color] point of damage to Hitpoints triggers a morale check for the opponent with a penalty equal to [color=%negative%]20%[/color] of the Initiative difference between you and the target.\n";
         mode = "pattern"
         en = "\nBecome one with your weapon and go for the weak spots!\n\n[color=%passive%][u]Passive:[/u][/color]\n• When holding a Buckler in your offhand an extra [color=%positive%]+25%[/color] of damage ignores armor on Melee Attacks.\n\n[color=%passive%][u]Active:[/u][/color] Unlocks the [color=%skill%]Flourish[/color] skill, which will increase fatigue cost by [color=%positive%]75%[/color], Action Point Cost [color=%positive%]1[/color] and as long as you are faster than your target grants a chance on each attack to ignore armor completely based on the initiative difference between you and your target. As long as you are faster than the target, any attack that inflicts at least [color=%positive%]1[/color] point of damage to Hitpoints triggers a morale check for the opponent with a penalty equal to [color=%negative%]20%[/color] of the Initiative difference between you and the target.\n"
-        ru = ""
+        ru = "\nСлейся со своим оружием и бей в слабые места!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Держа баклер во второй руке, получаете дополнительно [color=%positive%]+25%[/color] урона, игнорирующего броню, при атаках ближнего боя.\n\n[color=%passive%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Финт[/color], которое повышает затраты выносливости на [color=%positive%]75%[/color], стоимость в очках действий — на [color=%positive%]1[/color], и пока вы быстрее цели, даёт шанс каждой атаке полностью игнорировать броню в зависимости от разницы инициативы между вами и целью. Пока вы быстрее цели, любая атака, наносящая хотя бы [color=%positive%]1[/color] урон по ОЗ, вызывает у противника проверку боевого духа со штрафом, равным [color=%negative%]20%[/color] разницы инициативы между вами и целью.\n"
     }
     // context: ::Const.Strings.PerkDescription.FastAdaption
     {
         en = "\nAdapt to your opponent's moves!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain an additional stacking [color=%positive%]+10%[/color] chance to hit with each attack that misses an opponent.\n\n• Upon landing a hit, the character will also recover 1 Action Point for every stack up to a maximum of 3 and the bonus will be reset. The refund cannot exceed the maximum Action Points.\n"
-        ru = ""
+        ru = "\nПриспосабливайся к движениям противника!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаете дополнительный накопительный [color=%positive%]+10%[/color] к шансу попадания за каждую атаку, промахнувшуюся по противнику.\n\n• После успешного попадания персонаж также восстанавливает 1 очко действий за каждый заряд, максимум 3, и бонус сбрасывается. Возврат не может превышать максимальные очки действий.\n"
     }
     // context: ::Const.Strings.PerkDescription.Fearsome
     {
         en = "\nMake them scatter and flee!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Any attack that inflicts at least [color=%positive%]1[/color] point of damage to Hitpoints triggers a morale check for the opponent with a penalty equal to [color=%negative%]20%[/color] of your current Resolve.\n\n[color=%negative%]Does not trigger multiple times from the same attacker on the same target in one attack.[/color]\n"
-        ru = ""
+        ru = "\nЗаставь их рассыпаться и бежать!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Любая атака, наносящая хотя бы [color=%positive%]1[/color] урон по ОЗ, вызывает у противника проверку боевого духа со штрафом, равным [color=%negative%]20%[/color] вашей текущей решимости.\n\n[color=%negative%]Не срабатывает несколько раз от одного атакующего по одной цели за одну атаку.[/color]\n"
     }
     // context: ::Const.Strings.PerkDescription.Footwork
     {
         // ::Const.Strings.PerkDescription.Footwork <- "\nYou've learned how to escape from sticky situations.\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Footwork[/color] skill which allows you to leave a Zone of Control without triggering free attacks.\n\n• Costs [color=%negative%]3[/color] AP and [color=%negative%]20[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nYou've learned how to escape from sticky situations.\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Footwork[/color] skill which allows you to leave a Zone of Control without triggering free attacks.\n\n• Costs [color=%negative%]3[/color] AP and [color=%negative%]20[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nТы научился выбираться из липких ситуаций.\n\n[color=%passive%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Работа ног[/color], позволяющее выйти из зоны контроля без провоцирования свободных атак.\n\n• Стоит [color=%negative%]3[/color] ОД и [color=%negative%]20[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.FortifiedMind
     {
         en = "\nAn iron will is not swayed from the true path easily.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Resolve is increased by [color=%positive%]25%[/color].\n"
-        ru = ""
+        ru = "\nЖелезную волю не так просто сбить с истинного пути.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Решимость повышается на [color=%positive%]25%[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.Gifted
     {
         en = "\nMercenary life comes easy when you're naturally gifted.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents.\n"
-        ru = ""
+        ru = "\nНаёмничья жизнь даётся легко, когда ты прирождённо одарён.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Немедленно получаете повышение уровня, чтобы увеличить характеристики персонажа с максимальными бросками, но без талантов.\n"
     }
     // context: ::Const.Strings.PerkDescription.HeadHunter
     {
         en = "\nGo for the head!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Hitting the head of a target will give you a guaranteed hit to the head with your next attack.\n\n• Killing an enemy with a hit to the head will increase chance to hit the head and Damage on a hit to the head by +10% for each kill until the end of combat.\n"
-        ru = ""
+        ru = "\nБей в голову!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Попадание в голову цели гарантирует попадание в голову вашей следующей атакой.\n\n• Убийство врага попаданием в голову повышает шанс попадания в голову и урон при попадании в голову на +10% за каждое убийство до конца боя.\n"
     }
     // context: ::Const.Strings.PerkDescription.HoldOut
     {
         // ::Const.Strings.PerkDescription.HoldOut <- "\nKeep it together!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants [color=%positive%]+8[/color] Hitpoints.\n\n• Any negative status effect with a finite duration (e.g., [color=%status%]Bleeding[/color], [color=%status%]Charmed[/color]) has its duration reduced to one turn.\n\n• Status effects that have their effects grow weaker over several turns (e.g., Goblin [color=%status%]Poison[/color]) are at their weakest state from the start.\n\n• Raises the chance to survive being struck down and not killed from [color=%negative%]33%[/color] to [color=%positive%]66%[/color].\n";
         mode = "pattern"
         en = "\nKeep it together!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants [color=%positive%]+8[/color] Hitpoints.\n\n• Any negative status effect with a finite duration (e.g., [color=%status%]Bleeding[/color], [color=%status%]Charmed[/color]) has its duration reduced to one turn.\n\n• Status effects that have their effects grow weaker over several turns (e.g., Goblin [color=%status%]Poison[/color]) are at their weakest state from the start.\n\n• Raises the chance to survive being struck down and not killed from [color=%negative%]33%[/color] to [color=%positive%]66%[/color].\n"
-        ru = ""
+        ru = "\nДержись!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт [color=%positive%]+8[/color] ОЗ.\n\n• Любой негативный эффект состояния с конечной длительностью (например, [color=%status%]Кровотечение[/color], [color=%status%]Очарование[/color]) сокращает длительность до одного хода.\n\n• Эффекты состояний, слабеющие за несколько ходов (например, [color=%status%]Яд[/color] гоблинов), с самого начала находятся в самом слабом состоянии.\n\n• Повышает шанс выжить при смертельном ударе (не погибнуть) с [color=%negative%]33%[/color] до [color=%positive%]66%[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.Indomitable
     {
         // ::Const.Strings.PerkDescription.Indomitable <- "\nIn the face of insurmountable odds, you stand firm.\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Indomitable[/color] skill which grants a [color=%negative%]50%[/color] damage reduction and immunity to being [color=%status%]Stunned[/color], [color=%status%]Knocked Back[/color], [color=%status%]Grabbed[/color] or [color=%status%]Swallowed[/color] for one turn.\n\n• Costs [color=%negative%]5[/color] AP and [color=%negative%]25[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nIn the face of insurmountable odds, you stand firm.\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Indomitable[/color] skill which grants a [color=%negative%]50%[/color] damage reduction and immunity to being [color=%status%]Stunned[/color], [color=%status%]Knocked Back[/color], [color=%status%]Grabbed[/color] or [color=%status%]Swallowed[/color] for one turn.\n\n• Costs [color=%negative%]5[/color] AP and [color=%negative%]25[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nПеред лицом непреодолимых трудностей ты стоишь твёрдо.\n\n[color=%passive%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Несокрушимый[/color], дающее на один ход снижение урона на [color=%negative%]50%[/color] и иммунитет к состояниям [color=%status%]Оглушён[/color], [color=%status%]Отброшен[/color], [color=%status%]Схвачен[/color] или [color=%status%]Проглочен[/color].\n\n• Стоит [color=%negative%]5[/color] ОД и [color=%negative%]25[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.InspiringPresence
     {
         // ::Const.Strings.PerkDescription.InspiringPresence <- "\nA rousing speech at the start of every battle inspires your allies.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants [color=%damage%]+10[/color] damage while wielding a battle standard.\n\n• Allies have a chance to start the battle at [color=%status%]Confident[/color] morale that is equal to [color=%positive%]33%[/color] of your Resolve, unless prohibited by character traits.\n\n• For each point of Resolve below 100 there is a [color=%negative%]1%[/color] chance the speech backfires and causes [color=%status%]Wavering[/color] morale.\n";
         mode = "pattern"
         en = "\nA rousing speech at the start of every battle inspires your allies.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants [color=%damage%]+10[/color] damage while wielding a battle standard.\n\n• Allies have a chance to start the battle at [color=%status%]Confident[/color] morale that is equal to [color=%positive%]33%[/color] of your Resolve, unless prohibited by character traits.\n\n• For each point of Resolve below 100 there is a [color=%negative%]1%[/color] chance the speech backfires and causes [color=%status%]Wavering[/color] morale.\n"
-        ru = ""
+        ru = "\nВоодушевляющая речь в начале каждого боя вдохновляет союзников.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт [color=%damage%]+10[/color] к урону при использовании боевого знамени.\n\n• Союзники имеют шанс начать бой в [color=%status%]решительном[/color] боевом духе, равный [color=%positive%]33%[/color] вашей решимости, если этому не мешают черты персонажа.\n\n• За каждую единицу решимости ниже 100 есть [color=%negative%]1%[/color] шанс, что речь даст обратный эффект и вызовет [color=%status%]нерешительный[/color] боевой дух.\n"
     }
     // context: ::Const.Strings.PerkDescription.KillingFrenzy
     {
         en = "\n'YOU'RE NEXT!'\n\n[color=%passive%][u]Passive:[/u][/color]\n• A kill increases all damage by [color=%positive%]25%[/color] for two turns.\n\n• Does not stack, but another kill will reset the timer.\n"
-        ru = ""
+        ru = "\n'СЛЕДУЮЩИЙ — ТЫ!'\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Убийство повышает весь урон на [color=%positive%]25%[/color] на два хода.\n\n• Не складывается, но следующее убийство сбрасывает таймер.\n"
     }
     // context: ::Const.Strings.PerkDescription.LoneWolf
     {
         en = "\nI work best alone.\n\n[color=%passive%][u]Passive:[/u][/color]\n• With no ally within two tiles, gain a [color=%positive%]15%[/color] bonus to Melee Skill, Ranged Skill, Melee Defense, Ranged Defense, and Resolve. Additionally gets a free move each turn if starting the turn engaged.\n"
-        ru = ""
+        ru = "\nМне лучше всего работается одному.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Когда рядом нет союзников в радиусе двух клеток, получаете [color=%positive%]15%[/color] бонус к навыку ближнего боя, навыку дальнего боя, защите в ближнем бою, защите в дальнем бою и решимости. Кроме того, получаете бесплатное перемещение каждый ход, если начинаете ход в ближнем бою.\n"
     }
     // context: ::Const.Strings.PerkDescription.Nimble
     {
         en = "\nSpecialize in light armor!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Hitpoint damage taken is reduced by up to [color=%negative%]60%[/color]. If you also have [color=%perk%]Relentless[/color], damage done to armor is reduced by [color=%negative%]33%[/color] of your Nimble damage reduction.\n\n• This value is lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above 15.\n\n• Does not affect damage from mental attacks or status effects.\n"
-        ru = ""
+        ru = "\nСпециализируйся на лёгкой броне!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаемый урон по ОЗ снижается до [color=%negative%]60%[/color]. Если у вас также есть [color=%perk%]Неумолимый[/color], урон броне снижается на [color=%negative%]33%[/color] от вашего снижения урона «Ловкача».\n\n• Это значение экспоненциально снижается суммарным штрафом к выносливости от брони и шлема свыше 15.\n\n• Не влияет на урон от ментальных атак и эффектов состояний.\n"
     }
     // context: ::Const.Strings.PerkDescription.NineLives
     {
         // ::Const.Strings.PerkDescription.NineLives <- "\nNot done yet!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Once per battle, upon receiving a killing blow, survive instead with a few Hitpoints left.\n\n• Upon surviving, all damage over time effects (e.g. [color=%status%]Bleeding[/color], [color=%status%]Poison[/color]) are cured, and gain [color=%positive%]15[/color] Melee Defense, Ranged Defense, Resolve, and Initiative for one turn.\n\n• Grants a one in nine chance to survive a fatal blow with an injury.\n";
         mode = "pattern"
         en = "\nNot done yet!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Once per battle, upon receiving a killing blow, survive instead with a few Hitpoints left.\n\n• Upon surviving, all damage over time effects (e.g. [color=%status%]Bleeding[/color], [color=%status%]Poison[/color]) are cured, and gain [color=%positive%]15[/color] Melee Defense, Ranged Defense, Resolve, and Initiative for one turn.\n\n• Grants a one in nine chance to survive a fatal blow with an injury.\n"
-        ru = ""
+        ru = "\nЕщё не всё!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Раз за бой при получении смертельного удара выживаете с несколькими оставшимися ОЗ.\n\n• При выживании все эффекты периодического урона (например, [color=%status%]Кровотечение[/color], [color=%status%]Яд[/color]) излечиваются, и вы получаете [color=%positive%]15[/color] к защите в ближнем бою, защите в дальнем бою, решимости и инициативе на один ход.\n\n• Даёт один шанс из девяти пережить смертельный удар с травмой.\n"
     }
     // context: ::Const.Strings.PerkDescription.Overwhelm
     {
         // ::Const.Strings.PerkDescription.Overwhelm <- "\nLearn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\n[color=%passive%][u]Passive:[/u][/color]\n• With every attack, hit or miss, against an opponent that acts after you in the current round, inflict the [color=%status%]Overwhelmed[/color] status effect.\n\n• Each stack of [color=%status%]Overwhelmed[/color] reduces both Melee Skill and Ranged Skill by [color=%negative%]5%[/color] for one turn.\n\n• The effect stacks with each attack, and can be applied to multiple targets at once with a single attack.\n";
         mode = "pattern"
         en = "\nLearn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\n[color=%passive%][u]Passive:[/u][/color]\n• With every attack, hit or miss, against an opponent that acts after you in the current round, inflict the [color=%status%]Overwhelmed[/color] status effect.\n\n• Each stack of [color=%status%]Overwhelmed[/color] reduces both Melee Skill and Ranged Skill by [color=%negative%]5%[/color] for one turn.\n\n• The effect stacks with each attack, and can be applied to multiple targets at once with a single attack.\n"
-        ru = ""
+        ru = "\nНаучись использовать свою высокую инициативу и не давай врагу эффективно атаковать, засыпая его своими ударами!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Каждой атакой, попаданием или промахом, по противнику, действующему после вас в текущем раунде, накладываете эффект [color=%status%]Подавлен[/color].\n\n• Каждый заряд [color=%status%]Подавлен[/color] снижает навык ближнего боя и навык дальнего боя на [color=%negative%]5%[/color] на один ход.\n\n• Эффект складывается с каждой атакой и может быть наложен на несколько целей одновременно одной атакой.\n"
     }
     // context: ::Const.Strings.PerkDescription.Pathfinder
     {
         // ::Const.Strings.PerkDescription.Pathfinder <- "\nLearn to move on difficult terrain.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Action Point costs for movement on all terrain is reduced by [color=%negative%]-1[/color] to a minimum of [color=%negative%]2[/color] Action Points per tile.\n\n• Base Fatigue cost of movement on difficult terrain is reduced by [color=%negative%]50%[/color].\n\n• Changing height levels has no additional Action Point cost anymore.\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Climb[/color] skill which allows you to climb sheer cliffs up to five levels of height in one action.\n\n• Does not trigger attacks of opportunity.\n\n• Costs [color=%negative%]3[/color] AP and [color=%negative%]20[/color] Fatigue\n";
         mode = "pattern"
         en = "\nLearn to move on difficult terrain.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Action Point costs for movement on all terrain is reduced by [color=%negative%]-1[/color] to a minimum of [color=%negative%]2[/color] Action Points per tile.\n\n• Base Fatigue cost of movement on difficult terrain is reduced by [color=%negative%]50%[/color].\n\n• Changing height levels has no additional Action Point cost anymore.\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Climb[/color] skill which allows you to climb sheer cliffs up to five levels of height in one action.\n\n• Does not trigger attacks of opportunity.\n\n• Costs [color=%negative%]3[/color] AP and [color=%negative%]20[/color] Fatigue\n"
-        ru = ""
+        ru = "\nНаучись передвигаться по сложной местности.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Затраты очков действий на передвижение по любой местности снижаются на [color=%negative%]-1[/color] до минимума в [color=%negative%]2[/color] ОД за клетку.\n\n• Базовые затраты выносливости на передвижение по сложной местности снижаются на [color=%negative%]50%[/color].\n\n• Смена уровня высоты больше не требует дополнительных очков действий.\n\n[color=%passive%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Карабканье[/color], позволяющее взобраться по отвесной скале высотой до пяти уровней за одно действие.\n\n• Не провоцирует внезапные атаки.\n\n• Стоит [color=%negative%]3[/color] ОД и [color=%negative%]20[/color] выносливости \n"
     }
     // context: ::Const.Strings.PerkDescription.QuickHands
     {
         en = "\nLooking for this?\n\n[color=%passive%][u]Passive:[/u][/color]\n• Swapping an item in battle becomes a free action with no Action Point cost once per turn.\n\n• Does not work with shields.\n"
-        ru = ""
+        ru = "\nИщешь это?\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Замена предмета в бою становится бесплатным действием без затрат очков действий раз за ход.\n\n• Не работает со щитами.\n"
     }
     // context: ::Const.Strings.PerkDescription.RallyTheTroops
     {
         // ::Const.Strings.PerkDescription.RallyTheTroops <- "\n'Get back in there or I'll kill you myself!'\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Rally[/color] skill which triggers a morale check that attempts to raise morale to [color=%status%]Steady[/color] for all allies within four tiles.\n\n• The higher the Resolve of the character using the skill, the higher the chance to succeed with a bonus modifier of [color=%positive%]40%[/color] of your current Resolve.\n\n• Costs [color=%negative%]5[/color] AP and [color=%negative%]25[/color] Fatigue.\n";
         mode = "pattern"
         en = "\n'Get back in there or I'll kill you myself!'\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Rally[/color] skill which triggers a morale check that attempts to raise morale to [color=%status%]Steady[/color] for all allies within four tiles.\n\n• The higher the Resolve of the character using the skill, the higher the chance to succeed with a bonus modifier of [color=%positive%]40%[/color] of your current Resolve.\n\n• Costs [color=%negative%]5[/color] AP and [color=%negative%]25[/color] Fatigue.\n"
-        ru = ""
+        ru = "\n'А ну вернись в строй, или я сам тебя прикончу!'\n\n[color=%passive%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Сплочение[/color], которое запускает проверку боевого духа, пытаясь поднять его до [color=%status%]уравновешенного[/color] всем союзникам в радиусе четырёх клеток.\n\n• Чем выше решимость персонажа, использующего умение, тем выше шанс успеха с бонусным модификатором [color=%positive%]40%[/color] вашей текущей решимости.\n\n• Стоит [color=%negative%]5[/color] ОД и [color=%negative%]25[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.ReachAdvantage
     {
         // ::Const.Strings.PerkDescription.ReachAdvantage <- "\nLearn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Each hit with a Two-Handed melee weapon adds a stack of [color=%status%]Reach Advantage[/color] which increases your Melee Defense by [color=%positive%]+5[/color], up to a maximum of 5 stacks. Lose up to [color=%negative%]2[/color] stacks at the start of your turn.\n\n• A single attack hitting multiple targets can add several stacks at once.\n\n• If you put away your weapon, you lose all stacks.\n\n• Additionally, while wielding a staff, the defense malus due to being surrounded by opponents is reduced by [color=%negative%]3[/color]. If you have [color=%perk%]Ironside[/color] or [color=%perk%]Battleheart[/color], this perk will instead increase defenses by [color=%positive%]5[/color].\n";
         mode = "pattern"
         en = "\nLearn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Each hit with a Two-Handed melee weapon adds a stack of [color=%status%]Reach Advantage[/color] which increases your Melee Defense by [color=%positive%]+5[/color], up to a maximum of 5 stacks. Lose up to [color=%negative%]2[/color] stacks at the start of your turn.\n\n• A single attack hitting multiple targets can add several stacks at once.\n\n• If you put away your weapon, you lose all stacks.\n\n• Additionally, while wielding a staff, the defense malus due to being surrounded by opponents is reduced by [color=%negative%]3[/color]. If you have [color=%perk%]Ironside[/color] or [color=%perk%]Battleheart[/color], this perk will instead increase defenses by [color=%positive%]5[/color].\n"
-        ru = ""
+        ru = "\nНаучись использовать превосходную досягаемость большого оружия, чтобы не подпускать врага настолько близко, чтобы он мог нанести хороший удар.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Каждое попадание двуручным оружием ближнего боя добавляет заряд [color=%status%]Превосходство в досягаемости[/color], повышающий вашу защиту в ближнем бою на [color=%positive%]+5[/color], максимум до 5 зарядов. Теряете до [color=%negative%]2[/color] зарядов в начале своего хода.\n\n• Одна атака, задевшая несколько целей, может добавить сразу несколько зарядов.\n\n• Если вы убираете оружие, вы теряете все заряды.\n\n• Кроме того, держа посох, вы получаете штраф к защите за окружение противниками меньше на [color=%negative%]3[/color]. Если у вас есть [color=%perk%]Железнобокий[/color] или [color=%perk%]Боевое сердце[/color], этот навык вместо этого повышает защиту на [color=%positive%]5[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.Recover
     {
         // ::Const.Strings.PerkDescription.Recover <- "\nTake a deep breath, rest for a turn.\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Recover[/color] skill which allows you to reduce accumulated Fatigue by [color=%negative%]8%[/color] of your maximum Fatigue per Action Point.\n";
         mode = "pattern"
         en = "\nTake a deep breath, rest for a turn.\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Recover[/color] skill which allows you to reduce accumulated Fatigue by [color=%negative%]8%[/color] of your maximum Fatigue per Action Point.\n"
-        ru = ""
+        ru = "\nСделай глубокий вдох, отдохни один ход.\n\n[color=%passive%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Восстановиться[/color], позволяющее снижать накопленную усталость на [color=%negative%]8%[/color] от максимальной выносливости за каждое очко действий.\n"
     }
     // context: ::Const.Strings.PerkDescription.Relentless
     {
         // ::Const.Strings.PerkDescription.Relentless <- "\nDon't slow down!\n\n[color=%passive%][u]Passive:[/u][/color]\n• At all times your Initiative is reduced only by [color=%negative%]50%[/color] of your accumulated Fatigue, instead of all of it.\n\n• Using the [color=%skill%]Wait[/color] command will no longer give you a penalty to Initiative in the next round.\n\n• If you also have [color=%perk%]Nimble[/color], damage done to armor is reduced by [color=%negative%]33%[/color] of your Nimble damage reduction.\n\n• The threshold to sustain injuries on getting hit is increased by [color=%positive%]25%[/color].\n";
         mode = "pattern"
         en = "\nDon't slow down!\n\n[color=%passive%][u]Passive:[/u][/color]\n• At all times your Initiative is reduced only by [color=%negative%]50%[/color] of your accumulated Fatigue, instead of all of it.\n\n• Using the [color=%skill%]Wait[/color] command will no longer give you a penalty to Initiative in the next round.\n\n• If you also have [color=%perk%]Nimble[/color], damage done to armor is reduced by [color=%negative%]33%[/color] of your Nimble damage reduction.\n\n• The threshold to sustain injuries on getting hit is increased by [color=%positive%]25%[/color].\n"
-        ru = ""
+        ru = "\nНе сбавляй темп!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Ваша инициатива всегда снижается только на [color=%negative%]50%[/color] накопленной усталости, а не на всю её величину.\n\n• Использование команды [color=%skill%]Ждать[/color] больше не даёт штраф к инициативе в следующем раунде.\n\n• Если у вас также есть [color=%perk%]Ловкач[/color], урон броне снижается на [color=%negative%]33%[/color] от снижения урона «Ловкача».\n\n• Порог получения травм при попадании повышается на [color=%positive%]25%[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.Rotation
     {
         // ::Const.Strings.PerkDescription.Rotation <- "\nJust like dancing with your nan when you were young.\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Rotation[/color] skill which allows two characters to switch places while ignoring Zone of Control, as long as neither character is [color=%status%]Stunned[/color], [color=%status%]Rooted[/color] or otherwise disabled.\n\n• Costs [color=%negative%]3[/color] AP and [color=%negative%]25[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nJust like dancing with your nan when you were young.\n\n[color=%passive%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Rotation[/color] skill which allows two characters to switch places while ignoring Zone of Control, as long as neither character is [color=%status%]Stunned[/color], [color=%status%]Rooted[/color] or otherwise disabled.\n\n• Costs [color=%negative%]3[/color] AP and [color=%negative%]25[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nПрямо как танцы с бабушкой в детстве.\n\n[color=%passive%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Перестановка[/color], позволяющее двум персонажам поменяться местами, игнорируя зону контроля, если только никто из них не [color=%status%]Оглушён[/color], не [color=%status%]Опутан корнями[/color] и не обездвижен иным образом.\n\n• Стоит [color=%negative%]3[/color] ОД и [color=%negative%]25[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.ShieldBash
     {
         // ::Const.Strings.PerkDescription.ShieldBash <- "\n'Tell me how the grass tastes, little man!'\n\n[color=%passive%][u]Passive:[/u][/color]\n• The [color=%skill%]Shield Bash[/color] and [color=%skill%]Buckler Bash[/color] now deals an additional [color=%positive%]25%[/color] Damage, [color=%positive%]+50%[/color] Armor Damage and [color=%positive%]+10%[/color] Armor Penetration.\n\n• [color=%skill%]Knock Back[/color], [color=%skill%]Hook[/color] and [color=%skill%]Repel[/color] now have a [color=%positive%]100%[/color] chance to apply [color=%status%]Knocked Over[/color] against targets that are [color=%status%]Netted[/color], [color=%status%]Rooted[/color] or [color=%status%]Webbed[/color].\n";
         mode = "pattern"
         en = "\n'Tell me how the grass tastes, little man!'\n\n[color=%passive%][u]Passive:[/u][/color]\n• The [color=%skill%]Shield Bash[/color] and [color=%skill%]Buckler Bash[/color] now deals an additional [color=%positive%]25%[/color] Damage, [color=%positive%]+50%[/color] Armor Damage and [color=%positive%]+10%[/color] Armor Penetration.\n\n• [color=%skill%]Knock Back[/color], [color=%skill%]Hook[/color] and [color=%skill%]Repel[/color] now have a [color=%positive%]100%[/color] chance to apply [color=%status%]Knocked Over[/color] against targets that are [color=%status%]Netted[/color], [color=%status%]Rooted[/color] or [color=%status%]Webbed[/color].\n"
-        ru = ""
+        ru = "\n'Скажи, как на вкус трава, коротышка!'\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• [color=%skill%]Удар щитом[/color] и [color=%skill%]Удар баклером[/color] теперь наносят дополнительно [color=%positive%]25%[/color] урона, [color=%positive%]+50%[/color] урона брони и [color=%positive%]+10%[/color] пробивания брони.\n\n• [color=%skill%]Отбросить[/color], [color=%skill%]Зацепить[/color] и [color=%skill%]Оттолкнуть[/color] теперь со [color=%positive%]100%[/color] шансом накладывают [color=%status%]Сбит с ног[/color] на цели в состоянии [color=%status%]В сети[/color], [color=%status%]Опутан корнями[/color] или [color=%status%]В паутине[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.ShieldExpert
     {
         // ::Const.Strings.PerkDescription.ShieldExpert <- "\nLearn to better deflect hits to the side instead of blocking them head on.\n\n[color=%passive%][u]Passive:[/u][/color]\n• The shield defense bonus is increased by [color=%positive%]25%[/color] and shield's Block value is increased by [color=%positive%]100%[/color].\n\n• Shield damage received is reduced by [color=%negative%]50%[/color] to a minimum of 1, stacks with [color=%effect%]Shieldwall[/color] multiplicativly.\n\n• [color=%skill%]Knock Back[/color] and [color=%skill%]Buckler Bash[/color] gains [color=%positive%]+15%[/color] chance to hit.\n\n• [color=%skill%]Buckler Bash[/color] will now automatically attack after any other attack.\n\n• Shield skills will also cost [color=%negative%]-25%[/color] less Fatigue.\n";
         mode = "pattern"
         en = "\nLearn to better deflect hits to the side instead of blocking them head on.\n\n[color=%passive%][u]Passive:[/u][/color]\n• The shield defense bonus is increased by [color=%positive%]25%[/color] and shield's Block value is increased by [color=%positive%]100%[/color].\n\n• Shield damage received is reduced by [color=%negative%]50%[/color] to a minimum of 1, stacks with [color=%effect%]Shieldwall[/color] multiplicativly.\n\n• [color=%skill%]Knock Back[/color] and [color=%skill%]Buckler Bash[/color] gains [color=%positive%]+15%[/color] chance to hit.\n\n• [color=%skill%]Buckler Bash[/color] will now automatically attack after any other attack.\n\n• Shield skills will also cost [color=%negative%]-25%[/color] less Fatigue.\n"
-        ru = ""
+        ru = "\nНаучись лучше отклонять удары в сторону, а не блокировать их в лоб.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Бонус к защите от щита повышается на [color=%positive%]25%[/color], а значение блока щита — на [color=%positive%]100%[/color].\n\n• Получаемый щитом урон снижается на [color=%negative%]50%[/color], минимум до 1, складывается с [color=%effect%]Стеной щитов[/color] мультипликативно.\n\n• [color=%skill%]Отбросить[/color] и [color=%skill%]Удар баклером[/color] получают [color=%positive%]+15%[/color] к шансу попадания.\n\n• [color=%skill%]Удар баклером[/color] теперь автоматически выполняется после любой другой атаки.\n\n• Умения со щитом также стоят на [color=%negative%]-25%[/color] меньше выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.SpecBow
     {
         // ::Const.Strings.PerkDescription.SpecBow <- "\nMaster the art of archery and pelting your opponents with arrows from afar.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• View range and maximum firing range with bows is increased by [color=%positive%]+1[/color].\n\n• [color=%skill%]Cascade[/color] now deals an additional [color=%positive%]10%[/color] damage from the Initiative difference between you and your target.\n\n• [color=%skill%]Mark Target[/color] now has 2 uses per turn.\n\n• [color=%skill%]Full Draw[/color] now will execute after on resuming your turn after using the [color=%skill%]Wait[/color] command, an additional [color=%positive%]10%[/color] of damage inflicted ignores armor and ignores an additional [color=%positive%]25%[/color] of Block value.\n";
         mode = "pattern"
         en = "\nMaster the art of archery and pelting your opponents with arrows from afar.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• View range and maximum firing range with bows is increased by [color=%positive%]+1[/color].\n\n• [color=%skill%]Cascade[/color] now deals an additional [color=%positive%]10%[/color] damage from the Initiative difference between you and your target.\n\n• [color=%skill%]Mark Target[/color] now has 2 uses per turn.\n\n• [color=%skill%]Full Draw[/color] now will execute after on resuming your turn after using the [color=%skill%]Wait[/color] command, an additional [color=%positive%]10%[/color] of damage inflicted ignores armor and ignores an additional [color=%positive%]25%[/color] of Block value.\n"
-        ru = ""
+        ru = "\nОсвой искусство стрельбы из лука и осыпания врагов стрелами издалека.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Умения накапливают на [color=%negative%]25%[/color] меньше выносливости.\n\n• Обзор и максимальная дальность стрельбы из луков повышаются на [color=%positive%]+1[/color].\n\n• [color=%skill%]Каскад[/color] теперь наносит дополнительно [color=%positive%]10%[/color] урона от разницы инициативы между вами и целью.\n\n• [color=%skill%]Метка цели[/color] теперь имеет 2 применения за ход.\n\n• [color=%skill%]Полный натяг[/color] теперь срабатывает при возобновлении хода после команды [color=%skill%]Ждать[/color]: дополнительно [color=%positive%]10%[/color] наносимого урона игнорируют броню и игнорируется дополнительно [color=%positive%]25%[/color] блока.\n"
     }
     // context: ::Const.Strings.PerkDescription.SpecAxe
     {
         // ::Const.Strings.PerkDescription.SpecAxe <- "\nMaster combat with axes and destroying shields.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• [color=%skill%]Split Shield[/color] damage is increased by [color=%positive%]50%[/color] when used with axes.\n\n• [color=%skill%]Round Swing[/color] gains [color=%positive%]+5%[/color] chance to hit.\n\n• Other hybrid polearm skills have their Action Point cost reduced by [color=%negative%]1[/color] and no longer have a penalty for attacking targets directly adjacent.\n";
         mode = "pattern"
         en = "\nMaster combat with axes and destroying shields.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• [color=%skill%]Split Shield[/color] damage is increased by [color=%positive%]50%[/color] when used with axes.\n\n• [color=%skill%]Round Swing[/color] gains [color=%positive%]+5%[/color] chance to hit.\n\n• Other hybrid polearm skills have their Action Point cost reduced by [color=%negative%]1[/color] and no longer have a penalty for attacking targets directly adjacent.\n"
-        ru = ""
+        ru = "\nОвладей боем топорами и разрушением щитов.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Умения накапливают на [color=%negative%]25%[/color] меньше выносливости.\n\n• Урон [color=%skill%]Расколоть щит[/color] повышается на [color=%positive%]50%[/color] при использовании топоров.\n\n• [color=%skill%]Круговой взмах[/color] получает [color=%positive%]+5%[/color] к шансу попадания.\n\n• У других гибридных умений древкового оружия стоимость в очках действий снижается на [color=%negative%]1[/color], и они больше не получают штраф за атаку целей вплотную.\n"
     }
     // context: ::Const.Strings.PerkDescription.SpecCleaver
     {
         // ::Const.Strings.PerkDescription.SpecCleaver <- "\nMaster cleavers to inflict gruesome wounds.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• [color=%status%]Bleeding[/color] damage inflicted by cleavers and whips is doubled to [color=%positive%]10[/color] and [color=%positive%]20[/color] per turn, respectively.\n\n• Reduces the AP cost of [color=%skill%]Whip[/color] by [color=%negative%]1[/color].\n\n• [color=%skill%]Hew[/color] does an additional [color=%positive%]10%[/color] damage for each body part.\n\n• [color=%skill%]Disarm[/color] only has half the penalty to hit.\n\n• Other hybrid polearm skills have their Action Point cost reduced by [color=%negative%]1[/color] and no longer have a penalty for attacking targets directly adjacent.\n";
         mode = "pattern"
         en = "\nMaster cleavers to inflict gruesome wounds.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• [color=%status%]Bleeding[/color] damage inflicted by cleavers and whips is doubled to [color=%positive%]10[/color] and [color=%positive%]20[/color] per turn, respectively.\n\n• Reduces the AP cost of [color=%skill%]Whip[/color] by [color=%negative%]1[/color].\n\n• [color=%skill%]Hew[/color] does an additional [color=%positive%]10%[/color] damage for each body part.\n\n• [color=%skill%]Disarm[/color] only has half the penalty to hit.\n\n• Other hybrid polearm skills have their Action Point cost reduced by [color=%negative%]1[/color] and no longer have a penalty for attacking targets directly adjacent.\n"
-        ru = ""
+        ru = "\nОвладей тесаками, чтобы наносить ужасные раны.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Умения накапливают на [color=%negative%]25%[/color] меньше выносливости.\n\n• Урон [color=%status%]Кровотечения[/color] от тесаков и хлыстов удваивается до [color=%positive%]10[/color] и [color=%positive%]20[/color] за ход соответственно.\n\n• Снижает стоимость [color=%skill%]Хлыста[/color] в ОД на [color=%negative%]1[/color].\n\n• [color=%skill%]Рубить[/color] наносит дополнительно [color=%positive%]10%[/color] урона за каждую часть тела.\n\n• [color=%skill%]Обезоружить[/color] имеет только половину штрафа к шансу попадания.\n\n• У других гибридных умений древкового оружия стоимость в очках действий снижается на [color=%negative%]1[/color], и они больше не получают штраф за атаку целей вплотную.\n"
     }
     // context: ::Const.Strings.PerkDescription.SpecCrossbow
     {
         en = "\nMaster crossbows and firearms, and learn where to aim best.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• An additional [color=%positive%]10%[/color] of damage inflicted with crossbows ignores armor.\n\n• Handgonnes now require [color=%negative%]6[/color] Action Points to reload and can be fired every turn instead of every other turn.\n"
-        ru = ""
+        ru = "\nОвладей арбалетами и огнестрелом и научись правильно целиться.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Умения накапливают на [color=%negative%]25%[/color] меньше выносливости.\n\n• Дополнительно [color=%positive%]10%[/color] урона арбалетов игнорируют броню.\n\n• Ручницам теперь требуется [color=%negative%]6[/color] очков действий на перезарядку, и из них можно стрелять каждый ход, а не через ход.\n"
     }
     // context: ::Const.Strings.PerkDescription.SpecDagger
     {
         // ::Const.Strings.PerkDescription.SpecDagger <- "\nMaster swift and deadly daggers.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• [color=%skill%]Stab[/color], [color=%skill%]Backstab[/color], [color=%skill%]Puncture[/color], [color=%skill%]Perforate[/color], [color=%skill%]Skewer[/color] and [color=%skill%]Deathblow[/color] Action Point cost is reduced to [color=%negative%]3[/color], allowing for an additional attack each turn.\n\n• [color=%skill%]Throw Knife[/color] chance to distract on head hit is increased by [color=%positive%]25%[/color].\n\n• [color=%skill%]Backstab[/color] deals an additional [color=%positive%]5%[/color] Damage per target surrounding the target up to a maximum of [color=%positive%]25%[/color]. An additional [color=%positive%]3%[/color] of any damage ignores armor per target surrounding the target up to a maximum of [color=%positive%]15%[/color].\n\n• [color=%skill%]Stab[/color] can now attack an additional time if you're standing in smoke.\n\n• [color=%skill%]Perforate[/color] on Estocs now attacks up to [color=%positive%]3[/color] additional times based on Initiative difference between you and the target.\n";
         mode = "pattern"
         en = "\nMaster swift and deadly daggers.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• [color=%skill%]Stab[/color], [color=%skill%]Backstab[/color], [color=%skill%]Puncture[/color], [color=%skill%]Perforate[/color], [color=%skill%]Skewer[/color] and [color=%skill%]Deathblow[/color] Action Point cost is reduced to [color=%negative%]3[/color], allowing for an additional attack each turn.\n\n• [color=%skill%]Throw Knife[/color] chance to distract on head hit is increased by [color=%positive%]25%[/color].\n\n• [color=%skill%]Backstab[/color] deals an additional [color=%positive%]5%[/color] Damage per target surrounding the target up to a maximum of [color=%positive%]25%[/color]. An additional [color=%positive%]3%[/color] of any damage ignores armor per target surrounding the target up to a maximum of [color=%positive%]15%[/color].\n\n• [color=%skill%]Stab[/color] can now attack an additional time if you're standing in smoke.\n\n• [color=%skill%]Perforate[/color] on Estocs now attacks up to [color=%positive%]3[/color] additional times based on Initiative difference between you and the target.\n"
-        ru = ""
+        ru = "\nОвладей быстрыми и смертоносными кинжалами.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Умения накапливают на [color=%negative%]25%[/color] меньше выносливости.\n\n• Стоимость [color=%skill%]Укола[/color], [color=%skill%]Удара в спину[/color], [color=%skill%]Прокола[/color], [color=%skill%]Перфорации[/color], [color=%skill%]Насаживания[/color] и [color=%skill%]Смертельного удара[/color] в очках действий снижается до [color=%negative%]3[/color], что позволяет провести дополнительную атаку каждый ход.\n\n• Шанс [color=%skill%]Броска ножа[/color] отвлечь при попадании в голову повышается на [color=%positive%]25%[/color].\n\n• [color=%skill%]Удар в спину[/color] наносит дополнительно [color=%positive%]5%[/color] урона за каждую цель, окружающую мишень, максимум до [color=%positive%]25%[/color]. Дополнительно [color=%positive%]3%[/color] любого урона игнорируют броню за каждую цель, окружающую мишень, максимум до [color=%positive%]15%[/color].\n\n• [color=%skill%]Укол[/color] теперь может атаковать ещё раз, если вы стоите в дыму.\n\n• [color=%skill%]Перфорация[/color] эстоками теперь атакует до [color=%positive%]3[/color] дополнительных раз в зависимости от разницы инициативы между вами и целью.\n"
     }
     // context: ::Const.Strings.PerkDescription.SpecFlail
     {
         // ::Const.Strings.PerkDescription.SpecFlail <- "\nMaster flails and circumvent your opponent's shield.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• [color=%skill%]Lash[/color], [color=%skill%]Hail[/color] and [color=%skill%]Castigate[/color] ignore the defense bonus of shields.\n\n• All flail skills ignore an additional [color=%positive%]25%[/color] of Block value.\n\n• [color=%skill%]Thresh[/color] gains [color=%positive%]+5%[/color] chance to hit.\n\n• [color=%skill%]Pound[/color] ignores additional [color=%positive%]+10%[/color] armor penetration on hits to the head.\n\n• Other hybrid polearm skills have their Action Point cost reduced by [color=%negative%]1[/color] and no longer have a penalty for attacking targets directly adjacent.\n\n";
         mode = "pattern"
         en = "\nMaster flails and circumvent your opponent's shield.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• [color=%skill%]Lash[/color], [color=%skill%]Hail[/color] and [color=%skill%]Castigate[/color] ignore the defense bonus of shields.\n\n• All flail skills ignore an additional [color=%positive%]25%[/color] of Block value.\n\n• [color=%skill%]Thresh[/color] gains [color=%positive%]+5%[/color] chance to hit.\n\n• [color=%skill%]Pound[/color] ignores additional [color=%positive%]+10%[/color] armor penetration on hits to the head.\n\n• Other hybrid polearm skills have their Action Point cost reduced by [color=%negative%]1[/color] and no longer have a penalty for attacking targets directly adjacent.\n\n"
-        ru = ""
+        ru = "\nОвладей цепами и обходи вражеские щиты.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Умения накапливают на [color=%negative%]25%[/color] меньше выносливости.\n\n• [color=%skill%]Стегнуть[/color], [color=%skill%]Град ударов[/color] и [color=%skill%]Бичевание[/color] игнорируют бонус к защите от щитов.\n\n• Все умения цепа игнорируют дополнительно [color=%positive%]25%[/color] блока.\n\n• [color=%skill%]Обмолот[/color] получает [color=%positive%]+5%[/color] к шансу попадания.\n\n• [color=%skill%]Молотить[/color] игнорирует дополнительно [color=%positive%]+10%[/color] пробивания брони при попаданиях в голову.\n\n• У других гибридных умений древкового оружия стоимость в очках действий снижается на [color=%negative%]1[/color], и они больше не получают штраф за атаку целей вплотную.  \n"
     }
     // context: ::Const.Strings.PerkDescription.SpecHammer
     {
         // ::Const.Strings.PerkDescription.SpecHammer <- "\nMaster hammers and fighting against heavily armored opponents.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• [color=%skill%]Destroy Armor[/color] and [color=%skill%]Demolish Armor[/color] inflict [color=%positive%]33%[/color] more damage against armor.\n\n• [color=%skill%]Shatter[/color] gains [color=%positive%]+5%[/color] chance to hit.\n\n• [color=%skill%]Obliterate[/color] gains [color=%positive%]+25%[/color] chance to hit.\n\n• The Polehammer no longer has a penalty for attacking targets directly adjacent.\n\n• Other hybrid polearm skills have their Action Point cost reduced by [color=%negative%]1[/color] and no longer have a penalty for attacking targets directly adjacent.\n\n";
         mode = "pattern"
         en = "\nMaster hammers and fighting against heavily armored opponents.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Skills build up [color=%negative%]25%[/color] less Fatigue.\n\n• [color=%skill%]Destroy Armor[/color] and [color=%skill%]Demolish Armor[/color] inflict [color=%positive%]33%[/color] more damage against armor.\n\n• [color=%skill%]Shatter[/color] gains [color=%positive%]+5%[/color] chance to hit.\n\n• [color=%skill%]Obliterate[/color] gains [color=%positive%]+25%[/color] chance to hit.\n\n• The Polehammer no longer has a penalty for attacking targets directly adjacent.\n\n• Other hybrid polearm skills have their Action Point cost reduced by [color=%negative%]1[/color] and no longer have a penalty for attacking targets directly adjacent.\n\n"
-        ru = ""
+        ru = "\nОвладей молотами и борьбой с тяжелобронированными противниками.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Умения накапливают на [color=%negative%]25%[/color] меньше выносливости.\n\n• [color=%skill%]Разрушить броню[/color] и [color=%skill%]Снести броню[/color] наносят на [color=%positive%]33%[/color] больше урона броне.\n\n• [color=%skill%]Сокрушение[/color] получает [color=%positive%]+5%[/color] к шансу попадания.\n\n• [color=%skill%]Уничтожение[/color] получает [color=%positive%]+25%[/color] к шансу попадания.\n\n• У полэкс-молота больше нет штрафа за атаку целей вплотную.\n\n• У других гибридных умений древкового оружия стоимость в очках действий снижается на [color=%negative%]1[/color], и они больше не получают штраф за атаку целей вплотную.  \n"
     }
     // context: ::Const.Strings.PerkDescription.SpecMace
     {
