@@ -88,7 +88,7 @@ python tools/bbru.py build --install               # собрать zip и по�
 
 - Сделано: окружение, корпус (20476 пар → 19892 активных + 584 внутренних `// en = "..."`),
   глоссарий — **переведены все 1426 терминов**, каркас пака (загружается в игре, Rosetta
-  активна), переведено **4709 пар**: `tip_of_the_day.nut` (281), `rumors.nut` (241),
+  активна), переведено **4757 пар**: `tip_of_the_day.nut` (281), `rumors.nut` (241),
   `obituary.nut` (197), `register/modsettings.nut` (129 + 7 внутренних),
   `hooks/config/strings.nut` (1236: регионы 682, дома 289, компании 106, города-государства 59,
   корабли 57, описания местности 18, короткие названия местности 13+6+6),
@@ -128,7 +128,11 @@ python tools/bbru.py build --install               # собрать zip и по�
   имена переменных шаблона),
   ещё 3 контракта: лагерь гоблинов (`destroy_goblin_camp_contract.nut`), охота на троллей
   (`hunting_unholds_contract.nut`) и восстановление места (`restore_location_contract.nut`)
-  (10 партий: 44 пары, без внутренних).
+  (10 партий: 44 пары, без внутренних),
+  ещё «Зимний Король» (`barbarian_king_contract.nut`) и шаблоны лагерей/контрактов
+  (`camp_contracts.nut`, `contract_template__flavors_items.nut`,
+  `contract_template_items.nut`, `contract_template_money_and_items.nut`,
+  `contract_category.nut`) (4 партии: 48 пар, без внутренних).
 - Триаж `triage --apply` пометил 577 внутренних строк (ключи, экранные ID, отладочные логи,
   таблицы местоимений и т. п.) по вердиктам испанского v19 (тот же файл) и эвристикам v20;
   ещё 7 внутренних идентификаторов помечены при переводе modsettings, 12 — в происхождениях,

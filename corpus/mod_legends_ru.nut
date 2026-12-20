@@ -1590,42 +1590,42 @@ local pairs = [
     // context: ::Legends.CampContracts.IntroBarbarians.Title
     {
         en = "Negotiations"
-        ru = ""
+        ru = "Переговоры"
     }
     // context: ::Legends.CampContracts.IntroBarbarians.Text
     {
         en = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{A group of scarred warriors walk into camp like they own the place. One grunts a greeting, another spits in the dirt, and the largest tosses a half-roasted leg of meat onto your fire. %SPEECH_ON%We talk. You listen.%SPEECH_OFF%Seems they want to hire you, or maybe fight you. Either way, best to hear them out. | You wake to find a pile of unhold bones stacked at the edge of the camp. A moment later, barbarian drums rumble from the treeline, and hulking silhouettes approach. This is either a challenge or an invitation. Or both.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{Группа покрытых шрамами воинов входит в лагерь, словно это их собственность. Один хрипло здоровается, другой сплёвывает на землю, а самый крупный бросает на ваш костёр полупрожаренную ногу мяса.%SPEECH_ON%Мы говорим. Ты слушаешь.%SPEECH_OFF%Похоже, они хотят вас нанять или, может, сразиться с вами. В любом случае лучше их выслушать. | Вы просыпаетесь и находите груду тролльих костей, сложенных на краю лагеря. Мгновение спустя из лесной кромки раздаётся грохот варварских барабанов, и приближаются огромные силуэты. Это либо вызов, либо приглашение. Или и то и другое.}"
     }
     // context: ::Legends.CampContracts.IntroBarbarians.Options.Text
     {
         en = "Let's talk business."
-        ru = ""
+        ru = "Давайте поговорим о деле."
     }
     // context: ::Legends.CampContracts.IntroBarbarians.Options.getResult
     {
         en = "Task"
-        ru = ""
+        ru = "Задание"
     }
     // context: ::Legends.CampContracts.IntroBandits.Text
     {
         en = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{A man surprises you by sliding into your shoulder. You just about draw your sword when he quickly explains that a man by the name of %employer% has sought your acquaintance. Sheathing your weapon, you tell the stranger to take you to %them_employer% - if %they're_employer% got business, %they_employer% should tell you %themselves_employer%. The messenger nods and leads the way to a bandit's hideout. | A messenger - a young lad about as tall as a longsword - sprints by you, throwing a scroll into the air as he swings past. You catch it, but by the time you can look for the kid, he's already gone. Shrugging, you open the scroll and find the name of %employer%. Directions to a bandit's hideout tag the bottom of the scroll.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{Человек удивляет вас, подсаживаясь плечом к плечу. Вы уже почти обнажаете меч, когда он поспешно объясняет, что человек по имени %employer% ищет знакомства с вами. Вложив оружие в ножны, вы велите незнакомцу отвести вас к нему — если у него есть дело, пусть скажет лично. Гонец кивает и ведёт вас к укрытию разбойников. | Гонец — молодой парень ростом примерно с длинный меч — проносится мимо, швыряя в воздух свиток на ходу. Вы ловите его, но к тому времени, как ищете взглядом парня, его уже нет. Пожав плечами, вы разворачиваете свиток и находите имя %employer%. Внизу свитка нацарапаны указания к укрытию разбойников.}"
     }
     // context: ::Legends.CampContracts.IntroNecromancers.Text
     {
         en = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{The camp's fire dims without a warning. Flames hiss one final time before shrinking to embers. Then, a shadowy silhouette of a %person_employer% draped in silk glides out of the dark. %SPEECH_ON%Don't be alarmed. I require your help, not your heart. A ritual has gone wrong and something is feeding on the dead - but it's not my doing.%SPEECH_OFF%%They_employer% pauses, as if to see if you believe him. %SPEECH_ON%Not everything that reeks of death is mine.%SPEECH_OFF%%They_employer% offers a heavy pouch of gold in stead of further explanation.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{Огонь в лагере тускнеет без предупреждения. Пламя шипит в последний раз и сжимается до углей. Затем из темноты выплывает затенённый силуэт человека, закутанного в шёлк.%SPEECH_ON%Не пугайтесь. Мне нужна ваша помощь, а не ваше сердце. Ритуал пошёл не так, и что-то питается мёртвыми — но это не моих рук дело.%SPEECH_OFF%Он умолкает, словно проверяя, верите ли вы ему.%SPEECH_ON%Не всё, что пахнет смертью, принадлежит мне.%SPEECH_OFF%Вместо дальнейших объяснений он предлагает вам тяжёлый кошель с золотом.}"
     }
     // context: ::Legends.CampContracts.IntroLegion.Title
     {
         en = "An Envoy"
-        ru = ""
+        ru = "Посланник"
     }
     // context: ::Legends.CampContracts.IntroLegion.Text
     {
         en = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{The camp is punctuated with the sharpening of blades and the creaking of bones. Little other noise is made outside of preparation for the next battle, only accented by quiet servitude. With little ceremony, announcement or forewarning, you find an %person_employer% stepping into the camp. Without a word, %they_employer% hands you a sealed scroll...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{Лагерь пронизан звоном точимых клинков и скрипом костей. Почти никаких других звуков, кроме приготовлений к следующему бою, только тихое прислуживание. Без всяких церемоний, объявлений или предупреждений вы видите, как в лагерь входит человек. Молча он протягивает вам запечатанный свиток...}"
     }
     // FILE: mod_legends\!!config\character.nut
     // context: ::Const.BackgroundTypeName.None
@@ -6830,62 +6830,62 @@ local pairs = [
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.AcceptButton
     {
         en = "{ I accept your offer. }"
-        ru = ""
+        ru = "{ Я принимаю ваше предложение. }"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.MoreButton
     {
         en = "{ We need to be paid more for this. | We need more loot if we're to do it. }"
-        ru = ""
+        ru = "{ Нам нужно, чтобы за это платили больше. | Нам нужно больше добычи, если мы за это возьмёмся. }"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.SomethingElseButton
     {
         en = "{ I don't like it, how about something else? }"
-        ru = ""
+        ru = "{ Мне это не нравится, как насчёт чего-нибудь другого? }"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.DeclineButton
     {
         en = "{ Forget it, this isn't worth it. | What a waste of time. }"
-        ru = ""
+        ru = "{ Забудьте, это не стоит того. | Какая потеря времени. }"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.FailedButton
     {
         en = "{ We won't risk our lives for such meager pay... }"
-        ru = ""
+        ru = "{ Мы не станем рисковать жизнями за такую скудную плату... }"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.IsNegotiatingText
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%They_employer% nods.%SPEECH_ON%Yes. Good. I was thinking about payment for your task earlier. | %They_employer% straightens up.%SPEECH_ON%So, payment. | %They_employer% smiles.%SPEECH_ON%This will make you rich, my friend. | %They_employer% takes a deep breath.%SPEECH_ON%Very well, this is what I'm prepared to offer you. | %They_employer% puts %their_employer% hand on your shoulder, smiling reaffirmingly.%SPEECH_ON%I think I know an adequate compensation for your services. | %They_employer% gesticulates with %their_employer% hands, pointing at %their_employer% fingers as if counting something, but it means nothing to you.%SPEECH_ON%Judging from experience, this is good payment for the task. | %They_employer% nods. %SPEECH_ON%You look able, so I am willing to pay quite a bit. | %They_employer% opens the palm of %their_employer% hands.%SPEECH_ON%I'm tight on crowns, so before you ask, this is all I have right now. | %SPEECH_ON%Rest assured that what I'm offering you now is a fine prize for your work.} "
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{%They_employer% кивает.%SPEECH_ON%Да. Хорошо. Я как раз думал об оплате вашей задачи. | %They_employer% выпрямляется.%SPEECH_ON%Итак, оплата. | %They_employer% улыбается.%SPEECH_ON%Это сделает вас богачом, мой друг. | %They_employer% делает глубокий вдох.%SPEECH_ON%Что ж, вот что я готов вам предложить. | %They_employer% кладёт %their_employer% руку вам на плечо, ободряюще улыбаясь.%SPEECH_ON%Полагаю, я знаю достойную плату за ваши услуги. | %They_employer% жестикулирует %their_employer% руками, указывая на %their_employer% пальцы, словно что-то считает, но вам это ничего не говорит.%SPEECH_ON%Судя по опыту, это хорошая плата за такую задачу. | %They_employer% кивает. %SPEECH_ON%Вы выглядите способным, так что я готов заплатить немало. | %They_employer% раскрывает ладони %their_employer% рук.%SPEECH_ON%У меня туго с кронами, так что, прежде чем спрашивать, — это всё, что у меня есть сейчас. | %SPEECH_ON%Будьте уверены, то, что я предлагаю вам сейчас, — прекрасная награда за вашу работу.}"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.FinalOfferText
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%SPEECH_START%I refuse to pay any more for this.  | %SPEECH_START%Be reasonable.  | %SPEECH_START%No, no, no.  | %SPEECH_START%Who do you think you are? I tell you how you're getting paid.  | %They_employer% just looks at you sternly and shakes %their_employer% head.%SPEECH_ON% | %SPEECH_START%No, you are already getting more than you're worth.  | %SPEECH_START%No. Do not push me too far!  | %SPEECH_START%I don't think you quite understand how this works. We need to come to terms if you want to be paid for this. My offer still stands. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{%SPEECH_START%Я отказываюсь платить за это больше.  | %SPEECH_START%Будьте благоразумны.  | %SPEECH_START%Нет, нет, нет.  | %SPEECH_START%Вы вообще кем себя возомнили? Это я решаю, сколько вам платить.  | %They_employer% лишь сурово смотрит на вас и качает %their_employer% головой.%SPEECH_ON% | %SPEECH_START%Нет, вы уже получаете больше, чем заслуживаете.  | %SPEECH_START%Нет. Не давите на меня слишком сильно!  | %SPEECH_START%Кажется, вы не совсем понимаете, как это устроено. Нам нужно договориться, если вы хотите получить плату. Моё предложение всё ещё в силе. }"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.GiveMoreText
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%SPEECH_START%This is it then?  | %They_employer% takes a deep breath.%SPEECH_ON% | %They_employer% sighs.%SPEECH_ON% | %SPEECH_START%Fair enough.  | %SPEECH_START%Fine, fine.  | %SPEECH_START%If it must be. | %SPEECH_START%Fine. How about this?  | %SPEECH_START%Sure, sure, I understand.  | %SPEECH_START%Reasonable.  | %SPEECH_START%Interesting. I think this would be more appropiate then.  | %SPEECH_START%Would you take this instead?  | %SPEECH_START%Let me make the following offer.  | %SPEECH_ON%Fair. Would you accept this instead?  | %SPEECH_START%Very well. Given your demands I offer you this.  | %SPEECH_START%Let's get this over with quickly. Here is my new offer.  | %SPEECH_START%We're all friends here, aren't we? Let's see... }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{%SPEECH_START%Так вот как?  | %They_employer% делает глубокий вдох.%SPEECH_ON% | %They_employer% вздыхает.%SPEECH_ON% | %SPEECH_START%Справедливо.  | %SPEECH_START%Ладно, ладно.  | %SPEECH_START%Если иначе нельзя. | %SPEECH_START%Хорошо. Как насчёт этого?  | %SPEECH_START%Конечно, конечно, понимаю.  | %SPEECH_START%Разумно.  | %SPEECH_START%Любопытно. Думаю, тогда более уместно будет вот это.  | %SPEECH_START%Возьмёте вместо этого?  | %SPEECH_START%Позвольте сделать следующее предложение.  | %SPEECH_ON%Справедливо. Примете вот это вместо того?  | %SPEECH_START%Очень хорошо. Учитывая ваши требования, предлагаю вам это.  | %SPEECH_START%Давайте побыстрее с этим закончим. Вот моё новое предложение.  | %SPEECH_START%Мы же здесь все друзья, верно? Посмотрим... }"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.DeclineText
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{%SPEECH_START%You act as if you were the only ones to hold a sword for coin. I think I'll look elsewhere for the men I need. Good day.%SPEECH_OFF% | %SPEECH_START%My patience has limits, too, and I think I'm wasting my time here.%SPEECH_OFF% | %SPEECH_START%I've had enough of this! I'm sure I'll find someone else to do the job!%SPEECH_OFF% | %SPEECH_START%Do not insult my intelligence! Forget about this contract. We're done.%SPEECH_OFF% | %Their_employer% face turns red with anger.%SPEECH_ON%Get out of here, I'm not in the habit of making deals with greedy devils!%SPEECH_OFF% | %They_employer% sighs. %SPEECH_ON%Just... forget it. I shouldn't have trusted you in the first place. Leave me so I can look for other, more sensible men.%SPEECH_OFF% | %SPEECH_START%I really thought we had a good relationship here. But know that I can only be pushed so far. I don't think this is working out. I'll take my leave.%SPEECH_OFF% | %SPEECH_ON%This has been an utter waste of time for me. Don't bother coming back until you learned some reason.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{%SPEECH_START%Вы ведёте себя так, будто только вы умеете держать меч за монету. Полагаю, поищу нужных людей в другом месте. Доброго дня.%SPEECH_OFF% | %SPEECH_START%У моего терпения тоже есть предел, и, кажется, я зря теряю здесь время.%SPEECH_OFF% | %SPEECH_START%С меня хватит! Уверен, я найду кого-нибудь другого для этой работы!%SPEECH_OFF% | %SPEECH_START%Не оскорбляйте мой разум! Забудьте об этом контракте. Мы закончили.%SPEECH_OFF% | %Their_employer% лицо краснеет от гнева.%SPEECH_ON%Убирайтесь отсюда, я не привык заключать сделки с жадными чертями!%SPEECH_OFF% | %They_employer% вздыхает. %SPEECH_ON%Просто... забудьте об этом. Мне не следовало вам доверять с самого начала. Оставьте меня, чтобы я мог поискать других, более разумных людей.%SPEECH_OFF% | %SPEECH_START%Я действительно думал, что у нас здесь хорошие отношения. Но знайте, что меня можно доить лишь до определённого предела. Не думаю, что у нас что-то выйдет. Я откланиваюсь.%SPEECH_OFF% | %SPEECH_ON%Для меня это была полная потеря времени. Не утруждайте себя возвращением, пока не научитесь хоть немного разуму.%SPEECH_OFF%}"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.SingleOfferAppendix
     {
         en = "{You'll get | You are to receive | You'll be paid with | It's} this item from my private collection when the contract is done.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вам достанется | Вам заплатят | Это} этот предмет из моей личной коллекции, когда контракт будет выполнен.%SPEECH_OFF%"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.MultipleOfferAppendix
     {
         en = "{You'll get | You are to receive | You'll be paid | It's} this pile of %reward_item_count% items when the contract is done.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вам достанется | Вам заплатят | Это} эта груда предметов (%reward_item_count%) по завершении контракта.%SPEECH_OFF%"
     }
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.NoOfferAppendix
     {
         en = "{You'll be paid nothing. Is that what you want?%SPEECH_OFF%}"
-        ru = ""
+        ru = "{Вам не заплатят ничего. Это то, чего вы хотите?%SPEECH_OFF%}"
     }
     // FILE: mod_legends\!!config\contract_template_items.nut
     // context: ::Const.Contracts.NegotiationItemsOnly.ID
@@ -6894,63 +6894,63 @@ local pairs = [
     {
         // this.Contract.m.BulletpointsPayment.push("Get " + this.Contract.m.Payment.Items.len() + " various items on completion");
         mode = "pattern"
-        en = "Get <this.Contract.m.Payment.Items.len()> various items on completion"
-        ru = ""
+        en = "Get <count:int> various items on completion"
+        ru = "Получить <count> разных предметов по завершении"
     }
     // context: ::Const.Contracts.NegotiationItemsOnly.start.Options.push().getResult
     {
         en = "Overview"
-        ru = ""
+        ru = "Обзор"
     }
     // FILE: mod_legends\!!config\contract_template_money_and_items.nut
     // context: ::Const.Contracts.NegotiationMoneyAndItems.start.Options.push().Text
     {
         en = "I accept your offer."
-        ru = ""
+        ru = "Я принимаю ваше предложение."
     }
     // context: ::Const.Contracts.NegotiationMoneyAndItems.start.Options.push().Text
     {
         en = "{We need to be paid more for this.}"
-        ru = ""
+        ru = "{Нам нужно, чтобы за это платили больше.}"
     }
     // context: ::Const.Contracts.NegotiationMoneyAndItems.start.Options.push().Text
     {
         en = "{Forget it, this isn't worth it. | What a waste of time. }"
-        ru = ""
+        ru = "{Забудьте, это не стоит того. | Какая потеря времени. }"
     }
     // context: ::Const.Contracts.NegotiationMoneyAndItems.start.Options.push().Text
     {
         // Text = this.Contract.m.Payment.Advance == 0 ? "We need payment in advance." : "We need more payment in advance.",
         en = "We need payment in advance."
-        ru = ""
+        ru = "Нам нужна плата вперёд."
     }
     // context: ::Const.Contracts.NegotiationMoneyAndItems.start.Options.push().Text
     {
         // Text = this.Contract.m.Payment.Advance == 0 ? "We need payment in advance." : "We need more payment in advance.",
         en = "We need more payment in advance."
-        ru = ""
+        ru = "Нам нужно больше платы вперёд."
     }
     // context: ::Const.Contracts.NegotiationMoneyAndItems.start.Options.push().Text
     {
         // Text = this.Contract.m.Payment.Completion == 0 ? "We need payment once the work is done." : "We need more payment once the work is done.",
         en = "We need payment once the work is done."
-        ru = ""
+        ru = "Нам нужна плата по завершении работы."
     }
     // context: ::Const.Contracts.NegotiationMoneyAndItems.start.Options.push().Text
     {
         // Text = this.Contract.m.Payment.Completion == 0 ? "We need payment once the work is done." : "We need more payment once the work is done.",
         en = "We need more payment once the work is done."
-        ru = ""
+        ru = "Нам нужно больше платы по завершении работы."
     }
     // context: ::Const.Contracts.NegotiationMoneyAndItems.start
     {
         en = "%SPEECH_START%{You'll also get} this pile of %reward_item_count% items when the contract is done.%SPEECH_OFF%"
-        ru = ""
+        ru = "%SPEECH_START%{Вы также получите} эту груду предметов (%reward_item_count%) по завершении контракта.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.NegotiationMoneyAndItems.Options.Text
     {
         en = "We won't risk our lives for such meager pay..."
-        ru = ""
+        ru = "Мы не станем рисковать жизнями за такую скудную плату..."
     }
     // FILE: mod_legends\!!config\effects_defs.nut
     // context: ::Legends.Effects.defaultDef.ID.::format()
@@ -11592,22 +11592,22 @@ local pairs = [
     // context: ::Const.Contracts.Categories.Economy
     {
         en = "Economy"
-        ru = ""
+        ru = "Экономика"
     }
     // context: ::Const.Contracts.Categories.Battle
     {
         en = "Battle"
-        ru = ""
+        ru = "Битва"
     }
     // context: ::Const.Contracts.Categories.Hunt
     {
         en = "Hunt"
-        ru = ""
+        ru = "Охота"
     }
     // context: ::Const.Contracts.Categories.Legendary
     {
         en = "Legendary"
-        ru = ""
+        ru = "Легендарный"
     }
     // FILE: mod_legends\!config\outfit\armors.nut
     // context: ::Legends.Armor.Standard.apron.ID
@@ -43773,56 +43773,56 @@ local pairs = [
     // context: barbarian_king_contract.o.create.m.Name
     {
         en = "The Winter King"
-        ru = ""
+        ru = "Зимний Король"
     }
     // context: barbarian_king_contract.o.create.m.DescriptionTemplates
     {
         en = "Cold winds rise in the north. A terrible Barbarian King has emerged, dealing death and destruction to all in his path."
-        ru = ""
+        ru = "На севере поднимаются холодные ветры. Появился ужасный Варварский Король, несущий смерть и разрушение всему на своём пути."
     }
     // context: barbarian_king_contract.o.create.m.DescriptionTemplates
     {
         en = "From the icy wastes emerges a barbarian king, ready to conquer and rule the northern lands!"
-        ru = ""
+        ru = "Из ледяных пустошей выходит варварский король, готовый завоевать и подчинить себе северные земли!"
     }
     // context: barbarian_king_contract.o.create.m.DescriptionTemplates
     {
         en = "Behold, the rise of a barbarian king in the north, his might unmatched, his fury unstoppable!"
-        ru = ""
+        ru = "Узрите возвышение варварского короля на севере: его мощь не знает равных, его ярость неостановима!"
     }
     // context: barbarian_king_contract.o.create.m.DescriptionTemplates
     {
         en = "The northlands are ablaze with the rise of a barbarian king, his dominance unchallenged, his strength unmatched!"
-        ru = ""
+        ru = "Северные земли охвачены пламенем возвышения варварского короля: его господство неоспоримо, его сила беспримерна!"
     }
     // context: barbarian_king_contract.o.create.m.DescriptionTemplates
     {
         en = "The savage tribes of the north rally under the banner of their new king, a barbarian lord of unmatched ferocity."
-        ru = ""
+        ru = "Дикие племена севера сплачиваются под знаменем своего нового короля — варварского владыки несравненной свирепости."
     }
     // context: barbarian_king_contract.o.create.m.DescriptionTemplates
     {
         en = "A mighty barbarian king claims his throne in the frozen north, his rule marked by fire and steel."
-        ru = ""
+        ru = "Могучий варварский король занимает трон на промёрзшем севере; его правление отмечено огнём и сталью."
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_45.png[/img]{%employer% is swinging a thin crown around %their_employer% finger. It is a cheap looking piece of metal, but no doubt a crown from somewhere. %They_employer% looks you up and down as the tin scrapes and skitters over %their_employer% fingernail and back again.%SPEECH_ON%I suspect I should have seen this coming. Men seek power, and those cut from the barbarian cloth are no different.%SPEECH_OFF%%They_employer% lets the crown slide down to %their_employer% knuckles where it hangs limply.%SPEECH_ON%The barbarians to the %direction% in the region of %region% are uniting under a so-called king. A savage so strong and nasty he threatens to get a horde and after that, well, I suspect he'll want to expand his realm south. I need you to go to this region, find this man, and cut him down.%SPEECH_OFF% | One of %employer%'s servants fetches you to a garden where you find the %person_employer% tending to a tomato plant. %They're_employer% pruning it with goat shears and nodding to %their_employer% own handiwork. %They_employer% talks loosely.%SPEECH_ON%My scouts tell me that a northern savage in %region% is gathering an army. A gathering of idiots is not too out of the ordinary for those primitives, but I do believe this one is proclaiming himself king. And kings, well, they wish to be suzerain over more than just what they got. They want what everyone else has got. What I got.%SPEECH_OFF%The %person_employer% pauses and nods to you.%SPEECH_ON%I need you to go to the region of %region%, find this so-called savage king, and kill him. It will not be easy, but you will be paid quite well.%SPEECH_OFF% | %employer% is surrounded by %their_employer% lieutenants. They regard you with sneers, but %employer% ignores their judgments and makes %their_employer% own.%SPEECH_ON%Ah, sellsword, I do believe a man of your chops is just the one I'm looking for. A barbarian in %region% has ordained himself king. He even wears a crown of some sort, probably of bone and antler, but it is the shape and purpose that matters. Not only matters to him, but to us. We can't allow him to live. I need you to go find this primitive and end him before he gathers an army too big for my fellow lieutenants here to deal with.%SPEECH_OFF% | %employer% welcomes you with a mug of ale. %They_employer% %themselves_employer% enjoys a goblet of wine.%SPEECH_ON%I've brought you here because there is a certain primitive in the region of %region% that I need killing. He is calling himself king, heh, suzerain over the savages. Well, while I don't respect his royal authority in the slightest, I know a budding threat when I see one. I can't wait around for this barbarian to round up the villages and gather an army. I need you to find him and kill him. It won't be easy, but you'll be paid well.%SPEECH_OFF%You now wonder if %they're_employer% slipping you ale to loosen you into accepting this absurd task. | %employer% is holding a pair of deer antlers with the crown still at the base. When %they_employer% puts it on his desk it stands upright as though still attached to its authorship.%SPEECH_ON%Word on the wind is that a savage in %region% is gathering an army. He is proclaiming himself king and if he can wrangle those primitives under his banner then that no doubt makes him a strong sonuvabitch. It also means we may be in a heap of shit here real soon if he isn't taken care of.%SPEECH_OFF%The %person_employer% knocks the antlers over and they fall upon their tips with hollow clacks.%SPEECH_ON%So that's what you're here for, sellsword. I need you to find this barbarian and put an end to him before he gets any wise ideas about what he is and isn't suzerain over.%SPEECH_OFF% | %employer%'s sitting in %their_employer% chair with pursed lips. %They're_employer% thumbing a dagger around, the tip of it auguring a divot into %their_employer% desk.%SPEECH_ON%My scouts to the %direction% started disappearing a little while ago. And then the survivors trickled in and with them tales of a barbarian proclaiming himself king of %region%. Now, do I need to conjure what the issue is with a savage ordaining himself ruler of a horde of primitives?%SPEECH_OFF%You tell %them_employer% you can imagine it keeps %them_employer% up at night. %employer% grins.%SPEECH_ON%Aye, that it does. So I need a man such as yourself, a strapping, nice, civilized sellsword. I need you to go and find this so-called king and kill him before he's got all those damn idiots marching under his banner.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_45.png[/img]{%employer% вертит тонкую корону на пальце. Это дешёвый на вид кусок металла, но, без сомнения, откуда-то взятая корона. Он оглядывает вас сверху донизу, пока жесть скребёт и скользит по его ногтю туда-сюда.%SPEECH_ON%Подозреваю, мне следовало это предвидеть. Люди ищут власти, и те, кто вылеплен из варварского теста, ничем не отличаются.%SPEECH_OFF%Он позволяет короне соскользнуть на костяшки, где она беспомощно повисает.%SPEECH_ON%Варвары в направлении %direction% в области %region% объединяются под началом так называемого короля. Дикаря настолько сильного и мерзкого, что он грозит собрать орду, а после этого, что ж, подозреваю, он захочет расширить свои владения на юг. Мне нужно, чтобы вы отправились в этот регион, нашли этого человека и прикончили его.%SPEECH_OFF% | Слуга %employer% приводит вас в сад, где вы застаёте его ухаживающим за кустом томатов. Он подрезает его козьими ножницами и кивает на плоды своих рук. Он говорит небрежно.%SPEECH_ON%Мои разведчики доносят, что северный дикарь в %region% собирает армию. Сборище идиотов не то чтобы в диковинку для этих примитивов, но я склонен верить, что этот провозглашает себя королём. А короли, что ж, они хотят быть сюзеренами не только над тем, что у них есть. Они хотят то, что есть у всех остальных. То, что есть у меня.%SPEECH_OFF%Он умолкает и кивает вам.%SPEECH_ON%Мне нужно, чтобы вы отправились в область %region%, нашли этого так называемого дикаря-короля и убили его. Это будет непросто, но вам хорошо заплатят.%SPEECH_OFF% | %employer% окружён своими лейтенантами. Они смотрят на вас с усмешкой, но %employer% не обращает внимания на их суждения и выносит собственное.%SPEECH_ON%Ах, наёмник, полагаю, человек с вашими задатками — как раз тот, кого я ищу. Один варвар в %region% провозгласил себя королём. Он даже носит некое подобие короны, вероятно из кости и оленьих рогов, но важны форма и назначение. Важны не только для него, но и для нас. Мы не можем позволить ему жить. Мне нужно, чтобы вы нашли этого примитива и прикончили его, пока он не собрал армию, слишком большую для моих коллег-лейтенантов.%SPEECH_OFF% | %employer% приветствует вас кружкой эля. Он сам потягивает вино из кубка.%SPEECH_ON%Я позвал вас, потому что в области %region% есть некий примитив, которого мне нужно убить. Он называет себя королём, хе-хе, сюзереном дикарей. Что ж, хотя я ни в малейшей степени не уважаю его королевскую власть, я умею распознавать зарождающуюся угрозу. Я не могу ждать, пока этот варвар соберёт деревни и армию. Мне нужно, чтобы вы нашли его и убили. Это будет непросто, но вам хорошо заплатят.%SPEECH_OFF%Теперь вы задумываетесь, не подливает ли он вам эль, чтобы уговорить принять это нелепое задание. | %employer% держит пару оленьих рогов с остатками короны у основания. Когда он ставит их на стол, они стоят прямо, словно всё ещё прикреплены к своему владельцу.%SPEECH_ON%Ветер доносит вести, что дикарь в %region% собирает армию. Он провозглашает себя королём, и если ему удастся согнать этих примитивов под своё знамя, он, без сомнения, окажется крепким сукиным сыном. Это также значит, что у нас скоро могут быть большие неприятности, если с ним не разобраться.%SPEECH_OFF%Он сбивает рога, и те падают остриями вниз с полым стуком.%SPEECH_ON%Вот зачем вы здесь, наёмник. Мне нужно, чтобы вы нашли этого варвара и покончили с ним, пока ему не пришли в голову умные мысли о том, над чем он сюзерен, а над чем нет.%SPEECH_OFF% | %employer% сидит в кресле с поджатыми губами. Он вертит кинжал, остриё которого выковыривает выемку в столе.%SPEECH_ON%Мои разведчики в направлении %direction% некоторое время назад начали пропадать. А потом потянулись выжившие с рассказами о варваре, провозгласившем себя королём %region%. Что ж, нужно ли объяснять, в чём проблема, когда дикарь назначает себя правителем орды примитивов?%SPEECH_OFF%Вы говорите ему, что можете представить, как это не даёт ему спать по ночам. %employer% ухмыляется.%SPEECH_ON%Ага, не даёт. Так что мне нужен человек вроде вас — статный, приятный, цивилизованный наёмник. Мне нужно, чтобы вы нашли этого так называемого короля и убили его, пока все эти чёртовы идиоты не пошли маршем под его знаменем.%SPEECH_OFF%}"
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Victory"  // идентификатор экрана
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_145.png[/img]{The Barbarian King is dead. Though he adorned himself the title of royalty, he lies amongst the dead like any other of his people. A savage. A primitive. With a slightly hardier body and some accoutrements native to his warring and pillaging and ravaging. Little else distinguishes him. You chop into his neck with your sword and put your boot to his face as you cut him clean off the shoulders. %randombrother% takes the heavy head and drops it into a knapsack. You order the men to scavenge what they can before preparing a return to %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_145.png[/img]{Варварский Король мёртв. Хотя он украсил себя королевским титулом, он лежит среди мёртвых, как любой другой из его народа. Дикарь. Примитив. С чуть более крепким телом и некоторыми атрибутами, присущими его войне, грабежам и разорению. Немногое ещё отличает его. Вы рубите его шею мечом и ставите сапог ему в лицо, отделяя голову от плеч. %randombrother% берёт тяжёлую голову и бросает в вещевой мешок. Вы велите людям собрать что смогут, прежде чем готовиться к возвращению к %employer%.}"
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()
     // en = "AGreaterThreat2"  // идентификатор экрана
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_136.png[/img]{You spit and nod toward the elder.%SPEECH_ON%We walked past burned homes, raped women, and slain men just to find your sorry lot, and now you want to band together? We ain't allies. We ain't friends. Tell your so-called 'King' to pray to whatever shit gods you...%SPEECH_OFF%The elder holds his hand up and talks with the king in their native tongue. The two men nod, turn, and leave. %randombrother% laughs.%SPEECH_ON%Brevity is the soul of scorn, captain.%SPEECH_OFF%You tell the %person_randombrother% to get back to the battle line and prepare for the fight ahead.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_136.png[/img]{Вы сплёвываете и киваете в сторону старейшины.%SPEECH_ON%Мы прошли мимо сожжённых домов, изнасилованных женщин и убитых мужчин только чтобы найти вашу жалкую шайку, а теперь вы хотите объединиться? Мы не союзники. Мы не друзья. Скажите вашему так называемому 'Королю', чтобы молился каким угодно дерьмовым богам, которых вы...%SPEECH_OFF%Старейшина поднимает руку и говорит с королём на их родном языке. Оба мужчины кивают, поворачиваются и уходят. %randombrother% смеётся.%SPEECH_ON%Краткость — душа презрения, капитан.%SPEECH_OFF%Вы велите наёмнику вернуться в строй и готовиться к предстоящему бою.}"
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()
     // en = "AGreaterThreat5"  // идентификатор экрана
@@ -43830,22 +43830,22 @@ local pairs = [
     {
         // text = "You gain " + item.makeName()
         mode = "pattern"
-        en = "You gain <item.makeName()>"
-        ru = ""
+        en = "You gain <item:str>"
+        ru = "Вы получаете <item>"
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Success1"  // идентификатор экрана
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%employer% takes the Barbarian King's head and rolls it out of the sack. It tumbles freely, knocking over a tray of goblets which go scattering and clattering about. Even in death the savage is a purveyor of chaos.%SPEECH_ON%Thank you, sellsword.%SPEECH_OFF%Your employer says, nodding to %themselves_employer% as %they_employer% rights the head and tilts it onto the flap of neck.%SPEECH_ON%He is an ugly mutt, isn't he? Look at those teeth. Look at them! There's holes in those teeth. Absolutely disgusting.%SPEECH_OFF%You tell the %person_employer% to pay you and %they_employer% does so as agreed. But %they_employer% keeps shaking %their_employer% head and %they_employer% bares %their_employer% own teeth and mimics picking at them.%SPEECH_ON%How do you clean teeth like that? With a rope?%SPEECH_OFF%Shrugging, you head out the door, not bothering to tell %employer% that the first thing your men did to that godforsaken head is knife the gold out of its mouth. | You dump the Barbarian King's head onto %employer%'s table. %They_employer% stares at it, then at you.%SPEECH_ON%That's the biggest fucking head I've ever seen.%SPEECH_OFF%Nodding, you ask for your pay and it is delivered in appropriate sum. Your employer starts pushing the savage's face around, as though %they_employer% was a sorcerer looking to steal its secrets.%SPEECH_ON%I'd wager this is where tales of ogres come from, yeah? Like a child sees this ugly thing and there it is, his imagination is set alight, and so the monster is born.%SPEECH_OFF%If only things were that simple. | Even without its massive body the head of the Barbarian King makes quite the splash when shown to %employer%. A host of nobles and servants ooh and ahh at the size of it. A man in a black robe is quick to pay you what you're owed. %employer% %themselves_employer% picks the head up and tosses it into the air as to weigh it.%SPEECH_ON%By the old gods, it is truly heavy! Oy %randomname%.%SPEECH_OFF%A servant steps forward. Your employer grins.%SPEECH_ON%Fetch me a pike. We're going to hoist this horror head high into the heavens.%SPEECH_OFF%A suitable stop for a savage. | Mere moments after giving %employer% the head of the Barbarian King it is being used as a plaything. Children of noblemen roll it back and forth across the stone floor, the savage's head knocking over walls of goblets and fortresses of dinner trays. A dog barks as it tracks the head back and forth. %employer% claps you on the shoulder.%SPEECH_ON%Outstanding work, sellsword. Truly. My scouts tell me it was a hell of a fight, that you were almost like a primitive yourself. But I suppose that's what it had to take, right? A savage to fight a savage? Spirit of such primacy can't be contained by our civilized ways!%SPEECH_OFF%One of the kids kicks the King in the face, breaking its jaw and cutting the child's foot on the teeth. The kid screams for help and, perhaps defending its owner, the dog sets upon the head and starts dragging it around by the flap of neck. %employer% smiles again.%SPEECH_ON%Your pay is waiting for you outside. It is in full, as promised.%SPEECH_OFF% | A man in knight's armor takes the Barbarian King's head from you. Immediately, you draw your sword, but %employer% leaps in to end any start to violence.%SPEECH_ON%Oy, sellsword, it is quite alright. Your pay, as promised.%SPEECH_OFF%The %person_employer% hands you a satchel of crowns, but behind %them_employer% you see the head being given to a man in a black cloak. You nod and ask what they intend to do with it. %employer% grins.%SPEECH_ON%Frankly, steins await me, sellsword, and I'm quite thirsty.%SPEECH_OFF%The %person_employer% quickly walks past you. You do not see any ale, or any drink at all, %they_employer% simply follows the man in the cloak. | %employer% stares at the Barbarian King's head like a cat would meanly stare at anything not its own self.%SPEECH_ON%Interesting. I think I'll have it stuffed and put upon my mantle.%SPEECH_OFF%Speaking slightly out of turn, you remind your employer that it is the head of a man he is referring to. %employer% shrugs.%SPEECH_ON%So? It is a monstrosity. There cannot be coexistence between the civilized and the savage. By having it properly taken care of I will ruminate on that reality. What will you do? Advise me again?%SPEECH_OFF%Pursing your lips, you ask for your pay. The %person_employer% points toward the corner.%SPEECH_ON%In the satchel there. You did well, sellsword, but don't speak to me in such a manner again. Good day.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{%employer% берёт голову Варварского Короля и выкатывает её из мешка. Она свободно катится, опрокидывая поднос с кубками, которые разлетаются со звоном. Даже мёртвый, дикарь сеет хаос.%SPEECH_ON%Спасибо, наёмник.%SPEECH_OFF%Говорит ваш наниматель, кивая сам себе, пока ставит голову прямо и наклоняет её на лоскут шеи.%SPEECH_ON%Уродливый пёс, не так ли? Посмотрите на эти зубы. Посмотрите на них! В этих зубах дыры. Просто отвратительно.%SPEECH_OFF%Вы велите ему заплатить и получаете плату, как договаривались. Но он всё качает головой, обнажает собственные зубы и изображает, будто ковыряет в них.%SPEECH_ON%И как вообще чистить такие зубы? Верёвкой?%SPEECH_OFF%Пожав плечами, вы выходите за дверь, не утруждаясь рассказывать %employer%, что первым делом ваши люди выковыряли из этой богом забытой головы золото изо рта. | Вы вываливаете голову Варварского Короля на стол %employer%. Он смотрит на неё, затем на вас.%SPEECH_ON%Это самая огромная чёртова голова, какую я когда-либо видел.%SPEECH_OFF%Кивнув, вы просите плату, и её выдают в должной сумме. Наниматель начинает ворочать лицо дикаря, словно он чародей, пытающийся выведать его тайны.%SPEECH_ON%Готов поспорить, именно отсюда берутся сказки об ограх, а? Ребёнок видит эту уродливую штуку — и вот его воображение воспламенено, и рождается монстр.%SPEECH_OFF%Если бы всё было так просто. | Даже без массивного тела голова Варварского Короля производит немалый фурор, когда её показывают %employer%. Толпа дворян и слуг ахает и охает при виде её размеров. Человек в чёрной рясе быстро платит вам причитающееся. Сам %employer% поднимает голову и подбрасывает её в воздух, словно взвешивая.%SPEECH_ON%Клянусь старыми богами, она и впрямь тяжёлая! Эй, %randomname%.%SPEECH_OFF%Выходит слуга. Наниматель ухмыляется.%SPEECH_ON%Принеси мне пику. Мы поднимем эту жуткую голову высоко в небеса.%SPEECH_OFF%Подходящий конец для дикаря. | Едва вы отдаёте %employer% голову Варварского Короля, как она превращается в игрушку. Дети дворян катают её взад-вперёд по каменному полу, и голова дикаря сносит стены из кубков и крепости из обеденных подносов. Собака лает, следя за головой взад-вперёд. %employer% хлопает вас по плечу.%SPEECH_ON%Выдающаяся работа, наёмник. Поистине. Мои разведчики говорят, это была адская схватка, что вы сами были почти как примитив. Но, полагаю, иначе было нельзя, верно? Дикарь против дикаря? Дух такого первобытного начала не удержать нашими цивилизованными путями!%SPEECH_OFF%Один из детей пинает Короля в лицо, ломая челюсть и порезая ногу о зубы. Ребёнок кричит о помощи, и, возможно, защищая хозяина, собака набрасывается на голову и начинает таскать её за лоскут шеи. %employer% снова улыбается.%SPEECH_ON%Ваша плата ждёт снаружи. Полностью, как и обещано.%SPEECH_OFF% | Человек в рыцарских доспехах забирает у вас голову Варварского Короля. Вы тут же хватаетесь за меч, но %employer% вскакивает, чтобы пресечь любое начало насилия.%SPEECH_ON%Эй, наёмник, всё в порядке. Ваша плата, как и обещано.%SPEECH_OFF%Он вручает вам кошель с кронами, но за его спиной вы видите, как голову передают человеку в чёрном плаще. Вы киваете и спрашиваете, что они собираются с ней делать. %employer% ухмыляется.%SPEECH_ON%Честно говоря, меня ждут кружки, наёмник, и я изрядно хочу пить.%SPEECH_OFF%Он быстро проходит мимо вас. Вы не видите ни эля, ни вообще никакого напитка — он просто идёт за человеком в плаще. | %employer% смотрит на голову Варварского Короля так, как кошка злобно смотрит на всё, что не она сама.%SPEECH_ON%Любопытно. Пожалуй, я набью её чучелом и поставлю на каминную полку.%SPEECH_OFF%Слегка выходя за рамки, вы напоминаете нанимателю, что речь идёт о голове человека. %employer% пожимает плечами.%SPEECH_ON%И что? Это чудовищность. Сосуществования между цивилизованным и дикарём быть не может. Если как следует позаботиться о ней, я буду размышлять об этой реальности. А вы что будете делать? Снова давать мне советы?%SPEECH_OFF%Поджав губы, вы просите плату. Он указывает в угол.%SPEECH_ON%В кошеле вон там. Вы хорошо справились, наёмник, но больше не говорите со мной таким тоном. Хорошего дня.%SPEECH_OFF%}"
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Success2"  // идентификатор экрана
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%employer% welcomes you reluctantly.%SPEECH_ON%You realize I have scouts and spies everywhere, don't you?%SPEECH_OFF%Holding up your empty hands, you tell %them_employer% you had no intent on lying. The 'barbarian king' will bother the lands no more. Your employer taps %their_employer% fingers together a few times then nods.%SPEECH_ON%Your honesty is refreshing, though I must say it is quite unfortunate the man and his warband still live. That said, all reports suggest they are moving away so I suppose your work is done all the same, a fat pagan head or not. Your pay, as agreed upon.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{%employer% неохотно приветствует вас.%SPEECH_ON%Вы ведь понимаете, что у меня повсюду разведчики и шпионы, не так ли?%SPEECH_OFF%Подняв пустые руки, вы говорите ему, что не намеревались лгать. 'Варварский король' больше не будет докучать здешним землям. Он несколько раз постукивает сведёнными пальцами и кивает.%SPEECH_ON%Ваша честность освежает, хотя, должен сказать, весьма прискорбно, что этот человек и его отряд всё ещё живы. Тем не менее все доклады говорят, что они уходят, так что полагаю, ваша работа всё равно выполнена — с жирной языческой головой или без. Ваша плата, как договаривались.%SPEECH_OFF%}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\big_game_hunt_contract.nut
     // context: big_game_hunt_contract.o.create.m.DescriptionTemplates
