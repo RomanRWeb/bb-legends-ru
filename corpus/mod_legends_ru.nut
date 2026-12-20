@@ -89061,659 +89061,654 @@ local pairs = [
     // context: legend_cestus_item.create.m.Name
     {
         en = "Gladiator's Cestus"
-        ru = ""
+        ru = "Цест гладиатора"
     }
     // context: legend_cestus_item.create.m.Description
     {
         en = "A pair of gloves, made from studded leather straps, enclosing and protecting a fighter's lower arm and fist. Used to deal more powerful punches."
-        ru = ""
+        ru = "Пара перчаток из клёпаных кожаных ремней, обвивающих и защищающих предплечье и кулак бойца. Позволяют наносить более мощные удары кулаком."
     }
     // FILE: scripts\items\accessory\gloves\legend_cestus_item_named.nut
     // context: legend_cestus_item_named.create.m.Name
     {
         en = "Gladiator's Golden Cestus"
-        ru = ""
+        ru = "Золотой цест гладиатора"
     }
     // context: legend_cestus_item_named.create.m.Description
     {
         en = "A pair of gloves, made from gilded metal plates and quality leather, enclosing and protecting a fighter's lower arm and fist. Used to unleash devastating punches."
-        ru = ""
+        ru = "Пара перчаток из позолоченных металлических пластин и качественной кожи, обвивающих и защищающих предплечье и кулак бойца. Позволяют наносить сокрушительные удары кулаком."
     }
     // context: legend_cestus_item_named.create.m.NameList
     {
         en = "Gilder's Judgement"
-        ru = ""
+        ru = "Суд Златоликого"
     }
     // context: legend_cestus_item_named.create.m.NameList
     {
         en = "Final Sermon"
-        ru = ""
+        ru = "Последняя проповедь"
     }
     // context: legend_cestus_item_named.create.m.NameList
     {
         en = "Calamity's Grip"
-        ru = ""
+        ru = "Хватка погибели"
     }
     // context: legend_cestus_item_named.create.m.NameList
     {
         en = "Grand Arena Knuckles"
-        ru = ""
+        ru = "Кастеты Большой арены"
     }
     // context: legend_cestus_item_named.create.m.NameList
     {
         en = "Titan's Fists"
-        ru = ""
+        ru = "Кулаки титана"
     }
     // context: legend_cestus_item_named.create.m.NameList
     {
         en = "Devil Grip"
-        ru = ""
+        ru = "Хватка дьявола"
     }
     // context: legend_cestus_item_named.create.m.NameList
     {
         en = "Iron Breakers"
-        ru = ""
+        ru = "Сокрушители железа"
     }
     // FILE: scripts\items\accessory\gloves\legend_glove_item.nut
     // context: legend_glove_item.getTooltip.result.extend().text
     {
         // text = "Deal [color=%damage%]+" + this.m.RegularDamage + "-" + this.m.RegularDamageMax + "[/color] more damage with Hand to Hand"
         mode = "pattern"
-        en = "Deal [color=%damage%]+<this.m.RegularDamage>-<this.m.RegularDamageMax>[/color] more damage with Hand to Hand"
-        ru = ""
+        en = "Deal [color=%damage%]+<min:int>-<max:int>[/color] more damage with Hand to Hand"
+        ru = "Наносит [color=%damage%]+<min>-<max>[/color] больше урона в рукопашном бою"
     }
     // context: legend_glove_item.getTooltip.result.extend().text
     {
         // text = "Deal [color=%damage%]+" + this.m.ChokeMin + "-" + this.m.ChokeMax + "[/color] more damage with Choke"
         mode = "pattern"
-        en = "Deal [color=%damage%]+<this.m.ChokeMin>-<this.m.ChokeMax>[/color] more damage with Choke"
-        ru = ""
+        en = "Deal [color=%damage%]+<min:int>-<max:int>[/color] more damage with Choke"
+        ru = "Наносит [color=%damage%]+<min>-<max>[/color] больше урона при удушении"
     }
     // context: legend_glove_item.getTooltip.result.push().text
     {
         // text = "[color=#400080]Hand to Hand[/color] is [color=%damage%]" + ::Math.floor((this.m.ArmorDamageMult + 0.5) * 100) + "%[/color] effective against armor"
         mode = "pattern"
-        en = "[color=#400080]Hand to Hand[/color] is [color=%damage%]<::Math.floor(this.m.ArmorDamageMult + 0.5*100)>%[/color] effective against armor"
-        ru = ""
+        en = "[color=#400080]Hand to Hand[/color] is [color=%damage%]<pct:int>%[/color] effective against armor"
+        ru = "[color=#400080]Рукопашный бой[/color] имеет [color=%damage%]<pct>%[/color] эффективности против брони"
     }
     // context: legend_glove_item.getTooltip.result.push().text
     {
         // text = "[color=#400080]Hand to Hand[/color] has [color=%damage%]" + ::Math.floor((this.m.DirectDamageMult + 0.1) * 100) + "%[/color] armor ignore"
         mode = "pattern"
-        en = "[color=#400080]Hand to Hand[/color] has [color=%damage%]<::Math.floor(this.m.DirectDamageMult + 0.1*100)>%[/color] armor ignore"
-        ru = ""
+        en = "[color=#400080]Hand to Hand[/color] has [color=%damage%]<pct:int>%[/color] armor ignore"
+        ru = "[color=#400080]Рукопашный бой[/color] игнорирует [color=%damage%]<pct>%[/color] брони"
     }
     // FILE: scripts\items\accessory\gloves\legend_hand_wraps_item.nut
     // context: legend_hand_wraps_item.create.m.Name
     {
         en = "Pugilist Hand Wraps"
-        ru = ""
+        ru = "Бинты кулачного бойца"
     }
     // context: legend_hand_wraps_item.create.m.Description
     {
         en = "Simple cloth wrapped around the hands, protects the wearer from the impact of his own punches and allows them to hit harder."
-        ru = ""
+        ru = "Простая ткань, намотанная на руки: защищает владельца от силы его собственных ударов и позволяет бить сильнее."
     }
     // FILE: scripts\items\accessory\gloves\legend_named_glove.nut
     // context: legend_named_glove.createRandomName
     {
         // return this.getRandomCharacterName(::Const.Strings.KnightNames) + "\'s ";
         mode = "pattern"
-        en = "<this.getRandomCharacterName(::Const.Strings.KnightNames)>'s "
-        ru = ""
+        en = "<name:str>'s "
+        ru = "<name>: "
     }
     // context: legend_named_glove.createRandomName
-    {
-        // return this.getRandomCharacterName(::Const.Strings.BanditLeaderNames) + "\'s ";
-        mode = "pattern"
-        en = "<this.getRandomCharacterName(::Const.Strings.BanditLeaderNames)>'s "
-        ru = ""
-    }
+    // en = "<this.getRandomCharacterName(::Const.Strings.BanditLeaderNames)>'s "  // дубль правила для именной перчатки
     // context: legend_named_glove.onEquip.setName()
     // en = "<this.getArmor().getContainer().getActor().getName()>'s "  // ключ шаблона/цвета
     // FILE: scripts\items\accessory\gloves\legend_spiked_gauntlets_item.nut
     // context: legend_spiked_gauntlets_item.create.m.Name
     {
         en = "Spiked Gauntlets"
-        ru = ""
+        ru = "Шипастые рукавицы"
     }
     // context: legend_spiked_gauntlets_item.create.m.Description
     {
         en = "A pair of armored gauntlets with spikes on the knuckles that can certainly pack a punch, but also help deflect blows from weak spots."
-        ru = ""
+        ru = "Пара бронированных рукавиц с шипами на костяшках, которыми можно нанести мощный удар, а ещё они помогают отводить удары от уязвимых мест."
     }
     // context: legend_spiked_gauntlets_item.getTooltip.result.extend().text
     {
         en = "[color=%positive%]+2[/color] Melee Defense."
-        ru = ""
+        ru = "[color=%positive%]+2[/color] к защите в ближнем бою."
     }
     // FILE: scripts\items\accessory\legend_apothecary_mushrooms_item.nut
     // context: legend_apothecary_mushrooms_item.create.m.Name
     {
         en = "Apothecary Mushrooms"
-        ru = ""
+        ru = "Грибы аптекаря"
     }
     // context: legend_apothecary_mushrooms_item.create.m.Description
     {
         en = "Strange mushrooms that have anyone chewing them enter a trance-like state where they don't feel any pain and exhibit significantly decreased aggression. May result in sickness. Eat responsibly."
-        ru = ""
+        ru = "Странные грибы: у всякого, кто их пожуёт, наступает состояние, похожее на транс, — он не чувствует боли и становится значительно менее агрессивным. Могут вызвать болезнь. Употребляйте ответственно."
     }
     // FILE: scripts\items\accessory\legend_armored_sighthound_item.nut
     // context: legend_armored_sighthound_item.create.m.Description
     {
         en = "A strong and loyal southern hound bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies. This one wears a leather coat for protection against cutting wounds."
-        ru = ""
+        ru = "Сильная и преданная южная гончая, выведенная для войны. Её можно спустить в бою для разведки, выслеживания или преследования бегущих врагов. Эта носит кожаный доспех для защиты от режущих ран."
     }
     // FILE: scripts\items\accessory\legend_armored_wardog_item.nut
     // context: legend_armored_wardog_item.create.m.Description
     {
         en = "A strong and loyal dog bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies. This one wears a leather coat for protection against cutting wounds."
-        ru = ""
+        ru = "Сильный и преданный пёс, выведенный для войны. Его можно спустить в бою для разведки, выслеживания или преследования бегущих врагов. Этот носит кожаный доспех для защиты от режущих ран."
     }
     // FILE: scripts\items\accessory\legend_armored_warhound_item.nut
     // context: legend_armored_warhound_item.create.m.Description
     {
         en = "A strong and loyal northern hound bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies. This one wears a leather coat for protection against cutting wounds."
-        ru = ""
+        ru = "Сильная и преданная северная гончая, выведенная для войны. Её можно спустить в бою для разведки, выслеживания или преследования бегущих врагов. Эта носит кожаный доспех для защиты от режущих ран."
     }
     // FILE: scripts\items\accessory\legend_basilisk_trophy_item.nut
     // context: legend_basilisk_trophy_item.create.m.Name
     {
         en = "Basilisk Trophy Necklace"
-        ru = ""
+        ru = "Ожерелье-трофей из василиска"
     }
     // context: legend_basilisk_trophy_item.create.m.Description
     {
         en = "This trophy fashioned from an eye and feathers of a Basilisk stares blankly at those next to die on the battlefield"
-        ru = ""
+        ru = "Этот трофей, изготовленный из глаза и перьев василиска, безучастно взирает на тех, кому вскоре суждено пасть на поле боя"
     }
     // context: legend_basilisk_trophy_item.getTooltip.result.push().text
     {
         en = "Gain [color=%positive%]+5%[/color] chance to hit the head"
-        ru = ""
+        ru = "Даёт [color=%positive%]+5%[/color] к шансу попадания в голову"
     }
     // context: legend_basilisk_trophy_item.getTooltip.result.push().text
     {
         en = "Deal [color=%positive%]+20%[/color] more damage when hitting the head with any weapon"
-        ru = ""
+        ru = "Наносит [color=%positive%]+20%[/color] больше урона при попадании в голову любым оружием"
     }
     // FILE: scripts\items\accessory\legend_cat_item.nut
     // context: legend_cat_item.getName
     {
         en = "Cat Collar"
-        ru = ""
+        ru = "Ошейник кота"
     }
     // context: legend_cat_item.getDescription
     {
         en = "The collar of a cat that has been summoned onto the battlefield"
-        ru = ""
+        ru = "Ошейник кота, призванного на поле боя"
     }
     // context: legend_cat_item.create.m.Name
     {
         // this.m.Name = ::Const.Strings.LegendCatNames[::Math.rand(0, ::Const.Strings.LegendCatNames.len() - 1)] + " the Cat";
         mode = "pattern"
-        en = "<::Const.Strings.LegendCatNames[::Math.rand(0, ::Const.Strings.LegendCatNames.len()-1)]> the Cat"
-        ru = ""
+        en = "<name:str> the Cat"
+        ru = "<name> Кот"
     }
     // context: legend_cat_item.create.m.Description
     {
         en = "A mysterious cat that seems all too intelligent"
-        ru = ""
+        ru = "Таинственный кот, который кажется слишком уж разумным"
     }
     // context: legend_cat_item.onEquip.::Legends.Actives.grant()._skill.m.Name
     {
         en = "Unleash Cat"
-        ru = ""
+        ru = "Спустить кота"
     }
     // FILE: scripts\items\accessory\legend_catapult_item.nut
     // context: legend_catapult_item.getName
     {
         en = "Wardog Collar"
-        ru = ""
+        ru = "Ошейник боевого пса"
     }
     // context: legend_catapult_item.getDescription
     {
         en = "The leash of a catapult that has been unleashed onto the battlefield."
-        ru = ""
+        ru = "Поводок катапульты, выпущенной на поле боя."
     }
     // context: legend_catapult_item.create.m.Description
     {
         en = "A war machine, can be constructed in battle to inflict damage from afar."
-        ru = ""
+        ru = "Боевая машина: её можно построить в бою, чтобы наносить урон издалека."
     }
     // FILE: scripts\items\accessory\legend_demon_banshee_trophy_item.nut
     // context: legend_demon_banshee_trophy_item.create.m.Name
     {
         en = "Demonic Banshee Trophy"
-        ru = ""
+        ru = "Трофей демонической банши"
     }
     // context: legend_demon_banshee_trophy_item.create.m.Description
     {
         en = "An eerie trophy that, when worn, provides incredible vigor and speed."
-        ru = ""
+        ru = "Жуткий трофей, который при ношении дарует невероятную бодрость и скорость."
     }
     // context: legend_demon_banshee_trophy_item.getTooltip.result.push().text
     {
         en = "[color=%positive%]+10[/color] Initiative"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к инициативе"
     }
     // context: legend_demon_banshee_trophy_item.getTooltip.result.push().text
     {
         en = "[color=%positive%]+2[/color] Fatigue Recovery Rate"
-        ru = ""
+        ru = "[color=%positive%]+2[/color] к восстановлению выносливости за ход"
     }
     // FILE: scripts\items\accessory\legend_demonalp_trophy_item.nut
     // context: legend_demonalp_trophy_item.create.m.Name
     {
         en = "Demon Alp Trophy Necklace"
-        ru = ""
+        ru = "Ожерелье-трофей из демона-альпа"
     }
     // context: legend_demonalp_trophy_item.create.m.Description
     {
         en = "This necklace fashioned from trophies taken of various demon alps declares the one wearing it a veteran of battle against supernatural nocturnal predators, and not easily daunted."
-        ru = ""
+        ru = "Это ожерелье, сделанное из трофеев, взятых с разных демонов-альпов, провозглашает своего носителя ветераном битв со сверхъестественными ночными хищниками, которого не так-то легко запугать."
     }
     // context: legend_demonalp_trophy_item.getTooltip.text
     {
         en = "[color=%positive%]10%[/color] Experience Gain"
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к получению опыта"
     }
     // context: legend_demonalp_trophy_item.getTooltip.text
     {
         en = "[color=%positive%]+1[/color] Vision"
-        ru = ""
+        ru = "[color=%positive%]+1[/color] к обзору"
     }
     // context: legend_demonalp_trophy_item.getTooltip.text
     {
         en = "Mitigates [color=%positive%]50%[/color] of night penalties."
-        ru = ""
+        ru = "Смягчает [color=%positive%]50%[/color] ночных штрафов."
     }
     // FILE: scripts\items\accessory\legend_heartwood_sap_flask_item.nut
     // context: legend_heartwood_sap_flask_item.create.m.Name
     {
         en = "Flask of Heartwood Sap"
-        ru = ""
+        ru = "Фляга с соком сердцевинного дерева"
     }
     // context: legend_heartwood_sap_flask_item.create.m.Description
     {
         en = "This flask holds the sap of a heartwood schrat, it will grant a feeling of intense clarity and speed. The sensation takes over your mind and body, placing you in a flow state of pure presence."
-        ru = ""
+        ru = "В этой фляге — сок могучего лешего. Он дарует ощущение необычайной ясности и скорости. Это чувство захватывает разум и тело, погружая вас в поток чистого присутствия."
     }
     // context: legend_heartwood_sap_flask_item.getTooltip.result.push().text
     {
         en = "Grants perfect focus, halving the action point costs of all skills for three turns"
-        ru = ""
+        ru = "Дарует идеальную сосредоточенность, вдвое снижая затраты очков действия на все умения на три хода"
     }
     // FILE: scripts\items\accessory\legend_heavily_armored_wardog_item.nut
     // context: legend_heavily_armored_wardog_item.create.m.Description
     {
         en = "A strong and loyal dog bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies. This one wears a heavy hide coat for protection."
-        ru = ""
+        ru = "Сильный и преданный пёс, выведенный для войны. Его можно спустить в бою для разведки, выслеживания или преследования бегущих врагов. Этот носит тяжёлый доспех из шкур для защиты."
     }
     // FILE: scripts\items\accessory\legend_heavily_armored_warhound_item.nut
     // context: legend_heavily_armored_warhound_item.create.m.Description
     {
         en = "A strong and loyal northern hound bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies. This one wears a heavy hide coat for protection."
-        ru = ""
+        ru = "Сильная и преданная северная гончая, выведенная для войны. Её можно спустить в бою для разведки, выслеживания или преследования бегущих врагов. Эта носит тяжёлый доспех из шкур для защиты."
     }
     // FILE: scripts\items\accessory\legend_hexen_ichor_potion_item.nut
     // context: legend_hexen_ichor_potion_item.create.m.Name
     {
         en = "Hexen Ichor Potion"
-        ru = ""
+        ru = "Зелье из ихора ведьмы"
     }
     // context: legend_hexen_ichor_potion_item.create.m.Description
     {
         en = "A disgusting Hexen brew, will heal and remove fatigue for 8 turns, but poison for 3 turns."
-        ru = ""
+        ru = "Отвратительное варево ведьм: лечит и снимает усталость на 8 ходов, но отравляет на 3 хода."
     }
     // FILE: scripts\items\accessory\legend_hexen_leader_trophy_item.nut
     // context: legend_hexen_leader_trophy_item.create.m.Name
     {
         en = "Hexen Coven Leader Trophy Necklace"
-        ru = ""
+        ru = "Ожерелье-трофей из глав ковена ведьм"
     }
     // context: legend_hexen_leader_trophy_item.create.m.Description
     {
         en = "This necklace fashioned from trophies taken of slain Hexe Coven Leaders declares the one wearing it a veteran of battle against vile sorcery, and not easily daunted."
-        ru = ""
+        ru = "Это ожерелье, сделанное из трофеев, снятых с убитых глав ковена ведьм, провозглашает своего носителя ветераном борьбы с гнусным колдовством, которого не так-то легко запугать."
     }
     // context: legend_hexen_leader_trophy_item.getTooltip.result.push().text
     {
         en = "[color=%positive%]+10[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к решимости"
     }
     // FILE: scripts\items\accessory\legend_pack_large.nut
     // context: legend_pack_large.create.m.Name
     {
         en = "Merchant's pack"
-        ru = ""
+        ru = "Тюк торговца"
     }
     // context: legend_pack_large.create.m.Description
     {
         en = "A backpack worn by merchants to carry many more supplies"
-        ru = ""
+        ru = "Рюкзак, который носят торговцы, чтобы переносить гораздо больше припасов"
     }
     // FILE: scripts\items\accessory\legend_pack_small.nut
     // context: legend_pack_small.create.m.Name
     {
         en = "Traveler's Sash"
-        ru = ""
+        ru = "Пояс путешественника"
     }
     // context: legend_pack_small.create.m.Description
     {
         en = "A sash worn by travelers to help carry additional supplies"
-        ru = ""
+        ru = "Пояс, который носят путешественники, чтобы удобнее нести дополнительные припасы"
     }
     // FILE: scripts\items\accessory\legend_redback_poison_item.nut
     // context: legend_redback_poison_item.create.m.Description
     {
         en = "A flask of redback spider poison."
-        ru = ""
+        ru = "Фляга с ядом красного паука."
     }
     // context: legend_redback_poison_item.getTooltip.result.extend().text
     {
         en = "Can be used to coat your weapons and arrowtips in Redback Poison"
-        ru = ""
+        ru = "Можно использовать, чтобы покрыть оружие и наконечники стрел ядом красного паука"
     }
     // context: legend_redback_poison_item.setAmmo.m.Name
     {
         en = "Redback Poison (Used)"
-        ru = ""
+        ru = "Яд красного паука (использован)"
     }
     // FILE: scripts\items\accessory\legend_sighthound_item.nut
     // context: legend_sighthound_item.create.m.Name
     {
         // this.m.Name = ::Const.Strings.WardogNames[::Math.rand(0, ::Const.Strings.WardogNames.len() - 1)] + " the Sighthound";
         mode = "pattern"
-        en = "<::Const.Strings.WardogNames[::Math.rand(0, ::Const.Strings.WardogNames.len()-1)]> the Sighthound"
-        ru = ""
+        en = "<name:str> the Sighthound"
+        ru = "<name> Борзая"
     }
     // context: legend_sighthound_item.create.m.Description
     {
         en = "A strong and loyal southern sighthound bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies."
-        ru = ""
+        ru = "Сильная и преданная южная борзая, выведенная для войны. Её можно спустить в бою для разведки, выслеживания или преследования бегущих врагов."
     }
     // context: legend_sighthound_item.getDescription
     {
         en = "The collar of a sighthound that has been unleashed onto the battlefield."
-        ru = ""
+        ru = "Ошейник борзой, спущенной на поле боя."
     }
     // context: legend_sighthound_item.getName
     {
         en = "Sighthound Collar"
-        ru = ""
+        ru = "Ошейник борзой"
     }
     // context: legend_sighthound_item.onEquip.::Legends.Actives.grant()._skill.m.Name
     {
         en = "Unleash Sighthound"
-        ru = ""
+        ru = "Спустить борзую"
     }
     // context: legend_sighthound_item.onEquip.::Legends.Actives.grant()._skill.m.Description
     {
         en = "Unleash your sighthound and send him charging into the enemy. Needs a free tile adjacent."
-        ru = ""
+        ru = "Спустите борзую и пошлите её в атаку на врага. Требуется свободная соседняя клетка."
     }
     // FILE: scripts\items\accessory\legend_skin_ghoul_blood_flask_item.nut
     // context: legend_skin_ghoul_blood_flask_item.create.m.Name
     {
         en = "Flask of Skin Ghoul Blood"
-        ru = ""
+        ru = "Фляга с кровью бледного упыря"
     }
     // context: legend_skin_ghoul_blood_flask_item.create.m.Description
     {
         en = "This flask holds the blood of a skin ghoul, it will heal any skin it touches. If taken internally it will spread through your body, knitting flesh and closing wounds, and who knows what else."
-        ru = ""
+        ru = "В этой фляге — кровь бледного упыря; она заживляет любую кожу, к которой прикоснётся. Если принять её внутрь, она разойдётся по телу, сращивая плоть и затягивая раны, а кто знает, что ещё."
     }
     // context: legend_skin_ghoul_blood_flask_item.getTooltip.result.push().text
     {
         en = "Restores up to [color=%positive%]+10%[/color] of max health"
-        ru = ""
+        ru = "Восстанавливает до [color=%positive%]+10%[/color] от максимального запаса ОЗ"
     }
     // FILE: scripts\items\accessory\legend_stollwurm_blood_flask_item.nut
     // context: legend_stollwurm_blood_flask_item.create.m.Name
     {
         en = "Flask of Stollwurm Blood"
-        ru = ""
+        ru = "Фляга с кровью штолльвурма"
     }
     // context: legend_stollwurm_blood_flask_item.create.m.Description
     {
         en = "This flask holds the blood of a stollwurm, that will grant intense strength and fortitude. Spreading all through your body it will turn your skin to stone for a short time."
-        ru = ""
+        ru = "В этой фляге — кровь штолльвурма, дарующая невероятную силу и стойкость. Разойдясь по всему телу, она на короткое время превращает вашу кожу в камень."
     }
     // context: legend_stollwurm_blood_flask_item.getTooltip.result.push().text
     {
         en = "Grants [color=%positive%]50%[/color] damage reduction, and immunity to stun, grab and knockback for three turns."
-        ru = ""
+        ru = "Дарует [color=%positive%]50%[/color] снижения урона, а также невосприимчивость к оглушению, захвату и отбрасыванию на три хода."
     }
     // FILE: scripts\items\accessory\legend_warbear_item.nut
     // context: legend_warbear_item.getName
     {
         en = "Bear Collar"
-        ru = ""
+        ru = "Ошейник медведя"
     }
     // context: legend_warbear_item.getDescription
     {
         en = "The collar of a bear that has been unleashed onto the battlefield."
-        ru = ""
+        ru = "Ошейник медведя, спущенного на поле боя."
     }
     // context: legend_warbear_item.create.m.Name
     {
         // this.m.Name = ::Const.Strings.WarbearNames[::Math.rand(0, ::Const.Strings.WarbearNames.len() - 1)] + " the Bear";
         mode = "pattern"
-        en = "<::Const.Strings.WarbearNames[::Math.rand(0, ::Const.Strings.WarbearNames.len()-1)]> the Bear"
-        ru = ""
+        en = "<name:str> the Bear"
+        ru = "<name> Медведь"
     }
     // context: legend_warbear_item.create.m.Description
     {
         en = "A strong and wild bear, not fully tamed, but powerful in battle. Can be unleashed to devastating effect, perhaps not near your allies."
-        ru = ""
+        ru = "Сильный и дикий медведь, не до конца приручённый, но грозный в бою. Его можно спустить с сокрушительным эффектом — пожалуй, только не рядом с союзниками."
     }
     // FILE: scripts\items\accessory\legend_wardog_item.nut
     // context: legend_wardog_item.create.m.Name
     {
         // this.m.Name = ::Const.Strings.WardogNames[::Math.rand(0, ::Const.Strings.WardogNames.len() - 1)] + " the Wardog";
         mode = "pattern"
-        en = "<::Const.Strings.WardogNames[::Math.rand(0, ::Const.Strings.WardogNames.len()-1)]> the Wardog"
-        ru = ""
+        en = "<name:str> the Wardog"
+        ru = "<name> Боевой Пёс"
     }
     // context: legend_wardog_item.create.m.Description
     {
         en = "A strong and loyal dog bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies."
-        ru = ""
+        ru = "Сильный и преданный пёс, выведенный для войны. Его можно спустить в бою для разведки, выслеживания или преследования бегущих врагов."
     }
     // context: legend_wardog_item.getDescription
     {
         en = "The collar of a wardog that has been unleashed onto the battlefield."
-        ru = ""
+        ru = "Ошейник боевого пса, спущенного на поле боя."
     }
     // FILE: scripts\items\accessory\legend_warhound_item.nut
     // context: legend_warhound_item.create.m.Name
     {
         // this.m.Name = ::Const.Strings.WardogNames[::Math.rand(0, ::Const.Strings.WardogNames.len() - 1)] + " the Warhound";
         mode = "pattern"
-        en = "<::Const.Strings.WardogNames[::Math.rand(0, ::Const.Strings.WardogNames.len()-1)]> the Warhound"
-        ru = ""
+        en = "<name:str> the Warhound"
+        ru = "<name> Боевая Собака"
     }
     // context: legend_warhound_item.create.m.Description
     {
         en = "A strong and loyal northern hound bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies."
-        ru = ""
+        ru = "Сильная и преданная северная гончая, выведенная для войны. Её можно спустить в бою для разведки, выслеживания или преследования бегущих врагов."
     }
     // context: legend_warhound_item.getDescription
     {
         en = "The collar of a warhound that has been unleashed onto the battlefield."
-        ru = ""
+        ru = "Ошейник боевой собаки, спущенной на поле боя."
     }
     // context: legend_warhound_item.getName
     {
         en = "Warhound Collar"
-        ru = ""
+        ru = "Ошейник боевой собаки"
     }
     // context: legend_warhound_item.onEquip.::Legends.Actives.grant()._skill.m.Name
     {
         en = "Unleash Warhound"
-        ru = ""
+        ru = "Спустить боевую собаку"
     }
     // context: legend_warhound_item.onEquip.::Legends.Actives.grant()._skill.m.Description
     {
         en = "Unleash your warhound and send him charging into the enemy. Needs a free tile adjacent."
-        ru = ""
+        ru = "Спустите боевую собаку и пошлите её в атаку на врага. Требуется свободная соседняя клетка."
     }
     // FILE: scripts\items\accessory\legend_white_wolf_item.nut
     // context: legend_white_wolf_item.create.m.Name
     {
         // this.m.Name = ::Const.Strings.WardogNames[::Math.rand(0, ::Const.Strings.WardogNames.len() - 1)] + " the White Wolf";
         mode = "pattern"
-        en = "<::Const.Strings.WardogNames[::Math.rand(0, ::Const.Strings.WardogNames.len()-1)]> the White Wolf"
-        ru = ""
+        en = "<name:str> the White Wolf"
+        ru = "<name> Белый волк"
     }
     // context: legend_white_wolf_item.create.m.Description
     {
         en = "A legendary white wolf, tamed to be a loyal companion in battle. Can be unleashed in battle."
-        ru = ""
+        ru = "Легендарный белый волк, приручённый, чтобы стать верным спутником в бою. Его можно спустить в бою."
     }
     // context: legend_white_wolf_item.getName
     {
         en = "Wolf Collar"
-        ru = ""
+        ru = "Ошейник волка"
     }
     // context: legend_white_wolf_item.getDescription
     {
         en = "The collar of a white wolf that has been unleashed onto the battlefield."
-        ru = ""
+        ru = "Ошейник белого волка, спущенного на поле боя."
     }
     // FILE: scripts\items\accessory\legend_wolf_item.nut
     // context: legend_wolf_item.getDescription
     {
         en = "The collar of a wolf that has been unleashed onto the battlefield."
-        ru = ""
+        ru = "Ошейник волка, спущенного на поле боя."
     }
     // context: legend_wolf_item.create.m.Name
     {
         // this.m.Name = ::Const.Strings.WardogNames[::Math.rand(0, ::Const.Strings.WardogNames.len() - 1)] + " the Wolf";
         mode = "pattern"
-        en = "<::Const.Strings.WardogNames[::Math.rand(0, ::Const.Strings.WardogNames.len()-1)]> the Wolf"
-        ru = ""
+        en = "<name:str> the Wolf"
+        ru = "<name> Волк"
     }
     // context: legend_wolf_item.create.m.Description
     {
         en = "A strong and wild wolf, tamed to be a loyal companion in battle. Can be unleashed in battle for scouting, tracking or running down routing enemies."
-        ru = ""
+        ru = "Сильный и дикий волк, приручённый, чтобы стать верным спутником в бою. Его можно спустить в бою для разведки, выслеживания или преследования бегущих врагов."
     }
     // FILE: scripts\items\accessory\legend_wolfsbane_necklace_item.nut
     // context: legend_wolfsbane_necklace_item.create.m.Name
     {
         en = "Wolfsbane Necklace"
-        ru = ""
+        ru = "Ожерелье из аконита"
     }
     // context: legend_wolfsbane_necklace_item.create.m.Description
     {
         en = "This necklace fashioned from wolfsbane is used to surpress therianthropic beastly transformations."
-        ru = ""
+        ru = "Это ожерелье из аконита подавляет звериные превращения оборотней."
     }
     // context: legend_wolfsbane_necklace_item.getTooltip.result.push().text
     {
         en = "Stops the wearer transforming into a werecreature"
-        ru = ""
+        ru = "Не даёт носителю превратиться в оборотня"
     }
     // FILE: scripts\items\accessory\special\legend_arena_collar_item.nut
     // context: legend_arena_collar_item.create.m.Name
     {
         en = "Legend Arena Collar"
-        ru = ""
+        ru = "Ошейник арены Legends"
     }
     // context: legend_arena_collar_item.create.m.Description
     {
         en = "A collar worn by combatants in the Grand Tournament."
-        ru = ""
+        ru = "Ошейник, который носят участники Великого турнира."
     }
     // FILE: scripts\items\accessory\special\legend_oms_amphora_item.nut
     // context: legend_oms_amphora_item.getName
     {
         // return this.item.getName() + " (Consumed)";
         mode = "pattern"
-        en = "<this.item.getName()> (Consumed)"
-        ru = ""
+        en = "<name:str> (Consumed)"
+        ru = "<name> (использован)"
     }
     // context: legend_oms_amphora_item.create.m.Name
     {
         en = "Ancient Amphora"
-        ru = ""
+        ru = "Древняя амфора"
     }
     // context: legend_oms_amphora_item.create.m.Description
     {
         en = "An ancient glazed pot that has seen much use before your time. It depicts specific characters fighting over ripe fields with the amphora at the centre - a sickly grey mulch resides inside. When emptied, the vessel appears to gradually refill from a second chamber within the walls of the item. The freshness of the drink does not improve."
-        ru = ""
+        ru = "Древний глазурованный сосуд, немало послуживший ещё до вашего рождения. На нём изображены некие персонажи, сражающиеся за спелые поля с амфорой в центре, — а внутри находится нездоровая серая жижа. Когда сосуд пустеет, он, похоже, постепенно вновь наполняется из второй камеры в его стенках. Свежести напитку это не прибавляет."
     }
     // context: legend_oms_amphora_item.getTooltip.result.push().text
     {
         en = "Drinking in battle provides a random status effect. May be harmful or helpful. Refills after every battle"
-        ru = ""
+        ru = "Питие в бою даёт случайный эффект состояния. Может быть вредным или полезным. Пополняется после каждого боя"
     }
     // FILE: scripts\items\accessory\special\legend_oms_fate_item.nut
     // context: legend_oms_fate_item.create.m.Name
     {
         en = "The 'Book of Fate'"
-        ru = ""
+        ru = "'Книга судьбы'"
     }
     // context: legend_oms_fate_item.create.m.Description
     {
         en = "This volume titled 'Book of Fate' contains a single, thick page between two slabs of old leather from an unknown animal. The page is blank on both sides and stained throughout - some say that if the holder sees only a blank page they are fully in control of their destiny...or soon to die. This is possibly an elaborate scam, but you can't deny the item does feel much heavier than it should do."
-        ru = ""
+        ru = "В этом томе под названием 'Книга судьбы' — одна толстая страница между двумя обложками из старой кожи неизвестного животного. Страница пуста с обеих сторон и вся в пятнах. Говорят, если держащий её видит лишь пустую страницу, значит, он полностью владеет своей судьбой... или скоро умрёт. Возможно, это хитроумная афера, но нельзя отрицать, что вещица на ощупь куда тяжелее, чем должна быть."
     }
     // context: legend_oms_fate_item.getTooltip.result.push().text
     {
         en = "Chance to survive after being struck down will always be zero. Gain +40% chance to reroll an attack that would normally hit you"
-        ru = ""
+        ru = "Шанс выжить после смертельного ранения всегда равен нулю. Даёт +40% к шансу перебросить атаку, которая обычно попала бы по вам"
     }
     // FILE: scripts\items\accessory\special\legend_oms_ledger_item.nut
     // context: legend_oms_ledger_item.create.m.Name
     {
         en = "Bound Skin Ledger"
-        ru = ""
+        ru = "Кожаный гроссбух"
     }
     // context: legend_oms_ledger_item.create.m.Description
     {
         en = "A small ledger that is made of skin, inside the pages are names laid out in rows, some crossed or or with symbols beside them. Closing and opening the book again results in the names and markings changing once again."
-        ru = ""
+        ru = "Небольшой гроссбух из кожи; на страницах в столбцах записаны имена — некоторые зачёркнуты или снабжены значками. Стоит закрыть и снова открыть книгу, как имена и пометки вновь меняются."
     }
     // context: legend_oms_ledger_item.getTooltip.result.push().text
     {
         en = "Melee damage received from undead reduced by 50%"
-        ru = ""
+        ru = "Получаемый урон в ближнем бою от нежити снижен на 50%"
     }
     // FILE: scripts\items\accessory\special\legend_oms_paw_item.nut
     // context: legend_oms_paw_item.create.m.Name
     {
         en = "Curious Paw"
-        ru = ""
+        ru = "Любопытная лапа"
     }
     // context: legend_oms_paw_item.create.m.Description
     {
         en = "A preserved hand that is somewhere between that of a large man and a beast. It has been cleanly cut at the wrist and shows no sign of decay."
-        ru = ""
+        ru = "Сохранённая кисть, нечто среднее между кистью крупного человека и зверя. Её аккуратно отсекли по запястью, и она не выказывает ни малейших признаков разложения."
     }
     // context: legend_oms_paw_item.getTooltip.result.push().text
     {
         en = "Adds an addition +6 to fatigue recovery per turn. Increases the effect from morale effects and mental attacks by 50%"
-        ru = ""
+        ru = "Добавляет +6 к восстановлению выносливости за ход. На 50% усиливает эффект от воздействий на боевой дух и психических атак."
     }
     // FILE: scripts\items\accessory\special\legend_oms_rib_item.nut
     // context: legend_oms_rib_item.create.m.Name
     {
         en = "Saint's Rib"
-        ru = ""
+        ru = "Ребро святого"
     }
     // context: legend_oms_rib_item.create.m.Description
     {
         en = "A supposed rib bone from a long dead saint, locked away in a secure chest. Apparently the figure in question was killed by a volley of arrows — it has been picked clean and preserved with great care and thought. More superstitious minds claim it to be warm to the touch."
-        ru = ""
+        ru = "Якобы ребро давно почившего святого, хранящееся под замком в надёжном сундуке. Судя по всему, тот человек погиб под градом стрел — ребро было тщательно очищено и сохранено с великой заботой. Люди более суеверные утверждают, что оно тёплое на ощупь."
     }
     // context: legend_oms_rib_item.getTooltip.result.push().text
     {
         en = "Damage from ranged weapons reduced by 66%. Damage received from melee weapons increased by 33%"
-        ru = ""
+        ru = "Урон от оружия дальнего боя снижен на 66%. Получаемый урон от оружия ближнего боя повышен на 33%."
     }
     // FILE: scripts\items\ammo\legend_armor_piercing_arrows.nut
     // context: legend_armor_piercing_arrows.create.m.Name
@@ -89876,1345 +89871,1345 @@ local pairs = [
     // context: legend_mummy_bandages.create.m.Name
     {
         en = "Ancient Southern Bandages"
-        ru = ""
+        ru = "Древние южные бинты"
     }
     // FILE: scripts\items\armor\ancient\legend_mummy_dress.nut
     // context: legend_mummy_dress.create.m.Name
     {
         en = "Ancient Southern Dress"
-        ru = ""
+        ru = "Древнее южное одеяние"
     }
     // FILE: scripts\items\armor\ancient\legend_mummy_plate.nut
     // context: legend_mummy_plate.create.m.Name
     {
         en = "Ancient Southern Plate"
-        ru = ""
+        ru = "Древний южный панцирь"
     }
     // FILE: scripts\items\armor\ancient\legend_mummy_royal_plate.nut
     // context: legend_mummy_royal_plate.create.m.Name
     {
         en = "Ancient Southern Royal Plate"
-        ru = ""
+        ru = "Древний южный королевский панцирь"
     }
     // FILE: scripts\items\armor\greenskins\legend_orc_behemoth_armor.nut
     // context: legend_orc_behemoth_armor.create.m.Name
     {
         en = "Looted Reinforced Mail"
-        ru = ""
+        ru = "Награбленная усиленная кольчуга"
     }
     // FILE: scripts\items\armor\greenskins\legend_orc_elite_heavy_armor.nut
     // context: legend_orc_elite_heavy_armor.create.m.Name
     {
         en = "Bloody Looted Plate Armor"
-        ru = ""
+        ru = "Кровавый награбленный латный доспех"
     }
     // FILE: scripts\items\armor\legend_sighthound_armor.nut
     // context: legend_sighthound_armor.create.m.Name
     {
         en = "Sighthound Armor"
-        ru = ""
+        ru = "Броня борзой"
     }
     // FILE: scripts\items\helmets\ancient\legend_ancient_legionary_helmet_restored.nut
     // context: legend_ancient_legionary_helmet_restored.create.m.Name
     {
         en = "Legionary Helmet"
-        ru = ""
+        ru = "Шлем легионера"
     }
     // context: legend_ancient_legionary_helmet_restored.create.m.Description
     {
         en = "A well-crafted legionaire helmet of ancient design."
-        ru = ""
+        ru = "Искусно изготовленный шлем легионера древнего образца."
     }
     // FILE: scripts\items\helmets\ancient\legend_mummy_crown_king.nut
     // context: legend_mummy_crown_king.create.m.Name
     {
         en = "Embalmed Headress"
-        ru = ""
+        ru = "Головной убор мумии"
     }
     // context: legend_mummy_crown_king.create.m.Description
     {
         en = "The headress of an ancient embalmed corpse"
-        ru = ""
+        ru = "Головной убор древнего забальзамированного трупа"
     }
     // FILE: scripts\items\helmets\greenskins\legend_orc_behemoth_helmet.nut
     // context: legend_orc_behemoth_helmet.create.m.Name
     {
         en = "Behemoth Helm"
-        ru = ""
+        ru = "Шлем орка-бегемота"
     }
     // FILE: scripts\items\helmets\legend_earings.nut
     // context: legend_earings.create.m.Name
     {
         en = "Earrings"
-        ru = ""
+        ru = "Серьги"
     }
     // context: legend_earings.create.m.Description
     {
         en = "Earrings made of delicate metal"
-        ru = ""
+        ru = "Серьги из изящного металла"
     }
     // FILE: scripts\items\helmets\legend_enclave_vanilla_armet_01.nut
     // context: legend_enclave_vanilla_armet_01.create.m.Name
     {
         en = "Armet with Visor"
-        ru = ""
+        ru = "Армет с забралом"
     }
     // context: legend_enclave_vanilla_armet_01.create.m.Description
     {
         en = "A closed helm covering the entirety of the head, with a visor attached to protect the face. It also has a small aventail of mail attached."
-        ru = ""
+        ru = "Закрытый шлем, полностью закрывающий голову, с прикреплённым забралом для защиты лица. К нему также прикреплена небольшая кольчужная бармица."
     }
     // FILE: scripts\items\helmets\legend_enclave_vanilla_armet_02.nut
     // context: legend_enclave_vanilla_armet_02.create.m.Name
     {
         en = "Armet"
-        ru = ""
+        ru = "Армет"
     }
     // context: legend_enclave_vanilla_armet_02.create.m.Description
     {
         en = "A closed helm covering the entirety of the head. It also has a small aventail of mail attached."
-        ru = ""
+        ru = "Закрытый шлем, полностью закрывающий голову. К нему также прикреплена небольшая кольчужная бармица."
     }
     // FILE: scripts\items\helmets\legend_enclave_vanilla_great_bascinet_01.nut
     // context: legend_enclave_vanilla_great_bascinet_01.create.m.Name
     {
         en = "Great Bascinet With Visor"
-        ru = ""
+        ru = "Большой бацинет с забралом"
     }
     // context: legend_enclave_vanilla_great_bascinet_01.create.m.Description
     {
         en = "A large bascinet covering the entirety of the head as well as the neck with plates. Offers great protection but makes it quite difficult to turn one's neck."
-        ru = ""
+        ru = "Большой бацинет, закрывающий пластинами всю голову и шею. Даёт отличную защиту, но в нём довольно трудно поворачивать шею."
     }
     // FILE: scripts\items\helmets\legend_enclave_vanilla_great_bascinet_02.nut
     // context: legend_enclave_vanilla_great_bascinet_02.create.m.Name
     {
         en = "Visorless Great Bascinet"
-        ru = ""
+        ru = "Большой бацинет без забрала"
     }
     // context: legend_enclave_vanilla_great_bascinet_02.create.m.Description
     {
         en = "A great bascinet that is formed of a single encompassing plate, covering the head completely, aswell as the neck and a bit of the shoulders too. Excellent protection."
-        ru = ""
+        ru = "Большой бацинет, образованный единой охватывающей пластиной, которая полностью закрывает голову, шею и даже часть плеч. Отличная защита."
     }
     // FILE: scripts\items\helmets\legend_enclave_vanilla_great_bascinet_03.nut
     // context: legend_enclave_vanilla_great_bascinet_03.create.m.Description
     {
         en = "A great bascinet that is formed of a single encompassing plate, covering the head completely, aswell as the neck and a bit of the shoulders too. Includes a pig-faced visor for added face-protection."
-        ru = ""
+        ru = "Большой бацинет, образованный единой охватывающей пластиной, которая полностью закрывает голову, шею и даже часть плеч. Включает забрало в форме свиного рыла для дополнительной защиты лица."
     }
     // FILE: scripts\items\helmets\legend_enclave_vanilla_great_helm_01.nut
     // context: legend_enclave_vanilla_great_helm_01.create.m.Name
     {
         en = "Great Helm"
-        ru = ""
+        ru = "Большой шлем"
     }
     // context: legend_enclave_vanilla_great_helm_01.create.m.Description
     {
         en = "A closed metal helm with breathing holes. Great in the way of protection but hard to breathe in and limiting the field of view."
-        ru = ""
+        ru = "Закрытый металлический шлем с дыхательными отверстиями. Отличная защита, но в нём трудно дышать, и он ограничивает обзор."
     }
     // FILE: scripts\items\helmets\legend_enclave_vanilla_kettle_sallet_01.nut
     // context: legend_enclave_vanilla_kettle_sallet_01.create.m.Name
     {
         en = "Kettle Sallet With Bevor"
-        ru = ""
+        ru = "Салад-котелок с бувигером"
     }
     // context: legend_enclave_vanilla_kettle_sallet_01.create.m.Description
     {
         en = "A sallet composed of one plate with a thin slit as a visor. This sallet has a bevor attached to protect the mouth and throat."
-        ru = ""
+        ru = "Салад из одной пластины с узкой смотровой щелью вместо забрала. К этому саладу прикреплён бувигер для защиты рта и горла."
     }
     // FILE: scripts\items\helmets\legend_enclave_vanilla_kettle_sallet_02.nut
     // context: legend_enclave_vanilla_kettle_sallet_02.create.m.Name
     {
         en = "Kettle Sallet With Coif"
-        ru = ""
+        ru = "Салад-котелок с капюшоном"
     }
     // context: legend_enclave_vanilla_kettle_sallet_02.create.m.Description
     {
         en = "A sallet composed of one plate with a thin slit as a visor. This one has a mail coif attached adding protection to slashing attacks."
-        ru = ""
+        ru = "Салад из одной пластины с узкой смотровой щелью вместо забрала. К этому прикреплён кольчужный капюшон, добавляющий защиту от рубящих атак."
     }
     // FILE: scripts\items\helmets\legend_enclave_vanilla_kettle_sallet_03.nut
     // context: legend_enclave_vanilla_kettle_sallet_03.create.m.Name
     {
         en = "Kettle Sallet"
-        ru = ""
+        ru = "Салад-котелок"
     }
     // context: legend_enclave_vanilla_kettle_sallet_03.create.m.Description
     {
         en = "A sallet composed of one plate with a thin slit as a visor."
-        ru = ""
+        ru = "Салад из одной пластины с узкой смотровой щелью вместо забрала."
     }
     // FILE: scripts\items\helmets\legend_enclave_vanilla_skullcap_01.nut
     // context: legend_enclave_vanilla_skullcap_01.create.m.Name
     {
         en = "Skull Cap"
-        ru = ""
+        ru = "Черепник"
     }
     // context: legend_enclave_vanilla_skullcap_01.create.m.Description
     {
         en = "A simple iron helmet covering the cranium just above eye-level. Also has a mail aventail attached."
-        ru = ""
+        ru = "Простой железный шлем, покрывающий череп чуть выше уровня глаз. К нему также прикреплена кольчужная бармица."
     }
     // FILE: scripts\items\helmets\legend_frogmouth_helm.nut
     // context: legend_frogmouth_helm.create.m.Name
     {
         en = "Frogmouth Helm"
-        ru = ""
+        ru = "Шлем-лягушка"
     }
     // context: legend_frogmouth_helm.create.m.Description
     {
         en = "A closed metal helm with a breathing hole in the shape of a frog mouth. Great in the way of protection but hard to breathe in and limiting the field of view."
-        ru = ""
+        ru = "Закрытый металлический шлем с дыхательным отверстием в форме лягушачьей пасти. Отличная защита, но в нём трудно дышать, и он ограничивает обзор."
     }
     // FILE: scripts\items\helmets\legend_frogmouth_helm_crested.nut
     // context: legend_frogmouth_helm_crested.create.m.Name
     {
         en = "Crested Frogmouth Helm"
-        ru = ""
+        ru = "Хохлатый шлем-лягушка"
     }
     // context: legend_frogmouth_helm_crested.create.m.Description
     {
         en = "A closed metal helm with a metal crest and a breathing hole in the shape of a frog mouth. Great in the way of protection but hard to breathe in and limiting the field of view."
-        ru = ""
+        ru = "Закрытый металлический шлем с металлическим гребнем и дыхательным отверстием в форме лягушачьей пасти. Отличная защита, но в нём трудно дышать, и он ограничивает обзор."
     }
     // FILE: scripts\items\helmets\legend_headband_coin.nut
     // context: legend_headband_coin.create.m.Name
     {
         en = "Coin Headband"
-        ru = ""
+        ru = "Обруч с монетами"
     }
     // context: legend_headband_coin.create.m.Description
     {
         en = "Headband made of delicate metal"
-        ru = ""
+        ru = "Обруч из изящного металла"
     }
     // FILE: scripts\items\helmets\legend_headress_coin.nut
     // context: legend_headress_coin.create.m.Name
     {
         en = "Coin Headress"
-        ru = ""
+        ru = "Головной убор с монетами"
     }
     // context: legend_headress_coin.create.m.Description
     {
         en = "Headress made of interlinked delicate metal and coins"
-        ru = ""
+        ru = "Головной убор из сцепленных звеньев изящного металла и монет"
     }
     // FILE: scripts\items\helmets\legend_helm_bearded.nut
     // context: legend_helm_bearded.create.m.Name
     {
         en = "Bearded Helm"
-        ru = ""
+        ru = "Бородатый шлем"
     }
     // context: legend_helm_bearded.create.m.Description
     {
         en = "A closed metal helm with beard. Great in the way of protection and beauty but hard to breathe in and limiting the field of view."
-        ru = ""
+        ru = "Закрытый металлический шлем с бородой. Отличная защита и красота, но в нём трудно дышать, и он ограничивает обзор."
     }
     // FILE: scripts\items\helmets\legend_helm_breathed.nut
     // context: legend_helm_breathed.create.m.Name
     {
         en = "Breathed Helm"
-        ru = ""
+        ru = "Шлем с продухами"
     }
     // context: legend_helm_breathed.create.m.Description
     {
         en = "A closed metal helm with many breaths. Sacrifices a small amount of protection for increased breathing and sight, and cost."
-        ru = ""
+        ru = "Закрытый металлический шлем с множеством продухов. Жертвует частью защиты и снижает цену ради лучшего дыхания и обзора."
     }
     // FILE: scripts\items\helmets\legend_helm_curved.nut
     // context: legend_helm_curved.create.m.Name
     {
         en = "Curved Great Helm"
-        ru = ""
+        ru = "Изогнутый большой шлем"
     }
     // context: legend_helm_curved.create.m.Description
     {
         en = "A closed metal helm with a smooth surface. Great protection at the expense of breathing and sight."
-        ru = ""
+        ru = "Закрытый металлический шлем с гладкой поверхностью. Отличная защита за счёт дыхания и обзора."
     }
     // FILE: scripts\items\helmets\legend_helm_full.nut
     // context: legend_helm_full.create.m.Name
     {
         en = "Full Great Helm"
-        ru = ""
+        ru = "Полный большой шлем"
     }
     // context: legend_helm_full.create.m.Description
     {
         en = "A closed metal helm with reinforced face plates. Outstanding protection at the expense of breathing and sight."
-        ru = ""
+        ru = "Закрытый металлический шлем с усиленными лицевыми пластинами. Исключительная защита за счёт дыхания и обзора."
     }
     // FILE: scripts\items\helmets\legend_helm_point.nut
     // context: legend_helm_point.create.m.Name
     {
         en = "Snouted Helm"
-        ru = ""
+        ru = "Шлем с рыльцем"
     }
     // context: legend_helm_point.create.m.Description
     {
         en = "A closed metal helm with pointed snout. Good defense against lances"
-        ru = ""
+        ru = "Закрытый металлический шлем с остроконечным рыльцем. Хорошая защита от копий"
     }
     // FILE: scripts\items\helmets\legend_helm_short.nut
     // context: legend_helm_short.create.m.Name
     {
         en = "Full Helm With Neckplate"
-        ru = ""
+        ru = "Полный шлем с шейной пластиной"
     }
     // context: legend_helm_short.create.m.Description
     {
         en = "A closed metal helm with neckplate. Provides more protection at the cost of breathing"
-        ru = ""
+        ru = "Закрытый металлический шлем с шейной пластиной. Даёт больше защиты за счёт дыхания"
     }
     // FILE: scripts\items\helmets\legend_helm_snub.nut
     // context: legend_helm_snub.create.m.Name
     {
         en = "Snub Helm"
-        ru = ""
+        ru = "Приплюснутый шлем"
     }
     // context: legend_helm_snub.create.m.Description
     {
         en = "A closed metal helm with a snub nose. Provides more breathing than full helms"
-        ru = ""
+        ru = "Закрытый металлический шлем с приплюснутым носом. В нём легче дышать, чем в полных шлемах."
     }
     // FILE: scripts\items\helmets\legend_helm_wings.nut
     // context: legend_helm_wings.create.m.Name
     {
         en = "Winged Great Helm"
-        ru = ""
+        ru = "Крылатый большой шлем"
     }
     // context: legend_helm_wings.create.m.Description
     {
         en = "A closed metal helm with winged neckplate. Provides more protection at the cost of breathing"
-        ru = ""
+        ru = "Закрытый металлический шлем с крылатой шейной пластиной. Даёт больше защиты в ущерб дыханию."
     }
     // FILE: scripts\items\helmets\legend_jewelry.nut
     // context: legend_jewelry.create.m.Name
     {
         en = "Southern Coin Veil"
-        ru = ""
+        ru = "Южная вуаль с монетами"
     }
     // context: legend_jewelry.create.m.Description
     {
         en = "A southern veil made of coins threaded togther"
-        ru = ""
+        ru = "Южная вуаль из нанизанных на нить монет."
     }
     // FILE: scripts\items\helmets\legend_noble_crown.nut
     // context: legend_noble_crown.create.m.Name
     {
         en = "Noble Crown"
-        ru = ""
+        ru = "Дворянская корона"
     }
     // context: legend_noble_crown.create.m.Description
     {
         en = "A fine crown made of excellent materials"
-        ru = ""
+        ru = "Изящная корона из превосходных материалов."
     }
     // FILE: scripts\items\helmets\legend_noble_floppy_hat.nut
     // context: legend_noble_floppy_hat.create.m.Name
     {
         en = "Noble Floppy Hat"
-        ru = ""
+        ru = "Дворянская мягкая шляпа"
     }
     // context: legend_noble_floppy_hat.create.m.Description
     {
         en = "A fine floppy hat made of excellent materials"
-        ru = ""
+        ru = "Изящная мягкая шляпа из превосходных материалов."
     }
     // FILE: scripts\items\helmets\legend_noble_hat.nut
     // context: legend_noble_hat.create.m.Name
     {
         en = "Noble Hat"
-        ru = ""
+        ru = "Дворянская шляпа"
     }
     // context: legend_noble_hat.create.m.Description
     {
         en = "A fine hat made of excellent materials"
-        ru = ""
+        ru = "Изящная шляпа из превосходных материалов."
     }
     // FILE: scripts\items\helmets\legend_noble_hood.nut
     // context: legend_noble_hood.create.m.Name
     {
         en = "Noble Hood"
-        ru = ""
+        ru = "Дворянский капюшон"
     }
     // context: legend_noble_hood.create.m.Description
     {
         en = "A fine hood made of excellent materials"
-        ru = ""
+        ru = "Изящный капюшон из превосходных материалов."
     }
     // FILE: scripts\items\helmets\legend_noble_southern_crown.nut
     // context: legend_noble_southern_crown.create.m.Name
     {
         en = "Southern Noble Crown"
-        ru = ""
+        ru = "Южная дворянская корона"
     }
     // context: legend_noble_southern_crown.create.m.Description
     {
         en = "A fine crown made of metal."
-        ru = ""
+        ru = "Изящная корона из металла."
     }
     // FILE: scripts\items\helmets\legend_noble_southern_hat.nut
     // context: legend_noble_southern_hat.create.m.Name
     {
         en = "Southern Noble Hat"
-        ru = ""
+        ru = "Южная дворянская шляпа"
     }
     // context: legend_noble_southern_hat.create.m.Description
     {
         en = "A fine hat made of exotic materials."
-        ru = ""
+        ru = "Изящная шляпа из экзотических материалов."
     }
     // FILE: scripts\items\helmets\legend_nun_habit.nut
     // context: legend_nun_habit.create.m.Name
     {
         en = "Nun's Habit"
-        ru = ""
+        ru = "Монашеское одеяние"
     }
     // context: legend_nun_habit.create.m.Description
     {
         en = "A characteristic head covering of the convent"
-        ru = ""
+        ru = "Характерный головной убор монастыря."
     }
     // FILE: scripts\items\helmets\legend_seer_hat.nut
     // context: legend_seer_hat.create.m.Name
     {
         en = "Seer's Hat"
-        ru = ""
+        ru = "Шляпа провидца"
     }
     // context: legend_seer_hat.create.m.Description
     {
         en = "A pointy hat with a broad rim."
-        ru = ""
+        ru = "Остроконечная шляпа с широкими полями."
     }
     // FILE: scripts\items\helmets\legend_southern_cloth_headress.nut
     // context: legend_southern_cloth_headress.create.m.Name
     {
         en = "Southern Cloth Headress"
-        ru = ""
+        ru = "Южный тканевый головной убор"
     }
     // context: legend_southern_cloth_headress.create.m.Description
     {
         en = "A southern headress made of folds of soft materials"
-        ru = ""
+        ru = "Южный головной убор из складок мягкого материала."
     }
     // FILE: scripts\items\helmets\legend_southern_veil.nut
     // context: legend_southern_veil.create.m.Name
     {
         en = "Southern Veil"
-        ru = ""
+        ru = "Южная вуаль"
     }
     // context: legend_southern_veil.create.m.Description
     {
         en = "A translucent southern veil made of soft material"
-        ru = ""
+        ru = "Полупрозрачная южная вуаль из мягкого материала."
     }
     // FILE: scripts\items\helmets\legend_warlock_hood.nut
     // context: legend_warlock_hood.create.m.Name
     {
         en = "Warlock Hood"
-        ru = ""
+        ru = "Капюшон чернокнижника"
     }
     // context: legend_warlock_hood.create.m.Description
     {
         en = "A dark hood covering a helmet, carved from the bones of a foul man"
-        ru = ""
+        ru = "Тёмный капюшон, прикрывающий шлем, вырезанный из костей мерзкого человека."
     }
     // FILE: scripts\items\helmets\legendary\fangshire.nut
     // context: fangshire.create.m.Name
     {
         en = "Fangshire"
-        ru = ""
+        ru = "Фэнгшир"
     }
     // context: fangshire.create.m.Description
     {
         en = "The Fangshire is a northern tiger's skull that nestles the faces of men deeply and darkly behind two ferocious fangs. Originally worn by Bjarund the Beastman, a fierce northern raider, it instilled fear into the hearts of his enemies as he went on bloody raids and burned down many a village along the coastline. When Bjarund was finally slain, Fangshire was taken as a trophy and went further south. Rumors proclaim that its wearer's eyes glow a sharpened yellow, allowing them to see through the very night."
-        ru = ""
+        ru = "Фэнгшир — череп северного тигра, который глубоко и мрачно укрывает лица людей за двумя свирепыми клыками. Изначально его носил Бьярунд Зверолюд, яростный северный налётчик: он вселял страх в сердца врагов, когда отправлялся в кровавые набеги и сжигал дотла немало деревень вдоль побережья. Когда Бьярунда наконец убили, Фэнгшир забрали как трофей, и он отправился дальше на юг. Ходят слухи, что глаза его носителя светятся пронзительным жёлтым, позволяя видеть сквозь саму ночь."
     }
     // context: fangshire.getTooltip.result.push().text
     {
         en = "Allows the wearer to see at night and negates any penalties due to nighttime."
-        ru = ""
+        ru = "Позволяет носителю видеть ночью и сводит на нет любые штрафы за ночное время."
     }
     // FILE: scripts\items\helmets\named\legend_frogmouth_helm_crested_painted.nut
     // context: legend_frogmouth_helm_crested_painted.create.m.Name
     {
         en = "Crested Painted Frogmouth Helm"
-        ru = ""
+        ru = "Расписной хохлатый шлем-лягушка"
     }
     // context: legend_frogmouth_helm_crested_painted.create.m.Description
     {
         en = "A painted closed metal helm with a metal crest and a breathing hole in the shape of a frog mouth. Great in the way of protection but hard to breathe in and limiting the field of view."
-        ru = ""
+        ru = "Расписной закрытый металлический шлем с металлическим гребнем и отверстием для дыхания в форме лягушачьей пасти. Отлично защищает, но в нём трудно дышать, и он ограничивает обзор."
     }
     // context: legend_frogmouth_helm_crested_painted.create.m.NameList
     {
         en = "Newt Helm"
-        ru = ""
+        ru = "Шлем тритона"
     }
     // context: legend_frogmouth_helm_crested_painted.create.m.NameList
     {
         en = "Triturus Sallet"
-        ru = ""
+        ru = "Салад тритона"
     }
     // context: legend_frogmouth_helm_crested_painted.create.m.NameList
     {
         en = "Helm of the Treefrog"
-        ru = ""
+        ru = "Шлем древесной лягушки"
     }
     // context: legend_frogmouth_helm_crested_painted.create.m.NameList
     {
         en = "Ranid Helm"
-        ru = ""
+        ru = "Шлем лягушки"
     }
     // FILE: scripts\items\helmets\named\legend_frogmouth_helm_decorated.nut
     // context: legend_frogmouth_helm_decorated.create.m.Name
     {
         en = "Decorated Frogmouth Helm"
-        ru = ""
+        ru = "Украшенный шлем-лягушка"
     }
     // context: legend_frogmouth_helm_decorated.create.m.Description
     {
         en = "A decorated closed metal helm with a breathing hole in the shape of a frog mouth. Great in the way of protection but hard to breathe in and limiting the field of view."
-        ru = ""
+        ru = "Украшенный закрытый металлический шлем с отверстием для дыхания в форме лягушачьей пасти. Отлично защищает, но в нём трудно дышать, и он ограничивает обзор."
     }
     // context: legend_frogmouth_helm_decorated.create.m.NameList
     {
         en = "The Swan Toad"
-        ru = ""
+        ru = "Лебединая жаба"
     }
     // context: legend_frogmouth_helm_decorated.create.m.NameList
     {
         en = "Spadefoot Helm"
-        ru = ""
+        ru = "Шлем чесночницы"
     }
     // FILE: scripts\items\helmets\named\legend_helm_full_named.nut
     // context: legend_helm_full_named.create.m.NameList
     {
         en = "Bullwark"
-        ru = ""
+        ru = "Оплот"
     }
     // context: legend_helm_full_named.create.m.NameList
     {
         en = "The Summit"
-        ru = ""
+        ru = "Вершина"
     }
     // context: legend_helm_full_named.create.m.NameList
     {
         en = "The Wall"
-        ru = ""
+        ru = "Стена"
     }
     // context: legend_helm_full_named.create.m.NameList
     {
         en = "The Halo"
-        ru = ""
+        ru = "Ореол"
     }
     // context: legend_helm_full_named.create.m.Description
     {
         en = "An exquisite closed metal helm with reinforced face plates. Outstanding protection at the expense of breathing and sight."
-        ru = ""
+        ru = "Изысканный закрытый металлический шлем с усиленными лицевыми пластинами. Выдающаяся защита за счёт дыхания и обзора."
     }
     // FILE: scripts\items\helmets\named\legend_helm_wings_named.nut
     // context: legend_helm_wings_named.create.m.NameList
     {
         en = "Pennance"
-        ru = ""
+        ru = "Покаяние"
     }
     // context: legend_helm_wings_named.create.m.Description
     {
         en = "An exquisite closed metal helm with golden winged neck plate. Outstanding protection at the expense of breathing"
-        ru = ""
+        ru = "Изысканный закрытый металлический шлем с золотой крылатой шейной пластиной. Выдающаяся защита за счёт дыхания."
     }
     // FILE: scripts\items\helmets\named\legend_mountain_helmet_named.nut
     // context: legend_mountain_helmet_named.create.m.Name
     {
         en = "Helmet of the Mountain"
-        ru = ""
+        ru = "Шлем горы"
     }
     // context: legend_mountain_helmet_named.create.m.NameList
     {
         en = "Mountain's Head"
-        ru = ""
+        ru = "Голова горы"
     }
     // context: legend_mountain_helmet_named.create.m.NameList
     {
         en = "Mountain Peak"
-        ru = ""
+        ru = "Горная вершина"
     }
     // context: legend_mountain_helmet_named.create.m.NameList
     {
         en = "Peak's Dome"
-        ru = ""
+        ru = "Купол вершины"
     }
     // context: legend_mountain_helmet_named.create.m.NameList
     {
         en = "Crest's Ward"
-        ru = ""
+        ru = "Оберег гребня"
     }
     // context: legend_mountain_helmet_named.create.m.NameList
     {
         en = "Boulder Helmet"
-        ru = ""
+        ru = "Шлем-валун"
     }
     // context: legend_mountain_helmet_named.create.m.NameList
     {
         en = "Mountain Mask"
-        ru = ""
+        ru = "Маска горы"
     }
     // context: legend_mountain_helmet_named.create.m.Description
     {
         en = "A helmet crafted from the skin and skull of a mighty rock unhold, the beast may be dead, but it continues to mend itself even after death"
-        ru = ""
+        ru = "Шлем, созданный из кожи и черепа могучего каменного тролля. Зверь, возможно, и мёртв, но даже после смерти он продолжает заживлять себя."
     }
     // context: legend_mountain_helmet_named.getTooltip.result.push().text
     {
         en = "Repairs [color=%positive%]10%[/color] of its armor each turn"
-        ru = ""
+        ru = "Восстанавливает [color=%positive%]10%[/color] своей брони каждый ход"
     }
     // context: legend_mountain_helmet_named.onTurnStart.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorized(this.m.Name, "#1e468f") + " heals for " + helmAdded + " points");
         mode = "pattern"
-        en = "<::Const.UI.getColorized(this.m.Name, #1e468f)> heals for <helmAdded> points"
-        ru = ""
+        en = "<helm:str_tag> heals for <helmAdded:int> points"
+        ru = "<helm> восстанавливает <helmAdded> ед. брони"
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_additional_padding_upgrade.nut
     // context: legend_additional_padding_upgrade.create.m.Name
     {
         en = "Additional Fur Padding"
-        ru = ""
+        ru = "Дополнительная меховая подкладка"
     }
     // context: legend_additional_padding_upgrade.create.m.Description
     {
         en = "An additional set of padding crafted from thick furs. Worn atop armor to make the wearer more resilient against piercing attacks."
-        ru = ""
+        ru = "Дополнительный комплект подкладки, сшитый из толстого меха. Носится поверх брони, повышая стойкость носителя к колющим атакам."
     }
     // context: legend_additional_padding_upgrade.create.m.ArmorDescription
     {
         en = "Includes an additional set of fur padding."
-        ru = ""
+        ru = "Включает дополнительный комплект меховой подкладки."
     }
     // context: legend_additional_padding_upgrade.updateTooltip._tooltip.push().text
     {
         en = "Reduces any ranged damage to the body by [color=%negative%]-10%[/color]"
-        ru = ""
+        ru = "Снижает любой урон по корпусу от дальнобойных атак на [color=%negative%]-10%[/color]"
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_armor_chain_and_mail_upgrade.nut
     // context: legend_armor_chain_and_mail_upgrade.create.m.Name
     {
         en = "Amulet Coif"
-        ru = ""
+        ru = "Кольчужный капюшон с амулетом"
     }
     // context: legend_armor_chain_and_mail_upgrade.create.m.Description
     {
         en = "An expensive amulet on a gold chain set on a mail collar. Certain to attract attention."
-        ru = ""
+        ru = "Дорогой амулет на золотой цепи, закреплённый на кольчужном воротнике. Наверняка привлечёт внимание."
     }
     // context: legend_armor_chain_and_mail_upgrade.create.m.ArmorDescription
     {
         en = "Includes an expensive chain on a mail collar."
-        ru = ""
+        ru = "Включает дорогую цепь на кольчужном воротнике."
     }
     // context: legend_armor_chain_and_mail_upgrade.updateTooltip._tooltip.push().text
     {
         en = "Doubles enemy desire to attack you in battle"
-        ru = ""
+        ru = "Вдвое повышает желание врагов атаковать вас в бою"
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_armor_pauldrons_kraken.nut
     // context: legend_armor_pauldrons_kraken.create.m.Name
     {
         en = "Kraken Pauldrons"
-        ru = ""
+        ru = "Наплечники кракена"
     }
     // context: legend_armor_pauldrons_kraken.create.m.Description
     {
         en = "These segments of horn plate are made from one of the hardest yet flexible materials nature has to offer. Worn over common armor, they can help to deflect incoming blows."
-        ru = ""
+        ru = "Эти сегменты роговой пластины изготовлены из одного из самых твёрдых и в то же время гибких материалов, какие только создала природа. Надетые поверх обычной брони, они помогают отражать входящие удары."
     }
     // context: legend_armor_pauldrons_kraken.create.m.ArmorDescription
     {
         en = "Segments of horn plate provide additional protection."
-        ru = ""
+        ru = "Сегменты роговой пластины дают дополнительную защиту."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_armor_pauldrons_shoulderplates_heraldic.nut
     // context: legend_armor_pauldrons_shoulderplates_heraldic.create.m.Name
     {
         en = "Heraldic Shoulderplates"
-        ru = ""
+        ru = "Геральдические наплечники"
     }
     // context: legend_armor_pauldrons_shoulderplates_heraldic.create.m.Description
     {
         en = "A set of painted heavy plates that provides a layer of protection and a sense of belonging."
-        ru = ""
+        ru = "Комплект расписных тяжёлых пластин, дающий слой защиты и чувство принадлежности."
     }
     // context: legend_armor_pauldrons_shoulderplates_heraldic.create.m.ArmorDescription
     {
         en = "Includes a set of painted metal shoulderplates."
-        ru = ""
+        ru = "Включает набор расписных металлических наплечных пластин."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_armor_rusted_mail_patch_upgrade.nut
     // context: legend_armor_rusted_mail_patch_upgrade.create.m.Name
     {
         en = "Rusted Mail Patch"
-        ru = ""
+        ru = "Ржавая кольчужная заплата"
     }
     // context: legend_armor_rusted_mail_patch_upgrade.create.m.Description
     {
         en = "A large rusty patch of mail that can be added to any armor to protect the arms and the shoulders."
-        ru = ""
+        ru = "Большая ржавая кольчужная заплата, которую можно добавить к любой броне, чтобы защитить руки и плечи."
     }
     // context: legend_armor_rusted_mail_patch_upgrade.create.m.ArmorDescription
     {
         en = "Includes a large rusty patch of mail worn on the shoulders."
-        ru = ""
+        ru = "Включает большую ржавую кольчужную заплату, носимую на плечах."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_armor_sacred_shield_upgrade.nut
     // context: legend_armor_sacred_shield_upgrade.create.m.Name
     {
         en = "Sacred Shield"
-        ru = ""
+        ru = "Священный щит"
     }
     // context: legend_armor_sacred_shield_upgrade.create.m.Description
     {
         en = "A holy relic shield to be strapped to the shoulder, it protects the wearer both physically and spiritually. Primarily of benefit to the strong of mind."
-        ru = ""
+        ru = "Священный щит-реликвия, который крепится на плечо; он защищает носителя как физически, так и духовно. Особенно полезен сильным духом."
     }
     // context: legend_armor_sacred_shield_upgrade.create.m.ArmorDescription
     {
         en = "Includes a holy relic shield."
-        ru = ""
+        ru = "Включает священный щит-реликвию."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_armor_skull_chain_upgrade.nut
     // context: legend_armor_skull_chain_upgrade.create.m.Name
     {
         en = "Skull Chain"
-        ru = ""
+        ru = "Цепь из черепов"
     }
     // context: legend_armor_skull_chain_upgrade.create.m.Description
     {
         en = "A dead man's skull hanging on a heavy chain. An unmistakable mark of a headhunter."
-        ru = ""
+        ru = "Череп мертвеца, висящий на тяжёлой цепи. Безошибочный знак охотника за головами."
     }
     // context: legend_armor_skull_chain_upgrade.create.m.ArmorDescription
     {
         en = "Includes a human skull on a heavy chain."
-        ru = ""
+        ru = "Включает человеческий череп на тяжёлой цепи."
     }
     // context: legend_armor_skull_chain_upgrade.updateTooltip._tooltip.push().text
     {
         en = "Has a [color=%positive%]+5%[/color] Chance To Hit Head"
-        ru = ""
+        ru = "Даёт [color=%positive%]+5%[/color] к шансу попадания в голову"
     }
     // context: legend_armor_skull_chain_upgrade.updateTooltip._tooltip.push().text
     {
         en = "Builds up [color=%negative%]1[/color] more fatigue for each tile travelled"
-        ru = ""
+        ru = "Накапливает [color=%negative%]1[/color] дополнительной усталости за каждую пройденную клетку"
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_armor_spiked_collar_upgrade.nut
     // context: legend_armor_spiked_collar_upgrade.create.m.Name
     {
         en = "Spiked Coif"
-        ru = ""
+        ru = "Шипастый капюшон"
     }
     // context: legend_armor_spiked_collar_upgrade.create.m.Description
     {
         en = "A noisy spiked mail collar offering a modicum of defense."
-        ru = ""
+        ru = "Гремящий шипастый кольчужный воротник, дающий толику защиты."
     }
     // context: legend_armor_spiked_collar_upgrade.create.m.ArmorDescription
     {
         en = "Includes a spiked mail collar."
-        ru = ""
+        ru = "Включает шипастый кольчужный воротник."
     }
     // context: legend_armor_spiked_collar_upgrade.updateTooltip._tooltip.push().text
     {
         en = "[color=%positive%]+3[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%positive%]+3[/color] к защите в ближнем бою"
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_barbarian_horn_upgrade.nut
     // context: legend_barbarian_horn_upgrade.create.m.Name
     {
         en = "Horn and Bone"
-        ru = ""
+        ru = "Рог и кость"
     }
     // context: legend_barbarian_horn_upgrade.create.m.Description
     {
         en = "The ceremonial adornment of a self-proclaimed barbarian king. The rare and durable horns act as an surprisingly effective armor."
-        ru = ""
+        ru = "Церемониальное украшение самопровозглашённого короля варваров. Редкие и прочные рога служат на удивление эффективной бронёй."
     }
     // context: legend_barbarian_horn_upgrade.create.m.ArmorDescription
     {
         en = "Includes a ceremonial horn adornment."
-        ru = ""
+        ru = "Включает церемониальное роговое украшение."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_bone_platings_upgrade.nut
     // context: legend_bone_platings_upgrade.create.m.Name
     {
         en = "Bone Plating"
-        ru = ""
+        ru = "Костяные пластины"
     }
     // context: legend_bone_platings_upgrade.create.m.Description
     {
         en = "An ablative armor made of ornate bone platings, crafted from strong but surprisingly light bones. Worn on top of regular armor."
-        ru = ""
+        ru = "Абляционная броня из искусно украшенных костяных пластин, изготовленных из крепких, но на удивление лёгких костей. Носится поверх обычной брони."
     }
     // context: legend_bone_platings_upgrade.create.m.ArmorDescription
     {
         en = "Includes an armor made of ornate bone plates."
-        ru = ""
+        ru = "Включает броню из искусно украшенных костяных пластин."
     }
     // context: legend_bone_platings_upgrade.updateTooltip._tooltip.push().text
     {
         en = "Completely absorbs the first hit of every combat encounter which doesn't ignore armor"
-        ru = ""
+        ru = "Полностью поглощает первый удар в каждом бою, не игнорирующий броню."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_double_mail_upgrade.nut
     // context: legend_double_mail_upgrade.create.m.Name
     {
         en = "Double Mail"
-        ru = ""
+        ru = "Двойная кольчуга"
     }
     // context: legend_double_mail_upgrade.create.m.Description
     {
         en = "A set of thick double mail patches worn as shoulderguards. Heavy, but effective in adding to an armor's protection."
-        ru = ""
+        ru = "Набор толстых заплат из двойной кольчуги, которые носят как наплечники. Хоть и тяжёлые, они эффективно усиливают защиту брони."
     }
     // context: legend_double_mail_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of thick double mail shoulderguards."
-        ru = ""
+        ru = "Включает набор толстых наплечников из двойной кольчуги."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_heavy_gladiator_upgrade.nut
     // context: legend_heavy_gladiator_upgrade.create.m.Name
     {
         en = "Metal Armor Pieces"
-        ru = ""
+        ru = "Металлические части брони"
     }
     // context: legend_heavy_gladiator_upgrade.create.m.Description
     {
         en = "A metal armguard that provides additional protection, used by gladiators in fighting pits."
-        ru = ""
+        ru = "Металлический наруч, дающий дополнительную защиту; его используют гладиаторы на бойцовских аренах."
     }
     // context: legend_heavy_gladiator_upgrade.create.m.ArmorDescription
     {
         en = "Includes a metal armguard."
-        ru = ""
+        ru = "Включает металлический наруч."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_heraldic_plates_upgrade.nut
     // context: legend_heraldic_plates_upgrade.create.m.Description
     {
         en = "A set of large protective plates to be fixed at the shoulders of an armor, a neckguard and a belt."
-        ru = ""
+        ru = "Набор больших защитных пластин, закрепляемых на плечах брони, а также шейный щиток и пояс."
     }
     // context: legend_heraldic_plates_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of shoulderplates, a neckguard and a belt."
-        ru = ""
+        ru = "Включает набор наплечных пластин, шейный щиток и пояс."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_horn_plate_upgrade.nut
     // context: legend_horn_plate_upgrade.create.m.Name
     {
         en = "Horn Plate"
-        ru = ""
+        ru = "Роговая пластина"
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_joint_cover_upgrade.nut
     // context: legend_joint_cover_upgrade.create.m.Name
     {
         en = "Metal Joint Covers"
-        ru = ""
+        ru = "Металлические накладки на суставы"
     }
     // context: legend_joint_cover_upgrade.create.m.Description
     {
         en = "A set of large, circular metal plates that cover the vulnerable shoulder joints."
-        ru = ""
+        ru = "Набор больших круглых металлических пластин, закрывающих уязвимые плечевые суставы."
     }
     // context: legend_joint_cover_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of large metal plates added to shoulder joints."
-        ru = ""
+        ru = "Включает набор больших металлических пластин, добавляемых на плечевые суставы."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_leather_neckguard_upgrade.nut
     // context: legend_leather_neckguard_upgrade.create.m.Name
     {
         en = "Leather Neckguard"
-        ru = ""
+        ru = "Кожаный шейный щиток"
     }
     // context: legend_leather_neckguard_upgrade.create.m.Description
     {
         en = "A neckguard of cured leather capable of softening a blow that could otherwise prove lethal."
-        ru = ""
+        ru = "Шейный щиток из выделанной кожи, способный смягчить удар, который иначе мог бы стать смертельным."
     }
     // context: legend_leather_neckguard_upgrade.create.m.ArmorDescription
     {
         en = "Includes a neckguard of cured leather."
-        ru = ""
+        ru = "Включает шейный щиток из выделанной кожи."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_leather_shoulderguards_upgrade.nut
     // context: legend_leather_shoulderguards_upgrade.create.m.Name
     {
         en = "Leather Shoulderguards"
-        ru = ""
+        ru = "Кожаные наплечники"
     }
     // context: legend_leather_shoulderguards_upgrade.create.m.Description
     {
         en = "A set of studded leather shoulderguards adding a little bit of resiliency to the shoulders."
-        ru = ""
+        ru = "Набор кожаных наплечников с заклёпками, добавляющих плечам немного стойкости."
     }
     // context: legend_leather_shoulderguards_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of studded leather shoulderguards."
-        ru = ""
+        ru = "Включает набор кожаных наплечников с заклёпками."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_light_gladiator_upgrade.nut
     // context: legend_light_gladiator_upgrade.create.m.Name
     {
         en = "Padded Armor Pieces"
-        ru = ""
+        ru = "Стёганые части брони"
     }
     // context: legend_light_gladiator_upgrade.create.m.Description
     {
         en = "A padded armguard that provides additional protection, used by gladiators in fighting pits."
-        ru = ""
+        ru = "Стёганый наруч, дающий дополнительную защиту; его используют гладиаторы на бойцовских аренах."
     }
     // context: legend_light_gladiator_upgrade.create.m.ArmorDescription
     {
         en = "Includes a padded armguard."
-        ru = ""
+        ru = "Включает стёганый наруч."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_light_padding_replacement_upgrade.nut
     // context: legend_light_padding_replacement_upgrade.create.m.Name
     {
         en = "Light Padding Replacement"
-        ru = ""
+        ru = "Замена лёгкой подкладки"
     }
     // context: legend_light_padding_replacement_upgrade.create.m.Description
     {
         en = "A light yet durable replacement padding crafted from exotic materials."
-        ru = ""
+        ru = "Лёгкая, но долговечная сменная подкладка, изготовленная из экзотических материалов."
     }
     // context: legend_light_padding_replacement_upgrade.create.m.ArmorDescription
     {
         en = "Includes a light yet durable padding replacement."
-        ru = ""
+        ru = "Включает лёгкую, но долговечную сменную подкладку."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_mail_patch_upgrade.nut
     // context: legend_mail_patch_upgrade.create.m.Name
     {
         en = "Mail Patch"
-        ru = ""
+        ru = "Кольчужная заплата"
     }
     // context: legend_mail_patch_upgrade.create.m.Description
     {
         en = "A large patch of mail that can be added to any armor to protect the arms and the shoulders."
-        ru = ""
+        ru = "Большая кольчужная заплата, которую можно добавить к любой броне, чтобы защитить руки и плечи."
     }
     // context: legend_mail_patch_upgrade.create.m.ArmorDescription
     {
         en = "Includes a large patch of mail worn on the shoulders."
-        ru = ""
+        ru = "Включает большую кольчужную заплату, носимую на плечах."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_metal_pauldrons_upgrade.nut
     // context: legend_metal_pauldrons_upgrade.create.m.Name
     {
         en = "Metal Pauldrons"
-        ru = ""
+        ru = "Металлические наплечники"
     }
     // context: legend_metal_pauldrons_upgrade.create.m.Description
     {
         en = "Sturdy metal pauldrons providing an additional layer of protection for shoulders and arms, while considerably weighing the wearer down."
-        ru = ""
+        ru = "Прочные металлические наплечники, дающие дополнительный слой защиты для плеч и рук, но при этом изрядно утяжеляющие носителя."
     }
     // context: legend_metal_pauldrons_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of sturdy metal pauldrons."
-        ru = ""
+        ru = "Включает набор прочных металлических наплечников."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_metal_plating_upgrade.nut
     // context: legend_metal_plating_upgrade.create.m.Name
     {
         en = "Metal Plates and Rivets"
-        ru = ""
+        ru = "Металлические пластины и заклёпки"
     }
     // context: legend_metal_plating_upgrade.create.m.Description
     {
         en = "Thick metal plates riveted to the underlying armor. Crude, but simple way to add protection."
-        ru = ""
+        ru = "Толстые металлические пластины, приклёпанные к основе брони. Грубый, но простой способ добавить защиту."
     }
     // context: legend_metal_plating_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of riveted metal plates."
-        ru = ""
+        ru = "Включает набор металлических пластин с заклёпками."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_pauldron_heavy_upgrade.nut
     // context: legend_pauldron_heavy_upgrade.create.m.Name
     {
         en = "Heavy Pauldrons"
-        ru = ""
+        ru = "Тяжёлые наплечники"
     }
     // context: legend_pauldron_heavy_upgrade.create.m.Description
     {
         en = "Extremely heavy segments of iron plate, but excellent for protecting shoulders and arms. Worn over armor, they can help deflect incoming blows."
-        ru = ""
+        ru = "Чрезвычайно тяжёлые сегменты железных пластин, зато превосходно защищают плечи и руки. Надетые поверх брони, они помогают отклонять входящие удары."
     }
     // context: legend_pauldron_heavy_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of heavy pauldrons."
-        ru = ""
+        ru = "Включает набор тяжёлых наплечников."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_pauldron_named_upgrade.nut
     // context: legend_pauldron_named_upgrade.create.m.Description
     {
         en = "Sturdy segments of worked iron, beautifully decorated and excellent for protecting shoulders and arms. Worn over armor, they can help deflect incoming blows."
-        ru = ""
+        ru = "Прочные сегменты обработанного железа, прекрасно украшенные и превосходно защищающие плечи и руки. Надетые поверх брони, они помогают отклонять входящие удары."
     }
     // context: legend_pauldron_named_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of sturdy decorated pauldrons."
-        ru = ""
+        ru = "Включает набор прочных украшенных наплечников."
     }
     // context: legend_pauldron_named_upgrade.create.m.NameList
     {
         en = "Aurelian Mantle"
-        ru = ""
+        ru = "Аурелианская мантия"
     }
     // context: legend_pauldron_named_upgrade.create.m.NameList
     {
         en = "Midas' Curse"
-        ru = ""
+        ru = "Проклятие Мидаса"
     }
     // context: legend_pauldron_named_upgrade.create.m.NameList
     {
         en = "Tyrant's Gilt"
-        ru = ""
+        ru = "Позолота тирана"
     }
     // context: legend_pauldron_named_upgrade.create.m.NameList
     {
         en = "Gilded Pauldrons"
-        ru = ""
+        ru = "Позолоченные наплечники"
     }
     // context: legend_pauldron_named_upgrade.create.m.NameList
     {
         en = "Gilded Bulwark"
-        ru = ""
+        ru = "Позолоченный оплот"
     }
     // context: legend_pauldron_named_upgrade.create.m.NameList
     {
         en = "Imperial Epaulets"
-        ru = ""
+        ru = "Имперские эполеты"
     }
     // context: legend_pauldron_named_upgrade.create.m.NameList
     {
         en = "Vanguard's Radiance"
-        ru = ""
+        ru = "Сияние авангарда"
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_pauldron_stag_upgrade.nut
     // context: legend_pauldron_stag_upgrade.create.m.Name
     {
         en = "Stag Pauldrons"
-        ru = ""
+        ru = "Наплечники оленя"
     }
     // context: legend_pauldron_stag_upgrade.create.m.Description
     {
         en = "Spiky segments of worked iron shaped like antlers, excellent for protecting shoulders and arms. Worn over armor, they can help deflect incoming blows."
-        ru = ""
+        ru = "Колючие сегменты обработанного железа в форме оленьих рогов, превосходно защищающие плечи и руки. Надетые поверх брони, они помогают отклонять входящие удары."
     }
     // context: legend_pauldron_stag_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of stag-shaped pauldrons."
-        ru = ""
+        ru = "Включает набор наплечников в форме оленя."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_pauldron_strong_upgrade.nut
     // context: legend_pauldron_strong_upgrade.create.m.Name
     {
         en = "Reinforced Pauldrons"
-        ru = ""
+        ru = "Усиленные наплечники"
     }
     // context: legend_pauldron_strong_upgrade.create.m.Description
     {
         en = "Strong segments of iron plate, excellent for protecting shoulders and neck. Worn over armor, they can help deflect incoming blows."
-        ru = ""
+        ru = "Крепкие сегменты железной пластины, превосходно защищающие плечи и шею. Надетые поверх брони, они помогают отклонять входящие удары."
     }
     // context: legend_pauldron_strong_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of strong pauldrons."
-        ru = ""
+        ru = "Включает набор крепких наплечников."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_pauldron_swan_upgrade.nut
     // context: legend_pauldron_swan_upgrade.create.m.Name
     {
         en = "Swan Pauldrons"
-        ru = ""
+        ru = "Лебединые наплечники"
     }
     // context: legend_pauldron_swan_upgrade.create.m.Description
     {
         en = "Segments of worked iron curved like swans and excellent for protecting shoulders and arms. Worn over armor, they can help deflect incoming blows."
-        ru = ""
+        ru = "Сегменты обработанного железа, изогнутые в форме лебедей, превосходно защищающие плечи и руки. Надетые поверх брони, они помогают отклонять входящие удары."
     }
     // context: legend_pauldron_swan_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of swan-shaped pauldrons."
-        ru = ""
+        ru = "Включает набор наплечников в форме лебедя."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_pauldron_upgrade.nut
     // context: legend_pauldron_upgrade.create.m.Name
     {
         en = "Iron Pauldrons"
-        ru = ""
+        ru = "Железные наплечники"
     }
     // context: legend_pauldron_upgrade.create.m.Description
     {
         en = "Heavy segments of iron plate excellent for protecting shoulders. Worn over armor, they can help deflect incoming blows."
-        ru = ""
+        ru = "Тяжёлые сегменты железной пластины, превосходно защищающие плечи. Надетые поверх брони, они помогают отклонять входящие удары."
     }
     // context: legend_pauldron_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of iron pauldrons."
-        ru = ""
+        ru = "Включает набор железных наплечников."
     }
     // FILE: scripts\items\legend_armor\armor_upgrades\legend_protective_runes_upgrade.nut
     // context: legend_protective_runes_upgrade.create.m.Name
     {
         en = "Protective Runes and Sigils"
-        ru = ""
+        ru = "Защитные руны и печати"
     }
     // context: legend_protective_runes_upgrade.create.m.Description
     {
         en = "A set of protective runes and sigils written on parched skin and emitting an unsettling aura."
-        ru = ""
+        ru = "Набор защитных рун и печатей, начертанных на иссохшей коже и источающих тревожную ауру."
     }
     // context: legend_protective_runes_upgrade.create.m.ArmorDescription
     {
         en = "Includes a set of protective runes and sigils."
-        ru = ""
+        ru = "Включает набор защитных рун и печатей."
     }
     // context: legend_protective_runes_upgrade.updateTooltip._tooltip.push().text
     {
         en = "[color=%positive%]+20[/color] Resolve at morale checks against fear, panic or mind control effects"
-        ru = ""
+        ru = "[color=%positive%]+20[/color] к решимости при проверках боевого духа против страха, паники или эффектов контроля разума"
     }
     // FILE: scripts\items\legend_armor\cloak\legend_armor_white_wolf_pelt_cloak.nut
     // context: legend_armor_white_wolf_pelt_cloak.create.m.Name
     {
         en = "White Wolf Pelt Mantle"
-        ru = ""
+        ru = "Мантия из шкуры белого волка"
     }
     // context: legend_armor_white_wolf_pelt_cloak.create.m.Description
     {
         en = "A cloak sewn from the cured pelts taken from white wolves, worn as a beast hunter's trophy. It looks terrifying when donned."
-        ru = ""
+        ru = "Плащ, сшитый из выделанных шкур белых волков, который носят как трофей охотника на зверей. Надетый, он выглядит устрашающе."
     }
     // context: legend_armor_white_wolf_pelt_cloak.create.m.ArmorDescription
     {
         en = "Includes a cloak sewn from the cured white wolf pelts."
-        ru = ""
+        ru = "Включает плащ, сшитый из выделанных шкур белых волков."
     }
     // FILE: scripts\items\legend_armor\cloak\legend_basilisk_cloak.nut
     // context: legend_basilisk_cloak.create.m.Name
     {
         en = "Basilisk Cloak"
-        ru = ""
+        ru = "Плащ из василиска"
     }
     // context: legend_basilisk_cloak.create.m.Description
     {
         en = "A cloak made from the feathers of a basilisk. The weave offers additional padding and protects the wearer from poison."
-        ru = ""
+        ru = "Плащ из перьев василиска. Переплетение обеспечивает дополнительную подкладку и защищает владельца от яда."
     }
     // context: legend_basilisk_cloak.create.m.ArmorDescription
     {
         en = "Includes a cloak made from the feathers of a Basilisk."
-        ru = ""
+        ru = "Включает плащ, сшитый из перьев василиска."
     }
     // context: legend_basilisk_cloak.getTooltip.result.push().text
     {
         en = "Unaffected by poison"
-        ru = ""
+        ru = "Невосприимчив к яду"
     }
     // FILE: scripts\items\legend_armor\cloak\legend_direwolf_pelt_cloak.nut
     // context: legend_direwolf_pelt_cloak.create.m.Name
     {
         en = "Direwolf Pelt Mantle"
-        ru = ""
+        ru = "Мантия из шкуры лютоволка"
     }
     // context: legend_direwolf_pelt_cloak.create.m.Description
     {
         en = "A cloak sewn from the cured pelts taken from ferocious direwolves, worn as a beast hunter's trophy. It looks imposing when donned."
-        ru = ""
+        ru = "Плащ, сшитый из выделанных шкур свирепых лютоволков, который носят как трофей охотника на зверей. Надетый, он выглядит внушительно."
     }
     // context: legend_direwolf_pelt_cloak.create.m.ArmorDescription
     {
         en = "Includes a cloak sewn from the cured direwolf pelts."
-        ru = ""
+        ru = "Включает плащ, сшитый из выделанных шкур лютоволков."
     }
     // FILE: scripts\items\legend_armor\cloak\legend_hexen_leader_cloak.nut
     // context: legend_hexen_leader_cloak.create.m.Name
     {
         en = "Hexen Leader Silk Cloak"
-        ru = ""
+        ru = "Шёлковый плащ главы ковена"
     }
     // context: legend_hexen_leader_cloak.create.m.Description
     {
         en = "An elegant cloak made of gossamer and powerful witch's hair shielding the wearer's mind against adversity and foul magic alike."
-        ru = ""
+        ru = "Изящный плащ из газа и полных силы волос ведьмы, защищающий разум владельца как от невзгод, так и от тёмной магии."
     }
     // context: legend_hexen_leader_cloak.create.m.ArmorDescription
     {
         en = "Includes an elegant cloak."
-        ru = ""
+        ru = "Включает изящный плащ."
     }
     // context: legend_hexen_leader_cloak.getTooltip.result.push().text
     {
         en = "[color=%positive%]+40[/color] resolve for morale checks against fear, panic or mind control effects"
-        ru = ""
+        ru = "[color=%positive%]+40[/color] к решимости при проверках боевого духа против страха, паники или эффектов контроля разума"
     }
     // FILE: scripts\items\legend_armor\cloak\legend_hyena_fur_cloak.nut
     // context: legend_hyena_fur_cloak.create.m.Name
     {
         en = "Hyena Fur Mantle"
-        ru = ""
+        ru = "Мантия из шкуры гиены"
     }
     // context: legend_hyena_fur_cloak.create.m.Description
     {
         en = "A cloak sewn from the cured furs taken from ferocious hyenas, worn as a beast hunter's trophy. It bolsters the wearer's drive to action when donned."
-        ru = ""
+        ru = "Плащ, сшитый из выделанных шкур свирепых гиен, который носят как трофей охотника на зверей. Надетый, он усиливает стремление владельца к действию."
     }
     // context: legend_hyena_fur_cloak.create.m.ArmorDescription
     {
         en = "Includes a cloak sewn from cured hyena furs."
-        ru = ""
+        ru = "Включает плащ, сшитый из выделанных шкур гиен."
     }
     // FILE: scripts\items\legend_armor\cloak\legend_lindwurm_scales_cloak.nut
     // context: legend_lindwurm_scales_cloak.create.m.Name
     {
         en = "Lindwurm Scale Cloak"
-        ru = ""
+        ru = "Плащ из чешуи линдвурма"
     }
     // context: legend_lindwurm_scales_cloak.create.m.Description
     {
         en = "A cloak made out of the scales of a Lindwurm. Not only is it a rare and impressive trophy, it also offers additional protection and is untouchable by corroding Lindwurm blood."
-        ru = ""
+        ru = "Плащ из чешуи линдвурма. Это не только редкий и внушительный трофей: он также даёт дополнительную защиту и не боится разъедающей крови линдвурма."
     }
     // context: legend_lindwurm_scales_cloak.create.m.ArmorDescription
     {
         en = "Includes a cloak made out of Lindwurm scales."
-        ru = ""
+        ru = "Включает плащ из чешуи линдвурма."
     }
     // context: legend_lindwurm_scales_cloak.getTooltip.result.push().text
     {
         en = "Unaffected by acidic Lindwurm blood"
-        ru = ""
+        ru = "Невосприимчив к кислотной крови линдвурма"
     }
     // FILE: scripts\items\legend_armor\cloak\legend_redback_cloak.nut
     // context: legend_redback_cloak.create.m.Name
     {
         en = "Redback Silk Cloak"
-        ru = ""
+        ru = "Шёлковый плащ красного паука"
     }
     // context: legend_redback_cloak.create.m.Description
     {
         en = "A lightweight, flowing cloak of spider silk. It offers excellent protection against poison and ranged attacks."
-        ru = ""
+        ru = "Лёгкий, струящийся плащ из паучьего шёлка. Он даёт превосходную защиту от яда и атак дальнего боя."
     }
     // context: legend_redback_cloak.create.m.ArmorDescription
     {
         en = "Includes a lightweight cloak of spider silk."
-        ru = ""
+        ru = "Включает лёгкий плащ из паучьего шёлка."
     }
     // context: legend_redback_cloak.getTooltip.result.push().text
     {
         // text = "Reduces any ranged damage to the body by [color=%negative%]" + this.m.RangedDamageModifier + "%[/color]"
         mode = "pattern"
-        en = "Reduces any ranged damage to the body by [color=%negative%]<this.m.RangedDamageModifier>%[/color]"
-        ru = ""
+        en = "Reduces any ranged damage to the body by [color=%negative%]<mod:int>%[/color]"
+        ru = "Снижает любой урон по корпусу от дальнобойных атак на [color=%negative%]<mod>%[/color]"
     }
     // context: legend_redback_cloak.getTooltip.result.push().text
     {
         en = "Hits to the body never inflict poisons"
-        ru = ""
+        ru = "Попадания в корпус никогда не вызывают отравления."
     }
     // FILE: scripts\items\legend_armor\cloak\legend_serpent_skin_cloak.nut
     // context: legend_serpent_skin_cloak.create.m.Name
     {
         en = "Serpent Skin Mantle"
-        ru = ""
+        ru = "Мантия из змеиной кожи"
     }
     // context: legend_serpent_skin_cloak.create.m.Description
     {
         en = "A mantle crafted from the thin and shimmering scales of desert serpents, especially resistant to heat and flames."
-        ru = ""
+        ru = "Мантия из тонкой переливающейся чешуи пустынных змей, особенно устойчивая к жару и пламени."
     }
     // context: legend_serpent_skin_cloak.create.m.ArmorDescription
     {
         en = "Includes a mantle of serpent skin."
-        ru = ""
+        ru = "Включает мантию из змеиной кожи."
     }
     // context: legend_serpent_skin_cloak.getTooltip.result.push().text
     {
         en = "Reduces damage from fire and firearms by [color=%negative%]-33%[/color]"
-        ru = ""
+        ru = "Снижает урон от огня и огнестрельного оружия на [color=%negative%]-33%[/color]"
     }
     // FILE: scripts\items\legend_armor\cloak\legend_stollwurm_scales_cloak.nut
     // context: legend_stollwurm_scales_cloak.create.m.Name
     {
         en = "Stollwurm Scale Cloak"
-        ru = ""
+        ru = "Плащ из чешуи штолльвурма"
     }
     // context: legend_stollwurm_scales_cloak.create.m.Description
     {
         en = "A cloak made out of the scales of a Stollwurm. Not only is it a rare and impressive trophy, it also offers excellent protection against any kind of crowd control effects on top of the immunity against acid."
-        ru = ""
+        ru = "Плащ из чешуи штолльвурма. Это не только редкий и внушительный трофей: он также даёт превосходную защиту от любых эффектов контроля, а вдобавок иммунитет к кислоте."
     }
     // context: legend_stollwurm_scales_cloak.create.m.ArmorDescription
     {
         en = "Includes a cloak made out of Stollwurm scales."
-        ru = ""
+        ru = "Включает плащ из чешуи штолльвурма."
     }
     // context: legend_stollwurm_scales_cloak.getTooltip.result.push().text
     {
         en = "Immune to stun, knockback, grab and acid"
-        ru = ""
+        ru = "Иммунитет к оглушению, отбрасыванию, захвату и кислоте"
     }
     // FILE: scripts\items\legend_armor\cloak\legend_unhold_fur_cloak.nut
     // context: legend_unhold_fur_cloak.create.m.Name
     {
         en = "Unhold Fur Cloak"
-        ru = ""
+        ru = "Плащ из шкуры тролля"
     }
     // context: legend_unhold_fur_cloak.create.m.Description
     {
         en = "A thick cloak made out of a Frost Unhold's majestic white fur. Can be worn atop any armor to make the wearer more resilient against ranged weapons."
-        ru = ""
+        ru = "Толстый плащ из величественного белого меха ледяного тролля. Его можно носить поверх любого доспеха, чтобы сделать владельца более стойким к оружию дальнего боя."
     }
     // context: legend_unhold_fur_cloak.create.m.ArmorDescription
     {
         en = "Includes a cloak of thick white fur."
-        ru = ""
+        ru = "Включает плащ из густого белого меха."
     }
     // context: legend_unhold_fur_cloak.getTooltip.result.push().text
     {
         en = "Reduces any ranged damage to the body by [color=%negative%]-20%[/color]"
-        ru = ""
+        ru = "Снижает любой урон по корпусу от дальнобойных атак на [color=%negative%]-20%[/color]"
     }
     // FILE: scripts\items\legend_armor\legend_armor.nut
     // context: legend_armor.getBaseValueString
     {
         // return "Worth [img]gfx/ui/tooltips/money.png[/img][b]" + this.getBaseValue() + "[/b]";
         mode = "pattern"
-        en = "Worth [img]gfx/ui/tooltips/money.png[/img][b]<this.getBaseValue()>[/b]"
-        ru = ""
+        en = "Worth [img]gfx/ui/tooltips/money.png[/img][b]<value:int>[/b]"
+        ru = "Стоит [img]gfx/ui/tooltips/money.png[/img][b]<value>[/b]"
     }
     // context: legend_armor.getBaseValueString
     {
         en = "Worth nothing."
-        ru = ""
+        ru = "Ничего не стоит."
     }
     // context: legend_armor.makeName.NAME
     {
         // NAME = uname + " on " + this.getName();
         mode = "pattern"
-        en = "<uname> on <this.getName()>"
-        ru = ""
+        en = "<uname:str> on <base:str>"
+        ru = "<uname> на <base>"
     }
     // context: legend_armor.makeName.NAME
     // en = "<this.getUpgrade(1).getName()> on <this.getName()>"  // ключ шаблона/цвета
@@ -91224,158 +91219,158 @@ local pairs = [
     {
         // NAME = "[color=" + ::Const.UI.Color.RuneColor + "] (Runed)[/color]" + NAME;
         mode = "pattern"
-        en = "[color=<::Const.UI.Color.RuneColor>] (Runed)[/color]<NAME>"
-        ru = ""
+        en = "[color=<color:word>] (Runed)[/color]<name:str>"
+        ru = "[color=<color>] (с рунами)[/color]<name>"
     }
     // context: legend_armor.getTooltip.result.push().text
     {
         // text = "Fatigue Weight Penalty: " + ::Legends.Text.addSignAndColorize(this.getStaminaModifier(), false)
         mode = "pattern"
-        en = "Fatigue Weight Penalty: <::Legends.Text.addSignAndColorize(this.getStaminaModifier(), false)>"
-        ru = ""
+        en = "Fatigue Weight Penalty: <staminaPenalty:int_tag>"
+        ru = "Штраф к выносливости: <staminaPenalty>"
     }
     // context: legend_armor.getTooltip.result.push().text.format()
     {
         // text = format("(%.1f Armor per 1 Weight)", this.getArmorMax() / (1.0 * ::Math.abs(this.getStaminaModifier())))
         mode = "pattern"
-        en = "(<this.getArmorMax()/1.0*::Math.abs(this.getStaminaModifier())> Armor per 1 Weight)"
-        ru = ""
+        en = "(<ratio:val> Armor per 1 Weight)"
+        ru = "(<ratio> брони на 1 вес)"
     }
     // context: legend_armor.getTooltip.result.push().text
     {
         en = "[b][u]%name%[/u][/b]"
-        ru = ""
+        ru = "[b][u]%name%[/u][/b]"
     }
     // context: legend_armor.getTooltip.result.push().text
     {
         // text = "Armor: " + this.m.ConditionMax
         mode = "pattern"
-        en = "Armor: <this.m.ConditionMax>"
-        ru = ""
+        en = "Armor: <armor:int>"
+        ru = "Броня: <armor>"
     }
     // context: legend_armor.getTooltip.result.push().text
     {
         // text = "Fatigue Weight Penalty: " + ::Legends.Text.addSignAndColorize(this.m.StaminaModifier, false)
         mode = "pattern"
-        en = "Fatigue Weight Penalty: <::Legends.Text.addSignAndColorize(this.m.StaminaModifier, false)>"
-        ru = ""
+        en = "Fatigue Weight Penalty: <basePenalty:int_tag>"
+        ru = "Штраф к выносливости: <basePenalty>"
     }
     // context: legend_armor.getTooltip.result.push().text
     {
         en = "Shift + Right-click to remove all layers."
-        ru = ""
+        ru = "Shift + правый клик, чтобы снять все слои."
     }
     // context: legend_armor.getCompareTooltip.result.push().text.::Legends.Text.highlightForLightBackground()
     {
         // text = ::Legends.Text.highlightForLightBackground("Currently equipped set:\n%_item%"),
         mode = "pattern"
-        en = "<::Legends.Text.highlightForLightBackground(Currently equipped set:\n%_item%)>"
-        ru = ""
+        en = "<equippedSet:str>"
+        ru = "<equippedSet>"
     }
     // context: legend_armor.getBaseCompareTooltip.result.push().text.::Legends.Text.highlightForLightBackground()
     {
         // text = ::Legends.Text.highlightForLightBackground("Currently equipped base armor:\n%_item%"),
         mode = "pattern"
-        en = "<::Legends.Text.highlightForLightBackground(Currently equipped base armor:\n%_item%)>"
-        ru = ""
+        en = "<equippedBase:str>"
+        ru = "<equippedBase>"
     }
     // context: legend_armor.getBaseCompareTooltip.result.push().text.format()
     {
         // text = format("(%.1f Armor per 1 Weight)", this.m.ConditionMax / (1.0 * ::Math.abs(this.m.StaminaModifier)))
         mode = "pattern"
-        en = "(<this.m.ConditionMax/1.0*::Math.abs(this.m.StaminaModifier)> Armor per 1 Weight)"
-        ru = ""
+        en = "(<baseRatio:val> Armor per 1 Weight)"
+        ru = "(<baseRatio> брони на 1 вес)"
     }
     // context: legend_armor.applyCompareHints.itemText
     {
         en = "armor set"
-        ru = ""
+        ru = "комплект брони"
     }
     // context: legend_armor.applyCompareHints.itemText
     {
         en = "base armor layer"
-        ru = ""
+        ru = "базовый слой брони"
     }
     // context: legend_armor.applyCompareHints._tooltipList.push().text.::Legends.Text.highlightForLightBackground()
     {
         // text = ::Legends.Text.highlightForLightBackground("Changes if you equip this %itemText%:"),
         mode = "pattern"
-        en = "<::Legends.Text.highlightForLightBackground(Changes if you equip this %itemText%:)>"
-        ru = ""
+        en = "<equipChanges:str>"
+        ru = "<equipChanges>"
     }
     // context: legend_armor.applyCompareHints._tooltipList.push().text
     {
         en = "%_diff% Armor (%_this_armor% vs %_compared_armor%)"
-        ru = ""
+        ru = "Броня: %_diff% (%_this_armor% против %_compared_armor%)"
     }
     // context: legend_armor.applyCompareHints._tooltipList.push().text
     {
         en = "%_diff% Fatigue Weight Penalty (%_this_weight% vs %_compared_weight%)"
-        ru = ""
+        ru = "Штраф к выносливости: %_diff% (%_this_weight% против %_compared_weight%)"
     }
     // context: legend_armor.applyCompareHints._tooltipList.push().text
     {
         en = "%_diff% Armor per 1 Weight (%_this_efficiency% vs %_other_efficiency%)"
-        ru = ""
+        ru = "Броня на 1 вес: %_diff% (%_this_efficiency% против %_other_efficiency%)"
     }
     // context: legend_armor.applyCompareHints._tooltipList.push().text
     {
         en = "No difference"
-        ru = ""
+        ru = "Без разницы"
     }
     // context: legend_armor.onDamageReceived.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + "\'s " + this.makeName() + " is hit for [b]" + ::Math.floor(_damage) + "[/b] damage and has been destroyed!");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())>'s <this.makeName()> is hit for [b]<::Math.floor(_damage)>[/b] damage and has been destroyed!"
-        ru = ""
+        en = "<actor:str_tag>'s <armor:str> is hit for [b]<damage:int>[/b] damage and has been destroyed!"
+        ru = "<armor> (<actor>) получает [b]<damage>[/b] урона и приходит в негодность!"
     }
     // context: legend_armor.onDamageReceived.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + "\'s " + this.makeName() + " is hit for [b]" + ::Math.floor(_damage) + "[/b] damage");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())>'s <this.makeName()> is hit for [b]<::Math.floor(_damage)>[/b] damage"
-        ru = ""
+        en = "<actor:str_tag>'s <armor:str> is hit for [b]<damage:int>[/b] damage"
+        ru = "<armor> (<actor>) получает [b]<damage>[/b] урона"
     }
     // FILE: scripts\items\legend_armor\legend_armor_cloak.nut
     // context: legend_armor_cloak.create.m.Name
     {
         en = "Cloak"
-        ru = ""
+        ru = "Плащ"
     }
     // context: legend_armor_cloak.create.m.Description
     {
         en = "The Cloak. Everyone needs a good cloak. Offers minimal protection and small boost to moral."
-        ru = ""
+        ru = "Плащ. Всем нужен хороший плащ. Даёт минимальную защиту и небольшой прирост боевого духа."
     }
     // context: legend_armor_cloak.create.m.ArmorDescription
     {
         en = "Has a flowing cloth cloak"
-        ru = ""
+        ru = "Имеет струящийся тканевый плащ"
     }
     // FILE: scripts\items\legend_armor\legend_armor_tabard.nut
     // context: legend_armor_tabard.create.m.Name
     {
         en = "Tabard"
-        ru = ""
+        ru = "Табард"
     }
     // context: legend_armor_tabard.create.m.Description
     {
         en = "A flowing cloth covering for armor, to show your allegiance. Offers minimal protection and small boost to morale."
-        ru = ""
+        ru = "Струящееся тканевое покрывало поверх брони, показывающее вашу преданность. Даёт минимальную защиту и небольшой прирост боевого духа."
     }
     // context: legend_armor_tabard.create.m.ArmorDescription
     {
         en = "Has a flowing cloth tabard"
-        ru = ""
+        ru = "Имеет струящийся тканевый табард"
     }
     // FILE: scripts\items\legend_armor\legend_armor_upgrade.nut
     // context: legend_armor_upgrade.getTooltip.result.push().text.format()
     {
         // text = format("(%.1f Armor per 1 Weight)", this.getConditionMax() / (1.0 * ::Math.abs(this.getStaminaModifier())))
         mode = "pattern"
-        en = "(<this.getConditionMax()/1.0*::Math.abs(this.getStaminaModifier())> Armor per 1 Weight)"
-        ru = ""
+        en = "(<layerRatio:val> Armor per 1 Weight)"
+        ru = "(<layerRatio> брони на 1 вес)"
     }
     // context: legend_armor_upgrade.getArmorTooltip._result.push().text
     // en = "Armor: <this.getConditionMax()>"  // ключ шаблона/цвета
@@ -91383,8 +91378,8 @@ local pairs = [
     {
         // text = ::Legends.Text.highlightForLightBackground("Currently equipped:\n%_item%"),
         mode = "pattern"
-        en = "<::Legends.Text.highlightForLightBackground(Currently equipped:\n%_item%)>"
-        ru = ""
+        en = "<currentlyEquipped:str>"
+        ru = "<currentlyEquipped>"
     }
     // context: legend_armor_upgrade.updateAppearance.key
     // en = "Chain"  // внутренний ключ
@@ -91397,568 +91392,558 @@ local pairs = [
     // context: legend_armor_upgrade.updateAppearance
     // en = "<p>Front"  // внутренний ключ
     // context: legend_armor_upgrade.updateAppearance
-    {
-        // _app["Corpse" + p + "Front"] = frontSpriteCorpse;
-        mode = "pattern"
-        en = "Corpse<p>Front"
-        ru = ""
-    }
+    // en = "Corpse<p>Front"  // ключ словаря внешности (не переводить)
     // context: legend_armor_upgrade.updateAppearance
-    {
-        // _app["Corpse" + p + s] = backSpriteCorpse;
-        mode = "pattern"
-        en = "Corpse<p + s>"
-        ru = ""
-    }
+    // en = "Corpse<p + s>"  // ключ словаря внешности (не переводить)
     // context: legend_armor_upgrade.applyCompareHints._tooltipList.push().text.::Legends.Text.highlightForLightBackground()
     {
         // text = ::Legends.Text.highlightForLightBackground("Changes if you equip this layer:")
         mode = "pattern"
-        en = "<::Legends.Text.highlightForLightBackground(Changes if you equip this layer:)>"
-        ru = ""
+        en = "<layerChanges:str>"
+        ru = "<layerChanges>"
     }
     // FILE: scripts\items\legend_armor\legend_cloth_named.nut
     // context: legend_cloth_named.onEquip.setName()
     {
         // this.setName(this.getContainer().getActor().getName() + "\'s ");
         mode = "pattern"
-        en = "<this.getContainer().getActor().getName()>'s "
-        ru = ""
+        en = "<actor:str>'s "
+        ru = "<actor>: "
     }
     // FILE: scripts\items\legend_armor\legendary\legend_armor_mountain_named.nut
     // context: legend_armor_mountain_named.create.m.Description
     {
         en = "An armor crafted from the skin and bones of a mighty rock unhold. It continues to mend itself even after the beast's death."
-        ru = ""
+        ru = "Доспех, созданный из кожи и костей могучего каменного тролля. Даже после смерти зверя он продолжает заживлять себя."
     }
     // context: legend_armor_mountain_named.create.m.ArmorDescription
     {
         en = "Includes a mighty rock unhold plate."
-        ru = ""
+        ru = "Включает пластину могучего каменного тролля."
     }
     // context: legend_armor_mountain_named.create.m.NameList
     {
         en = "Titan Coat"
-        ru = ""
+        ru = "Панцирь титана"
     }
     // context: legend_armor_mountain_named.create.m.NameList
     {
         en = "Mountain Hide"
-        ru = ""
+        ru = "Горная шкура"
     }
     // context: legend_armor_mountain_named.create.m.NameList
     {
         en = "Giant's Coat"
-        ru = ""
+        ru = "Панцирь великана"
     }
     // context: legend_armor_mountain_named.create.m.NameList
     {
         en = "Earthquake Harness"
-        ru = ""
+        ru = "Сбруя землетрясения"
     }
     // context: legend_armor_mountain_named.create.m.NameList
     {
         en = "Landslide Coat"
-        ru = ""
+        ru = "Панцирь оползня"
     }
     // context: legend_armor_mountain_named.create.m.NameList
     {
         en = "Boulder Plates"
-        ru = ""
+        ru = "Пластины валуна"
     }
     // context: legend_armor_mountain_named.create.m.NameList
     {
         en = "Coat of the Mountain"
-        ru = ""
+        ru = "Панцирь горы"
     }
     // context: legend_armor_mountain_named.onTurnStart.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorized(this.m.Name, "#1e468f") + " heals for " + bodyAdded + " points");
         mode = "pattern"
-        en = "<::Const.UI.getColorized(this.m.Name, #1e468f)> heals for <bodyAdded> points"
-        ru = ""
+        en = "<name:str_tag> heals for <bodyAdded:int> points"
+        ru = "<name> восстанавливает <bodyAdded> ед. брони"
     }
     // FILE: scripts\items\legend_armor\legendary\legend_armor_named_warlock_cloak.nut
     // context: legend_armor_named_warlock_cloak.create.m.Description
     {
         en = "A cloak made from the skin of dead men and dark magic. This wretched garment pulses with a cold, malevolent life of its own, serving as both a horrific trophy and a conduit for the forbidden arts."
-        ru = ""
+        ru = "Плащ, сшитый из кожи мертвецов и тёмной магии. Эта мерзкая одежда пульсирует собственной холодной, злобной жизнью, служа одновременно ужасающим трофеем и проводником запретных искусств."
     }
     // context: legend_armor_named_warlock_cloak.create.m.ArmorDescription
     {
         en = "Includes a cloak made from the skin of dead men and dark magic."
-        ru = ""
+        ru = "Включает плащ, сшитый из кожи мертвецов и тёмной магии."
     }
     // context: legend_armor_named_warlock_cloak.create.m.NameList
     {
         en = "Dead Man's Skin"
-        ru = ""
+        ru = "Кожа мертвеца"
     }
     // context: legend_armor_named_warlock_cloak.create.m.NameList
     {
         en = "Necromancer's Robe"
-        ru = ""
+        ru = "Одеяние некроманта"
     }
     // context: legend_armor_named_warlock_cloak.create.m.NameList
     {
         en = "Seance's Skin"
-        ru = ""
+        ru = "Кожа спиритиста"
     }
     // context: legend_armor_named_warlock_cloak.create.m.NameList
     {
         en = "Warlock's Cloak"
-        ru = ""
+        ru = "Плащ чернокнижника"
     }
     // context: legend_armor_named_warlock_cloak.create.m.NameList
     {
         en = "Deathcloak"
-        ru = ""
+        ru = "Плащ смерти"
     }
     // context: legend_armor_named_warlock_cloak.create.m.NameList
     {
         en = "Sorceror's Cloak"
-        ru = ""
+        ru = "Плащ чародея"
     }
     // context: legend_armor_named_warlock_cloak.getTooltip.result.push().text
     {
         en = "Grants [color=%positive%] +10%[/color] Melee skill when at confident morale."
-        ru = ""
+        ru = "Даёт [color=%positive%] +10%[/color] к навыку ближнего боя при решительном боевом духе."
     }
     // context: legend_armor_named_warlock_cloak.getTooltip.result.push().text
     {
         en = "Grants [color=%positive%] +10%[/color] Melee defense when at confident morale."
-        ru = ""
+        ru = "Даёт [color=%positive%] +10%[/color] к защите в ближнем бою при решительном боевом духе."
     }
     // context: legend_armor_named_warlock_cloak.getTooltip.result.push().text
     {
         en = "Grants [color=%positive%] +10%[/color] Ranged defense when at confident morale."
-        ru = ""
+        ru = "Даёт [color=%positive%] +10%[/color] к защите в дальнем бою при решительном боевом духе."
     }
     // context: legend_armor_named_warlock_cloak.getTooltip.result.push().text
     {
         en = "Increase max hitpoints by [color=%positive%] +20[/color]."
-        ru = ""
+        ru = "Увеличивает максимум ОЗ на [color=%positive%] +20[/color]."
     }
     // FILE: scripts\items\legend_armor\legendary\legend_davkul_armor.nut
     // context: legend_davkul_armor.create.m.Name
     {
         en = "Aspect of Davkul"
-        ru = ""
+        ru = "Облик Давкула"
     }
     // context: legend_davkul_armor.create.m.Description
     {
         // this.m.Description = "A grisly aspect of Davkul, an ancient power not from this world, and the last remnants of %sacrifice% from whose body it has been fashioned. It shall never break, but instead keep regrowing its scarred skin on the spot.";
         mode = "pattern"
         en = "A grisly aspect of Davkul, an ancient power not from this world, and the last remnants of %sacrifice% from whose body it has been fashioned. It shall never break, but instead keep regrowing its scarred skin on the spot."
-        ru = ""
+        ru = "Жуткий облик Давкула — древней силы не из этого мира — и последние останки %sacrifice%, из чьего тела он сотворён. Он никогда не сломается, а лишь будет вновь и вновь отращивать свою израненную кожу прямо на месте."
     }
     // context: legend_davkul_armor.create.m.ArmorDescription
     {
         en = "Includes a grisly aspect of Davkul."
-        ru = ""
+        ru = "Включает жуткий облик Давкула."
     }
     // FILE: scripts\items\legend_armor\legendary\legend_emperors_armor.nut
     // context: legend_emperors_armor.create.m.Name
     {
         en = "The Emperor's Armor"
-        ru = ""
+        ru = "Доспех императора"
     }
     // context: legend_emperors_armor.create.m.Description
     {
         en = "A shining armor once worn by the emperor of an age long past, made from the most wondrous of materials, imbued with mystical energies. Light reflects easily off the polished armor, turning the wearer into a shimmering figure of light during the day."
-        ru = ""
+        ru = "Сияющий доспех, некогда принадлежавший императору давно ушедшей эпохи, изготовленный из чудеснейших материалов и напоённый мистической энергией. Свет легко отражается от полированного доспеха, превращая владельца в мерцающую фигуру света днём."
     }
     // context: legend_emperors_armor.create.m.ArmorDescription
     {
         en = "Includes a shining armor made from the most wondrous of materials."
-        ru = ""
+        ru = "Включает сияющий доспех, созданный из чудеснейших материалов."
     }
     // context: legend_emperors_armor.onArmorTooltip._result.push().text
     {
         en = "At the start of your turn, apply the Dazed status effect to all nearby enemies"
-        ru = ""
+        ru = "В начале вашего хода накладывает эффект состояния 'Выбит дух' на всех ближайших врагов"
     }
     // FILE: scripts\items\legend_armor\legendary\legend_emperors_armor_fake.nut
     // context: legend_emperors_armor_fake.create.m.Description
     {
         en = "A shining armor once worn by the emperor of an age long past, made from the most woundrous of materials, imbued with mystical energies. Light reflects easily off the polished armor, turning the wearer into a shimmering figure of light during the day."
-        ru = ""
+        ru = "Сияющий доспех, некогда принадлежавший императору давно ушедшей эпохи, изготовленный из чудеснейших материалов и напоённый мистической энергией. Свет легко отражается от полированного доспеха, превращая владельца в мерцающую фигуру света днём."
     }
     // context: legend_emperors_armor_fake.getTooltip.result.push().text
     {
         en = "Reflects [color=%positive%]25%[/color] of damage taken in melee back to the attacker"
-        ru = ""
+        ru = "Отражает [color=%positive%]25%[/color] полученного в ближнем бою урона обратно в атакующего."
     }
     // FILE: scripts\items\legend_armor\legendary\legend_grand_diviner_robes.nut
     // context: legend_grand_diviner_robes.create.m.Name
     {
         en = "Robes of Divination"
-        ru = ""
+        ru = "Одеяния прорицания"
     }
     // context: legend_grand_diviner_robes.create.m.Description
     {
         en = "The robes worn by the Grand Diviner. The sturdy layers of leather and heavy linen offer excellent protection."
-        ru = ""
+        ru = "Одеяния, которые носил Великий прорицатель. Прочные слои кожи и плотного льна обеспечивают превосходную защиту."
     }
     // context: legend_grand_diviner_robes.create.m.ArmorDescription
     {
         en = "Includes sturdy robes made of heavy linen and leather."
-        ru = ""
+        ru = "Включает прочные одеяния из плотного льна и кожи."
     }
     // FILE: scripts\items\legend_armor\legendary\legend_ijirok_armor.nut
     // context: legend_ijirok_armor.create.m.Name
     {
         en = "Armor of the Ijirok"
-        ru = ""
+        ru = "Доспех Иджирока"
     }
     // context: legend_ijirok_armor.create.m.Description
     {
         en = "Once a barbarian armor broken in battle, this piece has been bathed in the blood of the legendary Ijirok. Powers beyond your understanding mended it whole again, and will likewise mend any wounds of the wearer as well."
-        ru = ""
+        ru = "Некогда варварский доспех, разбитый в бою, был омыт в крови легендарного Иджирока. Силы, недоступные вашему пониманию, вновь сделали его целым и точно так же будут залечивать любые раны его владельца."
     }
     // context: legend_ijirok_armor.create.m.ArmorDescription
     {
         en = "Includes a barbarian armor bathed in the blood of the legendary Ijirok."
-        ru = ""
+        ru = "Включает варварский доспех, омытый в крови легендарного Иджирока."
     }
     // FILE: scripts\items\legend_armor\legendary\legend_skin_armor.nut
     // context: legend_skin_armor.create.m.Description
     {
         en = "A disgusting design made by nailing metal pieces to layers of flesh taken from skin ghouls. It smells awful, is quite heavy, and feels as if it is healing itself on to your body."
-        ru = ""
+        ru = "Омерзительное творение: куски металла прибиты к слоям плоти, снятой с бледных упырей. Оно ужасно пахнет, довольно тяжёлое, и кажется, будто оно прирастает к вашему телу."
     }
     // context: legend_skin_armor.create.m.ArmorDescription
     {
         en = "Includes a disgusting armor fashioned from skin ghoul parts."
-        ru = ""
+        ru = "Включает омерзительный доспех из частей бледных упырей."
     }
     // context: legend_skin_armor.create.m.NameList
     {
         en = "Skin Suit"
-        ru = ""
+        ru = "Костюм из кожи"
     }
     // context: legend_skin_armor.create.m.NameList
     {
         en = "Naked Armor"
-        ru = ""
+        ru = "Голый доспех"
     }
     // context: legend_skin_armor.create.m.NameList
     {
         en = "Ghoulish Bastion"
-        ru = ""
+        ru = "Упырский бастион"
     }
     // context: legend_skin_armor.create.m.NameList
     {
         en = "Flayed Bulwark"
-        ru = ""
+        ru = "Свежёванный оплот"
     }
     // context: legend_skin_armor.onArmorTooltip._result.push().text
     {
         en = "Heals [color=%positive%]10%[/color] of the hitpoints of the wearer each turn"
-        ru = ""
+        ru = "Восстанавливает [color=%positive%]10%[/color] ОЗ владельца каждый ход"
     }
     // FILE: scripts\items\legend_armor\legendary\legend_stollwurm_hauberk_armor.nut
     // context: legend_stollwurm_hauberk_armor.create.m.NameList
     {
         en = "Heraldic Scale"
-        ru = ""
+        ru = "Геральдическая чешуя"
     }
     // context: legend_stollwurm_hauberk_armor.create.m.NameList
     {
         en = "Splendor"
-        ru = ""
+        ru = "Великолепие"
     }
     // context: legend_stollwurm_hauberk_armor.create.m.NameList
     {
         en = "Grandiosity"
-        ru = ""
+        ru = "Грандиозность"
     }
     // context: legend_stollwurm_hauberk_armor.create.m.NameList
     {
         en = "Pageantry"
-        ru = ""
+        ru = "Пышность"
     }
     // context: legend_stollwurm_hauberk_armor.create.m.NameList
     {
         en = "Swank"
-        ru = ""
+        ru = "Щегольство"
     }
     // context: legend_stollwurm_hauberk_armor.create.m.NameList
     {
         en = "Full Scale"
-        ru = ""
+        ru = "Сплошная чешуя"
     }
     // context: legend_stollwurm_hauberk_armor.create.m.NameList
     {
         en = "Scale Hauberk"
-        ru = ""
+        ru = "Чешуйчатый хауберк"
     }
     // context: legend_stollwurm_hauberk_armor.create.m.NameList
     {
         en = "Scalemail"
-        ru = ""
+        ru = "Чешуйчатый доспех"
     }
     // context: legend_stollwurm_hauberk_armor.create.m.NameList
     {
         en = "Duty"
-        ru = ""
+        ru = "Долг"
     }
     // context: legend_stollwurm_hauberk_armor.create.m.NameList
     {
         en = "Noble Scale"
-        ru = ""
+        ru = "Дворянская чешуя"
     }
     // context: legend_stollwurm_hauberk_armor.create.m.Description
     {
         en = "An exceptional hauberk made from the small, flexible scales of a Stollwurm. Incredibly sturdy, but still bendable enough to not impede movement more than a regular chain hauberk."
-        ru = ""
+        ru = "Исключительный хауберк из мелких гибких чешуек штолльвурма. Невероятно прочный, но при этом достаточно гибкий, чтобы стеснять движения не больше обычной кольчуги."
     }
     // context: legend_stollwurm_hauberk_armor.create.m.ArmorDescription
     {
         en = "Includes a stollwurm scale hauberk, boasting flexibility and sturdiness."
-        ru = ""
+        ru = "Включает чешуйчатый хауберк штолльвурма, сочетающий в себе гибкость и прочность."
     }
     // FILE: scripts\items\legend_armor\named\legend_armor_cloak_emperors.nut
     // context: legend_armor_cloak_emperors.create.m.Name
     {
         en = "The Emperor's Cloak"
-        ru = ""
+        ru = "Плащ императора"
     }
     // context: legend_armor_cloak_emperors.create.m.Description
     {
         en = "A cloak of the finest material that was rumored to have been worn by the last emperor."
-        ru = ""
+        ru = "Плащ из лучшего материала, который, по слухам, носил последний император."
     }
     // context: legend_armor_cloak_emperors.create.m.ArmorDescription
     {
         en = "Has a flowing embroidered cloak of the finest material."
-        ru = ""
+        ru = "Имеет струящийся расшитый плащ из лучшего материала."
     }
     // FILE: scripts\items\legend_armor\named\legend_armor_cloak_rich.nut
     // context: legend_armor_cloak_rich.create.m.Description
     {
         en = "An embroidered silk cloak made with the finest materials affordable only for those in positions of great power."
-        ru = ""
+        ru = "Расшитый шёлковый плащ из лучших материалов, доступных лишь тем, кто облечён великой властью."
     }
     // context: legend_armor_cloak_rich.create.m.ArmorDescription
     {
         en = "Includes an embroidered silk cloak."
-        ru = ""
+        ru = "Включает расшитый шёлковый плащ."
     }
     // context: legend_armor_cloak_rich.create.m.NameList
     {
         en = "Majesty"
-        ru = ""
+        ru = "Величие"
     }
     // context: legend_armor_cloak_rich.create.m.NameList
     {
         en = "Nobility"
-        ru = ""
+        ru = "Благородство"
     }
     // context: legend_armor_cloak_rich.create.m.NameList
     {
         en = "Elegance"
-        ru = ""
+        ru = "Элегантность"
     }
     // context: legend_armor_cloak_rich.create.m.NameList
     {
         en = "Opulence"
-        ru = ""
+        ru = "Роскошь"
     }
     // context: legend_armor_cloak_rich.create.m.NameList
     {
         en = "Excess"
-        ru = ""
+        ru = "Излишество"
     }
     // context: legend_armor_cloak_rich.create.m.NameList
     {
         en = "Resplendence"
-        ru = ""
+        ru = "Сияние"
     }
     // context: legend_armor_cloak_rich.create.m.NameList
     {
         en = "Glory"
-        ru = ""
+        ru = "Слава"
     }
     // FILE: scripts\items\legend_armor\named\legend_armor_named_tabard.nut
     // context: legend_armor_named_tabard.create.m.Description
     {
         en = "A luxurious striped tabard made of a sturdy material, reinforced at seams with pure gold."
-        ru = ""
+        ru = "Роскошный полосатый табард из прочного материала, укреплённый по швам чистым золотом."
     }
     // context: legend_armor_named_tabard.create.m.ArmorDescription
     {
         en = "Includes a luxurious striped tabard."
-        ru = ""
+        ru = "Включает роскошный полосатый табард."
     }
     // FILE: scripts\items\legend_armor\named\legend_lindwurm_scale_armor.nut
     // context: legend_lindwurm_scale_armor.create.m.Description
     {
         en = "A masterwork leather armor made from overlapping lindwurm scales. Not only do the scales deflect blows and hits, but they also remain unscathed by the acidic Lindwurm blood."
-        ru = ""
+        ru = "Кожаный доспех работы мастера из налегающих друг на друга чешуек линдвурма. Чешуя не только отражает удары и попадания, но и остаётся невредимой под действием кислотной крови линдвурма."
     }
     // context: legend_lindwurm_scale_armor.create.m.ArmorDescription
     {
         en = "Includes a masterwork leather armor made from overlapping lindwurm scales. Not only do the scales deflect blows and hits, but they also remain unscathed by the acidic Lindwurm blood."
-        ru = ""
+        ru = "Включает кожаный доспех работы мастера из налегающих друг на друга чешуек линдвурма. Чешуя не только отражает удары и попадания, но и остаётся невредимой под действием кислотной крови линдвурма."
     }
     // context: legend_lindwurm_scale_armor.create.m.NameList
     {
         en = "Wild Scale"
-        ru = ""
+        ru = "Дикая чешуя"
     }
     // context: legend_lindwurm_scale_armor.create.m.NameList
     {
         en = "Wurm Skin"
-        ru = ""
+        ru = "Шкура линдвурма"
     }
     // context: legend_lindwurm_scale_armor.create.m.NameList
     {
         en = "Dragon Cloak"
-        ru = ""
+        ru = "Драконий плащ"
     }
     // context: legend_lindwurm_scale_armor.create.m.NameList
     {
         en = "Snakeskin"
-        ru = ""
+        ru = "Змеиная кожа"
     }
     // context: legend_lindwurm_scale_armor.create.m.NameList
     {
         en = "Wyvern Scale"
-        ru = ""
+        ru = "Чешуя виверны"
     }
     // context: legend_lindwurm_scale_armor.create.m.NameList
     {
         en = "Drakenguard"
-        ru = ""
+        ru = "Драконья стража"
     }
     // FILE: scripts\items\legend_armor\runes\legend_rune_endurance.nut
     // context: legend_rune_endurance.create.m.Description
     {
         en = "An inscribed rock that can be attached to a character's armor to increase the wearer's endurance."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к броне персонажа, чтобы повысить стойкость носителя."
     }
     // context: legend_rune_endurance.create.m.ArmorDescription
     {
         en = "Includes an endurance rune."
-        ru = ""
+        ru = "Включает руну стойкости."
     }
     // FILE: scripts\items\legend_armor\runes\legend_rune_resilience.nut
     // context: legend_rune_resilience.create.m.Description
     {
         en = "An inscribed rock that can be attached to a character's armor to increase the wearer's resilience."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к броне персонажа, чтобы повысить упорство носителя."
     }
     // context: legend_rune_resilience.create.m.ArmorDescription
     {
         en = "Includes a resilience rune."
-        ru = ""
+        ru = "Включает руну упорства."
     }
     // FILE: scripts\items\legend_armor\runes\legend_rune_safety.nut
     // context: legend_rune_safety.create.m.Description
     {
         en = "An inscribed rock that can be attached to a character's armor to increase the wearer's safety."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к броне персонажа, чтобы повысить безопасность носителя."
     }
     // context: legend_rune_safety.create.m.ArmorDescription
     {
         en = "Includes a safety rune."
-        ru = ""
+        ru = "Включает руну безопасности."
     }
     // FILE: scripts\items\legend_helmets\helm\legend_helmet_demon_alp_helmet.nut
     // context: legend_helmet_demon_alp_helmet.create.m.Name
     {
         en = "Demon Alp Helm"
-        ru = ""
+        ru = "Шлем демона-альпа"
     }
     // context: legend_helmet_demon_alp_helmet.create.m.Description
     {
         en = "A trophy made from the visage of a demon that hunts in the night."
-        ru = ""
+        ru = "Трофей, изготовленный из морды демона, охотящегося по ночам."
     }
     // context: legend_helmet_demon_alp_helmet.create.m.ArmorDescription
     {
         en = "Includes a terrifying helm."
-        ru = ""
+        ru = "Включает ужасающий шлем."
     }
     // FILE: scripts\items\legend_helmets\helm\legend_helmet_mountain_helmet.nut
     // context: legend_helmet_mountain_helmet.create.m.Name
     {
         en = "Mountain Helm"
-        ru = ""
+        ru = "Горный шлем"
     }
     // context: legend_helmet_mountain_helmet.create.m.Description
     {
         en = "A helmet crafted from the skin and skull of a mighty rock unhold, which continues to mend itself even after the beast's death."
-        ru = ""
+        ru = "Шлем, изготовленный из кожи и черепа могучего каменного тролля. Он продолжает восстанавливаться даже после смерти зверя."
     }
     // context: legend_helmet_mountain_helmet.create.m.ArmorDescription
     {
         en = "Includes a heavy, stone-like helmet."
-        ru = ""
+        ru = "Включает тяжёлый шлем, похожий на камень."
     }
     // FILE: scripts\items\legend_helmets\helmets\legend_faction_helmet.nut
     // context: legend_faction_helmet.create.m.Name
     {
         en = "Chain Hood"
-        ru = ""
+        ru = "Кольчужный капюшон"
     }
     // context: legend_faction_helmet.create.m.Description
     {
         en = "A sturdy chain hood of military grade."
-        ru = ""
+        ru = "Прочный кольчужный капюшон армейского качества."
     }
     // FILE: scripts\items\legend_helmets\legend_helmet.nut
     // context: legend_helmet.getTooltip.result.push().text
     {
         // text = "Combined Vision: " + ::Legends.Text.addSignAndColorize(this.getVision(), false)
         mode = "pattern"
-        en = "Combined Vision: <::Legends.Text.addSignAndColorize(this.getVision(), false)>"
-        ru = ""
+        en = "Combined Vision: <vision:int_tag>"
+        ru = "Суммарный обзор: <vision>"
     }
     // context: legend_helmet.getTooltip.result.push().text
     {
         // text = "Vision " + ::Legends.Text.addSignAndColorize(this.m.Vision, false)
         mode = "pattern"
-        en = "Vision <::Legends.Text.addSignAndColorize(this.m.Vision, false)>"
-        ru = ""
+        en = "Vision <bonus:int_tag>"
+        ru = "Обзор <bonus>"
     }
     // context: legend_helmet.onDamageReceived.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + "\'s " + this.getName() + " is hit for [b]" + ::Math.floor(_damage) + "[/b] damage and has been destroyed!");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())>'s <this.getName()> is hit for [b]<::Math.floor(_damage)>[/b] damage and has been destroyed!"
-        ru = ""
+        en = "<actor:str_tag>'s <helmet:str> is hit for [b]<damage:int>[/b] damage and has been destroyed!"
+        ru = "<actor>: <helmet> получает [b]<damage>[/b] урона и разрушается!"
     }
     // context: legend_helmet.onDamageReceived.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + "\'s " + this.getName() + " is hit for [b]" + ::Math.floor(_damage) + "[/b] damage");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())>'s <this.getName()> is hit for [b]<::Math.floor(_damage)>[/b] damage"
-        ru = ""
+        en = "<actor:str_tag>'s <helmet:str> is hit for [b]<damage:int>[/b] damage"
+        ru = "<actor>: <helmet> получает [b]<damage>[/b] урона"
     }
     // FILE: scripts\items\legend_helmets\legend_helmet_upgrade.nut
     // context: legend_helmet_upgrade.getTooltip.result.push().text
     {
         en = "Right-click or left-click and drag onto the helmet of the currently selected character to attach."
-        ru = ""
+        ru = "Нажмите правой кнопкой мыши или перетащите левой кнопкой на шлем выбранного персонажа, чтобы прикрепить."
     }
     // context: legend_helmet_upgrade.getTooltip.result.push().text
     {
         en = "Hold Shift and drag onto a helmet in the stash to attach."
-        ru = ""
+        ru = "Удерживая Shift, перетащите на шлем в обозе, чтобы прикрепить."
     }
     // context: legend_helmet_upgrade.getTooltip.result.push().text
     {
         // text = "Vision " + ::Legends.Text.addSignAndColorize(this.getVision(), false)
         mode = "pattern"
-        en = "Vision <::Legends.Text.addSignAndColorize(this.getVision(), false)>"
-        ru = ""
+        en = "Vision <vision:int_tag>"
+        ru = "Обзор <vision>"
     }
     // context: legend_helmet_upgrade.getArmorTooltip._result.push().text
     {
         en = "(Cosmetic only)"
-        ru = ""
+        ru = "(Только косметика)"
     }
     // context: legend_helmet_upgrade.updateAppearance.key
     // en = "Helm"  // внутренний ключ
@@ -91969,390 +91954,380 @@ local pairs = [
     // context: legend_helmet_upgrade.updateAppearance.lower
     // en = "HelmetLayer<key>Lower"  // внутренняя строка (v19)
     // context: legend_helmet_upgrade.updateAppearance
-    {
-        // _app[normal + "Corpse"] = this.m.Lower ? "" : spriteCorpse;
-        mode = "pattern"
-        en = "<normal>Corpse"
-        ru = ""
-    }
+    // en = "<normal>Corpse"  // ключ таблицы внешности (код склеивает имя слоя с Corpse)
     // context: legend_helmet_upgrade.updateAppearance
-    {
-        // _app[lower + "Corpse"] = this.m.Lower ? spriteCorpse : "";
-        mode = "pattern"
-        en = "<lower>Corpse"
-        ru = ""
-    }
+    // en = "<lower>Corpse"  // ключ таблицы внешности (код склеивает имя слоя с Corpse)
     // FILE: scripts\items\legend_helmets\legendary\legend_emperors_countenance.nut
     // context: legend_emperors_countenance.create.m.Name
     {
         en = "The Emperor's Countenance"
-        ru = ""
+        ru = "Лик императора"
     }
     // context: legend_emperors_countenance.create.m.Description
     {
         en = "A golden helmet and facemask, showing the visage of an emperor from an age long past, imbued with mystical energies. When you hold it into the light, it almost looks as if the face were moving and making expressions of disgust."
-        ru = ""
+        ru = "Золотой шлем и личина, изображающие лик императора из давно минувших времён и пропитанные мистической энергией. Когда подносишь их к свету, кажется, будто лицо движется и кривится от отвращения."
     }
     // context: legend_emperors_countenance.create.m.ArmorDescription
     {
         en = "Includes a golden helmet and facemask shaped into the countenance of an ancient emperor."
-        ru = ""
+        ru = "Включает золотой шлем и личину, воссоздающие лик древнего императора."
     }
     // FILE: scripts\items\legend_helmets\legendary\legend_ijirok_helmet.nut
     // context: legend_ijirok_helmet.create.m.Name
     {
         en = "Helmet of the Ijirok"
-        ru = ""
+        ru = "Шлем Иджирока"
     }
     // context: legend_ijirok_helmet.create.m.Description
     {
         en = "Once a barbarian helmet broken in battle, this piece has been bathed in the blood of the legendary Ijirok. Powers beyond your understanding mended it whole again, and will likewise mend any wounds of the wearer as well."
-        ru = ""
+        ru = "Когда-то это был варварский шлем, сломанный в бою, но его искупали в крови легендарного Иджирока. Силы, непостижимые для вашего разума, вновь сделали его целым и точно так же исцелят любые раны того, кто его носит."
     }
     // context: legend_ijirok_helmet.create.m.ArmorDescription
     {
         en = "Includes a barbarian helmet bathed in the blood of the legendary Ijirok."
-        ru = ""
+        ru = "Включает варварский шлем, искупанный в крови легендарного Иджирока."
     }
     // FILE: scripts\items\legend_helmets\named\legend_named_lindwurm_helmet.nut
     // context: legend_named_lindwurm_helmet.create.m.Name
     {
         en = "Wild Helmet"
-        ru = ""
+        ru = "Дикий шлем"
     }
     // context: legend_named_lindwurm_helmet.create.m.Description
     {
         en = "Covered in the scales of the dreaded Lindwurm, not only does this helmet deflect blows and hits, but they also remain unscathed by the acidic Lindwurm blood."
-        ru = ""
+        ru = "Этот шлем покрыт чешуёй грозного линдвурма: она не только отражает удары и попадания, но и остаётся невредимой под действием кислотной крови линдвурма."
     }
     // context: legend_named_lindwurm_helmet.create.m.NameList
     {
         en = "Lindwurm's Head"
-        ru = ""
+        ru = "Голова линдвурма"
     }
     // context: legend_named_lindwurm_helmet.create.m.NameList
     {
         en = "Lizard Headpiece"
-        ru = ""
+        ru = "Голова ящерицы"
     }
     // context: legend_named_lindwurm_helmet.create.m.NameList
     {
         en = "Lindwurm Ward"
-        ru = ""
+        ru = "Оберег линдвурма"
     }
     // context: legend_named_lindwurm_helmet.create.m.NameList
     {
         en = "Wurmscale Helmet"
-        ru = ""
+        ru = "Шлем из чешуи линдвурма"
     }
     // context: legend_named_lindwurm_helmet.create.m.NameList
     {
         en = "Lindwurm Mask"
-        ru = ""
+        ru = "Маска линдвурма"
     }
     // FILE: scripts\items\legend_helmets\named\legend_named_warlock_hood.nut
     // context: legend_named_warlock_hood.create.m.Description
     {
         en = "An ominous hood crafted from witch hair to hide evil intentions."
-        ru = ""
+        ru = "Зловещий капюшон, сотканный из волос ведьмы, чтобы скрывать злые умыслы."
     }
     // context: legend_named_warlock_hood.create.m.ArmorDescription
     {
         en = "Includes a hood crafted from witch hair."
-        ru = ""
+        ru = "Включает капюшон, сотканный из волос ведьмы."
     }
     // context: legend_named_warlock_hood.getTooltip.result.push().text
     {
         en = "[color=%positive%]+10[/color] hitpoints"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] ОЗ"
     }
     // FILE: scripts\items\legend_helmets\named\legend_named_warlock_skull.nut
     // context: legend_named_warlock_skull.create.m.Name
     {
         en = "Warlock Faceplate"
-        ru = ""
+        ru = "Личина чернокнижника"
     }
     // context: legend_named_warlock_skull.create.m.Description
     {
         en = "A skull faceplate fashioned with dark magic and dead bodies. Wearing this makes the wearer feel invulnerable."
-        ru = ""
+        ru = "Личина-череп, созданная тёмной магией и мёртвыми телами. Носитель в ней чувствует себя неуязвимым."
     }
     // context: legend_named_warlock_skull.create.m.ArmorDescription
     {
         en = "Includes a skull faceplate fashioned with dark magic."
-        ru = ""
+        ru = "Включает личину-череп, изготовленную с помощью тёмной магии."
     }
     // context: legend_named_warlock_skull.getTooltip.result.push().text
     {
         en = "Gain [color=%positive%]+10[/color] bonus to resolve in morale checks for every hit you took in the battle"
-        ru = ""
+        ru = "Даёт [color=%positive%]+10[/color] к решимости в проверках боевого духа за каждое полученное вами в бою попадание"
     }
     // FILE: scripts\items\legend_helmets\runes\legend_rune_bravery.nut
     // context: legend_rune_bravery.create.m.Description
     {
         en = "An inscribed rock that can be attached to a character's helmet to increase the wearer's bravery."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к шлему персонажа, чтобы повысить отвагу носителя."
     }
     // context: legend_rune_bravery.create.m.ArmorDescription
     {
         en = "Includes a bravery rune."
-        ru = ""
+        ru = "Включает руну отваги."
     }
     // FILE: scripts\items\legend_helmets\runes\legend_rune_clarity.nut
     // context: legend_rune_clarity.create.m.Description
     {
         en = "An inscribed rock that can be attached to a character's helmet to increase the wearer's clarity."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к шлему персонажа, чтобы повысить ясность носителя."
     }
     // context: legend_rune_clarity.create.m.ArmorDescription
     {
         en = "Includes a clarity rune."
-        ru = ""
+        ru = "Включает руну ясности."
     }
     // FILE: scripts\items\legend_helmets\runes\legend_rune_luck.nut
     // context: legend_rune_luck.create.m.Description
     {
         en = "An inscribed rock that can be attached to a character's helmet to increase the wearer's luck."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к шлему персонажа, чтобы повысить удачу носителя."
     }
     // context: legend_rune_luck.create.m.ArmorDescription
     {
         en = "Includes a luck rune."
-        ru = ""
+        ru = "Включает руну удачи."
     }
     // FILE: scripts\items\legend_helmets\runes\legend_rune_patience.nut
     // context: legend_rune_patience.create.m.Description
     {
         en = "An inscribed rock that can be attached to a character's helmet to increase the wearer's patience."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к шлему персонажа, чтобы повысить терпение носителя."
     }
     // context: legend_rune_patience.create.m.ArmorDescription
     {
         en = "Includes a patience rune."
-        ru = ""
+        ru = "Включает руну терпения."
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_demon_alp_crest.nut
     // context: legend_helmet_demon_alp_crest.create.m.Name
     {
         en = "Demon Alp Crest"
-        ru = ""
+        ru = "Гребень демона-альпа"
     }
     // context: legend_helmet_demon_alp_crest.create.m.Description
     {
         en = "A crest of flesh taken from a demon that hunts in the night."
-        ru = ""
+        ru = "Гребень из плоти демона, охотящегося по ночам."
     }
     // context: legend_helmet_demon_alp_crest.create.m.ArmorDescription
     {
         en = "Includes a crest of demon flesh."
-        ru = ""
+        ru = "Включает гребень из плоти демона."
     }
     // context: legend_helmet_demon_alp_crest.onArmorTooltip.result.push().text
     {
         en = "Grants the Horrific Scream active skill"
-        ru = ""
+        ru = "Даёт активное умение 'Жуткий крик'."
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_hunter_cap.nut
     // context: legend_helmet_hunter_cap.create.m.Name
     {
         en = "Hunter's Cap"
-        ru = ""
+        ru = "Шапка охотника"
     }
     // context: legend_helmet_hunter_cap.create.m.Description
     {
         en = "The distinctive hat of a game hunter, the pointed shape focuses vision and its ornate feather and shape bristles with confidence, but also makes it an easy target for others."
-        ru = ""
+        ru = "Приметная шляпа охотника на дичь: остроконечная форма обостряет зрение, а нарядное перо и силуэт так и лучатся уверенностью — но и делают того, кто её носит, лёгкой мишенью для окружающих."
     }
     // context: legend_helmet_hunter_cap.create.m.ArmorDescription
     {
         en = "Includes a distinctive hat of a game hunter."
-        ru = ""
+        ru = "Включает приметную шляпу охотника на дичь."
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_jester_hat.nut
     // context: legend_helmet_jester_hat.create.m.Name
     {
         en = "Jester's Hat"
-        ru = ""
+        ru = "Колпак шута"
     }
     // context: legend_helmet_jester_hat.create.m.Description
     {
         en = "The quintessential hat of performing folk in noble court. Wearing it makes you feel like a fool, but the jingling bells make you an irritating target for all."
-        ru = ""
+        ru = "Неотъемлемый головной убор потешников при знатных дворах. В нём чувствуешь себя шутом, а звон бубенцов делает его обладателя раздражающей мишенью для всех."
     }
     // context: legend_helmet_jester_hat.create.m.ArmorDescription
     {
         en = "Includes a colorful jester's hat."
-        ru = ""
+        ru = "Включает разноцветный колпак шута."
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_lindwurm_helm.nut
     // context: legend_helmet_lindwurm_helm.create.m.Name
     {
         en = "Stollwurm Helm"
-        ru = ""
+        ru = "Шлем штолльвурма"
     }
     // context: legend_helmet_lindwurm_helm.create.m.Description
     {
         en = "A terrifying helmet fashioned from a trophy taken from one of the land's greatest terrors."
-        ru = ""
+        ru = "Ужасающий шлем, изготовленный из трофея, добытого у одного из величайших чудовищ этих земель."
     }
     // context: legend_helmet_lindwurm_helm.create.m.ArmorDescription
     {
         en = "Includes a helmet made from scales of a great beast."
-        ru = ""
+        ru = "Включает шлем из чешуи огромного зверя."
     }
     // context: legend_helmet_lindwurm_helm.onArmorTooltip.result.push().text
     {
         en = "Immunity from Knockback and Grab"
-        ru = ""
+        ru = "Иммунитет к отбрасыванию и захвату."
     }
     // context: legend_helmet_lindwurm_helm.onArmorTooltip.result.push().text
     {
         en = "Surrounding enemies no longer reduce this character's Defenses"
-        ru = ""
+        ru = "Окружающие враги больше не снижают защиту этого персонажа."
     }
     // context: legend_helmet_lindwurm_helm.onArmorTooltip.result.push().text
     {
         en = "No fatigue penalties from melee damage"
-        ru = ""
+        ru = "Нет штрафов к выносливости от урона в ближнем бою."
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_mountain_horns.nut
     // context: legend_helmet_mountain_horns.create.m.Name
     {
         en = "Mountain Horns"
-        ru = ""
+        ru = "Горные рога"
     }
     // context: legend_helmet_mountain_horns.create.m.Description
     {
         en = "The horns and tusks of a rock unhold, mounted as a crest."
-        ru = ""
+        ru = "Рога и клыки каменного тролля, закреплённые в виде гребня."
     }
     // context: legend_helmet_mountain_horns.create.m.ArmorDescription
     {
         en = "Includes a crest of rock unhold horns."
-        ru = ""
+        ru = "Включает гребень из рогов каменного тролля."
     }
     // context: legend_helmet_mountain_horns.onArmorTooltip.result.push().text
     {
         en = "Restores 10% helmet armor each turn, and the whole helmet after each battle"
-        ru = ""
+        ru = "Восстанавливает 10% брони шлема каждый ход, а после каждого боя — шлем целиком."
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_nach_helm.nut
     // context: legend_helmet_nach_helm.create.m.Name
     {
         en = "Skin Ghoul Helmet"
-        ru = ""
+        ru = "Шлем из бледного упыря"
     }
     // context: legend_helmet_nach_helm.create.m.Description
     {
         en = "A helmet fashioned made from the face and horns of a skin ghoul."
-        ru = ""
+        ru = "Шлем, изготовленный из морды и рогов бледного упыря."
     }
     // context: legend_helmet_nach_helm.create.m.ArmorDescription
     {
         en = "Includes some skin ghoul's parts."
-        ru = ""
+        ru = "Включает части тела бледного упыря."
     }
     // context: legend_helmet_nach_helm.onArmorTooltip.result.push().text
     {
         en = "Grants the Gruesome Feast active skill"
-        ru = ""
+        ru = "Даёт активное умение 'Жуткий пир'."
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_pimp_hat.nut
     // context: legend_helmet_pimp_hat.create.m.Name
     {
         en = "Pimp's hat"
-        ru = ""
+        ru = "Шляпа сводника"
     }
     // context: legend_helmet_pimp_hat.create.m.Description
     {
         en = "An exceptionally gaudy piece of headwear that instantly attracts the wrong type of attention."
-        ru = ""
+        ru = "Чрезвычайно кричащий головной убор, мгновенно привлекающий нежелательное внимание."
     }
     // context: legend_helmet_pimp_hat.create.m.ArmorDescription
     {
         en = "Includes a flamboyant hat."
-        ru = ""
+        ru = "Включает броскую шляпу."
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_redback_helm.nut
     // context: legend_helmet_redback_helm.create.m.Name
     {
         en = "Redback Helm"
-        ru = ""
+        ru = "Шлем красного паука"
     }
     // context: legend_helmet_redback_helm.create.m.Description
     {
         en = "A light helmet made from the carapace of a redback spider."
-        ru = ""
+        ru = "Лёгкий шлем из панциря красного паука."
     }
     // context: legend_helmet_redback_helm.create.m.ArmorDescription
     {
         en = "Includes a redback carapace helmet."
-        ru = ""
+        ru = "Включает шлем из панциря красного паука."
     }
     // context: legend_helmet_redback_helm.onArmorTooltip.result.push().text
     {
         en = "Grants poison immunity"
-        ru = ""
+        ru = "Даёт иммунитет к яду."
     }
     // context: legend_helmet_redback_helm.onArmorTooltip.result.push().text
     {
         en = "Grants the Web Cast active skill"
-        ru = ""
+        ru = "Даёт активное умение 'Плетение паутины'."
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_white_wolf_helm.nut
     // context: legend_helmet_white_wolf_helm.create.m.Name
     {
         en = "White Wolf Helm"
-        ru = ""
+        ru = "Шлем белого волка"
     }
     // context: legend_helmet_white_wolf_helm.create.m.Description
     {
         en = "A fur covering fashioned from of a dangerous beast. It serves as a grim trophy that unnerves adversaries."
-        ru = ""
+        ru = "Меховой покров из шкуры опасного зверя. Он служит мрачным трофеем, который выводит противников из равновесия."
     }
     // context: legend_helmet_white_wolf_helm.create.m.ArmorDescription
     {
         en = "Includes a heavy pelt of white fur."
-        ru = ""
+        ru = "Включает тяжёлую шкуру с белым мехом."
     }
     // context: legend_helmet_white_wolf_helm.onArmorTooltip.result.push().text
     {
         // text = "Reduces the Resolve of any opponent engaged in melee by [color=%negative%]-" + this.m.ThreatBonus + "[/color]"
         mode = "pattern"
-        en = "Reduces the Resolve of any opponent engaged in melee by [color=%negative%]-<this.m.ThreatBonus>[/color]"
-        ru = ""
+        en = "Reduces the Resolve of any opponent engaged in melee by [color=%negative%]-<threat:int>[/color]"
+        ru = "Уменьшает решимость любого противника в ближнем бою на [color=%negative%]-<threat>[/color]"
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_witchhunter_helm.nut
     // context: legend_helmet_witchhunter_helm.create.m.Name
     {
         en = "Witchhunter's Capotain"
-        ru = ""
+        ru = "Капотейн охотника на ведьм"
     }
     // context: legend_helmet_witchhunter_helm.create.m.Description
     {
         en = "A tall, wide-brimmed leather hat. Those who favour such headwear are almost always an unwanted presence, bringing with them a grim air of scrutiny and unease."
-        ru = ""
+        ru = "Высокая кожаная шляпа с широкими полями. Те, кто предпочитает такие головные уборы, почти всегда нежеланные гости, приносящие с собой мрачную атмосферу подозрительности и тревоги."
     }
     // context: legend_helmet_witchhunter_helm.create.m.ArmorDescription
     {
         en = "Includes a tall, wide-brimmed leather hat."
-        ru = ""
+        ru = "Включает высокую кожаную шляпу с широкими полями."
     }
     // context: legend_helmet_witchhunter_helm.onArmorTooltip.result.push().text
     {
         en = "[color=%positive%]+5[/color] Resolve at morale checks against fear, panic or mind control effects"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к решимости в проверках боевого духа против страха, паники или эффектов контроля разума"
     }
     // FILE: scripts\items\legend_horse_armor\legend_horse_caparison.nut
     // context: legend_horse_caparison.create.m.Name
     {
         en = "Horse Caparison"
-        ru = ""
+        ru = "Конская попона"
     }
     // context: legend_horse_caparison.create.m.Description
     {
         en = "Mwah has absolutely no idea what a horse caparison is but it sure sounds cool. Stick this on your horse and find out."
-        ru = ""
+        ru = "Mwah понятия не имеет, что такое конская попона, но звучит она определённо круто. Нацепите её на свою лошадь и узнайте."
     }
     // context: legend_horse_caparison.create.m.Variants
     // en = "blue"  // внутренний ключ
@@ -92360,12 +92335,12 @@ local pairs = [
     // context: legend_horse_bridle.create.m.Name
     {
         en = "Horse Bridle"
-        ru = ""
+        ru = "Конская уздечка"
     }
     // context: legend_horse_bridle.create.m.Description
     {
         en = "Mwah has absolutely no idea what a horse bridle is but it sure sounds cool. Stick this on your horse and find out."
-        ru = ""
+        ru = "Mwah понятия не имеет, что такое конская уздечка, но звучит она определённо круто. Нацепите её на свою лошадь и узнайте."
     }
     // FILE: scripts\items\loot\legend_basilisk_talon_item.nut
     // context: legend_basilisk_talon_item.create.m.Name
@@ -93690,124 +93665,124 @@ local pairs = [
     {
         // text = "Right-click to attach this inscribed rune to the selected character\'s " + slot + ". It cannot be detached."
         mode = "pattern"
-        en = "Right-click to attach this inscribed rune to the selected character's <slot>. It cannot be detached."
-        ru = ""
+        en = "Right-click to attach this inscribed rune to the selected character's <slot:word>. It cannot be detached."
+        ru = "Нажмите правой кнопкой мыши, чтобы прикрепить эту начертанную руну к выбранному персонажу в слот '<slot:t>'. Снять её нельзя."
     }
     // context: legend_vala_inscription_token.getTooltip.result.push().text
     {
         en = "Shift + Right-click to attach this inscribed rune to the selected character's offhand Weapon. It cannot be detached."
-        ru = ""
+        ru = "Нажмите Shift + правую кнопку мыши, чтобы прикрепить эту начертанную руну к оружию в левой руке выбранного персонажа. Снять её нельзя."
     }
     // FILE: scripts\items\shields\ancient\legend_mummy_shield.nut
     // context: legend_mummy_shield.create.m.Name
     {
         en = "Ancient Southern Shield"
-        ru = ""
+        ru = "Древний южный щит"
     }
     // context: legend_mummy_shield.create.m.Description
     {
         en = "A small shield made of wood and reinforced with bronze. Time has taken its toll and the wood has become brittle, but it is still an agile parrying tool."
-        ru = ""
+        ru = "Небольшой щит из дерева, укреплённый бронзой. Время взяло своё, и древесина стала хрупкой, но он всё ещё остаётся проворным инструментом для парирования."
     }
     // FILE: scripts\items\shields\ancient\legend_mummy_tower_shield.nut
     // context: legend_mummy_tower_shield.create.m.Name
     {
         en = "Ancient Southern Tower Shield"
-        ru = ""
+        ru = "Древний южный башенный щит"
     }
     // context: legend_mummy_tower_shield.create.m.Description
     {
         en = "A tall and heavy southern tower shield that offers good protection at the cost of being very bulky to handle. Covers a whole man with ease despite being tall and narrow."
-        ru = ""
+        ru = "Высокий и тяжёлый южный башенный щит, обеспечивающий хорошую защиту ценой крайнего неудобства в обращении. Несмотря на свою высоту и узость, он без труда укрывает человека целиком."
     }
     // FILE: scripts\items\shields\beasts\legend_greenwood_schrat_shield.nut
     // context: legend_greenwood_schrat_shield.create.m.Name
     {
         en = "Greenwood Schrat's Shield"
-        ru = ""
+        ru = "Щит могучего лешего"
     }
     // FILE: scripts\items\shields\legend_faction_tower_shield.nut
     // context: legend_faction_tower_shield.create.m.Name
     {
         en = "Noble Tower Shield"
-        ru = ""
+        ru = "Дворянский башенный щит"
     }
     // context: legend_faction_tower_shield.create.m.Description
     {
         en = "A large square shield that offers excellent protection for yourself and others, very heavy and hard to maneuver"
-        ru = ""
+        ru = "Большой квадратный щит, дающий отличную защиту вам и окружающим; очень тяжёлый и трудный в обращении"
     }
     // FILE: scripts\items\shields\legend_tower_shield.nut
     // context: legend_tower_shield.create.m.Name
     {
         en = "Tower Shield"
-        ru = ""
+        ru = "Башенный щит"
     }
     // context: legend_tower_shield.create.m.Description
     {
         en = "A large square shield that offers excellent protection for yourself and others. It is stout, heavy and broad - offering excellent protection from attacks aimed at the sides."
-        ru = ""
+        ru = "Большой квадратный щит, дающий отличную защиту вам и окружающим. Он крепкий, тяжёлый и широкий, поэтому отлично защищает от атак с флангов."
     }
     // FILE: scripts\items\shields\special\legend_craftable_greenwood_schrat_shield.nut
     // context: legend_craftable_greenwood_schrat_shield.create.m.Name
     {
         en = "Living Greenwood Tree Shield"
-        ru = ""
+        ru = "Щит из живого дерева могучего лешего"
     }
     // context: legend_craftable_greenwood_schrat_shield.create.m.Description
     {
         en = "This shield carved out of the remains of a living tree slowly regrows if it sustains any damage. At a glance, it almost looks as if its grotesque face is still moving. Once per battle this shield will regenerate to full if destroyed."
-        ru = ""
+        ru = "Этот щит, вырезанный из останков живого дерева, медленно отрастает заново при любом повреждении. На первый взгляд кажется, будто его уродливое лицо всё ещё шевелится. Раз за бой этот щит полностью восстановится, если его уничтожить."
     }
     // context: legend_craftable_greenwood_schrat_shield.getTooltip.result.push().text
     {
         // text = "Regenerates itself by up to [color=%positive%]" + ::Math.floor(this.getConditionMax() * 0.2) + "[/color] of maximum durability each turn."
         mode = "pattern"
-        en = "Regenerates itself by up to [color=%positive%]<::Math.floor(this.getConditionMax()*0.2)>[/color] of maximum durability each turn."
-        ru = ""
+        en = "Regenerates itself by up to [color=%positive%]<amount:int>[/color] of maximum durability each turn."
+        ru = "Восстанавливает каждый ход до [color=%positive%]<amount>[/color] максимальной прочности."
     }
     // context: legend_craftable_greenwood_schrat_shield.getTooltip.result.push().text
     {
         en = "Will regenerate itself to full upon being destroyed"
-        ru = ""
+        ru = "При разрушении полностью восстанавливается."
     }
     // context: legend_craftable_greenwood_schrat_shield.applyShieldDamage.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + "\'s shield regrows to full durability");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)>'s shield regrows to full durability"
-        ru = ""
+        en = "<actor:str_tag>'s shield regrows to full durability"
+        ru = "<actor>: щит восстанавливается до полной прочности"
     }
     // context: legend_craftable_greenwood_schrat_shield.onTurnStart.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + "\'s shield restores " + shieldAdded + " durability");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)>'s shield restores <shieldAdded> durability"
-        ru = ""
+        en = "<actor:str_tag>'s shield restores <shieldAdded:int> durability"
+        ru = "<actor>: щит восстанавливает прочность на <shieldAdded>"
     }
     // FILE: scripts\items\shields\special\legend_craftable_kraken_shield.nut
     // context: legend_craftable_kraken_shield.create.m.Name
     {
         en = "Kraken Shield"
-        ru = ""
+        ru = "Щит кракена"
     }
     // context: legend_craftable_kraken_shield.create.m.Description
     {
         en = "This shield, carved out of a horn plate taken from a giant kraken, is stronger than any common shield."
-        ru = ""
+        ru = "Этот щит, вырезанный из роговой пластины гигантского кракена, прочнее любого обычного щита."
     }
     // FILE: scripts\items\shields\special\legend_craftable_schrat_shield.nut
     // context: legend_craftable_schrat_shield.create.m.Name
     {
         en = "Living Tree Shield"
-        ru = ""
+        ru = "Щит из живого дерева"
     }
     // context: legend_craftable_schrat_shield.getTooltip.result.push().text
     {
         // text = "Regenerates itself by up to [color=%positive%]" + ::Math.floor(this.getConditionMax() * 0.2) + "[/color] of maximum durability each turn"
         mode = "pattern"
-        en = "Regenerates itself by up to [color=%positive%]<::Math.floor(this.getConditionMax()*0.2)>[/color] of maximum durability each turn"
-        ru = ""
+        en = "Regenerates itself by up to [color=%positive%]<amount:int>[/color] of maximum durability each turn"
+        ru = "Восстанавливает каждый ход до [color=%positive%]<amount>[/color] максимальной прочности"
     }
     // FILE: scripts\items\spawns\legend_cart_large_item.nut
     // context: legend_cart_large_item.create.m.Name
