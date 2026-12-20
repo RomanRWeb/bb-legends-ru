@@ -9475,275 +9475,275 @@ local pairs = [
     // context: ::Const.Strings.PerkDescription.LegendAlert
     {
         en = "\nDon't get distracted, pay close attention at all times, survey the surroundings and assess every clue.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]+20%[/color] Initiative.\n"
-        ru = ""
+        ru = "\nНе отвлекайся, будь предельно внимателен, осматривай окрестности и оценивай каждую мелочь.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт [color=%positive%]+20%[/color] к инициативе.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendAmbidextrous
     {
         // ::Const.Strings.PerkDescription.LegendAmbidextrous <- "\nThere are always two sides to every story.\n\n[color=%passive%][u]Passive:[/u][/color]\n• When your offhand is free, follow up attacks with [color=%skill%]Hand to Hand[/color]. Gain [color=%positive%]+5[/color] Melee Skill and [color=%positive%]+10[/color] Melee Defense if both hands are free.\n\n• When dual wielding other weapons, the weight penalty is reduced by [color=%positive%]33%[/color].\n";
         mode = "pattern"
         en = "\nThere are always two sides to every story.\n\n[color=%passive%][u]Passive:[/u][/color]\n• When your offhand is free, follow up attacks with [color=%skill%]Hand to Hand[/color]. Gain [color=%positive%]+5[/color] Melee Skill and [color=%positive%]+10[/color] Melee Defense if both hands are free.\n\n• When dual wielding other weapons, the weight penalty is reduced by [color=%positive%]33%[/color].\n"
-        ru = ""
+        ru = "\nУ любой истории всегда две стороны.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Когда вторая рука свободна, проводите добивающие атаки с помощью [color=%skill%]Рукопашного боя[/color]. Получаете [color=%positive%]+5[/color] к навыку ближнего боя и [color=%positive%]+10[/color] к защите в ближнем бою, если свободны обе руки.\n\n• При бое двумя другими видами оружия штраф за вес снижается на [color=%positive%]33%[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendAnchor
     {
         // ::Const.Strings.PerkDescription.LegendAnchor <- "\nDon't let life toss you around.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain a stacking Melee Skill, Ranged Skill and Melee Defense as long as you have not moved during your turn. You will start combat with 1 stack.\n\n• The first stack grants [color=%positive%]5[/color] bonus, and each subsequent stack grants 1 less up to a maximum of [color=%positive%]15[/color] granted at 5 stacks.\n\n• If you were to receive [color=%status%]Stagger[/color] instead remove a stack.\n";
         mode = "pattern"
         en = "\nDon't let life toss you around.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain a stacking Melee Skill, Ranged Skill and Melee Defense as long as you have not moved during your turn. You will start combat with 1 stack.\n\n• The first stack grants [color=%positive%]5[/color] bonus, and each subsequent stack grants 1 less up to a maximum of [color=%positive%]15[/color] granted at 5 stacks.\n\n• If you were to receive [color=%status%]Stagger[/color] instead remove a stack.\n"
-        ru = ""
+        ru = "\nНе позволяй жизни швырять себя из стороны в сторону.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаете накопительный бонус к навыку ближнего боя, навыку дальнего боя и защите в ближнем бою, пока не двигались в свой ход. Бой начинаете с 1 зарядом.\n\n• Первый заряд даёт бонус [color=%positive%]5[/color], и каждый следующий — на 1 меньше, вплоть до максимума [color=%positive%]15[/color] при 5 зарядах.\n\n• Если вместо этого вы должны получить [color=%status%]Пошатывание[/color], снимите один заряд.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendAssassinate
     {
         // ::Const.Strings.PerkDescription.LegendAssassinate <- "\nNever take a man face to face if you can kill him from behind.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants [color=%positive%]+20%[/color] damage while [color=%status%]Hidden[/color] within a bush or smoke.\n\n• Specialized Assassins gain [color=%positive%]+30%[/color] instead.\n\n• The deadliest Master assassins gain [color=%positive%]+50%[/color].\n";
         mode = "pattern"
         en = "\nNever take a man face to face if you can kill him from behind.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants [color=%positive%]+20%[/color] damage while [color=%status%]Hidden[/color] within a bush or smoke.\n\n• Specialized Assassins gain [color=%positive%]+30%[/color] instead.\n\n• The deadliest Master assassins gain [color=%positive%]+50%[/color].\n"
-        ru = ""
+        ru = "\nНикогда не бейся с человеком лицом к лицу, если можешь убить его со спины.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт [color=%positive%]+20%[/color] к урону, пока вы [color=%status%]Скрыты[/color] в кустах или дыму.\n\n• Специализированные убийцы получают вместо этого [color=%positive%]+30%[/color].\n\n• Самые смертоносные мастера-убийцы получают [color=%positive%]+50%[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendAssuredConquest
     {
         // ::Const.Strings.PerkDescription.LegendAssuredConquest <- "\nHesitation is defeat.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]+10%[/color] Melee Skill, Ranged Skill, Melee Defense, and Ranged Defense when at [color=%status%]Confident[/color] morale.\n\n• These bonuses reduce as your morale state decreases: [color=%positive%]+5%[/color] at [color=%status%]Steady[/color], [color=%negative%]-5%[/color] when [color=%status%]Breaking[/color] and [color=%negative%]-10%[/color] when [color=%status%]Fleeing[/color]. Removes the negative effects of the 'Cocky' trait.\n";
         mode = "pattern"
         en = "\nHesitation is defeat.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]+10%[/color] Melee Skill, Ranged Skill, Melee Defense, and Ranged Defense when at [color=%status%]Confident[/color] morale.\n\n• These bonuses reduce as your morale state decreases: [color=%positive%]+5%[/color] at [color=%status%]Steady[/color], [color=%negative%]-5%[/color] when [color=%status%]Breaking[/color] and [color=%negative%]-10%[/color] when [color=%status%]Fleeing[/color]. Removes the negative effects of the 'Cocky' trait.\n"
-        ru = ""
+        ru = "\nКолебание — это поражение.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаете [color=%positive%]+10%[/color] к навыку ближнего боя, навыку дальнего боя, защите в ближнем бою и защите в дальнем бою при [color=%status%]решительном[/color] боевом духе.\n\n• Эти бонусы уменьшаются по мере падения боевого духа: [color=%positive%]+5%[/color] при [color=%status%]уравновешенном[/color], [color=%negative%]-5%[/color] при [color=%status%]сломленном[/color] и [color=%negative%]-10%[/color] при [color=%status%]отступлении[/color]. Снимает негативные эффекты черты 'Самоуверенность'.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendAthlete
     {
         en = "\nA training a day keeps the exhaustion away.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Reduce the Fatigue cost of all your skills and movement by a percentage equal to [color=%negative%]20%[/color] of your maximum usable Fatigue after gear weight is accounted for.\n"
-        ru = ""
+        ru = "\nТренировка в день — и усталость прочь.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Снижает затраты выносливости на все ваши умения и движение на процент, равный [color=%negative%]20%[/color] от вашей максимальной доступной выносливости с учётом веса снаряжения.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBackflip
     {
         en = "\nThose trained in circus maneuvers can move out of harm's way with astonishing speed.\n\n[color=%passive%][u]Passive:[/u][/color]\n• [color=%perk%]Footwork[/color] and [color=%perk%]Leap[/color] skills, gain [color=%positive%]+1[/color] range.\n"
-        ru = ""
+        ru = "\nТе, кто обучен цирковым трюкам, умеют уходить из-под удара с поразительной скоростью.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Умения [color=%perk%]Работа ног[/color] и [color=%perk%]Прыжок[/color] получают [color=%positive%]+1[/color] к дальности.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBackToBasics
     {
         // ::Const.Strings.PerkDescription.LegendBackToBasics <- "\nWhen there is doubt or uncertainty, trust your instincts and your training.\n\n[color=%passive%][u]Passive:[/u][/color]\n• When this character takes damage, they will gain a stacking [color=%positive%]+5[/color] Melee Defense until the start of their next turn.\n\n• If they take damage while [color=%status%]Fleeing[/color], they have a chance to rally. The chance is equal to half their Resolve.\n\n• Also grants [color=%positive%]+10%[/color] training speed in camp.\n";
         mode = "pattern"
         en = "\nWhen there is doubt or uncertainty, trust your instincts and your training.\n\n[color=%passive%][u]Passive:[/u][/color]\n• When this character takes damage, they will gain a stacking [color=%positive%]+5[/color] Melee Defense until the start of their next turn.\n\n• If they take damage while [color=%status%]Fleeing[/color], they have a chance to rally. The chance is equal to half their Resolve.\n\n• Also grants [color=%positive%]+10%[/color] training speed in camp.\n"
-        ru = ""
+        ru = "\nКогда одолевают сомнения, доверься инстинктам и выучке.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Когда этот персонаж получает урон, он приобретает накопительный бонус [color=%positive%]+5[/color] к защите в ближнем бою до начала своего следующего хода.\n\n• Если он получает урон, будучи в состоянии [color=%status%]Отступает[/color], у него есть шанс сплотиться. Шанс равен половине его решимости.\n\n• Также даёт [color=%positive%]+10%[/color] к скорости тренировок в лагере.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBalance
     {
         en = "\nBalance in all things, especially armor.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]+15[/color] Ranged Defense. For every 5 points of armor and helmet weight decrease this bonus by [color=%negative%]1[/color], but gain [color=%positive%]1[/color] Melee Defense up to a maximum of 15.\n"
-        ru = ""
+        ru = "\nБаланс во всём, особенно в броне.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаете [color=%positive%]+15[/color] к защите в дальнем бою. За каждые 5 единиц веса брони и шлема этот бонус снижается на [color=%negative%]1[/color], но вы получаете [color=%positive%]1[/color] к защите в ближнем бою, максимум до 15.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBallistics
     {
         en = "\nBe it wind, a moving target or rain - a practiced archer knows just how the projectiles will fly.\n\n[color=%passive%][u]Passive:[/u][/color]\n• An additional [color=%positive%]5%[/color] of damage inflicted with crossbows ignores armor and an additional [color=%positive%]15%[/color] if the target is 3 or less tiles away.\n\n• Gain [color=%positive%]2[/color] Ranged Damage per tile of distance between you and your target.\n\n• Additionally, Handgonnes gain [color=%positive%]+1[/color] range.\n"
-        ru = ""
+        ru = "\nВетер, движущаяся мишень или дождь — опытный лучник точно знает, как полетит снаряд.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Дополнительные [color=%positive%]5%[/color] урона арбалетов игнорируют броню, и ещё [color=%positive%]15%[/color] — если цель находится на расстоянии 3 клеток или меньше.\n\n• Получаете [color=%positive%]2[/color] к урону дальнего боя за каждую клетку расстояния между вами и целью.\n\n• Кроме того, ручницы получают [color=%positive%]+1[/color] к дальности.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBackswing
     {
         // ::Const.Strings.PerkDescription.LegendBackswing <- "\nWhat goes up has to eventually come down.\n\n[color=%passive%][u]Passive:[/u][/color]\n• After performing [color=%skill%]Round Swing[/color], [color=%skill%]Swing[/color], [color=%skill%]Thresh[/color], [color=%skill%]Reap[/color], [color=%skill%]Castigate[/color], [color=%skill%]Shatter[/color], [color=%skill%]Harvest[/color] and [color=%skill%]Double Swing[/color] you can perform a followup for [color=%negative%]-50%[/color] Fatigue and Action Points. [color=%skill%]Swing[/color] Damage is reduced by [color=%negative%]-25%[/color] and for the rest of the skills by [color=%negative%]-50%[/color].\n\n• Moving, ending your turn or waiting will all remove this effect.\n";
         mode = "pattern"
         en = "\nWhat goes up has to eventually come down.\n\n[color=%passive%][u]Passive:[/u][/color]\n• After performing [color=%skill%]Round Swing[/color], [color=%skill%]Swing[/color], [color=%skill%]Thresh[/color], [color=%skill%]Reap[/color], [color=%skill%]Castigate[/color], [color=%skill%]Shatter[/color], [color=%skill%]Harvest[/color] and [color=%skill%]Double Swing[/color] you can perform a followup for [color=%negative%]-50%[/color] Fatigue and Action Points. [color=%skill%]Swing[/color] Damage is reduced by [color=%negative%]-25%[/color] and for the rest of the skills by [color=%negative%]-50%[/color].\n\n• Moving, ending your turn or waiting will all remove this effect.\n"
-        ru = ""
+        ru = "\nЧто поднялось, то рано или поздно должно опуститься.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• После выполнения [color=%skill%]Кругового взмаха[/color], [color=%skill%]Взмаха[/color], [color=%skill%]Обмолота[/color], [color=%skill%]Пожинания[/color], [color=%skill%]Бичевания[/color], [color=%skill%]Сокрушения[/color], [color=%skill%]Жатвы[/color] и [color=%skill%]Двойного взмаха[/color] вы можете провести повторную атаку за [color=%negative%]-50%[/color] выносливости и очков действий. Урон [color=%skill%]Взмаха[/color] снижается на [color=%negative%]-25%[/color], а остальных умений — на [color=%negative%]-50%[/color].\n\n• Движение, завершение хода или ожидание снимают этот эффект.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBarrage
     {
         // ::Const.Strings.PerkDescription.LegendBarrage <- "\nMake them fight in the shade.\n\n[color=%passive%][u]Passive:[/u][/color]\n• [color=%skill%]Sling Stone[/color] will now [color=%status%]Debilitate[/color] on headshots, [color=%status%]Baffle[/color] on body shots and ignore shield bonuses.\n\n• [color=%skill%]Fire Handgonne[/color] will apply [color=%status%]Shellshocked[/color] on headshots.\n\n• [color=%skill%]Sling Heavy Stone[/color] will stun on headshots.\n\n• [color=%skill%]Volley[/color] will fire an additional shot.\n\n• [color=%skill%]Shoot Bolt[/color], [color=%skill%]Piercing Bolt[/color] and [color=%skill%]Shoot Stake[/color] headshots reduces the cost of [color=%skill%]Reload Bolt[/color] to [color=%negative%]0[/color] AP and [color=%negative%]10[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nMake them fight in the shade.\n\n[color=%passive%][u]Passive:[/u][/color]\n• [color=%skill%]Sling Stone[/color] will now [color=%status%]Debilitate[/color] on headshots, [color=%status%]Baffle[/color] on body shots and ignore shield bonuses.\n\n• [color=%skill%]Fire Handgonne[/color] will apply [color=%status%]Shellshocked[/color] on headshots.\n\n• [color=%skill%]Sling Heavy Stone[/color] will stun on headshots.\n\n• [color=%skill%]Volley[/color] will fire an additional shot.\n\n• [color=%skill%]Shoot Bolt[/color], [color=%skill%]Piercing Bolt[/color] and [color=%skill%]Shoot Stake[/color] headshots reduces the cost of [color=%skill%]Reload Bolt[/color] to [color=%negative%]0[/color] AP and [color=%negative%]10[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nЗаставь их сражаться в тени.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• [color=%skill%]Выстрел из пращи[/color] теперь накладывает [color=%status%]Ослабление[/color] при попадании в голову, [color=%status%]Озадаченность[/color] при попадании в корпус и игнорирует бонусы щитов.\n\n• [color=%skill%]Выстрел из ручницы[/color] накладывает [color=%status%]Контузию[/color] при попадании в голову.\n\n• [color=%skill%]Тяжёлый камень из пращи[/color] оглушает при попадании в голову.\n\n• [color=%skill%]Залп[/color] производит дополнительный выстрел.\n\n• Попадания в голову умениями [color=%skill%]Выстрел болтом[/color], [color=%skill%]Бронебойный болт[/color] и [color=%skill%]Выстрел колом[/color] снижают стоимость [color=%skill%]Перезарядки болта[/color] до [color=%negative%]0[/color] ОД и [color=%negative%]10[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBattleheart
     {
         en = "\nSteel your heart and dodge blades from the front, behind and above in the thick of battle.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Being surrounded no longer affects this character's defences at all.\n"
-        ru = ""
+        ru = "\nЗакали сердце и уклоняйся от клинков спереди, сзади и сверху в гуще боя.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Окружение больше вообще не влияет на защиту этого персонажа.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBlendIn
     {
         en = "\nDo not look much, do not say much and do not seem much - and they will underestimate you.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Makes enemies [color=%positive%]50%[/color] less likely to attack you instead of an ally.\n\n• Grants [color=%positive%]+5[/color] Ranged Defense and [color=%positive%]+3[/color] Melee Defense.\n"
-        ru = ""
+        ru = "\nНе смотри слишком много, не говори слишком много и не кажись слишком важным — и тебя недооценят.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Враги на [color=%positive%]50%[/color] реже атакуют вас вместо союзника.\n\n• Даёт [color=%positive%]+5[/color] к защите в дальнем бою и [color=%positive%]+3[/color] к защите в ближнем бою.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBloodbath
     {
         // ::Const.Strings.PerkDescription.LegendBloodbath <- "\nTake joy in the suffering of others.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]+1[/color] Melee Skill, Ranged Skill, Fatigue Recovery and Resolve for each enemy that is [color=%status%]Bleeding[/color] or has a temporary [color=%status%]Injury[/color] on the field. If the enemy is adjacent to you, the bonus is [color=%positive%]+2[/color].\n\n• The fatigue recovery bonus cannot exceed 5.\n";
         mode = "pattern"
         en = "\nTake joy in the suffering of others.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]+1[/color] Melee Skill, Ranged Skill, Fatigue Recovery and Resolve for each enemy that is [color=%status%]Bleeding[/color] or has a temporary [color=%status%]Injury[/color] on the field. If the enemy is adjacent to you, the bonus is [color=%positive%]+2[/color].\n\n• The fatigue recovery bonus cannot exceed 5.\n"
-        ru = ""
+        ru = "\nНаслаждайся страданиями других.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаете [color=%positive%]+1[/color] к навыку ближнего боя, навыку дальнего боя, восстановлению выносливости и решимости за каждого врага на поле, который [color=%status%]истекает кровью[/color] или имеет временную [color=%status%]Травму[/color]. Если враг находится рядом с вами, бонус равен [color=%positive%]+2[/color].\n\n• Бонус к восстановлению выносливости не может превышать 5.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBerserkerRage
     {
         en = "\nHe raged at the world, at his family, at his life. But mostly - he just raged.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Each stack increases Damage by [color=%positive%]1%[/color], Initiative by [color=%positive%]1[/color], Resolve by [color=%positive%]1[/color] and reduces damage received by [color=%positive%]2%[/color].\n\n• Gain [color=%positive%]1[/color] stack each time you take damage, and [color=%positive%]3[/color] stacks each time you kill.\n\n• Lose [color=%negative%]2[/color] rage stacks per turn.\n\n• Can only accumulate a maximum of 40 stacks and 70% damage reduction.\n"
-        ru = ""
+        ru = "\nОн бушевал против всего мира, против семьи, против своей жизни. Но чаще всего он просто бушевал.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Каждый заряд повышает урон на [color=%positive%]1%[/color], инициативу на [color=%positive%]1[/color], решимость на [color=%positive%]1[/color] и снижает получаемый урон на [color=%positive%]2%[/color].\n\n• Получаете [color=%positive%]1[/color] заряд каждый раз, когда получаете урон, и [color=%positive%]3[/color] заряда каждый раз, когда убиваете.\n\n• Теряете [color=%negative%]2[/color] заряда ярости за ход.\n\n• Можно накопить максимум 40 зарядов и 70% снижения урона.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBigGameHunter
     {
         en = "\nThe bigger the beast, the greater the folly.\n\n[color=%passive%][u]Passive:[/u][/color]\n• When fighting beasts, gain an additional modifier that deals bonus damage based on the percentage of the target's missing Hitpoints. The more Hitpoints the target has lost, the more bonus damage is dealt, up to the total damage of the attack.\n\n• When not fighting beasts, gain [color=%positive%]+10%[/color] ranged weapon damage but no additional modifier.\n\n• Only works with ranged weapons.\n"
-        ru = ""
+        ru = "\nЧем крупнее зверь, тем больше глупости.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• В бою со зверями получаете дополнительный модификатор, наносящий бонусный урон в зависимости от процента недостающих ОЗ цели. Чем больше ОЗ потеряла цель, тем больше бонусного урона наносится, вплоть до полного урона атаки.\n\n• В бою не со зверями получаете [color=%positive%]+10%[/color] к урону дальнобойного оружия, но без дополнительного модификатора.\n\n• Работает только с дальнобойным оружием.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBloodyHarvest
     {
         en = "\nDirewolves, nachzehrers and you. Carnivores alike.\n\n[color=%passive%][u]Passive:[/u][/color]\n• [color=%positive%]50%[/color] of the skill's fatigue cost is translated to an additive multiplier increase to Damage and Hitchance. This accounts for any fatigue reduction or increase.\n"
-        ru = ""
+        ru = "\nЛютоволки, нахцереры и ты. Все хищники.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• [color=%positive%]50%[/color] затрат выносливости умения превращаются в прибавку к множителю урона и шансу попадания. Учитываются любые снижения или повышения затрат выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendBoneBreaker
     {
         en = "\nArmored or not, they're going to feel it.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases hitpoint damage and always inflict a minimum amount of damage to hitpoints equal to [color=%positive%]10%[/color] of the armor damage done to the target. Attacks that don't deal armor damage or fully penetrate the target's armor will not receive any bonuses, and the bonus damage is subject to damage reductions from the target.\n"
-        ru = ""
+        ru = "\nВ броне они или нет, но почувствуют.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Увеличивает урон по ОЗ и всегда наносит минимальный урон по ОЗ, равный [color=%positive%]10%[/color] от урона брони, нанесённого цели. Атаки, не наносящие урон броне или полностью пробивающие броню цели, бонусов не получают, а бонусный урон подвержен снижению урона у цели.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendCacophony
     {
         // ::Const.Strings.PerkDescription.LegendCacophony <- "\nIt is impossible to focus in all that wild clamor and noise.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Cacophony[/color] skill which applies the [color=%status%]Distracted[/color] effect on hit.\n\n• Chance to hit is based on Ranged Skill and has a range of six tiles.\n\n• [color=%status%]Distracted[/color] enemies have their Initiative, Damage and Block reduced by [color=%negative%]35%[/color].\n\n• If you have the [color=%perk%]Manipulative[/color] perk, the chance to hit is [color=%positive%]doubled[/color].\n\n• Costs [color=%negative%]5[/color] AP and [color=%negative%]20[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nIt is impossible to focus in all that wild clamor and noise.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Cacophony[/color] skill which applies the [color=%status%]Distracted[/color] effect on hit.\n\n• Chance to hit is based on Ranged Skill and has a range of six tiles.\n\n• [color=%status%]Distracted[/color] enemies have their Initiative, Damage and Block reduced by [color=%negative%]35%[/color].\n\n• If you have the [color=%perk%]Manipulative[/color] perk, the chance to hit is [color=%positive%]doubled[/color].\n\n• Costs [color=%negative%]5[/color] AP and [color=%negative%]20[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nНевозможно сосредоточиться в этом диком гаме и шуме.\n\n[color=%active%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Какофония[/color], накладывающее эффект [color=%status%]Отвлечён[/color] при попадании.\n\n• Шанс попадания зависит от навыка дальнего боя, дальность — шесть клеток.\n\n• У [color=%status%]Отвлечённых[/color] врагов инициатива, урон и блок снижаются на [color=%negative%]35%[/color].\n\n• При наличии навыка [color=%perk%]Манипулятор[/color] шанс попадания [color=%positive%]удваивается[/color].\n\n• Стоит [color=%negative%]5[/color] ОД и [color=%negative%]20[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendCarnage
     {
         // ::Const.Strings.PerkDescription.LegendCarnage <- "\nIf it bleeds, it can die.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]15%[/color] damage when attacking a [color=%status%]Bleeding[/color] enemy or [color=%status%]Poisoned[/color].\n";
         mode = "pattern"
         en = "\nIf it bleeds, it can die.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]15%[/color] damage when attacking a [color=%status%]Bleeding[/color] enemy or [color=%status%]Poisoned[/color].\n"
-        ru = ""
+        ru = "\nЕсли оно истекает кровью, оно может умереть.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаете [color=%positive%]15%[/color] к урону при атаке на [color=%status%]истекающего кровью[/color] или [color=%status%]отравленного[/color] врага.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendChainLightning
     {
         // ::Const.Strings.PerkDescription.LegendChainLightning <- "\nMaybe lightning strikes thrice.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Chain Lightning[/color] skill which strikes a target [color=%positive%]2[/color] to [color=%positive%]5[/color] tiles away, then chains to up to [color=%positive%]3[/color] more enemies next to it on a hit.\n\n• Every strike inflicts the same [color=%damage%]15[/color] - [color=%damage%]40[/color] damage that ignores armor and block, increased by [color=%positive%]1[/color] for every point of Resolve above [color=%positive%]100[/color].\n\n• Chance to hit is based on Resolve, with [color=%positive%]+20%[/color] for every level of height the target is above you and [color=%negative%]-20%[/color] for every level below.\n\n• Requires a magic staff, and cannot be used while engaged in melee.\n\n• Costs [color=%negative%]6[/color] AP and [color=%negative%]50[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nMaybe lightning strikes thrice.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Chain Lightning[/color] skill which strikes a target [color=%positive%]2[/color] to [color=%positive%]5[/color] tiles away, then chains to up to [color=%positive%]3[/color] more enemies next to it on a hit.\n\n• Every strike inflicts the same [color=%damage%]15[/color] - [color=%damage%]40[/color] damage that ignores armor and block, increased by [color=%positive%]1[/color] for every point of Resolve above [color=%positive%]100[/color].\n\n• Chance to hit is based on Resolve, with [color=%positive%]+20%[/color] for every level of height the target is above you and [color=%negative%]-20%[/color] for every level below.\n\n• Requires a magic staff, and cannot be used while engaged in melee.\n\n• Costs [color=%negative%]6[/color] AP and [color=%negative%]50[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nМожет, молния и бьёт трижды.\n\n[color=%active%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Цепная молния[/color], которая бьёт цель на расстоянии от [color=%positive%]2[/color] до [color=%positive%]5[/color] клеток, а при попадании перескакивает ещё на [color=%positive%]3[/color] врагов рядом с ней.\n\n• Каждый удар наносит одинаковый урон [color=%damage%]15[/color] - [color=%damage%]40[/color], игнорирующий броню и блок, увеличивающийся на [color=%positive%]1[/color] за каждую единицу решимости выше [color=%positive%]100[/color].\n\n• Шанс попадания зависит от решимости, с [color=%positive%]+20%[/color] за каждый уровень высоты, на котором цель находится выше вас, и [color=%negative%]-20%[/color] за каждый уровень ниже.\n\n• Требуется магический посох; нельзя использовать в ближнем бою.\n\n• Стоит [color=%negative%]6[/color] ОД и [color=%negative%]50[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendChanneledPower
     {
         en = "\nLearn to better focus your art so it is less draining on your body.\n\n[color=%passive%][u]Passive:[/u][/color]\n• All skills that raise dead build up [color=%negative%]30%[/color] less Fatigue.\n"
-        ru = ""
+        ru = "\nНаучись лучше фокусировать своё искусство, чтобы оно меньше истощало тело.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Все умения, поднимающие мёртвых, накапливают на [color=%negative%]30%[/color] меньше выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendCheerOn
     {
         // ::Const.Strings.PerkDescription.LegendCheerOn <- "\nA good word at the right moment can make all the difference.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Cheer On[/color] skill which Grants [color=%positive%]+2[/color] Action Points to an ally adjacent to you.\n\n• Can only be used with an Instrument or Banner equipped.\n\n• Costs [color=%negative%]4[/color] AP and [color=%negative%]30[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nA good word at the right moment can make all the difference.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Cheer On[/color] skill which Grants [color=%positive%]+2[/color] Action Points to an ally adjacent to you.\n\n• Can only be used with an Instrument or Banner equipped.\n\n• Costs [color=%negative%]4[/color] AP and [color=%negative%]30[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nДоброе слово в нужный момент может всё изменить.\n\n[color=%active%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Подбодрить[/color], дающее союзнику рядом с вами [color=%positive%]+2[/color] очка действий.\n\n• Можно использовать только с экипированным инструментом или знаменем.\n\n• Стоит [color=%negative%]4[/color] ОД и [color=%negative%]30[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendClarity
     {
         // ::Const.Strings.PerkDescription.LegendClarity <- "\nA well honed mind can perceive more in each moment, making time appear slower in key instants of need.\n\n[color=%passive%][u]Passive:[/u][/color]\n• An additional [color=%positive%]+10%[/color] of any damage ignores armor.\n\n• Grants immunity to being [color=%status%]Dazed[/color] or [color=%status%]Taunted[/color].\n";
         mode = "pattern"
         en = "\nA well honed mind can perceive more in each moment, making time appear slower in key instants of need.\n\n[color=%passive%][u]Passive:[/u][/color]\n• An additional [color=%positive%]+10%[/color] of any damage ignores armor.\n\n• Grants immunity to being [color=%status%]Dazed[/color] or [color=%status%]Taunted[/color].\n"
-        ru = ""
+        ru = "\nХорошо отточенный разум способен воспринимать больше в каждый миг, отчего время в ключевые мгновения кажется медленнее.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Дополнительные [color=%positive%]+10%[/color] любого урона игнорируют броню.\n\n• Даёт иммунитет к состояниям [color=%status%]Выбит дух[/color] и [color=%status%]Провокация[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendConservation
     {
         en = "\nConduct profane rituals meant to stave off the passage of time, further preserving the means of your craft.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Reduces the daily medicine cost of maintaining Human Corpses, Bones, and other Carrion by [color=%negative%]50%[/color].\n"
-        ru = ""
+        ru = "\nПроводи кощунственные обряды, призванные отсрочить бег времени и ещё лучше сохранить средства твоего ремесла.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Снижает ежедневный расход медицины на содержание человеческих трупов, костей и прочей падали на [color=%negative%]50%[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendCoordinatedVolleys
     {
         // ::Const.Strings.PerkDescription.LegendCoordinatedVolleys <- "\n'Archers HOLD!'\n\n[color=%active%][u]Active:[/u][/color]\n• Grants the [color=%skill%]Coordinated Volleys[/color] skill which grants[color=%positive%]+10[/color] ranged attack to all allies within [color=%positive%]4[/color] tiles for one turn.\n\n• Costs [color=%negative%]4[/color] AP and [color=%negative%]20[/color] Fatigue.\n";
         mode = "pattern"
         en = "\n'Archers HOLD!'\n\n[color=%active%][u]Active:[/u][/color]\n• Grants the [color=%skill%]Coordinated Volleys[/color] skill which grants[color=%positive%]+10[/color] ranged attack to all allies within [color=%positive%]4[/color] tiles for one turn.\n\n• Costs [color=%negative%]4[/color] AP and [color=%negative%]20[/color] Fatigue.\n"
-        ru = ""
+        ru = "\n'Лучники, держать строй!'\n\n[color=%active%][u]Активно:[/u][/color]\n• Даёт умение [color=%skill%]Согласованные залпы[/color], которое на один ход даёт [color=%positive%]+10[/color] к дальнобойной атаке всем союзникам в радиусе [color=%positive%]4[/color] клеток.\n\n• Стоит [color=%negative%]4[/color] ОД и [color=%negative%]20[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendDarkflight
     {
         // ::Const.Strings.PerkDescription.LegendDarkflight <- "\nThe ancients learned to bend even the space itself in their pursuit of power.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Darkflight[/color] skill which lets you teleport up to six tiles away.\n\n• Costs [color=%negative%]4[/color] AP and [color=%negative%]40[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nThe ancients learned to bend even the space itself in their pursuit of power.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Darkflight[/color] skill which lets you teleport up to six tiles away.\n\n• Costs [color=%negative%]4[/color] AP and [color=%negative%]40[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nДревние научились искривлять само пространство в погоне за силой.\n\n[color=%active%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Тёмный полёт[/color], позволяющее телепортироваться на расстояние до шести клеток.\n\n• Стоит [color=%negative%]4[/color] ОД и [color=%negative%]40[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendDeathTouch
     {
         // ::Const.Strings.PerkDescription.LegendDeathTouch <- "\nYour fingers turn ghostly and pass through steel and flesh, tearing at the soul of your victim.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Death Touch[/color] skill which uses your Melee Skill to hit.\n\n• Damage scales with current Initiative and ignores armor.\n\n• Costs [color=%negative%]5[/color] AP and [color=%negative%]20[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nYour fingers turn ghostly and pass through steel and flesh, tearing at the soul of your victim.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Death Touch[/color] skill which uses your Melee Skill to hit.\n\n• Damage scales with current Initiative and ignores armor.\n\n• Costs [color=%negative%]5[/color] AP and [color=%negative%]20[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nТвои пальцы становятся призрачными и проходят сквозь сталь и плоть, терзая душу жертвы.\n\n[color=%active%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Прикосновение смерти[/color], попадающее по навыку ближнего боя.\n\n• Урон зависит от текущей инициативы и игнорирует броню.\n\n• Стоит [color=%negative%]5[/color] ОД и [color=%negative%]20[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendDebilitate
     {
         // ::Const.Strings.PerkDescription.LegendDebilitate <- "\nDeath solves all problems, but maiming is the next best thing.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Debilitate[/color] skill which can prime your next attack to [color=%status%]Cripple[/color] a target for three turns, reducing their ability to inflict damage by [color=%negative%]-25%[/color] and increasing the damage they take by [color=%positive%]+15%[/color].\n\n• Costs [color=%negative%]3[/color] AP and [color=%negative%]10[/color] Fatigue. Works on all enemy targets hit.\n";
         mode = "pattern"
         en = "\nDeath solves all problems, but maiming is the next best thing.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Debilitate[/color] skill which can prime your next attack to [color=%status%]Cripple[/color] a target for three turns, reducing their ability to inflict damage by [color=%negative%]-25%[/color] and increasing the damage they take by [color=%positive%]+15%[/color].\n\n• Costs [color=%negative%]3[/color] AP and [color=%negative%]10[/color] Fatigue. Works on all enemy targets hit.\n"
-        ru = ""
+        ru = "\nСмерть решает все проблемы, но калечение — второе лучшее средство.\n\n[color=%active%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Искалечить[/color], которое может подготовить вашу следующую атаку, чтобы [color=%status%]искалечить[/color] цель на три хода, снизив её способность наносить урон на [color=%negative%]-25%[/color] и повысив получаемый ею урон на [color=%positive%]+15%[/color].\n\n• Стоит [color=%negative%]3[/color] ОД и [color=%negative%]10[/color] выносливости. Действует на все задетые вражеские цели.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendDedication
     {
         en = "\nIn pain we find the truth about ourselves. We have no identity beyond servitude, our glory is agony.\n\n[color=%passive%][u]Passive:[/u][/color]\n• While your face is obscured by a cultist hood, gain [color=%positive%]+15%[/color] of your total Resolve as Melee and Ranged Defense.\n\n• Also works with cultist leather hood, leather helmet, sack, decayed sack helm, warlock hood or mask of davkul.\n\n• Unlocks a crafting recipe to make cultist hoods and sacks.\n"
-        ru = ""
+        ru = "\nВ боли мы находим правду о себе. Вне служения у нас нет личности, наша слава — это агония.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Пока ваше лицо скрыто капюшоном культиста, получаете [color=%positive%]+15%[/color] от общей решимости в виде защиты в ближнем и дальнем бою.\n\n• Также работает с кожаным капюшоном культиста, кожаным шлемом, мешком, шлемом-мешком гнильца, капюшоном чернокнижника или маской Давкула.\n\n• Открывает рецепт изготовления капюшонов и мешков культиста.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendDeflection
     {
         en = "\nFor some - a staff is something to lean on, for others - something to trust their lives with.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]+16[/color] Melee Skill and [color=%positive%]+16[/color] Defense while wielding a staff or a magic staff.\n\n• A weapon in either hand grants [color=%positive%]+3[/color] Block, Dual Wielding will grant [color=%positive%]+6[/color] Block or [color=%positive%]+8[/color] if it is two-handed against melee attacks.\n\n• When wielding slingstaves, musical instruments and other hybrid staves the bonus is only [color=%positive%]+8[/color].\n"
-        ru = ""
+        ru = "\nДля одних посох — опора, для других — то, чему доверяют жизнь.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаете [color=%positive%]+16[/color] к навыку ближнего боя и [color=%positive%]+16[/color] к защите, когда держите посох или магический посох.\n\n• Оружие в любой руке даёт [color=%positive%]+3[/color] к блоку; бой двумя оружиями даёт [color=%positive%]+6[/color] к блоку или [color=%positive%]+8[/color] против атак ближнего боя, если оружие двуручное.\n\n• С пращевыми посохами, музыкальными инструментами и прочими гибридными посохами бонус составляет только [color=%positive%]+8[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendDogHandling
     {
         en = "\nA well trained animal can feel the master's needs instinctively.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Dogs and wolves you unleash pick their fights more carefully, preferring targets they are more likely to hit.\n\n• They also become wary of charging into enemies using Spearwall.\n"
-        ru = ""
+        ru = "\nХорошо обученное животное инстинктивно чувствует нужды хозяина.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Спущенные вами собаки и волки тщательнее выбирают себе жертву, предпочитая цели, по которым чаще попадают.\n\n• Они также остерегаются бросаться на врагов, использующих Стену копий.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendDogWhisperer
     {
         en = "\nIt's not about what it is, it's about what it can become.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants each dog you unleash the perks: [color=%perk%]Colossus[/color], [color=%perk%]Fortified Mind[/color], and [color=%perk%]Underdog[/color].\n"
-        ru = ""
+        ru = "\nДело не в том, кто он сейчас, а в том, кем он может стать.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Каждая спущенная вами собака получает навыки: [color=%perk%]Колосс[/color], [color=%perk%]Укреплённый разум[/color] и [color=%perk%]Неудачник[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendDrainingTouch
     {
         // ::Const.Strings.PerkDescription.LegendDrainingTouch <- "\nHaving tasted the life of others, one quickly realizes that there are benefits of keeping a warm body next to oneself.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Draining Touch[/color] skill which allows you to draw upon the victim's vitality, transferring up to [color=%positive%]30%[/color] of their current Hitpoints to yourself.\n\n• You may not drain more Hitpoints than you are missing nor drain a victim to their death.\n\n• Effectiveness is reduced by [color=%negative%]5%[/color] for each tile away from your target.\n\n• Chance to hit is based on Melee Attack.\n\n• Costs [color=%negative%]5[/color] AP and [color=%negative%]10[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nHaving tasted the life of others, one quickly realizes that there are benefits of keeping a warm body next to oneself.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Draining Touch[/color] skill which allows you to draw upon the victim's vitality, transferring up to [color=%positive%]30%[/color] of their current Hitpoints to yourself.\n\n• You may not drain more Hitpoints than you are missing nor drain a victim to their death.\n\n• Effectiveness is reduced by [color=%negative%]5%[/color] for each tile away from your target.\n\n• Chance to hit is based on Melee Attack.\n\n• Costs [color=%negative%]5[/color] AP and [color=%negative%]10[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nВкусив чужой жизни, быстро понимаешь, что тёплое тело рядом — это выгодно.\n\n[color=%active%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Вытягивающее прикосновение[/color], позволяющее тянуть из жертвы жизненные силы, перенося на себя до [color=%positive%]30%[/color] её текущих ОЗ.\n\n• Нельзя вытянуть больше ОЗ, чем вам не хватает, и нельзя иссушить жертву до смерти.\n\n• Эффективность снижается на [color=%negative%]5%[/color] за каждую клетку до цели.\n\n• Шанс попадания зависит от атаки в ближнем бою.\n\n• Стоит [color=%negative%]5[/color] ОД и [color=%negative%]10[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendEvasion
     {
         en = "\n'Excuse me'\n\n[color=%active%][u]Active:[/u][/color]\n• Enables the character to move swiftly and safely through any Zone of Control for one turn. The first attack against you will be an automatic miss. Can only be used if your total armor weight is 30 or less.\n\n• Costs [color=%negative%]4[/color] AP and [color=%negative%]20[/color] Fatigue.\n"
-        ru = ""
+        ru = "\n'Прошу прощения'\n\n[color=%active%][u]Активно:[/u][/color]\n• Позволяет персонажу на один ход быстро и безопасно пройти через любую зону контроля. Первая атака по вам автоматически промахнётся. Можно использовать, только если общий вес брони не превышает 30.\n\n• Стоит [color=%negative%]4[/color] ОД и [color=%negative%]20[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendEscapeArtist
     {
         // ::Const.Strings.PerkDescription.LegendEscapeArtist <- "\nOthers see it as magic, but your deft hands know better.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants a baseline 99% chance to [color=%skill%]Break Free[/color] from rooting effects, such as nets and webs.\n\n• Reduces the Action Point cost of [color=%skill%]Break Free[/color] by [color=%negative%]1[/color].\n";
         mode = "pattern"
         en = "\nOthers see it as magic, but your deft hands know better.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants a baseline 99% chance to [color=%skill%]Break Free[/color] from rooting effects, such as nets and webs.\n\n• Reduces the Action Point cost of [color=%skill%]Break Free[/color] by [color=%negative%]1[/color].\n"
-        ru = ""
+        ru = "\nДругие считают это магией, но твои ловкие руки знают лучше.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт базовый шанс 99% [color=%skill%]Освободиться[/color] от связывающих эффектов вроде сетей и паутины.\n\n• Снижает стоимость [color=%skill%]Освободиться[/color] в очках действий на [color=%negative%]1[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendExtendedAura
     {
         en = "\nYield to the dark power, let it ooze from your pores. With the fell energy now unrestrained, you can further project your art of rousing the dead.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases range of all skills that raise dead by one tile.\n"
-        ru = ""
+        ru = "\nУступи тёмной силе, позволь ей сочиться из пор. Когда злая энергия вырвалась на свободу, ты можешь ещё дальше проецировать своё искусство подъёма мёртвых.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Увеличивает дальность всех умений, поднимающих мёртвых, на одну клетку.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendFashionBody
     {
         en = "\nOrganize the remains before raising them so that your creation is better suited to the work it is given. Sturdier in both form and function.\n\n[color=%active%][u]Active:[/u][/color]\n• Requires [color=%negative%]20[/color] Hitpoints to summon and [color=%negative%]1[/color] human carrion.\n\n• Taking this perk adds [color=%positive%]+30[/color] medicine to your stash and increases total medicine by [color=%positive%]+30[/color].\n\n• Costs [color=%negative%]4[/color] AP and [color=%negative%]20[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nПриведи останки в порядок, прежде чем поднимать их, чтобы творение лучше подходило для порученной работы. Крепче и формой, и назначением.\n\n[color=%active%][u]Активно:[/u][/color]\n• Требует [color=%negative%]20[/color] ОЗ для призыва и [color=%negative%]1[/color] человеческую падаль.\n\n• Этот навык добавляет [color=%positive%]+30[/color] медицины в ваш тайник и увеличивает общий запас медицины на [color=%positive%]+30[/color].\n\n• Стоит [color=%negative%]4[/color] ОД и [color=%negative%]20[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendFashionable
     {
         en = "\nStyle over substance.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Tabards, cloaks and helmet vanity layers weigh nothing. This impacts [color=%perk%]Nimble[/color] and [color=%perk%]Lithe[/color].\n"
-        ru = ""
+        ru = "\nСтиль важнее сути.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Табарды, плащи и декоративные слои шлемов ничего не весят. Это влияет на [color=%perk%]Ловкач[/color] и [color=%perk%]Гибкий[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendFeint
     {
         // ::Const.Strings.PerkDescription.LegendFeint <- "\nIt takes patience to win the grand prize.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Missed attacks cost [color=%negative%]-20%[/color] less Fatigue.\n\n• After missing an attack you leave your opponent [color=%status%]Parried[/color], lowering their defenses by [color=%negative%]10[/color].\n";
         mode = "pattern"
         en = "\nIt takes patience to win the grand prize.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Missed attacks cost [color=%negative%]-20%[/color] less Fatigue.\n\n• After missing an attack you leave your opponent [color=%status%]Parried[/color], lowering their defenses by [color=%negative%]10[/color].\n"
-        ru = ""
+        ru = "\nЧтобы сорвать главный приз, нужно терпение.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Промахи стоят на [color=%negative%]-20%[/color] меньше выносливости.\n\n• После промаха вы оставляете противника [color=%status%]Парированным[/color], снижая его защиту на [color=%negative%]10[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendFirefield
     {
         // ::Const.Strings.PerkDescription.LegendFirefield <- "\nBurn them out.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Firefield[/color] skill which sets a target tile up to [color=%positive%]6[/color] tiles away and the [color=%positive%]6[/color] tiles around it ablaze, burning anyone inside twice for [color=%damage%]15[/color] - [color=%damage%]30[/color] damage each.\n\n• The fire lasts [color=%positive%]3[/color] rounds, and anyone who ends their turn inside it is burned again, friend and foe alike.\n\n• Requires a magic staff, and cannot be used while engaged in melee.\n\n• Costs [color=%negative%]6[/color] AP and [color=%negative%]50[/color] Fatigue.\n";
         mode = "pattern"
         en = "\nBurn them out.\n\n[color=%active%][u]Active:[/u][/color]\n• Unlocks the [color=%skill%]Firefield[/color] skill which sets a target tile up to [color=%positive%]6[/color] tiles away and the [color=%positive%]6[/color] tiles around it ablaze, burning anyone inside twice for [color=%damage%]15[/color] - [color=%damage%]30[/color] damage each.\n\n• The fire lasts [color=%positive%]3[/color] rounds, and anyone who ends their turn inside it is burned again, friend and foe alike.\n\n• Requires a magic staff, and cannot be used while engaged in melee.\n\n• Costs [color=%negative%]6[/color] AP and [color=%negative%]50[/color] Fatigue.\n"
-        ru = ""
+        ru = "\nСожги их.\n\n[color=%active%][u]Активно:[/u][/color]\n• Открывает умение [color=%skill%]Огненное поле[/color], поджигающее выбранную клетку на расстоянии до [color=%positive%]6[/color] клеток и [color=%positive%]6[/color] клеток вокруг неё; все внутри горят дважды по [color=%damage%]15[/color] - [color=%damage%]30[/color] урона.\n\n• Огонь горит [color=%positive%]3[/color] раунда, и всякий, кто заканчивает в нём ход, получает ожог снова — и друг, и враг.\n\n• Требуется магический посох; нельзя использовать в ближнем бою.\n\n• Стоит [color=%negative%]6[/color] ОД и [color=%negative%]50[/color] выносливости.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendFirstBlood
     {
         // ::Const.Strings.PerkDescription.LegendFirstBlood <- "\nThe early bird gets the worm!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]20%[/color] Damage and Lowers the threshold to inflict [color=%status%]Injuries[/color] by [color=%negative%]50%[/color] for both melee and ranged attacks on enemies with full hitpoints.\n";
         mode = "pattern"
         en = "\nThe early bird gets the worm!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gain [color=%positive%]20%[/color] Damage and Lowers the threshold to inflict [color=%status%]Injuries[/color] by [color=%negative%]50%[/color] for both melee and ranged attacks on enemies with full hitpoints.\n"
-        ru = ""
+        ru = "\nРанняя пташка червячка клюёт!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаете [color=%positive%]20%[/color] к урону и снижаете порог нанесения [color=%status%]Травм[/color] на [color=%negative%]50%[/color] для атак ближнего и дальнего боя по врагам с полными ОЗ.\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendFlux
     {
         // ::Const.Strings.PerkDescription.LegendFlux <- "\nMaster chaining your attacks for a devastating effect.\n\n[color=%passive%][u]Passive:[/u][/color]\n• After landing a hit, gain a [color=%positive%]25%[/color] bonus to damage and recover [color=%positive%]1-2[/color] fatigue with each further hit.\n\n• Missing or ending your turn will remove the effect.\n\n• When [color=%status%]Dual Wielding[/color] daggers, the bonus to damage is increased to [color=%positive%]35%[/color].\n";
         mode = "pattern"
         en = "\nMaster chaining your attacks for a devastating effect.\n\n[color=%passive%][u]Passive:[/u][/color]\n• After landing a hit, gain a [color=%positive%]25%[/color] bonus to damage and recover [color=%positive%]1-2[/color] fatigue with each further hit.\n\n• Missing or ending your turn will remove the effect.\n\n• When [color=%status%]Dual Wielding[/color] daggers, the bonus to damage is increased to [color=%positive%]35%[/color].\n"
-        ru = ""
+        ru = "\nОвладей искусством серийных атак для сокрушительного эффекта.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• После успешного попадания получаете [color=%positive%]25%[/color] к урону и восстанавливаете [color=%positive%]1-2[/color] выносливости с каждым следующим попаданием.\n\n• Промах или завершение хода снимают эффект.\n\n• При [color=%status%]бое двумя кинжалами[/color] бонус к урону повышается до [color=%positive%]35%[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendFreedomOfMovement
     {
         // ::Const.Strings.PerkDescription.LegendFreedomOfMovement <- "\nStand your ground, but be ready to leave if necessary. \n\n[color=%passive%][u]Passive:[/u][/color]\n• Reduces Fatigue cost of [color=%skill%]Climb[/color], [color=%skill%]Lunge[/color], [color=%skill%]Footwork[/color], [color=%skill%]Rotation[/color], [color=%skill%]Leap[/color], [color=%skill%]Quick Step[/color], [color=%skill%]Strafing Run[/color], [color=%skill%]Into the Fray[/color],  [color=%skill%]Evasion[/color] by [color=%negative%]50%[/color].\n\n• The Action Point cost of [color=%skill%]Climb[/color], [color=%skill%]Footwork[/color], [color=%skill%]Strafing Run[/color], [color=%skill%]Into the Fray[/color], [color=%skill%]Great Lunge[/color] and [color=%skill%]Rotation[/color] is reduced by [color=%negative%]1[/color], [color=%skill%]Leap[/color] by [color=%negative%]3[/color] and [color=%skill%]Evasion[/color] by [color=%negative%]2[/color].\n\n• Picking this perk will also add [color=%perk%]Tactical Maneuvers[/color] to your perk tree.\n\n• When freeing yourself or allies gain a baseline [color=%positive%]99%[/color] chance to succeed in removing rooting effects, such as nets, vines, webs, and ensnarement by some beasts.\n\n• Reduces Fatigue cost of freeing yourself or allies by [color=%negative%]66%[/color] and AP cost by [color=%negative%]1[/color].\n";
         mode = "pattern"
         en = "\nStand your ground, but be ready to leave if necessary. \n\n[color=%passive%][u]Passive:[/u][/color]\n• Reduces Fatigue cost of [color=%skill%]Climb[/color], [color=%skill%]Lunge[/color], [color=%skill%]Footwork[/color], [color=%skill%]Rotation[/color], [color=%skill%]Leap[/color], [color=%skill%]Quick Step[/color], [color=%skill%]Strafing Run[/color], [color=%skill%]Into the Fray[/color],  [color=%skill%]Evasion[/color] by [color=%negative%]50%[/color].\n\n• The Action Point cost of [color=%skill%]Climb[/color], [color=%skill%]Footwork[/color], [color=%skill%]Strafing Run[/color], [color=%skill%]Into the Fray[/color], [color=%skill%]Great Lunge[/color] and [color=%skill%]Rotation[/color] is reduced by [color=%negative%]1[/color], [color=%skill%]Leap[/color] by [color=%negative%]3[/color] and [color=%skill%]Evasion[/color] by [color=%negative%]2[/color].\n\n• Picking this perk will also add [color=%perk%]Tactical Maneuvers[/color] to your perk tree.\n\n• When freeing yourself or allies gain a baseline [color=%positive%]99%[/color] chance to succeed in removing rooting effects, such as nets, vines, webs, and ensnarement by some beasts.\n\n• Reduces Fatigue cost of freeing yourself or allies by [color=%negative%]66%[/color] and AP cost by [color=%negative%]1[/color].\n"
-        ru = ""
+        ru = "\nСтой на своём, но будь готов уйти при необходимости.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Снижает затраты выносливости на [color=%skill%]Карабканье[/color], [color=%skill%]Выпад[/color], [color=%skill%]Работу ног[/color], [color=%skill%]Перестановку[/color], [color=%skill%]Прыжок[/color], [color=%skill%]Быстрый шаг[/color], [color=%skill%]Стремительный бег[/color], [color=%skill%]В самое пекло[/color],  [color=%skill%]Уклонение[/color] на [color=%negative%]50%[/color].\n\n• Стоимость [color=%skill%]Карабканья[/color], [color=%skill%]Работы ног[/color], [color=%skill%]Стремительного бега[/color], [color=%skill%]В самое пекло[/color], [color=%skill%]Большого выпада[/color] и [color=%skill%]Перестановки[/color] в очках действий снижается на [color=%negative%]1[/color], [color=%skill%]Прыжка[/color] — на [color=%negative%]3[/color], а [color=%skill%]Уклонения[/color] — на [color=%negative%]2[/color].\n\n• Выбор этого навыка также добавит [color=%perk%]Тактические манёвры[/color] в ваше дерево навыков.\n\n• При освобождении себя или союзников даёт базовый шанс [color=%positive%]99%[/color] успешно снять связывающие эффекты вроде сетей, лиан, паутины и опутывания некоторыми зверями.\n\n• Снижает затраты выносливости на освобождение себя или союзников на [color=%negative%]66%[/color], а стоимость в ОД — на [color=%negative%]1[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.LegendGrappler
     {
