@@ -21,7 +21,7 @@ White Direwolf	Белый лютоволк	звери
 White Wolf	Белый волк	звери		
 A Diplomatic Mission	Дипломатическая миссия	контракт	mod_legends\hooks\contracts\contracts\escort_envoy_contract.nut	
 Basilisk Infestation	Нашествие василисков	контракт	scripts\contracts\contracts\legend_hunting_basilisks_contract.nut	
-Brigand Stronghold	Твердыня разбойников	контракт	mod_legends\hooks\contracts\contracts\drive_away_bandits_contract.nut	
+Brigand Stronghold	Крепость разбойников	контракт	mod_legends\hooks\contracts\contracts\drive_away_bandits_contract.nut	
 Capture Unhold	Поймать тролля	контракт	scripts\contracts\contracts\legend_camp_unhold_bondage_contract.nut	
 Death Denied	Отрицание смерти	контракт	mod_legends\hooks\contracts\contracts\last_stand_contract.nut	
 Defend burial site	Защитить захоронение	контракт	scripts\contracts\contracts\legend_camp_legion_defend_cemetery_contract.nut	
