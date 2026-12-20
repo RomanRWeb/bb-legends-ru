@@ -96493,796 +96493,791 @@ local pairs = [
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_targetTile.getEntity()) + "\'s nightmare becomes real!");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_targetTile.getEntity())>'s nightmare becomes real!"
-        ru = ""
+        en = "<target:str_tag>'s nightmare becomes real!"
+        ru = "<target>: кошмар становится явью!"
     }
     // FILE: scripts\skills\actives\legend_alp_serpent_hook_skill.nut
     // context: legend_alp_serpent_hook_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " drags in " + ::Const.UI.getColorizedEntityName(_targetTile.getEntity()));
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> drags in <::Const.UI.getColorizedEntityName(_targetTile.getEntity())>"
-        ru = ""
+        en = "<user:str_tag> drags in <target:str_tag>"
+        ru = "<user> подтаскивает <target>"
     }
     // context: legend_alp_serpent_hook_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " has staggered " + ::Const.UI.getColorizedEntityName(target) + " for one turn");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> has staggered <::Const.UI.getColorizedEntityName(target)> for one turn"
-        ru = ""
+        en = "<user:str_tag> has staggered <target:str_tag> for one turn"
+        ru = "<user> заставляет <target> пошатнуться на один ход"
     }
     // FILE: scripts\skills\actives\legend_alp_summon_nightmare_skill.nut
     // context: legend_alp_summon_nightmare_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_targetTile.getEntity()) + " creates monsters from the shadow");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_targetTile.getEntity())> creates monsters from the shadow"
-        ru = ""
+        en = "<target:str_tag> creates monsters from the shadow"
+        ru = "<target> создаёт чудовищ из тени"
     }
     // FILE: scripts\skills\actives\legend_apothecary_mushrooms_skill.nut
     // context: legend_apothecary_mushrooms_skill.create.m.Description
     {
         en = "Give these strange mushrooms to an adjacent ally, or eat them yourself to enter a state of trance-like state with otherworldly dodging and no sense of pain. May result in sickness. The effect will slowly wear off over 4 turns. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot."
-        ru = ""
+        ru = "Дайте эти странные грибы союзнику на соседней клетке или съешьте их сами, чтобы войти в подобие транса: неземная ловкость и полное отсутствие чувства боли. Может вызвать болезнь. Эффект будет медленно проходить в течение 4 ходов. Нельзя использовать, пока персонаж находится в ближнем бою; у того, кто получает предмет, должна быть свободная ячейка сумки."
     }
     // context: legend_apothecary_mushrooms_skill.getTooltip.ret.text
     {
         en = "Grants [color=%negative%]-40%[/color] Damage in Melee"
-        ru = ""
+        ru = "Даёт [color=%negative%]-40%[/color] урона в ближнем бою"
     }
     // context: legend_apothecary_mushrooms_skill.getTooltip.ret.text
     {
         en = "Grants [color=%positive%]+40%[/color] Melee Defense"
-        ru = ""
+        ru = "Даёт [color=%positive%]+40%[/color] к защите в ближнем бою"
     }
     // context: legend_apothecary_mushrooms_skill.getTooltip.ret.text
     {
         en = "Grants [color=%positive%]+40%[/color] Ranged Defense"
-        ru = ""
+        ru = "Даёт [color=%positive%]+40%[/color] к защите в дальнем бою"
     }
     // context: legend_apothecary_mushrooms_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(user) + " eats Magic Mushrooms");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(user)> eats Magic Mushrooms"
-        ru = ""
+        en = "<user:str_tag> eats Magic Mushrooms"
+        ru = "<user> ест волшебные грибы"
     }
     // context: legend_apothecary_mushrooms_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " gives Magic Mushrooms to " + ::Const.UI.getColorizedEntityName(user));
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> gives Magic Mushrooms to <::Const.UI.getColorizedEntityName(user)>"
-        ru = ""
+        en = "<user:str_tag> gives Magic Mushrooms to <target:str_tag>"
+        ru = "<user> даёт волшебные грибы <target>"
     }
     // FILE: scripts\skills\actives\legend_backstab_skill.nut
     // context: legend_backstab_skill.create.m.Description
     {
         en = "A quick and fast stab that takes advantage of a distracted target."
-        ru = ""
+        ru = "Быстрый и стремительный укол по отвлёкшемуся противнику."
     }
     // context: legend_backstab_skill.getTooltip.ret.extend().text
     {
         en = "Deal an additional [color=%positive%]5%[/color] Damage per target surrounding the target up to a maximum of [color=%positive%]25%[/color]"
-        ru = ""
+        ru = "Наносит дополнительно [color=%positive%]5%[/color] урона за каждого противника, окружающего цель, максимум [color=%positive%]25%[/color]"
     }
     // context: legend_backstab_skill.getTooltip.ret.extend().text
     {
         en = "An additional [color=%positive%]3%[/color] of any damage ignores armor per target surrounding the target up to a maximum of [color=%positive%]15%[/color]"
-        ru = ""
+        ru = "Дополнительно [color=%positive%]3%[/color] любого урона игнорирует броню за каждого противника, окружающего цель, максимум [color=%positive%]15%[/color]"
     }
     // FILE: scripts\skills\actives\legend_banshee_scream_skill.nut
     // context: legend_banshee_scream_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " uses Banshee Scream");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> uses Banshee Scream"
-        ru = ""
+        en = "<user:str_tag> uses Banshee Scream"
+        ru = "<user> использует Вопль банши"
     }
     // context: legend_banshee_scream_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(target) + " is horrified");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(target)> is horrified"
-        ru = ""
+        en = "<target:str_tag> is horrified"
+        ru = "<target> в ужасе"
     }
     // FILE: scripts\skills\actives\legend_basilisk_peck_skill.nut
     // context: legend_basilisk_peck_skill.create.m.Description
     {
         en = "no touch birb"
-        ru = ""
+        ru = "не трогай птичку"
     }
     // context: legend_basilisk_peck_skill.create.m.KilledString
     {
         en = "Pecked to death"
-        ru = ""
+        ru = "Заклёван до смерти"
     }
     // FILE: scripts\skills\actives\legend_basilisk_sentry_fowleye_skill.nut
     // context: legend_basilisk_sentry_fowleye_skill.create.m.Description
     {
         en = "no look at birb"
-        ru = ""
+        ru = "не смотри на птичку"
     }
     // FILE: scripts\skills\actives\legend_basilisk_sentry_inject_skill.nut
     // context: legend_basilisk_sentry_inject_skill.create.m.Description
     {
         en = "no touch poison birb"
-        ru = ""
+        ru = "не трогай ядовитую птичку"
     }
     // FILE: scripts\skills\actives\legend_bear_bite_skill.nut
     // context: legend_bear_bite_skill.create.m.Description
     {
         en = "Tear into an opponent with your teeth"
-        ru = ""
+        ru = "Рвать противника зубами"
     }
     // context: legend_bear_bite_skill.create.m.KilledString
     {
         en = "Ripped to shreds"
-        ru = ""
+        ru = "Растерзан в клочья"
     }
     // context: legend_bear_bite_skill.getTooltip.ret.push().text
     {
         // text = "Inflicts damage based on hitpoints and initiative [color=%damage%]" + damage_regular_min + "[/color] - [color=%damage%]" + damage_regular_max + "[/color] damage, up to [color=%damage%]" + damage_direct_max + "[/color] damage can ignore armor"
         mode = "pattern"
-        en = "Inflicts damage based on hitpoints and initiative [color=%damage%]<damage_regular_min>[/color] - [color=%damage%]<damage_regular_max>[/color] damage, up to [color=%damage%]<damage_direct_max>[/color] damage can ignore armor"
-        ru = ""
+        en = "Inflicts damage based on hitpoints and initiative [color=%damage%]<damage_regular_min:int>[/color] - [color=%damage%]<damage_regular_max:int>[/color] damage, up to [color=%damage%]<damage_direct_max:int>[/color] damage can ignore armor"
+        ru = "Наносит урон в зависимости от ОЗ и инициативы: [color=%damage%]<damage_regular_min>[/color] - [color=%damage%]<damage_regular_max>[/color] урона, причём до [color=%damage%]<damage_direct_max>[/color] урона может игнорировать броню"
     }
     // context: legend_bear_bite_skill.getTooltip.ret.push().text
     {
         // text = "Inflicts [color=%damage%]" + damage_Armor_min + "[/color] - [color=%damage%]" + damage_Armor_max + "[/color] armor damage"
         mode = "pattern"
-        en = "Inflicts [color=%damage%]<damage_Armor_min>[/color] - [color=%damage%]<damage_Armor_max>[/color] armor damage"
-        ru = ""
+        en = "Inflicts [color=%damage%]<damage_Armor_min:int>[/color] - [color=%damage%]<damage_Armor_max:int>[/color] armor damage"
+        ru = "Наносит [color=%damage%]<damage_Armor_min>[/color] - [color=%damage%]<damage_Armor_max>[/color] урона броне"
     }
     // context: legend_bear_bite_skill.getTooltip.ret.push().text
     {
         // text = " Heals for" + ::Math.floor(bodyHealth/10) + " hitpoints [10% of your maximum hp]"
         mode = "pattern"
-        en = " Heals for<::Math.floor(bodyHealth/10)> hitpoints [10% of your maximum hp]"
-        ru = ""
+        en = " Heals for<heal:int> hitpoints [10% of your maximum hp]"
+        ru = " Восстанавливает <heal> ОЗ [10% от максимального запаса ОЗ]"
     }
     // FILE: scripts\skills\actives\legend_bear_claws_skill.nut
     // context: legend_bear_claws_skill.create.m.Description
     {
         en = "Tear into flesh across multiple opponents and leave them bleading with very long, sharp claws."
-        ru = ""
+        ru = "Рвёт плоть сразу нескольким противникам очень длинными острыми когтями, оставляя их истекать кровью."
     }
     // FILE: scripts\skills\actives\legend_breach_skill.nut
     // context: legend_breach_skill.create.m.Description
     {
         en = "A swift slashing attack making good use of the light blade of the weapon to maneuver around longer weapons."
-        ru = ""
+        ru = "Стремительный рубящий удар, использующий лёгкий клинок, чтобы проскользнуть мимо более длинного оружия."
     }
     // context: legend_breach_skill.getTooltip.ret.push().text
     {
         en = "[color=%positive%]15%[/color] extra damage done against enemies armed with polearms or melee weapons that can strike over a distance"
-        ru = ""
+        ru = "[color=%positive%]15%[/color] дополнительного урона по врагам, вооружённым древковым оружием или оружием ближнего боя, способным бить на расстоянии"
     }
     // FILE: scripts\skills\actives\legend_buckler_bash_skill.nut
     // context: legend_buckler_bash_skill.create.m.Description
     {
         en = "A quick punch forward with a solid buckler. Anyone hit with a blow like this will be dazed and gasping for air, unable to put full force behind their blows for two turns."
-        ru = ""
+        ru = "Быстрый удар вперёд крепким баклером. У любого, кто получит такой удар, будет выбит дух и перехватит дыхание, так что два хода он не сможет вкладывать всю силу в свои удары."
     }
     // context: legend_buckler_bash_skill.create.m.KilledString
     {
         en = "Bashed to death"
-        ru = ""
+        ru = "Забит до смерти"
     }
     // context: legend_buckler_bash_skill.getTooltip.ret.push().text
     {
         en = "Inflicts [color=%damage%]%_fatPerHit%[/color] extra fatigue"
-        ru = ""
+        ru = "Наносит [color=%damage%]%_fatPerHit%[/color] дополнительной усталости"
     }
     // context: legend_buckler_bash_skill.getTooltip.ret.push().text
     {
         // text = "Has a [color=%positive%]100%[/color] chance to apply [color=%status%]Baffled[/color] on a hit"
         mode = "pattern"
         en = "Has a [color=%positive%]100%[/color] chance to apply [color=%status%]Baffled[/color] on a hit"
-        ru = ""
+        ru = "Даёт [color=%positive%]100%[/color] шанс наложить [color=%status%]Озадачен[/color] при попадании"
     }
     // context: legend_buckler_bash_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " struck a blow that leaves " + ::Const.UI.getColorizedEntityName(target) + " baffled");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> struck a blow that leaves <::Const.UI.getColorizedEntityName(target)> baffled"
-        ru = ""
+        en = "<user:str_tag> struck a blow that leaves <target:str_tag> baffled"
+        ru = "<user> наносит удар, оставляя <target> озадаченным"
     }
     // FILE: scripts\skills\actives\legend_cacophony_skill.nut
     // context: legend_cacophony_skill.create.m.Description
     {
         en = "Assault the senses of your target with a wild clamor and noise from your instrument, leaving them distracted. Does no damage and requires an instrument."
-        ru = ""
+        ru = "Обрушивает на чувства цели дикий гам и шум вашего инструмента, отвлекая её. Не наносит урона и требует музыкального инструмента."
     }
     // context: legend_cacophony_skill.onUse.logString
     {
         // local logString = ::Const.UI.getColorizedEntityName(_user) + " tries to stupefy " + ::Const.UI.getColorizedEntityName(targetEntity) + " (Chance: " + chance + ", Rolled: " + roll + ")\n";
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> tries to stupefy <::Const.UI.getColorizedEntityName(targetEntity)> (Chance: <chance>, Rolled: <roll>)\n"
-        ru = ""
+        en = "<user:str_tag> tries to stupefy <target:str_tag> (Chance: <chance:int>, Rolled: <roll:int>)\n"
+        ru = "<user> пытается сбить <target> с толку (Шанс: <chance>, Бросок: <roll>)\n"
     }
     // context: legend_cacophony_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(logString + ::Const.UI.getColorizedEntityName(_user) + " stupefied " + ::Const.UI.getColorizedEntityName(targetEntity));
         mode = "pattern"
-        en = "<logString + ::Const.UI.getColorizedEntityName(_user)> stupefied <::Const.UI.getColorizedEntityName(targetEntity)>"
-        ru = ""
+        en = "<log:line><user:str_tag> stupefied <target:str_tag>"
+        ru = "<log:t><user> сбивает <target> с толку"
     }
     // context: legend_cacophony_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(logString + ::Const.UI.getColorizedEntityName(targetEntity) + " is immune");
         mode = "pattern"
-        en = "<logString + ::Const.UI.getColorizedEntityName(targetEntity)> is immune"
-        ru = ""
+        en = "<log:line><target:str_tag> is immune"
+        ru = "<log:t><target> невосприимчив"
     }
     // context: legend_cacophony_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(logString + ::Const.UI.getColorizedEntityName(_user) + " failed to stupefy " + ::Const.UI.getColorizedEntityName(targetEntity));
         mode = "pattern"
-        en = "<logString + ::Const.UI.getColorizedEntityName(_user)> failed to stupefy <::Const.UI.getColorizedEntityName(targetEntity)>"
-        ru = ""
+        en = "<log:line><user:str_tag> failed to stupefy <target:str_tag>"
+        ru = "<log:t><user> не может сбить <target> с толку"
     }
     // FILE: scripts\skills\actives\legend_cat_bite_skill.nut
     // context: legend_cat_bite_skill.create.m.KilledString
     {
         en = "Mangled"
-        ru = ""
+        ru = "Изувечен"
     }
     // FILE: scripts\skills\actives\legend_catapult_boulder_skill.nut
     // context: legend_catapult_boulder_skill.create.m.Description
     {
         en = "Hurl a boulder towards a target with your catapult. Hard to aim and very unwieldy, but boulders are everywhere so you never run out of ammunition. Can not be used while engaged in melee."
-        ru = ""
+        ru = "Швырните валун в цель из своей катапульты. Прицелиться трудно, а она очень неповоротлива, зато валуны повсюду, так что боеприпасы никогда не кончаются. Нельзя использовать, пока персонаж находится в ближнем бою."
     }
     // context: legend_catapult_boulder_skill.create.m.KilledString
     {
         en = "Crushed"
-        ru = ""
+        ru = "Раздавлен"
     }
     // context: legend_catapult_boulder_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%negative%]100%[/color] chance to daze a target on a hit to the head"
-        ru = ""
+        ru = "Имеет [color=%negative%]100%[/color] шанс выбить дух у цели при попадании в голову"
     }
     // context: legend_catapult_boulder_skill.onTargetHit.::Tactical.EventLog.log()
-    {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(user) + " struck a blow that leaves " + ::Const.UI.getColorizedEntityName(_targetEntity) + " dazed");
-        mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(user)> struck a blow that leaves <::Const.UI.getColorizedEntityName(_targetEntity)> dazed"
-        ru = ""
-    }
+    // en = "<::Const.UI.getColorizedEntityName(user)> struck a blow that leaves <::Const.UI.getColorizedEntityName(_targetEntity)> dazed"  // дубль правила event-log для оглушения/выбитого духа
     // FILE: scripts\skills\actives\legend_chain_lightning_skill.nut
     // context: legend_chain_lightning_skill.create.m.Description
     {
         en = "Unleash an arcing barrage that strikes an opponent, sending sparks from opponent to opponent."
-        ru = ""
+        ru = "Обрушивает дуговой разряд, бьющий по противнику и перескакивающий искрами от одного врага к другому."
     }
     // context: legend_chain_lightning_skill.create.m.KilledString
     {
         en = "Electrocuted"
-        ru = ""
+        ru = "Убит током"
     }
     // context: legend_chain_lightning_skill.getTooltip.ret.extend().text
     {
         // text = "Chance to hit is based on Resolve, and damage is increased by [color=%positive%]1[/color] for every point of Resolve above [color=%positive%]" + this.m.DamageResolveCutoff + "[/color]"
         mode = "pattern"
-        en = "Chance to hit is based on Resolve, and damage is increased by [color=%positive%]1[/color] for every point of Resolve above [color=%positive%]<this.m.DamageResolveCutoff>[/color]"
-        ru = ""
+        en = "Chance to hit is based on Resolve, and damage is increased by [color=%positive%]1[/color] for every point of Resolve above [color=%positive%]<cutoff:int>[/color]"
+        ru = "Шанс попадания зависит от решимости, а урон увеличивается на [color=%positive%]1[/color] за каждую единицу решимости сверх [color=%positive%]<cutoff>[/color]"
     }
     // context: legend_chain_lightning_skill.getTooltip.ret.extend().text
     {
         // text = "Chains to up to [color=%positive%]" + this.m.ChainingTimes + "[/color] more enemies next to the target on a hit, each taking the same damage"
         mode = "pattern"
-        en = "Chains to up to [color=%positive%]<this.m.ChainingTimes>[/color] more enemies next to the target on a hit, each taking the same damage"
-        ru = ""
+        en = "Chains to up to [color=%positive%]<times:int>[/color] more enemies next to the target on a hit, each taking the same damage"
+        ru = "При попадании перескакивает на до [color=%positive%]<times>[/color] других врагов рядом с целью, каждый получает тот же урон"
     }
     // context: legend_chain_lightning_skill.getTooltip.ret.push().text
     {
         en = "[color=%negative%]Can only be used while wielding a magic staff[/color]"
-        ru = ""
+        ru = "[color=%negative%]Можно использовать только с магическим посохом в руках[/color]"
     }
     // context: legend_chain_lightning_skill.getTooltip.ret.push().text
     {
         en = "[color=%negative%]Cannot be used while engaged in melee[/color]"
-        ru = ""
+        ru = "[color=%negative%]Нельзя использовать в ближнем бою[/color]"
     }
     // FILE: scripts\skills\actives\legend_cheer_on_skill.nut
     // context: legend_cheer_on_skill.create.m.Description
     {
         en = "Give it your all! Put your support behind an ally, granting them two Actions Points. Targets can only be inspired once per turn and you must be adjacent."
-        ru = ""
+        ru = "Отдайте все силы! Поддержите союзника, дав ему два очка действий. Каждую цель можно вдохновить лишь раз за ход, и вы должны стоять рядом с ней."
     }
     // context: legend_cheer_on_skill.getTooltip.ret.text
     {
         en = "Grants the target 2 additional Action Points for their next turn."
-        ru = ""
+        ru = "Даёт цели 2 дополнительных очка действий на её следующий ход."
     }
     // FILE: scripts\skills\actives\legend_choke_skill.nut
     // context: legend_choke_skill.create.m.Description
     {
         en = "A well-placed attack at an opponent's neck. Ignores all armor but is harder to hit with. Hit chance is based on target's fatigue and damage is based on the difference in fatigue. Requires both hands to be free."
-        ru = ""
+        ru = "Точный удар по шее противника. Игнорирует любую броню, но по нему труднее попасть. Шанс попадания зависит от выносливости цели, а урон — от разницы в выносливости. Требует, чтобы обе руки были свободны."
     }
     // context: legend_choke_skill.create.m.KilledString
     {
         en = "Choked"
-        ru = ""
+        ru = "Удушен"
     }
     // context: legend_choke_skill.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+50%[/color] damage to Choked, Tackled or Grappled enemies"
-        ru = ""
+        ru = "[color=%positive%]+50%[/color] урона удушенным, сбитым с ног или находящимся в захвате врагам"
     }
     // context: legend_choke_skill.getTooltip.tooltip.extend().text
     {
         en = "Adds the Choked effect which reduces enemy fatigue recovery by [color=%negative%]15[/color]"
-        ru = ""
+        ru = "Накладывает эффект 'Удушен', снижая восстановление выносливости врага на [color=%negative%]15[/color]"
     }
     // context: legend_choke_skill.getTooltip.tooltip.extend().text
     {
         en = "Additionally if your target is [color=%effect%]Bewildered[/color], [color=%effect%]Dazed[/color] or [color=%effect%]Parried[/color] hitchance is increased by [color=%positive%]+10%[/color], if they are stunned or rooted you gain [color=%positive%]+25%[/color], if they are [color=%effect%]Grappled[/color], [color=%effect%]Tackled[/color], [color=%effect%]Fleeing[/color] or [color=%effect%]Sleeping[/color] you gain [color=%positive%]+50%[/color]"
-        ru = ""
+        ru = "Кроме того, если ваша цель [color=%effect%]Сбита с толку[/color], [color=%effect%]Выбит дух[/color] или [color=%effect%]Парирована[/color], шанс попадания повышается на [color=%positive%]+10%[/color]; если она оглушена или опутана корнями — вы получаете [color=%positive%]+25%[/color]; если она [color=%effect%]В захвате[/color], [color=%effect%]Сбита с ног[/color], [color=%effect%]Отступает[/color] или [color=%effect%]Спит[/color] — вы получаете [color=%positive%]+50%[/color]"
     }
     // context: legend_choke_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " choked " + ::Const.UI.getColorizedEntityName(target) + " ");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> choked <::Const.UI.getColorizedEntityName(target)> "
-        ru = ""
+        en = "<user:str_tag> choked <target:str_tag> "
+        ru = "<user> душит <target> "
     }
     // FILE: scripts\skills\actives\legend_climb_skill.nut
     // context: legend_climb_skill.create.m.Description
     {
         en = "Allows you to move up or down levels. Does not trigger attacks of opportunity. Can not be used on flat ground."
-        ru = ""
+        ru = "Позволяет перемещаться вверх или вниз между уровнями. Не вызывает внезапных атак. Нельзя использовать на ровной местности."
     }
     // FILE: scripts\skills\actives\legend_coat_with_redback_poison_skill.nut
     // context: legend_coat_with_redback_poison_skill.getTooltip.ret.text
     {
         en = "The next [color=%positive%]4[/color] attacks will apply the Poisoned status effect."
-        ru = ""
+        ru = "Следующие [color=%positive%]4[/color] атаки наложат эффект 'Отравлен'."
     }
     // context: legend_coat_with_redback_poison_skill.getTooltip.ret.push().text
     {
         // text = "[color=" + ::Const.UI.Color.NegativeValue + "]Can not be used because this character is engaged in melee[/color]"
         mode = "pattern"
-        en = "[color=<::Const.UI.Color.NegativeValue>]Can not be used because this character is engaged in melee[/color]"
-        ru = ""
+        en = "[color=<color:word>]Can not be used because this character is engaged in melee[/color]"
+        ru = "[color=<color>]Нельзя использовать: этот персонаж находится в ближнем бою[/color]"
     }
     // FILE: scripts\skills\actives\legend_command_legionary_skill.nut
     // context: legend_command_legionary_skill.create.m.Description
     {
         en = "Command a fighter of Centurion rank or lower to do your bidding. Targets can only be inspired once per turn. Does not work on Legates."
-        ru = ""
+        ru = "Прикажите бойцу ранга Центурион или ниже выполнить ваш приказ. Каждую цель можно вдохновить лишь раз за ход. Не действует на легатов."
     }
     // context: legend_command_legionary_skill.getTooltip.ret.text
     {
         en = "Grants the target Grants the target [color=%positive%]+4[/color] additional Action Points for their next turn."
-        ru = ""
+        ru = "Даёт цели [color=%positive%]+4[/color] дополнительных очка действий на её следующий ход."
     }
     // context: legend_command_legionary_skill.getTooltip.ret.text
     {
         en = "Grants the target an additional [color=%positive%]+50[/color] Initiative for their next turn."
-        ru = ""
+        ru = "Даёт цели дополнительно [color=%positive%]+50[/color] к инициативе на её следующий ход."
     }
     // context: legend_command_legionary_skill.getTooltip.ret.text
     {
         en = "Grants the target an additional [color=%positive%]+10[/color] Melee Skill for their next turn"
-        ru = ""
+        ru = "Даёт цели дополнительно [color=%positive%]+10[/color] к навыку ближнего боя на её следующий ход."
     }
     // context: legend_command_legionary_skill.getTooltip.ret.text
     {
         en = "Grants the target an additional [color=%positive%]+5[/color] Melee Defense for their next turn"
-        ru = ""
+        ru = "Даёт цели дополнительно [color=%positive%]+5[/color] к защите в ближнем бою на её следующий ход."
     }
     // context: legend_command_legionary_skill.getTooltip.ret.text
     {
         en = "Grants the target an additional [color=%positive%]+15[/color] Ranged Skill for their next turn"
-        ru = ""
+        ru = "Даёт цели дополнительно [color=%positive%]+15[/color] к навыку дальнего боя на её следующий ход."
     }
     // context: legend_command_legionary_skill.getTooltip.ret.text
     {
         en = "Grants the target an additional [color=%positive%]+5[/color] Ranged Defense for their next turn"
-        ru = ""
+        ru = "Даёт цели дополнительно [color=%positive%]+5[/color] к защите в дальнем бою на её следующий ход."
     }
     // context: legend_command_legionary_skill.getTooltip.ret.text
     {
         en = "Reduces damage received by [color=%positive%]50%[/color] for their next turn"
-        ru = ""
+        ru = "Снижает получаемый урон на [color=%positive%]50%[/color] на её следующий ход."
     }
     // FILE: scripts\skills\actives\legend_coordinated_volleys_skill.nut
     // context: legend_coordinated_volleys_skill.create.m.Description
     {
         en = "Time and call the shots for archers, increasing their chance to hit."
-        ru = ""
+        ru = "Задайте темп и скомандуйте лучникам открыть огонь, повысив их шанс попадания."
     }
     // context: legend_coordinated_volleys_skill.getTooltip.text
     {
         en = "[color=%positive%]10[/color] ranged attack to all allies within [color=%positive%]4[/color] tiles for one turn"
-        ru = ""
+        ru = "[color=%positive%]10[/color] к дальнобойной атаке всем союзникам в радиусе [color=%positive%]4[/color] клеток на один ход"
     }
     // context: legend_coordinated_volleys_skill.getTooltip.text
     {
         en = "[color=%positive%]5%[/color] damage bonus to all allies within [color=%positive%]4[/color] tiles for one turn"
-        ru = ""
+        ru = "[color=%positive%]5%[/color] к бонусу урона всем союзникам в радиусе [color=%positive%]4[/color] клеток на один ход"
     }
     // FILE: scripts\skills\actives\legend_cull_skill.nut
     // context: legend_cull_skill.create.m.Description
     {
         en = "A heavy axe to the back when your enemy's morale is broken and they're at their most vulnerable."
-        ru = ""
+        ru = "Тяжёлый удар топором в спину, когда боевой дух врага сломлен и он наиболее уязвим."
     }
     // context: legend_cull_skill.create.m.KilledString
     {
         en = "Culled"
-        ru = ""
+        ru = "Добит"
     }
     // context: legend_cull_skill.getTooltip.ret.extend().text
     {
         // text = "[color=%positive%]20%[/color] extra damage done against enemies that are [color=%status%]Wavering[/color] or [color=%status%]Breaking[/color], and [color=%positive%]30%[/color] against enemies that are [color=%status%]Fleeing[/color]"
         mode = "pattern"
         en = "[color=%positive%]20%[/color] extra damage done against enemies that are [color=%status%]Wavering[/color] or [color=%status%]Breaking[/color], and [color=%positive%]30%[/color] against enemies that are [color=%status%]Fleeing[/color]"
-        ru = ""
+        ru = "[color=%positive%]20%[/color] дополнительного урона по врагам в состоянии [color=%status%]Нерешителен[/color] или [color=%status%]Сломлен[/color] и [color=%positive%]30%[/color] — по врагам в состоянии [color=%status%]Отступает[/color]"
     }
     // context: legend_cull_skill.getTooltip.ret.extend().text
     {
         // text = "[color=%positive%]+10%[/color] of any damage ignores armor against enemies that are [color=%status%]Wavering[/color] or [color=%status%]Breaking[/color], and [color=%positive%]20%[/color] against enemies that are [color=%status%]Fleeing[/color]"
         mode = "pattern"
         en = "[color=%positive%]+10%[/color] of any damage ignores armor against enemies that are [color=%status%]Wavering[/color] or [color=%status%]Breaking[/color], and [color=%positive%]20%[/color] against enemies that are [color=%status%]Fleeing[/color]"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] любого урона игнорируют броню против врагов в состоянии [color=%status%]Нерешителен[/color] или [color=%status%]Сломлен[/color], и [color=%positive%]20%[/color] — против врагов в состоянии [color=%status%]Отступает[/color]"
     }
     // context: legend_cull_skill.getTooltip.ret.extend().text
     {
         // text = "Has [color=%positive%]+10%[/color] chance to hit against enemies that are [color=%status%]Wavering[/color] or [color=%status%]Breaking[/color], and [color=%positive%]20%[/color] against enemies that are [color=%status%]Fleeing[/color]"
         mode = "pattern"
         en = "Has [color=%positive%]+10%[/color] chance to hit against enemies that are [color=%status%]Wavering[/color] or [color=%status%]Breaking[/color], and [color=%positive%]20%[/color] against enemies that are [color=%status%]Fleeing[/color]"
-        ru = ""
+        ru = "Имеет [color=%positive%]+10%[/color] к шансу попадания по врагам в состоянии [color=%status%]Нерешителен[/color] или [color=%status%]Сломлен[/color] и [color=%positive%]20%[/color] — по врагам в состоянии [color=%status%]Отступает[/color]"
     }
     // context: legend_cull_skill.getTooltip.ret.extend().text
     {
         // text = "Reduce the damage mitigated from block by [color=%negative%]50%[/color] against enemies that are [color=%status%]Wavering[/color] or [color=%status%]Breaking[/color], and [color=%positive%]100%[/color] against enemies that are [color=%status%]Fleeing[/color]"
         mode = "pattern"
         en = "Reduce the damage mitigated from block by [color=%negative%]50%[/color] against enemies that are [color=%status%]Wavering[/color] or [color=%status%]Breaking[/color], and [color=%positive%]100%[/color] against enemies that are [color=%status%]Fleeing[/color]"
-        ru = ""
+        ru = "Снижает поглощаемый блоком урон на [color=%negative%]50%[/color] против врагов в состоянии [color=%status%]Нерешителен[/color] или [color=%status%]Сломлен[/color] и на [color=%positive%]100%[/color] — против врагов в состоянии [color=%status%]Отступает[/color]"
     }
     // FILE: scripts\skills\actives\legend_curseofyears_skill.nut
     // context: legend_curseofyears_skill.create.m.Description
     {
         en = "This curse gives the victim a glimpse of their own mortality, briefly aging them. Imagining itself with an infirm body of advanced age, the afflicted believes it is no longer capable of youthful exertions."
-        ru = ""
+        ru = "Это проклятие даёт жертве проблеск собственной смертности, ненадолго состаривая её. Вообразив себя в немощном теле глубокой старости, она верит, что уже не способна на юношеские усилия."
     }
     // context: legend_curseofyears_skill.getTooltip.ret.text
     {
         en = "The damage being applied in next turn has a [color=%positive%]17%[/color] chance to cause a wound. An additional stack is added in each turn, to a maximum of [color=%positive%]83%[/color]. The damage pierces armor."
-        ru = ""
+        ru = "Урон, который будет нанесён в следующем ходу, имеет [color=%positive%]17%[/color] шанс нанести травму. С каждым ходом добавляется ещё один заряд, максимум до [color=%positive%]83%[/color]. Урон пробивает броню."
     }
     // context: legend_curseofyears_skill.getTooltip.ret.text
     {
         en = "Before damage is applied, the target has a [color=%damage%]30%[/color] chance to break the effect."
-        ru = ""
+        ru = "Перед нанесением урона у цели есть [color=%damage%]30%[/color] шанс сбросить эффект."
     }
     // context: legend_curseofyears_skill.getTooltip.ret.text
     {
         en = "Decrepify has a cooldown of [color=%damage%]4[/color] turns."
-        ru = ""
+        ru = "Перезарядка 'Одряхления' составляет [color=%damage%]4[/color] хода."
     }
     // context: legend_curseofyears_skill.onDelayedEffect.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(target) + " Died over time");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(target)> Died over time"
-        ru = ""
+        en = "<target:str_tag> Died over time"
+        ru = "<target> погибает со временем"
     }
     // FILE: scripts\skills\actives\legend_death_touch_skill.nut
     // context: legend_death_touch_skill.create.m.Description
     {
         en = "Your fingers turn ghostly and pass through steel and flesh, tearing at the soul of your victim. Uses Melee Skill to hit."
-        ru = ""
+        ru = "Ваши пальцы становятся призрачными и проходят сквозь сталь и плоть, разрывая душу жертвы. Для попадания используется навык ближнего боя."
     }
     // context: legend_death_touch_skill.create.m.KilledString
     {
         en = "Frightened to death"
-        ru = ""
+        ru = "Запуган до смерти"
     }
     // context: legend_death_touch_skill.getTooltip.ret.push().text
     {
         en = "Damage scales with current initiative and ignores armour."
-        ru = ""
+        ru = "Урон зависит от текущей инициативы и игнорирует броню."
     }
     // FILE: scripts\skills\actives\legend_debilitate_skill.nut
     // context: legend_debilitate_skill.create.m.Description
     {
         en = "Deliver a biting strike that leaves your opponent weakened."
-        ru = ""
+        ru = "Наносит хлёсткий удар, оставляющий противника ослабленным."
     }
     // context: legend_debilitate_skill.getTooltip.ret.push().text
     {
         // text = "Inflicts [color=%status%]Debilitated[/color] for 2 turns"
         mode = "pattern"
         en = "Inflicts [color=%status%]Debilitated[/color] for 2 turns"
-        ru = ""
+        ru = "Накладывает [color=%status%]Ослаблен[/color] на 2 хода"
     }
     // FILE: scripts\skills\actives\legend_demon_hound_bite_skill.nut
     // context: legend_demon_hound_bite_skill.create.m.KilledString
     {
         en = "Drained of life"
-        ru = ""
+        ru = "Лишён жизни"
     }
     // context: legend_demon_hound_bite_skill.onTargetHit.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_targetEntity) + " spirit is being drained");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_targetEntity)> spirit is being drained"
-        ru = ""
+        en = "<target:str_tag> spirit is being drained"
+        ru = "Из <target> вытягивают дух"
     }
     // FILE: scripts\skills\actives\legend_donkey_kick_skill.nut
     // context: legend_donkey_kick_skill.create.m.Description
     {
         en = "The main attack of a donkey, more for defense than attack. Maximum damage is the average of your hitpoints and initiative minus 90."
-        ru = ""
+        ru = "Основная атака осла, скорее для защиты, чем для нападения. Максимальный урон равен среднему арифметическому ваших ОЗ и инициативы за вычетом 90."
     }
     // context: legend_donkey_kick_skill.create.m.KilledString
     {
         en = "Kicked to death"
-        ru = ""
+        ru = "Забит копытами"
     }
     // FILE: scripts\skills\actives\legend_double_swing_skill.nut
     // context: legend_double_swing_skill.create.m.Description
     {
         en = "Swing both weapons in a wide arc. The right tile is hit by the main hand, the left tile by the off hand, and the middle tile by both weapons."
-        ru = ""
+        ru = "Сделайте взмах обеими руками широкой дугой. По правой клетке бьёт оружие в основной руке, по левой — во второй, а по средней — оба оружия."
     }
     // context: legend_double_swing_skill.getTooltip.ret.push().text
     {
         // text = "Mainhand attack: [color=%skill%]" + mhSkill.getName() + "[/color]"
         mode = "pattern"
-        en = "Mainhand attack: [color=%skill%]<mhSkill.getName()>[/color]"
-        ru = ""
+        en = "Mainhand attack: [color=%skill%]<skill:str>[/color]"
+        ru = "Атака основной рукой: [color=%skill%]<skill:t>[/color]"
     }
     // context: legend_double_swing_skill.getTooltip.ret.push().text
     {
         // text = "Offhand attack: [color=%skill%]" + ohSkill.getName() + "[/color]"
         mode = "pattern"
-        en = "Offhand attack: [color=%skill%]<ohSkill.getName()>[/color]"
-        ru = ""
+        en = "Offhand attack: [color=%skill%]<skill:str>[/color]"
+        ru = "Атака второй рукой: [color=%skill%]<skill:t>[/color]"
     }
     // FILE: scripts\skills\actives\legend_draining_touch_skill.nut
     // context: legend_draining_touch_skill.create.m.Description
     {
         en = "Siphon the life force from your foe to yourself - replenishing your health and diminishing theirs.\n\nIt will never kill your victim and you can't draw more health than you are missing. Damage drops off over distance and uses Melee Skill to hit."
-        ru = ""
+        ru = "Вытягивает жизненные силы врага и переносит их на вас, восполняя ваши ОЗ и уменьшая его собственные.\n\nЭто никогда не убьёт жертву, и вы не можете вытянуть больше ОЗ, чем вам не хватает. Урон падает с расстоянием; для попадания используется навык ближнего боя."
     }
     // context: legend_draining_touch_skill.getTooltip.text
     {
         en = "Siphons up to [color=%damage%]30%[/color] of targets health to you. Drops by [color=%negative%]5%[/color] for each tile distance."
-        ru = ""
+        ru = "Вытягивает до [color=%damage%]30%[/color] ОЗ цели в вашу пользу. Снижается на [color=%negative%]5%[/color] за каждую клетку расстояния."
     }
     // context: legend_draining_touch_skill.getTooltip.text
     {
         en = "cannot exceed tbd."
-        ru = ""
+        ru = "не может превышать установленный предел."
     }
     // FILE: scripts\skills\actives\legend_drink_beer_skill.nut
     // context: legend_drink_beer_skill.create.m.Description
     {
         en = "Give to an adjacent ally or drink beer to get buzzed, or drunk if already buzzed, or sick if already drunk. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot."
-        ru = ""
+        ru = "Дайте соседнему союзнику или выпейте пива, чтобы захмелеть; если уже захмелели — опьянеете, а если уже пьяны — заболеете. Нельзя использовать, пока персонаж находится в ближнем бою; у того, кто получает предмет, должна быть свободная ячейка сумки."
     }
     // context: legend_drink_beer_skill.tacticalLogDrink
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " drinks beer";
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> drinks beer"
-        ru = ""
+        en = "<user:str_tag> drinks beer"
+        ru = "<user> пьёт пиво"
     }
     // context: legend_drink_beer_skill.tacticalLogGive
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " gives beer to " + ::Const.UI.getColorizedEntityName(_target);
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> gives beer to <::Const.UI.getColorizedEntityName(_target)>"
-        ru = ""
+        en = "<user:str_tag> gives beer to <target:str_tag>"
+        ru = "<user> даёт пиво <target>"
     }
     // FILE: scripts\skills\actives\legend_drink_heartwood_sap_skill.nut
     // context: legend_drink_heartwood_sap_skill.create.m.Description
     {
         en = "Give to an adjacent ally or drink yourself a flask of heartwood sap that promises to render someone indomitable for three turns. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot."
-        ru = ""
+        ru = "Дайте соседнему союзнику или выпейте сами флягу с соком сердцевинного дерева, обещающую сделать кого угодно несгибаемым на три хода. Нельзя использовать, пока персонаж находится в ближнем бою; у того, кто получает предмет, должна быть свободная ячейка сумки."
     }
     // context: legend_drink_heartwood_sap_skill.getTooltip.ret.text
     {
         en = "Grants perfect focus, halving the action point costs of all skills for three turns."
-        ru = ""
+        ru = "Даёт идеальную сосредоточенность, вдвое снижая затраты ОД на все умения на три хода."
     }
     // context: legend_drink_heartwood_sap_skill.tacticalLogDrink
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " drinks Heartwood Sap";
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> drinks Heartwood Sap"
-        ru = ""
+        en = "<user:str_tag> drinks Heartwood Sap"
+        ru = "<user> пьёт сок сердцевинного дерева"
     }
     // context: legend_drink_heartwood_sap_skill.tacticalLogGive
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " gives Heartwood Sap to " + ::Const.UI.getColorizedEntityName(_target);
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> gives Heartwood Sap to <::Const.UI.getColorizedEntityName(_target)>"
-        ru = ""
+        en = "<user:str_tag> gives Heartwood Sap to <target:str_tag>"
+        ru = "<user> даёт сок сердцевинного дерева <target>"
     }
     // FILE: scripts\skills\actives\legend_drink_hexe_ichor_potion_skill.nut
     // context: legend_drink_hexe_ichor_potion_skill.create.m.Description
     {
         en = "Give to an adjacent ally or drink yourself a dubious hexen brew, granting health and fatigue, but poisoning you. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot."
-        ru = ""
+        ru = "Дайте соседнему союзнику или выпейте сами сомнительное варево ведьм, дающее ОЗ и выносливость, но отравляющее вас. Нельзя использовать, пока персонаж находится в ближнем бою; у того, кто получает предмет, должна быть свободная ячейка сумки."
     }
     // context: legend_drink_hexe_ichor_potion_skill.getTooltip.ret.text
     {
         en = "[color=%positive%]+20[/color] Fatigue Recovery per turn"
-        ru = ""
+        ru = "[color=%positive%]+20[/color] к восстановлению выносливости за ход"
     }
     // context: legend_drink_hexe_ichor_potion_skill.getTooltip.ret.text
     {
         en = "[color=%positive%]+20[/color] Health Recovery per turn"
-        ru = ""
+        ru = "[color=%positive%]+20[/color] к восстановлению ОЗ за ход"
     }
     // context: legend_drink_hexe_ichor_potion_skill.getTooltip.ret.text
     {
         en = "Become [color=%negative%]poisoned[/color]"
-        ru = ""
+        ru = "Получаете эффект [color=%negative%]Отравлен[/color]"
     }
     // context: legend_drink_hexe_ichor_potion_skill.tacticalLogDrink
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " drinks Hexen Ichor Potion";
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> drinks Hexen Ichor Potion"
-        ru = ""
+        en = "<user:str_tag> drinks Hexen Ichor Potion"
+        ru = "<user> пьёт зелье из ихора ведьмы"
     }
     // context: legend_drink_hexe_ichor_potion_skill.tacticalLogGive
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " gives Hexen Ichor Potion to " + ::Const.UI.getColorizedEntityName(_target);
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> gives Hexen Ichor Potion to <::Const.UI.getColorizedEntityName(_target)>"
-        ru = ""
+        en = "<user:str_tag> gives Hexen Ichor Potion to <target:str_tag>"
+        ru = "<user> даёт зелье из ихора ведьмы <target>"
     }
     // FILE: scripts\skills\actives\legend_drink_liquor_skill.nut
     // context: legend_drink_liquor_skill.create.m.Description
     {
         en = "Give to an adjacent ally or drink liquor to get warmed, or drunk if already warmed, or sick if already drunk. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot."
-        ru = ""
+        ru = "Дайте соседнему союзнику или выпейте крепкого алкоголя, чтобы согреться; если уже согрелись — опьянеете, а если уже пьяны — заболеете. Нельзя использовать, пока персонаж находится в ближнем бою; у того, кто получает предмет, должна быть свободная ячейка сумки."
     }
     // context: legend_drink_liquor_skill.tacticalLogDrink
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " drinks liquor";
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> drinks liquor"
-        ru = ""
+        en = "<user:str_tag> drinks liquor"
+        ru = "<user> пьёт крепкий алкоголь"
     }
     // context: legend_drink_liquor_skill.tacticalLogGive
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " gives liquor to " + ::Const.UI.getColorizedEntityName(_target);
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> gives liquor to <::Const.UI.getColorizedEntityName(_target)>"
-        ru = ""
+        en = "<user:str_tag> gives liquor to <target:str_tag>"
+        ru = "<user> даёт крепкий алкоголь <target>"
     }
     // FILE: scripts\skills\actives\legend_drink_mead_skill.nut
     // context: legend_drink_mead_skill.create.m.Description
     {
         en = "Give to an adjacent ally or drink mead to get warmed, or drunk if already warmed, or sick if already drunk. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot."
-        ru = ""
+        ru = "Дайте соседнему союзнику или выпейте медовухи, чтобы согреться; если уже согрелись — опьянеете, а если уже пьяны — заболеете. Нельзя использовать, пока персонаж находится в ближнем бою; у того, кто получает предмет, должна быть свободная ячейка сумки."
     }
     // context: legend_drink_mead_skill.tacticalLogDrink
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " drinks mead";
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> drinks mead"
-        ru = ""
+        en = "<user:str_tag> drinks mead"
+        ru = "<user> пьёт медовуху"
     }
     // context: legend_drink_mead_skill.tacticalLogGive
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " gives mead to " + ::Const.UI.getColorizedEntityName(_target);
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> gives mead to <::Const.UI.getColorizedEntityName(_target)>"
-        ru = ""
+        en = "<user:str_tag> gives mead to <target:str_tag>"
+        ru = "<user> даёт медовуху <target>"
     }
     // FILE: scripts\skills\actives\legend_drink_skin_ghoul_blood_skill.nut
     // context: legend_drink_skin_ghoul_blood_skill.create.m.Description
     {
         en = "Give to an adjacent ally or drink yourself a flask of skin ghoul blood that promises to knit wounds and heal damaged flesh. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot."
-        ru = ""
+        ru = "Дайте соседнему союзнику или выпейте сами флягу с кровью бледного упыря, обещающую затянуть раны и исцелить повреждённую плоть. Нельзя использовать, пока персонаж находится в ближнем бою; у того, кто получает предмет, должна быть свободная ячейка сумки."
     }
     // context: legend_drink_skin_ghoul_blood_skill.getTooltip.ret.text
     {
         // text = "[color=%positive%]+ " + healthAdded + "[/color] this turn"
         mode = "pattern"
-        en = "[color=%positive%]+ <healthAdded>[/color] this turn"
-        ru = ""
+        en = "[color=%positive%]+ <healthAdded:int>[/color] this turn"
+        ru = "[color=%positive%]+ <healthAdded>[/color] в этом ходу"
     }
     // context: legend_drink_skin_ghoul_blood_skill.tacticalLogDrink
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " drinks Skin Ghoul Potion";
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> drinks Skin Ghoul Potion"
-        ru = ""
+        en = "<user:str_tag> drinks Skin Ghoul Potion"
+        ru = "<user> пьёт зелье из бледного упыря"
     }
     // context: legend_drink_skin_ghoul_blood_skill.tacticalLogGive
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " gives Skin Ghoul Potion to " + ::Const.UI.getColorizedEntityName(_target);
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> gives Skin Ghoul Potion to <::Const.UI.getColorizedEntityName(_target)>"
-        ru = ""
+        en = "<user:str_tag> gives Skin Ghoul Potion to <target:str_tag>"
+        ru = "<user> даёт зелье из бледного упыря <target>"
     }
     // FILE: scripts\skills\actives\legend_drink_stollwurm_blood_skill.nut
     // context: legend_drink_stollwurm_blood_skill.create.m.Description
     {
         en = "Give to an adjacent ally or drink yourself a flask of stollwurm blood that promises to render someone indomitable for three turns. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot."
-        ru = ""
+        ru = "Дайте соседнему союзнику или выпейте сами флягу с кровью штолльвурма, обещающую сделать кого угодно несгибаемым на три хода. Нельзя использовать, пока персонаж находится в ближнем бою; у того, кто получает предмет, должна быть свободная ячейка сумки."
     }
     // context: legend_drink_stollwurm_blood_skill.getTooltip.ret.text
     {
         en = "grants 50% damage reduction, and immunity to stun, grab and knockback for three turns"
-        ru = ""
+        ru = "Дарует снижение получаемого урона на 50%, а также иммунитет к оглушению, захвату и отбрасыванию на три хода."
     }
     // context: legend_drink_stollwurm_blood_skill.tacticalLogDrink
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " drinks Stollwurm Blood";
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> drinks Stollwurm Blood"
-        ru = ""
+        en = "<user:str_tag> drinks Stollwurm Blood"
+        ru = "<user> пьёт кровь штолльвурма"
     }
     // context: legend_drink_stollwurm_blood_skill.tacticalLogGive
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " gives Stollwurm Blood to " + ::Const.UI.getColorizedEntityName(_target);
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> gives Stollwurm Blood to <::Const.UI.getColorizedEntityName(_target)>"
-        ru = ""
+        en = "<user:str_tag> gives Stollwurm Blood to <target:str_tag>"
+        ru = "<user> даёт кровь штолльвурма <target>"
     }
     // FILE: scripts\skills\actives\legend_drink_wine_skill.nut
     // context: legend_drink_wine_skill.create.m.Description
     {
         en = "Give to an adjacent ally or drink wine to get tipsy, or drunk if already tipsy, or sick if already drunk. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot."
-        ru = ""
+        ru = "Дайте соседнему союзнику или выпейте вина, чтобы захмелеть; если уже захмелели — опьянеете, а если уже пьяны — заболеете. Нельзя использовать, пока персонаж находится в ближнем бою; у того, кто получает предмет, должна быть свободная ячейка сумки."
     }
     // context: legend_drink_wine_skill.tacticalLogDrink
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " drinks wine";
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> drinks wine"
-        ru = ""
+        en = "<user:str_tag> drinks wine"
+        ru = "<user> пьёт вино"
     }
     // context: legend_drink_wine_skill.tacticalLogGive
     {
         // return ::Const.UI.getColorizedEntityName(_user) + " gives wine to " + ::Const.UI.getColorizedEntityName(_target);
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> gives wine to <::Const.UI.getColorizedEntityName(_target)>"
-        ru = ""
+        en = "<user:str_tag> gives wine to <target:str_tag>"
+        ru = "<user> даёт вино <target>"
     }
     // FILE: scripts\skills\actives\legend_enraged_hyena_bite_skill.nut
     // context: legend_enraged_hyena_bite_skill.create.m.Description
     {
         en = "A vicious leaping bite usable up to two tiles between the hyena and its prey. The hyena leaps into the gap to bite; on a hit it instantly retreats to its original position while dragging the victim, locking them adjacent and immobilized until the hyena is struck in melee."
-        ru = ""
+        ru = "Свирепый прыжковый укус, применимый на расстоянии до двух клеток между гиеной и её добычей. Гиена прыгает в промежуток, чтобы укусить; при попадании она мгновенно отступает на исходную позицию, увлекая жертву за собой, приковывая её к себе и обездвиживая, пока гиену не ударят в ближнем бою."
     }
     // context: legend_enraged_hyena_bite_skill.create.m.KilledString
     {
         en = "Mauled to death"
-        ru = ""
+        ru = "Растерзан до смерти"
     }
     // context: legend_enraged_hyena_bite_skill.getTooltip.tooltip.push().text
     {
         en = "Usable up to two tiles away if the middle tiles are empty (height difference up to 1 allowed)"
-        ru = ""
+        ru = "Можно использовать на расстоянии до двух клеток, если промежуточные клетки пусты (допускается перепад высоты до 1)"
     }
     // context: legend_enraged_hyena_bite_skill.getTooltip.tooltip.push().text
     {
         en = "On hit: retreats and drags the target away, immobilizing them"
-        ru = ""
+        ru = "При попадании: отступает, увлекая цель за собой и обездвиживая её"
     }
     // context: legend_enraged_hyena_bite_skill.getTooltip.tooltip.push().text
     {
         en = "Target defenses are halved while held"
-        ru = ""
+        ru = "Защита цели снижается вдвое, пока она удерживается"
     }
     // context: legend_enraged_hyena_bite_skill.getTooltip.tooltip.push().text
     {
         en = "A melee hit on the hyena frees the victim"
-        ru = ""
+        ru = "Удар по гиене в ближнем бою освобождает жертву"
     }
     // context: legend_enraged_hyena_bite_skill.formatTile
     // en = "(x=<_t.X> y=<_t.Y>)"  // отладочный лог
@@ -97290,843 +97285,843 @@ local pairs = [
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_actor) + " leaps towards " + ::Const.UI.getColorizedEntityName(target));
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_actor)> leaps towards <::Const.UI.getColorizedEntityName(target)>"
-        ru = ""
+        en = "<actor:str_tag> leaps towards <target:str_tag>"
+        ru = "<actor> прыгает к <target>"
     }
     // context: legend_enraged_hyena_bite_skill.onDragStart.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_tag.actor) + " drags " + ::Const.UI.getColorizedEntityName(_tag.target) + " back!");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_tag.actor)> drags <::Const.UI.getColorizedEntityName(_tag.target)> back!"
-        ru = ""
+        en = "<actor:str_tag> drags <target:str_tag> back!"
+        ru = "<actor> тащит <target> назад!"
     }
     // FILE: scripts\skills\actives\legend_entice_skill.nut
     // context: legend_entice_skill.create.m.Description
     {
         en = "With a trick of the light, captivate your target in such a way that they can't help but approach you."
-        ru = ""
+        ru = "Игрой света очаровывает цель так, что та не может не приблизиться к вам."
     }
     // context: legend_entice_skill.getTooltip.ret.push().text
     {
         en = "Has a range of [color=%positive%]9[/color] tiles"
-        ru = ""
+        ru = "Дальность — [color=%positive%]9[/color] клеток"
     }
     // context: legend_entice_skill.getTooltip.ret.push().text
     {
         en = "Has [color=%positive%]+10%[/color] chance to hit"
-        ru = ""
+        ru = "Даёт [color=%positive%]+10%[/color] к шансу попадания"
     }
     // context: legend_entice_skill.onUse.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(_user) + " uses " + this.getName() + " on " + ::Const.UI.getColorizedEntityName(target) + (rolled > chance ? " and fails" : " and succeeds") + " (Chance: " + chance + ", Rolled: " + rolled + ")");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> uses <this.getName()> on <::Const.UI.getColorizedEntityName(target)> and fails (Chance: <chance>, Rolled: <rolled>)"
-        ru = ""
+        en = "<user:str_tag> uses <skill:str> on <target:str_tag> and fails (Chance: <chance:int>, Rolled: <rolled:int>)"
+        ru = "<user> использует <skill:t> на <target> и терпит неудачу (Шанс: <chance>, Бросок: <rolled>)"
     }
     // context: legend_entice_skill.onUse.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(_user) + " uses " + this.getName() + " on " + ::Const.UI.getColorizedEntityName(target) + (rolled > chance ? " and fails" : " and succeeds") + " (Chance: " + chance + ", Rolled: " + rolled + ")");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> uses <this.getName()> on <::Const.UI.getColorizedEntityName(target)> and succeeds (Chance: <chance>, Rolled: <rolled>)"
-        ru = ""
+        en = "<user:str_tag> uses <skill:str> on <target:str_tag> and succeeds (Chance: <chance:int>, Rolled: <rolled:int>)"
+        ru = "<user> использует <skill:t> на <target> и добивается успеха (Шанс: <chance>, Бросок: <rolled>)"
     }
     // context: legend_entice_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(target) + " has nowhere to be pulled to");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(target)> has nowhere to be pulled to"
-        ru = ""
+        en = "<target:str_tag> has nowhere to be pulled to"
+        ru = "<target> некуда притянуть"
     }
     // context: legend_entice_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(target) + " cannot be moved");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(target)> cannot be moved"
-        ru = ""
+        en = "<target:str_tag> cannot be moved"
+        ru = "<target> невозможно сдвинуть"
     }
     // context: legend_entice_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " hooks in " + ::Const.UI.getColorizedEntityName(target));
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> hooks in <::Const.UI.getColorizedEntityName(target)>"
-        ru = ""
+        en = "<user:str_tag> hooks in <target:str_tag>"
+        ru = "<user> цепляет <target> крюком"
     }
     // FILE: scripts\skills\actives\legend_evasion_skill.nut
     // context: legend_evasion_skill.create.m.Description
     {
         en = "%name% will move safely through any Zone of Control without incurring any free attacks and the first attack done against you will be automatically evaded. Can only be used if your total armor weight is 30 or less."
-        ru = ""
+        ru = "%name% безопасно пройдёт через любую зону контроля, не вызывая внезапных атак, а первая атака по вам будет автоматически уклонена. Можно использовать, только если общий вес вашей брони не превышает 30."
     }
     // FILE: scripts\skills\actives\legend_exsanguinate_skill.nut
     // context: legend_exsanguinate_skill.create.m.Description
     {
         en = "A strike that will punish a bleeding or poisoned opponent."
-        ru = ""
+        ru = "Удар, карающий истекающего кровью или отравленного противника."
     }
     // context: legend_exsanguinate_skill.getTooltip.ret.push().text
     {
         // text = "Instantly triggers every [color=%status%]Bleed[/color], [color=%status%]Graze[/color] or damaging [color=%status%]Poison[/color] upon hitting your target"
         mode = "pattern"
         en = "Instantly triggers every [color=%status%]Bleed[/color], [color=%status%]Graze[/color] or damaging [color=%status%]Poison[/color] upon hitting your target"
-        ru = ""
+        ru = "При попадании по цели мгновенно запускает все эффекты [color=%status%]Кровотечение[/color], [color=%status%]Кровотечение от царапин[/color] или наносящий урон [color=%status%]Яд[/color]"
     }
     // FILE: scripts\skills\actives\legend_falcon_skill.nut
     // context: legend_falcon_skill.create.m.Description
     {
         en = "Use your falcon to gain vision of the surrounding 12 tiles for the duration of the current round. Can be used once per battle."
-        ru = ""
+        ru = "Используйте сокола, чтобы получить обзор 12 окружающих клеток на время текущего раунда. Можно использовать один раз за бой."
     }
     // FILE: scripts\skills\actives\legend_firefield_skill.nut
     // context: legend_firefield_skill.create.m.Description
     {
         en = "Unleash a raging inferno at the target location that burns all beings, damaging them twice."
-        ru = ""
+        ru = "Обрушьте на выбранное место яростное пламя, которое сжигает всех существ и наносит им двойной урон."
     }
     // context: legend_firefield_skill.getTooltip.ret.extend().text
     {
         // text = "Has a range of [color=%positive%]" + this.getMaxRange() + "[/color] tiles on even ground"
         mode = "pattern"
-        en = "Has a range of [color=%positive%]<this.getMaxRange()>[/color] tiles on even ground"
-        ru = ""
+        en = "Has a range of [color=%positive%]<range:int>[/color] tiles on even ground"
+        ru = "Дальность — [color=%positive%]<range>[/color] клеток на ровной поверхности"
     }
     // context: legend_firefield_skill.getTooltip.ret.extend().text
     {
         en = "Sets the target tile and the [color=%positive%]6[/color] tiles around it ablaze, burning anyone inside twice for [color=%damage%]15[/color] - [color=%damage%]30[/color] damage each"
-        ru = ""
+        ru = "Поджигает выбранную клетку и [color=%positive%]6[/color] клеток вокруг неё; все внутри горят дважды, получая по [color=%damage%]15[/color] - [color=%damage%]30[/color] урона каждый раз."
     }
     // context: legend_firefield_skill.getTooltip.ret.extend().text
     {
         // text = "The fire burns for [color=%positive%]" + this.m.FireDuration + "[/color] rounds, burning anyone who ends their turn inside it again"
         mode = "pattern"
-        en = "The fire burns for [color=%positive%]<this.m.FireDuration>[/color] rounds, burning anyone who ends their turn inside it again"
-        ru = ""
+        en = "The fire burns for [color=%positive%]<duration:int>[/color] rounds, burning anyone who ends their turn inside it again"
+        ru = "Огонь горит [color=%positive%]<duration>[/color] раунда; всякий, кто заканчивает в нём ход, снова получает ожог."
     }
     // context: legend_firefield_skill.getTooltip.ret.extend().text
     {
         en = "Burns allies as well as enemies"
-        ru = ""
+        ru = "Обжигает как союзников, так и врагов"
     }
     // FILE: scripts\skills\actives\legend_flagellate_skill.nut
     // context: legend_flagellate_skill.create.m.Description
     {
         en = "Lash out to apply three stacks of bleeding damage at once. Quite ineffective against armor."
-        ru = ""
+        ru = "Хлестните, чтобы сразу наложить три слоя кровотечения. Довольно неэффективно против брони."
     }
     // context: legend_flagellate_skill.create.m.KilledString
     {
         en = "Flaggelated to death"
-        ru = ""
+        ru = "Захлёстан до смерти"
     }
     // context: legend_flagellate_skill.getTooltip.ret.push().text
     {
         // text = "Has a range of [color=%positive%]1" + "[/color] tile"
         en = "Has a range of [color=%positive%]1[/color] tile"
-        ru = ""
+        ru = "Дальность — [color=%positive%]1[/color] клетка"
     }
     // context: legend_flagellate_skill.getTooltip.ret.push().text
     {
         // text = "Inflicts 3 bleeds each dealing a stacking [color=%damage%]" + dmg + "[/color] bleeding damage per turn, for 2 turns"
         mode = "pattern"
-        en = "Inflicts 3 bleeds each dealing a stacking [color=%damage%]<dmg>[/color] bleeding damage per turn, for 2 turns"
-        ru = ""
+        en = "Inflicts 3 bleeds each dealing a stacking [color=%damage%]<dmg:int>[/color] bleeding damage per turn, for 2 turns"
+        ru = "Накладывает 3 кровотечения на 2 хода; каждое наносит [color=%damage%]<dmg>[/color] урона кровотечением в ход, и урон складывается."
     }
     // FILE: scripts\skills\actives\legend_flogging_skill.nut
     // context: legend_flogging_skill.create.m.Description
     {
         en = "Whip the flesh of someone nearby to inflict a slow bleed."
-        ru = ""
+        ru = "Ударьте хлыстом по плоти кого-нибудь поблизости, чтобы вызвать медленное кровотечение."
     }
     // context: legend_flogging_skill.create.m.KilledString
     {
         en = "Flogged"
-        ru = ""
+        ru = "Захлёстан"
     }
     // context: legend_flogging_skill.getTooltip.ret.push().text
     {
         en = "Flog up to three targets, inflicting a bleed of 2 damage per turn over 5 turns"
-        ru = ""
+        ru = "Хлещет до трёх целей, накладывая кровотечение: 2 урона в ход на 5 ходов."
     }
     // context: legend_flogging_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " flogged " + ::Const.UI.getColorizedEntityName(nextTile.getEntity()) + " leaving them bleeding");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> flogged <::Const.UI.getColorizedEntityName(nextTile.getEntity())> leaving them bleeding"
-        ru = ""
+        en = "<user:str_tag> flogged <target:str_tag> leaving them bleeding"
+        ru = "<user> хлещет <target>, оставляя истекать кровью"
     }
     // FILE: scripts\skills\actives\legend_flourish_skill.nut
     // context: legend_flourish_skill.create.m.Description
     {
         en = "Prepare to show your enemies a dazzling display of swordsmanship."
-        ru = ""
+        ru = "Приготовьтесь показать врагам ослепительное мастерство фехтования."
     }
     // context: legend_flourish_skill.getTooltip.text
     {
         en = "[color=%positive%]+75%[/color] Fatigue cost of all attack skills"
-        ru = ""
+        ru = "[color=%positive%]+75%[/color] к затратам выносливости всех атакующих умений"
     }
     // context: legend_flourish_skill.getTooltip.text
     {
         en = "[color=%positive%]+1[/color] Action Point cost of all attack skills"
-        ru = ""
+        ru = "[color=%positive%]+1[/color] к затратам ОД всех атакующих умений"
     }
     // context: legend_flourish_skill.getTooltip.text
     {
         en = "Chance on each attack equal to [color=%positive%]50%[/color] of the positive Initiative difference between you and the target to completely ignore the target's armor"
-        ru = ""
+        ru = "Шанс полностью игнорировать броню при каждой атаке равен [color=%positive%]50%[/color] от положительной разницы инициативы между вами и целью."
     }
     // context: legend_flourish_skill.getTooltip.text
     {
         en = "If your Initiative is higher than the target's, any attack that inflicts damage to Hitpoints triggers a morale check for the opponent with a penalty equal to [color=%negative%]20%[/color] of the Initiative difference between you and the target"
-        ru = ""
+        ru = "Если ваша инициатива выше, чем у цели, любая атака, наносящая урон по ОЗ, вынуждает противника пройти проверку боевого духа со штрафом, равным [color=%negative%]20%[/color] от разницы инициативы между вами и целью."
     }
     // FILE: scripts\skills\actives\legend_flowing_slash_skill.nut
     // context: legend_flowing_slash_skill.create.m.Description
     {
         en = "A skillful slash that easily flows into another attack."
-        ru = ""
+        ru = "Искусный разрез, который легко перетекает в другую атаку."
     }
     // context: legend_flowing_slash_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%positive%]%_chance%%[/color] chance to reroll a missed attack"
-        ru = ""
+        ru = "Имеет [color=%positive%]%_chance%%[/color] шанс перебросить промах."
     }
     // FILE: scripts\skills\actives\legend_full_draw_skill.nut
     // context: legend_full_draw_skill.create.m.Description
     {
         en = "Take full advantage of the draw weight of your bow to deliver a devastating and accurate shot. Will target a zone around the target and if the tile is empty it'll pick a random tile from those around it. Can not be used while engaged in melee."
-        ru = ""
+        ru = "В полной мере используйте силу натяжения лука для сокрушительного и точного выстрела. Нацеливается на область вокруг цели; если клетка пуста, выбирает случайную клетку из соседних с ней. Нельзя использовать, находясь в ближнем бою."
     }
     // context: legend_full_draw_skill.getTooltip.tooltip.push().text
     {
         en = "Aim at a tile and release an arrow with a delay"
-        ru = ""
+        ru = "Прицельтесь в клетку и выпустите стрелу с задержкой."
     }
     // context: legend_full_draw_skill.getTooltip.tooltip.push().text
     {
         en = "If the tile is empty, you will attack a random target from the surrounding tiles"
-        ru = ""
+        ru = "Если клетка пуста, вы атакуете случайную цель на соседних клетках."
     }
     // context: legend_full_draw_skill.getTooltip.tooltip.push().text
     {
         en = "Releases the shot on the following turn"
-        ru = ""
+        ru = "Выстрел произойдёт на следующем ходу."
     }
     // context: legend_full_draw_skill.getTooltip.tooltip.push().text
     {
         // text = (!::Tactical.isActive() || actor.isAbleToWait()) ? "Releases the shot at the end of the current round of combat": "Releases the shot at the beginning of your next turn",
         en = "Releases the shot at the end of the current round of combat"
-        ru = ""
+        ru = "Выстрел происходит в конце текущего раунда боя."
     }
     // context: legend_full_draw_skill.getTooltip.tooltip.push().text
     {
         // text = (!::Tactical.isActive() || actor.isAbleToWait()) ? "Releases the shot at the end of the current round of combat": "Releases the shot at the beginning of your next turn",
         en = "Releases the shot at the beginning of your next turn"
-        ru = ""
+        ru = "Выстрел происходит в начале вашего следующего хода."
     }
     // context: legend_full_draw_skill.onUse.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(_user) + " draws the bow to it's maximum and prepares a shot");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> draws the bow to it's maximum and prepares a shot"
-        ru = ""
+        en = "<user:str_tag> draws the bow to it's maximum and prepares a shot"
+        ru = "<user> натягивает лук до предела и готовится к выстрелу"
     }
     // FILE: scripts\skills\actives\legend_grapple_skill.nut
     // context: legend_grapple_skill.create.m.Description
     {
         en = "Grab, hold, and restrain a target, reducing their melee defense by 12 and initiative by 30% for 2 turns. A particularly lucky or skilled maneuver may disarm the opponent. One hand must be free to use."
-        ru = ""
+        ru = "Захватите, удерживайте и обездвижьте цель, снизив её защиту в ближнем бою на 12, а инициативу — на 30% на 2 хода. Особо удачный или умелый приём может обезоружить противника. Для применения одна рука должна быть свободна."
     }
     // context: legend_grapple_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%positive%]100%[/color] chance to grapple on a hit"
-        ru = ""
+        ru = "Имеет [color=%positive%]100%[/color] шанс захватить цель при попадании."
     }
     // context: legend_grapple_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%negative%]-20%[/color] chance to hit"
-        ru = ""
+        ru = "[color=%negative%]-20%[/color] к шансу попадания"
     }
     // context: legend_grapple_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%positive%]100%[/color] chance to disarm on a hit due to unarmed mastery"
-        ru = ""
+        ru = "Имеет [color=%positive%]100%[/color] шанс обезоружить при попадании благодаря мастерству рукопашного боя."
     }
     // context: legend_grapple_skill.getTooltip.ret.push().text
     {
         en = "Has [color=%positive%]+10%[/color] chance to hit due to unarmed mastery"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к шансу попадания благодаря мастерству рукопашного боя."
     }
     // context: legend_grapple_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%positive%]50%[/color] chance to disarm"
-        ru = ""
+        ru = "Имеет [color=%positive%]50%[/color] шанс обезоружить."
     }
     // context: legend_grapple_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " has grappled " + ::Const.UI.getColorizedEntityName(target) + " for two turns");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> has grappled <::Const.UI.getColorizedEntityName(target)> for two turns"
-        ru = ""
+        en = "<user:str_tag> has grappled <target:str_tag> for two turns"
+        ru = "<user> захватывает <target> на два хода"
     }
     // FILE: scripts\skills\actives\legend_gruesome_feast_skill.nut
     // context: legend_gruesome_feast_skill.create.m.Description
     {
         en = "Feast on a corpse to regain health and cure injuries. Will daze and disgust any ally within four tiles."
-        ru = ""
+        ru = "Пожрите труп, чтобы восстановить ОЗ и вылечить травмы. Все союзники в радиусе четырёх клеток получат эффект 'Выбит дух' и будут испытывать отвращение."
     }
     // context: legend_gruesome_feast_skill.onUse.a.worsenMood()
     {
         en = "Witnessed someone eat a corpse"
-        ru = ""
+        ru = "Видел, как кто-то ест труп"
     }
     // FILE: scripts\skills\actives\legend_gut_skill.nut
     // context: legend_gut_skill.create.m.Description
     {
         en = "A series of thrusts to the body made in quick succession meant to gut them like a fish. Depending on how many injuries the opponent has suffered the attacks will increase."
-        ru = ""
+        ru = "Серия быстрых колющих ударов в корпус, чтобы выпотрошить противника, как рыбу. Чем больше травм у цели, тем больше будет атак."
     }
     // context: legend_gut_skill.create.m.KilledString
     {
         en = "Spilled their guts"
-        ru = ""
+        ru = "Выпотрошен"
     }
     // context: legend_gut_skill.getTooltip.ret.extend().text
     {
         en = "Always hits the body"
-        ru = ""
+        ru = "Всегда попадает в корпус"
     }
     // context: legend_gut_skill.getTooltip.ret.extend().text
     {
         en = "Perform an additional attack for every injury on the target"
-        ru = ""
+        ru = "Наносит дополнительную атаку за каждую травму цели."
     }
     // FILE: scripts\skills\actives\legend_haftstrike_skill.nut
     // context: legend_haftstrike_skill.create.m.Description
     {
         en = "A swift strike with the weapon's haft. Not particularly effective, but offers versatility on heavy weapons. Becomes easier to use after successful hits from other skills in the same turn."
-        ru = ""
+        ru = "Быстрый удар древком оружия. Не особенно эффективен, но добавляет универсальности тяжёлому оружию. Становится проще в использовании после успешных попаданий другими умениями в том же ходу."
     }
     // context: legend_haftstrike_skill.create.m.KilledString
     {
         en = "Bashed"
-        ru = ""
+        ru = "Избит"
     }
     // FILE: scripts\skills\actives\legend_halberd_smite_skill.nut
     // context: legend_halberd_smite_skill.create.m.Description
     {
         en = "A slow overhead strike performed with full force to smash a target to bits."
-        ru = ""
+        ru = "Медленный удар сверху, нанесённый в полную силу, чтобы разнести цель на куски."
     }
     // context: legend_halberd_smite_skill.create.m.KilledString
     {
         en = "Chopped"
-        ru = ""
+        ru = "Разрублен"
     }
     // FILE: scripts\skills\actives\legend_halfsword_skill.nut
     // context: legend_halfsword_skill.create.m.Description
     {
         en = "A calculated attack with one hand firmly on the blade aiming in gaps of the armor. Ignores all armor but is harder to hit with and can not land critical hits for additional damage."
-        ru = ""
+        ru = "Расчётливая атака, при которой одна рука крепко держит клинок, а остриё целится в щели брони. Игнорирует всю броню, но ею сложнее попасть и невозможно нанести критические удары с дополнительным уроном."
     }
     // FILE: scripts\skills\actives\legend_harvest_skill.nut
     // context: legend_harvest_skill.create.m.Description
     {
         en = "A seemingly weak attack meant to finish off a wounded enemy."
-        ru = ""
+        ru = "Кажущаяся слабой атака, призванная добить раненого врага."
     }
     // context: legend_harvest_skill.getTooltip.ret.push().text
     {
         en = "Inflicts [color=%damage%]20%[/color] more damage for each injury on the target"
-        ru = ""
+        ru = "Наносит на [color=%damage%]20%[/color] больше урона за каждую травму цели."
     }
     // context: legend_harvest_skill.getTooltip.ret.push().text
     {
         en = "Killing your target will grant [color=%positive%]6[/color] Action Points"
-        ru = ""
+        ru = "Убийство цели даёт [color=%positive%]6[/color] очков действий."
     }
     // FILE: scripts\skills\actives\legend_heartseeker_skill.nut
     // context: legend_heartseeker_skill.create.m.Description
     {
         en = "Put your full weight in a thrust, targetting the enemy's weakpoints and inflicting terrible injuries."
-        ru = ""
+        ru = "Вложите всю тяжесть тела в выпад, целясь в слабые места врага и нанося ужасные травмы."
     }
     // context: legend_heartseeker_skill.create.m.KilledString
     {
         en = "Pierced"
-        ru = ""
+        ru = "Проткнут"
     }
     // FILE: scripts\skills\actives\legend_hew_skill.nut
     // context: legend_hew_skill.create.m.Description
     {
         en = "An overhead strike that bears the full force on the targets entire body."
-        ru = ""
+        ru = "Удар сверху, обрушивающий всю силу на всё тело цели."
     }
     // context: legend_hew_skill.create.m.KilledString
     {
         en = "Hewed"
-        ru = ""
+        ru = "Рассечён"
     }
     // context: legend_hew_skill.getTooltip.tooltip.push().text
     {
         en = "Hits both head and body"
-        ru = ""
+        ru = "Попадает и в голову, и в корпус"
     }
     // FILE: scripts\skills\actives\legend_hold_the_line_skill.nut
     // context: legend_hold_the_line_skill.create.m.Description
     {
         en = "Instruct your mercenaries to hold their ground! Grants the following bonuses to self and allies of your faction within 4 tiles."
-        ru = ""
+        ru = "Прикажите своим наёмникам держать позиции! Даёт следующие бонусы вам и союзникам вашей фракции в радиусе 4 клеток."
     }
     // context: legend_hold_the_line_skill.getTooltip.tooltip.extend().text
     {
         en = "Gain [color=%positive%]+10[/color] Melee Defense"
-        ru = ""
+        ru = "Получаете [color=%positive%]+10[/color] к защите в ближнем бою."
     }
     // context: legend_hold_the_line_skill.getTooltip.tooltip.extend().text
     {
         en = "Gain [color=%positive%]+10[/color] Ranged Defense"
-        ru = ""
+        ru = "Получаете [color=%positive%]+10[/color] к защите в дальнем бою."
     }
     // context: legend_hold_the_line_skill.getTooltip.tooltip.extend().text
     {
         en = "Receive only [color=%positive%]90%[/color] of any damage"
-        ru = ""
+        ru = "Получаете лишь [color=%positive%]90%[/color] любого урона."
     }
     // FILE: scripts\skills\actives\legend_holy_flame_skill.nut
     // context: legend_holy_flame_skill.create.m.Description
     {
         // this.m.Description = "Bless an area and apply hallowed ground over a 1-tile radius for " + ::Const.UI.getColorized("2", ::Const.UI.Color.PositiveValue) + " turns. The holy shall be sanctified when entering, the damned shall be consecrated.";
         mode = "pattern"
-        en = "Bless an area and apply hallowed ground over a 1-tile radius for <::Const.UI.getColorized(2, ::Const.UI.Color.PositiveValue)> turns. The holy shall be sanctified when entering, the damned shall be consecrated."
-        ru = ""
+        en = "Bless an area and apply hallowed ground over a 1-tile radius for <turns:int_tag> turns. The holy shall be sanctified when entering, the damned shall be consecrated."
+        ru = "Благословите область и наложите освящённую землю радиусом в 1 клетку на <turns> хода. При входе святые освящаются, а проклятые оскверняются."
     }
     // context: legend_holy_flame_skill.getTooltip.ret.extend().text
     {
         en = "Allies gain the Sanctified effect, becoming immune to injuries, bleeding, poison, and morale checks when taking damage"
-        ru = ""
+        ru = "Союзники получают эффект 'Освящённый', приобретая иммунитет к травмам, кровотечению, яду и проверкам боевого духа при получении урона."
     }
     // context: legend_holy_flame_skill.getTooltip.ret.extend().text
     {
         en = "Undead and Cultists gain the Consecrated effect, dealing damage to them each turn and removing their immunity to injuries, bleeding, and being poisoned"
-        ru = ""
+        ru = "Нежить и культисты получают эффект 'Осквернённый': он наносит им урон каждый ход и лишает их иммунитета к травмам, кровотечению и отравлению."
     }
     // context: legend_holy_flame_skill.getTooltip.ret.extend().text
     {
         en = "Undead are unable to resurrect in the area while the flame is active"
-        ru = ""
+        ru = "Нежить не может воскресать в этой области, пока горит пламя."
     }
     // FILE: scripts\skills\actives\legend_horse_charge_skill.nut
     // context: legend_horse_charge_skill.create.m.Description
     {
         en = "Push your mount forward with speed, ending in an impact that stuns an enemy."
-        ru = ""
+        ru = "Погоните скакуна вперёд на полной скорости, завершив рывок ударом, который оглушает врага."
     }
     // context: legend_horse_charge_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " pushes through " + ::Const.UI.getColorizedEntityName(target));
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> pushes through <::Const.UI.getColorizedEntityName(target)>"
-        ru = ""
+        en = "<user:str_tag> pushes through <target:str_tag>"
+        ru = "<user> прорывается через <target>"
     }
     // FILE: scripts\skills\actives\legend_horse_kick_skill.nut
     // context: legend_horse_kick_skill.create.m.Description
     {
         en = "The main attack of a horse, more for defense than attack. Maximum damage is the average of your hitpoints and initiative minus 90."
-        ru = ""
+        ru = "Основная атака лошади, больше для обороны, чем для нападения. Максимальный урон равен среднему от ваших ОЗ и инициативы минус 90."
     }
     // FILE: scripts\skills\actives\legend_horse_pirouette_skill.nut
     // context: legend_horse_pirouette_skill.create.m.Description
     {
         en = "Learning to turn quickly allows the rapid changes in direction required to leave a Zone of Control without triggering free attacks."
-        ru = ""
+        ru = "Умение быстро разворачиваться позволяет резко менять направление, необходимое для выхода из зоны контроля без провоцирования свободных атак."
     }
     // context: legend_horse_pirouette_skill.getTooltip.ret.push().text
     {
         en = "[color=%negative%]Can only be used when in an opponent's Zone of Control[/color]"
-        ru = ""
+        ru = "[color=%negative%]Можно использовать только находясь в зоне контроля противника[/color]"
     }
     // FILE: scripts\skills\actives\legend_improvised_strike_skill.nut
     // context: legend_improvised_strike_skill.create.m.Description
     {
         en = "Use the butt of your ranged weapon to hit the target. Not particularly damaging, but might get you out of a tricky situation."
-        ru = ""
+        ru = "Ударьте цель прикладом дальнобойного оружия. Не слишком эффективно, но может помочь выпутаться из затруднительной ситуации."
     }
     // context: legend_improvised_strike_skill.getTooltip.ret.extend().text
     {
         en = "Inflicts [color=%damage%]%_fatigue%[/color] extra fatigue"
-        ru = ""
+        ru = "Наносит дополнительно [color=%damage%]%_fatigue%[/color] урона по выносливости."
     }
     // context: legend_improvised_strike_skill.getTooltip.ret.extend().text
     {
         en = "Has a [color=%positive%]%_chance%%[/color] chance to [color=%effect%]Daze[/color] or [color=%effect%]Stagger[/color] on a hit and [color=%effect%]Stun[/color] on a hit to the head"
-        ru = ""
+        ru = "Имеет [color=%positive%]%_chance%%[/color] шанс при попадании [color=%effect%]выбить дух[/color] или [color=%effect%]пошатнуть[/color] цель, а при попадании в голову — [color=%effect%]оглушить[/color]."
     }
     // FILE: scripts\skills\actives\legend_incoming_skill.nut
     // context: legend_incoming_skill.create.m.Description
     {
         en = "This mercenary has received clear instructions to keep their head down, and is coordinating accordingly."
-        ru = ""
+        ru = "Этот наёмник получил чёткие указания не высовываться и соответствующим образом координирует действия."
     }
     // context: legend_incoming_skill.getTooltip.text
     {
         en = "[color=%positive%]+5[/color] ranged skill to all allies within [color=%positive%]4[/color] tiles for one turn"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к навыку дальнего боя всем союзникам в радиусе [color=%positive%]4[/color] клеток на один ход"
     }
     // context: legend_incoming_skill.getTooltip.text
     {
         en = "[color=%positive%]+5[/color] resolve to all allies within [color=%positive%]4[/color] tiles for one turn"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к решимости всем союзникам в радиусе [color=%positive%]4[/color] клеток на один ход"
     }
     // context: legend_incoming_skill.getTooltip.text
     {
         en = "[color=%positive%]+10[/color] ranged defence to all allies within [color=%positive%]4[/color] tiles for one turn"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к защите в дальнем бою всем союзникам в радиусе [color=%positive%]4[/color] клеток на один ход"
     }
     // FILE: scripts\skills\actives\legend_infatuate_skill.nut
     // context: legend_infatuate_skill.onDelayedEffect.::Time.scheduleEvent().::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(target) + " cannot be charmed");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(target)> cannot be charmed"
-        ru = ""
+        en = "<target:str_tag> cannot be charmed"
+        ru = "<target> нельзя очаровать"
     }
     // context: legend_infatuate_skill.onDelayedEffect.::Time.scheduleEvent().::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(target) + " is infatuated");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(target)> is infatuated"
-        ru = ""
+        en = "<target:str_tag> is infatuated"
+        ru = "<target> очарован"
     }
     // FILE: scripts\skills\actives\legend_inspire_skill.nut
     // context: legend_inspire_skill.create.m.Description
     {
         en = "You can do it! Inspire an ally to go to their limit and beyond, granting them additional Action Points. Targets can only be inspired once per turn."
-        ru = ""
+        ru = "У вас получится! Вдохновите союзника дойти до предела и превзойти его, даровав ему дополнительные очки действий. Каждую цель можно вдохновить только раз за ход."
     }
     // context: legend_inspire_skill.getTooltip.ret.text
     {
         en = "Grants the target 4 additional Action Points for their next turn."
-        ru = ""
+        ru = "Даёт цели 4 дополнительных очка действий на её следующий ход."
     }
     // FILE: scripts\skills\actives\legend_into_the_fray_skill.nut
     // context: legend_into_the_fray_skill.create.m.Description
     {
         en = "Charge at an enemy up to 2 tiles away, attacking them in the process."
-        ru = ""
+        ru = "Бросьтесь на врага, находящегося на расстоянии до 2 клеток, атакуя его по пути."
     }
     // context: legend_into_the_fray_skill.getTooltip.ret.extend().text
     {
         en = "Moves the user next to the target, ignoring Zone of Control"
-        ru = ""
+        ru = "Перемещает персонажа рядом с целью, игнорируя зону контроля."
     }
     // context: legend_into_the_fray_skill.getTooltip.ret.push().text
     {
         // text = "[color=" + ::Const.UI.Color.NegativeValue + "]Can not be used while rooted[/color]"
         mode = "pattern"
-        en = "[color=<::Const.UI.Color.NegativeValue>]Can not be used while rooted[/color]"
-        ru = ""
+        en = "[color=<color:word>]Can not be used while rooted[/color]"
+        ru = "[color=<color>]Нельзя использовать, пока вы опутаны корнями[/color]"
     }
     // context: legend_into_the_fray_skill.onTeleportDone.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_entity) + " charges and is repelled");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_entity)> charges and is repelled"
-        ru = ""
+        en = "<entity:str_tag> charges and is repelled"
+        ru = "<entity> бросается вперёд и получает отпор"
     }
     // FILE: scripts\skills\actives\legend_kick_skill.nut
     // context: legend_kick_skill.create.m.Description
     {
         en = "Kick a target to break their balance. The blow will inflict additional fatigue, stagger the target, and has a chance to inflict daze as well. Shieldwall, Spearwall, Return Favor, and Riposte will be canceled for a target that is successfully hit."
-        ru = ""
+        ru = "Пните цель, чтобы нарушить её равновесие. Удар нанесёт дополнительную усталость, пошатнёт цель, а также может выбить дух. При успешном попадании по цели отменяются 'Стена щитов', 'Стена копий', 'Ответный удар' и 'Рипост'."
     }
     // context: legend_kick_skill.getTooltip.ret.extend().text
     {
         en = "Has a [color=%positive%]%_dazeChance%[/color] chance to Daze on a hit"
-        ru = ""
+        ru = "Имеет [color=%positive%]%_dazeChance%[/color] шанс выбить дух при попадании"
     }
     // context: legend_kick_skill.getTooltip.ret.extend().text
     {
         en = "Inflicts [color=%damage%]%_fatigueDamage%[/color] Fatigue on hit"
-        ru = ""
+        ru = "Наносит [color=%damage%]%_fatigueDamage%[/color] урона по выносливости при попадании"
     }
     // context: legend_kick_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " struck a blow that leaves " + ::Const.UI.getColorizedEntityName(target) + " dazed");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> struck a blow that leaves <::Const.UI.getColorizedEntityName(target)> dazed"
-        ru = ""
+        en = "<user:str_tag> struck a blow that leaves <target:str_tag> dazed"
+        ru = "<user> наносит удар, оставляя <target> с выбитым духом"
     }
     // FILE: scripts\skills\actives\legend_launch_acid_flask_skill.nut
     // context: legend_launch_acid_flask_skill.create.m.Description
     {
         en = "Launch a flask of acid, with your slingstaff, towards a target, where it will shatter and spray its contents. The acid will slowly corrode away any armor of those hit - friend and foe alike."
-        ru = ""
+        ru = "Запустите из пращевого посоха колбу с кислотой в цель, где она разобьётся и разбрызгает содержимое. Кислота будет медленно разъедать броню всех, на кого попадёт, — и союзников, и врагов."
     }
     // context: legend_launch_acid_flask_skill.getTooltip.ret.push().text
     {
         en = "Reduces the target's armor by [color=%damage%]20%[/color] each turn for 3 turns."
-        ru = ""
+        ru = "Снижает броню цели на [color=%damage%]20%[/color] каждый ход в течение 3 ходов."
     }
     // context: legend_launch_acid_flask_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%damage%]33%[/color] chance to hit bystanders at the same or lower height level as well."
-        ru = ""
+        ru = "Имеет [color=%damage%]33%[/color] шанс также задеть окружающих на той же или более низкой высоте."
     }
     // context: legend_launch_acid_flask_skill.getTooltip.ret.push().text
     {
         en = "[color=%negative%]No ammo left in backpack[/color]"
-        ru = ""
+        ru = "[color=%negative%]В рюкзаке не осталось боеприпасов[/color]"
     }
     // FILE: scripts\skills\actives\legend_launch_daze_bomb_skill.nut
     // context: legend_launch_daze_bomb_skill.create.m.Description
     {
         en = "Launch a pot, with your slingstaff, filled with mysterious powders that react violently on impact to create a bright flash and loud bang, and will daze anyone close by - friend and foe alike"
-        ru = ""
+        ru = "Запустите из пращевого посоха горшок с таинственными порошками, которые при ударе бурно реагируют, создавая яркую вспышку и громкий хлопок и накладывая эффект 'Выбит дух' на всех поблизости — и на союзников, и на врагов."
     }
     // context: legend_launch_daze_bomb_skill.getTooltip.ret.push().text
     {
         en = "Give up to [color=%damage%]7[/color] targets the Dazed status effect for 2 turns"
-        ru = ""
+        ru = "Даёт до [color=%damage%]7[/color] целям эффект состояния 'Выбит дух' на 2 хода"
     }
     // FILE: scripts\skills\actives\legend_launch_fire_bomb_skill.nut
     // context: legend_launch_fire_bomb_skill.create.m.Description
     {
         en = "Ignite and launch, using your slingstaff, a pot filled with highly flammable liquids towards a target, where it will shatter and set the area ablaze. Anyone ending their turn inside the burning area will catch fire and take damage - friend and foe alike."
-        ru = ""
+        ru = "Подожгите и запустите из пращевого посоха горшок с легковоспламеняющейся жидкостью в цель, где он разобьётся и охватит область огнём. Всякий, кто заканчивает ход в горящей области, загорится и получит урон — и союзники, и враги."
     }
     // context: legend_launch_fire_bomb_skill.getTooltip.ret.extend().text
     {
         en = "Set an area of [color=%damage%]7[/color] tiles ablaze with fire for 2 rounds. Water and snow can not burn."
-        ru = ""
+        ru = "Поджигает область из [color=%damage%]7[/color] клеток на 2 раунда. Вода и снег не могут гореть."
     }
     // context: legend_launch_fire_bomb_skill.getTooltip.ret.extend().text
     {
         en = "Burns away existing tile effects like Smoke or Miasma"
-        ru = ""
+        ru = "Выжигает существующие эффекты клеток вроде дыма или миазмов."
     }
     // context: legend_launch_fire_bomb_skill.getTooltip.ret.extend().text
     {
         en = "This damage shown only occurs when an enemy ends turn inside of the area, it does not affect the enemy when thrown"
-        ru = ""
+        ru = "Указанный урон наносится только тогда, когда враг заканчивает ход внутри области; при броске он не получает урона."
     }
     // FILE: scripts\skills\actives\legend_launch_holy_water_skill.nut
     // context: legend_launch_holy_water_skill.create.m.Description
     {
         en = "Launch a flask of blessed water, with your slingstaff, towards a target, where it will shatter and spray its contents. The blessed water will burn the undead, but will not affect other targets."
-        ru = ""
+        ru = "Запустите из пращевого посоха колбу со святой водой в цель, где она разобьётся и разбрызгает содержимое. Святая вода будет жечь нежить, но не затронет другие цели."
     }
     // context: legend_launch_holy_water_skill.getTooltip.ret.extend().text
     {
         en = "Inflicts [color=%damage%]20[/color] damage to hitpoints for [color=%damage%]3[/color] turns, all of which ignores armor"
-        ru = ""
+        ru = "Наносит [color=%damage%]20[/color] урона по ОЗ в течение [color=%damage%]3[/color] ходов; весь этот урон игнорирует броню."
     }
     // context: legend_launch_holy_water_skill.getTooltip.ret.extend().text
     {
         en = "Only affects undead targets"
-        ru = ""
+        ru = "Действует только на нежить."
     }
     // FILE: scripts\skills\actives\legend_launch_smoke_bomb_skill.nut
     // context: legend_launch_smoke_bomb_skill.create.m.Description
     {
         en = "Ignite and launch, using your slingstaff, a pot filled with substances that upon impact will quickly create a dense cloud."
-        ru = ""
+        ru = "Подожгите и запустите из пращевого посоха горшок с веществами, которые при ударе быстро создадут густое облако."
     }
     // context: legend_launch_smoke_bomb_skill.getTooltip.ret.extend().text
     {
         en = "Increases Ranged Defense by [color=%positive%]+100%[/color], but lowers Ranged Skill by [color=%negative%]-50%[/color] for anyone inside"
-        ru = ""
+        ru = "Повышает защиту в дальнем бою на [color=%positive%]+100%[/color], но снижает навык дальнего боя на [color=%negative%]-50%[/color] у всех внутри."
     }
     // context: legend_launch_smoke_bomb_skill.getTooltip.ret.extend().text
     {
         en = "Extinguishes existing tile effects like Fire or Miasma"
-        ru = ""
+        ru = "Тушит существующие эффекты клеток вроде огня или миазмов."
     }
     // FILE: scripts\skills\actives\legend_leap_skill.nut
     // context: legend_leap_skill.create.m.Description
     {
         en = "Jump over distance or obstacles and unsuspecting enemies to gain tactical advantage."
-        ru = ""
+        ru = "Прыгайте на расстояние, через препятствия и ничего не подозревающих врагов, чтобы получить тактическое преимущество."
     }
     // context: legend_leap_skill.getTooltip.ret.push().text
     {
         en = "[color=%negative%]Cannot be used while rooted[/color]"
-        ru = ""
+        ru = "[color=%negative%]Нельзя использовать, пока вы опутаны корнями[/color]"
     }
     // context: legend_leap_skill.getTooltip.ret.push().text
     {
         // text = "Fatigue cost increased by [color=%negative%]" + extraFatigueCost + "[/color] due to equipped armor's weight"
         mode = "pattern"
-        en = "Fatigue cost increased by [color=%negative%]<extraFatigueCost>[/color] due to equipped armor's weight"
-        ru = ""
+        en = "Fatigue cost increased by [color=%negative%]<cost:int>[/color] due to equipped armor's weight"
+        ru = "Затраты выносливости увеличены на [color=%negative%]<cost>[/color] из-за веса надетой брони"
     }
     // FILE: scripts\skills\actives\legend_levitate_person_skill.nut
     // context: legend_levitate_person_skill.create.m.Description
     {
         en = "Levitate someone off the ground, granting them the ability to move freely across all terrain."
-        ru = ""
+        ru = "Поднимите кого-нибудь над землёй, дав ему способность свободно передвигаться по любой местности."
     }
     // context: legend_levitate_person_skill.create.m.KilledString
     {
         en = "Levitated"
-        ru = ""
+        ru = "Поднят в воздух"
     }
     // context: legend_levitate_person_skill.getTooltip.ret.push().text
     {
         en = "Levitate someone off the ground, granting them the ability to move across all terrain freely"
-        ru = ""
+        ru = "Поднимает кого-нибудь над землёй, позволяя свободно передвигаться по любой местности."
     }
     // context: legend_levitate_person_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " levitated " + ::Const.UI.getColorizedEntityName(target) + " leaving them free to move");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> levitated <::Const.UI.getColorizedEntityName(target)> leaving them free to move"
-        ru = ""
+        en = "<user:str_tag> levitated <target:str_tag> leaving them free to move"
+        ru = "<user> поднимает <target> в воздух, позволяя свободно передвигаться"
     }
     // FILE: scripts\skills\actives\legend_line_them_up_skill.nut
     // context: legend_line_them_up_skill.create.m.Description
     {
         en = "Limit the recoil and shoot in a straight line with your handgonne."
-        ru = ""
+        ru = "Ограничьте отдачу и выстрелите из ручницы по прямой линии."
     }
     // context: legend_line_them_up_skill.getTooltip.tooltip.push().text
     {
         // text = "Can hit up to [color=%positive%]" + targets + "[/color] targets in a straight line"
         mode = "pattern"
-        en = "Can hit up to [color=%positive%]<targets>[/color] targets in a straight line"
-        ru = ""
+        en = "Can hit up to [color=%positive%]<targets:int>[/color] targets in a straight line"
+        ru = "Может поразить до [color=%positive%]<targets>[/color] целей по прямой линии"
     }
     // FILE: scripts\skills\actives\legend_magic_missile_skill.nut
     // context: legend_magic_missile_skill.create.m.Description
     {
         en = "A small force bolt made of solid magic, shot straight at your foe."
-        ru = ""
+        ru = "Небольшой сгусток силы из плотной магии, летящий прямо в противника."
     }
     // context: legend_magic_missile_skill.create.m.KilledString
     {
         en = "Shot"
-        ru = ""
+        ru = "Застрелен"
     }
     // context: legend_magic_missile_skill.getTooltip.ret.push().text
     {
         // text = "Chance to hit is based on Ranged Skill, and damage is increased by [color=%positive%]1[/color] for every point of Initiative above [color=%positive%]" + this.m.DamageInitiativeCutoff + "[/color]"
         mode = "pattern"
-        en = "Chance to hit is based on Ranged Skill, and damage is increased by [color=%positive%]1[/color] for every point of Initiative above [color=%positive%]<this.m.DamageInitiativeCutoff>[/color]"
-        ru = ""
+        en = "Chance to hit is based on Ranged Skill, and damage is increased by [color=%positive%]1[/color] for every point of Initiative above [color=%positive%]<cutoff:int>[/color]"
+        ru = "Шанс попадания зависит от навыка дальнего боя, а урон повышается на [color=%positive%]1[/color] за каждую единицу инициативы выше [color=%positive%]<cutoff>[/color]"
     }
     // FILE: scripts\skills\actives\legend_mark_target_skill.nut
     // context: legend_mark_target_skill.create.m.Description
     {
         en = "Analyse the weak points on an opponent and tell your comrades, reducing the target's Defense by 10 and increasing Damage Taken from all sources by 1% of their total Hitpoints for 2 turns."
-        ru = ""
+        ru = "Проанализируйте слабые места противника и расскажите о них союзникам, снижая защиту цели на 10 и повышая получаемый ею урон из всех источников на 1% от её максимального запаса ОЗ на 2 хода."
     }
     // context: legend_mark_target_skill.create.m.KilledString
     {
         en = "Marked"
-        ru = ""
+        ru = "Отмечен"
     }
     // context: legend_mark_target_skill.getTooltip.ret.extend().text
     {
         en = "Can be used on any enemy this character can see"
-        ru = ""
+        ru = "Можно использовать на любом враге, которого видит этот персонаж"
     }
     // context: legend_mark_target_skill.getTooltip.ret.extend().text
     {
         en = "[color=%negative%]-10[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%negative%]-10[/color] к защите в ближнем бою"
     }
     // context: legend_mark_target_skill.getTooltip.ret.extend().text
     {
         en = "[color=%negative%]-10[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%negative%]-10[/color] к защите в дальнем бою"
     }
     // context: legend_mark_target_skill.getTooltip.ret.extend().text
     {
         en = "Up to [color=%positive%]20%[/color] Damage Received from all sources, scaling on Hitpoints"
-        ru = ""
+        ru = "До [color=%positive%]20%[/color] получаемого урона из всех источников в зависимости от ОЗ"
     }
     // context: legend_mark_target_skill.getTooltip.ret.push().text
     {
         en = "Has [color=%positive%]%_uses%[/color] remaining uses this turn"
-        ru = ""
+        ru = "Осталось использований в этом ходу: [color=%positive%]%_uses%[/color]"
     }
     // context: legend_mark_target_skill.getTooltip.ret.push().text
     {
         en = "Has [color=%positive%]%_uses%[/color] per turn in combat"
-        ru = ""
+        ru = "Доступно использований за ход в бою: [color=%positive%]%_uses%[/color]"
     }
     // context: legend_mark_target_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " calls and singles out " + ::Const.UI.getColorizedEntityName(target) + " leaving them marked");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> calls and singles out <::Const.UI.getColorizedEntityName(target)> leaving them marked"
-        ru = ""
+        en = "<user:str_tag> calls and singles out <target:str_tag> leaving them marked"
+        ru = "<user> окликает и выделяет <target>, оставляя метку"
     }
     // FILE: scripts\skills\actives\legend_martial_march_skill.nut
     // context: legend_martial_march_skill.create.m.Description
     {
         en = "A good marching melody uplifts the company, granting them temporary AP. Targets can only be inspired once per turn, but the second application will attempt to rally them."
-        ru = ""
+        ru = "Хорошая походная мелодия воодушевляет отряд, даруя ему временные ОД. Цель можно воодушевить только раз за ход, но повторное применение попытается укрепить её боевой дух."
     }
     // context: legend_martial_march_skill.getTooltip.ret.text
     {
         en = "Grants all allied units within 8 tiles [color=%positive%]1[/color] additional Action Point for their next turn"
-        ru = ""
+        ru = "Даёт всем союзникам в радиусе 8 клеток [color=%positive%]1[/color] дополнительный ОД на следующий ход"
     }
     // context: legend_martial_march_skill.getTooltip.ret.text
     {
         en = "The second time this skill is applied it triggers a morale check to rally allies, with a bonus to Resolve of [color=%positive%]+%_bravery%[/color] based on this character's Resolve"
-        ru = ""
+        ru = "При втором применении этого умения происходит проверка боевого духа, чтобы сплотить союзников, с бонусом к решимости [color=%positive%]+%_bravery%[/color], зависящим от решимости этого персонажа"
     }
     // FILE: scripts\skills\actives\legend_miasma_skill.nut
     // context: legend_miasma_skill.create.m.Description
     {
         en = "Release a cloud of noxious gasses that affect living beings."
-        ru = ""
+        ru = "Выпустите облако ядовитых газов, поражающих всё живое."
     }
     // context: legend_miasma_skill.getTooltip.text
     {
         en = "Deals 5-10 damage per turn over four turns"
-        ru = ""
+        ru = "Наносит 5-10 урона за ход в течение четырёх ходов"
     }
     // FILE: scripts\skills\actives\legend_nightmare_touch_skill.nut
     // context: legend_nightmare_touch_skill.create.m.KilledString
     {
         en = "Died of terror"
-        ru = ""
+        ru = "Умер от страха"
     }
     // FILE: scripts\skills\actives\legend_nightvision_skill.nut
     // context: legend_nightvision_skill.create.m.Description
     {
         en = "Use your superior vision to pick out enemies in the dark and point them out to your mercenaries."
-        ru = ""
+        ru = "Используйте своё превосходное зрение, чтобы разглядеть врагов в темноте и указать на них своим наёмникам."
     }
     // context: legend_nightvision_skill.getTooltip.text
     {
         en = "Removes night penalties from all allies within [color=%positive%]4[/color] tiles"
-        ru = ""
+        ru = "Снимает ночные штрафы со всех союзников в радиусе [color=%positive%]4[/color] клеток"
     }
     // FILE: scripts\skills\actives\legend_ninetails_disarm_skill.nut
     // context: legend_ninetails_disarm_skill.create.m.Description
     {
         en = "Use the cat o ninetails to temporarily disarm an opponent on a hit. A disarmed opponent can not use any weapon skills, but may still use other skills and move freely. Unarmed targets can not be disarmed."
-        ru = ""
+        ru = "Используйте плеть-девятихвостку, чтобы при попадании временно обезоружить противника. Обезоруженный противник не может использовать умения оружия, но по-прежнему может применять другие умения и свободно двигаться. Цели без оружия не могут быть обезоружены."
     }
     // context: legend_ninetails_disarm_skill.getTooltip.ret.push().text
     {
         en = "Has [color=%negative%]%_chanceHit%%[/color] chance to hit"
-        ru = ""
+        ru = "Имеет [color=%negative%]%_chanceHit%%[/color] шанс попадания"
     }
     // context: legend_ninetails_disarm_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%positive%]100%[/color] chance to disarm on a hit"
-        ru = ""
+        ru = "Имеет [color=%positive%]100%[/color] шанс обезоружить при попадании"
     }
     // context: legend_ninetails_disarm_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " has disarmed " + ::Const.UI.getColorizedEntityName(target) + " for one turn");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> has disarmed <::Const.UI.getColorizedEntityName(target)> for one turn"
-        ru = ""
+        en = "<user:str_tag> has disarmed <target:str_tag> for one turn"
+        ru = "<user> обезоруживает <target> на один ход"
     }
     // FILE: scripts\skills\actives\legend_obliterate_skill.nut
     // context: legend_obliterate_skill.create.m.Description
@@ -98134,413 +98129,413 @@ local pairs = [
         // this.m.Description = "Wind up your hammer and strike with full force against an enemy. Exceptionally slow and prone to missing, can only be reliable against targets that can't move. Will apply [color=%status%]Staggered[/color] on hit and if the target is already [color=%status%]Staggered[/color] it will apply [color=%status%]Stunned[/color].";
         mode = "pattern"
         en = "Wind up your hammer and strike with full force against an enemy. Exceptionally slow and prone to missing, can only be reliable against targets that can't move. Will apply [color=%status%]Staggered[/color] on hit and if the target is already [color=%status%]Staggered[/color] it will apply [color=%status%]Stunned[/color]."
-        ru = ""
+        ru = "Замахнитесь молотом и обрушьте удар со всей силы на врага. Умение исключительно медленное и склонное к промахам, поэтому надёжно только против целей, которые не могут двигаться. При попадании накладывает [color=%status%]Пошатнулся[/color], а если цель уже [color=%status%]Пошатнулся[/color], накладывает [color=%status%]Оглушён[/color]."
     }
     // context: legend_obliterate_skill.create.m.KilledString
     {
         en = "Obliterated"
-        ru = ""
+        ru = "Уничтожен"
     }
     // context: legend_obliterate_skill.getTooltip.ret.push().text
     {
         // text = "Has a [color=%positive%]50%[/color] bonus hitchance against targets that are [color=%status%]Rooted[/color] or [color=%status%]Stunned[/color]"
         mode = "pattern"
         en = "Has a [color=%positive%]50%[/color] bonus hitchance against targets that are [color=%status%]Rooted[/color] or [color=%status%]Stunned[/color]"
-        ru = ""
+        ru = "Имеет [color=%positive%]50%[/color] бонус к шансу попадания против целей в состоянии [color=%status%]Опутан корнями[/color] или [color=%status%]Оглушён[/color]"
     }
     // FILE: scripts\skills\actives\legend_oms_amphora_skill.nut
     // context: legend_oms_amphora_skill.::inherit().create.m.Description
     {
         en = "Drink from the Amphora. You can't be sure what this might do..."
-        ru = ""
+        ru = "Выпейте из амфоры. Вы не можете быть уверены, что из этого выйдет..."
     }
     // context: legend_oms_amphora_skill.::inherit().onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(user) + " drinks from Amphora");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(user)> drinks from Amphora"
-        ru = ""
+        en = "<user:str_tag> drinks from Amphora"
+        ru = "<user> пьёт из амфоры"
     }
     // context: legend_oms_amphora_skill.::inherit().onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " lets " + ::Const.UI.getColorizedEntityName(user) + " drink from Amphora");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> lets <::Const.UI.getColorizedEntityName(user)> drink from Amphora"
-        ru = ""
+        en = "<user:str_tag> lets <drinker:str_tag> drink from Amphora"
+        ru = "<user> позволяет <drinker> выпить из амфоры"
     }
     // FILE: scripts\skills\actives\legend_paralyze_skill.nut
     // context: legend_paralyze_skill.create.m.Description
     {
         en = "Unleash a brilliant flash of white light aimed directly at the eyes of your target in an attempt to blind and incapacitate."
-        ru = ""
+        ru = "Выпустите ослепительную вспышку белого света, направленную прямо в глаза цели, чтобы ослепить и вывести её из строя."
     }
     // context: legend_paralyze_skill.create.m.KilledString
     {
         en = "Stunned"
-        ru = ""
+        ru = "Оглушён"
     }
     // context: legend_paralyze_skill.getTooltip.text
     {
         // text = "Inflicts [color=%damage%]" + fatigueDamage + "[/color] extra fatigue"
         mode = "pattern"
-        en = "Inflicts [color=%damage%]<fatigueDamage>[/color] extra fatigue"
-        ru = ""
+        en = "Inflicts [color=%damage%]<fatigueDamage:val>[/color] extra fatigue"
+        ru = "Наносит [color=%damage%]<fatigueDamage>[/color] дополнительной усталости"
     }
     // context: legend_paralyze_skill.onUse.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(_user) + " struck a blow that leaves " + ::Const.UI.getColorizedEntityName(target) + " stunned.");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> struck a blow that leaves <::Const.UI.getColorizedEntityName(target)> stunned."
-        ru = ""
+        en = "<user:str_tag> struck a blow that leaves <target:str_tag> stunned."
+        ru = "<user> наносит удар, оставляющий <target> оглушённым."
     }
     // FILE: scripts\skills\actives\legend_piercing_bolt_skill.nut
     // context: legend_piercing_bolt_skill.::inherit().create.m.Description
     {
         en = "A shot with so much force that it passes straight through the target to whoever is behind them."
-        ru = ""
+        ru = "Выстрел такой силы, что снаряд пробивает цель насквозь и летит в того, кто стоит позади."
     }
     // context: legend_piercing_bolt_skill.::inherit().getTooltip.ret.insert().text
     {
         en = "If the bolt hits its target, it will continue through and damage any target behind, dealing 50% damage."
-        ru = ""
+        ru = "Если болт попадает в цель, он пролетает её насквозь и наносит урон любой цели позади в размере 50%."
     }
     // context: legend_piercing_bolt_skill.::inherit().onScheduledTargetHit.::Tactical.EventLog.logEx().format()
     {
         // ::Tactical.EventLog.logEx(format("%s pierces %s but %s\'s corporeal form is unscathed", _info.Skill.getName(), targetName, ::Const.UI.getColorizedEntityName(forwardTile.getEntity())));
         mode = "pattern"
-        en = "<_info.Skill.getName()> pierces <targetName> but <::Const.UI.getColorizedEntityName(forwardTile.getEntity())>'s corporeal form is unscathed"
-        ru = ""
+        en = "<skill:str> pierces <target:str_tag> but <victim:str_tag>'s corporeal form is unscathed"
+        ru = "<skill> пронзает <target>, но телесная оболочка <victim> невредима"
     }
     // context: legend_piercing_bolt_skill.::inherit().onScheduledTargetHit.::Tactical.EventLog.logEx().format()
     {
         // ::Tactical.EventLog.logEx(format("%s pierces %s and hits %s", _info.Skill.getName(), targetName, ::Const.UI.getColorizedEntityName(forwardTile.getEntity())));
         mode = "pattern"
-        en = "<_info.Skill.getName()> pierces <targetName> and hits <::Const.UI.getColorizedEntityName(forwardTile.getEntity())>"
-        ru = ""
+        en = "<skill:str> pierces <target:str_tag> and hits <victim:str_tag>"
+        ru = "<skill> пронзает <target> и поражает <victim>"
     }
     // FILE: scripts\skills\actives\legend_piercing_javelin_skill.nut
     // context: legend_piercing_javelin_skill.::inherit().create.m.Description
     {
         en = "A throw with so much force that it passes straight through the target to whoever is behind them."
-        ru = ""
+        ru = "Бросок такой силы, что копьё пробивает цель насквозь и летит в того, кто стоит позади."
     }
     // context: legend_piercing_javelin_skill.::inherit().getTooltip.ret.insert().text
     {
         en = "If the javelin hits its target, it will continue through and damage any target behind, dealing 75% damage."
-        ru = ""
+        ru = "Если дротик попадает в цель, он пролетает её насквозь и наносит урон любой цели позади в размере 75%."
     }
     // FILE: scripts\skills\actives\legend_possess_undead_skill.nut
     // context: legend_possess_undead_skill.create.m.Description
     {
         en = "Enter the mind of a thrall and lend it your power for one turn."
-        ru = ""
+        ru = "Войдите в разум прислужника и одолжите ему свою силу на один ход."
     }
     // FILE: scripts\skills\actives\legend_prayer_of_faith_skill.nut
     // context: legend_prayer_of_faith_skill.create.m.Description
     {
         en = "Grant defense to your allies with your chant of holy scripture, granting +20% of your resolve as melee and ranged defense. Adjacent undead and cultists are Baffled."
-        ru = ""
+        ru = "Даруйте защиту союзникам своей песнью священного писания, давая им +20% вашей решимости в виде защиты в ближнем и дальнем бою. Соседние нежить и культисты становятся Озадаченными."
     }
     // FILE: scripts\skills\actives\legend_prayer_of_hope_skill.nut
     // context: legend_prayer_of_hope_skill.create.m.Description
     {
         en = "Push allies on with your chant of holy scripture, restoring the health of all allies within 1 tile by 20% of your resolve. Does not work on cultists. Inflicts a disintegrating ailment on each adjacent undead."
-        ru = ""
+        ru = "Воодушевите союзников своей песнью священного писания, восстанавливая всем союзникам в радиусе 1 клетки здоровье в размере 20% вашей решимости. Не действует на культистов. Накладывает разрушающий недуг на каждую соседнюю нежить."
     }
     // FILE: scripts\skills\actives\legend_pry_armor_skill.nut
     // context: legend_pry_armor_skill.create.m.Description
     {
         en = "Tear a weak spot in your opponent's armor to reveal a weakspot. Will apply Compromised Armor on every successful hit, which increases damage ignoring armor and armor damage by 20%."
-        ru = ""
+        ru = "Разорвите уязвимое место в броне противника, чтобы обнажить его слабину. При каждом успешном попадании накладывает состояние 'Ослабленная броня', которое повышает урон, игнорирующий броню, и урон по броне на 20%."
     }
     // context: legend_pry_armor_skill.create.m.KilledString
     {
         en = "Torn Apart"
-        ru = ""
+        ru = "Разорван на части"
     }
     // context: legend_pry_armor_skill.setItem.m.Description
     {
         en = "Tear a weak spot in your opponent's armor to reveal a weakspot. Will apply Compromised Armor on every successful hit, which increases damage ignoring armor and armor damage by 20%. Can cover the distance of 2 tiles and can be used from behind the frontline, outside the range of most melee weapons."
-        ru = ""
+        ru = "Разорвите уязвимое место в броне противника, чтобы обнажить его слабину. При каждом успешном попадании накладывает состояние 'Ослабленная броня', которое повышает урон, игнорирующий броню, и урон по броне на 20%. Действует на расстоянии 2 клеток, и им можно пользоваться из-за линии фронта, вне зоны досягаемости большинства оружия ближнего боя."
     }
     // context: legend_pry_armor_skill.getTooltip.ret.extend().text
     {
         // text = "Applies [color=%status%]Compromised Armor[/color] on successful hits"
         mode = "pattern"
         en = "Applies [color=%status%]Compromised Armor[/color] on successful hits"
-        ru = ""
+        ru = "Накладывает [color=%status%]Ослабленная броня[/color] при успешном попадании"
     }
     // FILE: scripts\skills\actives\legend_push_forward_skill.nut
     // context: legend_push_forward_skill.create.m.Description
     {
         en = "Advance as one, increasing melee effectiveness of allies nearby."
-        ru = ""
+        ru = "Наступайте единым строем, повышая эффективность ближнего боя союзников поблизости."
     }
     // context: legend_push_forward_skill.getTooltip.text
     {
         en = "[color=%positive%]+10[/color] melee skill to all allies within [color=%positive%]4[/color] tiles for one turn"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к навыку ближнего боя всем союзникам в радиусе [color=%positive%]4[/color] клеток на один ход"
     }
     // context: legend_push_forward_skill.getTooltip.text
     {
         en = "[color=%positive%]+3[/color] melee defence to all allies within [color=%positive%]4[/color] tiles for one turn"
-        ru = ""
+        ru = "[color=%positive%]+3[/color] к защите в ближнем бою всем союзникам в радиусе [color=%positive%]4[/color] клеток на один ход"
     }
     // FILE: scripts\skills\actives\legend_quick_step_skill.nut
     // context: legend_quick_step_skill.create.m.Description
     {
         en = "Exert yourself to move one tile at an unusually quick speed. Can only be used once per turn while outside of zone of control."
-        ru = ""
+        ru = "Напрягитесь, чтобы переместиться на одну клетку с необычайной быстротой. Можно использовать только раз за ход и только вне зоны контроля."
     }
     // context: legend_quick_step_skill.getTooltip.ret.push().text
     {
         en = "[color=%negative%]Can only be used when outside an opponent's Zone of Control[/color]"
-        ru = ""
+        ru = "[color=%negative%]Можно использовать только вне зоны контроля противника[/color]"
     }
     // context: legend_quick_step_skill.getTooltip.ret.push().text
     {
         en = "[color=%negative%]Can only be used once per turn[/color]"
-        ru = ""
+        ru = "[color=%negative%]Можно использовать только раз за ход[/color]"
     }
     // FILE: scripts\skills\actives\legend_revolt_skill.nut
     // context: legend_revolt_skill.create.m.Description
     {
         en = "Concoct a mixture of smells so fetid and noxious, you force your target to retreat just so they can breathe. Targets hit will receive fatigue and may take damage if they are pushed down several levels of height. Shieldwall, Spearwall and Riposte will be canceled for a target that is successfully knocked back. A rooted target can not be knocked back. Uses Ranged Skill."
-        ru = ""
+        ru = "Смешайте настолько зловонные и вредные запахи, что цель будет вынуждена отступить, лишь бы вдохнуть. Задетые цели получат усталость и могут получить урон, если их столкнуть вниз на несколько уровней высоты. Стена щитов, Стена копий и Рипост отменяются у цели, которую успешно отбросили. Цель, опутанную корнями, нельзя отбросить. Использует навык дальнего боя."
     }
     // context: legend_revolt_skill.getTooltip.ret.push().text
     {
         en = "Has [color=%negative%]-15%[/color] chance to hit targets directly adjacent, unless specialized in staves"
-        ru = ""
+        ru = "Имеет [color=%negative%]-15%[/color] к шансу попадания по целям на соседних клетках, если только не специализируется на посохах"
     }
     // context: legend_revolt_skill.onUse.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(_user) + " uses " + this.getName() + (rolled > chance ? " and misses " : " and hits ") + ::Const.UI.getColorizedEntityName(target) + " (Chance: " + chance + ", Rolled: " + rolled + ")");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> uses <this.getName()> and misses <::Const.UI.getColorizedEntityName(target)> (Chance: <chance>, Rolled: <rolled>)"
-        ru = ""
+        en = "<user:str_tag> uses <skill:str> and misses <target:str_tag> (Chance: <chance:val>, Rolled: <rolled:val>)"
+        ru = "<user> применяет <skill> и промахивается по <target> (шанс: <chance>, бросок: <rolled>)"
     }
     // context: legend_revolt_skill.onUse.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(_user) + " uses " + this.getName() + (rolled > chance ? " and misses " : " and hits ") + ::Const.UI.getColorizedEntityName(target) + " (Chance: " + chance + ", Rolled: " + rolled + ")");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> uses <this.getName()> and hits <::Const.UI.getColorizedEntityName(target)> (Chance: <chance>, Rolled: <rolled>)"
-        ru = ""
+        en = "<user:str_tag> uses <skill:str> and hits <target:str_tag> (Chance: <chance:val>, Rolled: <rolled:val>)"
+        ru = "<user> применяет <skill> и попадает по <target> (шанс: <chance>, бросок: <rolled>)"
     }
     // context: legend_revolt_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(target) + " has nowhere to be knocked back to");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(target)> has nowhere to be knocked back to"
-        ru = ""
+        en = "<target:str_tag> has nowhere to be knocked back to"
+        ru = "<target> некуда отбросить"
     }
     // context: legend_revolt_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " has knocked back " + ::Const.UI.getColorizedEntityName(target));
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> has knocked back <::Const.UI.getColorizedEntityName(target)>"
-        ru = ""
+        en = "<user:str_tag> has knocked back <target:str_tag>"
+        ru = "<user> отбрасывает <target>"
     }
     // FILE: scripts\skills\actives\legend_root_skill.nut
     // context: legend_root_skill.create.m.Description
     {
         en = "Unleash roots from the ground to ensnare your target to prevent them from moving or defending themself effectively. Will always hit if the enemy isn't immune. This spell is easier to cast when it's raining."
-        ru = ""
+        ru = "Выпустите корни из земли, чтобы опутать цель и не дать ей двигаться или эффективно защищаться. Всегда попадает, если враг не имеет иммунитета. Это заклинание легче применять под дождём."
     }
     // FILE: scripts\skills\actives\legend_run_through_skill.nut
     // context: legend_run_through_skill.create.m.Description
     {
         en = "A full forced thrust attack meant to pierce two targets in a straight line."
-        ru = ""
+        ru = "Мощный колющий удар изо всех сил, призванный пронзить две цели по прямой линии."
     }
     // context: legend_run_through_skill.create.m.KilledString
     {
         en = "Impaled"
-        ru = ""
+        ru = "Пронзён"
     }
     // FILE: scripts\skills\actives\legend_rust_skill.nut
     // context: legend_rust_skill.create.m.Description
     {
         en = "Tarnish leather and metal with rapid age, thereby undermining the solidity of the armor worn by your target. Damaged done is based off current initiative.\nHitchance is determined by Ranged Skill."
-        ru = ""
+        ru = "Ускоренное старение портит кожу и металл, подрывая прочность брони вашей цели. Наносимый урон зависит от текущей инициативы.\nШанс попадания определяется навыком дальнего боя."
     }
     // context: legend_rust_skill.getTooltip.ret.push().text
     {
         // text = "Inflicts [color=%damage%]" + 10 + "[/color] damage to hitpoints that ignores armor"
         mode = "pattern"
-        en = "Inflicts [color=%damage%]<10>[/color] damage to hitpoints that ignores armor"
-        ru = ""
+        en = "Inflicts [color=%damage%]<value:int>[/color] damage to hitpoints that ignores armor"
+        ru = "Наносит [color=%damage%]<value>[/color] урона по ОЗ, игнорируя броню"
     }
     // FILE: scripts\skills\actives\legend_safeguard_skill.nut
     // context: legend_safeguard_skill.create.m.Description
     {
         en = "Use your shield to protect an ally, leaving yourself exposed"
-        ru = ""
+        ru = "Используйте щит, чтобы прикрыть союзника, открыв себя для удара"
     }
     // context: legend_safeguard_skill.getTooltip.ret.push().text
     {
         en = "Applies [color=%effect%]Safeguard[/color] to someone, increasing their Block by [color=%positive%]%_block%[/color]"
-        ru = ""
+        ru = "Накладывает на союзника [color=%effect%]Прикрытие[/color], повышая его блок на [color=%positive%]%_block%[/color]"
     }
     // context: legend_safeguard_skill.getTooltip.ret.push().text
     {
         en = "Reduces your own Block to [color=%negative%]0[/color]"
-        ru = ""
+        ru = "Снижает ваш собственный блок до [color=%negative%]0[/color]"
     }
     // context: legend_safeguard_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " is safeguarding " + ::Const.UI.getColorizedEntityName(target) + " for one turn");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> is safeguarding <::Const.UI.getColorizedEntityName(target)> for one turn"
-        ru = ""
+        en = "<user:str_tag> is safeguarding <target:str_tag> for one turn"
+        ru = "<user> прикрывает <target> на один ход"
     }
     // FILE: scripts\skills\actives\legend_scry_skill.nut
     // context: legend_scry_skill.create.m.Description
     {
         en = "Gain vision of the surrounding 12 tiles for the duration of the current round."
-        ru = ""
+        ru = "Получите видимость 12 окружающих клеток до конца текущего раунда."
     }
     // FILE: scripts\skills\actives\legend_second_wind_skill.nut
     // context: legend_second_wind_skill.create.m.Description
     {
         en = "'I'm not out yet'. Fully refresh your Fatigue, and grant [color=%positive%]+5[/color] Fatigue Recovery for 3 turns. Additionally, remove any [color=#731f39]Stun[/color], [color=#731f39]Daze[/color], [color=#731f39]Stagger[/color], [color=#731f39]Baffle[/color], [color=#731f39]Charmed[/color] or [color=#731f39]Sleeping[/color] status. Can only be used once per combat and is only usable if accumulated fatigue is more than 50% of the maximum."
-        ru = ""
+        ru = "'Я ещё держусь'. Полностью восстанавливает выносливость и даёт [color=%positive%]+5[/color] к восстановлению выносливости на 3 хода. Кроме того, снимает состояния [color=#731f39]Оглушён[/color], [color=#731f39]Выбит дух[/color], [color=#731f39]Пошатнулся[/color], [color=#731f39]Озадачен[/color], [color=#731f39]Очарован[/color] или [color=#731f39]Спит[/color]. Можно использовать только раз за бой и только если накопленная усталость превышает 50% от максимума."
     }
     // context: legend_second_wind_skill.getTooltip.ret.extend().text
     {
         en = "Fully refresh Fatigue"
-        ru = ""
+        ru = "Полностью восстанавливает выносливость"
     }
     // context: legend_second_wind_skill.getTooltip.ret.extend().text
     {
         en = "[color=%positive%]+5[/color] Fatigue Recovery per turn for [color=%positive%]3[/color] turns"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к восстановлению выносливости за ход на [color=%positive%]3[/color] хода"
     }
     // context: legend_second_wind_skill.getTooltip.ret.extend().text
     {
         en = "Remove [color=#731f39]Stun[/color], [color=#731f39]Daze[/color], [color=#731f39]Stagger[/color], [color=#731f39]Baffle[/color]"
-        ru = ""
+        ru = "Снимает [color=#731f39]Оглушён[/color], [color=#731f39]Выбит дух[/color], [color=#731f39]Пошатнулся[/color], [color=#731f39]Озадачен[/color]"
     }
     // FILE: scripts\skills\actives\legend_shoot_precise_stone_skill.nut
     // context: legend_shoot_precise_stone_skill.create.m.Description
     {
         en = "Make an effort to aim for the head with a singluar, precise shot. Can't be used while engaged in melee."
-        ru = ""
+        ru = "Приложите усилия, чтобы прицелиться в голову одним-единственным точным выстрелом. Нельзя использовать, находясь в ближнем бою."
     }
     // context: legend_shoot_precise_stone_skill.create.m.KilledString
     {
         en = "Stoned"
-        ru = ""
+        ru = "Забросан камнями"
     }
     // context: legend_shoot_precise_stone_skill.onTargetHit.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(user) + " struck a hit that leaves " + ::Const.UI.getColorizedEntityName(_targetEntity) + " dazed");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(user)> struck a hit that leaves <::Const.UI.getColorizedEntityName(_targetEntity)> dazed"
-        ru = ""
+        en = "<user:str_tag> struck a hit that leaves <target:str_tag> dazed"
+        ru = "<user> наносит удар, оставляя <target> в состоянии 'Выбит дух'"
     }
     // FILE: scripts\skills\actives\legend_shoot_stone_skill.nut
     // context: legend_shoot_stone_skill.create.m.Description
     {
         en = "Pull back and loose a stone at a target. Can't be used while engaged in melee."
-        ru = ""
+        ru = "Оттяните и запустите камень в цель. Нельзя использовать, находясь в ближнем бою."
     }
     // context: legend_shoot_stone_skill.onTargetHit.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(user) + " struck a hit that leaves " + ::Const.UI.getColorizedEntityName(_targetEntity) + " confused");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(user)> struck a hit that leaves <::Const.UI.getColorizedEntityName(_targetEntity)> confused"
-        ru = ""
+        en = "<user:str_tag> struck a hit that leaves <target:str_tag> confused"
+        ru = "<user> наносит удар, оставляя <target> сбитым с толку"
     }
     // FILE: scripts\skills\actives\legend_skin_ghoul_claws_skill.nut
     // context: legend_skin_ghoul_claws_skill.create.m.Description
     {
         en = "Tear into flesh across multiple opponents and leave them bleeding with very long, sharp claws."
-        ru = ""
+        ru = "Разрывайте плоть нескольким противникам и заставляйте их истекать кровью очень длинными острыми когтями."
     }
     // FILE: scripts\skills\actives\legend_skin_ghoul_swallow_whole_skill.nut
     // context: legend_skin_ghoul_swallow_whole_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " devours " + ::Const.UI.getColorizedEntityName(target));
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> devours <::Const.UI.getColorizedEntityName(target)>"
-        ru = ""
+        en = "<user:str_tag> devours <target:str_tag>"
+        ru = "<user> пожирает <target>"
     }
     // FILE: scripts\skills\actives\legend_sling_heavy_stone_skill.nut
     // context: legend_sling_heavy_stone_skill.create.m.Description
     {
         en = "Hurl a stone towards a target with your sling. Hard to aim and very unwieldy, but stones are everywhere so you never run out of ammunition. Can not be used while engaged in melee."
-        ru = ""
+        ru = "Швырните камень в цель из пращи. Целиться трудно, и праща очень неудобна, но камни повсюду, так что боеприпасы у вас никогда не закончатся. Нельзя использовать, находясь в ближнем бою."
     }
     // context: legend_sling_heavy_stone_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%negative%]100%[/color] chance to stun and daze target on a hit to the head if not immune and always staggers the target"
-        ru = ""
+        ru = "Имеет [color=%negative%]100%[/color] шанс оглушить цель и выбить ей дух при попадании в голову, если у неё нет иммунитета, и всегда пошатывает цель"
     }
     // context: legend_sling_heavy_stone_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%negative%]100%[/color] chance to daze a target on a hit to the head and always staggers the target"
-        ru = ""
+        ru = "Имеет [color=%negative%]100%[/color] шанс выбить дух цели при попадании в голову и всегда пошатывает цель"
     }
     // FILE: scripts\skills\actives\legend_slumber_skill.nut
     // context: legend_slumber_skill.create.m.Description
     {
         en = "Use soothing vapours to lull an enemy to sleep."
-        ru = ""
+        ru = "Используйте успокаивающие пары, чтобы усыпить врага."
     }
     // context: legend_slumber_skill.create.m.KilledString
     {
         en = "Slept"
-        ru = ""
+        ru = "Усыплён"
     }
     // context: legend_slumber_skill.getTooltip.ret.push().text
     {
         en = "Chance to apply to all enemies within 1 range of target tile."
-        ru = ""
+        ru = "Шанс применить ко всем врагам в радиусе 1 клетки от выбранной клетки."
     }
     // context: legend_slumber_skill.getTooltip.ret.push().text
     {
         en = "Hit chance based on the difference of Resolve between the user and the target."
-        ru = ""
+        ru = "Шанс попадания зависит от разницы решимости между пользователем и целью."
     }
     // context: legend_slumber_skill.onDelayedEffect.logString
     {
         // local logString = ::Const.UI.getColorizedEntityName(_user) + " tries to put " + ::Const.UI.getColorizedEntityName(target) + " to sleep (Chance: " + chance + ", Rolled: " + roll + ")\n";
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> tries to put <::Const.UI.getColorizedEntityName(target)> to sleep (Chance: <chance>, Rolled: <roll>)\n"
-        ru = ""
+        en = "<user:str_tag> tries to put <target:str_tag> to sleep (Chance: <chance:val>, Rolled: <roll:val>)\n"
+        ru = "<user> пытается усыпить <target> (шанс: <chance>, бросок: <roll>)\n"
     }
     // context: legend_slumber_skill.onDelayedEffect.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(logString + ::Const.UI.getColorizedEntityName(target) + " falls into a magical sleep.");
         mode = "pattern"
-        en = "<logString + ::Const.UI.getColorizedEntityName(target)> falls into a magical sleep."
-        ru = ""
+        en = "<log:str><target:str_tag> falls into a magical sleep."
+        ru = "<log:t><target> погружается в магический сон."
     }
     // context: legend_slumber_skill.onDelayedEffect.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(logString + ::Const.UI.getColorizedEntityName(target) + " resists the urge to fall asleep.");
         mode = "pattern"
-        en = "<logString + ::Const.UI.getColorizedEntityName(target)> resists the urge to fall asleep."
-        ru = ""
+        en = "<log:str><target:str_tag> resists the urge to fall asleep."
+        ru = "<log:t><target> сопротивляется желанию уснуть."
     }
     // FILE: scripts\skills\actives\legend_song_of_life_skill.nut
     // context: legend_song_of_life_skill.create.m.Description
     {
         en = "Sing a Song of Life, restoring the health of all allies within 8 tiles. Must be holding a musical instrument to use."
-        ru = ""
+        ru = "Спойте 'Песнь жизни', восстанавливая здоровье всем союзникам в радиусе 8 клеток. Для использования в руках должен быть музыкальный инструмент."
     }
     // context: legend_song_of_life_skill.getTooltip.ret.text
     {
         // text = "Restores [color=%positive%]%_bonus%[/color] Hitpoints to allies within 8 tiles and [color=%positive%]%_bonusHalf%[/color] to allies who have already been affected by [color=%skill%]Song of War[/color]",
         mode = "pattern"
         en = "Restores [color=%positive%]%_bonus%[/color] Hitpoints to allies within 8 tiles and [color=%positive%]%_bonusHalf%[/color] to allies who have already been affected by [color=%skill%]Song of War[/color]"
-        ru = ""
+        ru = "Восстанавливает [color=%positive%]%_bonus%[/color] ОЗ союзникам в радиусе 8 клеток и [color=%positive%]%_bonusHalf%[/color] тем, кто уже был затронут умением [color=%skill%]Боевая песнь[/color]"
     }
     // context: legend_song_of_life_skill.getTooltip.ret.push().text
     {
         en = "[color=%negative%]Can only be used while holding a Musical Instrument[/color]"
-        ru = ""
+        ru = "[color=%negative%]Можно использовать только с музыкальным инструментом в руках[/color]"
     }
     // FILE: scripts\skills\actives\legend_spawn_skill.nut
     // context: legend_spawn_skill.getCostString
@@ -98549,8 +98544,8 @@ local pairs = [
         //  ? "[b][color=%positive%]" + this.getFatigueCost()
         //  : "[b][color=%negative%]" + this.getFatigueCost()) + " Fatigue[/color][/b][/i]\n";
         mode = "pattern"
-        en = "[i]Costs [b][color=%positive%]<this.getActionPointCost()> AP[/color][/b] and [b][color=%negative%]<this.m.HPCost> HP[/color][/b] to use and builds up [b][color=%positive%]<this.getFatigueCost()> Fatigue[/color][/b][/i]\n"
-        ru = ""
+        en = "[i]Costs [b][color=%positive%]<ap:val> AP[/color][/b] and [b][color=%negative%]<hp:val> HP[/color][/b] to use and builds up [b][color=%positive%]<fatigue:val> Fatigue[/color][/b][/i]\n"
+        ru = "[i]Стоит [b][color=%positive%]<ap> ОД[/color][/b] и [b][color=%negative%]<hp> ОЗ[/color][/b] для использования, а также накапливает [b][color=%positive%]<fatigue> усталости[/color][/b][/i]\n"
     }
     // context: legend_spawn_skill.getCostString
     {
@@ -98558,8 +98553,8 @@ local pairs = [
         //  ? "[b][color=%positive%]" + this.getFatigueCost()
         //  : "[b][color=%negative%]" + this.getFatigueCost()) + " Fatigue[/color][/b][/i]\n";
         mode = "pattern"
-        en = "[i]Costs [b][color=%positive%]<this.getActionPointCost()> AP[/color][/b] and [b][color=%negative%]<this.m.HPCost> HP[/color][/b] to use and builds up [b][color=%negative%]<this.getFatigueCost()> Fatigue[/color][/b][/i]\n"
-        ru = ""
+        en = "[i]Costs [b][color=%positive%]<ap:val> AP[/color][/b] and [b][color=%negative%]<hp:val> HP[/color][/b] to use and builds up [b][color=%negative%]<fatigue:val> Fatigue[/color][/b][/i]\n"
+        ru = "[i]Стоит [b][color=%positive%]<ap> ОД[/color][/b] и [b][color=%negative%]<hp> ОЗ[/color][/b] для использования, а также накапливает [b][color=%negative%]<fatigue> усталости[/color][/b][/i]\n"
     }
     // context: legend_spawn_skill.getCostString
     {
@@ -98567,8 +98562,8 @@ local pairs = [
         //  ? "[b][color=%positive%]" + this.getFatigueCost()
         //  : "[b][color=%negative%]" + this.getFatigueCost()) + " Fatigue[/color][/b][/i]\n";
         mode = "pattern"
-        en = "[i]Costs [b][color=%negative%]<this.getActionPointCost()> AP[/color][/b] and [b][color=%negative%]<this.m.HPCost> HP[/color][/b] to use and builds up [b][color=%positive%]<this.getFatigueCost()> Fatigue[/color][/b][/i]\n"
-        ru = ""
+        en = "[i]Costs [b][color=%negative%]<ap:val> AP[/color][/b] and [b][color=%negative%]<hp:val> HP[/color][/b] to use and builds up [b][color=%positive%]<fatigue:val> Fatigue[/color][/b][/i]\n"
+        ru = "[i]Стоит [b][color=%negative%]<ap> ОД[/color][/b] и [b][color=%negative%]<hp> ОЗ[/color][/b] для использования, а также накапливает [b][color=%positive%]<fatigue> усталости[/color][/b][/i]\n"
     }
     // context: legend_spawn_skill.getCostString
     {
@@ -98576,390 +98571,390 @@ local pairs = [
         //  ? "[b][color=%positive%]" + this.getFatigueCost()
         //  : "[b][color=%negative%]" + this.getFatigueCost()) + " Fatigue[/color][/b][/i]\n";
         mode = "pattern"
-        en = "[i]Costs [b][color=%negative%]<this.getActionPointCost()> AP[/color][/b] and [b][color=%negative%]<this.m.HPCost> HP[/color][/b] to use and builds up [b][color=%negative%]<this.getFatigueCost()> Fatigue[/color][/b][/i]\n"
-        ru = ""
+        en = "[i]Costs [b][color=%negative%]<ap:val> AP[/color][/b] and [b][color=%negative%]<hp:val> HP[/color][/b] to use and builds up [b][color=%negative%]<fatigue:val> Fatigue[/color][/b][/i]\n"
+        ru = "[i]Стоит [b][color=%negative%]<ap> ОД[/color][/b] и [b][color=%negative%]<hp> ОЗ[/color][/b] для использования, а также накапливает [b][color=%negative%]<fatigue> усталости[/color][/b][/i]\n"
     }
     // context: legend_spawn_skill.getTooltip.ret.text
     {
         // text = "There are " + this.getNumberOfSpawnsAvailable() + " spawns available in your inventory"
         mode = "pattern"
-        en = "There are <this.getNumberOfSpawnsAvailable()> spawns available in your inventory"
-        ru = ""
+        en = "There are <spawns:int> spawns available in your inventory"
+        ru = "В вашем инвентаре доступно призывов: <spawns>"
     }
     // FILE: scripts\skills\actives\legend_spawn_zombie_high_skill.nut
     // context: legend_spawn_zombie_high_skill.create.m.Description
     {
         en = "Summon a fallen knight and send them charging into the enemy. Needs a free tile adjacent."
-        ru = ""
+        ru = "Призовите павшего рыцаря и направьте его в атаку на врага. Нужна свободная соседняя клетка."
     }
     // FILE: scripts\skills\actives\legend_spawn_zombie_low_skill.nut
     // context: legend_spawn_zombie_low_skill.create.m.Description
     {
         en = "Summon a fallen peasant and send it charging into the enemy. Needs a free tile adjacent."
-        ru = ""
+        ru = "Призовите павшего крестьянина и направьте его в атаку на врага. Нужна свободная соседняя клетка."
     }
     // FILE: scripts\skills\actives\legend_spawn_zombie_med_skill.nut
     // context: legend_spawn_zombie_med_skill.create.m.Description
     {
         en = "Summon a fallen yeoman and send it charging into the enemy. Needs a free tile adjacent."
-        ru = ""
+        ru = "Призовите павшего йомена и направьте его в атаку на врага. Нужна свободная соседняя клетка."
     }
     // FILE: scripts\skills\actives\legend_stollwurm_move_skill.nut
     // context: legend_stollwurm_move_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " burrows");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> burrows"
-        ru = ""
+        en = "<user:str_tag> burrows"
+        ru = "<user> зарывается в землю"
     }
     // FILE: scripts\skills\actives\legend_stollwurm_move_tail_skill.nut
     // context: legend_stollwurm_move_tail_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " burrows its tail");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> burrows its tail"
-        ru = ""
+        en = "<user:str_tag> burrows its tail"
+        ru = "<user> зарывает хвост в землю"
     }
     // FILE: scripts\skills\actives\legend_strafing_run_skill.nut
     // context: legend_strafing_run_skill.create.m.Description
     {
         en = "Quickly reposition and fire if your crossbow is loaded."
-        ru = ""
+        ru = "Быстро смените позицию и выстрелите, если ваш арбалет заряжен."
     }
     // context: legend_strafing_run_skill.getTooltip.tooltip.push().text
     {
         en = "After moving, fires at a target in range of [color=%positive%]4[/color] tiles"
-        ru = ""
+        ru = "После перемещения стреляет по цели в пределах [color=%positive%]4[/color] клеток"
     }
     // context: legend_strafing_run_skill.getTooltip.tooltip.push().text
     {
         en = "[color=%negative%]Must be reloaded else an attack won't be executed[/color]"
-        ru = ""
+        ru = "[color=%negative%]Должен быть заряжен, иначе выстрел не состоится[/color]"
     }
     // context: legend_strafing_run_skill.onTeleportDone.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_entity) + " sprints and is repelled");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_entity)> sprints and is repelled"
-        ru = ""
+        en = "<entity:str_tag> sprints and is repelled"
+        ru = "<entity> совершает рывок и получает отпор"
     }
     // context: legend_strafing_run_skill.onTeleportDone.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_entity) + " sprints");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_entity)> sprints"
-        ru = ""
+        en = "<entity:str_tag> sprints"
+        ru = "<entity> совершает рывок"
     }
     // FILE: scripts\skills\actives\legend_stupefy_skill.nut
     // context: legend_stupefy_skill.create.m.Description
     {
         en = "Assault the senses of your target with a conjured flurry of colorful sparks, whirs, and pops. Such an astonishing display is sure to leave anyone too bewildered to fight effectively."
-        ru = ""
+        ru = "Обрушьте на чувства цели сотворённый сноп разноцветных искр, свиста и хлопков. Такое поразительное зрелище наверняка оставит любого слишком сбитым с толку для эффективного боя."
     }
     // context: legend_stupefy_skill.create.m.KilledString
     {
         en = "Dazed"
-        ru = ""
+        ru = "Выбит дух"
     }
     // context: legend_stupefy_skill.getTooltip.ret.push().text
     {
         en = "Leave your opponent stupefied, halving their Damage, Fatigue and Initiative"
-        ru = ""
+        ru = "Оставляет противника ошеломлённым, вдвое снижая его урон, выносливость и инициативу"
     }
     // context: legend_stupefy_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(logString + ::Const.UI.getColorizedEntityName(_user) + " stupefied " + ::Const.UI.getColorizedEntityName(targetEntity) + ".");
         mode = "pattern"
-        en = "<logString + ::Const.UI.getColorizedEntityName(_user)> stupefied <::Const.UI.getColorizedEntityName(targetEntity)>."
-        ru = ""
+        en = "<log:str><user:str_tag> stupefied <target:str_tag>."
+        ru = "<log:t><user> ошеломляет <target>."
     }
     // FILE: scripts\skills\actives\legend_summon_familiar_skill.nut
     // context: legend_summon_familiar_skill.m.EntityName
     {
         en = "Cleo"
-        ru = ""
+        ru = "Cleo"
     }
     // context: legend_summon_familiar_skill.create.m.Description
     {
         en = "Summon your cat. Hopefully it won't just run away. Needs a free tile adjacent."
-        ru = ""
+        ru = "Призовите своего кота. Будем надеяться, что он просто не убежит. Нужна свободная соседняя клетка."
     }
     // FILE: scripts\skills\actives\legend_summon_storm_skill.nut
     // context: legend_summon_storm_skill.create.m.Description
     {
         en = "Summons rain to the battlefield. Anyone caught in the rain will have their vision and ranged skill reduced by 1 and 10% respectively and their ranged defense increased by 10%. If cast when you are already wet, it will be like drinking a lionheart potion."
-        ru = ""
+        ru = "Вызывает дождь на поле боя. У всех, кто попал под дождь, обзор и навык дальнего боя снижаются на 1 и 10% соответственно, а защита в дальнем бою повышается на 10%. Если применить заклинание, уже будучи мокрым, это будет всё равно что выпить зелье львиного сердца."
     }
     // FILE: scripts\skills\actives\legend_super_sleep_skill.nut
     // context: legend_super_sleep_skill.onDelayedEffect.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(target) + " resists the urge to sleep thanks to high resolve");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(target)> resists the urge to sleep thanks to high resolve"
-        ru = ""
+        en = "<target:str_tag> resists the urge to sleep thanks to high resolve"
+        ru = "<target> сопротивляется желанию уснуть благодаря высокой решимости"
     }
     // context: legend_super_sleep_skill.onDelayedEffect.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(target) + " falls to sleep");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(target)> falls to sleep"
-        ru = ""
+        en = "<target:str_tag> falls to sleep"
+        ru = "<target> засыпает"
     }
     // FILE: scripts\skills\actives\legend_tackle_skill.nut
     // context: legend_tackle_skill.create.m.Description
     {
         en = "Tackle an enemy to the ground. On a hit, decrease their melee defence by 50%, their initiative by 70%, and increases the damage they take by 25%. The more fatigued your target, the more likely the tackle is to succeed."
-        ru = ""
+        ru = "Свалите врага на землю. При попадании его защита в ближнем бою снижается на 50%, инициатива — на 70%, а получаемый им урон возрастает на 25%. Чем сильнее устал ваш противник, тем вероятнее успех свалки."
     }
     // context: legend_tackle_skill.getTooltip.ret.push().text
     {
         en = "Has a [color=%positive%]100%[/color] chance to knock the opponent over"
-        ru = ""
+        ru = "Имеет [color=%positive%]100%[/color] шанс сбить противника с ног"
     }
     // context: legend_tackle_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " has tackled " + ::Const.UI.getColorizedEntityName(target) + " to the ground for two turns");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> has tackled <::Const.UI.getColorizedEntityName(target)> to the ground for two turns"
-        ru = ""
+        en = "<user:str_tag> has tackled <target:str_tag> to the ground for two turns"
+        ru = "<user> сваливает <target> на землю на два хода"
     }
     // FILE: scripts\skills\actives\legend_throw_backup_axe_skill.nut
     // context: legend_throw_backup_axe_skill.create.m.Description
     {
         en = "Hurl your backup axe at a target. Can not be used while engaged in melee."
-        ru = ""
+        ru = "Метните свой запасной топор в цель. Нельзя использовать, находясь в ближнем бою."
     }
     // context: legend_throw_backup_axe_skill.getTooltip.tooltip.push().text
     {
         en = "Has [color=%positive%]%_ammo%[/color] backup axes left"
-        ru = ""
+        ru = "Осталось [color=%positive%]%_ammo%[/color] запасных топоров"
     }
     // context: legend_throw_backup_axe_skill.getTooltip.tooltip.push().text
     {
         en = "[color=%negative%]No backup axes left[/color]"
-        ru = ""
+        ru = "[color=%negative%]Запасные топоры закончились[/color]"
     }
     // FILE: scripts\skills\actives\legend_throw_backup_spear_skill.nut
     // context: legend_throw_backup_spear_skill.create.m.Description
     {
         en = "Hurl your backup spear at a target. Can not be used while engaged in melee."
-        ru = ""
+        ru = "Метните своё запасное копьё в цель. Нельзя использовать, находясь в ближнем бою."
     }
     // FILE: scripts\skills\actives\legend_throw_knife_skill.nut
     // context: legend_throw_knife_skill.create.m.Description
     {
         en = "Throw one of your backup daggers for each free hand. Grants a chance to distract the enemy on head hits. Cannot be used while engaged in melee."
-        ru = ""
+        ru = "Бросайте по одному запасному кинжалу за каждую свободную руку. При попадании в голову есть шанс отвлечь врага. Нельзя использовать, находясь в ближнем бою."
     }
     // context: legend_throw_knife_skill.getTooltip.tooltip.push().text
     {
         en = "Has [color=%positive%]%_ammo%[/color] backup knives left"
-        ru = ""
+        ru = "Осталось [color=%positive%]%_ammo%[/color] запасных кинжалов"
     }
     // context: legend_throw_knife_skill.getTooltip.tooltip.push().text
     {
         en = "[color=%negative%]No backup knives left[/color]"
-        ru = ""
+        ru = "[color=%negative%]Запасные кинжалы закончились[/color]"
     }
     // context: legend_throw_knife_skill.onTargetHit.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + " struck a hit that leaves " + ::Const.UI.getColorizedEntityName(_targetEntity) + " distracted");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())> struck a hit that leaves <::Const.UI.getColorizedEntityName(_targetEntity)> distracted"
-        ru = ""
+        en = "<user:str_tag> struck a hit that leaves <target:str_tag> distracted"
+        ru = "<user> наносит удар, отвлекая <target>"
     }
     // FILE: scripts\skills\actives\legend_unleash_hound_skill.nut
     // context: legend_unleash_hound_skill.m.EntityName
     {
         en = "Hound"
-        ru = ""
+        ru = "Пёс"
     }
     // context: legend_unleash_hound_skill.create.m.Description
     {
         en = "Summon a faithful hound. Needs a free tile adjacent. Can only summon one per combat."
-        ru = ""
+        ru = "Призовите верного пса. Нужна свободная соседняя клетка. Можно призвать только одного за бой."
     }
     // FILE: scripts\skills\actives\legend_unleash_sighthound_skill.nut
     // context: legend_unleash_sighthound_skill.create.m.Description
     {
         en = "Summon a faithful sighthound. Needs a free tile adjacent. Can only summon one per combat."
-        ru = ""
+        ru = "Призовите верную борзую. Нужна свободная соседняя клетка. Можно призвать только одну за бой."
     }
     // FILE: scripts\skills\actives\legend_unleash_warbear_skill.nut
     // context: legend_unleash_warbear_skill.create.m.Description
     {
         en = "Unleash your warbear and send it charging into the enemy. Needs a free tile adjacent."
-        ru = ""
+        ru = "Спустите своего боевого медведя и пошлите его в атаку на врага. Нужна свободная соседняя клетка."
     }
     // FILE: scripts\skills\actives\legend_unleash_white_wolf_skill.nut
     // context: legend_unleash_white_wolf_skill.create.m.Description
     {
         en = "Unleash your white wolf and send him charging into the enemy. Needs a free tile adjacent."
-        ru = ""
+        ru = "Спустите своего белого волка и пошлите его в атаку на врага. Нужна свободная соседняя клетка."
     }
     // FILE: scripts\skills\actives\legend_unleash_wolf_skill.nut
     // context: legend_unleash_wolf_skill.create.m.Description
     {
         en = "Summon a faithful wolf. Needs a free tile adjacent. Only one per battle."
-        ru = ""
+        ru = "Призовите верного волка. Нужна свободная соседняя клетка. Только один за бой."
     }
     // FILE: scripts\skills\actives\legend_vala_chant_disharmony_skill.nut
     // context: legend_vala_chant_disharmony_skill.create.m.Description
     {
         en = "A very disagreeable and cacophonous chant can makes it almost impossible for enemies to focus and concentrate properly."
-        ru = ""
+        ru = "Весьма противная и какофоническая песнь может почти лишить врагов способности сосредоточиться."
     }
     // context: legend_vala_chant_disharmony_skill.getTooltip.tooltip.push().text
     {
         en = "Until the start of her next turn, enemies within 4 tiles of the Vala will receive a reduction to Initiative. The strength of the Chant decreases with distance"
-        ru = ""
+        ru = "До начала её следующего хода враги в радиусе 4 клеток от вёльвы получают штраф к инициативе. Сила песни снижается с расстоянием."
     }
     // context: legend_vala_chant_disharmony_skill.getTooltip.tooltip.push().text
     {
         en = "[color=%negative%]Requires the Vala's staff[/color]"
-        ru = ""
+        ru = "[color=%negative%]Требуется посох вёльвы[/color]"
     }
     // context: legend_vala_chant_disharmony_skill.getTooltip.tooltip.push().text
     {
         en = "[color=%negative%]Vala is currently chanting[/color]"
-        ru = ""
+        ru = "[color=%negative%]Вёльва уже исполняет песнь[/color]"
     }
     // FILE: scripts\skills\actives\legend_vala_chant_fury_skill.nut
     // context: legend_vala_chant_fury_skill.create.m.Description
     {
         en = "A chant that gets the blood boiling, making your allies eager to fight."
-        ru = ""
+        ru = "Песнь, вскипающая кровь и заставляющая союзников рваться в бой."
     }
     // context: legend_vala_chant_fury_skill.getTooltip.tooltip.push().text
     {
         en = "Until the start of her next turn all allies within 4 tiles of the Vala receive a bonus to Damage and a chance to retaliate against melee attackers. The strength of the Chant decreases with distance"
-        ru = ""
+        ru = "До начала её следующего хода все союзники в радиусе 4 клеток от вёльвы получают бонус к урону и шанс ответить на атаки ближнего боя. Сила песни снижается с расстоянием."
     }
     // FILE: scripts\skills\actives\legend_vala_chant_heightened_senses_skill.nut
     // context: legend_vala_chant_heightened_senses_skill.create.m.Description
     {
         en = "An intriguing chant that stimulates the senses."
-        ru = ""
+        ru = "Интригующая песнь, обостряющая чувства."
     }
     // context: legend_vala_chant_heightened_senses_skill.getTooltip.tooltip.push().text
     {
         en = "Until the start of her next turn all allies within 4 tiles of the Vala receive a bonus to Melee and Ranged Defense. The strength of the Chant decreases with distance"
-        ru = ""
+        ru = "До начала её следующего хода все союзники в радиусе 4 клеток от вёльвы получают бонус к защите в ближнем и дальнем бою. Сила песни снижается с расстоянием."
     }
     // FILE: scripts\skills\actives\legend_violent_decomposition_skill.nut
     // context: legend_violent_decomposition_skill.getDescription
     {
         en = "Corrupt the force sustaining one of your thralls, causing them to detonate destructively after the corruption has time to build. Affected dead explode at the end of their turn next round, dealing damage in a 1 tile radius. The less HP they have, the more damage the explosion inflicts. If they are killed before they explode, the effect no longer triggers."
-        ru = ""
+        ru = "Исказите силу, поддерживающую одного из ваших прислужников, заставляя его разрушительно взорваться, когда искажение наберёт достаточно силы. Поражённые мертвецы взрываются в конце своего хода в следующем раунде, нанося урон в радиусе 1 клетки. Чем меньше у них ОЗ, тем больше урона наносит взрыв. Если их убьют до взрыва, эффект больше не срабатывает."
     }
     // context: legend_violent_decomposition_skill.getTooltip.ret.push().text
     {
         // text = "Has a range of [color=%positive%]" + this.getMaxRange() + "[/color] tiles"
         mode = "pattern"
-        en = "Has a range of [color=%positive%]<this.getMaxRange()>[/color] tiles"
-        ru = ""
+        en = "Has a range of [color=%positive%]<range:int>[/color] tiles"
+        ru = "Дальность — [color=%positive%]<range>[/color] клеток"
     }
     // context: legend_violent_decomposition_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " sets " + ::Const.UI.getColorizedEntityName(target) + "to violently explode next turn");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> sets <::Const.UI.getColorizedEntityName(target)>to violently explode next turn"
-        ru = ""
+        en = "<user:str_tag> sets <target:str_tag>to violently explode next turn"
+        ru = "<user> заставляет <target> разрушительно взорваться на следующий ход"
     }
     // FILE: scripts\skills\actives\legend_volley_skill.nut
     // context: legend_volley_skill.create.m.Description
     {
         en = "Let loose a cascade of three striking shots on your opponent."
-        ru = ""
+        ru = "Выпустите по противнику град из трёх мощных выстрелов."
     }
     // context: legend_volley_skill.create.m.KilledString
     {
         en = "Pin cushioned"
-        ru = ""
+        ru = "Изрешечён"
     }
     // context: legend_volley_skill.getTooltip.ret.extend().text
     {
         en = "Will make three separate strikes for one half of the weapon's damage each"
-        ru = ""
+        ru = "Нанесёт три отдельных удара, каждый силой в половину урона оружия"
     }
     // context: legend_volley_skill.getTooltip.ret.extend().text
     {
         en = "Increases damage by [color=%negative%]%_initiativeDamage%[/color] of the Initiative difference between you and the target"
-        ru = ""
+        ru = "Повышает урон на [color=%negative%]%_initiativeDamage%[/color] от разницы инициативы между вами и целью"
     }
     // context: legend_volley_skill.getTooltip.ret.extend().text
     {
         en = "The penalty to hitchance when shooting at a target you have no clear line of fire to is increased by [color=%positive%]50%[/color]"
-        ru = ""
+        ru = "Штраф к шансу попадания при стрельбе по цели, на которую нет прямой линии огня, увеличивается на [color=%positive%]50%[/color]"
     }
     // FILE: scripts\skills\actives\legend_war_chant_skill.nut
     // context: legend_war_chant_skill.create.m.Description
     {
         en = "Push allies on with your music, lowering the fatigue of all allies within 8 tiles. Must be holding a musical instrument to use."
-        ru = ""
+        ru = "Вдохновляйте союзников музыкой, снижая усталость всех союзников в пределах 8 клеток. Для использования нужно держать в руках музыкальный инструмент."
     }
     // context: legend_war_chant_skill.getTooltip.ret.text
     {
         en = "Restores [color=%positive%]%_bonus%[/color] Fatigue to allies within 8 tiles"
-        ru = ""
+        ru = "Восстанавливает [color=%positive%]%_bonus%[/color] выносливости союзникам в пределах 8 клеток"
     }
     // context: legend_war_chant_skill.getTooltip.ret.text
     {
         // text = "Restores [color=%positive%]%_bonus%[/color] Fatigue to allies within 8 tiles that have already been affected by [color=%skill%]Warchant[/color]",
         mode = "pattern"
         en = "Restores [color=%positive%]%_bonus%[/color] Fatigue to allies within 8 tiles that have already been affected by [color=%skill%]Warchant[/color]"
-        ru = ""
+        ru = "Восстанавливает [color=%positive%]%_bonus%[/color] выносливости союзникам в пределах 8 клеток, уже затронутым [color=%skill%]Боевой песнью[/color]"
     }
     // FILE: scripts\skills\actives\legend_warfork_disarm_skill.nut
     // context: legend_warfork_disarm_skill.create.m.Description
     {
         en = "Use the warfork's particular shape to temporarily disarm an opponent on a hit. A disarmed opponent can not use any weapon skills, but may still use other skills and move freely. Unarmed targets can not be disarmed."
-        ru = ""
+        ru = "Используйте особую форму боевых вил, чтобы при попадании временно обезоружить противника. Обезоруженный противник не может использовать оружейные умения, но может применять другие умения и свободно двигаться. Цели без оружия не могут быть обезоружены."
     }
     // context: legend_warfork_disarm_skill.getTooltip.ret.push().text
     {
         // text = "Has [color=%negative%]" + this.m.HitChanceBonus + "%[/color] chance to hit"
         mode = "pattern"
-        en = "Has [color=%negative%]<this.m.HitChanceBonus>%[/color] chance to hit"
-        ru = ""
+        en = "Has [color=%negative%]<penalty:int>%[/color] chance to hit"
+        ru = "Имеет [color=%negative%]<penalty>%[/color] шанс попасть"
     }
     // FILE: scripts\skills\actives\legend_werewolf_claws_skill.nut
     // context: legend_werewolf_claws_skill.create.m.Description
     {
         en = "Tear into flesh with long, sharp claws."
-        ru = ""
+        ru = "Раздирает плоть длинными острыми когтями."
     }
     // FILE: scripts\skills\actives\legend_whip_debilitate_skill.nut
     // context: legend_whip_debilitate_skill.create.m.Description
     {
         en = "Crack your whip to deliver a biting strike that leaves your opponent weakened."
-        ru = ""
+        ru = "Щёлкните хлыстом, чтобы нанести хлёсткий удар, который ослабляет противника."
     }
     // FILE: scripts\skills\actives\legend_wind_up_skill.nut
     // context: legend_wind_up_skill.create.m.Description
     {
         en = "Evaluate your enemy, preparing your next attack to push them back."
-        ru = ""
+        ru = "Оцените противника и подготовьте следующую атаку, чтобы отбросить его назад."
     }
     // context: legend_wind_up_skill.getTooltip.ret.push().text
     {
         en = "This character is already wound up."
-        ru = ""
+        ru = "Этот персонаж уже раскручен."
     }
     // context: legend_wind_up_skill.getTooltip.ret.push().text
     {
         en = "The next attack will push the enemy back and baffle them if it connects, otherwise the effect is wasted."
-        ru = ""
+        ru = "Следующая атака отбросит противника и озадачит его, если попадёт; иначе эффект будет потрачен впустую."
     }
     // context: legend_wind_up_skill.getTooltip.ret.push().text
     {
         en = "The next attack will deal increased damage and armor penetration based on your current initiative."
-        ru = ""
+        ru = "Следующая атака нанесёт повышенный урон и увеличит пробивание брони в зависимости от вашей текущей инициативы."
     }
     // context: legend_wind_up_skill.getTooltip.ret.push().text
     {
         en = "Requires a melee weapon, an unarmed attack or a one handed sling"
-        ru = ""
+        ru = "Требуется оружие ближнего боя, атака без оружия или одноручная праща"
     }
     // FILE: scripts\skills\backgrounds\legend_alchemist_background.nut
     // context: legend_alchemist_background.create.m.BackgroundDescription
@@ -100656,42 +100651,42 @@ local pairs = [
     // context: legend_alp_realm_of_shadow_effect.::inherit().create.m.Description
     {
         en = "This character is consumed by unnatural black mist and is experiencing supernatural terror. The horrors eat away at their sanity and they will soon be broken."
-        ru = ""
+        ru = "Этот персонаж поглощён противоестественным чёрным туманом и охвачен сверхъестественным ужасом. Ужасы разъедают его рассудок, и скоро он будет сломлен."
     }
     // context: legend_alp_realm_of_shadow_effect.::inherit().getTooltip.ret.extend().text
     {
         en = "[color=%positive%]+33%[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+33%[/color] к решимости"
     }
     // context: legend_alp_realm_of_shadow_effect.::inherit().getTooltip.ret.extend().text
     {
         en = "[color=%positive%]+100%[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%positive%]+100%[/color] к защите в дальнем бою"
     }
     // context: legend_alp_realm_of_shadow_effect.::inherit().getTooltip.ret.extend().text
     {
         en = "Not affected by Zones of Control"
-        ru = ""
+        ru = "Не подвержен зонам контроля"
     }
     // context: legend_alp_realm_of_shadow_effect.::inherit().getTooltip.ret.extend().text
     {
         en = "[color=%negative%]-1[/color] Vision"
-        ru = ""
+        ru = "[color=%negative%]-1[/color] к обзору"
     }
     // context: legend_alp_realm_of_shadow_effect.::inherit().getTooltip.ret.extend().text
     {
         en = "[color=%negative%]-33%[/color] Resolve"
-        ru = ""
+        ru = "[color=%negative%]-33%[/color] к решимости"
     }
     // context: legend_alp_realm_of_shadow_effect.::inherit().getTooltip.ret.extend().text
     {
         en = "[color=%negative%]-10%[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] к инициативе"
     }
     // context: legend_alp_realm_of_shadow_effect.::inherit().getTooltip.ret.extend().text
     {
         en = "Takes [color=%negative%]33%[/color] more damage from [color=%negative%]Nightmare[/color]"
-        ru = ""
+        ru = "Получает на [color=%negative%]33%[/color] больше урона от [color=%negative%]Кошмара[/color]"
     }
     // context: legend_alp_realm_of_shadow_effect.::inherit().getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
@@ -100699,8 +100694,8 @@ local pairs = [
         //  ? "[color=%positive%]+33%[/color] " + ::Legends.Text.inlineIcons("bravery") + ", [color=%positive%]+10[/color] " + ::Legends.Text.inlineIcons("melee_defense") + ", [color=%positive%]+100%[/color] " + ::Legends.Text.inlineIcons("ranged_defense") + ", Not affected by Zones of Control"
         //  : "[color=%negative%]-33%[/color] " + ::Legends.Text.inlineIcons("bravery") + ", [color=%negative%]-10%[/color] " + ::Legends.Text.inlineIcons("initiative") + ", [color=%negative%]-1[/color] " + ::Legends.Text.inlineIcons("vision") + ", +33% " + ::Legends.Text.inlineIcons("damage_received") + " from Nightmare");
         mode = "pattern"
-        en = "[color=%positive%]+33%[/color] <::Legends.Text.inlineIcons(bravery)>, [color=%positive%]+10[/color] <::Legends.Text.inlineIcons(melee_defense)>, [color=%positive%]+100%[/color] <::Legends.Text.inlineIcons(ranged_defense)>, Not affected by Zones of Control"
-        ru = ""
+        en = "[color=%positive%]+33%[/color] <bravery:str>, [color=%positive%]+10[/color] <melee_defense:str>, [color=%positive%]+100%[/color] <ranged_defense:str>, Not affected by Zones of Control"
+        ru = "[color=%positive%]+33%[/color] <bravery>, [color=%positive%]+10[/color] <melee_defense>, [color=%positive%]+100%[/color] <ranged_defense>, Не подвержен зонам контроля"
     }
     // context: legend_alp_realm_of_shadow_effect.::inherit().getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
@@ -100708,2101 +100703,2067 @@ local pairs = [
         //  ? "[color=%positive%]+33%[/color] " + ::Legends.Text.inlineIcons("bravery") + ", [color=%positive%]+10[/color] " + ::Legends.Text.inlineIcons("melee_defense") + ", [color=%positive%]+100%[/color] " + ::Legends.Text.inlineIcons("ranged_defense") + ", Not affected by Zones of Control"
         //  : "[color=%negative%]-33%[/color] " + ::Legends.Text.inlineIcons("bravery") + ", [color=%negative%]-10%[/color] " + ::Legends.Text.inlineIcons("initiative") + ", [color=%negative%]-1[/color] " + ::Legends.Text.inlineIcons("vision") + ", +33% " + ::Legends.Text.inlineIcons("damage_received") + " from Nightmare");
         mode = "pattern"
-        en = "[color=%negative%]-33%[/color] <::Legends.Text.inlineIcons(bravery)>, [color=%negative%]-10%[/color] <::Legends.Text.inlineIcons(initiative)>, [color=%negative%]-1[/color] <::Legends.Text.inlineIcons(vision)>, +33% <::Legends.Text.inlineIcons(damage_received)> from Nightmare"
-        ru = ""
+        en = "[color=%negative%]-33%[/color] <bravery:str>, [color=%negative%]-10%[/color] <initiative:str>, [color=%negative%]-1[/color] <vision:str>, +33% <damage_received:str> from Nightmare"
+        ru = "[color=%negative%]-33%[/color] <bravery>, [color=%negative%]-10%[/color] <initiative>, [color=%negative%]-1[/color] <vision>, +33% <damage_received> от Кошмара"
     }
     // FILE: scripts\skills\effects\legend_apothecary_mushrooms_effect.nut
     // context: legend_apothecary_mushrooms_effect.create.m.Description
     {
         en = "I can see infinity! This character is in a mushroom-induced trance and seems to barely be tied to reality. They move gracefully, avoiding attacks and barely feeling pain, but seem hesitant to hurt anything or anyone."
-        ru = ""
+        ru = "Я вижу бесконечность! Этот персонаж находится в вызванном грибами трансе и, кажется, едва связан с реальностью. Его движения изящны, он уклоняется от атак и почти не чувствует боли, но, похоже, не решается причинить вред кому-либо или чему-либо."
     }
     // context: legend_apothecary_mushrooms_effect.getTooltip.tooltip.extend().text
     {
         // text = "[color=%negative%]-" + 10 * this.m.Stacks + "%[/color] Damage in Melee"
         mode = "pattern"
-        en = "[color=%negative%]-<10*this.m.Stacks>%[/color] Damage in Melee"
-        ru = ""
+        en = "[color=%negative%]-<penalty:int>%[/color] Damage in Melee"
+        ru = "[color=%negative%]-<penalty>%[/color] к урону в ближнем бою"
     }
     // context: legend_apothecary_mushrooms_effect.getTooltip.tooltip.extend().text
     {
         // text = "[color=%positive%]+" + 10 * this.m.Stacks + "%[/color] Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<10*this.m.Stacks>%[/color] Melee Defense"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>%[/color] Melee Defense"
+        ru = "[color=%positive%]+<bonus>%[/color] к защите в ближнем бою"
     }
     // context: legend_apothecary_mushrooms_effect.getTooltip.tooltip.extend().text
     {
         // text = "[color=%positive%]+" + 10 * this.m.Stacks + "%[/color] Ranged Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<10*this.m.Stacks>%[/color] Ranged Defense"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>%[/color] Ranged Defense"
+        ru = "[color=%positive%]+<bonus>%[/color] к защите в дальнем бою"
     }
     // context: legend_apothecary_mushrooms_effect.applySideEffects.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + " is now sick");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())> is now sick"
-        ru = ""
+        en = "<actor:str_tag> is now sick"
+        ru = "<actor> заболевает"
     }
     // context: legend_apothecary_mushrooms_effect.getActorHoverTooltip
     {
         // return "[color=%negative%]-" + (10 * this.m.Stacks) + "%[/color] Melee " + ::Legends.Text.inlineIcons("damage_dealt") + ", " + "[color=%positive%]+" + (10 * this.m.Stacks) + "[/color] " + ::Legends.Text.inlineIcons(["melee_defense", "ranged_defense"]) + ", no morale check upon losing HP";
         mode = "pattern"
-        en = "[color=%negative%]-<10*this.m.Stacks>%[/color] Melee <::Legends.Text.inlineIcons(damage_dealt)>, [color=%positive%]+<10*this.m.Stacks>[/color] <::Legends.Text.inlineIcons([melee_defense, ranged_defense])>, no morale check upon losing HP"
-        ru = ""
+        en = "[color=%negative%]-<penalty:int>%[/color] Melee <damage_dealt:str>, [color=%positive%]+<bonus:int>[/color] <defenses:str>, no morale check upon losing HP"
+        ru = "[color=%negative%]-<penalty>%[/color] урон в ближнем бою <damage_dealt>, [color=%positive%]+<bonus>[/color] <defenses>, потеря ОЗ не вызывает проверки боевого духа"
     }
     // FILE: scripts\skills\effects\legend_armor_tracking_effect.nut
     // context: legend_armor_tracking_effect.create.m.Description
     {
         en = "to do"
-        ru = ""
+        ru = "Сделать"
     }
     // context: legend_armor_tracking_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-50%[/color] Fatigue Cost for [color=#400080]Round Swing[/color], [color=#400080]Swing[/color], [color=#400080]Thresh[/color], [color=#400080]Reap[/color], [color=#400080]Castigate[/color]"
-        ru = ""
+        ru = "[color=%negative%]-50%[/color] к затратам выносливости на [color=#400080]Круговой взмах[/color], [color=#400080]Взмах[/color], [color=#400080]Обмолот[/color], [color=#400080]Пожинание[/color], [color=#400080]Бичевание[/color]"
     }
     // context: legend_armor_tracking_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-50%[/color] Action Point cost for [color=#400080]Round Swing[/color], [color=#400080]Swing[/color], [color=#400080]Thresh[/color], [color=#400080]Reap[/color], [color=#400080]Castigate[/color]"
-        ru = ""
+        ru = "[color=%negative%]-50%[/color] к стоимости в ОД умений [color=#400080]Круговой взмах[/color], [color=#400080]Взмах[/color], [color=#400080]Обмолот[/color], [color=#400080]Пожинание[/color], [color=#400080]Бичевание[/color]"
     }
     // context: legend_armor_tracking_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-50%[/color] Damage for [color=#400080]Round Swing[/color], [color=#400080]Thresh[/color], [color=#400080]Reap[/color], [color=#400080]Castigate[/color]"
-        ru = ""
+        ru = "[color=%negative%]-50%[/color] к урону умений [color=#400080]Круговой взмах[/color], [color=#400080]Обмолот[/color], [color=#400080]Пожинание[/color], [color=#400080]Бичевание[/color]"
     }
     // context: legend_armor_tracking_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-25%[/color] Damage for [color=#400080]Swing[/color]"
-        ru = ""
+        ru = "[color=%negative%]-25%[/color] к урону умения [color=#400080]Взмах[/color]"
     }
     // FILE: scripts\skills\effects\legend_backswing_effect.nut
     // context: legend_backswing_effect.create.m.Description
     {
         en = "Another swing will remove the rest of the reeds."
-        ru = ""
+        ru = "Ещё один взмах срежет оставшийся камыш."
     }
     // context: legend_backswing_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return ::Legends.Text.inlineIcons(["action_points", "fatigue", "damage_dealt"]) + " of the next AoE swing lowered";
         mode = "pattern"
-        en = "<::Legends.Text.inlineIcons([action_points, fatigue, damage_dealt])> of the next AoE swing lowered"
-        ru = ""
+        en = "<icons:str> of the next AoE swing lowered"
+        ru = "У следующего кругового взмаха снижены <icons>"
     }
     // FILE: scripts\skills\effects\legend_baffled_effect.nut
     // context: legend_baffled_effect.create.m.Description
     {
         en = "Confused after receiving a blow."
-        ru = ""
+        ru = "Озадачен полученным ударом."
     }
     // context: legend_baffled_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-15%[/color] Damage"
-        ru = ""
+        ru = "[color=%negative%]-15%[/color] к урону"
     }
     // context: legend_baffled_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-15%[/color] Max Fatigue"
-        ru = ""
+        ru = "[color=%negative%]-15%[/color] к выносливости"
     }
     // context: legend_baffled_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-15%[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-15%[/color] к инициативе"
     }
     // context: legend_baffled_effect.onAdded.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " shook off being baffled thanks to unnatural physiology");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> shook off being baffled thanks to unnatural physiology"
-        ru = ""
+        en = "<actor:str_tag> shook off being baffled thanks to unnatural physiology"
+        ru = "<actor> стряхивает озадаченность благодаря неестественной физиологии"
     }
     // context: legend_baffled_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%negative%]-15%[/color] " + ::Legends.Text.inlineIcons(["damage_dealt", "fatigue", "initiative"]);
         mode = "pattern"
-        en = "[color=%negative%]-15%[/color] <::Legends.Text.inlineIcons([damage_dealt, fatigue, initiative])>"
-        ru = ""
+        en = "[color=%negative%]-15%[/color] <icons:str>"
+        ru = "[color=%negative%]-15%[/color] <icons>"
     }
     // FILE: scripts\skills\effects\legend_band_of_brothers_effect.nut
     // context: legend_band_of_brothers_effect.create.m.Description
     {
         en = "Trust is a rare weapon on the battlefield. Fighting with trust in those around them allows this character to focus and fight better."
-        ru = ""
+        ru = "Доверие — редкое оружие на поле боя. Сражаясь с доверием к тем, кто рядом, этот персонаж может сосредоточиться и драться лучше."
     }
     // context: legend_band_of_brothers_effect.getTooltip.text
     {
         // text = "[color=%positive%]" + this.m.Stacks * 2 + "[/color] Melee Skill"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.Stacks*2>[/color] Melee Skill"
-        ru = ""
+        en = "[color=%positive%]<bonus:int>[/color] Melee Skill"
+        ru = "[color=%positive%]<bonus>[/color] к навыку ближнего боя"
     }
     // context: legend_band_of_brothers_effect.getTooltip.text
     {
         // text = "[color=%positive%]" + this.m.Stacks * 3 + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.Stacks*3>[/color] Ranged Skill"
-        ru = ""
+        en = "[color=%positive%]<bonus:int>[/color] Ranged Skill"
+        ru = "[color=%positive%]<bonus>[/color] к навыку дальнего боя"
     }
     // context: legend_band_of_brothers_effect.getTooltip.text
     {
         // text = "[color=%positive%]" + this.m.Stacks * 2 + "[/color] Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.Stacks*2>[/color] Melee Defense"
-        ru = ""
+        en = "[color=%positive%]<bonus:int>[/color] Melee Defense"
+        ru = "[color=%positive%]<bonus>[/color] к защите в ближнем бою"
     }
     // context: legend_band_of_brothers_effect.getTooltip.text
     {
         // text = "[color=%positive%]" + this.m.Stacks * 2 + "[/color] Ranged Defense"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.Stacks*2>[/color] Ranged Defense"
-        ru = ""
+        en = "[color=%positive%]<bonus:int>[/color] Ranged Defense"
+        ru = "[color=%positive%]<bonus>[/color] к защите в дальнем бою"
     }
     // FILE: scripts\skills\effects\legend_basilisk_drone_potion_effect.nut
     // context: legend_basilisk_drone_potion_effect.create.m.Description
     {
         en = "Mutated depth perception gives %them% a knack for striking skulls. But then when you are wielding a flail, everything suddenly looks like a skull..."
-        ru = ""
+        ru = "Мутировавшее восприятие глубины даёт чутьё на удары по черепам. Но стоит взять в руки цеп, как всё вокруг внезапно начинает казаться черепом..."
     }
     // context: legend_basilisk_drone_potion_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+5%[/color] chance to hit the head"
-        ru = ""
+        ru = "[color=%positive%]+5%[/color] к шансу попадания в голову"
     }
     // context: legend_basilisk_drone_potion_effect.getTooltip.ret.text
     {
         en = "Deal [color=%positive%]+10%[/color] more damage when hitting the head with any weapon"
-        ru = ""
+        ru = "Наносит [color=%positive%]+10%[/color] больше урона при попадании в голову любым оружием"
     }
     // context: legend_basilisk_drone_potion_effect.getActorHoverTooltip
     {
         // return "[color=%positive%]+5%[/color] " + ::Legends.Text.inlineIcons("chance_to_hit_head") + ", [color=%positive%]+10%[/color] " + ::Legends.Text.inlineIcons("damage_dealt") + " on hitting the head";
         mode = "pattern"
-        en = "[color=%positive%]+5%[/color] <::Legends.Text.inlineIcons(chance_to_hit_head)>, [color=%positive%]+10%[/color] <::Legends.Text.inlineIcons(damage_dealt)> on hitting the head"
-        ru = ""
+        en = "[color=%positive%]+5%[/color] <chance_to_hit_head:str>, [color=%positive%]+10%[/color] <damage_dealt:str> on hitting the head"
+        ru = "[color=%positive%]+5%[/color] <chance_to_hit_head>, [color=%positive%]+10%[/color] <damage_dealt> при попадании в голову"
     }
     // FILE: scripts\skills\effects\legend_basilisk_poison_effect.nut
     // context: legend_basilisk_poison_effect.create.m.Description
     {
         en = "%Their% veins are black and bloated, tears swell in their eyes, and %their% breathing is shallow."
-        ru = ""
+        ru = "Их вены черны и вздуты, глаза полны слёз, а дыхание поверхностно."
     }
     // context: legend_basilisk_poison_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-%_20malus%[/color] Resolve"
-        ru = ""
+        ru = "[color=%negative%]-%_20malus%[/color] к решимости"
     }
     // context: legend_basilisk_poison_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-%_20malus%[/color]% Max Fatigue"
-        ru = ""
+        ru = "[color=%negative%]-%_20malus%[/color]% к выносливости"
     }
     // context: legend_basilisk_poison_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-%_3malus%[/color] Fatigue Recovery"
-        ru = ""
+        ru = "[color=%negative%]-%_3malus%[/color] к восстановлению выносливости"
     }
     // context: legend_basilisk_poison_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-%_20malus%[/color]% Initiative"
-        ru = ""
+        ru = "[color=%negative%]-%_20malus%[/color]% к инициативе"
     }
     // context: legend_basilisk_poison_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%negative%]-" + (this.m.Stacks * 20) + "[/color] " + ::Legends.Text.inlineIcons("bravery") + ", " + "[color=%negative%]-" + (this.m.Stacks * 20) + "%[/color] " + ::Legends.Text.inlineIcons(["fatigue", "initiative"]) + ", [color=%negative%]-" + (this.m.Stacks * 3) + "[/color] " + ::Legends.Text.inlineIcons("fatigue_recovery_down");
         mode = "pattern"
-        en = "[color=%negative%]-<this.m.Stacks*20>[/color] <::Legends.Text.inlineIcons(bravery)>, [color=%negative%]-<this.m.Stacks*20>%[/color] <::Legends.Text.inlineIcons([fatigue, initiative])>, [color=%negative%]-<this.m.Stacks*3>[/color] <::Legends.Text.inlineIcons(fatigue_recovery_down)>"
-        ru = ""
+        en = "[color=%negative%]-<resolve_penalty:int>[/color] <bravery:str>, [color=%negative%]-<fatigue_penalty:int>%[/color] <fatigue_initiative:str>, [color=%negative%]-<recovery_penalty:int>[/color] <fatigue_recovery:str>"
+        ru = "[color=%negative%]-<resolve_penalty>[/color] <bravery>, [color=%negative%]-<fatigue_penalty>%[/color] <fatigue_initiative>, [color=%negative%]-<recovery_penalty>[/color] <fatigue_recovery>"
     }
     // FILE: scripts\skills\effects\legend_basilisk_sentry_potion_effect.nut
     // context: legend_basilisk_sentry_potion_effect.create.m.Description
     {
         en = "Mutated hyperactive organs purge %their% system off any toxins, close wounds and keep %their% head clear."
-        ru = ""
+        ru = "Мутировавшие гиперактивные органы очищают организм от любых токсинов, заживляют раны и сохраняют ясность рассудка."
     }
     // context: legend_basilisk_sentry_potion_effect.getActorHoverTooltip
     {
         // return "Reduces duration of negative effects by [color=%negative%]5[/color]" + ::Legends.Text.inlineIcons("turns_left");
         mode = "pattern"
-        en = "Reduces duration of negative effects by [color=%negative%]5[/color]<::Legends.Text.inlineIcons(turns_left)>"
-        ru = ""
+        en = "Reduces duration of negative effects by [color=%negative%]5[/color]<turns_left:str>"
+        ru = "Снижает длительность негативных эффектов на [color=%negative%]5[/color]<turns_left> ходов"
     }
     // FILE: scripts\skills\effects\legend_beer_buzz_effect.nut
     // context: legend_beer_buzz_effect.getDescription
     {
         // return "After guzzling beer, this character has [color=%positive%]+3[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-3[/color] Defenses and [color=%negative%]-6[/color] Initiative for [color=%negative%]" + this.m.TurnsLeft + "[/color] turn(s).";
         mode = "pattern"
-        en = "After guzzling beer, this character has [color=%positive%]+3[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-3[/color] Defenses and [color=%negative%]-6[/color] Initiative for [color=%negative%]<this.m.TurnsLeft>[/color] turn(s)."
-        ru = ""
+        en = "After guzzling beer, this character has [color=%positive%]+3[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-3[/color] Defenses and [color=%negative%]-6[/color] Initiative for [color=%negative%]<turns:int>[/color] turn(s)."
+        ru = "Хлебнув пива, этот персонаж получает [color=%positive%]+3[/color] к решимости, навыку ближнего и дальнего боя, [color=%negative%]-3[/color] к защите и [color=%negative%]-6[/color] к инициативе; осталось ходов: [color=%negative%]<turns>[/color]."
     }
     // context: legend_beer_buzz_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+3[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+3[/color] к решимости"
     }
     // context: legend_beer_buzz_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+3[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%positive%]+3[/color] к навыку ближнего боя"
     }
     // context: legend_beer_buzz_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+3[/color] Ranged Skill"
-        ru = ""
+        ru = "[color=%positive%]+3[/color] к навыку дальнего боя"
     }
     // context: legend_beer_buzz_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-3[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%negative%]-3[/color] к защите в ближнем бою"
     }
     // context: legend_beer_buzz_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-3[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%negative%]-3[/color] к защите в дальнем бою"
     }
     // context: legend_beer_buzz_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-6[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-6[/color] к инициативе"
     }
     // FILE: scripts\skills\effects\legend_berserker_rage_effect.nut
     // context: legend_berserker_rage_effect.create.m.Description
     {
         en = "The smell of blood and death sends this character into an uncontrollable rage. Once in a rage, they must continuously feed it to keep it going."
-        ru = ""
+        ru = "Запах крови и смерти ввергает этого персонажа в неудержимую ярость. Впав в неё, он должен непрерывно её подпитывать, чтобы не дать ей угаснуть."
     }
     // context: legend_berserker_rage_effect.getTooltip.text
     {
         en = "[color=%positive%]%_stacks%%[/color] Damage increase"
-        ru = ""
+        ru = "[color=%positive%]%_stacks%%[/color] к урону"
     }
     // context: legend_berserker_rage_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%positive%]+" + this.m.Stacks + "[/color] " + ::Legends.Text.inlineIcons(["bravery", "initiative"]) + ", [color=%positive%]+" + this.m.Stacks + "[/color] " + ::Legends.Text.inlineIcons("damage_dealt") + ", [color=%negative%]-" + ::Math.minf(70, 2 * this.m.Stacks) + "[/color] " + ::Legends.Text.inlineIcons("damage_received");
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Stacks>[/color] <::Legends.Text.inlineIcons([bravery, initiative])>, [color=%positive%]+<this.m.Stacks>[/color] <::Legends.Text.inlineIcons(damage_dealt)>, [color=%negative%]-<::Math.minf(70, 2*this.m.Stacks)>[/color] <::Legends.Text.inlineIcons(damage_received)>"
-        ru = ""
+        en = "[color=%positive%]+<stacks_bonus:int>[/color] <bravery_initiative:str>, [color=%positive%]+<damage_bonus:int>[/color] <damage_dealt:str>, [color=%negative%]-<reduction:int>[/color] <damage_received:str>"
+        ru = "[color=%positive%]+<stacks_bonus>[/color] <bravery_initiative>, [color=%positive%]+<damage_bonus>[/color] <damage_dealt>, [color=%negative%]-<reduction>[/color] <damage_received>"
     }
     // FILE: scripts\skills\effects\legend_bone_plating_effect.nut
     // context: legend_bone_plating_effect.create.m.Description
     {
         en = "Completely absorbs the first hit which doesn't ignore armor."
-        ru = ""
+        ru = "Полностью поглощает первый удар, не игнорирующий броню."
     }
     // context: legend_bone_plating_effect.onBeforeDamageReceived.::Tactical.EventLog.logEx()
     {
         en = "Damage absorbed by Bone Plating"
-        ru = ""
+        ru = "Урон, поглощённый Костяными пластинами"
     }
     // context: legend_bone_plating_effect.getActorHoverTooltip
     {
         en = "Completely absorbs the next hit"
-        ru = ""
+        ru = "Полностью поглощает следующий удар"
     }
     // FILE: scripts\skills\effects\legend_bracing_for_impact_effect.nut
     // context: legend_bracing_for_impact_effect.create.m.Description
     {
         en = "This mercenary has received clear instructions to seek cover, and is coordinating accordingly."
-        ru = ""
+        ru = "Этот наёмник получил чёткие указания укрыться и соответствующим образом координирует свои действия."
     }
     // context: legend_bracing_for_impact_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+5[/color] Ranged Skill"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к навыку дальнего боя"
     }
     // context: legend_bracing_for_impact_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+5[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к решимости"
     }
     // context: legend_bracing_for_impact_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%positive%]+5[/color] " + ::Legends.Text.inlineIcons(["ranged_skill", "bravery"]) + ", [color=%positive%]+10[/color] " + ::Legends.Text.inlineIcons("ranged_defense");
         mode = "pattern"
-        en = "[color=%positive%]+5[/color] <::Legends.Text.inlineIcons([ranged_skill, bravery])>, [color=%positive%]+10[/color] <::Legends.Text.inlineIcons(ranged_defense)>"
-        ru = ""
+        en = "[color=%positive%]+5[/color] <ranged_skill_bravery:str>, [color=%positive%]+10[/color] <ranged_defense:str>"
+        ru = "[color=%positive%]+5[/color] <ranged_skill_bravery>, [color=%positive%]+10[/color] <ranged_defense>"
     }
     // FILE: scripts\skills\effects\legend_brothers_in_chains_effect.nut
     // context: legend_brothers_in_chains_effect.create.m.Description
     {
         en = "Fighting with other escaped slaves drives this character to succeed."
-        ru = ""
+        ru = "Бой вместе с другими беглыми рабами подталкивает этого персонажа к успеху."
     }
     // context: legend_brothers_in_chains_effect.getTooltip.text
     {
         // text = "[color=%positive%]+" + this.m.Stacks + "[/color] Melee Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Stacks>[/color] Melee Skill"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] Melee Skill"
+        ru = "[color=%positive%]+<bonus>[/color] к навыку ближнего боя"
     }
     // context: legend_brothers_in_chains_effect.getTooltip.text
     {
         // text = "[color=%positive%]+" + this.m.Stacks + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Stacks>[/color] Ranged Skill"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] Ranged Skill"
+        ru = "[color=%positive%]+<bonus>[/color] к навыку дальнего боя"
     }
     // context: legend_brothers_in_chains_effect.getTooltip.text
     {
         // text = "[color=%positive%]+" + this.m.Stacks + "[/color] Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Stacks>[/color] Melee Defense"
-        ru = ""
+        en = "[color=%positive%]+<chains_bonus:int>[/color] Melee Defense"
+        ru = "[color=%positive%]+<chains_bonus>[/color] к защите в ближнем бою"
     }
     // context: legend_brothers_in_chains_effect.getTooltip.text
     {
         // text = "[color=%positive%]+" + this.m.Stacks + "[/color] Ranged Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Stacks>[/color] Ranged Defense"
-        ru = ""
+        en = "[color=%positive%]+<chains_bonus:int>[/color] Ranged Defense"
+        ru = "[color=%positive%]+<chains_bonus>[/color] к защите в дальнем бою"
     }
     // context: legend_brothers_in_chains_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%positive%]+" + this.m.Stacks + "[/color] " + ::Legends.Text.inlineIcons(["melee_skill", "ranged_skill", "melee_defense", "ranged_defense", "bravery"]);
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Stacks>[/color] <::Legends.Text.inlineIcons([melee_skill, ranged_skill, melee_defense, ranged_defense, bravery])>"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] <stats:str>"
+        ru = "[color=%positive%]+<bonus>[/color] <stats>"
     }
     // FILE: scripts\skills\effects\legend_buckler_defense_effect.nut
     // context: legend_buckler_defense_effect.create.m.Description
     {
         en = "Fighting with a buckler, this character depends on quick reactions to keep themselves safe of harm."
-        ru = ""
+        ru = "Сражаясь с баклером, этот персонаж полагается на быструю реакцию, чтобы уберечь себя от вреда."
     }
     // context: legend_buckler_defense_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+%_bonus%[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%positive%]+%_bonus%[/color] к защите в ближнем бою"
     }
     // context: legend_buckler_defense_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+%_rangedBonus%[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%positive%]+%_rangedBonus%[/color] к защите в дальнем бою"
     }
     // context: legend_buckler_defense_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+%_bonus%[/color] Block"
-        ru = ""
+        ru = "[color=%positive%]+%_bonus%[/color] Блок"
     }
     // context: legend_buckler_defense_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%positive%]+" + this.getBonus() + "[/color] " + ::Legends.Text.inlineIcons(["melee_defense", "block"]) + ", [color=%positive%]+" + ::Math.round(this.getBonus() / 2) + "[/color] " + ::Legends.Text.inlineIcons("ranged_defense");
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus()>[/color] <::Legends.Text.inlineIcons([melee_defense, block])>, [color=%positive%]+<::Math.round(this.getBonus()/2)>[/color] <::Legends.Text.inlineIcons(ranged_defense)>"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] <melee_defense_block:str>, [color=%positive%]+<half_bonus:int>[/color] <ranged_defense:str>"
+        ru = "[color=%positive%]+<bonus>[/color] <melee_defense_block>, [color=%positive%]+<half_bonus>[/color] <ranged_defense>"
     }
     // FILE: scripts\skills\effects\legend_cheered_on_effect.nut
     // context: legend_cheered_on_effect.create.m.Description
     {
         en = "Encouraged by hearing just the right words, ready to give it %their% all."
-        ru = ""
+        ru = "Услышав именно те слова, этот персонаж ободряется и готов выложиться по полной."
     }
     // FILE: scripts\skills\effects\legend_choked_effect.nut
     // context: legend_choked_effect.create.m.Description
     {
         en = "Choked out and exhausted."
-        ru = ""
+        ru = "Задушен и обессилен."
     }
     // context: legend_choked_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-15[/color] Fatigue recovered per turn"
-        ru = ""
+        ru = "[color=%negative%]-15[/color] к восстановлению выносливости за ход"
     }
     // FILE: scripts\skills\effects\legend_commanded_effect.nut
     // context: legend_commanded_effect.create.m.Description
     {
         en = "Received commands from a superior, %they% will now push %themselves% to greater heights."
-        ru = ""
+        ru = "Получив приказ от старшего, этот персонаж теперь стремится к новым высотам."
     }
     // context: legend_commanded_effect.getTooltip.text
     {
         en = "[color=%positive%]+4[/color] Action Points"
-        ru = ""
+        ru = "[color=%positive%]+4[/color] к очкам действия"
     }
     // context: legend_commanded_effect.getTooltip.text
     {
         en = "[color=%positive%]+10[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к навыку ближнего боя"
     }
     // context: legend_commanded_effect.getTooltip.text
     {
         en = "[color=%positive%]+15[/color] Ranged Skill"
-        ru = ""
+        ru = "[color=%positive%]+15[/color] к навыку дальнего боя"
     }
     // context: legend_commanded_effect.getTooltip.text
     {
         en = "[color=%positive%]+5[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к защите в ближнем бою"
     }
     // context: legend_commanded_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%positive%]+4[/color] " + ::Legends.Text.inlineIcons("action_points") + ", [color=%positive%]+10[/color] " + ::Legends.Text.inlineIcons("melee_skill") + ", [color=%positive%]+15[/color] " + ::Legends.Text.inlineIcons("ranged_skill") + ", [color=%positive%]+5[/color] " + ::Legends.Text.inlineIcons(["melee_defense", "ranged_defense"]) + ", [color=%positive%]+50[/color] " + ::Legends.Text.inlineIcons("initiative") + ", [color=%negative%]-50%[/color] " + ::Legends.Text.inlineIcons("damage_received");
         mode = "pattern"
-        en = "[color=%positive%]+4[/color] <::Legends.Text.inlineIcons(action_points)>, [color=%positive%]+10[/color] <::Legends.Text.inlineIcons(melee_skill)>, [color=%positive%]+15[/color] <::Legends.Text.inlineIcons(ranged_skill)>, [color=%positive%]+5[/color] <::Legends.Text.inlineIcons([melee_defense, ranged_defense])>, [color=%positive%]+50[/color] <::Legends.Text.inlineIcons(initiative)>, [color=%negative%]-50%[/color] <::Legends.Text.inlineIcons(damage_received)>"
-        ru = ""
+        en = "[color=%positive%]+4[/color] <action_points:str>, [color=%positive%]+10[/color] <melee_skill:str>, [color=%positive%]+15[/color] <ranged_skill:str>, [color=%positive%]+5[/color] <defenses:str>, [color=%positive%]+50[/color] <initiative:str>, [color=%negative%]-50%[/color] <damage_received:str>"
+        ru = "[color=%positive%]+4[/color] <action_points>, [color=%positive%]+10[/color] <melee_skill>, [color=%positive%]+15[/color] <ranged_skill>, [color=%positive%]+5[/color] <defenses>, [color=%positive%]+50[/color] <initiative>, [color=%negative%]-50%[/color] <damage_received>"
     }
     // FILE: scripts\skills\effects\legend_compromised_armor_effect.nut
     // context: legend_compromised_armor_effect.create.m.Description
     {
         en = "%Their% armor is compromised from a recent strike."
-        ru = ""
+        ru = "Броня этого персонажа повреждена недавним ударом."
     }
     // context: legend_compromised_armor_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+20%[/color] Direct Damage Received"
-        ru = ""
+        ru = "[color=%positive%]+20%[/color] к получаемому прямому урону"
     }
     // context: legend_compromised_armor_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+20%[/color] Armor Damage Received"
-        ru = ""
+        ru = "[color=%positive%]+20%[/color] к получаемому урону брони"
     }
     // FILE: scripts\skills\effects\legend_conqueror_potion_effect.nut
     // context: legend_conqueror_potion_effect.create.m.Description
     {
         en = "Has mutated %their% blood into a thick, blue liquid capable of instantly closing %their% veins upon them being cut. Doesn't necessarily make them more noble, though."
-        ru = ""
+        ru = "Кровь этого персонажа мутировала в густую синюю жидкость, способную мгновенно затягивать вены при порезе. Впрочем, это вовсе не обязательно делает его благороднее."
     }
     // context: legend_conqueror_potion_effect.getTooltip.ret.text
     {
         en = "Is immune to bleeding"
-        ru = ""
+        ru = "Иммунитет к кровотечению"
     }
     // context: legend_conqueror_potion_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return ::Legends.Text.inlineIcons("immunity") + " to Bleeding";
         mode = "pattern"
-        en = "<::Legends.Text.inlineIcons(immunity)> to Bleeding"
-        ru = ""
+        en = "<immunity:str> to Bleeding"
+        ru = "<immunity> к кровотечению"
     }
     // FILE: scripts\skills\effects\legend_consecrated_effect.nut
     // context: legend_consecrated_effect.create.m.Description
     {
         en = "This character is consecrated in the holy flames."
-        ru = ""
+        ru = "Этот персонаж освящён святым пламенем."
     }
     // context: legend_consecrated_effect.getTooltip.damageText.format()
     {
         // local damageText = format(" Take %s - %s damage at the end of each turn.", ::Const.UI.getColorized(this.m.DamageMin, ::Const.UI.Color.NegativeValue), ::Const.UI.getColorized(this.m.DamageMax, ::Const.UI.Color.NegativeValue));
         mode = "pattern"
-        en = " Take <::Const.UI.getColorized(this.m.DamageMin, ::Const.UI.Color.NegativeValue)> - <::Const.UI.getColorized(this.m.DamageMax, ::Const.UI.Color.NegativeValue)> damage at the end of each turn."
-        ru = ""
+        en = " Take <min:val_tag> - <max:val_tag> damage at the end of each turn.<rest:str>"
+        ru = " Получает <min> - <max> урона в конце каждого хода.<rest:t>"
     }
     // context: legend_consecrated_effect.getTooltip.turnsText
     {
         // local turnsText = this.m.TurnsLeft > 0 ? (" Lasts [color=%negative%]" + this.m.TurnsLeft + "[/color] more turns.") : "";
         mode = "pattern"
-        en = " Lasts [color=%negative%]<this.m.TurnsLeft>[/color] more turns."
-        ru = ""
+        en = " Lasts [color=%negative%]<turns:int>[/color] more turns."
+        ru = " Осталось ходов: [color=%negative%]<turns>[/color]."
     }
     // context: legend_consecrated_effect.getTooltip.ret.push().text
     {
         // text = "Loses immunity to Bleeding, Injuries and Poison." + damageText + turnsText,
         mode = "pattern"
-        en = "Loses immunity to Bleeding, Injuries and Poison.<damageText + turnsText>"
-        ru = ""
+        en = "Loses immunity to Bleeding, Injuries and Poison.<suffix:str>"
+        ru = "Теряет иммунитет к кровотечению, травмам и яду.<suffix:t>"
     }
     // context: legend_consecrated_effect.applyDamage.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " is burnt by holy flames");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> is burnt by holy flames"
-        ru = ""
+        en = "<actor:str_tag> is burnt by holy flames"
+        ru = "<actor> обжигается святым пламенем"
     }
     // context: legend_consecrated_effect.getActorHoverTooltip
     {
         // return "Takes [color=%negative%]" + this.m.DamageMin + " - " + this.m.DamageMax + "[/color] " + ::Legends.Text.inlineIcons("regular_damage") + "every turn, loses " + ::Legends.Text.inlineIcons("immunity") + " to Bleeding, Injuries and Poison";
         mode = "pattern"
-        en = "Takes [color=%negative%]<this.m.DamageMin> - <this.m.DamageMax>[/color] <::Legends.Text.inlineIcons(regular_damage)>every turn, loses <::Legends.Text.inlineIcons(immunity)> to Bleeding, Injuries and Poison"
-        ru = ""
+        en = "Takes [color=%negative%]<dmg_min:int> - <dmg_max:int>[/color] <regular_damage:str>every turn, loses <immunity:str> to Bleeding, Injuries and Poison"
+        ru = "Получает [color=%negative%]<dmg_min> - <dmg_max>[/color] <regular_damage> каждый ход, теряет <immunity> к кровотечению, травмам и яду"
     }
     // FILE: scripts\skills\effects\legend_constrained_effect.nut
     // context: legend_constrained_effect.create.m.Description
     {
         en = "This character is constrained and has trouble moving!"
-        ru = ""
+        ru = "Этот персонаж скован и с трудом передвигается!"
     }
     // context: legend_constrained_effect.getTooltip.tooltip.extend().text
     {
         en = "Use [color=%negative%]5[/color] more Fatigue per tile traveled"
-        ru = ""
+        ru = "Тратит на [color=%negative%]5[/color] больше выносливости за каждую пройденную клетку"
     }
     // context: legend_constrained_effect.getTooltip.tooltip.extend().text
     {
         en = "Use [color=%negative%]2[/color] more Action Points per tile traveled"
-        ru = ""
+        ru = "Тратит на [color=%negative%]2[/color] больше очков действия за каждую пройденную клетку"
     }
     // context: legend_constrained_effect.getActorHoverTooltip
     {
         // return "[color=%positive%]+2[/color] " + ::Legends.Text.inlineIcons("action_points") + " and [color=%positive%]+5[/color] " + ::Legends.Text.inlineIcons("fatigue") + " per tile traveled";
         mode = "pattern"
-        en = "[color=%positive%]+2[/color] <::Legends.Text.inlineIcons(action_points)> and [color=%positive%]+5[/color] <::Legends.Text.inlineIcons(fatigue)> per tile traveled"
-        ru = ""
+        en = "[color=%positive%]+2[/color] <action_points:str> and [color=%positive%]+5[/color] <fatigue:str> per tile traveled"
+        ru = "[color=%positive%]+2[/color] <action_points> и [color=%positive%]+5[/color] <fatigue> за пройденную клетку"
     }
     // FILE: scripts\skills\effects\legend_coordinating_volleys_effect.nut
     // context: legend_coordinating_volleys_effect.create.m.Description
     {
         en = "Fire on my mark! An inspirational leader is guiding this character's shots."
-        ru = ""
+        ru = "Огонь по моей команде! Вдохновляющий командир направляет выстрелы этого персонажа."
     }
     // context: legend_coordinating_volleys_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+10[/color] Ranged Skill"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к навыку дальнего боя"
     }
     // context: legend_coordinating_volleys_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+5%[/color] Ranged Damage"
-        ru = ""
+        ru = "[color=%positive%]+5%[/color] к урону дальнего боя"
     }
     // context: legend_coordinating_volleys_effect.getActorHoverTooltip
     {
         // return "[color=%positive%]+10[/color] " + ::Legends.Text.inlineIcons("ranged_skill") + ", [color=%positive%]+5%[/color] Ranged " + ::Legends.Text.inlineIcons("damage_dealt");
         mode = "pattern"
-        en = "[color=%positive%]+10[/color] <::Legends.Text.inlineIcons(ranged_skill)>, [color=%positive%]+5%[/color] Ranged <::Legends.Text.inlineIcons(damage_dealt)>"
-        ru = ""
+        en = "[color=%positive%]+10[/color] <ranged_skill:str>, [color=%positive%]+5%[/color] Ranged <damage_dealt:str>"
+        ru = "[color=%positive%]+10[/color] <ranged_skill>, [color=%positive%]+5%[/color] к урону дальнего боя <damage_dealt>"
     }
     // FILE: scripts\skills\effects\legend_curse_of_the_mummy_effect.nut
     // context: legend_curse_of_the_mummy_effect.create.m.Description
     {
         en = "Cursed by the death of a mummy."
-        ru = ""
+        ru = "Проклят смертью мумии."
     }
     // context: legend_curse_of_the_mummy_effect.getName
     {
         // return this.m.Stacks > 1 ? this.m.Name + " (x" + this.m.Stacks + ")" : this.m.Name;
         mode = "pattern"
-        en = "<this.m.Name> (x<this.m.Stacks>)"
-        ru = ""
+        en = "<name:str> (x<stacks:int>)"
+        ru = "<name:t> (x<stacks>)"
     }
     // context: legend_curse_of_the_mummy_effect.getTooltip.tooltip.extend().text
     {
         // text = "[color=%negative%]+" + this.getBonus() + "%[/color] Damage Received from any source"
         mode = "pattern"
-        en = "[color=%negative%]+<this.getBonus()>%[/color] Damage Received from any source"
-        ru = ""
+        en = "[color=%negative%]+<bonus:int>%[/color] Damage Received from any source"
+        ru = "[color=%negative%]+<bonus>%[/color] к получаемому урону из любого источника"
     }
     // context: legend_curse_of_the_mummy_effect.getTooltip.tooltip.extend().text
     {
         en = "Enemies are more likely to target this character"
-        ru = ""
+        ru = "Враги чаще выбирают целью этого персонажа"
     }
     // FILE: scripts\skills\effects\legend_curseofyears_effect.nut
     // context: legend_curseofyears_effect.create.m.KilledString
     {
         en = "Died over time"
-        ru = ""
+        ru = "Умер от старости"
     }
     // context: legend_curseofyears_effect.getDescription
     {
         // return "This character is consumed by unnatural nightmares and is unable to act. As horror eats away their sanity, they\'ll take [color=%positive%]" + this.getDamage() + "[/color] damage based on their resolve each turn. The character can be forcibly awoken from these nightmares by a nearby ally, but won\'t wake up on their own.";
         mode = "pattern"
-        en = "This character is consumed by unnatural nightmares and is unable to act. As horror eats away their sanity, they'll take [color=%positive%]<this.getDamage()>[/color] damage based on their resolve each turn. The character can be forcibly awoken from these nightmares by a nearby ally, but won't wake up on their own."
-        ru = ""
+        en = "This character is consumed by unnatural nightmares and is unable to act. As horror eats away their sanity, they'll take [color=%positive%]<damage:int>[/color] damage based on their resolve each turn. The character can be forcibly awoken from these nightmares by a nearby ally, but won't wake up on their own."
+        ru = "Этот персонаж поглощён неестественными кошмарами и не может действовать. Пока ужас разъедает его рассудок, он каждый ход получает [color=%positive%]<damage>[/color] урона в зависимости от своей решимости. Союзник поблизости может насильно разбудить этого персонажа, но сам он не проснётся."
     }
     // context: legend_curseofyears_effect.getTooltip.text
     {
         en = "[color=%negative%]aging over time[/color] "
-        ru = ""
+        ru = "[color=%negative%]стареет со временем[/color] "
     }
     // FILE: scripts\skills\effects\legend_demon_alp_potion_effect.nut
     // context: legend_demon_alp_potion_effect.create.m.Description
     {
         en = "%Their% peripheral vision has mutated, putting %them% in a state of permanent paranoia. Though you cannot be sure if %they% even sleeps anymore."
-        ru = ""
+        ru = "Периферийное зрение этого персонажа мутировало, ввергнув его в состояние постоянной паранойи. Впрочем, нельзя уже сказать наверняка, спит ли он вообще."
     }
     // context: legend_demon_alp_potion_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return ::Legends.Text.inlineIcons("immunity") + " to Surrounding";
         mode = "pattern"
-        en = "<::Legends.Text.inlineIcons(immunity)> to Surrounding"
-        ru = ""
+        en = "<immunity:str> to Surrounding"
+        ru = "<immunity> к окружению"
     }
     // FILE: scripts\skills\effects\legend_demon_hound_aura_effect.nut
     // context: legend_demon_hound_aura_effect.create.m.Description
     {
         en = "The Höllenhund's presence has sapped the strength from this character's limbs, slowing them down."
-        ru = ""
+        ru = "Присутствие Хёлленхунда лишило конечности этого персонажа силы, замедлив его."
     }
     // context: legend_demon_hound_aura_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-%_penalty%%[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-%_penalty%%[/color] к инициативе"
     }
     // context: legend_demon_hound_aura_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-%_penalty%%[/color] Block"
-        ru = ""
+        ru = "[color=%negative%]-%_penalty%%[/color] Блок"
     }
     // context: legend_demon_hound_aura_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%negative%]-" + (this.m.Penalty * 100) + "%[/color] " + ::Legends.Text.inlineIcons("initiative");
         mode = "pattern"
-        en = "[color=%negative%]-<this.m.Penalty*100>%[/color] <::Legends.Text.inlineIcons(initiative)>"
-        ru = ""
+        en = "[color=%negative%]-<penalty:int>%[/color] <initiative:str>"
+        ru = "[color=%negative%]-<penalty>%[/color] <initiative>"
     }
     // FILE: scripts\skills\effects\legend_demon_hound_bite_effect.nut
     // context: legend_demon_hound_bite_effect.create.m.Description
     {
         en = "Bitten and cursed by a Höllenhund."
-        ru = ""
+        ru = "Укушен и проклят Хёлленхундом."
     }
     // context: legend_demon_hound_bite_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-70%[/color] Fatigue Recovery"
-        ru = ""
+        ru = "[color=%negative%]-70%[/color] к восстановлению выносливости"
     }
     // FILE: scripts\skills\effects\legend_demon_hound_potion_effect.nut
     // context: legend_demon_hound_potion_effect.create.m.Description
     {
         en = "%Their% lungs have mutated to work with unnatural efficiency. %They% recovers %their% breath effortlessly, though he does pant a bit when excited."
-        ru = ""
+        ru = "Лёгкие этого персонажа мутировали и теперь работают с неестественной эффективностью. Дыхание восстанавливается без малейших усилий, хотя, когда он возбуждён, всё же слегка пыхтит."
     }
     // context: legend_demon_hound_potion_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+3[/color] Fatigue Recovery per turn"
-        ru = ""
+        ru = "[color=%positive%]+3[/color] к восстановлению выносливости за ход"
     }
     // FILE: scripts\skills\effects\legend_disintegrating_effect.nut
     // context: legend_disintegrating_effect.create.m.Description
     {
         en = "This character is being disintegrated!"
-        ru = ""
+        ru = "Этот персонаж распадается!"
     }
     // context: legend_disintegrating_effect.create.m.KilledString
     {
         en = "Disintegrated"
-        ru = ""
+        ru = "Распался"
     }
     // context: legend_disintegrating_effect.applyDamage.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + " is disintegrating.");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())> is disintegrating."
-        ru = ""
+        en = "<actor:str_tag> is disintegrating."
+        ru = "<actor> распадается."
     }
     // context: legend_disintegrating_effect.getActorHoverTooltip
     {
         // return "[color=%negative%]" + this.m.Damage + "[/color] " + ::Legends.Text.inlineIcons("damage_received") + " every turn";
         mode = "pattern"
-        en = "[color=%negative%]<this.m.Damage>[/color] <::Legends.Text.inlineIcons(damage_received)> every turn"
-        ru = ""
+        en = "[color=%negative%]<damage:int>[/color] <damage_received:str> every turn"
+        ru = "[color=%negative%]<damage>[/color] <damage_received> каждый ход"
     }
     // FILE: scripts\skills\effects\legend_dual_wielding_effect.nut
     // context: legend_dual_wielding_effect.create.m.Name
     {
         en = "Dual Wielding"
-        ru = ""
+        ru = "Бой двумя оружиями"
     }
     // context: legend_dual_wielding_effect.create.m.Description
     {
         en = "This character is wielding two weapons at once. The weight of the other weapon increases fatigue costs and reduces accuracy."
-        ru = ""
+        ru = "Этот персонаж одновременно держит в руках два оружия. Вес оружия в другой руке увеличивает затраты выносливости и снижает точность."
     }
     // context: legend_dual_wielding_effect.getTooltip.ret.push().text
     {
         // text = "Mainhand skills cost [color=%negative%]+" + ohWeight + "[/color] Fatigue and have [color=%negative%]-" + ohWeight + "[/color] Melee Skill"
         mode = "pattern"
-        en = "Mainhand skills cost [color=%negative%]+<ohWeight>[/color] Fatigue and have [color=%negative%]-<ohWeight>[/color] Melee Skill"
-        ru = ""
+        en = "Mainhand skills cost [color=%negative%]+<oh_weight_cost:int>[/color] Fatigue and have [color=%negative%]-<oh_weight_skill:int>[/color] Melee Skill"
+        ru = "Умения основной руки стоят [color=%negative%]+<oh_weight_cost>[/color] выносливости и дают [color=%negative%]-<oh_weight_skill>[/color] к навыку ближнего боя"
     }
     // context: legend_dual_wielding_effect.getTooltip.ret.push().text
     {
         // text = "Mainhand follow-up: [color=%positive%]" + ohSkill.getName() + "[/color]"
         mode = "pattern"
-        en = "Mainhand follow-up: [color=%positive%]<ohSkill.getName()>[/color]"
-        ru = ""
+        en = "Mainhand follow-up: [color=%positive%]<followup:str>[/color]"
+        ru = "Повторная атака основной руки: [color=%positive%]<followup:t>[/color]"
     }
     // context: legend_dual_wielding_effect.getTooltip.ret.push().text
     {
         // text = "Offhand skills cost [color=%negative%]+" + mhWeight + "[/color] Fatigue and have [color=%negative%]-" + mhWeight + "[/color] Melee Skill"
         mode = "pattern"
-        en = "Offhand skills cost [color=%negative%]+<mhWeight>[/color] Fatigue and have [color=%negative%]-<mhWeight>[/color] Melee Skill"
-        ru = ""
+        en = "Offhand skills cost [color=%negative%]+<mh_weight_cost:int>[/color] Fatigue and have [color=%negative%]-<mh_weight_skill:int>[/color] Melee Skill"
+        ru = "Умения второй руки стоят [color=%negative%]+<mh_weight_cost>[/color] выносливости и дают [color=%negative%]-<mh_weight_skill>[/color] к навыку ближнего боя"
     }
     // context: legend_dual_wielding_effect.getTooltip.ret.push().text
     {
         // text = "Offhand follow-up: [color=%positive%]" + mhSkill.getName() + "[/color]"
         mode = "pattern"
-        en = "Offhand follow-up: [color=%positive%]<mhSkill.getName()>[/color]"
-        ru = ""
+        en = "Offhand follow-up: [color=%positive%]<followup:str>[/color]"
+        ru = "Повторная атака второй руки: [color=%positive%]<followup:t>[/color]"
     }
     // FILE: scripts\skills\effects\legend_enraged_hyena_bite_effect.nut
     // context: legend_enraged_hyena_bite_effect.create.m.Description
     {
         en = "This character is held immobilized in the jaws of an enraged hyena. Their defenses are severely compromised and they cannot move until freed by attacking the hyena or by disengaging."
-        ru = ""
+        ru = "Этот персонаж удерживается в пасти бешеной гиены. Его защита серьёзно ослаблена, и он не может двигаться, пока не освободится, атакуя гиену или выходя из ближнего боя."
     }
     // context: legend_enraged_hyena_bite_effect.getTooltip.text
     {
         en = "[color=%negative%]-45%[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%negative%]-45%[/color] к защите в ближнем бою"
     }
     // context: legend_enraged_hyena_bite_effect.getTooltip.text
     {
         en = "[color=%negative%]-45%[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%negative%]-45%[/color] к защите в дальнем бою"
     }
     // context: legend_enraged_hyena_bite_effect.getTooltip.text
     {
         en = "[color=%negative%]-45%[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-45%[/color] к инициативе"
     }
     // context: legend_enraged_hyena_bite_effect.getTooltip.text
     {
         en = "Can be removed by attacking the hyena or by disengaging"
-        ru = ""
+        ru = "Снимается при атаке на гиену или выходе из ближнего боя"
     }
     // context: legend_enraged_hyena_bite_effect.onAdded.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + " is locked in the hyena's jaws!");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())> is locked in the hyena's jaws!"
-        ru = ""
+        en = "<actor:str_tag> is locked in the hyena's jaws!"
+        ru = "<actor> зажат в челюстях гиены!"
     }
     // context: legend_enraged_hyena_bite_effect.onRemoved.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + " breaks free from the hyena's bite!");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())> breaks free from the hyena's bite!"
-        ru = ""
+        en = "<actor:str_tag> breaks free from the hyena's bite!"
+        ru = "<actor> вырывается из пасти гиены!"
     }
     // context: legend_enraged_hyena_bite_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%negative%]-45%[/color] " + ::Legends.Text.inlineIcons(["melee_defense", "ranged_defense", "initiative"]);
         mode = "pattern"
-        en = "[color=%negative%]-45%[/color] <::Legends.Text.inlineIcons([melee_defense, ranged_defense, initiative])>"
-        ru = ""
+        en = "[color=%negative%]-45%[/color] <icons:str>"
+        ru = "[color=%negative%]-45%[/color] <icons>"
     }
     // FILE: scripts\skills\effects\legend_enraged_hyena_grip_effect.nut
     // context: legend_enraged_hyena_grip_effect.create.m.Description
     {
         en = "This hyena has locked onto its prey with a powerful bite, holding them firmly in its jaws."
-        ru = ""
+        ru = "Эта гиена мощным укусом вцепилась в добычу и крепко держит её в челюстях."
     }
     // context: legend_enraged_hyena_grip_effect.getActorHoverTooltip
     {
         en = "Is currently holding an enemy."
-        ru = ""
+        ru = "Сейчас удерживает врага."
     }
     // FILE: scripts\skills\effects\legend_evasion_effect.nut
     // context: legend_evasion_effect.create.m.Description
     {
         en = "%name% ignores all Zones of Control and will ignore the first attack done against %them%."
-        ru = ""
+        ru = "%name% игнорирует все зоны контроля и проигнорирует первую атаку по себе."
     }
     // context: legend_evasion_effect.getTooltip.tooltip.push().text
     {
         en = "Always evade the next attack made against this character in combat"
-        ru = ""
+        ru = "Всегда уклоняется от следующей атаки по этому персонажу в бою"
     }
     // context: legend_evasion_effect.onMissed.::Tactical.EventLog.logEx()
     {
-        // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(_attacker) + " underestimated " + ::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + "\'s speed.");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_attacker)> underestimated <::Const.UI.getColorizedEntityName(this.getContainer().getActor())>'s speed."
-        ru = ""
+        en = "<attacker:str_tag> underestimated <target:str_tag>'s speed."
+        ru = "<attacker> недооценивает скорость <target>."
     }
     // FILE: scripts\skills\effects\legend_fallen_betrayer_potion_effect.nut
     // context: legend_fallen_betrayer_potion_effect.create.m.Description
     {
         en = "Mutated tendons lend %their% swings a suffocating, exhausting momentum. Coincidentally, %they% seems to be happier recently."
-        ru = ""
+        ru = "Мутировавшие сухожилия придают его замахам удушающую, изматывающую мощь. По совпадению, в последнее время он кажется более счастливым."
     }
     // context: legend_fallen_betrayer_potion_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%positive%]+50%[/color] " + ::Legends.Text.inlineIcons("fatigue") + " inflicted per successful hit";
         mode = "pattern"
-        en = "[color=%positive%]+50%[/color] <::Legends.Text.inlineIcons(fatigue)> inflicted per successful hit"
-        ru = ""
+        en = "[color=%positive%]+50%[/color] <icon:str> inflicted per successful hit"
+        ru = "[color=%positive%]+50%[/color] <icon> наносимой усталости за успешное попадание"
     }
     // FILE: scripts\skills\effects\legend_flourish_effect.nut
     // context: legend_flourish_effect.create.m.Description
     {
         en = "This character is prepared to do exhausting and flashy moves which will both scare the opponent and penetrate their defenses in a display of remarkable swordsmanship."
-        ru = ""
+        ru = "Этот персонаж готов выполнять изматывающие и эффектные приёмы, которые напугают противника и пробьют его защиту, демонстрируя незаурядное мастерство владения мечом."
     }
     // context: legend_flourish_effect.onBeforeTargetHit.::Tactical.EventLog.logEx()
     {
-        // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(actor) + "\'s " + this.getName() + " completely bypasses " + ::Const.UI.getColorizedEntityName(_targetEntity) + "\'s defenses (Chance: " + chance + ", Rolled: " + r + ")");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)>'s <this.getName()> completely bypasses <::Const.UI.getColorizedEntityName(_targetEntity)>'s defenses (Chance: <chance>, Rolled: <r>)"
-        ru = ""
+        en = "<actor:str_tag>'s <skill:str> completely bypasses <target:str_tag>'s defenses (Chance: <chance:int>, Rolled: <r:int>)"
+        ru = "<actor>: <skill> полностью обходит защиту <target> (шанс: <chance>, бросок: <r>)"
     }
     // context: legend_flourish_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%positive%]+75%[/color] " + ::Legends.Text.inlineIcons("fatigue") + " cost, [color=%positive%]+1[/color] " + ::Legends.Text.inlineIcons("action_points") + " cost, chance to deal " + ::Legends.Text.inlineIcons("direct_damage");
         mode = "pattern"
-        en = "[color=%positive%]+75%[/color] <::Legends.Text.inlineIcons(fatigue)> cost, [color=%positive%]+1[/color] <::Legends.Text.inlineIcons(action_points)> cost, chance to deal <::Legends.Text.inlineIcons(direct_damage)>"
-        ru = ""
+        en = "[color=%positive%]+75%[/color] <fat_icon:str> cost, [color=%positive%]+1[/color] <ap_icon:str> cost, chance to deal <dd_icon:str>"
+        ru = "[color=%positive%]+75%[/color] к затратам <fat_icon>, [color=%positive%]+1[/color] к затратам <ap_icon>, шанс нанести <dd_icon>"
     }
     // FILE: scripts\skills\effects\legend_forceful_swings_effect.nut
     // context: legend_forceful_swings_effect.create.m.Description
     {
         en = "Use the power of your hips and core to imbue more force into your swings."
-        ru = ""
+        ru = "Задействуйте силу бёдер и корпуса, чтобы придать замахам больше мощи."
     }
     // context: legend_forceful_swings_effect.getTooltip.tooltip.push().text
     {
         en = "[color=%positive%]+10%[/color] Area of Effect Damage"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к урону по области"
     }
     // context: legend_forceful_swings_effect.getActorHoverTooltip
     {
-        // return "[color=%positive%]+10%[/color] Area of Effect " + ::Legends.Text.inlineIcons("damage_dealt");
         mode = "pattern"
-        en = "[color=%positive%]+10%[/color] Area of Effect <::Legends.Text.inlineIcons(damage_dealt)>"
-        ru = ""
+        en = "[color=%positive%]+10%[/color] Area of Effect <icon:str>"
+        ru = "[color=%positive%]+10%[/color] к урону по области <icon>"
     }
     // FILE: scripts\skills\effects\legend_grappled_effect.nut
     // context: legend_grappled_effect.create.m.Description
     {
         en = "Grappled to the ground and exhausted in the clinch."
-        ru = ""
+        ru = "Повален на землю в захвате и вымотан в клинче."
     }
     // context: legend_grappled_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-12[/color] melee defense"
-        ru = ""
+        ru = "[color=%negative%]-12[/color] к защите в ближнем бою"
     }
     // context: legend_grappled_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-30%[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-30%[/color] к инициативе"
     }
     // context: legend_grappled_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%negative%]-12[/color] " + ::Legends.Text.inlineIcons("melee_defense") + ", [color=%negative%]-30%[/color] " + ::Legends.Text.inlineIcons("initiative");
         mode = "pattern"
-        en = "[color=%negative%]-12[/color] <::Legends.Text.inlineIcons(melee_defense)>, [color=%negative%]-30%[/color] <::Legends.Text.inlineIcons(initiative)>"
-        ru = ""
+        en = "[color=%negative%]-12[/color] <md:str>, [color=%negative%]-30%[/color] <ini:str>"
+        ru = "[color=%negative%]-12[/color] <md>, [color=%negative%]-30%[/color] <ini>"
     }
     // FILE: scripts\skills\effects\legend_gravedigging_effect.nut
     // context: legend_gravedigging_effect.create.m.Description
     {
         en = "This character gets unnaturally excited about dead bodies."
-        ru = ""
+        ru = "Этот персонаж неестественно оживляется при виде мёртвых тел."
     }
     // context: legend_gravedigging_effect.getTooltip.text
     // en = "[color=%positive%]+<bonus>[/color] Initiative"  // ключ шаблона/цвета
     // context: legend_gravedigging_effect.getTooltip.text
     {
-        // text = "[color=%positive%]+" + bonus + "[/color] Damage"
         mode = "pattern"
-        en = "[color=%positive%]+<bonus>[/color] Damage"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] Damage"
+        ru = "[color=%positive%]+<bonus>[/color] к урону"
     }
     // context: legend_gravedigging_effect.getTooltip.text
     // en = "[color=%positive%]+<bonus>[/color] Resolve"  // ключ шаблона/цвета
     // context: legend_gravedigging_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%positive%]+" + this.m.Stacks + "[/color] " + ::Legends.Text.inlineIcons(["regular_damage", "initiative", "bravery"]);
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Stacks>[/color] <::Legends.Text.inlineIcons([regular_damage, initiative, bravery])>"
-        ru = ""
+        en = "[color=%positive%]+<stacks:int>[/color] <icons:str>"
+        ru = "[color=%positive%]+<stacks>[/color] <icons>"
     }
     // FILE: scripts\skills\effects\legend_grazed_effect.nut
     // context: legend_grazed_effect.create.m.Description
     {
         en = "This character is bleeding slowly from multiple recent deep grazes"
-        ru = ""
+        ru = "У этого персонажа медленно кровоточат многочисленные недавние глубокие ссадины"
     }
     // context: legend_grazed_effect.create.m.KilledString
     {
         en = "Bled to death"
-        ru = ""
+        ru = "Истёк кровью"
     }
     // context: legend_grazed_effect.onAdded.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " had his bleeding wound quickly close thanks to unnatural physiology");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> had his bleeding wound quickly close thanks to unnatural physiology"
-        ru = ""
+        en = "<actor:str_tag> had his bleeding wound quickly close thanks to unnatural physiology"
+        ru = "<actor>: кровоточащая рана быстро затягивается благодаря неестественной физиологии"
     }
     // context: legend_grazed_effect.getActorHoverTooltip
     {
-        // return "[color=%negative%]" + this.m.Damage * _stacks  + "[/color] " + ::Legends.Text.inlineIcons("damage_received") + " every turn";
         mode = "pattern"
-        en = "[color=%negative%]<this.m.Damage*_stacks>[/color] <::Legends.Text.inlineIcons(damage_received)> every turn"
-        ru = ""
+        en = "[color=%negative%]<dmg:int>[/color] <icon:str> every turn"
+        ru = "[color=%negative%]<dmg>[/color] <icon> каждый ход"
     }
     // FILE: scripts\skills\effects\legend_greenwood_schrat_potion_effect.nut
     // context: legend_greenwood_schrat_potion_effect.create.m.Description
     {
         en = "Having mutated fibers as hard as an oak, %they% isn't especially bothered by fresh scars, allowing %them% to focus fully on the old wounds instead."
-        ru = ""
+        ru = "Волокна его тела мутировали и стали твёрдыми, как дуб, поэтому свежие шрамы его почти не беспокоят, позволяя полностью сосредоточиться на старых ранах."
     }
     // context: legend_greenwood_schrat_potion_effect.getTooltip.ret.text
     {
         en = "Is not affected by fresh Injuries"
-        ru = ""
+        ru = "На него не действуют свежие травмы"
     }
     // context: legend_greenwood_schrat_potion_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return ::Legends.Text.inlineIcons("immunity") + " to fresh Injuries";
         mode = "pattern"
-        en = "<::Legends.Text.inlineIcons(immunity)> to fresh Injuries"
-        ru = ""
+        en = "<icon:str> to fresh Injuries"
+        ru = "<icon> к свежим травмам"
     }
     // FILE: scripts\skills\effects\legend_heartwood_focus_effect.nut
     // context: legend_heartwood_focus_effect.create.m.Description
     {
         en = "Imbibed Greenwood Sap, achieving perfect focus, as if time itself has stood still."
-        ru = ""
+        ru = "Выпил сок могучего лешего и достиг идеальной сосредоточенности, словно само время застыло."
     }
     // context: legend_heartwood_focus_effect.getTooltip.tooltip.extend().text
     {
         en = "Action Point costs halved"
-        ru = ""
+        ru = "Затраты очков действия снижены вдвое"
     }
     // context: legend_heartwood_focus_effect.getActorHoverTooltip
     {
-        // return ::Legends.Text.inlineIcons("action_points") + " costs halved";
         mode = "pattern"
-        en = "<::Legends.Text.inlineIcons(action_points)> costs halved"
-        ru = ""
+        en = "<icon:str> costs halved"
+        ru = "<icon> затраты снижены вдвое"
     }
     // FILE: scripts\skills\effects\legend_hexe_ichor_effect.nut
     // context: legend_hexe_ichor_effect.create.m.Description
     {
         en = "Having imbibed a concoction of dubious ingredients, this character feels a second wind."
-        ru = ""
+        ru = "Выпив варево из сомнительных ингредиентов, этот персонаж чувствует второе дыхание."
     }
     // FILE: scripts\skills\effects\legend_hexe_leader_potion_effect.nut
     // context: legend_hexe_leader_potion_effect.create.m.Description
     {
         en = "Having mutated %their% nerve system, %they% now possesses the cold, calculating patience of an elder hag."
-        ru = ""
+        ru = "После мутации нервной системы он теперь обладает холодным, расчётливым терпением старой ведьмы."
     }
     // context: legend_hexe_leader_potion_effect.getActorHoverTooltip
     {
         en = "Reroll failed morale checks once"
-        ru = ""
+        ru = "Один раз перебрасывает проваленную проверку боевого духа"
     }
     // FILE: scripts\skills\effects\legend_hidden_kobold_effect.nut
     // context: legend_hidden_kobold_effect.create.m.Description
     {
         en = "This character is hidden in terrain and can not be seen by opponents. Removed upon attacking opponents or directly adjacent to them."
-        ru = ""
+        ru = "Этот персонаж скрыт на местности и не виден противникам. Эффект снимается при атаке на противников или при нахождении с ними на соседних клетках."
     }
     // context: legend_hidden_kobold_effect.getTooltip.ret.extend().text
     {
         en = "[color=%positive%]+50%[/color] Minimum Damage from the Assassinate perk"
-        ru = ""
+        ru = "[color=%positive%]+50%[/color] к минимальному урону от навыка 'Убийство'"
     }
     // context: legend_hidden_kobold_effect.getTooltip.ret.extend().text
     {
         en = "[color=%positive%]+50%[/color] Maximum Damage from the Assassinate perk"
-        ru = ""
+        ru = "[color=%positive%]+50%[/color] к максимальному урону от навыка 'Убийство'"
     }
     // context: legend_hidden_kobold_effect.getTooltip.ret.extend().text
     {
         en = "[color=%positive%]+100%[/color] Maximum Damage from being an assassin"
-        ru = ""
+        ru = "[color=%positive%]+100%[/color] к максимальному урону за предысторию убийцы"
     }
     // context: legend_hidden_kobold_effect.getTooltip.ret.push().text
     {
-        // text = "Will last for " + this.m.TurnsLeft + " more end of rounds"
         mode = "pattern"
-        en = "Will last for <this.m.TurnsLeft> more end of rounds"
-        ru = ""
+        en = "Will last for <turns:int> more end of rounds"
+        plural = "turns"
+        n1 = "Продлится ещё <turns> раунд"
+        n2 = "Продлится ещё <turns> раунда"
+        n5 = "Продлится ещё <turns> раундов"
     }
     // FILE: scripts\skills\effects\legend_holding_the_line_effect.nut
     // context: legend_holding_the_line_effect.create.m.Description
     {
         en = "You WILL hold! An inspirational leader has encouraged this character to hold their ground."
-        ru = ""
+        ru = "Ты ВЫСТОИШЬ! Вдохновляющий лидер убедил этого персонажа держать позицию."
     }
     // FILE: scripts\skills\effects\legend_immobilized_effect.nut
     // context: legend_immobilized_effect.create.m.Description
     {
         en = "Immobilized and can't properly defend %themselves%."
-        ru = ""
+        ru = "Обездвижен и не может как следует защищаться."
     }
     // context: legend_immobilized_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%negative%]-35%[/color] " + ::Legends.Text.inlineIcons(["melee_defense", "ranged_defense", "initiative"], ", unable to move");
         mode = "pattern"
-        en = "[color=%negative%]-35%[/color] <::Legends.Text.inlineIcons([melee_defense, ranged_defense, initiative], , unable to move)>"
-        ru = ""
+        en = "[color=%negative%]-35%[/color] <icons:str>"
+        ru = "[color=%negative%]-35%[/color] <icons>"
     }
     // FILE: scripts\skills\effects\legend_infatuated_effect.nut
     // context: legend_infatuated_effect.create.m.Description
     {
         en = "Charmed and no longer in any control over %their% actions, a puppet with no choice but to obey %their% master."
-        ru = ""
+        ru = "Очарован и больше не контролирует свои действия — кукла, которой не остаётся ничего, кроме как подчиняться хозяину."
     }
     // FILE: scripts\skills\effects\legend_inspired_effect.nut
     // context: legend_inspired_effect.create.m.Description
     {
         en = "Inspired by hearing just the right words, ready to go to their limits and beyond."
-        ru = ""
+        ru = "Вдохновлён верными словами и готов дойти до предела и превзойти его."
     }
     // context: legend_inspired_effect.getTooltip.tooltip.extend().text
     {
         en = "Action Point increased by [color=%positive%]4[/color]"
-        ru = ""
+        ru = "Очки действия увеличены на [color=%positive%]4[/color]"
     }
     // FILE: scripts\skills\effects\legend_knockback_prepared_effect.nut
     // context: legend_knockback_prepared_effect.create.m.Description
     {
         en = "This character is ready to deal a strong blow that will push the target back and baffle them if it connects."
-        ru = ""
+        ru = "Этот персонаж готов нанести сильный удар, который отбросит цель назад и озадачит её, если попадёт."
     }
     // context: legend_knockback_prepared_effect.onTargetHit.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " struck a blow that leaves " + ::Const.UI.getColorizedEntityName(_targetEntity) + " baffled");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> struck a blow that leaves <::Const.UI.getColorizedEntityName(_targetEntity)> baffled"
-        ru = ""
+        en = "<actor:str_tag> struck a blow that leaves <target:str_tag> baffled"
+        ru = "<actor> наносит удар, оставляющий <target> озадаченным"
     }
     // context: legend_knockback_prepared_effect.getActorHoverTooltip
     {
-        // return "The next [color=%positive%]" + this.m.AttacksLeft + "[/color] attack will attempt to knock back the target.";
         mode = "pattern"
-        en = "The next [color=%positive%]<this.m.AttacksLeft>[/color] attack will attempt to knock back the target."
-        ru = ""
+        en = "The next [color=%positive%]<attacks:int>[/color] attack will attempt to knock back the target."
+        plural = "attacks"
+        n1 = "Следующая [color=%positive%]<attacks>[/color] атака попытается отбросить цель."
+        n2 = "Следующие [color=%positive%]<attacks>[/color] атаки попытаются отбросить цель."
+        n5 = "Следующие [color=%positive%]<attacks>[/color] атак попытаются отбросить цель."
     }
     // FILE: scripts\skills\effects\legend_knocked_over_effect.nut
     // context: legend_knocked_over_effect.create.m.Description
     {
         en = "Tackled and knocked over."
-        ru = ""
+        ru = "Сбит с ног и повален."
     }
     // context: legend_knocked_over_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-50%[/color] melee defense"
-        ru = ""
+        ru = "[color=%negative%]-50%[/color] к защите в ближнем бою"
     }
     // context: legend_knocked_over_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-70%[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-70%[/color] к инициативе"
     }
     // context: legend_knocked_over_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]+25%[/color] damage taken"
-        ru = ""
+        ru = "[color=%negative%]+25%[/color] к получаемому урону"
     }
     // context: legend_knocked_over_effect.getLogEntryOnAdded
     {
-        // return _user + " has knocked over " + _victim + " for " + this.getEffectDurationString();
         mode = "pattern"
-        en = "<_user> has knocked over <_victim> for <this.getEffectDurationString()>"
-        ru = ""
+        en = "<user:str_tag> has knocked over <victim:str_tag> for <duration:str>"
+        ru = "<user> сбивает <victim> с ног на <duration:t>"
     }
     // context: legend_knocked_over_effect.getEffectDurationString.ret
     {
         en = "two turns"
-        ru = ""
+        ru = "два хода"
     }
     // context: legend_knocked_over_effect.getEffectDurationString.ret
     {
         en = "one turn"
-        ru = ""
+        ru = "один ход"
     }
     // context: legend_knocked_over_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%negative%]-50%[/color] " + ::Legends.Text.inlineIcons("melee_defense") + ", [color=%negative%]-70%[/color] " + ::Legends.Text.inlineIcons("initiative") + ", [color=%positive%]+25%[/color] " + ::Legends.Text.inlineIcons("damage_received");
         mode = "pattern"
-        en = "[color=%negative%]-50%[/color] <::Legends.Text.inlineIcons(melee_defense)>, [color=%negative%]-70%[/color] <::Legends.Text.inlineIcons(initiative)>, [color=%positive%]+25%[/color] <::Legends.Text.inlineIcons(damage_received)>"
-        ru = ""
+        en = "[color=%negative%]-50%[/color] <md:str>, [color=%negative%]-70%[/color] <ini:str>, [color=%positive%]+25%[/color] <dr:str>"
+        ru = "[color=%negative%]-50%[/color] <md>, [color=%negative%]-70%[/color] <ini>, [color=%positive%]+25%[/color] <dr>"
     }
     // FILE: scripts\skills\effects\legend_levitating_effect.nut
     // context: legend_levitating_effect.create.m.Description
     {
         en = "This character is hovering just above the ground, able to move freely across all terrain until the end of the turn."
-        ru = ""
+        ru = "Этот персонаж парит прямо над землёй и может свободно перемещаться по любой местности до конца хода."
     }
     // context: legend_levitating_effect.getTooltip.tooltip.extend().text
     {
         en = "Base movement Action Point costs set to [color=%positive%]1[/color]"
-        ru = ""
+        ru = "Базовые затраты очков действия на перемещение: [color=%positive%]1[/color]"
     }
     // context: legend_levitating_effect.getTooltip.tooltip.extend().text
     {
         en = "Base movement Fatigue costs set to [color=%positive%]2[/color]"
-        ru = ""
+        ru = "Базовые затраты выносливости на перемещение: [color=%positive%]2[/color]"
     }
     // context: legend_levitating_effect.getActorHoverTooltip
     {
-        // return "Base movement costs set to [color=%positive%]1[/color] " + ::Legends.Text.inlineIcons("action_points") + " and [color=%positive%]2[/color] " + ::Legends.Text.inlineIcons("fatigue") + " per tile traveled";
         mode = "pattern"
-        en = "Base movement costs set to [color=%positive%]1[/color] <::Legends.Text.inlineIcons(action_points)> and [color=%positive%]2[/color] <::Legends.Text.inlineIcons(fatigue)> per tile traveled"
-        ru = ""
+        en = "Base movement costs set to [color=%positive%]1[/color] <ap:str> and [color=%positive%]2[/color] <fat:str> per tile traveled"
+        ru = "Базовые затраты на перемещение — [color=%positive%]1[/color] <ap> и [color=%positive%]2[/color] <fat> за каждую пройденную клетку"
     }
     // FILE: scripts\skills\effects\legend_lightning_reflexes_effect.nut
     // context: legend_lightning_reflexes_effect.create.m.Description
     {
         en = "Rely on your reflexes to only ever get grazed in combat with slower opponents."
-        ru = ""
+        ru = "Полагайся на рефлексы, чтобы в бою с более медленными противниками получать лишь царапины."
     }
     // context: legend_lightning_reflexes_effect.getTooltip.tooltip.push().text
     {
         en = "Gain hit point damage reduction proportional to the difference between your current Initiative and your attacker's, up to 80% for 100 initiative."
-        ru = ""
+        ru = "Получаемый урон по ОЗ снижается пропорционально разнице между вашей текущей инициативой и инициативой атакующего — до 80% при разнице в 100 единиц инициативы."
     }
     // context: legend_lightning_reflexes_effect.getActorHoverTooltip
     {
-        // return "Receive [color=%positive%]" + bonus + "%[/color] less damage through superior Initiative";
         mode = "pattern"
-        en = "Receive [color=%positive%]<bonus>%[/color] less damage through superior Initiative"
-        ru = ""
+        en = "Receive [color=%positive%]<bonus:int>%[/color] less damage through superior Initiative"
+        ru = "Получаемый урон снижен на [color=%positive%]<bonus>%[/color] благодаря превосходству в инициативе"
     }
     // FILE: scripts\skills\effects\legend_liquor_burn_effect.nut
     // context: legend_liquor_burn_effect.getDescription
     {
-        // return "Having just consumed liquor, this character has [color=%positive%]+12[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-12[/color] Defenses and [color=%negative%]-24[/color] Initiative for [color=%negative%]" + this.m.TurnsLeft + "[/color] turn(s).";
         mode = "pattern"
-        en = "Having just consumed liquor, this character has [color=%positive%]+12[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-12[/color] Defenses and [color=%negative%]-24[/color] Initiative for [color=%negative%]<this.m.TurnsLeft>[/color] turn(s)."
-        ru = ""
+        en = "Having just consumed liquor, this character has [color=%positive%]+12[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-12[/color] Defenses and [color=%negative%]-24[/color] Initiative for [color=%negative%]<turns:int>[/color] turn(s)."
+        plural = "turns"
+        n1 = "Этот персонаж только что выпил спиртного: у него [color=%positive%]+12[/color] к решимости, навыку ближнего и дальнего боя, [color=%negative%]-12[/color] к защите в ближнем и дальнем бою и [color=%negative%]-24[/color] к инициативе на [color=%negative%]<turns>[/color] ход."
+        n2 = "Этот персонаж только что выпил спиртного: у него [color=%positive%]+12[/color] к решимости, навыку ближнего и дальнего боя, [color=%negative%]-12[/color] к защите в ближнем и дальнем бою и [color=%negative%]-24[/color] к инициативе на [color=%negative%]<turns>[/color] хода."
+        n5 = "Этот персонаж только что выпил спиртного: у него [color=%positive%]+12[/color] к решимости, навыку ближнего и дальнего боя, [color=%negative%]-12[/color] к защите в ближнем и дальнем бою и [color=%negative%]-24[/color] к инициативе на [color=%negative%]<turns>[/color] ходов."
     }
     // context: legend_liquor_burn_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+12[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+12[/color] к решимости"
     }
     // context: legend_liquor_burn_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+12[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%positive%]+12[/color] к навыку ближнего боя"
     }
     // context: legend_liquor_burn_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+12[/color] Ranged Skill"
-        ru = ""
+        ru = "[color=%positive%]+12[/color] к навыку дальнего боя"
     }
     // context: legend_liquor_burn_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-12[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%negative%]-12[/color] к защите в ближнем бою"
     }
     // context: legend_liquor_burn_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-12[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%negative%]-12[/color] к защите в дальнем бою"
     }
     // context: legend_liquor_burn_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-24[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-24[/color] к инициативе"
     }
     // FILE: scripts\skills\effects\legend_lurking_effect.nut
     // context: legend_lurking_effect.getTooltip.text
     {
         en = "[color=%positive%]+3[/color] Action Points"
-        ru = ""
+        ru = "[color=%positive%]+3[/color] ОД"
     }
     // context: legend_lurking_effect.getTooltip.text
     {
         en = "[color=%positive%]+30%[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%positive%]+30%[/color] к защите в дальнем бою"
     }
     // context: legend_lurking_effect.getTooltip.text
     {
         en = "[color=%positive%]+20[/color] Initiative"
-        ru = ""
+        ru = "[color=%positive%]+20[/color] к инициативе"
     }
     // context: legend_lurking_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%positive%]+3[/color] " + ::Legends.Text.inlineIcons("action_points") + ", [color=%positive%]+30%[/color] " + ::Legends.Text.inlineIcons("ranged_defense") + ", [color=%positive%]+20[/color] " + ::Legends.Text.inlineIcons("initiative");
         mode = "pattern"
-        en = "[color=%positive%]+3[/color] <::Legends.Text.inlineIcons(action_points)>, [color=%positive%]+30%[/color] <::Legends.Text.inlineIcons(ranged_defense)>, [color=%positive%]+20[/color] <::Legends.Text.inlineIcons(initiative)>"
-        ru = ""
+        en = "[color=%positive%]+3[/color] <ap:str>, [color=%positive%]+30%[/color] <rd:str>, [color=%positive%]+20[/color] <ini:str>"
+        ru = "[color=%positive%]+3[/color] <ap>, [color=%positive%]+30%[/color] <rd>, [color=%positive%]+20[/color] <ini>"
     }
     // FILE: scripts\skills\effects\legend_marked_effect.nut
     // context: legend_marked_effect.create.m.Description
     {
         en = "Marked for death by a skilled opponent."
-        ru = ""
+        ru = "Отмечен на смерть умелым противником."
     }
     // context: legend_marked_effect.getTooltip.tooltip.extend().text
     {
-        // text = "[color=%positive%]+" + ::Math.round(this.getBonus() * 100) + "%[/color] Damage Received from all sources"
         mode = "pattern"
-        en = "[color=%positive%]+<::Math.round(this.getBonus()*100)>%[/color] Damage Received from all sources"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>%[/color] Damage Received from all sources"
+        ru = "[color=%positive%]+<bonus>%[/color] к получаемому урону из всех источников"
     }
     // FILE: scripts\skills\effects\legend_martial_march_effect.nut
     // context: legend_martial_march_effect.getTooltip.tooltip.extend().text
     {
         en = "Action Point increased by [color=%positive%]1[/color]"
-        ru = ""
+        ru = "Очки действия увеличены на [color=%positive%]1[/color]"
     }
     // FILE: scripts\skills\effects\legend_mead_warmth_effect.nut
     // context: legend_mead_warmth_effect.getDescription
     {
-        // return "Having just consumed mead, this character has [color=%positive%]+9[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-9[/color] Defenses and [color=%negative%]-18[/color] Initiative for [color=%negative%]" + this.m.TurnsLeft + "[/color] turn(s).";
         mode = "pattern"
-        en = "Having just consumed mead, this character has [color=%positive%]+9[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-9[/color] Defenses and [color=%negative%]-18[/color] Initiative for [color=%negative%]<this.m.TurnsLeft>[/color] turn(s)."
-        ru = ""
+        en = "Having just consumed mead, this character has [color=%positive%]+9[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-9[/color] Defenses and [color=%negative%]-18[/color] Initiative for [color=%negative%]<turns:int>[/color] turn(s)."
+        plural = "turns"
+        n1 = "Этот персонаж только что выпил мёда: у него [color=%positive%]+9[/color] к решимости, навыку ближнего и дальнего боя, [color=%negative%]-9[/color] к защите в ближнем и дальнем бою и [color=%negative%]-18[/color] к инициативе на [color=%negative%]<turns>[/color] ход."
+        n2 = "Этот персонаж только что выпил мёда: у него [color=%positive%]+9[/color] к решимости, навыку ближнего и дальнего боя, [color=%negative%]-9[/color] к защите в ближнем и дальнем бою и [color=%negative%]-18[/color] к инициативе на [color=%negative%]<turns>[/color] хода."
+        n5 = "Этот персонаж только что выпил мёда: у него [color=%positive%]+9[/color] к решимости, навыку ближнего и дальнего боя, [color=%negative%]-9[/color] к защите в ближнем и дальнем бою и [color=%negative%]-18[/color] к инициативе на [color=%negative%]<turns>[/color] ходов."
     }
     // context: legend_mead_warmth_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+9[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+9[/color] к решимости"
     }
     // context: legend_mead_warmth_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+9[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%positive%]+9[/color] к навыку ближнего боя"
     }
     // context: legend_mead_warmth_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+9[/color] Ranged Skill"
-        ru = ""
+        ru = "[color=%positive%]+9[/color] к навыку дальнего боя"
     }
     // context: legend_mead_warmth_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-9[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%negative%]-9[/color] к защите в ближнем бою"
     }
     // context: legend_mead_warmth_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-9[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%negative%]-9[/color] к защите в дальнем бою"
     }
     // context: legend_mead_warmth_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-18[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-18[/color] к инициативе"
     }
     // FILE: scripts\skills\effects\legend_motivated_effect.nut
     // context: legend_motivated_effect.create.m.Description
     {
         en = "...and half pay if any of them touch me!"
-        ru = ""
+        ru = "...и половина платы, если кто-нибудь из них меня тронет!"
     }
     // context: legend_motivated_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+10%[/color] Melee Damage"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к урону в ближнем бою"
     }
     // context: legend_motivated_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+15%[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+15%[/color] к решимости"
     }
     // FILE: scripts\skills\effects\legend_named_flail_effect.nut
     // context: legend_named_flail_effect.onTargetHit.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " struck a hit that leaves " + ::Const.UI.getColorizedEntityName(_targetEntity) + " dazed");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> struck a hit that leaves <::Const.UI.getColorizedEntityName(_targetEntity)> dazed"
-        ru = ""
+        en = "<actor:str_tag> struck a hit that leaves <target:str_tag> dazed"
+        ru = "<actor> наносит удар, оставляющий <target> в состоянии 'Выбит дух'"
     }
     // FILE: scripts\skills\effects\legend_necrosavant_lord_potion_effect.nut
     // context: legend_necrosavant_lord_potion_effect.create.m.Description
     {
         en = "%Their% tendons have mutated to spring loose under duress, making %them% unnaturally agile. Also makes %them% quite a dancer."
-        ru = ""
+        ru = "Их сухожилия мутировали: теперь они под нагрузкой растягиваются, как пружина, придавая им неестественную гибкость. А ещё из них выходит отличный танцор."
     }
     // context: legend_necrosavant_lord_potion_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return ::Legends.Text.inlineIcons("immunity") + " to Zone of Control if " + ::Legends.Text.inlineIcons("health") + " < [color=%positive%]50%[/color]";
         mode = "pattern"
-        en = "<::Legends.Text.inlineIcons(immunity)> to Zone of Control if <::Legends.Text.inlineIcons(health)> < [color=%positive%]50%[/color]"
-        ru = ""
+        en = "<immunity:str> to Zone of Control if <health:str> < [color=%positive%]50%[/color]"
+        ru = "<immunity> к зоне контроля, если <health> ниже [color=%positive%]50%[/color]"
     }
     // FILE: scripts\skills\effects\legend_orc_behemoth_potion_effect.nut
     // context: legend_orc_behemoth_potion_effect.create.m.Description
     {
         en = "Mutated arteries carry massive spikes of energy straight to %their% limbs without taxing %their% lungs. Afraid this one might have become an adrenaline junkie."
-        ru = ""
+        ru = "Мутировавшие артерии несут мощные всплески энергии прямо к конечностям, не нагружая лёгкие. Боюсь, этот уже подсел на адреналин."
     }
     // context: legend_orc_behemoth_potion_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return ::Legends.Text.inlineIcons("fatigue") + " cost of Adrenaline reduced by [color=%positive%]60%[/color]";
         mode = "pattern"
-        en = "<::Legends.Text.inlineIcons(fatigue)> cost of Adrenaline reduced by [color=%positive%]60%[/color]"
-        ru = ""
+        en = "<icon:str> cost of Adrenaline reduced by [color=%positive%]60%[/color]"
+        ru = "<icon> стоимость умения 'Адреналин' снижена на [color=%positive%]60%[/color]"
     }
     // FILE: scripts\skills\effects\legend_orc_elite_potion_effect.nut
     // context: legend_orc_elite_potion_effect.create.m.Description
     {
         en = "Having mutated dense musculature along %their% back and shoulders, heavy steel feels remarkably light on %their% frame."
-        ru = ""
+        ru = "Мутировавшая плотная мускулатура спины и плеч делает тяжёлую сталь удивительно лёгкой для его тела."
     }
     // context: legend_orc_elite_potion_effect.getActorHoverTooltip
     {
-        // return "Reduces " + ::Legends.Text.inlineIcons(["fatigue", "initiative"]) + " of your equipped head, armor and weapons by [color=%positive%]20%[/color]";
         mode = "pattern"
-        en = "Reduces <::Legends.Text.inlineIcons([fatigue, initiative])> of your equipped head, armor and weapons by [color=%positive%]20%[/color]"
-        ru = ""
+        en = "Reduces <icons:str> of your equipped head, armor and weapons by [color=%positive%]20%[/color]"
+        ru = "Снижает штрафы к <icons> от надетых шлема, доспеха и оружия на [color=%positive%]20%[/color]"
     }
     // FILE: scripts\skills\effects\legend_parried_effect.nut
     // context: legend_parried_effect.create.m.Description
     {
         en = "Overextended and vulnerable to attack."
-        ru = ""
+        ru = "Раскрылся и уязвим для атаки."
     }
     // FILE: scripts\skills\effects\legend_patient_hunter_effect.nut
     // context: legend_patient_hunter_effect.create.m.Description
     {
         en = "Has gathered %their% strength after carefully weighing %their% options."
-        ru = ""
+        ru = "Собрался с силами, тщательно взвесив все варианты."
     }
     // context: legend_patient_hunter_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+%_bonus%[/color] Action Points until the end of your turn"
-        ru = ""
+        ru = "[color=%positive%]+%_bonus%[/color] ОД до конца вашего хода"
     }
     // FILE: scripts\skills\effects\legend_peaceful_reassured_effect.nut
     // context: legend_peaceful_reassured_effect.create.m.Description
     {
         en = "The presence of nearby peaceful people is increasing this characters Resolve and experience gain."
-        ru = ""
+        ru = "Присутствие рядом мирных людей повышает решимость этого персонажа и получаемый им опыт."
     }
     // context: legend_peaceful_reassured_effect.getTooltip.ret.text
     {
-        // text = "[color=%positive%]+" + (peaceful * 3) + "[/color] Resolve"
         mode = "pattern"
-        en = "[color=%positive%]+<peaceful*3>[/color] Resolve"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] Resolve"
+        ru = "[color=%positive%]+<bonus>[/color] к решимости"
     }
     // context: legend_peaceful_reassured_effect.getTooltip.ret.text
     {
-        // text = "[color=%positive%]+" + peaceful + "%[/color] Experience Gain"
         mode = "pattern"
-        en = "[color=%positive%]+<peaceful>%[/color] Experience Gain"
-        ru = ""
+        en = "[color=%positive%]+<peaceful:int>%[/color] Experience Gain"
+        ru = "[color=%positive%]+<peaceful>%[/color] к получению опыта"
     }
     // context: legend_peaceful_reassured_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%positive%]+" + (peaceful * 3) + "[/color] " + ::Legends.Text.inlineIcons("bravery") + ", [color=%positive%]+" + peaceful + "%[/color] " + ::Legends.Text.inlineIcons("xp_received");
         mode = "pattern"
-        en = "[color=%positive%]+<peaceful*3>[/color] <::Legends.Text.inlineIcons(bravery)>, [color=%positive%]+<peaceful>%[/color] <::Legends.Text.inlineIcons(xp_received)>"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] <bravery:str>, [color=%positive%]+<peaceful:int>%[/color] <xp:str>"
+        ru = "[color=%positive%]+<bonus>[/color] <bravery>, [color=%positive%]+<peaceful>%[/color] <xp>"
     }
     // FILE: scripts\skills\effects\legend_perfect_focus_effect.nut
     // context: legend_perfect_focus_effect.create.m.Description
     {
         en = "Has achieved perfect focus, as if time itself has stood still."
-        ru = ""
+        ru = "Достиг идеальной сосредоточенности, словно само время остановилось."
     }
     // context: legend_perfect_focus_effect.getTooltip.tooltip.extend().text
     {
         en = "Action Points increased by [color=%positive%]3[/color] (stacks)"
-        ru = ""
+        ru = "Очки действия увеличены на [color=%positive%]3[/color] (складывается)"
     }
     // FILE: scripts\skills\effects\legend_prayer_of_faith_effect.nut
     // context: legend_prayer_of_faith_effect.create.m.Description
     {
         en = "This character is being protected by a stern proclamation of faith."
-        ru = ""
+        ru = "Этот персонаж защищён суровым провозглашением веры."
     }
     // context: legend_prayer_of_faith_effect.getTooltip.tooltip.extend().text
     {
-        // text = "[color=%positive%]+" + this.getBonus() + "[/color] Melee Defense "
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus()>[/color] Melee Defense "
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] Melee Defense "
+        ru = "[color=%positive%]+<bonus>[/color] к защите в ближнем бою "
     }
     // context: legend_prayer_of_faith_effect.getTooltip.tooltip.extend().text
-    {
-        // text = "[color=%positive%]+" + this.getBonus() + "[/color] Ranged Defense"
-        mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus()>[/color] Ranged Defense"
-        ru = ""
-    }
+    // en = "[color=%positive%]+<this.getBonus()>[/color] Ranged Defense"  // дубль общего правила характеристики
     // FILE: scripts\skills\effects\legend_prayer_of_hope_effect.nut
     // context: legend_prayer_of_hope_effect.create.m.Description
     {
         en = "Blessed and infused with hope."
-        ru = ""
+        ru = "Благословен и преисполнен надежды."
     }
     // context: legend_prayer_of_hope_effect.getTooltip.tooltip.extend().text
     {
-        // text = "This character will be healed [color=%positive%]" + this.m.Heal + "[/color] HP at the end of their turn"
         mode = "pattern"
-        en = "This character will be healed [color=%positive%]<this.m.Heal>[/color] HP at the end of their turn"
-        ru = ""
+        en = "This character will be healed [color=%positive%]<heal:int>[/color] HP at the end of their turn"
+        ru = "Этот персонаж восстановит [color=%positive%]<heal>[/color] ОЗ в конце своего хода"
     }
     // context: legend_prayer_of_hope_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%positive%]" + this.m.Heal + "[/color] " + ::Legends.Text.inlineIcons("health") + " healed at the end of the turn";
         mode = "pattern"
-        en = "[color=%positive%]<this.m.Heal>[/color] <::Legends.Text.inlineIcons(health)> healed at the end of the turn"
-        ru = ""
+        en = "[color=%positive%]<heal:int>[/color] <icon:str> healed at the end of the turn"
+        ru = "[color=%positive%]<heal>[/color] <icon> восстановится в конце хода"
     }
     // FILE: scripts\skills\effects\legend_prepare_bullet_effect.nut
     // context: legend_prepare_bullet_effect.create.m.Description
     {
         en = "This character is preparing a shot with a sling, increasing velocity and damage."
-        ru = ""
+        ru = "Этот персонаж готовится к выстрелу из пращи, повышая скорость снаряда и урон."
     }
     // context: legend_prepare_bullet_effect.getTooltip.ret.text
     {
-        // text = "[color=%positive%]+" + bonus + "[/color] Ranged Damage"
         mode = "pattern"
-        en = "[color=%positive%]+<bonus>[/color] Ranged Damage"
-        ru = ""
+        en = "[color=%positive%]+<bonus:str>[/color] Ranged Damage"
+        ru = "[color=%positive%]+<bonus>[/color] к урону в дальнем бою"
     }
     // context: legend_prepare_bullet_effect.getTooltip.ret.text
     {
-        // text = "[color=%positive%]" + bonus + "%[/color] Armor Penetration"
         mode = "pattern"
-        en = "[color=%positive%]<bonus>%[/color] Armor Penetration"
-        ru = ""
+        en = "[color=%positive%]<bonus:str>%[/color] Armor Penetration"
+        ru = "[color=%positive%]<bonus>%[/color] к пробиванию брони"
     }
     // context: legend_prepare_bullet_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+1[/color] Sling Stone range"
-        ru = ""
+        ru = "[color=%positive%]+1[/color] к дальности броска камня из пращи"
     }
     // context: legend_prepare_bullet_effect.getTooltip.ret.text
     {
         en = "Switching your weapon or receiving damage will remove this effect"
-        ru = ""
+        ru = "Смена оружия или получение урона снимут этот эффект"
     }
     // context: legend_prepare_bullet_effect.getActorHoverTooltip
     {
-        // return "[color=%positive%]+" + bonus + "[/color] " + ::Legends.Text.inlineIcons("regular_damage") + ", [color=%positive%]+" + bonus + "%[/color] " + ::Legends.Text.inlineIcons("direct_damage") + ", [color=%positive%]+1%[/color] Sling Stone range";
         mode = "pattern"
-        en = "[color=%positive%]+<bonus>[/color] <::Legends.Text.inlineIcons(regular_damage)>, [color=%positive%]+<bonus>%[/color] <::Legends.Text.inlineIcons(direct_damage)>, [color=%positive%]+1%[/color] Sling Stone range"
-        ru = ""
+        en = "[color=%positive%]+<bonus:str>[/color] <rd:str>, [color=%positive%]+<bonusPct:str>%[/color] <dd:str>, [color=%positive%]+1%[/color] Sling Stone range"
+        ru = "[color=%positive%]+<bonus>[/color] <rd>, [color=%positive%]+<bonusPct>%[/color] <dd>, [color=%positive%]+1%[/color] к дальности броска камня из пращи"
     }
     // FILE: scripts\skills\effects\legend_pushing_forward_effect.nut
     // context: legend_pushing_forward_effect.create.m.Description
     {
         en = "This mercenary has received clear instructions to push forward, and is coordinating accordingly."
-        ru = ""
+        ru = "Этот наёмник получил чёткие указания наступать и соответственно координирует действия."
     }
     // context: legend_pushing_forward_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%positive%]+10[/color] " + ::Legends.Text.inlineIcons("melee_skill") + ", [color=%positive%]+5[/color] " + ::Legends.Text.inlineIcons("bravery") + ", [color=%positive%]+3[/color] " + ::Legends.Text.inlineIcons("melee_defense");
         mode = "pattern"
-        en = "[color=%positive%]+10[/color] <::Legends.Text.inlineIcons(melee_skill)>, [color=%positive%]+5[/color] <::Legends.Text.inlineIcons(bravery)>, [color=%positive%]+3[/color] <::Legends.Text.inlineIcons(melee_defense)>"
-        ru = ""
+        en = "[color=%positive%]+10[/color] <ms:str>, [color=%positive%]+5[/color] <br:str>, [color=%positive%]+3[/color] <md:str>"
+        ru = "[color=%positive%]+10[/color] <ms>, [color=%positive%]+5[/color] <br>, [color=%positive%]+3[/color] <md>"
     }
     // FILE: scripts\skills\effects\legend_raging_hyena_potion_effect.nut
     // context: legend_raging_hyena_potion_effect.create.m.Description
     {
         en = "Mutated muscles allow %them% to carry looser attire without much bother. Seems to have developed an unexpected interest in mirrors, too."
-        ru = ""
+        ru = "Мутировавшие мышцы позволяют носить более свободную одежду без особых неудобств. Похоже, у этого персонажа появился неожиданный интерес к зеркалам."
     }
     // context: legend_raging_hyena_potion_effect.getActorHoverTooltip
     {
         en = "Tabards, cloaks and helmet vanity layers weigh nothing"
-        ru = ""
+        ru = "Табарды, плащи и декоративные слои шлемов ничего не весят"
     }
     // FILE: scripts\skills\effects\legend_ram_hammer_effect.nut
     // context: legend_ram_hammer_effect.create.m.Description
     {
         en = "This character is being bolstered by the Ram Hammer upon successful consecutive hits."
-        ru = ""
+        ru = "Этот персонаж получает усиление от молота 'Голова барана' при успешных ударах подряд."
     }
     // context: legend_ram_hammer_effect.getTooltip.text
     {
-        // text = "Grants[color=%positive%]+" + (50 * this.m.Stacks) + "%[/color] Damage."
         mode = "pattern"
-        en = "Grants[color=%positive%]+<50*this.m.Stacks>%[/color] Damage."
-        ru = ""
+        en = "Grants[color=%positive%]+<bonus:int>%[/color] Damage."
+        ru = "Дарует [color=%positive%]+<bonus>%[/color] к урону."
     }
     // FILE: scripts\skills\effects\legend_redback_poison_coat_effect.nut
     // context: legend_redback_poison_coat_effect.create.m.Description
     {
         en = "This character is using a weapon coated with concentrated redback poison."
-        ru = ""
+        ru = "Этот персонаж использует оружие, покрытое концентрированным ядом красного паука."
     }
     // context: legend_redback_poison_coat_effect.getTooltip.tooltip.extend().text
     {
-        // text = "Next [color=%positive%]" + this.m.AttacksLeft + "[/color] dealing at least " + ::Const.Combat.PoisonEffectMinDamage + " to Health apply Redback Poison"
         mode = "pattern"
-        en = "Next [color=%positive%]<this.m.AttacksLeft>[/color] dealing at least <::Const.Combat.PoisonEffectMinDamage> to Health apply Redback Poison"
-        ru = ""
+        en = "Next [color=%positive%]<attacks:int>[/color] dealing at least <minDmg:int> to Health apply Redback Poison"
+        plural = "attacks"
+        n1 = "Следующая [color=%positive%]<attacks>[/color] атака, наносящая не менее <minDmg> урона по ОЗ, накладывает яд красного паука"
+        n2 = "Следующие [color=%positive%]<attacks>[/color] атаки, наносящие не менее <minDmg> урона по ОЗ, накладывают яд красного паука"
+        n5 = "Следующие [color=%positive%]<attacks>[/color] атак, наносящих не менее <minDmg> урона по ОЗ, накладывают яд красного паука"
     }
     // context: legend_redback_poison_coat_effect.getActorHoverTooltip
     {
-        // return "[color=%positive%]+" + this.m.AttacksLeft + "[/color] " + " next attacks apply Redback Poison";
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.AttacksLeft>[/color]  next attacks apply Redback Poison"
-        ru = ""
+        en = "[color=%positive%]+<attacks:int>[/color]  next attacks apply Redback Poison"
+        plural = "attacks"
+        n1 = "Осталась [color=%positive%]<attacks>[/color] атака, накладывающая яд красного паука"
+        n2 = "Осталось [color=%positive%]<attacks>[/color] атаки, накладывающие яд красного паука"
+        n5 = "Осталось [color=%positive%]<attacks>[/color] атак, накладывающих яд красного паука"
     }
     // FILE: scripts\skills\effects\legend_redback_potion_effect.nut
     // context: legend_redback_potion_effect.create.m.Description
     {
         en = "Having mutated tiny, venom-secreting pores along %their% wrists, a foul toxin coats every weapon %they% grips. Has to be reminded to wash %their% hands before dinner though."
-        ru = ""
+        ru = "Мутировавшие крошечные ядовитые поры на запястьях выделяют зловонный токсин, покрывающий любое оружие в его руках. Правда, ему всё ещё нужно напоминать мыть руки перед обедом."
     }
     // context: legend_redback_potion_effect.getActorHoverTooltip
     {
         en = "Attacks apply Redback Poison"
-        ru = ""
+        ru = "Атаки накладывают яд красного паука"
     }
     // FILE: scripts\skills\effects\legend_redback_spider_poison_effect.nut
     // context: legend_redback_spider_poison_effect.create.m.Description
     {
         en = "A vicious poison is running through %their% veins. It takes hold a little more every turn: first it leaves %them% Baffled, then Dazed, and finally Stunned."
-        ru = ""
+        ru = "По его венам течёт лютый яд. С каждым ходом он действует всё сильнее: сначала накладывает 'Озадачен', затем 'Выбит дух' и, наконец, 'Оглушён'."
     }
     // context: legend_redback_spider_poison_effect.create.m.KilledString
     {
         en = "Died from redback poison"
-        ru = ""
+        ru = "Умер от яда красного паука"
     }
     // context: legend_redback_spider_poison_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]%_damage%[/color] Hitpoints Damage Received every turn"
-        ru = ""
+        ru = "[color=%negative%]%_damage%[/color] урона по ОЗ каждый ход"
     }
     // context: legend_redback_spider_poison_effect.getTooltip.tooltip.extend().text
     {
-        // text = "Will leave this character [color=%status%]%_stage%[/color] at the start of their next turn",
         mode = "pattern"
         en = "Will leave this character [color=%status%]%_stage%[/color] at the start of their next turn"
-        ru = ""
+        ru = "Оставит этого персонажа в состоянии [color=%status%]%_stage%[/color] в начале его следующего хода"
     }
     // context: legend_redback_spider_poison_effect.getTooltip.tooltip.extend().text
     {
         en = "Wears off in [color=%negative%]%_turnsLeft%[/color] turn(s)"
-        ru = ""
+        ru = "Осталось ходов: [color=%negative%]%_turnsLeft%[/color]"
     }
     // context: legend_redback_spider_poison_effect.getStage.stages.Name
     {
         en = "Baffled"
-        ru = ""
+        ru = "Озадачен"
     }
     // context: legend_redback_spider_poison_effect.onTurnStart.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " is " + stage.Name.tolower() + " by redback poison");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> is <stage.Name.tolower()> by redback poison"
-        ru = ""
+        en = "<actor:str_tag> is <stage:str> by redback poison"
+        ru = "<actor> получает состояние '<stage:t>' от яда красного паука"
     }
     // FILE: scripts\skills\effects\legend_return_favor_effect.nut
     // context: legend_return_favor_effect.create.m.Description
     {
         en = "Has assumed a defensive stance seeking to incapacitate any attackers."
-        ru = ""
+        ru = "Принял защитную стойку, намереваясь обезвредить любого нападающего."
     }
     // context: legend_return_favor_effect.getActorHoverTooltip
     {
-        // return "[color=%positive%]" + effect + "%[/color] chance to apply [color=%effect%]Stunned[/color], else will apply [color=%effect%]Dazed[/color] an opponent missing a melee attack";
         mode = "pattern"
-        en = "[color=%positive%]<effect>%[/color] chance to apply [color=%effect%]Stunned[/color], else will apply [color=%effect%]Dazed[/color] an opponent missing a melee attack"
-        ru = ""
+        en = "[color=%positive%]<chance:int>%[/color] chance to apply [color=%effect%]Stunned[/color], else will apply [color=%effect%]Dazed[/color] an opponent missing a melee attack"
+        ru = "[color=%positive%]<chance>%[/color] шанс наложить [color=%effect%]Оглушён[/color], иначе накладывает [color=%effect%]Выбит дух[/color] на противника, промахнувшегося в ближнем бою"
     }
     // FILE: scripts\skills\effects\legend_rock_unhold_potion_effect.nut
     // context: legend_rock_unhold_potion_effect.create.m.Description
     {
         en = "Having mutated craggy calluses across %their% skin, %their% body reinforces whatever armor is strapped over it. Seems to be better at enduring jokes recently, too."
-        ru = ""
+        ru = "По коже разрослись бугристые мозоли, и тело укрепляет любую надетую поверх него броню. Кажется, в последнее время оно стало лучше переносить и насмешки."
     }
     // context: legend_rock_unhold_potion_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+15%[/color] total Body armor"
-        ru = ""
+        ru = "[color=%positive%]+15%[/color] к общей броне тела"
     }
     // context: legend_rock_unhold_potion_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+15%[/color] total Head armor"
-        ru = ""
+        ru = "[color=%positive%]+15%[/color] к общей броне шлема"
     }
     // context: legend_rock_unhold_potion_effect.getActorHoverTooltip
     {
         // return "[color=%positive%]+15%[/color] total " + ::Legends.Text.inlineIcons(["armor_body", "armor_head"]);
         mode = "pattern"
-        en = "[color=%positive%]+15%[/color] total <::Legends.Text.inlineIcons([armor_body, armor_head])>"
-        ru = ""
+        en = "[color=%positive%]+15%[/color] total <icons:str>"
+        ru = "[color=%positive%]+15%[/color] к общей броне тела и шлема <icons>"
     }
     // FILE: scripts\skills\effects\legend_safeguarded_effect.nut
     // context: legend_safeguarded_effect.create.m.Description
     {
         en = "This character is covered by an ally's shield."
-        ru = ""
+        ru = "Этот персонаж прикрыт щитом союзника."
     }
     // context: legend_safeguarded_effect.getTooltip.tooltip.extend().text
     {
         en = "Gain [color=%positive%]%_block%[/color] Block"
-        ru = ""
+        ru = "Получаете [color=%positive%]%_block%[/color] к блоку"
     }
     // context: legend_safeguarded_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%positive%]+" + this.m.Block + "%[/color] " + ::Legends.Text.inlineIcons("block");
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Block>%[/color] <::Legends.Text.inlineIcons(block)>"
-        ru = ""
+        en = "[color=%positive%]+<block:int>%[/color] <icon:str>"
+        ru = "[color=%positive%]+<block>%[/color] к блоку <icon>"
     }
     // FILE: scripts\skills\effects\legend_safeguarding_effect.nut
     // context: legend_safeguarding_effect.create.m.Description
     {
         en = "This character neglects their own defense while safeguarding an ally."
-        ru = ""
+        ru = "Этот персонаж пренебрегает собственной защитой, прикрывая союзника."
     }
     // context: legend_safeguarding_effect.getTooltip.tooltip.extend().text
     {
         en = "Block is reduced to [color=%negative%]0[/color]"
-        ru = ""
+        ru = "Блок снижается до [color=%negative%]0[/color]"
     }
     // context: legend_safeguarding_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%negative%]0[/color] " + ::Legends.Text.inlineIcons("block");
         mode = "pattern"
-        en = "[color=%negative%]0[/color] <::Legends.Text.inlineIcons(block)>"
-        ru = ""
+        en = "[color=%negative%]0[/color] <icon:str>"
+        ru = "[color=%negative%]0[/color] <icon>"
     }
     // FILE: scripts\skills\effects\legend_sanctified_effect.nut
     // context: legend_sanctified_effect.create.m.Description
     {
         en = "This character is being cleansed by holy light."
-        ru = ""
+        ru = "Этот персонаж очищается святым светом."
     }
     // context: legend_sanctified_effect.getTooltip.ret.push().text
     {
         en = "Immune to Bleeding, Injuries, Poison and Morale checks from taking Damage."
-        ru = ""
+        ru = "Иммунитет к кровотечению, травмам, яду и проверкам боевого духа при получении урона."
     }
     // context: legend_sanctified_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return ::Legends.Text.inlineIcons("immunity") + " to Bleeding, Injuries, Poison and Morale checks on " + ::Legends.Text.inlineIcons("damage_received");
         mode = "pattern"
-        en = "<::Legends.Text.inlineIcons(immunity)> to Bleeding, Injuries, Poison and Morale checks on <::Legends.Text.inlineIcons(damage_received)>"
-        ru = ""
+        en = "<icon:str> to Bleeding, Injuries, Poison and Morale checks on <dmgIcon:str>"
+        ru = "<icon> к кровотечению, травмам, яду и проверкам боевого духа при получении урона <dmgIcon>"
     }
     // FILE: scripts\skills\effects\legend_second_wind_effect.nut
     // context: legend_second_wind_effect.create.m.Description
     {
         en = "Has had a second wind and may not have another this combat."
-        ru = ""
+        ru = "Уже обрёл второе дыхание и не сможет обрести его ещё раз в этом бою."
     }
     // context: legend_second_wind_effect.getTooltip.tooltip.extend().text
     {
         // text = "Duration: " + this.m.Counter + " turns"
         mode = "pattern"
-        en = "Duration: <this.m.Counter> turns"
-        ru = ""
+        en = "Duration: <turns:int> turns"
+        ru = "Длительность в ходах: <turns>"
     }
     // context: legend_second_wind_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+5[/color] Fatigue Recovery per turn."
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к восстановлению выносливости за ход."
     }
     // FILE: scripts\skills\effects\legend_skin_ghoul_blood_effect.nut
     // context: legend_skin_ghoul_blood_effect.create.m.Description
     {
         en = "Having consumed the blood of a skin ghoul, %their% flesh is knitting together internally."
-        ru = ""
+        ru = "После выпитой крови бледного упыря плоть срастается изнутри."
     }
     // context: legend_skin_ghoul_blood_effect.getTooltip.tooltip.extend().text
     {
         // text = "Heal up to [color=%positive%]" + this.getBonus() + "[/color] every turn"
         mode = "pattern"
-        en = "Heal up to [color=%positive%]<this.getBonus()>[/color] every turn"
-        ru = ""
+        en = "Heal up to [color=%positive%]<bonus:int>[/color] every turn"
+        ru = "Восстанавливает до [color=%positive%]<bonus>[/color] ОЗ каждый ход"
     }
     // context: legend_skin_ghoul_blood_effect.onTurnStart.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + "'s' Skin Ghoul blood circulates, healing " + healthAdded + " hitpoints");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)>'s' Skin Ghoul blood circulates, healing <healthAdded> hitpoints"
-        ru = ""
+        en = "<actor:str_tag>'s' Skin Ghoul blood circulates, healing <healthAdded:int> hitpoints"
+        ru = "<actor>: кровь бледного упыря разносится по венам, исцеляя <healthAdded> ОЗ"
     }
     // context: legend_skin_ghoul_blood_effect.getActorHoverTooltip
     {
         // return "[color=%positive%]+" + this.getBonus() + "[/color] " + ::Legends.Text.inlineIcons("health_recovery") + " every turn";
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus()>[/color] <::Legends.Text.inlineIcons(health_recovery)> every turn"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] <icon:str> every turn"
+        ru = "[color=%positive%]+<bonus>[/color] к восстановлению ОЗ <icon> каждый ход"
     }
     // FILE: scripts\skills\effects\legend_skin_ghoul_potion_effect.nut
     // context: legend_skin_ghoul_potion_effect.create.m.Description
     {
         en = "Mutated instincts guide every swing toward soft spots and weak joints with slightly disturbing enthusiasm."
-        ru = ""
+        ru = "Мутировавшие инстинкты с немного тревожным энтузиазмом направляют каждый удар в мягкие места и слабые суставы."
     }
     // context: legend_skin_ghoul_potion_effect.getTooltip.ret.text
     {
         en = "Lowers the threshold to inflict injuries by [color=%negative%]40%[/color] for both melee and ranged attacks"
-        ru = ""
+        ru = "Снижает на [color=%negative%]40%[/color] порог нанесения травм как при атаках ближнего, так и дальнего боя"
     }
     // context: legend_skin_ghoul_potion_effect.getActorHoverTooltip
     {
         en = "[color=%negative%]-40%[/color] threshold to inflict Injuries"
-        ru = ""
+        ru = "[color=%negative%]-40%[/color] к порогу нанесения травм"
     }
     // FILE: scripts\skills\effects\legend_song_of_life_effect.nut
     // context: legend_song_of_life_effect.create.m.Description
     {
         en = "Has been rejuvenated."
-        ru = ""
+        ru = "Уже омоложён."
     }
     // context: legend_song_of_life_effect.getTooltip.tooltip.push().text
     {
         en = "[color=%negative%]-50%[/color] less Health recovered from subsequent [color=%effect%]Song of Life[/color]"
-        ru = ""
+        ru = "Последующая [color=%effect%]Песнь жизни[/color] восстанавливает на [color=%negative%]-50%[/color] меньше ОЗ"
     }
     // context: legend_song_of_life_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%negative%]-50%[/color] " + ::Legends.Text.inlineIcons("health") + " recovered from [color=%effect%]Song of Life[/color]";
         mode = "pattern"
-        en = "[color=%negative%]-50%[/color] <::Legends.Text.inlineIcons(health)> recovered from [color=%effect%]Song of Life[/color]"
-        ru = ""
+        en = "[color=%negative%]-50%[/color] <icon:str> recovered from [color=%effect%]Song of Life[/color]"
+        ru = "[color=%negative%]-50%[/color] <icon> к восстановлению ОЗ от [color=%effect%]Песни жизни[/color]"
     }
     // FILE: scripts\skills\effects\legend_stollwurm_potion_effect.nut
     // context: legend_stollwurm_potion_effect.create.m.Description
     {
         en = "%They%'ve mutated shock-absorbing cartilage inside %their% cranium. It helps keep %their% head clear, amortizing even the heaviest blows, even if they leave him a little hard of hearing."
-        ru = ""
+        ru = "Внутри черепа мутировал ударопоглощающий хрящ. Он помогает сохранять ясность головы, смягчая даже самые тяжёлые удары, пусть слух после них и становится чуть хуже."
     }
     // context: legend_stollwurm_potion_effect.getTooltip.tooltip.extend().text
     {
         en = "Immune to Stun"
-        ru = ""
+        ru = "Иммунитет к оглушению"
     }
     // context: legend_stollwurm_potion_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return ::Legends.Text.inlineIcons("immunity") + " to Stun";
         mode = "pattern"
-        en = "<::Legends.Text.inlineIcons(immunity)> to Stun"
-        ru = ""
+        en = "<icon:str> to Stun"
+        ru = "<icon> к оглушению"
     }
     // FILE: scripts\skills\effects\legend_stollwurm_vigor_effect.nut
     // context: legend_stollwurm_vigor_effect.create.m.Description
     {
         en = "Drinking the essence of a Stollwurm has made this character indomitable."
-        ru = ""
+        ru = "Выпив эссенцию штолльвурма, этот персонаж стал несокрушимым."
     }
     // FILE: scripts\skills\effects\legend_stupefied_effect.nut
     // context: legend_stupefied_effect.create.m.Description
     {
         en = "Stupefied, left confused and gasping for air."
-        ru = ""
+        ru = "Оцепенел, сбит с толку и судорожно хватает ртом воздух."
     }
     // context: legend_stupefied_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-50%[/color] Damage"
-        ru = ""
+        ru = "[color=%negative%]-50%[/color] к урону"
     }
     // context: legend_stupefied_effect.getTooltip.tooltip.extend().text
     {
         en = "[color=%negative%]-50%[/color] Max Fatigue"
-        ru = ""
+        ru = "[color=%negative%]-50%[/color] к выносливости"
     }
     // context: legend_stupefied_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%negative%]-50%[/color] " + ::Legends.Text.inlineIcons(["damage_dealt", "fatigue", "initiative"]);
         mode = "pattern"
-        en = "[color=%negative%]-50%[/color] <::Legends.Text.inlineIcons([damage_dealt, fatigue, initiative])>"
-        ru = ""
+        en = "[color=%negative%]-50%[/color] <icons:str>"
+        ru = "[color=%negative%]-50%[/color] к урону, выносливости и инициативе <icons>"
     }
     // FILE: scripts\skills\effects\legend_summoned_bear_effect.nut
     // context: legend_summoned_bear_effect.create.m.Description
     {
         en = "Summoned a bear, and may not summon another this combat."
-        ru = ""
+        ru = "Призван медведь; второго в этом бою призвать нельзя."
     }
     // context: legend_summoned_bear_effect.getActorHoverTooltip
     {
         en = "Already summoned a bear"
-        ru = ""
+        ru = "Медведь уже призван"
     }
     // FILE: scripts\skills\effects\legend_summoned_falcon_effect.nut
     // context: legend_summoned_falcon_effect.create.m.Description
     {
         en = "Summoned a falcon, and may not summon another this combat."
-        ru = ""
+        ru = "Призван сокол; второго в этом бою призвать нельзя."
     }
     // context: legend_summoned_falcon_effect.getActorHoverTooltip
     {
         en = "Already summoned a falcon"
-        ru = ""
+        ru = "Сокол уже призван"
     }
     // FILE: scripts\skills\effects\legend_summoned_hound_effect.nut
     // context: legend_summoned_hound_effect.create.m.Description
     {
         en = "Summoned a hound, and may not summon another this combat."
-        ru = ""
+        ru = "Призван пёс; второго в этом бою призвать нельзя."
     }
     // context: legend_summoned_hound_effect.getActorHoverTooltip
     {
         en = "Already summoned a hound"
-        ru = ""
+        ru = "Пёс уже призван"
     }
     // FILE: scripts\skills\effects\legend_summoned_sighthound_effect.nut
     // context: legend_summoned_sighthound_effect.create.m.Description
     {
         en = "Summoned a sighthound, and may not summon another this combat."
-        ru = ""
+        ru = "Призвана борзая; вторую в этом бою призвать нельзя."
     }
     // context: legend_summoned_sighthound_effect.getActorHoverTooltip
     {
         en = "Already summoned a sighthound"
-        ru = ""
+        ru = "Борзая уже призвана"
     }
     // FILE: scripts\skills\effects\legend_summoned_wolf_effect.nut
     // context: legend_summoned_wolf_effect.create.m.Description
     {
         en = "Summoned a wolf, and may not summon another this combat."
-        ru = ""
+        ru = "Призван волк; второго в этом бою призвать нельзя."
     }
     // context: legend_summoned_wolf_effect.getActorHoverTooltip
     {
         en = "Already summoned a wolf"
-        ru = ""
+        ru = "Волк уже призван"
     }
     // FILE: scripts\skills\effects\legend_taste_the_pain_effect.nut
     // context: legend_taste_the_pain_effect.create.m.Description
     {
         en = "This character is invigorated by pain."
-        ru = ""
+        ru = "Боль придаёт этому персонажу силы."
     }
     // context: legend_taste_the_pain_effect.getTooltip.tooltip.push().text
     {
         // text = "Gain [color=%positive%]" + (4 * this.m.Stacks) + "[/color] Resolve."
         mode = "pattern"
-        en = "Gain [color=%positive%]<4*this.m.Stacks>[/color] Resolve."
-        ru = ""
+        en = "Gain [color=%positive%]<amount:int>[/color] Resolve."
+        ru = "Получаете [color=%positive%]<amount>[/color] к решимости."
     }
     // context: legend_taste_the_pain_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%positive%]+4[/color] " + ::Legends.Text.inlineIcons("bravery") + "when receiving Damage instead of triggering a Morale Check";
         mode = "pattern"
-        en = "[color=%positive%]+4[/color] <::Legends.Text.inlineIcons(bravery)>when receiving Damage instead of triggering a Morale Check"
-        ru = ""
+        en = "[color=%positive%]+4[/color] <icon:str>when receiving Damage instead of triggering a Morale Check"
+        ru = "[color=%positive%]+4[/color] <icon> к решимости при получении урона вместо проверки боевого духа"
     }
     // FILE: scripts\skills\effects\legend_threw_sand_effect.nut
     // context: legend_threw_sand_effect.create.m.Description
     {
         en = "Thrown sand from %their% pockets and can't do so again this battle."
-        ru = ""
+        ru = "Песок из карманов уже брошен; снова сделать это в этом бою нельзя."
     }
     // context: legend_threw_sand_effect.getActorHoverTooltip
     {
         en = "Already thrown sand"
-        ru = ""
+        ru = "Песок уже брошен"
     }
     // FILE: scripts\skills\effects\legend_vala_chant_disharmony_effect.nut
     // context: legend_vala_chant_disharmony_effect.create.m.Description
     {
         en = "In disharmony with oneself."
-        ru = ""
+        ru = "В разладе с самим собой."
     }
     // context: legend_vala_chant_disharmony_effect.getTooltip.text
     {
         // text = "[color=%negative%]-" + this.m.Bonus + "%[/color] Initiative"
         mode = "pattern"
-        en = "[color=%negative%]-<this.m.Bonus>%[/color] Initiative"
-        ru = ""
+        en = "[color=%negative%]-<bonus:int>%[/color] Initiative"
+        ru = "[color=%negative%]-<bonus>%[/color] к инициативе"
     }
     // context: legend_vala_chant_disharmony_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%negative%]-" + this.m.Bonus + "%[/color] " + ::Legends.Text.inlineIcons("initiative");
         mode = "pattern"
-        en = "[color=%negative%]-<this.m.Bonus>%[/color] <::Legends.Text.inlineIcons(initiative)>"
-        ru = ""
+        en = "[color=%negative%]-<bonus:int>%[/color] <icon:str>"
+        ru = "[color=%negative%]-<bonus>%[/color] к инициативе <icon>"
     }
     // FILE: scripts\skills\effects\legend_vala_chant_fury_effect.nut
     // context: legend_vala_chant_fury_effect.create.m.Description
     {
         en = "Brimming with unnatural fury."
-        ru = ""
+        ru = "Переполнен неестественной яростью."
     }
     // context: legend_vala_chant_fury_effect.getTooltip.text
     {
         // text = "[color=%positive%]+" + this.m.Damage + "%[/color] Damage dealt"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Damage>%[/color] Damage dealt"
-        ru = ""
+        en = "[color=%positive%]+<damage:int>%[/color] Damage dealt"
+        ru = "[color=%positive%]+<damage>%[/color] к наносимому урону"
     }
     // context: legend_vala_chant_fury_effect.getTooltip.text
     {
         // text = "[color=%positive%]" + this.m.RiposteChance + "%[/color] chance to retaliate on getting hit in melee, for [color=%positive%]" + this.m.RiposteDamage + "%[/color] Damage"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.RiposteChance>%[/color] chance to retaliate on getting hit in melee, for [color=%positive%]<this.m.RiposteDamage>%[/color] Damage"
-        ru = ""
+        en = "[color=%positive%]<chance:int>%[/color] chance to retaliate on getting hit in melee, for [color=%positive%]<damage:int>%[/color] Damage"
+        ru = "[color=%positive%]<chance>%[/color] шанс нанести ответный удар при попадании по вам в ближнем бою на [color=%positive%]<damage>%[/color] урона"
     }
     // context: legend_vala_chant_fury_effect.getActorHoverTooltip
     {
         // return "[color=%positive%]+" + this.m.Damage + "%[/color] " + ::Legends.Text.inlineIcons("damage_dealt") + ", [color=%positive%]" + this.m.RiposteChance + "%[/color] chance to retaliate against adjacent attackers for [color=%negative%]" + this.m.RiposteDamage + "%[/color] " + ::Legends.Text.inlineIcons("damage_dealt");
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Damage>%[/color] <::Legends.Text.inlineIcons(damage_dealt)>, [color=%positive%]<this.m.RiposteChance>%[/color] chance to retaliate against adjacent attackers for [color=%negative%]<this.m.RiposteDamage>%[/color] <::Legends.Text.inlineIcons(damage_dealt)>"
-        ru = ""
+        en = "[color=%positive%]+<damage:int>%[/color] <dmgIcon:str>, [color=%positive%]<chance:int>%[/color] chance to retaliate against adjacent attackers for [color=%negative%]<riposteDamage:int>%[/color] <dmgIcon2:str>"
+        ru = "[color=%positive%]+<damage>%[/color] <dmgIcon> к наносимому урону, [color=%positive%]<chance>%[/color] шанс ответить соседним атакующим уроном [color=%negative%]<riposteDamage>%[/color] <dmgIcon2>"
     }
     // FILE: scripts\skills\effects\legend_vala_chant_senses_effect.nut
     // context: legend_vala_chant_senses_effect.create.m.Description
     {
         en = "The senses are tingling."
-        ru = ""
+        ru = "Чувства обострены до предела."
     }
     // context: legend_vala_chant_senses_effect.getTooltip.text
     {
         // text = "[color=%positive%]+" + this.m.Bonus + "[/color] Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Bonus>[/color] Melee Defense"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] Melee Defense"
+        ru = "[color=%positive%]+<bonus>[/color] к защите в ближнем бою"
     }
     // context: legend_vala_chant_senses_effect.getTooltip.text
     {
         // text = "[color=%positive%]+" + this.m.Bonus + "[/color] Ranged Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Bonus>[/color] Ranged Defense"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] Ranged Defense"
+        ru = "[color=%positive%]+<bonus>[/color] к защите в дальнем бою"
     }
     // FILE: scripts\skills\effects\legend_vala_currently_chanting_effect.nut
     // context: legend_vala_currently_chanting_effect.create.m.Description
     {
         en = "Vala is currently chanting"
-        ru = ""
+        ru = "Вёльва сейчас исполняет песнь"
     }
     // FILE: scripts\skills\effects\legend_vala_in_trance_effect.nut
     // context: legend_vala_in_trance_effect.getTooltip.text
     {
         en = "This character is currently in trance."
-        ru = ""
+        ru = "Этот персонаж сейчас в трансе."
     }
     // context: legend_vala_in_trance_effect.onRemoved.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + " returns to this realm.");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())> returns to this realm."
-        ru = ""
+        en = "<actor:str_tag> returns to this realm."
+        ru = "<actor> возвращается в этот мир."
     }
     // FILE: scripts\skills\effects\legend_vala_threads_effect.nut
     // context: legend_vala_threads_effect.getTooltip.tooltip.extend().text
     {
         // text = "[color=%negative%]-" + this.m.Stacks * 10 + "%[/color] Health"
         mode = "pattern"
-        en = "[color=%negative%]-<this.m.Stacks*10>%[/color] Health"
-        ru = ""
+        en = "[color=%negative%]-<penalty:int>%[/color] Health"
+        ru = "[color=%negative%]-<penalty>%[/color] ОЗ"
     }
     // context: legend_vala_threads_effect.getTooltip.tooltip.extend().text
     {
         // text = "[color=%positive%]+" + this.m.Stacks * 10 + "%[/color] increased Damage received"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Stacks*10>%[/color] increased Damage received"
-        ru = ""
+        en = "[color=%positive%]+<penalty:int>%[/color] increased Damage received"
+        ru = "[color=%positive%]+<penalty>%[/color] к получаемому урону"
     }
     // context: legend_vala_threads_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%negative%]-" + this.m.Stacks * 10 + "%[/color] " + ::Legends.Text.inlineIcons("health") + " [color=%positive%]+" + this.m.Stacks * 10 + "%[/color] " + ::Legends.Text.inlineIcons("damage_received");
         mode = "pattern"
-        en = "[color=%negative%]-<this.m.Stacks*10>%[/color] <::Legends.Text.inlineIcons(health)> [color=%positive%]+<this.m.Stacks*10>%[/color] <::Legends.Text.inlineIcons(damage_received)>"
-        ru = ""
+        en = "[color=%negative%]-<penalty:int>%[/color] <healthIcon:str> [color=%positive%]+<penalty2:int>%[/color] <dmgIcon:str>"
+        ru = "[color=%negative%]-<penalty>%[/color] <healthIcon> ОЗ, [color=%positive%]+<penalty2>%[/color] <dmgIcon> к получаемому урону"
     }
     // FILE: scripts\skills\effects\legend_vengeance_effect.nut
     // context: legend_vengeance_effect.create.m.Description
     {
         en = "Having just received a blow, this character is determined to fight even harder!"
-        ru = ""
+        ru = "Только что получив удар, этот персонаж полон решимости сражаться ещё яростнее!"
     }
     // context: legend_vengeance_effect.getTooltip.tooltip.push().text
     {
         en = "[color=%positive%]20%[/color] increased Damage Dealt"
-        ru = ""
+        ru = "[color=%positive%]20%[/color] к наносимому урону"
     }
     // FILE: scripts\skills\effects\legend_violent_decomposition_effect.nut
     // context: legend_violent_decomposition_effect.getDescription
     {
         // return "This summon is set to explode in [color=%negative%]" + this.m.TurnsLeft + "[/color] turn(s).";
         mode = "pattern"
-        en = "This summon is set to explode in [color=%negative%]<this.m.TurnsLeft>[/color] turn(s)."
-        ru = ""
+        en = "This summon is set to explode in [color=%negative%]<turns:int>[/color] turn(s)."
+        ru = "Этот призванный взорвётся; до взрыва осталось ходов: [color=%negative%]<turns>[/color]."
     }
     // FILE: scripts\skills\effects\legend_war_chant_effect.nut
     // context: legend_war_chant_effect.create.m.Description
     {
         en = "Has been warmed up to fight."
-        ru = ""
+        ru = "Уже разогрет для боя."
     }
     // context: legend_war_chant_effect.getTooltip.tooltip.push().text
     {
         en = "[color=%negative%]-50%[/color] less Fatigue recovered from subsequent [color=%effect%]War Chants[/color]"
-        ru = ""
+        ru = "Последующие [color=%effect%]Боевые песни[/color] восстанавливают на [color=%negative%]-50%[/color] меньше выносливости"
     }
     // context: legend_war_chant_effect.getActorHoverTooltip
     {
         // return "[color=%negative%]-50%[/color] [color=%effect%]War Chant[/color] " + ::Legends.Text.inlineIcons("fatigue") + " recovered";
         mode = "pattern"
-        en = "[color=%negative%]-50%[/color] [color=%effect%]War Chant[/color] <::Legends.Text.inlineIcons(fatigue)> recovered"
-        ru = ""
+        en = "[color=%negative%]-50%[/color] [color=%effect%]War Chant[/color] <icon:str> recovered"
+        ru = "[color=%negative%]-50%[/color] [color=%effect%]Боевая песнь[/color] <icon> к восстановлению выносливости"
     }
     // FILE: scripts\skills\effects\legend_white_direwolf_potion_effect.nut
     // context: legend_white_direwolf_potion_effect.create.m.Description
     {
         en = "Mutated wolf-like eyes allow to anticipate every strike strike coming %their% way and never get overwhelmed."
-        ru = ""
+        ru = "Мутировавшие волчьи глаза позволяют предугадывать любой удар и никогда не поддаваться подавлению."
     }
     // context: legend_white_direwolf_potion_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return ::Legends.Text.inlineIcons("immunity") + " to Overwhelm";
         mode = "pattern"
-        en = "<::Legends.Text.inlineIcons(immunity)> to Overwhelm"
-        ru = ""
+        en = "<icon:str> to Overwhelm"
+        ru = "<icon> к подавлению"
     }
     // FILE: scripts\skills\effects\legend_wine_tipsy_effect.nut
     // context: legend_wine_tipsy_effect.getDescription
     {
         // return "Having recently imbibed wine, this character has [color=%positive%]6[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-6[/color] Defenses and [color=%negative%]-12[/color] Initiative for [color=%negative%]" + this.m.TurnsLeft + "[/color] turn(s).";
         mode = "pattern"
-        en = "Having recently imbibed wine, this character has [color=%positive%]6[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-6[/color] Defenses and [color=%negative%]-12[/color] Initiative for [color=%negative%]<this.m.TurnsLeft>[/color] turn(s)."
-        ru = ""
+        en = "Having recently imbibed wine, this character has [color=%positive%]6[/color] Resolve, Melee and Ranged Skill, [color=%negative%]-6[/color] Defenses and [color=%negative%]-12[/color] Initiative for [color=%negative%]<turns:int>[/color] turn(s)."
+        ru = "Недавно выпив вина, этот персонаж получает [color=%positive%]+6[/color] к решимости, навыку ближнего и дальнего боя, [color=%negative%]-6[/color] к защите в ближнем и дальнем бою и [color=%negative%]-12[/color] к инициативе; осталось ходов: [color=%negative%]<turns>[/color]."
     }
     // context: legend_wine_tipsy_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+6[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+6[/color] к решимости"
     }
     // context: legend_wine_tipsy_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+6[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%positive%]+6[/color] к навыку ближнего боя"
     }
     // context: legend_wine_tipsy_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+6[/color] Ranged Skill"
-        ru = ""
+        ru = "[color=%positive%]+6[/color] к навыку дальнего боя"
     }
     // context: legend_wine_tipsy_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-6[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%negative%]-6[/color] к защите в ближнем бою"
     }
     // context: legend_wine_tipsy_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-6[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%negative%]-6[/color] к защите в дальнем бою"
     }
     // context: legend_wine_tipsy_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-12[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-12[/color] к инициативе"
     }
     // FILE: scripts\skills\effects\legend_zombie_poison_effect.nut
     // context: legend_zombie_poison_effect.create.m.Description
     {
         en = "Zombie infection is running through %their% veins. %Their% vision is blurred, %their% speech is slurred, and it takes a great deal of effort for them to move in a coordinated fashion. The effect slowly gets worse."
-        ru = ""
+        ru = "Инфекция зомби разносится по венам. Зрение мутнеет, речь заплетается, а согласованные движения даются с огромным трудом. Эффект постепенно усиливается."
     }
     // context: legend_zombie_poison_effect.getTooltip.tooltip.extend().text
     {
         // text = "[color=%negative%]-" + bonus + "[/color] Action Points"
         mode = "pattern"
-        en = "[color=%negative%]-<bonus>[/color] Action Points"
-        ru = ""
+        en = "[color=%negative%]-<bonus:int>[/color] Action Points"
+        ru = "[color=%negative%]-<bonus>[/color] ОД"
     }
     // context: legend_zombie_poison_effect.getTooltip.tooltip.extend().text
     {
         // text = "[color=%negative%]-" + bonus + "[/color] Vision"
         mode = "pattern"
-        en = "[color=%negative%]-<bonus>[/color] Vision"
-        ru = ""
+        en = "[color=%negative%]-<bonus:int>[/color] Vision"
+        ru = "[color=%negative%]-<bonus>[/color] к обзору"
     }
     // context: legend_zombie_poison_effect.getTooltip.tooltip.extend().text
     {
         // text = "[color=%negative%]-" + 10 * bonus + "[/color] Initiative"
         mode = "pattern"
-        en = "[color=%negative%]-<10*bonus>[/color] Initiative"
-        ru = ""
+        en = "[color=%negative%]-<penalty:int>[/color] Initiative"
+        ru = "[color=%negative%]-<penalty>[/color] к инициативе"
     }
     // context: legend_zombie_poison_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%negative%]-" + bonus + "[/color] " + ::Legends.Text.inlineIcons(["action_points", "vision"]) + ", [color=%negative%]-" + (bonus * 10) + "[/color] " + ::Legends.Text.inlineIcons("initiative");
         mode = "pattern"
-        en = "[color=%negative%]-<bonus>[/color] <::Legends.Text.inlineIcons([action_points, vision])>, [color=%negative%]-<bonus*10>[/color] <::Legends.Text.inlineIcons(initiative)>"
-        ru = ""
+        en = "[color=%negative%]-<bonus:int>[/color] <icons:str>, [color=%negative%]-<initPenalty:int>[/color] <initIcon:str>"
+        ru = "[color=%negative%]-<bonus>[/color] <icons> к ОД и обзору, [color=%negative%]-<initPenalty>[/color] <initIcon> к инициативе"
     }
     // FILE: scripts\skills\effects_world\legend_headache_effect.nut
     // context: legend_headache_effect.create.m.Description
@@ -104727,48 +104688,48 @@ local pairs = [
     {
         // return "[color=%positive%]+" + this.m.Defense + "[/color], " + ::Legends.Text.inlineIcons(["melee_defense", "ranged_defense"]) + " [color=%negative%]-" + ::Math.round((1.0 - this.m.Damage) * 100) + "%[/color] " + ::Legends.Text.inlineIcons("damage_dealt") + ", " + ::Legends.Text.inlineIcons("immunity") + " to Injuries" ;
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Defense>[/color], <::Legends.Text.inlineIcons([melee_defense, ranged_defense])> [color=%negative%]-<::Math.round(1.0-this.m.Damage*100)>%[/color] <::Legends.Text.inlineIcons(damage_dealt)>, <::Legends.Text.inlineIcons(immunity)> to Injuries"
-        ru = ""
+        en = "[color=%positive%]+<defense:int>[/color], <defIcons:str> [color=%negative%]-<penalty:int>%[/color] <dmgIcon:str>, <immIcon:str> to Injuries"
+        ru = "[color=%positive%]+<defense>[/color], <defIcons> к защите в ближнем и дальнем бою, [color=%negative%]-<penalty>%[/color] <dmgIcon> к наносимому урону, <immIcon> к травмам"
     }
     // FILE: scripts\skills\racial\legend_horse_racial.nut
     // context: legend_horse_racial.create.m.Description
     {
         en = "A horse moves much better on flat terrain, but worse on rough terrain"
-        ru = ""
+        ru = "На ровной местности лошадь движется намного лучше, а на пересечённой — хуже."
     }
     // FILE: scripts\skills\racial\legend_kobold_racial.nut
     // context: legend_kobold_racial.create.m.Description
     {
         en = "This character is very hard to spot"
-        ru = ""
+        ru = "Этого персонажа очень трудно заметить"
     }
     // FILE: scripts\skills\racial\legend_rock_unhold_racial.nut
     // context: legend_rock_unhold_racial.onTurnStart.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " regenerated " + addedBodyArmor + " points of body armor");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> regenerated <addedBodyArmor> points of body armor"
-        ru = ""
+        en = "<actor:str_tag> regenerated <addedBodyArmor:int> points of body armor"
+        ru = "<actor> восстанавливает прочность доспеха на <addedBodyArmor>"
     }
     // context: legend_rock_unhold_racial.onTurnStart.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " regenerated " + addedHeadArmor + " points of head armor");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> regenerated <addedHeadArmor> points of head armor"
-        ru = ""
+        en = "<actor:str_tag> regenerated <addedHeadArmor:int> points of head armor"
+        ru = "<actor> восстанавливает прочность шлема на <addedHeadArmor>"
     }
     // FILE: scripts\skills\racial\legend_werewolf_racial.nut
     // context: legend_werewolf_racial.create.m.Description
     {
         en = "Having been cornered, the animal is at it's most dangerous."
-        ru = ""
+        ru = "Загнанный в угол зверь наиболее опасен."
     }
     // context: legend_werewolf_racial.getActorHoverTooltip
     {
         // return "[color=%positive%]+" + this.getBonus() + "[/color] " + ::Legends.Text.inlineIcons("damage_dealt") + " (based on lost " + ::Legends.Text.inlineIcons("health") + ")";
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus()>[/color] <::Legends.Text.inlineIcons(damage_dealt)> (based on lost <::Legends.Text.inlineIcons(health)>)"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] <dmgIcon:str> (based on lost <healthIcon:str>)"
+        ru = "[color=%positive%]+<bonus>[/color] <dmgIcon> к наносимому урону (в зависимости от потерянных <healthIcon> ОЗ)"
     }
     // FILE: scripts\skills\rune_sigils\legend_rsa_endurance_effect.nut
     // context: legend_rsa_endurance_effect.create.m.Description
@@ -104952,62 +104913,62 @@ local pairs = [
     // context: legend_rain_effect.create.m.Description
     {
         en = "The rain obscures vision and makes everything slippery"
-        ru = ""
+        ru = "Дождь ухудшает обзор и делает всё скользким"
     }
     // context: legend_rain_effect.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+10%[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к защите в дальнем бою"
     }
     // context: legend_rain_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%negative%]-10%[/color] " + ::Legends.Text.inlineIcons("ranged_skill") + ", [color=%positive%]+10%[/color] " + ::Legends.Text.inlineIcons("ranged_defense") + ", [color=%negative%]-1[/color] " + ::Legends.Text.inlineIcons("vision");
         mode = "pattern"
-        en = "[color=%negative%]-10%[/color] <::Legends.Text.inlineIcons(ranged_skill)>, [color=%positive%]+10%[/color] <::Legends.Text.inlineIcons(ranged_defense)>, [color=%negative%]-1[/color] <::Legends.Text.inlineIcons(vision)>"
-        ru = ""
+        en = "[color=%negative%]-10%[/color] <rangedSkill:str>, [color=%positive%]+10%[/color] <rangedDef:str>, [color=%negative%]-1[/color] <visionIcon:str>"
+        ru = "[color=%negative%]-10%[/color] <rangedSkill> к навыку дальнего боя, [color=%positive%]+10%[/color] <rangedDef> к защите в дальнем бою, [color=%negative%]-1[/color] <visionIcon> к обзору"
     }
     // FILE: scripts\skills\special\legend_relationship_check_effect.nut
     // context: legend_relationship_check_effect.relationStringHelper
     {
         // returnString += _name + " relation gives: ";
         mode = "pattern"
-        en = "<_name> relation gives: "
-        ru = ""
+        en = "<name:str> relation gives: "
+        ru = "<name>: отношения дают: "
     }
     // context: legend_relationship_check_effect.relationStringHelper
     {
         en = "-5 Resolve"
-        ru = ""
+        ru = "-5 к решимости"
     }
     // context: legend_relationship_check_effect.relationStringHelper
     {
         en = ", -5 Ranged Defense"
-        ru = ""
+        ru = ", -5 к защите в дальнем бою"
     }
     // context: legend_relationship_check_effect.relationStringHelper
     {
         en = ", -5 Melee Defense"
-        ru = ""
+        ru = ", -5 к защите в ближнем бою"
     }
     // context: legend_relationship_check_effect.relationStringHelper
     {
         en = "No Bonuses"
-        ru = ""
+        ru = "Без бонусов"
     }
     // context: legend_relationship_check_effect.relationStringHelper
     {
         en = "+5 Resolve"
-        ru = ""
+        ru = "+5 к решимости"
     }
     // context: legend_relationship_check_effect.relationStringHelper
     {
         en = ", +5 Ranged Defense"
-        ru = ""
+        ru = ", +5 к защите в дальнем бою"
     }
     // context: legend_relationship_check_effect.relationStringHelper
     {
         en = ", +5 Melee Defense"
-        ru = ""
+        ru = ", +5 к защите в ближнем бою"
     }
     // FILE: scripts\skills\traits\legend_aggressive_trait.nut
     // context: legend_aggressive_trait.create.m.Description
