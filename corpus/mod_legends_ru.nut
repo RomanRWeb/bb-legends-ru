@@ -46158,562 +46158,562 @@ local pairs = [
     // context: obtain_item_contract.o.m.Items
     {
         en = "Fingerbone of Sir Gerhardt"
-        ru = ""
+        ru = "Кость пальца сира Герхардта"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Blood Vial of the Holy Mother"
-        ru = ""
+        ru = "Флакон крови Святой Матери"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Shroud of the Founder"
-        ru = ""
+        ru = "Саван Основателя"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Elderstone"
-        ru = ""
+        ru = "Камень старейшин"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Staff of Foresight"
-        ru = ""
+        ru = "Посох предвидения"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Seal of the Sun"
-        ru = ""
+        ru = "Печать Солнца"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Starmap Disc"
-        ru = ""
+        ru = "Диск со звёздной картой"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Forefathers' Scroll"
-        ru = ""
+        ru = "Свиток праотцов"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Petrified Almanach"
-        ru = ""
+        ru = "Окаменевший альманах"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Coat of Sir Istvan"
-        ru = ""
+        ru = "Кафтан сира Иштвана"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Staff of Golden Harvests"
-        ru = ""
+        ru = "Посох золотых урожаев"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Prophet's Pamphlets"
-        ru = ""
+        ru = "Памфлеты пророка"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Forefathers' Standard"
-        ru = ""
+        ru = "Знамя праотцов"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Seal of the False King"
-        ru = ""
+        ru = "Печать Ложного Короля"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Flute of the Debaucher"
-        ru = ""
+        ru = "Флейта развратника"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Dice of Destiny"
-        ru = ""
+        ru = "Кости судьбы"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Fetish of Fertility"
-        ru = ""
+        ru = "Фетиш плодородия"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Everburning Lantern"
-        ru = ""
+        ru = "Неугасимый фонарь"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Blue Crystal Staff"
-        ru = ""
+        ru = "Посох из синего кристалла"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Raincaller Amulet"
-        ru = ""
+        ru = "Амулет призывателя дождя"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Grimoire of Fate"
-        ru = ""
+        ru = "Гримуар судьбы"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Frogir's Hammer"
-        ru = ""
+        ru = "Молот Фрогира"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Tome of the All-Father"
-        ru = ""
+        ru = "Том Всеотца"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Sunstone Crown"
-        ru = ""
+        ru = "Корона из солнечного камня"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Silver Sheep Horn"
-        ru = ""
+        ru = "Серебряный бараний рог"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Elder Lute"
-        ru = ""
+        ru = "Лютня старейшин"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Harvest Horn"
-        ru = ""
+        ru = "Рог урожая"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Shin of Saint Gorm"
-        ru = ""
+        ru = "Голень святого Горма"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Horseshoe of Healing"
-        ru = ""
+        ru = "Подкова исцеления"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Lucky Wolf Paw"
-        ru = ""
+        ru = "Счастливая волчья лапа"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Beads of Fortune"
-        ru = ""
+        ru = "Чётки удачи"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Guardian Totem"
-        ru = ""
+        ru = "Тотем-хранитель"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Ancestor's Stone"
-        ru = ""
+        ru = "Камень предка"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Dragon Shield"
-        ru = ""
+        ru = "Драконий щит"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Bell of Saint Marla"
-        ru = ""
+        ru = "Колокол святой Марлы"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Emberstone"
-        ru = ""
+        ru = "Тлеющий камень"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Veil of the Mourning Maiden"
-        ru = ""
+        ru = "Вуаль скорбящей девы"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Blood Cup of the Founding"
-        ru = ""
+        ru = "Кровавая чаша основания"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Banner of Blackmere"
-        ru = ""
+        ru = "Знамя Блэкмира"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Lucky Pig Statue"
-        ru = ""
+        ru = "Статуэтка счастливой свиньи"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Cracked Chalice"
-        ru = ""
+        ru = "Треснувшая чаша"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "The Witchling Blade"
-        ru = ""
+        ru = "Клинок ведьмочки"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Chain of Silent Bells"
-        ru = ""
+        ru = "Цепочка безмолвных колокольчиков"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Cradle Stone"
-        ru = ""
+        ru = "Камень колыбели"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Lantern That Burns Cold"
-        ru = ""
+        ru = "Фонарь, горящий холодом"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Iron Circlet of Might"
-        ru = ""
+        ru = "Железный обруч силы"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Wax-Sealed Jar of Storms"
-        ru = ""
+        ru = "Запечатанный воском сосуд бурь"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Rune Pebble Marked In Blood"
-        ru = ""
+        ru = "Рунический камешек, отмеченный кровью"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Saltstone Pendant"
-        ru = ""
+        ru = "Кулон из соляного камня"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Bone Disc of Saint Corven"
-        ru = ""
+        ru = "Костяной диск святого Корвена"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Warding Ring of Nine Etchings"
-        ru = ""
+        ru = "Кольцо защиты с девятью насечками"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Banner of the Mudwall Militia"
-        ru = ""
+        ru = "Знамя ополчения Мудволла"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Ledger of the Town's First Tax Evasion"
-        ru = ""
+        ru = "Гроссбух первого уклонения города от налогов"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Broken Sword That Ended the Pig War"
-        ru = ""
+        ru = "Сломанный меч, положивший конец Свиной войне"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Mask of the Festival Goat"
-        ru = ""
+        ru = "Маска праздничного козла"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Cloak of the Rainbringer"
-        ru = ""
+        ru = "Плащ призывателя дождя"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Sun-Fired Chalice"
-        ru = ""
+        ru = "Опалённая солнцем чаша"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Basket Woven by the Blind Prophet"
-        ru = ""
+        ru = "Корзина, сплетённая слепым пророком"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Bell of Good Tidings"
-        ru = ""
+        ru = "Колокол добрых вестей"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Windchimes of Safe Passage"
-        ru = ""
+        ru = "Ветряные колокольчики безопасного пути"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Crown of Hollow Branches"
-        ru = ""
+        ru = "Корона полых ветвей"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Black Tear of Vellorien"
-        ru = ""
+        ru = "Чёрная слеза Веллориэна"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Grinning Idol"
-        ru = ""
+        ru = "Ухмыляющийся идол"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Amulet of Silent Waters"
-        ru = ""
+        ru = "Амулет безмолвных вод"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Coin of Returning Death"
-        ru = ""
+        ru = "Монета возвращающейся смерти"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Mask That Whispers Back"
-        ru = ""
+        ru = "Маска, которая шепчет в ответ"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Thorn-Crowned Skull"
-        ru = ""
+        ru = "Череп в терновом венце"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Scepter of Dust"
-        ru = ""
+        ru = "Скипетр праха"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Sigil of the Old Gods"
-        ru = ""
+        ru = "Печать старых богов"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Dice of Arren Gee"
-        ru = ""
+        ru = "Кости Аррена Ги"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Blade of Quiet Mercy"
-        ru = ""
+        ru = "Клинок тихой милости"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Dagger of the Ninth Tongue"
-        ru = ""
+        ru = "Кинжал девятого языка"
     }
     // context: obtain_item_contract.o.m.Items
     {
         en = "Chain of the Heretic Knight"
-        ru = ""
+        ru = "Цепь рыцаря-еретика"
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Townsfolk claim that a missing relic belonging to them has turned up in a nearby location. The place is allegedly cursed."
-        ru = ""
+        ru = "Горожане утверждают, что пропавшая реликвия, принадлежащая им, объявилась неподалёку. Говорят, это место проклято."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Rumors of some fancy lost relic being unearthed in nearby ruins has begun to circulate among the local inns."
-        ru = ""
+        ru = "По местным тавернам начали ходить слухи, что в ближайших руинах откопали какую-то диковинную утраченную реликвию."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Tales of lost treasure have been drawing adventurers and thrill-seekers to these parts for years."
-        ru = ""
+        ru = "Рассказы о забытых сокровищах годами влекут в эти края искателей приключений и охотников за острыми ощущениями."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "A blessed local item which went missing years ago has reportedly been sighted in the wilds."
-        ru = ""
+        ru = "Говорят, освящённую местную вещицу, пропавшую много лет назад, видели в диких землях."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "The relic is likely fake of course, but you'll accept coin to retrieve it anyway."
-        ru = ""
+        ru = "Реликвия, конечно, скорее всего поддельная, но вы всё равно возьмёте монеты за то, чтобы её достать."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "You get to be the latest in a long-line of missing adventurers sent to find some local bauble."
-        ru = ""
+        ru = "Вы окажетесь очередным в длинной череде пропавших искателей приключений, отправленных найти какую-то местную безделушку."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "You doubt this yokel relic even exists. Still, people have gone missing, so there is danger."
-        ru = ""
+        ru = "Вы сомневаетесь, что эта деревенская реликвия вообще существует. И всё же люди пропадали, значит, опасность есть."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "'No-one ever comes back'. Oh, you have a great feeling about this one."
-        ru = ""
+        ru = "'Оттуда ещё никто не возвращался'. О, у вас отличное предчувствие насчёт этого дела."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Steal a relic, which may not exist, from a dangerous location which most folk don't return from. Perfect."
-        ru = ""
+        ru = "Выкрасть реликвию, которой, возможно, не существует, из опасного места, откуда большинство людей не возвращается. Идеально."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "The inns are full of locals telling tall tales about mighty artifacts of power."
-        ru = ""
+        ru = "Таверны полны местных, рассказывающих небылицы о могучих артефактах силы."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "A relic could make a mighty profit or prize, if it turns out to be real of course"
-        ru = ""
+        ru = "Реликвия может принести огромную прибыль или стать ценным трофеем, если, конечно, окажется настоящей."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Whispers of a long-lost relic discovered in the nearby forest have the townsfolk buzzing with excitement."
-        ru = ""
+        ru = "Шёпот о давно утраченной реликвии, обнаруженной в ближайшем лесу, взбудоражил горожан."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Like many others before you, you get a chance to die seeking some fabled local item."
-        ru = ""
+        ru = "Как и многие до вас, вы получаете шанс погибнуть в поисках какой-то легендарной местной вещицы."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Relics? Load of old dung in your opinion. At least the job pays well."
-        ru = ""
+        ru = "Реликвии? По вашему мнению, это куча старого навоза. По крайней мере, работа хорошо оплачивается."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Based on nothing but rumour & hearsay, you'll be paid to investigate some local legend."
-        ru = ""
+        ru = "Основываясь лишь на слухах и пересудах, вам заплатят за расследование какой-то местной легенды."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "A shepard claims to have found the burial site of a holy relic. Sounds like a load of hogwash, but you will be paid to investigate."
-        ru = ""
+        ru = "Какой-то пастух утверждает, что нашёл место захоронения святой реликвии. Звучит как полная чушь, но вам заплатят за проверку."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Reports of a lost artifact supposedly discovered in an abandoned temple have piqued local interest."
-        ru = ""
+        ru = "Сообщения о пропавшем артефакте, якобы обнаруженном в заброшенном храме, подогрели местный интерес."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         // "The inns are full of locals telling tall tales about the mighty %s.",
         mode = "pattern"
-        en = "The inns are full of locals telling tall tales about the mighty %s."
-        ru = ""
+        en = "The inns are full of locals telling tall tales about the mighty <item:str>."
+        ru = "Таверны полны местных, рассказывающих небылицы о могучей реликвии: <item>."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         // "The %s would make a mighty profit or prize, if it turns out to be real of course",
         mode = "pattern"
-        en = "The %s would make a mighty profit or prize, if it turns out to be real of course"
-        ru = ""
+        en = "The <item:str> would make a mighty profit or prize, if it turns out to be real of course"
+        ru = "Реликвия '<item>' принесла бы огромную прибыль или стала бы ценным трофеем, если, конечно, окажется настоящей."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         // "Talk of the long-lost %s has been discovered nearby has the townsfolk buzzing with excitement.",
         mode = "pattern"
-        en = "Talk of the long-lost %s has been discovered nearby has the townsfolk buzzing with excitement."
-        ru = ""
+        en = "Talk of the long-lost <item:str> has been discovered nearby has the townsfolk buzzing with excitement."
+        ru = "Разговоры о том, что неподалёку обнаружена давно утраченная реликвия '<item>', взбудоражили горожан."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         // "Like many others before you, you get a chance to die seeking the fabled %s.",
         mode = "pattern"
-        en = "Like many others before you, you get a chance to die seeking the fabled %s."
-        ru = ""
+        en = "Like many others before you, you get a chance to die seeking the fabled <item:str>."
+        ru = "Как и многие до вас, вы получаете шанс погибнуть в поисках легендарной реликвии '<item>'."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         // "%s? Load of old dung in your opinion. At least the job pays well.",
         mode = "pattern"
-        en = "%s? Load of old dung in your opinion. At least the job pays well."
-        ru = ""
+        en = "<item:str>? Load of old dung in your opinion. At least the job pays well."
+        ru = "Реликвия '<item>'? По вашему мнению, это куча старого навоза. По крайней мере, работа хорошо оплачивается."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         // "Based on nothing but rumour & hearsay, you\'ll be paid to investigate the legendary %s.",
         mode = "pattern"
-        en = "Based on nothing but rumour & hearsay, you'll be paid to investigate the legendary %s."
-        ru = ""
+        en = "Based on nothing but rumour & hearsay, you'll be paid to investigate the legendary <item:str>."
+        ru = "Основываясь лишь на слухах и пересудах, вам заплатят за расследование легенды о реликвии '<item>'."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         // "A shepard claims to have found the burial site of the %s. Sounds like a load of hogwash, but you will be paid to investigate.",
         mode = "pattern"
-        en = "A shepard claims to have found the burial site of the %s. Sounds like a load of hogwash, but you will be paid to investigate."
-        ru = ""
+        en = "A shepard claims to have found the burial site of the <item:str>. Sounds like a load of hogwash, but you will be paid to investigate."
+        ru = "Какой-то пастух утверждает, что нашёл место захоронения реликвии '<item>'. Звучит как полная чушь, но вам заплатят за проверку."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         // "The location of the mighty %s has been a closely guarded secret for years.",
         mode = "pattern"
-        en = "The location of the mighty %s has been a closely guarded secret for years."
-        ru = ""
+        en = "The location of the mighty <item:str> has been a closely guarded secret for years."
+        ru = "Местоположение могучей реликвии '<item>' годами хранилось в строжайшем секрете."
     }
     // context: obtain_item_contract.o.create.m.DescriptionTemplates
     {
         // "The %s is legendary in these parts. You\'ll be paid well to locate it."
         mode = "pattern"
-        en = "The %s is legendary in these parts. You'll be paid well to locate it."
-        ru = ""
+        en = "The <item:str> is legendary in these parts. You'll be paid well to locate it."
+        ru = "Реликвия '<item>' легендарна в этих краях. Вам хорошо заплатят за то, чтобы найти её."
     }
     // context: obtain_item_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "{[img]gfx/ui/events/event_43.png[/img]%employer% welcomes you and walks you toward %townname%'s square. There's a party of peasants milling about, but when they see you coming they shape up and start talking as though they'd been expecting you all along. They mostly talk in descriptors: tall as any man! Armor like you'd never seen before! Spears as sharp as a peddler's tongue! You hold your hand up and ask what it is they are talking about. %employer% laughs.%SPEECH_ON%The men here say they saw some oddities out in a spot by the name of %location% just %direction% of here. Naturally, they weren't out there for no reason. They were looking for something by the name of %item%, a relic dear to the town for through it we pray for food and shelter.%SPEECH_OFF%One of the peasants speaks up.%SPEECH_ON%And we was lookin' fer it at %their_employer% behest!%SPEECH_OFF%%employer% nods.%SPEECH_ON%Of course. And where they failed, perhaps you can succeed? Get this relic for me and you'll be paid quite well for your services. Pay no mind to their fairy tales. I'm sure there's nothing to worry about.%SPEECH_OFF% | [img]gfx/ui/events/event_62.png[/img]%employer% welcomes you into %their_employer% room and pours you a mug of water. %They_employer% hands it over with a sheepish smile.%SPEECH_ON%I'd offer a bit of ale or wine if I had it on me, but you know how things are nowadays.%SPEECH_OFF%%They_employer% takes a sip and clears %their_employer% throat.%SPEECH_ON%Of course, what I'm not short on are crowns, otherwise we wouldn't be having this conversation, right? I need you to go to a place by the name of %location% just %direction% of here and retrieve a relic by the name of %item%. Pretty simple, no?%SPEECH_OFF%You ask what this relic is good for. The %person_employer% explains.%SPEECH_ON%Townsfolk pray to it. Through it they find peace, call for the rains, fark their goats, I don't care. They believe in it and it keeps them motivated. For that alone it's worth retrieving.%SPEECH_OFF% | [img]gfx/ui/events/event_62.png[/img]You step into %employer%'s room to find the %person_employer% staring at a map of the hinterlands. %They_employer% shakes %their_employer% head.%SPEECH_ON%See this spot right here? That's %location%. %townname% used to worship a relic by the name of %item%, but the townsfolk are saying it's gone missing and, well, for whatever reason they think it's there. I've no men to hire and see, for the roads are dangerous and I can't afford to pay for failure, but you, sellsword, seem up to the task. Would you go there and find this %item% for us?%SPEECH_OFF% | [img]gfx/ui/events/event_43.png[/img]You find %employer% talking to a group of peasants. Seeing you, %they_employer% quiets them all down.%SPEECH_ON%Shush, the lot of you. This %person_employer% here can solve our problem.%SPEECH_OFF%The townsman takes you aside.%SPEECH_ON%Sellsword, we have a bit of a problem. There's a relic I need finding, some such thing by the name of %item%. I don't really give a good old gods damn about it, but these people worship it for spring rains and winter shelter. Naturally, it's gone missing. And for whatever reason folks think it's gone off to a place by the name of %location% all on its own. Nobody'll go there, but you will, yes? For the right price, of course.%SPEECH_OFF% | [img]gfx/ui/events/event_62.png[/img]You find %employer% talking to a druidic monk cloaked in shapes more familiar to beasts than man. Horns for a helmet, bearskin for armor, and the hooves of deer clattering around his chest in a brutish necklace. He's quite the sight. Seeing you, %employer% waves you in.%SPEECH_ON%Sellsword! It is good to see you--%SPEECH_OFF%The druid pushes the %person_employer% out of the way mid-talk. He speaks with a wobble in his voice, as though he was speaking from the depths of a cavern.%SPEECH_ON%A mercenary, ha! Surely you are a man of faith, no? We of %townname% have lost the %item%. This relic is of great import to us, for through it we can speak to the old gods and have our prayers answered. It's been stolen away, in some manner or another, to the %location%. Go there and retrieve it.%SPEECH_OFF%You glance at %employer% who nods.%SPEECH_ON%Aye, what he said.%SPEECH_OFF%}"
-        ru = ""
+        ru = "{[img]gfx/ui/events/event_43.png[/img]%employer% приветствует вас и ведёт на площадь %townname%. Там толпится группа крестьян, но, завидев вас, они подбираются и начинают говорить так, словно ждали вас всё это время. В основном они описывают: высокий, как любой мужчина! Доспех, какого вы в жизни не видели! Копья острые, как язык коробейника! Вы поднимаете руку и спрашиваете, о чём они говорят. %employer% смеётся.%SPEECH_ON%Здешние люди говорят, что видели всякие диковины в месте под названием %location%, прямо в направлении %direction% отсюда. Разумеется, они отправились туда не просто так. Они искали кое-что под названием %item% — реликвию, дорогую городу, ибо через неё мы молим о еде и крове.%SPEECH_OFF%Один из крестьян подаёт голос.%SPEECH_ON%И мы искали её по его велению!%SPEECH_OFF%%employer% кивает.%SPEECH_ON%Разумеется. И там, где они потерпели неудачу, быть может, преуспеете вы? Достаньте мне эту реликвию, и вам щедро заплатят за услуги. Не обращайте внимания на их сказки. Уверен, беспокоиться не о чем.%SPEECH_OFF% | [img]gfx/ui/events/event_62.png[/img]%employer% приглашает вас в свои покои и наливает кружку воды. Он протягивает её с застенчивой улыбкой.%SPEECH_ON%Я бы предложил эля или вина, будь оно при мне, но вы знаете, как обстоят дела в наши дни.%SPEECH_OFF%Он делает глоток и прочищает горло.%SPEECH_ON%Разумеется, крон у меня не в недостатке, иначе мы бы тут не разговаривали, верно? Мне нужно, чтобы вы отправились в место под названием %location%, прямо в направлении %direction% отсюда, и достали реликвию под названием %item%. Довольно просто, нет?%SPEECH_OFF%Вы спрашиваете, на что годится эта реликвия. Он объясняет.%SPEECH_ON%Горожане молятся на неё. Через неё они обретают покой, призывают дожди, трахают своих коз — мне всё равно. Они верят в неё, и это их поддерживает. Уже за одно это её стоит достать.%SPEECH_OFF% | [img]gfx/ui/events/event_62.png[/img]Вы входите в комнату %employer% и застаёте его склонившимся над картой окрестностей. Он качает головой.%SPEECH_ON%Видите вот это место? Это %location%. %townname% раньше поклонялся реликвии под названием %item%, но горожане говорят, что она пропала, и, что ж, по какой-то причине они думают, что она там. У меня нет людей для найма, сами видите, дороги опасны, и я не могу позволить себе платить за неудачу. Но вы, наёмник, похоже, справитесь с задачей. Вы отправитесь туда и найдёте для нас эту реликвию — %item%?%SPEECH_OFF% | [img]gfx/ui/events/event_43.png[/img]Вы застаёте %employer% беседующим с группой крестьян. Увидев вас, он утихомиривает их.%SPEECH_ON%Тихо, все вы. Этот человек здесь может решить нашу проблему.%SPEECH_OFF%Горожанин отводит вас в сторону.%SPEECH_ON%Наёмник, у нас небольшая проблема. Мне нужно найти одну реликвию, что-то под названием %item%. Мне на неё, честно говоря, плевать, но эти люди поклоняются ей ради весенних дождей и зимнего крова. Разумеется, она пропала. И почему-то люди думают, что она сама собой отправилась в место под названием %location%. Никто туда не пойдёт, а вот вы пойдёте, да? За подходящую цену, разумеется.%SPEECH_OFF% | [img]gfx/ui/events/event_62.png[/img]Вы застаёте %employer% беседующим с друидом-монахом, чьё одеяние больше напоминает облик зверей, чем людей. Рога вместо шлема, медвежья шкура вместо брони и оленьи копыта, грохочущие у него на груди в виде грубого ожерелья. Зрелище ещё то. Увидев вас, %employer% машет вам рукой.%SPEECH_ON%Наёмник! Рад вас видеть...%SPEECH_OFF%Друид отталкивает его посреди разговора. Голос у него дрожит, словно он говорит из глубины пещеры.%SPEECH_ON%Наёмник, ха! Несомненно, вы человек веры, не так ли? Мы, жители %townname%, потеряли %item%. Эта реликвия имеет для нас великое значение, ибо через неё мы говорим со старыми богами и получаем ответы на молитвы. Её украли — так или иначе — и унесли в %location%. Отправляйтесь туда и верните её.%SPEECH_OFF%Вы бросаете взгляд на %employer%, и тот кивает.%SPEECH_ON%Ага, всё как он сказал.%SPEECH_OFF%}"
     }
     // context: obtain_item_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         // _screen.Text = "[img]gfx/ui/events/event_73.png[/img]{You don\'t step into the ruins so much as clamber, hobbling over the stoneworks like a bat trying to walk upright. Getting to the bottom of the descent, you find what looks like hundreds of clay pots, old chariots more mulch than wood, and metal water basins filled with rusted shields and spears. %randombrother% takes a torch and throws its glow toward the walls. Great murals run along the length of them, great artworks depicting battles you\'ve never heard of. Each step you take seems to unveil another ancient victory until, finally, you come to a giant painted map. There you see a continent overrun with the rule of an empire, gilded its belly, blackened its borders.\n\n %randombrother% walks over, the %item% in hand. You nod and tell %them_randombrother% it\'s time to go. When the two of you turn around, there\'s a man standing there with a spear in one hand and a shield in the other. Another figure joins him, and another, their steps hitting the stone floor with metal malice. You yell at the mercenary to run and the both of you abandon the ruins in a hurry, the staccato clap of a death march on your heels.\n\n Outside you wheel around and order the men to get ready for a fight. Before the first sellsword can so much as draw his sword, a stream of armored soldiers emerge from the ruins, stack formation, and level their spears at you. Their lieutenant points a decayed finger and speaks with a voice so graveled the words weigh deep in your chest.%SPEECH_ON%The Empire rises. The False King must die.%SPEECH_OFF% | The hole into the ruins is big enough for only one man to get through. You\'re worried that if everyone goes in at once they\'ll get stuck and you\'ll have basically killed the %companyname% off like a bunch of rats in a tight tunnel. Instead, you send in only %randombrother%, who knows what %they're_randombrother% after and who you trust can take care of himself were anything to happen.\n\n A few minutes later and you hear the %person_randombrother% struggling to crawl back out - and %they_randombrother% sounds to be in quite the rush. %They_randombrother% yells for help and you and a few other mercenaries stick their hands into the hole. %They_randombrother% grabs on and, together, you yank %them_randombrother% out. %They're_randombrother% got the %item%, but a horrified look on %their_randombrother% face. %They_randombrother% rolls over and gets up in a hurry.%SPEECH_ON%Hurry! To arms!%SPEECH_OFF%As the mercenaries look into the hole to see if something\'s coming out, you ask the %sibling_randombrother% what %they_randombrother% saw. %They_randombrother% shakes %their_randombrother% head.%SPEECH_ON%I don\'t know, sir. It was a mausoleum for people I\'ve never seen before. There was armor and spears all over the place, and murals of a great empire that spanned the whole world over! Painted from floor to ceiling! And... and then they started coming out of the walls. I got out of there as fast I could and...%SPEECH_OFF%Before %they_randombrother% can even finish, the rubble where the hole used to be begins to shift and move. Stones roll away and suddenly they all burst outward, a malevolent force standing there - armed and well armored men standing in formation, spears over shields, shuffling forward in uniform steps. Their leader points directly at you.%SPEECH_ON%The Empire rises. The False King must die.%SPEECH_OFF%You\'ve never heard surer fighting words and immediately prepare your men for combat. | You venture into the ruins with %randombrother% at your side. The %item% is easy enough to find, if not a little too easy, but something else catches your attention altogether. There are pots strewn all across the stone floor. Each piece of pottery is a reservoir for spears, and shields hang against the walls on hooks that seem far too ancient and rusted to hold up a cobweb much less a piece of metal. Suddenly, %randombrother% grabs your arm.%SPEECH_ON%Sir. Trouble.%SPEECH_OFF%%They_randombrother% points down the halls and you see a %person_randombrother% standing there, %their_randombrother% movements janky and quick, as though %they_randombrother% were breaking in %their_randombrother% suit of armor. Suddenly, %their_randombrother% head snaps up and stares at you. Despite the fact %they're_randombrother% standing so far away, %their_randombrother% voice carries as though %they_randombrother% were speaking right next to you.%SPEECH_ON%The False King dare trespass here? The Empire will rise again, but first you must die.%SPEECH_OFF%These are fighting words, no doubt, and you grab the sellsword and make a quick escape. You don\'t get far outside before the mercenaries take up arms without your ordering so: following behind you is a formation of soldiers in armor you\'ve never seen before. They step forward in a formation like a turtle\'s shell, clasped together with their shields held up to provide protection for the whole unit. Based on the fellow in the ruins, you\'ve no doubt they have come to kill you and the rest of the company! | You enter the ruins and find the %item% easily enough. When you turn around, a tall man in rustic armor is standing there, spear in hand, with vacated eye sockets leering down at you. He swings the spear back.%SPEECH_ON%The False King must die.%SPEECH_OFF%The spear stabs forward. %randombrother% leaps over and deflects it to the ground, the spear tip crackling a couple of sparks off the stone floor. You look at the undead man, a worm coursing through its nose. It speaks again.%SPEECH_ON%The False King must...%SPEECH_OFF%With a quick draw, you unsheathe your sword and cut the ancient dead\'s head right off. The skull and helmet carrying it clatter and clank off the ground. Before you can investigate, %randombrother% grabs you and tells you to run: more undead figures are appearing out of the walls, shaking free of the granitic grip of a mausoleum\'s entombment.\n\n Once outside, you order the rest of the company to get into formation. | You send a few of the men into the ruins to find the %item%. All of them return in a hurry, which is unusual as they have a strong inclination to dawdle about to eat up sunlight and earn an easy day\'s salary. Thankfully, one of them has the relic in hand. Unfortunately, they all look like they\'ve seen a ghost. They need not explain the source of their horror as a group of skittering, armor-clanking undead emerge from the ruins and level their spears at your company. | Arriving at the ruins, you expected some bandits to be footing about. Instead, retrieving the %item% could not have been easier. At least, that\'s what you thought before a throng of armored undead emerged yelling about the \'False King\' and demanding your head on a platter. To arms! | Finding and bagging the %item% was easier than expected. Finding a group of undead men top-heavy with rustic armor and wielding spears in a tighter military formation than even the highest paid army in the realm... not so expected. To arms!}";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_73.png[/img]{You don't step into the ruins so much as clamber, hobbling over the stoneworks like a bat trying to walk upright. Getting to the bottom of the descent, you find what looks like hundreds of clay pots, old chariots more mulch than wood, and metal water basins filled with rusted shields and spears. %randombrother% takes a torch and throws its glow toward the walls. Great murals run along the length of them, great artworks depicting battles you've never heard of. Each step you take seems to unveil another ancient victory until, finally, you come to a giant painted map. There you see a continent overrun with the rule of an empire, gilded its belly, blackened its borders.\n\n %randombrother% walks over, the %item% in hand. You nod and tell %them_randombrother% it's time to go. When the two of you turn around, there's a man standing there with a spear in one hand and a shield in the other. Another figure joins him, and another, their steps hitting the stone floor with metal malice. You yell at the mercenary to run and the both of you abandon the ruins in a hurry, the staccato clap of a death march on your heels.\n\n Outside you wheel around and order the men to get ready for a fight. Before the first sellsword can so much as draw his sword, a stream of armored soldiers emerge from the ruins, stack formation, and level their spears at you. Their lieutenant points a decayed finger and speaks with a voice so graveled the words weigh deep in your chest.%SPEECH_ON%The Empire rises. The False King must die.%SPEECH_OFF% | The hole into the ruins is big enough for only one man to get through. You're worried that if everyone goes in at once they'll get stuck and you'll have basically killed the %companyname% off like a bunch of rats in a tight tunnel. Instead, you send in only %randombrother%, who knows what %they're_randombrother% after and who you trust can take care of himself were anything to happen.\n\n A few minutes later and you hear the %person_randombrother% struggling to crawl back out - and %they_randombrother% sounds to be in quite the rush. %They_randombrother% yells for help and you and a few other mercenaries stick their hands into the hole. %They_randombrother% grabs on and, together, you yank %them_randombrother% out. %They're_randombrother% got the %item%, but a horrified look on %their_randombrother% face. %They_randombrother% rolls over and gets up in a hurry.%SPEECH_ON%Hurry! To arms!%SPEECH_OFF%As the mercenaries look into the hole to see if something's coming out, you ask the %sibling_randombrother% what %they_randombrother% saw. %They_randombrother% shakes %their_randombrother% head.%SPEECH_ON%I don't know, sir. It was a mausoleum for people I've never seen before. There was armor and spears all over the place, and murals of a great empire that spanned the whole world over! Painted from floor to ceiling! And... and then they started coming out of the walls. I got out of there as fast I could and...%SPEECH_OFF%Before %they_randombrother% can even finish, the rubble where the hole used to be begins to shift and move. Stones roll away and suddenly they all burst outward, a malevolent force standing there - armed and well armored men standing in formation, spears over shields, shuffling forward in uniform steps. Their leader points directly at you.%SPEECH_ON%The Empire rises. The False King must die.%SPEECH_OFF%You've never heard surer fighting words and immediately prepare your men for combat. | You venture into the ruins with %randombrother% at your side. The %item% is easy enough to find, if not a little too easy, but something else catches your attention altogether. There are pots strewn all across the stone floor. Each piece of pottery is a reservoir for spears, and shields hang against the walls on hooks that seem far too ancient and rusted to hold up a cobweb much less a piece of metal. Suddenly, %randombrother% grabs your arm.%SPEECH_ON%Sir. Trouble.%SPEECH_OFF%%They_randombrother% points down the halls and you see a %person_randombrother% standing there, %their_randombrother% movements janky and quick, as though %they_randombrother% were breaking in %their_randombrother% suit of armor. Suddenly, %their_randombrother% head snaps up and stares at you. Despite the fact %they're_randombrother% standing so far away, %their_randombrother% voice carries as though %they_randombrother% were speaking right next to you.%SPEECH_ON%The False King dare trespass here? The Empire will rise again, but first you must die.%SPEECH_OFF%These are fighting words, no doubt, and you grab the sellsword and make a quick escape. You don't get far outside before the mercenaries take up arms without your ordering so: following behind you is a formation of soldiers in armor you've never seen before. They step forward in a formation like a turtle's shell, clasped together with their shields held up to provide protection for the whole unit. Based on the fellow in the ruins, you've no doubt they have come to kill you and the rest of the company! | You enter the ruins and find the %item% easily enough. When you turn around, a tall man in rustic armor is standing there, spear in hand, with vacated eye sockets leering down at you. He swings the spear back.%SPEECH_ON%The False King must die.%SPEECH_OFF%The spear stabs forward. %randombrother% leaps over and deflects it to the ground, the spear tip crackling a couple of sparks off the stone floor. You look at the undead man, a worm coursing through its nose. It speaks again.%SPEECH_ON%The False King must...%SPEECH_OFF%With a quick draw, you unsheathe your sword and cut the ancient dead's head right off. The skull and helmet carrying it clatter and clank off the ground. Before you can investigate, %randombrother% grabs you and tells you to run: more undead figures are appearing out of the walls, shaking free of the granitic grip of a mausoleum's entombment.\n\n Once outside, you order the rest of the company to get into formation. | You send a few of the men into the ruins to find the %item%. All of them return in a hurry, which is unusual as they have a strong inclination to dawdle about to eat up sunlight and earn an easy day's salary. Thankfully, one of them has the relic in hand. Unfortunately, they all look like they've seen a ghost. They need not explain the source of their horror as a group of skittering, armor-clanking undead emerge from the ruins and level their spears at your company. | Arriving at the ruins, you expected some bandits to be footing about. Instead, retrieving the %item% could not have been easier. At least, that's what you thought before a throng of armored undead emerged yelling about the 'False King' and demanding your head on a platter. To arms! | Finding and bagging the %item% was easier than expected. Finding a group of undead men top-heavy with rustic armor and wielding spears in a tighter military formation than even the highest paid army in the realm... not so expected. To arms!}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_73.png[/img]{Вы не столько входите в руины, сколько карабкаетесь, ковыляя по каменным глыбам, словно летучая мышь, пытающаяся ходить на задних лапах. Спустившись вниз, вы находите, кажется, сотни глиняных горшков, старые колесницы, больше похожие на труху, чем на дерево, и металлические тазы, полные ржавых щитов и копий. %randombrother% берёт факел и направляет его свет на стены. По всей их длине тянутся огромные фрески — великие произведения искусства, изображающие битвы, о которых вы никогда не слышали. Каждый ваш шаг, кажется, открывает новую древнюю победу, пока наконец вы не подходите к гигантской нарисованной карте. На ней вы видите континент, захваченный властью империи, с позолоченным брюхом и почерневшими границами.\n\n %randombrother% подходит с %item% в руке. Вы киваете и говорите, что пора уходить. Когда вы оба оборачиваетесь, там стоит мужчина с копьём в одной руке и щитом в другой. К нему присоединяется ещё одна фигура, затем ещё одна, и их шаги бьют по каменному полу с металлической злобой. Вы кричите наёмнику бежать, и вы оба поспешно покидаете руины, а вслед вам звучит отрывистый стук смертного марша.\n\n Снаружи вы разворачиваетесь и приказываете людям готовиться к бою. Прежде чем первый наёмник успевает хотя бы обнажить меч, из руин выходит поток закованных в броню солдат, строится и направляет на вас копья. Их лейтенант указывает иссохшим пальцем и говорит голосом настолько хриплым, что слова тяжело ложатся в груди.%SPEECH_ON%Империя восстаёт. Ложный Король должен умереть.%SPEECH_OFF% | Лаз в руины достаточно велик, чтобы через него пролез только один человек. Вы беспокоитесь, что если все полезут сразу, они застрянут, и вы фактически погубите %companyname%, как стаю крыс в узком туннеле. Вместо этого вы отправляете только %randombrother%, который знает, за чем идёт, и, как вы верите, сумеет позаботиться о себе, если что-то случится.\n\n Несколько минут спустя вы слышите, как он с трудом пытается выползти обратно — и, судя по звукам, очень торопится. Он зовёт на помощь, и вы с несколькими другими наёмниками протягиваете руки в лаз. Он хватается, и вместе вы вытаскиваете его наружу. Он достал %item%, но лицо у него в ужасе. Он перекатывается и поспешно встаёт.%SPEECH_ON%Скорее! К оружию!%SPEECH_OFF%Пока наёмники заглядывают в лаз, проверяя, не лезет ли оттуда кто-то, вы спрашиваете его, что он видел. Он качает головой.%SPEECH_ON%Не знаю, сэр. Это был мавзолей для людей, которых я никогда прежде не видел. Кругом доспехи и копья, а на стенах фрески великой империи, охватившей весь мир! Расписанные от пола до потолка! А... а потом они начали выходить из стен. Я выбрался оттуда так быстро, как мог, и...%SPEECH_OFF%Прежде чем он успевает договорить, завал на месте лаза начинает шевелиться и двигаться. Камни откатываются, и внезапно всё это разлетается наружу — там стоит злая сила: вооружённые и хорошо закованные в броню мужи в строю, копья поверх щитов, они шагают вперёд мерным шагом. Их предводитель указывает прямо на вас.%SPEECH_ON%Империя восстаёт. Ложный Король должен умереть.%SPEECH_OFF%Вы никогда не слышали более решительных боевых слов и немедленно готовите людей к бою. | Вы углубляетесь в руины с %randombrother% рядом. %item% найти довольно легко, пожалуй, даже слишком легко, но кое-что другое привлекает ваше внимание. По всему каменному полу разбросаны горшки. Каждый сосуд служит хранилищем для копий, а на стенах висят щиты на крюках, которые кажутся слишком древними и ржавыми, чтобы выдержать даже паутину, не говоря уже о куске металла. Внезапно %randombrother% хватает вас за руку.%SPEECH_ON%Сэр. Беда.%SPEECH_OFF%Он указывает вдоль залов, и вы видите стоящего там человека; его движения дёрганые и быстрые, словно он ломает себя изнутри в собственном доспехе. Внезапно его голова вскидывается, и он смотрит на вас. Хотя он стоит так далеко, его голос звучит так, словно он говорит прямо рядом с вами.%SPEECH_ON%Ложный Король осмелился вторгнуться сюда? Империя восстанет вновь, но сначала ты должен умереть.%SPEECH_OFF%Это несомненно боевые слова, и вы хватаете наёмника и быстро спасаетесь бегством. Вы не успеваете далеко отойти, как наёмники берутся за оружие без вашего приказа: за вами следует строй солдат в доспехах, которых вы никогда не видели. Они наступают построением, похожим на черепаший панцирь, сомкнувшись и подняв щиты, чтобы прикрыть весь отряд. Судя по тому типу в руинах, у вас нет сомнений, что они пришли убить вас и остальных членов компании! | Вы входите в руины и без труда находите %item%. Обернувшись, вы видите стоящего там высокого мужчину в грубых доспехах, с копьём в руке; пустые глазницы злобно глядят на вас. Он замахивается копьём.%SPEECH_ON%Ложный Король должен умереть.%SPEECH_OFF%Копьё колет вперёд. %randombrother% подпрыгивает и отбивает его к земле, и наконечник высекает несколько искр из каменного пола. Вы смотрите на мертвеца, у которого из носа выползает червь. Он снова говорит.%SPEECH_ON%Ложный Король должен...%SPEECH_OFF%Быстрым движением вы обнажаете меч и сносите древнему мертвецу голову. Череп вместе со шлемом с грохотом катятся по земле. Прежде чем вы успеваете осмотреться, %randombrother% хватает вас и велит бежать: из стен появляются новые фигуры мертвецов, вырываясь из гранитного плена мавзолея.\n\n Оказавшись снаружи, вы приказываете остальным членам компании строиться. | Вы отправляете нескольких человек в руины найти %item%. Все они возвращаются в спешке, что необычно, ведь они очень любят слоняться без дела, чтобы потянуть время и получить лёгкий дневной заработок. К счастью, у одного из них в руке реликвия. К несчастью, все они выглядят так, словно увидели призрака. Им не нужно объяснять причину ужаса: из руин выходит группа шаркающих, гремящих доспехами мертвецов и наставляет копья на вашу компанию. | Прибыв к руинам, вы ожидали встретить там каких-нибудь разбойников. Вместо этого добыть %item% не составило никакого труда. По крайней мере, так вы думали, пока из руин не высыпала толпа закованных в броню мертвецов с криками о 'Ложном Короле' и требованием отдать им вашу голову на блюде. К оружию! | Найти и забрать %item% оказалось проще, чем ожидалось. А вот найти отряд мертвецов, обвешанных грубыми доспехами и орудующих копьями в более строгом воинском строю, чем даже самая высокооплачиваемая армия в королевстве... вот это оказалось неожиданностью. К оружию!}"
     }
     // context: obtain_item_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_46.png[/img]{The battle over, and the %item% obtained, you tell the men to prepare for a return to %employer%. You're not entirely sure who or what just attacked you, but right now it's time to get paid. | With the fighting over, you look over your attackers. They're shelled within armor you don't recognize. %randombrother% tries to pry one of the corpses out of its helm but to no avail. %They_randombrother% looks incredulously at the body.%SPEECH_ON%It's like it's just stuck there, or a part of him or something.%SPEECH_OFF%You tell the men to gear up and get ready for a return to %employer%. No matter who these men are, you're out here to get the %item% and that part is done. Now it's time to get paid. | You've gotten the %item%, but at the cost of running into a sort of evil you've never seen before. Armored men, ostensibly dead, yet operating in tight formations. %randombrother% holds up the %item% and asks what to do next. You inform the men that it is time to return to %employer%. | You take a look at the %item% and at the men who attacked you over it. Or, at least you think they attacked you over it. The enemy lieutenant seemed to have said something, but you can't remember what it was. Ah well, time to return to %employer% and get paid. | You're not entirely sure what it was you ran into. %randombrother% asks if you know what they said.%SPEECH_ON%Seems like they were pointing you out specifically, sir.%SPEECH_OFF%Nodding, you tell the %person_randombrother% you're not sure what the armored man said, but it matters not. You have the %item% and it's time to return to %employer% for your pay. | The %item% is in hand, but at what cost? Strange men, if you can call them that, attacked the company and you swear one of them specifically pointed you out, as though you'd committed a crime that went beyond space and time. Oh well. You're not the sort to dwell on these things. What you're here for is the relic, which you've got, and for a good payday which awaits you with %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_46.png[/img]{Бой окончен, %item% добыт, и вы велите людям готовиться к возвращению к %employer%. Вы не вполне уверены, кто или что только что напало на вас, но сейчас пора получать плату. | Когда сражение закончилось, вы осматриваете нападавших. Они закованы в доспехи, которых вы не узнаёте. %randombrother% пытается вытащить одного из трупов из шлема, но безуспешно. Он недоверчиво смотрит на тело.%SPEECH_ON%Похоже, он просто застрял там, что ли, или стал его частью.%SPEECH_OFF%Вы велите людям собираться и готовиться к возвращению к %employer%. Кем бы ни были эти люди, вы пришли сюда за %item%, и с этим покончено. Теперь пора получать плату. | Вы добыли %item%, но ценой встречи с чем-то злым, чего никогда прежде не видели. Закованные в броню люди, по виду мёртвые, но действующие слаженным строем. %randombrother% поднимает %item% и спрашивает, что делать дальше. Вы сообщаете людям, что пора возвращаться к %employer%. | Вы смотрите на %item% и на людей, которые напали на вас из-за него. Или, по крайней мере, вы думаете, что напали из-за него. Вражеский лейтенант, кажется, что-то говорил, но вы не помните, что именно. Что ж, пора возвращаться к %employer% за платой. | Вы не вполне уверены, на что именно наткнулись. %randombrother% спрашивает, знаете ли вы, что они сказали.%SPEECH_ON%Похоже, они указывали именно на вас, сэр.%SPEECH_OFF%Кивнув, вы говорите наёмнику, что не уверены в словах закованного в броню человека, но это неважно. У вас есть %item%, и пора возвращаться к %employer% за платой. | %item% в руках, но какой ценой? Странные люди — если их можно так назвать — напали на компанию, и вы готовы поклясться, что один из них указал именно на вас, словно вы совершили преступление за пределами пространства и времени. Что ж. Вы не из тех, кто зацикливается на таком. Вы пришли за реликвией, которая у вас есть, и за хорошей платой, ожидающей вас у %employer%.}"
     }
     // context: obtain_item_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_57.png[/img]{You step into %location% and take a good look around. It's not a moment later that %randombrother% points out the %item%, the relic sitting atop a stone podium that's covered in moss and cobwebs. %They_randombrother% also points to something else sitting across the room: a very nice looking %risk% adorned to a tall statue's body.\n\nThe rest of the place is dilapidated and looking ready to crumble right on top of your heads. What the %risk% is doing there is definitely questionable. | The %item% is plain as day to see, but there's something else in the room that catches your attention. Sitting beside an enormous statue is a very unique looking %risk%. Of course, it begs the question, what in all the hells is it doing out there? While you think it's plain as day you should go and grab it, something tells you that might not be the wisest of decisions. | Well, you found the %item%. It was a lot easier than you'd thought it would be. But there's something else here, too. You spot a glittering %risk% adorned to a tall statue of a man with a blank face. You're not sure what a statue is doing with such a thing, but there it is. And there it seems to always have been, which begs the question, why? | The %item% was easy enough to find, but as you prepare to go and grab the townsfolks' relic, you spy a shiny %risk% adorning a tall and ominous statue of a man. Your first thought is to send a mercenary to go and grab it, but then you wonder what in all the hells it is doing there.} Perhaps the %companyname% should stick to what it was tasked to do?"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_57.png[/img]{Вы входите в %location% и хорошенько осматриваетесь. Не проходит и мгновения, как %randombrother% указывает на %item% — реликвию, лежащую на каменном подиуме, покрытом мхом и паутиной. Он также указывает на кое-что ещё в другом конце комнаты: очень привлекательно выглядящую вещь — %risk%, — украшающую тело высокой статуи.\n\n Остальное помещение обветшало и, кажется, вот-вот обрушится прямо вам на головы. Что там делает %risk%, определённо вызывает вопросы. | %item% виден как на ладони, но в комнате есть кое-что ещё, что привлекает ваше внимание. Рядом с огромной статуей находится очень необычно выглядящая вещь — %risk%. Разумеется, напрашивается вопрос: какого чёрта она там делает? Хотя вам ясно, что стоит подойти и забрать её, что-то подсказывает, что это может быть не самым мудрым решением. | Что ж, вы нашли %item%. Это оказалось куда проще, чем вы думали. Но здесь есть кое-что ещё. Вы замечаете сверкающую вещь — %risk%, — украшающую высокую статую человека с пустым лицом. Вы не уверены, зачем статуе такая вещь, но она там. И, похоже, была там всегда, что вызывает вопрос: почему? | %item% найти было довольно легко, но, когда вы готовитесь подойти и забрать реликвию горожан, вы замечаете блестящую вещь — %risk%, — украшающую высокую зловещую статую мужчины. Первая мысль — послать наёмника забрать её, но затем вы задумываетесь, какого чёрта она там делает.} Пожалуй, %companyname% стоит придерживаться того, что ей поручили?"
     }
     // context: obtain_item_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_57.png[/img]%employer% asked you to get the %item% and that's exactly what you're going to do. {%randombrother% agrees with this approach.%SPEECH_ON%I think we should leave that %risk% well enough alone. I've never seen a clearer display of a trap than that.%SPEECH_OFF% | Shaking %their_randombrother% head, %randombrother% laughs at your hesitancy.%SPEECH_ON%You scared of that big ol' statue, huh? Though you'd have had more guts than that, sir.%SPEECH_OFF% | After you grab the relic, %randombrother% barbs you with an elbow to the side.%SPEECH_ON%Is someone afraid of the big bad statue, huh? C'mon, let me grab it. We can have it and be out the door in two seconds!%SPEECH_OFF%You kindly remind the mercenary who is in charge lest %they_randombrother% 'joke' around again. | The relic already in your hand, %randombrother% simply nods.%SPEECH_ON%Good on ya, sir. I say we leave that %risk% well enough alone. That there shining bauble ain't nothing but trouble. Going after it would be akin to a fool chasing a beautiful woman in the middle of all the ocean!%SPEECH_OFF% | %randombrother% glares at the %risk% and spits, clearing %their_randombrother% throat and running a hand across %their_randombrother% disheveled face.%SPEECH_ON%Yeah. Let's leave it well enough alone. If I were to find a pile of gold in the middle of a forest, I think I'd think twice about runnin' fer it. Same notion here.%SPEECH_OFF% | %randombrother% agrees with your decision.%SPEECH_ON%Aye, let's leave that there %risk% alone. Nothing's free in this world, nothing. Certainly nothing with that sort of shine. No sir.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_57.png[/img]%employer% попросил вас достать %item%, и именно это вы и собираетесь сделать. {%randombrother% согласен с таким подходом.%SPEECH_ON%Я думаю, нам лучше не трогать эту вещь — %risk% — и оставить как есть. Я не видел более явной ловушки.%SPEECH_OFF% | Качая головой, %randombrother% смеётся над вашей нерешительностью.%SPEECH_ON%Испугались той большущей статуи, да? А я думал, у вас кишка не тонка, сэр.%SPEECH_OFF% | После того как вы берёте реликвию, %randombrother% поддевает вас локтем в бок.%SPEECH_ON%Кто-то боится большой злой статуи, да? Давайте, я её схвачу. У нас это займёт две секунды, и мы сразу за дверь!%SPEECH_OFF%Вы любезно напоминаете наёмнику, кто здесь главный, чтобы он больше не 'шутил'. | Когда реликвия уже у вас в руке, %randombrother% просто кивает.%SPEECH_ON%Молодец, сэр. Я говорю, оставим эту вещь — %risk% — в покое. Эта блестящая побрякушка не сулит ничего, кроме беды. Погнаться за ней — всё равно что дураку гоняться за красавицей посреди океана!%SPEECH_OFF% | %randombrother% смотрит на вещь — %risk% — и сплёвывает, прочищая горло и проводя рукой по небритому лицу.%SPEECH_ON%Ага. Оставим её в покое. Если бы я нашёл кучу золота посреди леса, я бы, пожалуй, дважды подумал, прежде чем бежать за ней. Здесь то же самое.%SPEECH_OFF% | %randombrother% соглашается с вашим решением.%SPEECH_ON%Ага, оставим эту вещь — %risk% — там, где она есть. В этом мире ничто не даётся даром, ничто. Особенно то, что так блестит. Нет, сэр.%SPEECH_OFF%}"
     }
     // context: obtain_item_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_57.png[/img]{With the %item% in hand, you figure you might as well grab the %risk%. %randombrother% goes and does it, carefully freeing the statue of the piece. Once the metal wriggles free, the %person_randombrother% pauses, readied to get clobbered if the statue were to jump to life. Instead, nothing happens. %They_randombrother% nervously laughs.%SPEECH_ON%E-easy-peasy!%SPEECH_OFF%As relief spreads over the men, you tell them to get ready to return to %employer%. | As you grab the %item%, you glance at the %risk% and figure why not. You climb up the statue and stare into the face of the man it has taken its image from. Whoever it was, they had chiseled cheekbones and a jaw to hang a coat on. Looking past his features, you grab the %risk% and hold it out, waiting for something to happen. Nothing does. %randombrother% laughs.%SPEECH_ON%You gonna tell that statue 'welcome' or not?%SPEECH_OFF%You pat the statue on the head and climb down. The company should head back to %employer% now.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_57.png[/img]{С %item% в руке вы решаете, что можно заодно прихватить и %risk%. %randombrother% подходит и осторожно освобождает статую от этой вещи. Как только металл поддаётся, он замирает, готовый получить удар, если статуя вдруг оживёт. Но ничего не происходит. Он нервно смеётся.%SPEECH_ON%Л-легко и просто!%SPEECH_OFF%Когда люди с облегчением выдыхают, вы велите им готовиться к возвращению к %employer%. | Когда вы берёте %item%, вы бросаете взгляд на %risk% и решаете: почему бы и нет. Вы взбираетесь на статую и смотрите в лицо человека, с которого она ваялась. Кем бы он ни был, у него были точёные скулы и челюсть, на которую можно повесить плащ. Не обращая внимания на его черты, вы хватаете %risk% и отводите руку, ожидая, что что-то случится. Ничего не происходит. %randombrother% смеётся.%SPEECH_ON%Ты что, не скажешь этой статуе 'добро пожаловать'?%SPEECH_OFF%Вы хлопаете статую по голове и спускаетесь. Компании пора возвращаться к %employer%.}"
     }
     // context: obtain_item_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_73.png[/img]{You send %randombrother% up the statue to retrieve the %risk%. While %they're_randombrother% up there, you notice %employer%'s lost bauble tottling about on the podium. Sticking your hand out, you hope to steady it, but instead of it going upright, it simply blows through your fingers like dust. The powdered remains stream around your arm like a snake made of fog. You leap away and the smoke shoots toward the statue, thrusting itself into the eyes which now turn a bright red. The stone cracks and crumbles. The sellsword jumps away. All around there are shapes emerging from the walls, statues breaking apart to give birth to strange looking men armor-clad and with spears yoked over their shoulders.\n\n You order everyone to prepare for battle! | There's no way you could turn down something like that %risk%. You climb up the statue's face and reach for it, but the second a bit of metal touches your finger there's a rumbling and the statue begins to shake. %randombrother% shouts and you turn around. %They're_randombrother% pointing toward the %item% which is dissolving before your very eyes! It turns to powder and you can only watch as a stream of it, like a fog taken to life, swirls around the room and zips right past your face and up the nose of the statue. Its eyes beam red and you immediately jump away. A sellsword comes to your side, his weapon already out.%SPEECH_ON%Sir, sir! Look!%SPEECH_OFF%There are shapes emerging from the walls! Statues that lurch forward like stringed puppets dangling from an old man's fingers. Slowly, each one discards its stony carapace and emerges as an odd looking, armor-clad and spear-wielding man. You quickly command your men into battle formation because whatever it is you have set free here isn't going to be friendly!}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_73.png[/img]{Вы отправляете %randombrother% на статую за %risk%. Пока он там наверху, вы замечаете, как пропавшая безделушка %employer% качается на подиуме. Вы протягиваете руку, надеясь её удержать, но вместо того чтобы выпрямиться, она просто просыпается сквозь ваши пальцы, словно пыль. Порошкообразные остатки струятся вокруг вашей руки, словно змея из тумана. Вы отскакиваете, и дым устремляется к статуе, вонзаясь ей в глаза, которые теперь загораются ярко-красным. Камень трескается и осыпается. Наёмник спрыгивает. Кругом из стен появляются силуэты: статуи разваливаются, чтобы породить странных на вид людей, закованных в броню и с копьями на плечах.\n\n Вы приказываете всем готовиться к бою! | Отказаться от такой вещи, как %risk%, вы бы ни за что не смогли. Вы взбираетесь по лицу статуи и тянетесь к ней, но стоит лишь кусочку металла коснуться вашего пальца, как раздаётся гул и статуя начинает дрожать. %randombrother% кричит, и вы оборачиваетесь. Он указывает на %item%, который тает прямо у вас на глазах! Он превращается в порошок, и вы можете лишь смотреть, как его струя, словно оживший туман, кружит по комнате, проносится мимо вашего лица и влетает в нос статуе. Её глаза вспыхивают красным, и вы немедленно отскакиваете. Рядом с вами оказывается наёмник с уже обнажённым оружием.%SPEECH_ON%Сэр, сэр! Смотрите!%SPEECH_OFF%Из стен появляются силуэты! Статуи идут вперёд, словно марионетки на нитях, дёргаемые пальцами старика. Медленно каждая сбрасывает каменный панцирь и является взору странным существом — человеком в броне с копьём. Вы быстро приказываете людям строиться в боевой порядок, потому что то, что вы здесь освободили, явно не будет дружелюбным!}"
     }
     // context: obtain_item_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%employer% meets you at the town square. You hand over the %item% and the %person_employer% cradles it as if it were an infant %they_employer% thought lost. After a moment of awkward embrace with the relic, %they_employer% holds it up high, letting the townspeople see it. They cheer for a time. Too long, truly. You have to elbow %employer% to remind %them_employer% to pay you. | You find %employer% mucking about in a pig pen. %They're_employer% kicking the fat sows around, though they seem more focused on the feed than the leather toe tapping on their arse. You loudly clear your throat. %employer% wheels around and %their_employer% eyes immediately go wide at the sight of the relic. %They_employer% jumps over a pig and takes the %item%. %They_employer% shouts to the townsfolk who gather around and pray to the gods for their mercy. Not a one thanks you, naturally. You have to remind %employer% of the crowns %they_employer% owes you. It's paid and you make your leave as fast as you can. | You find %employer% sitting in the town square, %their_employer% arms up to the skies, %their_employer% eyes closed, %their_employer% mouth murmuring prayers. The townsfolk are all around %them_employer%, kneeling and doing the same. You pick up a rock and hurl at a weathervane, the clank and rustic spins drawing everyone's attention.\n\nYou hold the relic up so all can see. %employer% jumps to %their_employer% feet and takes the %item%. The people roar with delight, speaking of good things to come. Your payment is handed to you which, truly, is what you would consider a 'good thing'.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{%employer% встречает вас на городской площади. Вы отдаёте %item%, и он прижимает реликвию к груди, словно младенца, которого считал потерянным. После неловкого объятия с реликвией он высоко поднимает её, показывая горожанам. Они ликуют какое-то время. Слишком долго, право же. Вам приходится подтолкнуть %employer% локтем, чтобы напомнить о плате. | Вы находите %employer% копающимся в свинарнике. Он пинает жирных свиноматок, хотя те, похоже, больше заинтересованы в корме, чем в кожаном носке, стучащем их по заду. Вы громко прочищаете горло. %employer% оборачивается, и его глаза тут же расширяются при виде реликвии. Он перепрыгивает через свинью и забирает %item%. Он кричит горожанам, которые собираются вокруг и возносят молитвы богам о милости. Вас, разумеется, никто не благодарит. Вам приходится напомнить %employer% о кронах, которые он вам должен. Вам платят, и вы уходите как можно быстрее. | Вы находите %employer% сидящим на городской площади: руки воздеты к небу, глаза закрыты, губы бормочут молитвы. Горожане окружают его, преклоняют колени и делают то же самое. Вы поднимаете камень и швыряете его в флюгер; лязг и скрип вращения привлекают всеобщее внимание.\n\nВы поднимаете реликвию, чтобы все её видели. %employer% вскакивает на ноги и забирает %item%. Люди ревут от восторга, говоря о грядущих благах. Вам вручают плату, которую вы, право же, сочли бы 'благом'.}"
     }
     // context: obtain_item_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{The townsfolk of %townname% are eagerly awaiting your return. A shame, because you don't have the relic that they so desperately need. %employer%, seeing your failure a step ahead of the laymen, meets you at the town entrance and talks to you in whispers.%SPEECH_ON%I take it you do not have the %item%.%SPEECH_OFF%You try to explain all that happened, but %they_employer% does not seem to listen.%SPEECH_ON%It's no matter, mercenary. I can't pay you, obviously, and the townsfolk shan't hear of your shortcomings lest we have them lose their minds. They depend upon idols to find comfort in this world. I will have to come up with my own solution and, well, pray it works. Good day.%SPEECH_OFF% | %employer% meets you beside a host of geese. %They're_employer% feeding them out of hand while, quite casually, a boy will occasionally come by and simply pick up one of the birds and go off with it for a slaughtering. The %person_employer% smiles warmly at you, but %their_employer% excitement quickly sours.%SPEECH_ON%I do not see the relic. Am I right to believe you do not have it?%SPEECH_OFF%A simple nod is all you give as an answer. %They_employer% opens %their_employer% arms, somewhat confused.%SPEECH_ON%Then why have you come? The townsfolk know you. They know you were out there looking for it. You should leave before they see you've returned without their godly idol.%SPEECH_OFF% | You return to %employer% emptyhanded. %They_employer% takes you by the side and whispers.%SPEECH_ON%And why have you come at all? Do you not understand what import these townsfolk have put upon the idol? Without it to worship, they'll have nothing to believe in. A man of strong faith needs somewhere to put it. If he can't find it, all he finds is himself. And, like an ugly brute staring into a mirror, we needn't rush to see the anger and confusion in the reflection of the idol's absence. Leave, sellsword, before the people see you've not returned with the %item%.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{Жители %townname% с нетерпением ждут вашего возвращения. Какая жалость, ведь у вас нет реликвии, которая им так отчаянно нужна. %employer%, поняв вашу неудачу на шаг раньше простолюдинов, встречает вас у входа в город и говорит шёпотом.%SPEECH_ON%Полагаю, %item% у вас нет.%SPEECH_OFF%Вы пытаетесь объяснить всё, что случилось, но он, кажется, не слушает.%SPEECH_ON%Неважно, наёмник. Я, разумеется, не могу вам заплатить, а горожанам незачем знать о вашей неудаче, иначе они лишатся рассудка. Они полагаются на идолов, чтобы находить утешение в этом мире. Мне придётся придумать собственное решение и, что ж, молиться, чтобы оно сработало. Доброго дня.%SPEECH_OFF% | Вы встречаете %employer% рядом со стаей гусей. Он кормит их с руки, а мимо, весьма буднично, время от времени проходит мальчишка, просто берёт одну из птиц и уносит на убой. Он тепло улыбается вам, но его радость быстро портится.%SPEECH_ON%Я не вижу реликвии. Правильно ли я понимаю, что её у вас нет?%SPEECH_OFF%В ответ вы лишь киваете. Он разводит руками, несколько озадаченный.%SPEECH_ON%Тогда зачем вы пришли? Горожане вас знают. Они знают, что вы отправились искать её. Уходите, пока они не увидели, что вы вернулись без их божественного идола.%SPEECH_OFF% | Вы возвращаетесь к %employer% с пустыми руками. Он отводит вас в сторону и шепчет.%SPEECH_ON%И зачем вы вообще пришли? Неужели вы не понимаете, какое значение эти горожане придают идолу? Без него для поклонения им не во что будет верить. Человеку с крепкой верой нужно куда-то её поместить. Если он не находит этого места, он находит лишь себя. А подобно уродливому громиле, глядящему в зеркало, нам незачем спешить увидеть гнев и смятение в отражении отсутствия идола. Уходите, наёмник, пока люди не увидели, что вы не вернулись с %item%.%SPEECH_OFF%}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\patrol_contract.nut
     // context: patrol_contract.o.create.m.Name
@@ -70960,29 +70960,29 @@ local pairs = [
     // context: legend_bandit_army_contract.create.m.Name
     {
         en = "King of Knives (Legendary)"
-        ru = ""
+        ru = "Король ножей (Легендарный)"
     }
     // context: legend_bandit_army_contract.create.m.DescriptionTemplates
     {
         en = "Fearful talk abounds that all the brigand gangs have united under a dangerous new leader. Even the farkin' nobility look worried."
-        ru = ""
+        ru = "Ходят тревожные разговоры, что все разбойничьи шайки объединились под началом опасного нового вождя. Даже чёртовы дворяне выглядят обеспокоенными."
     }
     // context: legend_bandit_army_contract.create.m.DescriptionTemplates
     {
         en = "A new era dawns as brigand gangs across the land swear fealty to the banner of the underworld king, their unified front heralding a dark chapter in the history of the realm."
-        ru = ""
+        ru = "Наступает новая эпоха: разбойничьи шайки по всей земле присягают на верность знамени короля преступного мира, и их единый фронт возвещает тёмную главу в истории королевства."
     }
     // context: legend_bandit_army_contract.create.m.DescriptionTemplates
     {
         en = "A charismatic new crime lord had united all the brigand gangs, marking a dark turning point for the realm."
-        ru = ""
+        ru = "Харизматичный новый криминальный вожак объединил все разбойничьи шайки, что стало мрачным поворотным моментом для королевства."
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().ID
     // en = "Offer"  // внутренний идентификатор
     // context: legend_bandit_army_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Investigate this supposed 'army' of brigands"
-        ru = ""
+        ru = "Расследовать это так называемое 'войско' разбойников"
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().ID
     // en = "Running"  // внутренний идентификатор
@@ -70990,8 +70990,8 @@ local pairs = [
     {
         // "Gather rumors at " + this.Contract.m.Location1.getName()
         mode = "pattern"
-        en = "Gather rumors at <this.Contract.m.Location1.getName()>"
-        ru = ""
+        en = "Gather rumors at <location:str>"
+        ru = "Собрать слухи в <location>"
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().update.Contract.setScreen()
     // en = "Shortcut"  // идентификатор экрана
@@ -70999,15 +70999,15 @@ local pairs = [
     {
         // "We need more clues from " + this.Contract.m.Location2.getName()
         mode = "pattern"
-        en = "We need more clues from <this.Contract.m.Location2.getName()>"
-        ru = ""
+        en = "We need more clues from <location:str>"
+        ru = "Нам нужно больше зацепок из <location>"
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         // "Report back to " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Report back to <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Report back to <home:str>"
+        ru = "Вернуться с докладом в <home>"
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().update.Contract.setScreen()
     // en = "ISEEYOU"  // идентификатор экрана
@@ -71017,8 +71017,8 @@ local pairs = [
     {
         // "Defeat outlaw army at " + this.Contract.m.Destination.getName()
         mode = "pattern"
-        en = "Defeat outlaw army at <this.Contract.m.Destination.getName()>"
-        ru = ""
+        en = "Defeat outlaw army at <destination:str>"
+        ru = "Разбить войско разбойников в <destination>"
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().onDestinationAttacked.Contract.setScreen()
     // en = "Bribe"  // идентификатор экрана
@@ -71026,246 +71026,240 @@ local pairs = [
     {
         // "Return to " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Return to <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Return to <home:str>"
+        ru = "Вернуться в <home>"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_20.png[/img]%employer% looks on as you fumble for somewhere to sit.%SPEECH_ON%Mercenary, how long has it been since you've slaked your sword with the blood of evil, cruel men?%SPEECH_OFF% He theatrically raises his fist, shaking it ever so slightly as if he was centre stage of a stage performance. By the time you have parsed this, you realise that you have been simply standing there, dumbfounded, looking for a reply. After a moment their face reverts to a more natural state, it looks like you'll be standing from now on.%SPEECH_ON%We are having a bit of a problem with some local brigands — local to us, that is.\n\n They must be somewhere not far from here — they come frequently and grow in number by the day. The Smallfolk bother me every day about this, they panic as if there were a whole army of these troublemakers! Can you believe it?\n Obviously, I think the answer to this issue is to hire some of my own brigands, such as your little company of good folk. So, does that pique your interest, mercenary? Or do I need to find sturdier types for the task?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_20.png[/img]%employer% наблюдает, как вы шарите в поисках места, чтобы сесть.%SPEECH_ON%Наёмник, давно ли вы обагряли свой меч кровью злых и жестоких людей?%SPEECH_OFF% Он театрально вскидывает кулак, слегка потрясая им, словно стоит в центре сцены. Пока вы это осмысливаете, вы понимаете, что всё это время просто стояли ошеломлённо, подыскивая ответ. Спустя мгновение его лицо возвращается к более естественному выражению; похоже, дальше вы будете стоять.%SPEECH_ON%У нас небольшая проблема с местными разбойниками — местными для нас, то есть.\n\n Они должны быть где-то неподалёку — они приходят часто, и с каждым днём их становится всё больше. Простолюдины каждый день докучают мне из-за этого, паникуют так, словно там целое войско этих смутьянов! Вы можете в это поверить?\n Разумеется, я считаю, что решение этой проблемы — нанять собственных разбойников, вроде вашей небольшой компании добрых людей. Так что, это вас заинтересовало, наёмник? Или мне поискать кого-нибудь покрепче для такого дела?%SPEECH_OFF%"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{How many crowns are we talking about? | What is %townname% prepared to pay for their safety? | Let's talk money.}"
-        ru = ""
+        ru = "{О скольких кронах идёт речь? | Сколько %townname% готов платить за свою безопасность? | Давайте поговорим о деньгах.}"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Not interested. | We have more important matters to settle. | I wish you luck, but we'll not be part of this.}"
-        ru = ""
+        ru = "{Не интересует. | У нас есть дела поважнее. | Желаю удачи, но мы в этом не участвуем.}"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Title
     {
         en = "Before the attack..."
-        ru = ""
+        ru = "Перед атакой..."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_54.png[/img]Diplomacy has failed; the bandits arm themselves and are organised as well as a proper army. They seem well drilled and come from a mix of backgrounds — some professional, others less so."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_54.png[/img]Дипломатия провалилась; разбойники вооружаются и организованы не хуже настоящей армии. Они выглядят хорошо обученными, и происхождение у них разное — одни профессионалы, другие не очень."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Prepare the attack!"
-        ru = ""
+        ru = "Готовьтесь к атаке!"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/event_54.png[/img]As you approach bandit encampment you notice they do not seem like any raiders you\'ve encountered. You expected to be attacked instantly, but they hesitate — some belligerents, even though well equipped, do not seem eager for a fight.\n\n %shouter% notices some familiar faces, folk not built for combat but are instead malnourished and desperate. Before any hostilities starts, %shouter% approaches you with a risky idea, if you\'re willing to try.",
         mode = "pattern"
         en = "[img]gfx/ui/events/event_54.png[/img]As you approach bandit encampment you notice they do not seem like any raiders you've encountered. You expected to be attacked instantly, but they hesitate — some belligerents, even though well equipped, do not seem eager for a fight.\n\n %shouter% notices some familiar faces, folk not built for combat but are instead malnourished and desperate. Before any hostilities starts, %shouter% approaches you with a risky idea, if you're willing to try."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_54.png[/img]Приближаясь к лагерю разбойников, вы замечаете, что они не похожи на обычных налётчиков, которых вы встречали. Вы ожидали, что на вас нападут мгновенно, но они медлят — некоторые бойцы, хоть и хорошо экипированные, не выглядят рвущимися в бой.\n\n %shouter% замечает несколько знакомых лиц — людей, не созданных для сражений, а скорее истощённых и отчаявшихся. Прежде чем начинаются боевые действия, %shouter% подходит к вам с рискованной идеей, если вы готовы попробовать."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "I would rather we not waste the crowns."
-        ru = ""
+        ru = "Я бы предпочёл не тратить кроны зря."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         // Text = "Perhaps %shouter% knows how to bargain with these people...",
         mode = "pattern"
         en = "Perhaps %shouter% knows how to bargain with these people..."
-        ru = ""
+        ru = "Пожалуй, %shouter% знает, как сторговаться с этими людьми..."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Title
     {
         en = "An enemy divided..."
-        ru = ""
+        ru = "Враг разделён..."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/event_54.png[/img] %shouter% starts negotiations with some of the less bloodthirsty looking brigands — weaving their way through the crowd looking for the weakest and least angry of the group first.\n Promises of great wealth without spilling blood appeal to sizeable part of the mob — you notice quite a few of the raiders taking the coins %shouter% offers and preparing to leave the camp.\n\n This situation, while acceptable for the greedy, does not sit well with the remainers looking for blood.\n The camp atmosphere grows more tense with every minute, as those interested in crowns gradually filter out of the camp — some are left clutching their weapons and ready to fight. The last moment of peaceful negotiations is interrupted when one of the larger fighters pushes %shouter% back to your group.\n They did what they could, and now it\'s your turn.",
         mode = "pattern"
         en = "[img]gfx/ui/events/event_54.png[/img] %shouter% starts negotiations with some of the less bloodthirsty looking brigands — weaving their way through the crowd looking for the weakest and least angry of the group first.\n Promises of great wealth without spilling blood appeal to sizeable part of the mob — you notice quite a few of the raiders taking the coins %shouter% offers and preparing to leave the camp.\n\n This situation, while acceptable for the greedy, does not sit well with the remainers looking for blood.\n The camp atmosphere grows more tense with every minute, as those interested in crowns gradually filter out of the camp — some are left clutching their weapons and ready to fight. The last moment of peaceful negotiations is interrupted when one of the larger fighters pushes %shouter% back to your group.\n They did what they could, and now it's your turn."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_54.png[/img] %shouter% начинает переговоры с некоторыми из наименее кровожадных на вид разбойников, прокладывая путь сквозь толпу и первым делом выискивая самых слабых и наименее злых из них.\n Обещания великого богатства без пролития крови привлекают значительную часть толпы — вы замечаете, что немало налётчиков берут монеты, предложенные %shouter%, и готовятся покинуть лагерь.\n\n Такое положение, хоть и приемлемое для жадных, не устраивает оставшихся, жаждущих крови.\n Атмосфера в лагере становится всё напряжённее с каждой минутой, пока те, кому нужны кроны, постепенно покидают лагерь; некоторые остаются, сжимая оружие и готовые сражаться. Последнее мгновение мирных переговоров прерывается, когда один из более крупных бойцов отталкивает %shouter% обратно к вашему отряду.\n Они сделали всё, что могли, а теперь ваша очередь."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "At least we got some of them."
-        ru = ""
+        ru = "По крайней мере, некоторых мы заполучили."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().start.List.push().text
     {
         // text = "You spend [color=" + ::Const.UI.Color.NegativeEventValue + "]" + this.Contract.m.BribeMoney + "[/color] Crowns"
         mode = "pattern"
-        en = "You spend [color=<::Const.UI.Color.NegativeEventValue>]<this.Contract.m.BribeMoney>[/color] Crowns"
-        ru = ""
+        en = "You spend [color=<color:word>]<bribe:val>[/color] Crowns"
+        ru = "Вы тратите [color=<color>]<bribe>[/color] крон"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/event_54.png[/img]At first it looked like a great idea.\n\nFor a moment a few raiders seemed to be swayed by the coins in %shouter% purse. Suddenly a grim looking brute strikes %shouter% with a weapon. %shouter% throws the coins on ground and escapes back to your group. Instead of chasing, the raider only laughs and shouts %SPEECH_ON%Look at the wee babe running back to the apron strings. You dropped something, you coward!%SPEECH_OFF%as the group cackles and descends on the gold dropped by %shouter%. You hear a shout coming from beyond the crowd that appears to be the leader of the band.%SPEECH_ON%SHOW\'S OVER! KILL THEM!%SPEECH_OFF%",
         mode = "pattern"
         en = "[img]gfx/ui/events/event_54.png[/img]At first it looked like a great idea.\n\nFor a moment a few raiders seemed to be swayed by the coins in %shouter% purse. Suddenly a grim looking brute strikes %shouter% with a weapon. %shouter% throws the coins on ground and escapes back to your group. Instead of chasing, the raider only laughs and shouts %SPEECH_ON%Look at the wee babe running back to the apron strings. You dropped something, you coward!%SPEECH_OFF%as the group cackles and descends on the gold dropped by %shouter%. You hear a shout coming from beyond the crowd that appears to be the leader of the band.%SPEECH_ON%SHOW'S OVER! KILL THEM!%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_54.png[/img]Поначалу это казалось отличной идеей.\n\nНа миг несколько налётчиков, казалось, поддались на монеты в кошеле %shouter%. Внезапно угрюмый с виду громила бьёт %shouter% оружием. %shouter% швыряет монеты на землю и сбегает обратно к вашему отряду. Вместо того чтобы гнаться за ним, налётчик лишь смеётся и кричит:%SPEECH_ON%Гляньте на этого мамкиного сынка, бегущего обратно под подол! Ты кое-что обронил, трус!%SPEECH_OFF%Толпа хохочет и набрасывается на золото, брошенное %shouter%. Вы слышите крик из-за толпы — похоже, это главарь банды.%SPEECH_ON%Представление окончено! Убейте их!%SPEECH_OFF%"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "It was worth a try"
-        ru = ""
+        ru = "Стоило попробовать"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().start.List.push().text
     {
         // text = this.Contract.m.Briber.getName() + " suffers " + injury1.getNameOnly() + " and " + injury2.getNameOnly()
         mode = "pattern"
-        en = "<this.Contract.m.Briber.getName()> suffers <injury1.getNameOnly()> and <injury2.getNameOnly()>"
-        ru = ""
+        en = "<briber:str> suffers <injury1:str> and <injury2:str>"
+        ru = "<briber> получает травмы: <injury1> и <injury2>"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().start.Contract.m.Briber.worsenMood()
     {
         en = "Failed to negotiate with bandits"
-        ru = ""
+        ru = "Не удалось договориться с разбойниками"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]The silence rolls in after the battle gradually concludes, those who are not dead are writhing in pain or struggling to crawl to safety, out of the corner of your eye you can see Nachzehrers skulking around in the brush, presumably waiting until you depart to begin their meal.\n\nBefore you have looted what remains, nature is already descending to clean up the battlefield - crows start to finish off those alive who can't defend themselves, stray dogs pull away corpses at the edges of the battlefield before the more dangerous predators can arrive. A robed man, unknown to either party involved, begins taking what trinkets he can from the dead, no doubt to be sold in a market you will end up visiting later.\n\n With as many spoils as your company can carry, it is time to get paid at %Home%."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]Тишина накатывает, когда бой постепенно затихает; те, кто не мёртв, корчатся от боли или пытаются отползти в безопасное место. Краем глаза вы замечаете нахцереров, крадущихся в кустах и, вероятно, ждущих, пока вы уйдёте, чтобы начать свою трапезу.\n\n Прежде чем вы успеваете собрать остатки добычи, природа уже спускается, чтобы очистить поле боя: вороны начинают доклёвывать тех, кто ещё жив и не может защищаться, бродячие псы оттаскивают трупы по краям поля, пока не появились более опасные хищники. Человек в мантии, незнакомый ни одной из сторон, начинает забирать с мёртвых какие сможет безделушки, несомненно, чтобы продать их на рынке, который вы ещё посетите.\n\n Забрав столько добычи, сколько сможет унести компания, пора отправляться за платой в %Home%."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "We move out!"
-        ru = ""
+        ru = "Выдвигаемся!"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Title
     {
         en = "At %location1%..."
-        ru = ""
+        ru = "В %location1%..."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_45.png[/img]You reach %location1% and order everyone to start gathering any information related to these local bandits. News of your arrival spreads and commoners begin to ask you if the threat of the horde is real.\n\n With your agenda in mind and little care for the safety of every individual here, you tell them the main force of the bandits has already been defeated — locals are told you were hired to hunt down the remaining bandits that most likely retreated back to their encampment. Being small folk with small minds, you are able to collect a few hints about where their main force operates from. A few opportunistic merchants are willing to trade as you prepare to head out from %location1%."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_45.png[/img]Вы добираетесь до %location1% и приказываете всем начать собирать любые сведения о местных разбойниках. Весть о вашем прибытии разносится, и простолюдины начинают спрашивать, правда ли существует угроза орды.\n\n Имея в виду свою задачу и мало заботясь о безопасности каждого здешнего жителя, вы говорите им, что основные силы разбойников уже разбиты; местным сообщают, что вас наняли выследить оставшихся разбойников, которые, скорее всего, отступили в свой лагерь. Будучи мелкими людьми с мелкими умами, они позволяют вам собрать несколько подсказок о том, откуда действуют основные силы. Несколько предприимчивых торговцев готовы поторговать, пока вы готовитесь покинуть %location1%."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Every rumour helps."
-        ru = ""
+        ru = "Каждый слух помогает."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Title
     {
         en = "At %location2%..."
-        ru = ""
+        ru = "В %location2%..."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_45.png[/img]%location2% is where you were told to find more clues. Your mercenaries approach locals with the same lies that worked last time. To your amusement these people seem to take the bait and are soon spreading gossip that could be helpful in your main objective — spirits at %location2% are noticeably raised. Hopefully all the gossip you were able to get is enough to find the bandit army. You head back to consult with you employer about the next move."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_45.png[/img]%location2% — место, где вам велели искать новые зацепки. Ваши наёмники обращаются к местным с той же ложью, что сработала в прошлый раз. К вашему развлечению, эти люди, кажется, клюют на приманку и вскоре распространяют сплетни, которые могут помочь вам в основной задаче, — настроение в %location2% заметно приподнялось. Будем надеяться, всех сплетен, которые вам удалось собрать, хватит, чтобы найти войско разбойников. Вы возвращаетесь, чтобы посоветоваться с нанимателем о следующем шаге."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "This better be enough..."
-        ru = ""
+        ru = "Лучше бы этого хватило..."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Title
     {
         en = "At %Home%..."
-        ru = ""
+        ru = "В %Home%..."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_45.png[/img]Not long after you enter %Home%, your employer summons you. This time you enter meeting that is more war council than a social visit — All local militia captains are present, discussing the defensive capabilities of %Home% and outlying farms in case of a siege. With the rumours you gathered and information from other agents, the location of the bandit army is finally determined to be not far from here.\n\n You begin to wonder if this job is worth the risk, but so close to the end and with the threat confirmed, there is no turning back now. Your hesitance clearly terrifies your employer greatly, they assure you that coin promised will be paid to the last crown if threat is eliminated. Food, wine and company are offered if you succeed; anything to convince you to stop the bandits or die trying, or at least to slow it down.\n Preparing to move out from %Home% you notice unusual mobilization of the locals."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_45.png[/img]Вскоре после того как вы входите в %Home%, наниматель вызывает вас. На этот раз вы попадаете на встречу, больше похожую на военный совет, чем на светский визит: присутствуют все капитаны местного ополчения, обсуждающие обороноспособность %Home% и окрестных ферм на случай осады. С учётом собранных вами слухов и сведений от других агентов местонахождение войска разбойников наконец определено — оно недалеко отсюда.\n\n Вы начинаете задумываться, стоит ли эта работа риска, но конец уже так близок, а угроза подтверждена, что пути назад нет. Ваша нерешительность явно сильно пугает нанимателя; он уверяет, что обещанные монеты будут выплачены до последней кроны, если угрозу устранят. Вам предлагают еду, вино и компанию в случае успеха — всё, чтобы убедить вас остановить разбойников или погибнуть в попытке, или хотя бы замедлить их.\n Готовясь выступить из %Home%, вы замечаете необычную мобилизацию местных жителей."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "To war."
-        ru = ""
+        ru = "На войну."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Title
     {
         en = "The violence settles..."
-        ru = ""
+        ru = "Насилие стихает..."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]With the patrol destroyed %randombrother% collects weapons from those unable to fight back while %randombrother2% waltzes between corpses, poking at each body with a stick in one hand and a sword in the other, occasionally plunging the blade into the ribcage of a squirming corpse who failed to play dead.\n When everyone has reported in and spoils are organised and the surviving bandits get a little attention. %randombrother% approaches you. %SPEECH_ON% These scum bleeding out might know something — what if we convince 'em to speak up? I would rather torture these bastards until they share their little secrets rather than running around asking peasants for goddamn directions. %SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]Когда дозор уничтожен, %randombrother% собирает оружие у тех, кто не может сопротивляться, а %randombrother2% фланирует между трупами, тыкая в каждое тело палкой в одной руке и мечом в другой и время от времени вонзая клинок в грудную клетку ещё шевелящегося мертвеца, который не сумел притвориться мёртвым.\n Когда все докладывают о готовности, добыча распределена, а выжившим разбойникам уделяют немного внимания, %randombrother% подходит к вам.%SPEECH_ON%Эти подонки, истекающие кровью, могут что-то знать — что, если мы убедим их заговорить? Я бы предпочёл пытать этих ублюдков, пока они не выложат свои секретики, вместо того чтобы бегать и спрашивать у крестьян чёртовы указания.%SPEECH_OFF%"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "The first one to talk gets their freedom."
-        ru = ""
+        ru = "Первый, кто заговорит, получит свободу."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "We have wasted enough time, slaughter them all."
-        ru = ""
+        ru = "Мы и так потеряли слишком много времени, прикончите их всех."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Title
     {
         en = "A desperate plea..."
-        ru = ""
+        ru = "Отчаянная мольба..."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]One of the bloodied brigands, clutching a nasty wound, spits on the dirt and looks up at you with fear and hope mixing in his eyes.%SPEECH_ON%Alright, alright! Farkin' 'ell, call off your dogs!%SPEECH_OFF%He wheezes, wincing as %randombrother2% shifts %their_randombrother2% blade menacingly.%SPEECH_ON%In the camp... they got a whole farkin' army waitin' there! We was just sent out as the vanguard to catch and deal with sneaks like you! It ain't too far, let me go and I'll point you right to it!%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]Один из окровавленных разбойников, прижимая ужасную рану, сплёвывает на землю и смотрит на вас, и в его глазах смешиваются страх и надежда.%SPEECH_ON%Ладно, ладно! Чёрт побери, отзовите своих псов!%SPEECH_OFF%Он хрипит и морщится, когда %randombrother2% угрожающе поворачивает клинок.%SPEECH_ON%В лагере... там их целая чёртова армия ждёт! Нас просто отправили в авангард, чтобы ловить и разделывать таких хитрецов, как вы! Это недалеко, отпустите меня, и я укажу прямо туда!%SPEECH_OFF%"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Show me where these weasels are and you are free to go."
-        ru = ""
+        ru = "Покажи, где эти хорьки, и можешь идти на все четыре стороны."
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{You return to %townname% to meet with %employer%. Claiming your reward for all the troubles your company had to endure is your main priority. While you are being summoned to %employer% your mercenaries are already trading away spoils of war acquired though this adventure. You head off to the meeting, accompanied by the personal guards of %employer% and local militia captains.\n\n Everyone present at meeting with %employer% can clearly sense mixed feelings coming from him. On one side relief with the threat eliminated, but in the other anger due to giving away the small fortune that was promised. Walking around %townname% you notice it has been well prepared for eventuality of siege. This adventure did not come cheap.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Вы возвращаетесь в %townname%, чтобы встретиться с %employer%. Получить награду за все труды, которые пришлось вынести вашей компании, — ваша главная задача. Пока вас вызывают к %employer%, ваши наёмники уже продают военные трофеи, добытые в этом приключении. Вы направляетесь на встречу в сопровождении личной стражи %employer% и капитанов местного ополчения.\n\n Все присутствующие на встрече с %employer% ясно чувствуют противоречивые эмоции, исходящие от него. С одной стороны — облегчение от устранённой угрозы, но с другой — гнев из-за того, что приходится отдавать обещанное небольшое состояние. Прогуливаясь по %townname%, вы замечаете, что город хорошо подготовлен к возможной осаде. Это приключение обошлось недёшево.}"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Destroyed a brigand encampment"
-        ru = ""
+        ru = "Уничтожил лагерь разбойников"
     }
     // context: legend_bandit_army_contract.createScreens.m.Screens.push().start.List.push().text
     {
         // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]" + this.Contract.m.Reward + "[/color] Crowns"
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]<this.Contract.m.Reward>[/color] Crowns"
-        ru = ""
+        en = "You gain [color=<color:word>]<reward:val>[/color] Crowns"
+        ru = "Вы получаете [color=<color>]<reward>[/color] крон"
     }
     // context: legend_bandit_army_contract.onPrepareVariables._vars.push()
     // en = "Home"  // ключ шаблона/цвета
     // context: legend_bandit_army_contract.onPrepareVariables._vars.push()
-    {
-        en = "location1"
-        ru = ""
-    }
+    // en = "location1"  // имя переменной шаблона
     // context: legend_bandit_army_contract.onPrepareVariables._vars.push()
     // en = "location2"  // ключ шаблона/цвета
     // context: legend_bandit_army_contract.onPrepareVariables._vars.push()
-    {
-        en = "shouter"
-        ru = ""
-    }
+    // en = "shouter"  // имя переменной шаблона
     // context: legend_bandit_army_contract.spawnRaidingParty.party.::World.FactionManager.getFactionOfType(::Const.FactionType.Bandits).spawnEntity()
     {
         en = "Raiding party"
-        ru = ""
+        ru = "Отряд налётчиков"
     }
     // context: legend_bandit_army_contract.spawnRaidingParty.party.setDescription()
     {
         en = "A group of brigands, more coordinated than usual."
-        ru = ""
+        ru = "Отряд разбойников, действующий более слаженно, чем обычно."
     }
     // context: legend_bandit_army_contract.spawnBribedParty.party.::World.FactionManager.getFactionOfType(::Const.FactionType.Settlement).spawnEntity()
     {
         en = "Bribed Raiders"
-        ru = ""
+        ru = "Подкупленные налётчики"
     }
     // context: legend_bandit_army_contract.spawnBribedParty.party.setDescription()
     {
         en = "Those who like gold above all"
-        ru = ""
+        ru = "Те, кто любит золото превыше всего"
     }
     // FILE: scripts\contracts\contracts\legend_barbarian_prisoner_contract.nut
     // context: legend_barbarian_prisoner_contract.create.m.Name
