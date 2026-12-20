@@ -44980,60 +44980,58 @@ local pairs = [
     // context: drive_away_nomads_contract.o.create.m.Name
     {
         en = "Desert Raiders"
-        ru = ""
+        ru = "Пустынные налётчики"
     }
     // context: drive_away_nomads_contract.o.create.m.DescriptionTemplates
     {
-        // "A nomadic camp has been preying on roads to %s. Elusive and evasive, the desert tribes have been here for centuries.",
         mode = "pattern"
-        en = "A nomadic camp has been preying on roads to %s. Elusive and evasive, the desert tribes have been here for centuries."
-        ru = ""
+        en = "A nomadic camp has been preying on roads to <place:str_tag>. Elusive and evasive, the desert tribes have been here for centuries."
+        ru = "Кочевой лагерь грабит дороги, ведущие в <place>. Пустынные племена, неуловимые и уклончивые, живут здесь уже много веков."
     }
     // context: drive_away_nomads_contract.o.create.m.DescriptionTemplates
     {
         en = "Life among the sand nomads is a constant journey beneath the scorching sun. Help them journey elsewhere."
-        ru = ""
+        ru = "Жизнь среди песчаных кочевников — это постоянный путь под палящим солнцем. Помогите им отправиться в другое место."
     }
     // context: drive_away_nomads_contract.o.create.m.DescriptionTemplates
     {
         en = "Amidst the dunes, the sand nomads carve out a life of resilience and adaptability. Do not underestimate them."
-        ru = ""
+        ru = "Среди дюн песчаные кочевники выстраивают жизнь на стойкости и приспособляемости. Не стоит их недооценивать."
     }
     // context: drive_away_nomads_contract.o.create.m.DescriptionTemplates
     {
         en = "Among the sand nomads, kinship and tradition are the bedrock of their society. Sounds lovely, but you've seen what they do to unarmed traders on the roads."
-        ru = ""
+        ru = "Среди песчаных кочевников родство и традиции — основа их общества. Звучит мило, но вы видели, что они делают с безоружными торговцами на дорогах."
     }
     // context: drive_away_nomads_contract.o.create.m.DescriptionTemplates
     {
         en = "Sand nomads strike swiftly, their raids leaving nothing but dust and despair."
-        ru = ""
+        ru = "Песчаные кочевники наносят стремительные удары: после их набегов остаются лишь пыль и отчаяние."
     }
     // context: drive_away_nomads_contract.o.create.m.DescriptionTemplates
     {
-        // "Nomads haunt the desert around %s, their raids a constant threat to those who traverse the sands.",
         mode = "pattern"
-        en = "Nomads haunt the desert around %s, their raids a constant threat to those who traverse the sands."
-        ru = ""
+        en = "Nomads haunt the desert around <place:str_tag>, their raids a constant threat to those who traverse the sands."
+        ru = "Кочевники терзают пустыню вокруг <place>, их налёты — постоянная угроза для всех, кто пересекает пески."
     }
     // context: drive_away_nomads_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_163.png[/img]{There are no horns, no confetti, no cheers, but there's still yet a certain level of pomp when you enter %employer%'s room. It is so decorated with golds and silvers, intricate jewelries made by genuine craftsmen, and a harem of nothing but the most attractive women, that one can't help but be spurred to do whatever is asked if only to have a chance to partake in the seemingly day-to-day festivities. %employer% sits upon a pile of cushions.%SPEECH_ON%Ah, Crownling. I've been expecting you. Please, come no closer, you will scare my attractions. I have a simple task for you. Nomads have been plundering my caravans, hereat, I am with fewer coins in my coffers. I'm sure you understand what it is like to be deprived of in any manner, yes? Ah, you seem so dumb. So blank. So, well, involved with what you do. I need those nomads killed, and I'm willing to pay %reward% crowns to have it done. Does this language please whatever resides between those ears?%SPEECH_OFF% | %employer% is partly sitting on a throne of silken cushions, and partly on the bodies of a harem of attractive women. %They_employer% puts %their_employer% hand up.%SPEECH_ON%If you step further, Crownling, then you will grow in sight but diminish in view, understand? A smart man knows his place. I have a simple task for your swordhand. Nomads outside %townname% have taken to thievery and thuggery. For a handsome handsel, I need you to annihilate these men who have made my life uncomfortable.%SPEECH_OFF% | You find %employer% feeding a bird in a cage. The bird is a collage of colors some of which you're not sure you have even seen before. Suspecting your presence, or perhaps smelling it, %employer% turns with a hint of disgust.%SPEECH_ON%You are scaring my bird, Crownling, so I will make this brief for her sake. There are nomads roaming the peripheral of my lands and I need them destroyed. I'm sure a man of your, eh, station, would be willing to undertake such a simple, easy task?%SPEECH_OFF% | You enter %employer%'s room. %They're_employer% feeding on fruits and %their_employer% lower half is submerged in a sea of flesh, a harem of caretakers who are noisily at work. Standing idly for far too long, you open your mouth but the %person_employer% throws a hand up. %They_employer% points at one of %their_employer% servants and snaps %their_employer% fingers. The servant skirts across the marble floor on sandals with silken soles. He presents to you a piece of paper. It reads:%SPEECH_ON%To Crownlings who are interested, nomads have taken to disturbing the peace around %townname%. They are to be dealt with posthaste for a reward of %reward% crowns. Uninterested parties are to leave immediately.%SPEECH_OFF%The servant looks at you for an answer. | %employer% sighs as you enter %their_employer% room.%SPEECH_ON%Ah, a Crownling, I'd almost forgotten I had requested your sort to come ruin my day.%SPEECH_OFF%You stare at the Vizier as %they_employer% is far too belabored to extricate %themselves_employer% from a sea of cushions and the harem of women who are there to fluff each and every one.%SPEECH_ON%Well, I suppose I shall sully an hour if only to get this matter settled. Nomads are ravaging my caravans, as they are wont to do, and hereat my markets are deprived of certain goods which I wish to have. I offer %reward% crowns to find and destroy these sand ridden mites.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_163.png[/img]{Ни фанфар, ни конфетти, ни приветственных криков — но всё же в комнате %employer% царит некое великолепие. Она так украшена золотом и серебром, замысловатыми украшениями настоящих мастеров и гаремом из самых привлекательных женщин, что поневоле хочется выполнить любую просьбу — хотя бы ради шанса приобщиться к этим, по-видимому, повседневным празднествам. %employer% восседает на груде подушек.%SPEECH_ON%Ах, Кроновец. Я вас ждал. Прошу, не подходите ближе, вы распугаете моих красоток. У меня для вас простое дело. Кочевники грабят мои караваны, и оттого в моей казне становится меньше монет. Уверен, вы понимаете, каково это — быть лишённым чего-либо, да? Ах, вы кажетесь таким глупым. Таким пустым. Таким... поглощённым своим делом. Мне нужно убить этих кочевников, и я готов заплатить %reward% крон за исполнение. Понятен ли этот язык тому, что находится между вашими ушами?%SPEECH_OFF% | %employer% восседает отчасти на троне из шёлковых подушек, а отчасти на телах гарема привлекательных женщин. Он поднимает руку.%SPEECH_ON%Если вы сделаете ещё шаг, Кроновец, то станете ближе, но хуже видимы, понимаете? Умный человек знает своё место. У меня простое поручение для вашей руки с мечом. Кочевники за пределами %townname% занялись воровством и разбоем. За щедрый задаток мне нужно, чтобы вы истребили этих людей, отравивших мне жизнь.%SPEECH_OFF% | Вы застаёте %employer% кормящим птицу в клетке. Птица — настоящее сочетание цветов, некоторых из которых вы, кажется, даже не видели раньше. Заподозрив ваше присутствие, а быть может, учуяв его, %employer% оборачивается с оттенком отвращения.%SPEECH_ON%Вы пугаете мою птицу, Кроновец, так что ради неё я буду краток. По окраинам моих земель бродят кочевники, и мне нужно их уничтожить. Уверен, человек вашего, э-э, положения согласится взяться за столь простое и лёгкое дело?%SPEECH_OFF% | Вы входите в комнату %employer%. Он лакомится фруктами, а его нижняя половина погружена в море плоти — гарем прислужниц, шумно занимающихся своими обязанностями. Вы слишком долго стоите в нерешительности, открываете рот, но хозяин поднимает ладонь. Он указывает на одного из слуг и щёлкает пальцами. Слуга скользит по мраморному полу в сандалиях на шёлковых подошвах и протягивает вам лист бумаги. В нём написано:%SPEECH_ON%Кроновцам, желающим взяться за дело: кочевники нарушают покой вокруг %townname%. С ними надлежит расправиться без промедления за награду в %reward% крон. Незаинтересованные лица должны немедленно удалиться.%SPEECH_OFF%Слуга смотрит на вас, ожидая ответа. | %employer% вздыхает, когда вы входите в его комнату.%SPEECH_ON%Ах, Кроновец. Я уже почти забыл, что просил вашего брата прийти и испортить мне день.%SPEECH_OFF%Вы смотрите на визиря: он слишком утомлён, чтобы выбраться из моря подушек и гарема женщин, чьё дело — взбивать каждую из них.%SPEECH_ON%Что ж, полагаю, я уделю этому час, лишь бы уладить дело. Кочевники разоряют мои караваны, как они обычно и делают, и оттого мои рынки лишились некоторых товаров, которые я желаю иметь. Я предлагаю %reward% крон за то, чтобы найти и уничтожить этих песчаных клещей.%SPEECH_OFF%}"
     }
     // context: drive_away_nomads_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Treasure1"  // идентификатор экрана
     // context: drive_away_nomads_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_54.png[/img]{The nomads are surprisingly stationary and surprisingly many, but it appears there's a reason for that: you find the sand dwellers huddled around a hole in the ground. They've constructed pullies around it and are working feverishly to drag up whatever it is they've found in the desert. Based upon the grin of the man overseeing the operation, it is no doubt a trove of treasure.\n\nYou could attack now, and face more opposition, or you could wait until they're done and have left with whatever they're digging up.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_54.png[/img]{Кочевники на удивление неподвижны, и их на удивление много, но, похоже, на то есть причина: вы обнаруживаете обитателей песков столпившимися вокруг ямы в земле. Они соорудили вокруг неё вороты и лихорадочно вытягивают нечто найденное в пустыне. Судя по ухмылке человека, руководящего работами, это, несомненно, груда сокровищ.\n\nВы можете напасть сейчас и встретить большее сопротивление или дождаться, пока они закончат и уйдут с тем, что выкапывают.}"
     }
     // context: drive_away_nomads_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Treasure2"  // идентификатор экрана
     // context: drive_away_nomads_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{A servant heads you off from meeting %employer%. He hands you a scroll as well as a satchel. Despite having already handed you the paper, the servant puts his hands behind his back and looks at the ceiling as he recites.%SPEECH_ON%The Crownling is rewarded %reward_completion% crowns as per prior arrangements. Having taken his reward, he is dismissed from the property posthaste.%SPEECH_OFF%The servant looks down at you and nods.%SPEECH_ON%Leave.%SPEECH_OFF%He says. | You try to enter %employer%'s room but a large, scarred guard lowers the business end of a polearm across the door.%SPEECH_ON%No visitors.%SPEECH_OFF%You state that you have business with the Vizier. The guard shakes his head. A servant comes up behind you and puts a satchel in your arms and then departs just as fast. The guard returns the polearm to his side.%SPEECH_ON%Your trivialities with the Vizier concluded when you first departed %their_employer% presence. You are not to poison %their_employer% mood any further. Leave. Now. Before you poison mine.%SPEECH_OFF% | As you approach %employer%'s room, a woman claps from across the lobby. You look over and she's already far too close. Four birds perch upon her shoulders and they sway with her every step.%SPEECH_ON%Crownling.%SPEECH_OFF%She produces a satchel and hands it over.%SPEECH_ON%%employer% need not smell you once more, this far into %their_employer% home is sufficient. Count it if you wish to insult us, leave if you wish to please us.%SPEECH_OFF%She turns on her heels and walks away, her otherworldly dress flowing side to side. One of the birds rotates on her shoulder and squawks at you.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Слуга перехватывает вас по пути к %employer%. Он протягивает вам свиток и мешок. Хотя бумагу он уже отдал, слуга закладывает руки за спину, смотрит в потолок и зачитывает наизусть.%SPEECH_ON%Кроновец награждается %reward_completion% кронами согласно прежним договорённостям. Получив награду, он должен немедленно покинуть владение.%SPEECH_OFF%Слуга опускает взгляд на вас и кивает.%SPEECH_ON%Уходите.%SPEECH_OFF% — говорит он. | Вы пытаетесь войти в комнату %employer%, но крупный изуродованный шрамами стражник опускает острие древкового оружия поперёк двери.%SPEECH_ON%Посетителей не принимают.%SPEECH_OFF%Вы заявляете, что у вас дело к визирю. Стражник качает головой. Сзади к вам подходит слуга, вкладывает мешок вам в руки и так же быстро уходит. Стражник возвращает древко к боку.%SPEECH_ON%Ваши дела с визирем закончились, когда вы впервые покинули его покои. Не отравляйте ему настроение ещё сильнее. Уходите. Немедленно. Пока не отравили моё.%SPEECH_OFF% | Когда вы приближаетесь к комнате %employer%, какая-то женщина хлопает в ладоши с другого конца зала. Вы оборачиваетесь, и она уже слишком близко. На её плечах сидят четыре птицы, покачивающиеся с каждым её шагом.%SPEECH_ON%Кроновец.%SPEECH_OFF%Она достаёт мешок и протягивает его вам.%SPEECH_ON%%employer% незачем ещё раз вас обонять; того, что вы зашли так далеко в его дом, достаточно. Пересчитайте, если хотите нас оскорбить, или уходите, если хотите нас порадовать.%SPEECH_OFF%Она разворачивается на каблуках и уходит, её неземное платье колышется из стороны в сторону. Одна из птиц поворачивается на её плече и с криком смотрит на вас.}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\escort_caravan_contract.nut
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
@@ -45193,7 +45191,7 @@ local pairs = [
     // context: escort_caravan_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_98.png[/img]{Nested in towers and aviaries, bells and birds alike echo in the air like the rattled voluntaries of a caged city. Beneath the noise, in the dull marbled halls of a palace, you find %employer% ordering the death of a servant. The offense is unknown to you, not that it bothers the Vizier in the slightest as he approaches you with a smile and clean hands.%SPEECH_ON%A number of councilmen are sending goods to %objective%, a good %days% to the %direction%. These goods must arrive in a shape that is passable to the awaiting merchants. I believe a Crownling such as yourself can see to this task, yes?%SPEECH_OFF% | You find a few of the councilmen and aldermen of %employer%, the resident Vizier. They approach you with a document stamped with his emblem.%SPEECH_ON%We shall soon be off to %objective% with a caravan of goods. The city guard refuse to aide us in defending our wares, however we are still bright beneath the Gilder's eye, and our pockets full of shine. We'll pay you, Crownling, to help us to our destination for the next %days%.%SPEECH_OFF% | A servant boy carries a leash of slaves in one hand and a note in the other. He presents the latter which carries written instruction to meet with a set of merchants. They announce that they are traveling to %objective%, around %days% to the %direction%, under orders of the Gilder and Vizier alike, and need protection. For this, your services are needed and will be paid for quite handsomely. | The town's merchant square is rife with business and, apparently, you are wanted to be a part of it. A few of the Vizier's 'finest' peddlers are wanting to take a caravan of goods to %objective%, a good %days% of travel. One explains tersely.%SPEECH_ON%If the Gilder might look the other way, I pray the so-called 'soldiers' of this town find the world of shade. You, Crownling, I suspect you'd be willing to help us where others are not? For coin, of course.%SPEECH_OFF% | You watch as slaves bundle goods and load them into a series of wagons. The caravan's owners spot you and seek you out, pushing their workforce out of the way or smacking them for apparently no reason at all other than it brings some unknown pleasure to do so. One beams with delight as he greets you. He puts one hand out, but you do not shake it.%SPEECH_ON%Ah, Crownling, it is true that this hand has profaned itself with the flesh of an indebted, but you shouldn't be so shy. We are all bright beneath the Gilder's eye, are we not? We've a task for you, one of some import given the governance of our suzerain %employer%. The caravan is heading to %objective%, a good %days%'s travel, and requires a fair bit of guard so that it may arrive in good health. Is this task amenable to your coin-seeking interests?%SPEECH_OFF%}"
-        ru = "[img]gfx/ui/events/event_98.png[/img]{Среди башен и вольеров колокола и птицы вторили друг другу в воздухе, словно встревоженные звуки органа в клетке города. Сквозь этот шум, в тусклых мраморных залах дворца, вы находите %employer%, отдающего приказ убить слугу. Провинность вам неизвестна, но визиря это ничуть не смущает: он подходит к вам с улыбкой и чистыми руками.%SPEECH_ON%Несколько членов совета отправляют товары в %objective%, в добрых %days% к %direction%. Эти товары должны прибыть в виде, пригодном для ожидающих купцов. Полагаю, такой кроновец, как вы, справится с этой задачей, верно?%SPEECH_OFF% | Вы находите нескольких советников и старейшин местного визиря %employer%. Они подходят к вам с документом, заверенным его гербом.%SPEECH_ON%Вскоре мы отправимся в %objective% с караваном товаров. Городская стража отказывается помогать нам защищать товар, но мы всё ещё светлы в очах Златоликого, а карманы наши полны блеска. Мы заплатим вам, Кроновец, чтобы вы помогли нам добраться до места назначения за ближайшие %days%.%SPEECH_OFF% | Мальчик-слуга держит в одной руке поводок с рабами, а в другой — записку. Он протягивает её вам: в ней написано, что нужно встретиться с группой купцов. Они объявляют, что направляются в %objective%, примерно в %days% к %direction%, по приказу и Златоликого, и визиря, и им нужна защита. Для этого нужны ваши услуги, и за них щедро заплатят. | Городская торговая площадь кипит делами, и, по-видимому, вы тоже должны принять в них участие. Несколько 'лучших' торговцев визиря хотят отправить караван товаров в %objective%, в добрых %days% пути. Один из них отрывисто поясняет.%SPEECH_ON%Если Златоликий отвернётся, уповаю, так называемые 'солдаты' этого города познают мир теней. А вы, Кроновец, подозреваю, готовы помочь нам там, где другие не стали бы? Разумеется, за монету.%SPEECH_OFF% | Вы смотрите, как рабы увязывают товары и грузят их в вереницу повозок. Хозяева каравана замечают вас и подходят, отталкивая своих работников или отвешивая им оплеухи, по-видимому, без всякой причины, кроме того, что это доставляет им некое неведомое удовольствие. Один из них сияет от радости, приветствуя вас. Он протягивает руку, но вы не пожимаете её.%SPEECH_ON%Ах, Кроновец, верно, эта рука осквернила себя плотью должника, но вам не стоит так смущаться. Все мы светлы в очах Златоликого, не так ли? У нас есть для вас дело, довольно важное, учитывая правление нашего сюзерена %employer%. Караван направляется в %objective%, в добрых %days% пути, и ему нужна изрядная охрана, чтобы прибыть в добром здравии. Приемлемо ли это дело для ваших корыстных интересов?%SPEECH_OFF%}"
+        ru = "[img]gfx/ui/events/event_98.png[/img]{Среди башен и вольеров колокола и птицы вторили друг другу в воздухе, словно встревоженные звуки органа в клетке города. Сквозь этот шум, в тусклых мраморных залах дворца, вы находите %employer%, отдающего приказ убить слугу. Провинность вам неизвестна, но визиря это ничуть не смущает: он подходит к вам с улыбкой и чистыми руками.%SPEECH_ON%Несколько членов совета отправляют товары в %objective%, в добрых %days% к %direction%. Эти товары должны прибыть в виде, пригодном для ожидающих купцов. Полагаю, такой кроновец, как вы, справится с этой задачей, верно?%SPEECH_OFF% | Вы находите нескольких советников и старейшин местного визиря %employer%. Они подходят к вам с документом, заверенным его гербом.%SPEECH_ON%Вскоре мы отправимся в %objective% с караваном товаров. Городская стража отказывается помогать нам защищать товар, но мы всё ещё светлы в очах Златоликого, а карманы наши полны блеска. Мы заплатим вам, Кроновец, чтобы вы помогли нам добраться до места назначения за ближайшие %days%.%SPEECH_OFF% | Мальчик-слуга держит в одной руке поводок с рабами, а в другой — записку. Он протягивает её вам: в ней написано, что нужно встретиться с группой купцов. Они объявляют, что направляются в %objective%, примерно через %days% к %direction%, по приказу и Златоликого, и визиря, и им нужна защита. Для этого нужны ваши услуги, и за них щедро заплатят. | Городская торговая площадь кипит делами, и, по-видимому, вы тоже должны принять в них участие. Несколько 'лучших' торговцев визиря хотят отправить караван товаров в %objective%, в добрых %days% пути. Один из них отрывисто поясняет.%SPEECH_ON%Если Златоликий отвернётся, уповаю, так называемые 'солдаты' этого города познают мир теней. А вы, Кроновец, подозреваю, готовы помочь нам там, где другие не стали бы? Разумеется, за монету.%SPEECH_OFF% | Вы смотрите, как рабы увязывают товары и грузят их в вереницу повозок. Хозяева каравана замечают вас и подходят, отталкивая своих работников или отвешивая им оплеухи, по-видимому, без всякой причины, кроме того, что это доставляет им некое неведомое удовольствие. Один из них сияет от радости, приветствуя вас. Он протягивает руку, но вы не пожимаете её.%SPEECH_ON%Ах, Кроновец, верно, эта рука осквернила себя плотью должника, но вам не стоит так смущаться. Все мы светлы в очах Златоликого, не так ли? У нас есть для вас дело, довольно важное, учитывая правление нашего сюзерена %employer%. Караван направляется в %objective%, в добрых %days% пути, и ему нужна изрядная охрана, чтобы прибыть в добром здравии. Приемлемо ли это дело для ваших корыстных интересов?%SPEECH_OFF%}"
     }
     // context: escort_caravan_contract.o.createScreens.option.Text
     {
@@ -45379,32 +45377,32 @@ local pairs = [
     // context: hold_chokepoint_contract.o.create.m.DescriptionTemplates
     {
         en = "A Vizier can find many uses for a Crownling company it would seem. Such as holding a crumbling ruin in the arse-end of nowhere."
-        ru = ""
+        ru = "Визирь, по-видимому, может найти немало применений отряду кроновцев. Например, поручить им удерживать разваливающиеся руины в самом заду мира."
     }
     // context: hold_chokepoint_contract.o.create.m.DescriptionTemplates
     {
         en = "This 'desert fortress' seems little more than a pile of rubble, yet it seems men are destined to die over it."
-        ru = ""
+        ru = "Эта 'пустынная крепость' кажется не более чем грудой развалин, и всё же, похоже, людям суждено за неё умирать."
     }
     // context: hold_chokepoint_contract.o.create.m.DescriptionTemplates
     {
         en = "There are many ancient ruins amidst the sands, all abandoned long ago and now apparently vital to defend."
-        ru = ""
+        ru = "Среди песков немало древних руин, давно покинутых, но теперь, по-видимому, жизненно важных для обороны."
     }
     // context: hold_chokepoint_contract.o.create.m.DescriptionTemplates
     {
         en = "Hold a sand-blasted ruin against an invading northern army. For an outrageous fee of course."
-        ru = ""
+        ru = "Удержать выветренные песком руины против вторгающейся северной армии. Разумеется, за возмутительно высокую плату."
     }
     // context: hold_chokepoint_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_162.png[/img]{%employer% is surrounded by his military men. They're wearing a great deal of pompous clothes that make you think they're a little outside their element taking on war. However, despite the rather feathery appearance, one of the commanders takes you aside with a map and speaks clearly.%SPEECH_ON%Crownling, we need you to travel to an abandoned fortress %direction% from here. We have a wing of soldiers marching to the location, but they will not beat the northern savages to it. Of anyone within reach, you are the closest. Go there and defend until our soldiers show. The fortification is decrepit, but I believe a man of your conniving nature can make do with a bit of rubble if he needs to. %reward% crowns will wait upon your return, and your success, of course.%SPEECH_OFF% | %employer% sits on a pillow with a huge rug spread out before him. Well-dressed lieutenants sit around the corners, each armed with a long wooden stick to push pieces around. And at the length of the rug are a few carpetmakers still adding to the map - as far as you can tell they are adding sections of the north. The Vizier sees you and speaks from a distance.%SPEECH_ON%Crownling, there lies a fort %direction% of here. It is a fallen fortress, made of little more than rubble some say, but the ancients built it there for good reason: it is of great strategic importance. While I have soldiers moving swiftly to its location, they will not arrive before a contingent of northerners do. Unclean savages they are, you have to respect their wile in advancing rapidly. So, I need you to occupy the fortress and hold off the northerners until my armies there.%SPEECH_OFF%He holds up a piece of paper with a number you can understand easily: %reward% crowns. | A very tall man in military garb heads you off from entering %employer%'s room. The Vizier can be heard mingling with his harem, but that's not your business. The lieutenant presses a scroll into your chest.%SPEECH_ON%The ancients built a fortress %direction% from here. It has since fallen apart, weak as all things are to the passage of time, but its location still proves strategic. We are currently moving a troop of soldiers to the location, but our scouts have relayed that the northern dogs are as aware of its import and will beat us there. That is where you come in. %reward% crowns to commandeer the fort and hold it until help arrives. Once relieved, you return to us and earn a good little Crownling's pay.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_162.png[/img]{%employer% окружён военными. На них множество пышных одежд, отчего кажется, будто война — не совсем их стихия. Однако, несмотря на довольно легкомысленный вид, один из командиров отводит вас в сторону с картой и говорит внятно.%SPEECH_ON%Кроновец, нам нужно, чтобы вы отправились в заброшенную крепость в направлении %direction% отсюда. Туда уже марширует отряд наших солдат, но они не успеют обогнать северных дикарей. Из всех, кто находится поблизости, вы ближе всех. Отправляйтесь туда и держите оборону, пока не подойдут наши солдаты. Укрепление ветхое, но полагаю, человек вашей изворотливой натуры сумеет обойтись и грудой развалин, если придётся. %reward% крон будут ждать вашего возвращения — и, разумеется, вашего успеха.%SPEECH_OFF% | %employer% сидит на подушке перед огромным ковром. По его углам сидят хорошо одетые лейтенанты, у каждого — длинная деревянная палка, чтобы двигать фигурки. А в дальнем конце ковра несколько ковроделов всё ещё дорисовывают карту — насколько вы можете судить, они добавляют области севера. Визирь замечает вас и говорит издалека.%SPEECH_ON%Кроновец, в направлении %direction% отсюда находится форт. Это павшая крепость, по словам некоторых, не более чем груда развалин, но древние возвели её там неспроста: она имеет огромное стратегическое значение. У меня есть солдаты, быстро идущие к ней, но они не успеют раньше отряда северян. Нечистые дикари, но нельзя не уважать их хитрость в стремительном продвижении. Итак, мне нужно, чтобы вы заняли крепость и сдерживали северян, пока мои армии не подойдут туда.%SPEECH_OFF%Он поднимает лист бумаги с числом, которое вы легко понимаете: %reward% крон. | Очень высокий человек в военном облачении перехватывает вас у входа в комнату %employer%. Слышно, как визирь развлекается со своим гаремом, но это не ваша забота. Лейтенант всовывает вам в грудь свиток.%SPEECH_ON%Древние построили крепость в направлении %direction% отсюда. С тех пор она развалилась — как и всё на свете под натиском времени, — но её расположение всё ещё стратегически выгодно. Сейчас мы направляем туда отряд солдат, однако наши разведчики донесли, что северные псы тоже знают о её важности и успеют туда раньше. Вот тут-то вы и нужны. %reward% крон, чтобы занять форт и удерживать его до подхода помощи. Когда вас сменят, вернётесь к нам и получите честную плату кроновца.%SPEECH_OFF%}"
     }
     // context: hold_chokepoint_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{You report to %employer% everything which occurred. A smile slowly goes across the Vizier's face.%SPEECH_ON%Goodness, my lieutenants sent you there? That fort is worth nothing. Who would play such a trick? I'd have the notion to behead the man responsible, but alas, what was it, %reward% crowns? It means nothing to me. I've paid more for a northern jester's jake to be told to me in person, and their sense of humor is impoverished at best. Take your gold and depart my premises, Crownling.%SPEECH_OFF% | When you return to %employer%, the Vizier is nowhere to be found. Instead, one of his lieutenants takes you aside and thanks you for your service.%SPEECH_ON%Between us and the mice, and let it be known these words were never spoken, and that there are no mice in these halls, that if I were to have men like you in my ranks I would have temptations of conquests in my heart. Alas, I am given troops as useful to me as the single grains of sand are to the desert. Here is your pay, Crown-, soldier.%SPEECH_OFF%He hands over a purse of %reward% crowns. Another lieutenant starts down the hallway, and the man before you slaps you on the shoulder, his face suddenly without humor or congeniality.%SPEECH_ON%Get out of here, Crownling, that is your pay and we will not hear so much as a single syllable from a haggler's tongue!%SPEECH_OFF% | You enter the Vizier's halls only to find a lone man sweeping the marbled floors. His broom's bristles scratch to a stop on your boot and he looks up.%SPEECH_ON%Ah. They told me a man of your stature would be here.%SPEECH_OFF%He sets the broom down, its handle possibly thicker than his frail frame. He walks over to a table and opens a chest filled with trays of %reward% crowns. You ask how the Viziers would ever trust him with so much coin. The man picks up his broom and laughs.%SPEECH_ON%Were I to steal the crowns for myself, how far would I get? It is heavy. I cannot carry it all. So can I take a little? No. I'm a man of no material presence. As surely as the Gilder's eye blossoms the flower, gold in my palm illuminates me as a thief. I would never get far. This here is my station, and this is yours.%SPEECH_OFF%You take the coin, but then ask how he knows you're the right sellsword. His broom scratches to a stop again, and a bead of sweat slowly goes down his cheek. Before he answers, you take the crowns and go. | %employer% is found amongst his council. The rarely seen knot of silk-wearing, beard stroking peoples regard you with contempt. You state loudly that the fort has been held and taken by the southern soldiers. All noise is ceased and your words echo about the marbled halls and every servant stops and the council pauses. %employer% stands up.%SPEECH_ON%Servants, fetch this wagging tongue his coin.%SPEECH_OFF%One of the councilmen spits, which a collared child quickly cleans up.%SPEECH_ON%Should have remitted his pay while he was at the fort. How dare he so much as breathe in this room.%SPEECH_OFF%Servants rush to your side with purses of %reward% crowns. The Vizier waves his hand.%SPEECH_ON%Begone, Crownling. I've persons I hire to dally, and you are not one of them.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Вы докладываете %employer% обо всём, что произошло. По лицу визиря медленно расплывается улыбка.%SPEECH_ON%Боже мой, это мои лейтенанты отправили вас туда? Этот форт не стоит ни гроша. Кто бы мог сыграть такую шутку? Я бы, пожалуй, велел отрубить голову виновному, но, увы, сколько там было — %reward% крон? Для меня это ничего не значит. Я платил больше за то, чтобы мне лично рассказали шутку северного шута, а чувство юмора у них в лучшем случае убогое. Забирайте золото и покиньте мои владения, Кроновец.%SPEECH_OFF% | Когда вы возвращаетесь к %employer%, визиря нигде нет. Вместо него один из лейтенантов отводит вас в сторону и благодарит за службу.%SPEECH_ON%Между нами и мышами — и пусть будет известно, что эти слова никогда не были сказаны и что никаких мышей в этих залах нет, — будь у меня в рядах такие люди, как вы, в сердце моём возникли бы соблазны завоеваний. Увы, мне дают войска столь же полезные, сколь отдельные песчинки полезны пустыне. Вот ваша плата, кроно-, солдат.%SPEECH_OFF%Он протягивает кошель с %reward% кронами. По коридору идёт другой лейтенант, и стоящий перед вами человек хлопает вас по плечу; его лицо внезапно лишается всякой весёлости и приветливости.%SPEECH_ON%Убирайтесь отсюда, Кроновец, вот ваша плата, и мы не потерпим ни единого слога из языка торгаша!%SPEECH_OFF% | Вы входите в залы визиря и застаёте лишь одинокого человека, подметающего мраморные полы. Щетина его метлы с скрипом замирает на вашем сапоге, и он поднимает взгляд.%SPEECH_ON%А. Мне говорили, что сюда придёт человек вашего роста.%SPEECH_OFF%Он ставит метлу, её рукоять, пожалуй, толще его хрупкого тела. Он подходит к столу и открывает сундук, полный лотков с %reward% кронами. Вы спрашиваете, как визири вообще доверяют ему столько монет. Человек берёт метлу и смеётся.%SPEECH_ON%Если бы я украл кроны для себя, как далеко бы я ушёл? Они тяжёлые. Я не унесу всё. Значит, можно взять немного? Нет. Я человек без всякого веса в обществе. Как око Златоликого распускает цветок, так и золото в моей ладони выдаёт меня как вора. Далеко бы я не ушёл. Вот моё место, а вон ваше.%SPEECH_OFF%Вы берёте монеты, но затем спрашиваете, откуда он знает, что вы — нужный наёмник. Метла снова замирает с скрипом, а по щеке медленно стекает капля пота. Прежде чем он успевает ответить, вы забираете кроны и уходите. | %employer% находится среди своего совета. Редко видимое сборище людей в шелках, поглаживающих бороды, взирает на вас с презрением. Вы громко объявляете, что форт удержан и занят южными солдатами. Весь шум стихает, ваши слова разлетаются эхом по мраморным залам; каждый слуга замирает, и совет умолкает. %employer% встаёт.%SPEECH_ON%Слуги, принесите этому болтуну его монеты.%SPEECH_OFF%Один из советников сплёвывает, и ребёнок в ошейнике поспешно вытирает плевок.%SPEECH_ON%Следовало выплатить ему жалованье, пока он был в форте. Как он смеет вообще дышать в этой комнате.%SPEECH_OFF%Слуги бросаются к вам с кошелями, полными %reward% крон. Визирь машет рукой.%SPEECH_ON%Уходите, Кроновец. У меня есть люди, которых я нанимаю для безделья, и вы не из их числа.%SPEECH_OFF%}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\hunting_alps_contract.nut
     // context: hunting_alps_contract.o.create.m.DescriptionTemplates
@@ -71278,209 +71276,204 @@ local pairs = [
     // context: legend_barbarian_prisoner_contract.create.m.Name
     {
         en = "Facing Justice (Legendary)"
-        ru = ""
+        ru = "Пред лицом правосудия (Легендарный)"
     }
     // context: legend_barbarian_prisoner_contract.create.m.DescriptionTemplates
     {
         en = "A barbarian prisoner, shackled and guarded, awaits transport to face judgment. His kin will not this make this easy."
-        ru = ""
+        ru = "Варвар-пленник, закованный в кандалы и под стражей, ждёт перевозки на суд. Его родичи не станут облегчать эту задачу."
     }
     // context: legend_barbarian_prisoner_contract.create.m.DescriptionTemplates
     {
         en = "Despite his captivity, the barbarian prisoner remains a formidable threat. Bulging muscles and furious eyes, not to mention the savage kin waiting to ambush you in the forest."
-        ru = ""
+        ru = "Несмотря на плен, варвар остаётся грозной угрозой. Буграстые мышцы и яростные глаза — не говоря уже о диких родичах, готовящих засаду в лесу."
     }
     // context: legend_barbarian_prisoner_contract.create.m.DescriptionTemplates
     {
         en = "Wrapped in thick chains, a hulking barbarian prisoner awaits transport. Nobody wants the job, for his savage kin are fiercely loyal and they will come for him."
-        ru = ""
+        ru = "Огромный варвар-пленник, опутанный толстыми цепями, ждёт перевозки. Никто не хочет браться за эту работу, ведь его дикие родичи яростно преданы ему и придут за ним."
     }
     // context: legend_barbarian_prisoner_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Escort prisoner to %objective% about %days% to the %direction%"
-        ru = ""
+        ru = "Сопроводить пленника в %objective% примерно через %days% к %direction%"
     }
     // context: legend_barbarian_prisoner_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Provisions for the way are provided to your men"
-        ru = ""
+        ru = "Вашим людям выдают провиант на дорогу"
     }
     // context: legend_barbarian_prisoner_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Provisions for the journey are provided to your mercenaries"
-        ru = ""
+        ru = "Вашим наёмникам выдают провиант на путешествие"
     }
     // context: legend_barbarian_prisoner_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Destroy camp of prisoner's enemies"
-        ru = ""
+        ru = "Уничтожить лагерь врагов пленника"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_100.png[/img] {%employer%'s crosses his arms and purses his lips.%SPEECH_ON%Ordinarily I wouldn't ask some sellswords to guard a caravan, but my usual crew is a little out of it - sickness, drunkenness, licentiousness... I think you understand. What's important is that I have important cargo going to %objective% about %days% to the %direction% and I need someone watching it... someone specialized in that sort of 'cargo'. I've heard your particular company has 'individuals' that are skilled in handling savages. The mountain of muscles in my dungeon is the most wanted bastard in %objective%. Rumor is they killed a whole patrol with their bare hands...but come, let's not dwell on those grisly details. Are you interested or not?%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_100.png[/img] {%employer% скрещивает руки и поджимает губы.%SPEECH_ON%Обычно я не прошу наёмников охранять караван, но моя обычная команда слегка не в форме — болезни, пьянство, распутство... Думаю, вы понимаете. Важно то, что у меня есть ценный груз, идущий в %objective% примерно через %days% к %direction%, и мне нужны люди, которые присмотрят за ним... специалисты по такому 'грузу'. Я слышал, в вашей компании есть 'личности', умеющие обращаться с дикарями. Гора мышц в моей темнице — самый разыскиваемый ублюдок в %objective%. Говорят, они голыми руками убили целый патруль... но полно, не будем задерживаться на этих жутких подробностях. Вам интересно или нет?%SPEECH_OFF% }"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Let's talk money. | How many crowns are we talking about? | What does it pay?}"
-        ru = ""
+        ru = "{Давайте поговорим о деньгах. | О скольких кронах идёт речь? | Сколько за это платят?}"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Not interested. | This is not the kind of work we're looking for.}"
-        ru = ""
+        ru = "{Не заинтересованы. | Это не та работа, которую мы ищем.}"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Title
     {
         en = "At %objective%"
-        ru = ""
+        ru = "В %objective%"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_65.png[/img] {You've made it, having delivered the prison cart just as you promised %employer% you would. The caravan leader claims the reward for the criminal you delivered, and quickly hands over most of it. The sight of a monstrous savage beast finally in chains causes noticeable joy and relief to the local populace of %objective%. You wonder whether to stay around for a while to enjoy the show scheduled for tomorrow, but the common folk across streets have already started celebrating. Either way the job is done, the reward is paid and you can move out at any time.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_65.png[/img] {Вы добрались, доставив тюремную повозку точно так, как обещали %employer%. Предводитель каравана забирает награду за преступника, которого вы доставили, и быстро отдаёт вам большую её часть. Вид чудовищного дикаря, наконец закованного в цепи, вызывает заметную радость и облегчение у местных жителей %objective%. Вы размышляете, не задержаться ли, чтобы посмотреть на представление, назначенное на завтра, но простой люд на улицах уже начал праздновать. Так или иначе, работа выполнена, награда выплачена, и вы можете выдвигаться в любое время.}"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Protected a prisoner wagon as promised"
-        ru = ""
+        ru = "Защитил тюремную повозку, как обещал"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().start.List.push().text
     {
-        // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]" + money + "[/color] Crowns."
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]<money>[/color] Crowns."
-        ru = ""
+        en = "You gain [color=<color:word>]<money:val>[/color] Crowns."
+        ru = "Вы получаете [color=<color>]<money>[/color] крон."
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_145.png[/img] {This battle was more bloody than the usual skirmishes your men are involved in. %randombrother% looks over wounded companions. %randombrother2% inspects the prison cart to ensure the recent encounter left it in a decent condition to resume the journey, then approaches you. %SPEECH_ON%These barbarians were serious business, cap - that big brute we have in custody must be someone important. Maybe… I don't know boss… but maybe let's see what the prisoner has to say? This might be their king or some kind of famed warrior! Who cares about %employer%'s opinion on the matter? We got paid already and I don't think we'll find any more crowns waiting for us in %objective%.%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_145.png[/img] {Это сражение было куда кровавее обычных стычек, в которых участвуют ваши люди. %randombrother% осматривает раненых товарищей. %randombrother2% проверяет тюремную повозку, чтобы убедиться, что после недавней схватки она в достаточно приличном состоянии, чтобы продолжить путь, затем подходит к вам. %SPEECH_ON%Эти варвары — серьёзные ребята, капитан; тот здоровенный детина у нас под стражей наверняка кто-то важный. Может... не знаю, босс... но, может, послушаем, что скажет пленник? Возможно, это их король или какой-нибудь знаменитый воин! Кого волнует мнение %employer% на этот счёт? Нам уже заплатили, и не думаю, что в %objective% нас ждут ещё кроны.%SPEECH_OFF% }"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "No. Execution is only solution to the crimes of this savage! (Increase Moral Reputation)"
-        ru = ""
+        ru = "Нет. Казнь — единственное решение за преступления этого дикаря! (Повышает репутацию)"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Good idea. Let's speak with the prisoner. (Decrease Moral Reputation)"
-        ru = ""
+        ru = "Хорошая мысль. Давайте поговорим с пленником. (Снижает репутацию)"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_139.png[/img] {Those of the company who are still strong enough to fight gather around the wagon. %randombrother% holds a weapon tight, ready to strike if need be. As you approach, the presence of the half naked northerner grows more and more menacing. What is left of %employer%'s men are upset about this but after the recent battle they aren't looking for another fight. Finally the prisoner speaks. %SPEECH_ON%HAHA!! That was an impressive brawl! I didn't expect you'd manage to kill them all. A few, maybe, but here I thought I'd have to deal with the bulk of them myself, and I nary lifted a finger! Ha!%SPEECH_OFF%Seeing the surprise on your face, the barbarian raises an eyebrow and explains.%SPEECH_ON%You look surprised. Did you think those curs were here to rescue me? No, those were my enemies - and I assure you, there are more of them, and deadlier ones too. Still, killing these warriors was proof you're not just a bunch of milk drinking rabble like these so-called 'nobles'.%SPEECH_OFF%The barbarian pauses, spits, eyes your for a moment longer. They continue.%SPEECH_ON%I have a score to settle with the chieftain of Reaver's Hold. Kill the guards. Free me. Take me there. It will be a worthy battle against real warriors, not some piddling skirmish surrounded by a bunch of fops in fancy armor. The chieftain is my kill, but the rest are fair game. You do that, and I'd consider it an honor to join your band. What say you?%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_139.png[/img] {Те из компании, кто ещё достаточно силён, чтобы сражаться, собираются вокруг повозки. %randombrother% крепко сжимает оружие, готовый ударить при необходимости. Когда вы приближаетесь, присутствие полуголого северянина становится всё более зловещим. Оставшиеся люди %employer% недовольны этим, но после недавней битвы они не ищут новой драки. Наконец пленник заговаривает. %SPEECH_ON%ХА-ХА!! Вот это была впечатляющая потасовка! Не ожидал, что вы сумеете перебить их всех. Парочку — может быть, но я-то думал, что большую часть придётся уложить самому, а я и пальцем не пошевелил! Ха!%SPEECH_OFF%Увидев удивление на вашем лице, варвар поднимает бровь и поясняет.%SPEECH_ON%Ты выглядишь удивлённым. Думал, эти псы пришли меня спасти? Нет, это были мои враги — и уверяю тебя, их ещё больше, и есть среди них пострашнее. И всё же, убив этих воинов, вы доказали, что не просто сброд, пьющий молоко, вроде этих так называемых 'дворян'.%SPEECH_OFF%Варвар замолкает, сплёвывает и ещё мгновение изучает вас взглядом. Затем продолжает.%SPEECH_ON%У меня счёт к вождю Крепости Разорителей. Убейте стражу. Освободите меня. Отведите туда. Это будет достойная битва против настоящих воинов, а не жалкая стычка посреди толпы щёголей в богатых доспехах. Вождь — моя добыча, а остальные — честная игра. Сделаете это — и я почту за честь присоединиться к вашей банде. Что скажете?%SPEECH_OFF% }"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Back to the cage! (Increase Moral Reputation)"
-        ru = ""
+        ru = "Обратно в клетку! (Повышает репутацию)"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Very well, you have a deal. (Decrease Moral Reputation)"
-        ru = ""
+        ru = "Что ж, договорились. (Снижает репутацию)"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Failed to protect a prisoner wagon"
-        ru = ""
+        ru = "Не удалось защитить тюремную повозку"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Title
     {
         en = "Retreat..."
-        ru = ""
+        ru = "Отступление..."
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_60.png[/img] {The prison cart is opened. There is no sight of the prisoner anywhere. You failed.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_60.png[/img] {Тюремную повозку открывают. Пленника нигде не видно. Вы потерпели неудачу.}"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Darn it!"
-        ru = ""
+        ru = "Чёрт возьми!"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Title
     {
         en = "After the battle"
-        ru = ""
+        ru = "После битвы"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_145.png[/img] {The battle was hard fought, but you prevailed. Your mercenaries finish all those who have not reached the afterlife yet. As the plundering begins, the barbarian who convinced you to betray %employer% emerges victorious from the chieftain's hut, carrying a helmet with a bloody head still inside it. A fancy helm - too fancy for ordinary barbarians. The warrior tosses the gruesome trophy to your feet. The helm slips off and rolls aside, leaving the bloody stump facing up at you. From the wound you can tell the head was not cut off with a weapon, but ripped off by hand.%SPEECH_ON%I am done here. I hope I can count on you to find better challenges for me than this.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_145.png[/img] {Битва была тяжёлой, но вы одолели. Ваши наёмники добивают всех, кто ещё не отправился в загробный мир. Когда начинается грабёж, варвар, убедивший вас предать %employer%, выходит победителем из хижины вождя, неся шлем с всё ещё находящейся внутри окровавленной головой. Роскошный шлем — слишком роскошный для обычных варваров. Воин швыряет жуткий трофей к вашим ногам. Шлем соскальзывает и откатывается в сторону, а окровавленный обрубок остаётся лежать перед вами. По ране видно, что голову оторвали не оружием, а голыми руками.%SPEECH_ON%С меня здесь довольно. Надеюсь, вы найдёте для меня вызовы получше этого.%SPEECH_OFF%}"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().start.Options.push().Text
     {
         en = "We can't hire you."
-        ru = ""
+        ru = "Мы не можем вас нанять."
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().start.Options.push().Text
     {
         en = "You better be worth it."
-        ru = ""
+        ru = "Лучше бы вам стоить этих денег."
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().start.Options.push().getResult
     // en = "Hired"  // внутренний ключ
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_139.png[/img]An outstanding capacity for violence is well-suited to a mercenary band. You agree to take the freed prisoner on."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_139.png[/img]Выдающиеся способности к насилию отлично подходят наёмному отряду. Вы соглашаетесь принять освобождённого пленника."
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Welcome to the company."
-        ru = ""
+        ru = "Добро пожаловать в компанию."
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().start.Contract.m.Dude.setTitle()
     {
         en = "the Beast"
-        ru = ""
+        ru = "Зверь"
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().start.Contract.m.Dude.getBackground().m.RawDescription
     {
         en = "%name% was 'saved' by you from execution. You decided that this killing machine is a worthy acquisition, ignoring the fact it is also the most wanted criminal in the north."
-        ru = ""
+        ru = "%name% был 'спасён' вами от казни. Вы решили, что эта машина для убийств — ценное приобретение, не обратив внимания на то, что он также самый разыскиваемый преступник на севере."
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().start.Contract.m.Dude.getBackground().m.RawDescription
     {
         en = "%name% was 'saved' by you from a death sentence. Recruiting this savage barbarian has put you in bad terms with the nobles of the north."
-        ru = ""
+        ru = "%name% был 'спасён' вами от смертного приговора. Наём этого дикого варвара испортил ваши отношения со знатью севера."
     }
     // context: legend_barbarian_prisoner_contract.spawnEnemies.party.::World.FactionManager.getFactionOfType(::Const.FactionType.Barbarians).spawnEntity()
     {
         en = "Barbarian Retaliation"
-        ru = ""
+        ru = "Ответный удар варваров"
     }
     // context: legend_barbarian_prisoner_contract.spawnEnemies.party.setDescription()
     {
         en = "These savages would like to have their buddy back."
-        ru = ""
+        ru = "Эти дикари хотели бы вернуть своего дружка."
     }
     // context: legend_barbarian_prisoner_contract.spawnCaravan.party.faction.spawnEntity()
     {
         en = "Escort Caravan"
-        ru = ""
+        ru = "Караван под охраной"
     }
     // context: legend_barbarian_prisoner_contract.spawnCaravan.party.setDescription()
     {
-        // party.setDescription("A prison cart from " + this.m.Home.getName() + " that is transporting a dangerous barbarian.");
         mode = "pattern"
-        en = "A prison cart from <this.m.Home.getName()> that is transporting a dangerous barbarian."
-        ru = ""
+        en = "A prison cart from <home:str> that is transporting a dangerous barbarian."
+        ru = "Тюремная повозка из <home>, перевозящая опасного варвара."
     }
     // context: legend_barbarian_prisoner_contract.onPrepareVariables._vars.push()
-    {
-        en = "objective"
-        ru = ""
-    }
+    // en = "objective"  // имя переменной шаблона контракта (не отображается)
     // context: legend_barbarian_prisoner_contract.onPrepareVariables._vars.push()
     {
         // days <= 1 ? "a day" : days + " days"
         en = "a day"
-        ru = ""
+        ru = "один день"
     }
     // FILE: scripts\contracts\contracts\legend_camp_legion_defend_cemetery_contract.nut
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().create.m.Name
@@ -73285,94 +73278,93 @@ local pairs = [
     // context: legend_hunting_greenwood_schrats_contract.create.m.Name
     {
         en = "The Heart of the Woods (Legendary)"
-        ru = ""
+        ru = "Сердце леса (Легендарный)"
     }
     // context: legend_hunting_greenwood_schrats_contract.create.m.DescriptionTemplates
     {
         en = "They say that Schrats are the lost souls of the forest, yet this contract sounds like something more. Something far older, something far more terrible."
-        ru = ""
+        ru = "Говорят, лешие — заблудшие души леса, но этот контракт звучит как нечто большее. Нечто гораздо более древнее, нечто гораздо более ужасное."
     }
     // context: legend_hunting_greenwood_schrats_contract.create.m.DescriptionTemplates
     {
         en = "A malevolent presence lurks in the heart of the forest, its dark aura spreading like a poison through the trees and soil."
-        ru = ""
+        ru = "В сердце леса таится злобная сила, её тёмная аура расползается, словно яд, по деревьям и почве."
     }
     // context: legend_hunting_greenwood_schrats_contract.create.m.DescriptionTemplates
     {
         en = "Some locals talk about the heart of the forest is if it were alive, or perhaps a deity to be worshiped."
-        ru = ""
+        ru = "Некоторые местные говорят о сердце леса так, будто оно живо или, быть может, является божеством, которому следует поклоняться."
     }
     // context: legend_hunting_greenwood_schrats_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
-        // "Hunt down what kills people in the woods around " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Hunt down what kills people in the woods around <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Hunt down what kills people in the woods around <home:str>"
+        ru = "Выследить того, кто убивает людей в лесах вокруг <home>"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{ %employer% greets you at the front door of his keep and invites you in. %SPEECH_ON%We're glad you could come trapper. When I received word there was a Schrat hunter in town I sent for you at once. Folks keep going missing in the woods and I've no recourse in getting them back. I've heard tales of trees on the move before, but this time is worse. We sent axemen in to take out the treemen before, but these ones just will not stay dead. They seem to glow with a life force, and each swing of our axes just makes these trees grow stronger. I understand you have fought them before, and I am sure your axes are sharp, but this contract is different. If you manage to return with your life, and without theirs, I will reward you handsomely for your efforts.%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{ %employer% встречает вас у главных ворот своей крепости и приглашает внутрь. %SPEECH_ON%Рады, что вы пришли, охотник. Когда до меня дошла весть, что в городе есть истребитель леших, я тотчас послал за вами. Люди продолжают пропадать в лесу, а у меня нет способа вернуть их. Я слышал сказки о ходячих деревьях и раньше, но на этот раз всё хуже. Мы уже посылали дровосеков разделаться с древолюдьми, но эти просто не желают оставаться мёртвыми. Кажется, они светятся жизненной силой, и каждый удар наших топоров делает эти деревья только сильнее. Я знаю, вам уже доводилось сражаться с ними, и уверен, ваши топоры остры, но этот контракт особый. Если вам удастся вернуться живым и без них, я щедро вознагражу ваши старания.%SPEECH_OFF% }"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Interested for sure. | Let's talk pay. | Let's talk crowns. | This is going to cost you. | A wild chase through the forest, then? Count me in. | The %companyname% can help, for the right price.}"
-        ru = ""
+        ru = "{Определённо заинтересованы. | Давайте обсудим оплату. | Давайте поговорим о кронах. | Это вам дорого обойдётся. | Значит, дикая погоня по лесу? Я в деле. | %companyname% может помочь за подходящую цену.}"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{This doesn't sound like our kind of work. | This sounds too dangerous. | I don't think so. | I say no. We are mercenaries, not lumberjacks.}"
-        ru = ""
+        ru = "{Это не похоже на нашу работу. | Звучит слишком опасно. | Не думаю. | Я говорю нет. Мы наёмники, а не дровосеки.}"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_128.png[/img]{As you trek through the woods, you begin to notice strange details. The plants here seem to be more vibrant and alive than in any forest you've seen. The forest floor is lush with clover and moss, a wild variety of flowers fill the air with their scent. Thick clouds of insects hang in the air, and everywhere you see animals running into the undergrowth. Something powerful has stirred the life force of the woods, and your men are very clearly intruders on the life filled wilderness. Knowing you are hunting trees, you treat each branch and root with suspicion, even the smallest sapling could turn against you at any moment. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_128.png[/img]{Пока вы пробираетесь через лес, начинаете замечать странные подробности. Растения здесь, кажется, ярче и живее, чем в любом лесу, который вы видели. Лесная подстилка пышет клевером и мхом, дикое разнообразие цветов наполняет воздух ароматом. В воздухе висят густые тучи насекомых, и повсюду животные убегают в подлесок. Нечто могущественное всколыхнуло жизненную силу леса, и ваши люди явно чужаки в этой полной жизни глуши. Зная, что охотитесь на деревья, вы с подозрением относитесь к каждой ветке и корню: даже самый маленький росток может в любой миг ополчиться против вас. }"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Watch where you step."
-        ru = ""
+        ru = "Смотрите под ноги."
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_heartwood.png[/img]{The undergrowth has grown thick and hard to walk through, a tangle of roots, vines and branches. Your men hack through the wood, sending shudders reverberating through the forest and birds squaking off into the air. Suddenly one of the branches rears back as you strike it in half. The leafy bough pulls away as a nearby trunk turns to face you, revealing a glowing face made from the gnarled burls of wood. The eyes seem to dance with a playful green fire and its other branches turn towards you, ready to strike. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_heartwood.png[/img]{Подлесок разросся густо, сквозь него трудно идти — сплетение корней, лиан и ветвей. Ваши люди прорубаются сквозь чащу, отчего по лесу разносится дрожь, а птицы с криком взмывают в воздух. Внезапно одна из ветвей отпрядывает, когда вы разрубаете её пополам. Ветвистая крона отходит в сторону, а ближайший ствол поворачивается к вам, открывая светящееся лицо из корявых древесных наростов. Глаза, кажется, танцуют игривым зелёным огнём, и остальные ветви обращаются к вам, готовые ударить. }"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_heartwood_ritual.png[/img]{You spot pairs of green eyes glowing in the distance. No doubt a sight of the schrats themselves, and so you order your men to clamber toward them quietly.\n\nCresting a hill you find the trunk of one tree is surrounded by a group of beautiful women. They have laid out offerings before the tree, taken off their clothes and they are chanting softly while dancing naked in the dappled light filtering through the canopy. Your arrival has not gone unnoticed as the schrat leans forward with a seemingly ancient crooning. The women at its root turn and hiss insults at you, schriveling into hags as they shout. You're not sure what to make of such arboreal allegiance, but those hags will die at the feet of %companyname% .}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_heartwood_ritual.png[/img]{Вы замечаете пары зелёных глаз, светящихся вдалеке. Несомненно, это сами лешие, и потому вы велите людям тихо подбираться к ним.\n\nВзобравшись на холм, вы видите, что ствол одного дерева окружён группой прекрасных женщин. Перед деревом они разложили дары, сняли одежду и тихо распевают, танцуя нагишом в пятнистом свете, пробивающемся сквозь кроны. Ваше появление не осталось незамеченным: леший наклоняется вперёд с каким-то древним напевом. Женщины у его корней оборачиваются и с шипением осыпают вас оскорблениями, съёживаясь в карг, пока кричат. Вы не знаете, что и думать о такой древесной преданности, но эти карги умрут у ног %companyname% .}"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_heartwood_dead.png[/img]{The schrats are slain, their arboreal remains now resembling little more than ordinary trees. You carve trophies and evidence for a return to %employer%. | You stare at a felled tree and then at a felled schrat. Between the two you see almost no difference, which makes you ponder about all those supposedly dead trees you've been hopping over your whole life. Not one to dwell on such matters, you order the company take trophies as proof of the battle and ready a return to %employer%. | The schrats are felled, each draped against the rest of the forest foliage like brawlers resting between rounds. You walk up beneath the roots of one and get a good look at it, but now it appears no different than any other tree around. You order the company to take what trophies they can to show %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_heartwood_dead.png[/img]{Лешие повержены, и их древесные останки теперь похожи разве что на обычные деревья. Вы вырезаете трофеи и доказательства для возвращения к %employer%. | Вы смотрите на поваленное дерево, а затем на поверженного лешего. Между ними почти нет разницы, и вы задумываетесь обо всех тех якобы мёртвых деревьях, через которые перешагивали всю жизнь. Не склонный задерживаться на таких мыслях, вы велите компании взять трофеи в доказательство битвы и готовиться к возвращению к %employer%. | Лешие повержены, и каждый из них привалился к остальной лесной листве, словно борец, отдыхающий между раундами. Вы подходите под корни одного из них и хорошенько его разглядываете, но теперь он ничем не отличается от любого другого дерева вокруг. Вы велите компании взять какие удастся трофеи в доказательство для %employer%.}"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_heartwood_dead.png[/img]{As you are departing the battlefield, %randombrother% remarks that the surrounding area looks rather ripe. You turn around to see that he is indeed correct: a beautiful crop of trees served host to the schrats, presumably chosen for good reason. And if the schrats took it for a good home, then it surely means the wood is very fine. You order the men to make use of this quality glade and chop as many trees down as time and energy permits. The harvested timber is very fine indeed.\n\n It begins to rain as you depart the impromptu lumbermill.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_heartwood_dead.png[/img]{Покидая поле боя, %randombrother% замечает, что окрестности выглядят довольно спелыми. Вы оборачиваетесь и убеждаетесь, что он прав: прекрасная роща служила пристанищем лешим и, вероятно, выбрана неспроста. А если лешие сочли её хорошим домом, значит, древесина здесь и вправду отличная. Вы велите людям воспользоваться этой славной поляной и срубить столько деревьев, сколько позволят время и силы. Заготовленный лес и впрямь превосходен.\n\n Начинается дождь, когда вы покидаете импровизированную лесопилку.}"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_heartwood_dead.png[/img]{Just as you are departing, a glint catches your eye. You turn around and come to one of the schrats' trunk. An axe is embedded in the wood. Moss has long since overgrown the handle, and yet the metal of the tool is without error, not a smidge of rust upon it. Scraping the moss away, you uncover wooden fingertips still at full grip. Tracing the fingers ends at the tree trunk where the wrist becomes a vein of wood. You follow that along to a wooden face with a twisted maw, like a face of brown wax melted by time alone. The frame of a helmet twists around the face and there's a chest plate cresting below like the reservoir of a deerchaser.\n\nYou shake your head and retrieve the axe, breaking it free and throwing the wooden fingers off its handle. The misshapen face blankly observes your theft, its stare preserved in the very annihilation from which it is eons removed. You do not dwell on the sight and return to the company with the axe.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_heartwood_dead.png[/img]{Когда вы уже уходите, ваш взгляд привлекает блеск. Вы оборачиваетесь и подходите к стволу одного из леших. В дерево вонзён топор. Мох давно покрыл рукоять, но сам металл безупречен — ни единой ржавой точки. Счищая мох, вы обнаруживаете деревянные кончики пальцев, всё ещё крепко сжимающие рукоять. Если проследить за пальцами, они уходят в ствол, где запястье превращается в древесную жилу. Вы следуете по ней к деревянному лицу с перекошенной пастью, словно из коричневого воска, растопленного одним лишь временем. Вокруг лица обвивает каркас шлема, а ниже выдаётся вперёд нагрудник, похожий на резервуар оленелова.\n\nВы качаете головой и вытаскиваете топор, высвобождая его и сбрасывая с рукояти деревянные пальцы. Уродливое лицо безучастно наблюдает за вашей кражей; его взгляд застыл в самом уничтожении, отделённом от него эпохами. Вы не задерживаетесь на этом зрелище и возвращаетесь к компании с топором.}"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_85.png[/img]{As you carry the still pulsating schrat head into town, a crowd begins to form around you. Children run up to touch the head, one reaches out to touch and a thorn grows out to meet their finger. The heartwood is not yet fully dead, and seems to regrow where you strike it, perhaps there is some way to make use of this endless regrowth.  Just then %employer% pushes their way through the crowd and cries out %SPEECH_ON% Huzzah! Our heroes have slain the wood spirits and avenged our fallen family. Bring them food and wine, tend their wounds, start the music, tonight we feast!%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_85.png[/img]{Когда вы несёте в город всё ещё пульсирующую голову лешего, вокруг вас начинает собираться толпа. Дети подбегают потрогать голову; один протягивает руку, и навстречу его пальцу вырастает шип. Сердцевина дерева ещё не умерла окончательно и, кажется, отрастает заново там, где вы её рубите; быть может, этому бесконечному отрастанию найдётся применение.  В этот миг %employer% пробирается сквозь толпу и восклицает: %SPEECH_ON%Ура! Наши герои убили лесных духов и отомстили за нашу павшую семью. Несите им еду и вино, перевяжите раны, заводите музыку — сегодня мы пируем!%SPEECH_OFF%}"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of living trees"
-        ru = ""
+        ru = "Избавил город от живых деревьев"
     }
     // context: legend_hunting_greenwood_schrats_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Killed the heart of the forest"
-        ru = ""
+        ru = "Убил сердце леса"
     }
     // FILE: scripts\contracts\contracts\legend_hunting_mummies_contract.nut
     // context: legend_hunting_mummies_contract.create.m.Name
@@ -73961,137 +73953,136 @@ local pairs = [
     // context: legend_hunting_white_direwolf_contract.create.m.Name
     {
         en = "Hunting the White Wolf (Legendary)"
-        ru = ""
+        ru = "Охота на Белого Волка (Легендарный)"
     }
     // context: legend_hunting_white_direwolf_contract.create.m.DescriptionTemplates
     {
         en = "Northern tribal folklore speaks of the White Wolves, beings of pure malice who will one day devour both men and gods alike."
-        ru = ""
+        ru = "Северный племенной фольклор говорит о Белых Волках — существах чистой злобы, которые однажды пожрут и людей, и богов."
     }
     // context: legend_hunting_white_direwolf_contract.create.m.DescriptionTemplates
     {
         en = "Many consider white wolves to be myth, a campfire tale of the supernatural to scare new travelers with."
-        ru = ""
+        ru = "Многие считают белых волков вымыслом — страшной сказкой у костра, которой пугают новых путников."
     }
     // context: legend_hunting_white_direwolf_contract.create.m.DescriptionTemplates
     {
         en = "In traditional folklore tales, white wolves are always supernatural beings who herald doom."
-        ru = ""
+        ru = "В традиционных фольклорных сказаниях белые волки всегда сверхъестественные существа, предвещающие гибель."
     }
     // context: legend_hunting_white_direwolf_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
-        // "Hunt down the White Wolf around " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Hunt down the White Wolf around <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Hunt down the White Wolf around <home:str>"
+        ru = "Выследить Белого Волка в окрестностях <home>"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{When you arrive at %employer%'s keep the sky is dark and the mood is ominous, you hear howling in the distance. The populace is on edge and everyone keeps looking over their shoulders for an unseen assailant.%SPEECH_ON%Thank the gods you came!%SPEECH_OFF% A booming voice echoes around the courtyard and a man in resplendent finery claps his hands together as he shuffles down the stairs towards you %SPEECH_ON%The wolves are at our door, without a word of a lie. They grow bolder by the day, just this morning one crept into the town and took off with a toddler. Her mother is distraught and the villagers are terrified, they demanded I do something. I have already sent half my men out, but only a handful have returned, each burdened with having seen their friends feasted upon.%SPEECH_OFF% %employer% quietens his voice, only now realising the whole town is listening in. %SPEECH_ON%I know you have fought wolves before sellsword, but these are different. They are led by the king of the wolves, the legendary white wolf himself. He is huge, vicious, and cunning beyond measure. Each week he gathers more wolf packs under his rule, driving them into a rabid fervor while orchestrating their campaign of terror. %SPEECH_OFF% %employer% looks around sheepishly, as if scared his words are about to manifest in flesh. %SPEECH_ON% A task like this can not be entered into lightly, others have tried and failed, the reward has grown large. If you should succeed, you will be rich my friend. Are you up to the deed?%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{Когда вы прибываете в крепость %employer%, небо тёмное, а обстановка зловещая; вдалеке слышится вой. Народ встревожен, и все то и дело оглядываются через плечо в поисках невидимого врага.%SPEECH_ON%Хвала богам, что вы пришли!%SPEECH_OFF% Над двором разносится гулкий голос, и человек в роскошных одеждах хлопает в ладоши, спускаясь по ступеням к вам. %SPEECH_ON%Волки у наших дверей, ни слова лжи. С каждым днём они наглеют; только сегодня утром один забрался в город и утащил малышку. Её мать вне себя, а селяне в ужасе — они требуют, чтобы я что-то сделал. Я уже отправил половину своих людей, но вернулись лишь немногие, и каждый сломлен тем, что видел, как их друзей пожирали.%SPEECH_OFF% %employer% понижает голос, только теперь понимая, что весь город слушает. %SPEECH_ON%Я знаю, вам доводилось сражаться с волками, наёмник, но эти — другие. Их ведёт король волков, сам легендарный белый волк. Он огромен, свиреп и хитёр сверх всякой меры. Каждую неделю он собирает под своей властью всё новые стаи, доводя их до бешенства и направляя на кампанию ужаса. %SPEECH_OFF% %employer% застенчиво озирается, словно боясь, что его слова вот-вот обретут плоть. %SPEECH_ON% К такому делу нельзя приступать легкомысленно; другие пытались и потерпели неудачу, и награда уже выросла. Если добьётесь успеха, станете богачом, мой друг. Возьмётесь?%SPEECH_OFF% }"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Fighting the king of the wolves won't come cheap. | The %companyname% can help for the right price. | How many crowns are we talking about? | How large is the reward?}"
-        ru = ""
+        ru = "{Битва с королём волков обойдётся недёшево. | %companyname% может помочь за подходящую цену. | О скольких кронах идёт речь? | Насколько велика награда?}"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{This doesn't sound like our kind of work. | This won't be worth the risk. | I won't go off to die like the others}"
-        ru = ""
+        ru = "{Это не похоже на нашу работу. | Это не стоит риска. | Я не пойду умирать, как остальные}"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_75.png[/img]{%randombrother% has been intently scanning for tracks, with an urgency you cannot place. At last he speaks %SPEECH_ON% My grandmother told me stories of the Wolf King when I was a child. She said he is half human from eating human brains, he walks on two legs, wears armor and even understand speech. It was meant to make me do my chores, but it only ever gave me nightmares. He can't be real, can he? %SPEECH_OFF%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_75.png[/img]{%randombrother% сосредоточенно выискивает следы с неведомой вам тревогой. Наконец он заговаривает: %SPEECH_ON% В детстве бабушка рассказывала мне истории о Короле Волков. Она говорила, что он наполовину человек, потому что ел человеческие мозги; он ходит на двух ногах, носит броню и даже понимает речь. Так она заставляла меня делать работу по дому, но мне от этого только снились кошмары. Он ведь не может быть настоящим, правда? %SPEECH_OFF%.}"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "We are about to find out."
-        ru = ""
+        ru = "Сейчас и узнаем."
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_white_wolf.png[/img]{You stop in your tracks, the hairs on the back of your neck bristling. You feel something watching you and turn to see wolves emerging from the tree line at full charge. The Wolf King has found you. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_white_wolf.png[/img]{Вы замираете на месте, волосы на затылке встают дыбом. Вы чувствуете чей-то взгляд, оборачиваетесь и видите волков, вылетающих из-за лесной полосы на полном ходу. Король Волков нашёл вас. }"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/legend_white_wolf.png[/img]{Tracking quietly you come over a small hill and look down on a large group of wolves in a clearing. The wind is on your face, so they have not caught your sent. You crouch low and creep forward to get a better view. To your amazement you see two white wolves. Each is leading a pack, and they are arrayed on either side of the clearing, with the two leaders in the middle. It appears as if some kind of parlay is underway, played out in a complex series of movements, growls and sniffs. Their stances feel as if they may start fighting at any moment, but then after one last sniff they face up, and to your amazement they bow to each other. With that the show is over, and one of the packs turns and leaves.  No sooner has the second pack left, than you notice %shouter% walking down the hill in front of you calmly and deliberately, making no attempt to hide and looking straight at the White Wolf.  }",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_white_wolf.png[/img]{Tracking quietly you come over a small hill and look down on a large group of wolves in a clearing. The wind is on your face, so they have not caught your sent. You crouch low and creep forward to get a better view. To your amazement you see two white wolves. Each is leading a pack, and they are arrayed on either side of the clearing, with the two leaders in the middle. It appears as if some kind of parlay is underway, played out in a complex series of movements, growls and sniffs. Their stances feel as if they may start fighting at any moment, but then after one last sniff they face up, and to your amazement they bow to each other. With that the show is over, and one of the packs turns and leaves.  No sooner has the second pack left, than you notice %shouter% walking down the hill in front of you calmly and deliberately, making no attempt to hide and looking straight at the White Wolf.  }"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_white_wolf.png[/img]{Тихо идя по следу, вы поднимаетесь на небольшой холм и смотрите вниз на большую стаю волков на поляне. Ветер дует вам в лицо, так что они не учуяли ваш запах. Вы пригибаетесь и крадётесь вперёд, чтобы разглядеть лучше. К своему изумлению, вы видите двух белых волков. Каждый ведёт стаю, и они расположились по обе стороны поляны, а двое вожаков — посередине. Похоже, идут некие переговоры, разыгрываемые сложной чередой движений, рычания и обнюхиваний. Их позы таковы, будто они вот-вот начнут драку, но после последнего обнюхивания они встают друг напротив друга и, к вашему изумлению, кланяются. На этом представление окончено, и одна из стай разворачивается и уходит.  Едва вторая стая скрылась, как вы замечаете %shouter%, спокойно и намеренно спускающегося с холма перед вами: он не пытается прятаться и смотрит прямо на Белого Волка.  }"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Options.Text
     {
         // Text = "%shouter% knows how to handle this.",
         mode = "pattern"
         en = "%shouter% knows how to handle this."
-        ru = ""
+        ru = "%shouter% знает, как с этим справиться."
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/legend_white_wolf.png[/img]{Against your better judgment, you let it play out. %shouter% reaches the clearing and then bows down to the ground in front of the white wolf. Unbelievably the white wolf bows as well and the two of them begin growling and sniffing each other. %shouter% lets out a series of crooning hums, like a drawn out melodic growl that seems to entrance the wolves. %shouter% uses the moment of calm to do the most foolhardy thing you have ever seen. %shouter% drops trousers and pisses onto the head of the white wolf. In that moment the whole scene changes, the white wolf rolls onto its back and wimpers, and the rest of the pack turn and disapear into the woods.  }",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_white_wolf.png[/img]{Against your better judgment, you let it play out. %shouter% reaches the clearing and then bows down to the ground in front of the white wolf. Unbelievably the white wolf bows as well and the two of them begin growling and sniffing each other. %shouter% lets out a series of crooning hums, like a drawn out melodic growl that seems to entrance the wolves. %shouter% uses the moment of calm to do the most foolhardy thing you have ever seen. %shouter% drops trousers and pisses onto the head of the white wolf. In that moment the whole scene changes, the white wolf rolls onto its back and wimpers, and the rest of the pack turn and disapear into the woods.  }"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_white_wolf.png[/img]{Вопреки здравому смыслу вы позволяете событиям идти своим чередом. %shouter% доходит до поляны и кланяется до земли перед белым волком. Невероятно, но белый волк тоже кланяется, и они начинают рычать и обнюхивать друг друга. %shouter% издаёт череду певучих звуков, похожих на протяжный мелодичный рык, который, кажется, завораживает волков. %shouter% пользуется мгновением покоя, чтобы сделать самую безрассудную вещь, какую вы когда-либо видели. %shouter% спускает штаны и мочится на голову белого волка. В этот миг вся сцена меняется: белый волк переворачивается на спину и скулит, а остальная стая разворачивается и исчезает в лесу.  }"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "We still need to catch the other wolf"
-        ru = ""
+        ru = "Нам всё ещё нужно поймать другого волка"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().start.Contract.m.Dude.improveMood()
     {
         en = "Managed to tame a white wolf"
-        ru = ""
+        ru = "Сумел приручить белого волка"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/legend_white_wolf.png[/img]{Against your better judgment, you let it play out. %shouter% reaches the edge of the clearing and begins to make some bizarre crooning noises like an injured dog. The white wolf tilts it\'s head for a moment quizically, before letting out a howl and charging towards %shouter%. The wolf grabs %shouter% in its jaws, shakes them viciously before throwing shouter back towards the wolves. If that weren\'t bad enough, just then you notice the other wolf pack returning, it looks like you\'ll be fighting two wolf kings. }",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_white_wolf.png[/img]{Against your better judgment, you let it play out. %shouter% reaches the edge of the clearing and begins to make some bizarre crooning noises like an injured dog. The white wolf tilts it's head for a moment quizically, before letting out a howl and charging towards %shouter%. The wolf grabs %shouter% in its jaws, shakes them viciously before throwing shouter back towards the wolves. If that weren't bad enough, just then you notice the other wolf pack returning, it looks like you'll be fighting two wolf kings. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_white_wolf.png[/img]{Вопреки здравому смыслу вы позволяете событиям идти своим чередом. %shouter% доходит до края поляны и начинает издавать странные певучие звуки, словно раненый пёс. Белый волк на миг озадаченно склоняет голову, а затем издаёт вой и бросается на %shouter%. Волк хватает %shouter% челюстями, яростно трясёт и отбрасывает обратно к волкам. И если это недостаточно плохо, именно тогда вы замечаете, что возвращается другая стая: похоже, вам придётся сражаться с двумя королями волков. }"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().start.Contract.m.Dude.worsenMood()
     {
         en = "Failed to sing to the wolves"
-        ru = ""
+        ru = "Не удалось спеть волкам"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_white_wolf_dead.png[/img]{The white wolf lays mangled, upon a pile of wolf carcasses. You begin skinning the body, that head will make a lovely hat.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_white_wolf_dead.png[/img]{Белый волк лежит изувеченный на груде волчьих туш. Вы начинаете свежевать тушу — из этой головы выйдет прелестная шапка.}"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_white_wolf_dead.png[/img]{With the beasts slain, you take a moment to rest. One of your mercenaries asks you: %SPEECH_ON%So if you just killed the king of the wolves, does that make you the new king?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_white_wolf_dead.png[/img]{Когда твари убиты, вы позволяете себе передохнуть. Один из ваших наёмников спрашивает вас: %SPEECH_ON%Раз вы только что убили короля волков, значит, теперь вы новый король?%SPEECH_OFF%}"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "If only it worked that way"
-        ru = ""
+        ru = "Если бы это так работало"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%employer% seems surprised when you return. %SPEECH_ON%Could it be? Have you slain the White Wolf? %SPEECH_OFF%  You show him the bloody wolf pelt and he stares in disbelief.  %SPEECH_ON% The reign of terror is over! This demands a celebration! Tonight, for the first time in many moons, we shall drink and be merry! %SPEECH_OFF%  He gestures to his servants who cheer as one, then begin tending to your wounds, bringing over drinks, food, and a small chest full of crowns. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{%employer% выглядит удивлённым, когда вы возвращаетесь. %SPEECH_ON%Неужели? Вы убили Белого Волка? %SPEECH_OFF%  Вы показываете ему окровавленную волчью шкуру, и он недоверчиво смотрит на неё.  %SPEECH_ON% Царству ужаса пришёл конец! Это требует празднования! Сегодня, впервые за многие луны, мы будем пить и веселиться! %SPEECH_OFF%  Он подаёт знак слугам; те дружно ликуют, затем начинают обрабатывать ваши раны, принося напитки, еду и небольшой сундук с кронами. }"
     }
     // context: legend_hunting_white_direwolf_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of the white wolf"
-        ru = ""
+        ru = "Избавил город от белого волка"
     }
     // context: legend_hunting_white_direwolf_contract.spawnEnemies.party.::World.FactionManager.getFactionOfType(::Const.FactionType.Beasts).spawnEntity()
     {
         en = "White Wolf Pack"
-        ru = ""
+        ru = "Стая Белого Волка"
     }
     // context: legend_hunting_white_direwolf_contract.spawnEnemies.party.setDescription()
     {
         en = "The wolf pack of the legendary White Wolf."
-        ru = ""
+        ru = "Волчья стая легендарного Белого Волка."
     }
     // FILE: scripts\contracts\contracts\legend_preemptive_beasts_contract.nut
     // context: legend_preemptive_beasts_contract.create.m.Name
