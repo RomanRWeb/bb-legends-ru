@@ -47131,867 +47131,864 @@ local pairs = [
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Rare Coin Collection"
-        ru = ""
+        ru = "Редкая коллекция монет"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ceremonial Staff"
-        ru = ""
+        ru = "Церемониальный посох"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Idol of Fertility"
-        ru = ""
+        ru = "Идол плодородия"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Golden Talisman"
-        ru = ""
+        ru = "Золотой талисман"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Tome of Arcane Knowledge"
-        ru = ""
+        ru = "Том тайных знаний"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ornate Lockbox"
-        ru = ""
+        ru = "Искусная шкатулка"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Demonic Statuette"
-        ru = ""
+        ru = "Демоническая статуэтка"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Crystal Skull"
-        ru = ""
+        ru = "Хрустальный череп"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Golden Goose"
-        ru = ""
+        ru = "Золотой гусь"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Bronze Bust"
-        ru = ""
+        ru = "Бронзовый бюст"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Rune Engraved Chest"
-        ru = ""
+        ru = "Сундук с рунической резьбой"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Silver Bracelet"
-        ru = ""
+        ru = "Серебряный браслет"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Moonstone Circlet"
-        ru = ""
+        ru = "Лунный обруч"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Jewelled Hairbrush"
-        ru = ""
+        ru = "Расчёска с драгоценностями"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Erotic Taxidermy Collection"
-        ru = ""
+        ru = "Эротическая коллекция чучел"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Luxury Stuffed Hyena"
-        ru = ""
+        ru = "Роскошное чучело гиены"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Stollwurm Scales"
-        ru = ""
+        ru = "Чешуя штолльвурма"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ancient Crown"
-        ru = ""
+        ru = "Древняя корона"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Enchanted Dagger"
-        ru = ""
+        ru = "Зачарованный кинжал"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Prized Owlcat"
-        ru = ""
+        ru = "Ценный совокот"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Pedigree Hound"
-        ru = ""
+        ru = "Породистая гончая"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Exotic Hairless Cat"
-        ru = ""
+        ru = "Экзотическая бесшёрстная кошка"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Tattered Warbanner"
-        ru = ""
+        ru = "Изорванное боевое знамя"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Fingerbones of St Cicero"
-        ru = ""
+        ru = "Кости пальцев святого Цицерона"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Famed Butterfly Collection"
-        ru = ""
+        ru = "Знаменитая коллекция бабочек"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Necromancy Amulet"
-        ru = ""
+        ru = "Амулет некромантии"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Monkey Paw"
-        ru = ""
+        ru = "Обезьянья лапа"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Dragon Orb"
-        ru = ""
+        ru = "Драконий шар"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Black Book of Magick"
-        ru = ""
+        ru = "Чёрная книга магии"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Sapphire Brooch"
-        ru = ""
+        ru = "Сапфировая брошь"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Amber Wristguards"
-        ru = ""
+        ru = "Янтарные наручи"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Glass Warbow"
-        ru = ""
+        ru = "Стеклянный боевой лук"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Mechanical Bird"
-        ru = ""
+        ru = "Механическая птица"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Pale Warhorn"
-        ru = ""
+        ru = "Бледный боевой рог"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Leviathan Fang"
-        ru = ""
+        ru = "Клык левиафана"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Exotic Spice Box"
-        ru = ""
+        ru = "Экзотический ящик для пряностей"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Onyx Lifestone"
-        ru = ""
+        ru = "Ониксовый камень жизни"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Chaos Emerald"
-        ru = ""
+        ru = "Изумруд хаоса"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Phoenix Feather"
-        ru = ""
+        ru = "Перо феникса"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ebonwood Harp"
-        ru = ""
+        ru = "Арфа из эбенового дерева"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ice Tribe Flute"
-        ru = ""
+        ru = "Флейта ледяного племени"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Haunted Vase"
-        ru = ""
+        ru = "Проклятая ваза"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Legendary Brandy"
-        ru = ""
+        ru = "Легендарный бренди"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Bad Tempered Parrot"
-        ru = ""
+        ru = "Сварливый попугай"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Crested Signet Ring"
-        ru = ""
+        ru = "Перстень-печатка с гербом"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Blood Chalice"
-        ru = ""
+        ru = "Кровавая чаша"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Moonstone Amulet"
-        ru = ""
+        ru = "Амулет из лунного камня"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Grimoire of the Rat"
-        ru = ""
+        ru = "Гримуар крысы"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Orb of Whispers"
-        ru = ""
+        ru = "Сфера шёпотов"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Antique Book of Bloodlines"
-        ru = ""
+        ru = "Старинная книга родословных"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Embroidered Tapestry"
-        ru = ""
+        ru = "Вышитый гобелен"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Skull of Lady Rosalia"
-        ru = ""
+        ru = "Череп леди Розалии"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Family Portrait"
-        ru = ""
+        ru = "Семейный портрет"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Vintage Wine Collection"
-        ru = ""
+        ru = "Коллекция выдержанных вин"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Golden Snuffbox"
-        ru = ""
+        ru = "Золотая табакерка"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Silver Sword"
-        ru = ""
+        ru = "Серебряный меч"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ancestral Helm"
-        ru = ""
+        ru = "Родовой шлем"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Dragon Tears Elixir"
-        ru = ""
+        ru = "Эликсир драконьих слёз"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Stuffed Bear"
-        ru = ""
+        ru = "Чучело медведя"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Mask of Masquerade"
-        ru = ""
+        ru = "Маскарадная маска"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Forbidden Book Collection"
-        ru = ""
+        ru = "Коллекция запретных книг"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Heraldic Banner"
-        ru = ""
+        ru = "Геральдическое знамя"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Masterpiece Painting"
-        ru = ""
+        ru = "Картина-шедевр"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Lady Gwendoline's OnlyScrolls"
-        ru = ""
+        ru = "Только свитки леди Гвендолин"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Neolithic Pig-Shaped Pot"
-        ru = ""
+        ru = "Неолитический горшок в форме свиньи"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Jewelled Chamber Pot"
-        ru = ""
+        ru = "Ночной горшок, украшенный драгоценностями"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Gold-Plated Chamber Pot with Heraldic Lions"
-        ru = ""
+        ru = "Позолоченный ночной горшок с геральдическими львами"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Fabulous Direwolf Cloak"
-        ru = ""
+        ru = "Великолепный плащ из шкуры лютоволка"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Fashionable Hyena-Fur Waistcoat"
-        ru = ""
+        ru = "Модный жилет из шкуры гиены"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ceremonial Fox-Fur Slippers"
-        ru = ""
+        ru = "Церемониальные тапочки из лисьего меха"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Black Ledger of Coin"
-        ru = ""
+        ru = "Чёрный гроссбух монет"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ser Alric's Signet Ring"
-        ru = ""
+        ru = "Перстень-печатка сира Альрика"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ironbound Chest of Tithes"
-        ru = ""
+        ru = "Окованный железом сундук десятины"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Crimson Banner of Westwatch"
-        ru = ""
+        ru = "Багровое знамя Вествотча"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Guildmaster's Seal"
-        ru = ""
+        ru = "Печать гильдмастера"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "War Medallion"
-        ru = ""
+        ru = "Военный медальон"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Bloodstained Letter"
-        ru = ""
+        ru = "Окровавленное письмо"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ivory Dice"
-        ru = ""
+        ru = "Игральные кости из слоновой кости"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Book of Debts"
-        ru = ""
+        ru = "Книга долгов"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Favorite Hunting Falcon"
-        ru = ""
+        ru = "Любимый охотничий сокол"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Exquisite Pet Peacock"
-        ru = ""
+        ru = "Изысканный ручной павлин"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Tattered Map of the Southern Road"
-        ru = ""
+        ru = "Изорванная карта Южной дороги"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Knight Tournament Spurs"
-        ru = ""
+        ru = "Шпоры рыцарского турнира"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Velvet Hat of Twenty Feathers"
-        ru = ""
+        ru = "Бархатная шляпа с двадцатью перьями"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Gold-Plated Duck Decoy"
-        ru = ""
+        ru = "Позолоченная утиная приманка"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Marble Bust of Himself (twice life-size)"
-        ru = ""
+        ru = "Мраморный бюст его самого (вдвое больше натуральной величины)"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Silver-Filigree Wig Stand"
-        ru = ""
+        ru = "Подставка для парика из серебряной филиграни"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Golden Tournament Goblet"
-        ru = ""
+        ru = "Золотой турнирный кубок"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Engraved Whalebone Snuffbox"
-        ru = ""
+        ru = "Гравированная табакерка из китового уса"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Silken Banner"
-        ru = ""
+        ru = "Шёлковое знамя"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Emerald-Handled Toothpick"
-        ru = ""
+        ru = "Зубочистка с изумрудной рукоятью"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Gilded Astrological Chart"
-        ru = ""
+        ru = "Позолоченная астрологическая карта"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Bronze Indoor Sun-Dial"
-        ru = ""
+        ru = "Бронзовые комнатные солнечные часы"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Decorative Jousting Lance"
-        ru = ""
+        ru = "Декоративное турнирное копьё"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Lady Tilda's Perfume Chest"
-        ru = ""
+        ru = "Сундук с духами леди Тильды"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Lady Helgwyn's Collection of Rare Imported Soaps"
-        ru = ""
+        ru = "Коллекция редких привозных мыл леди Хельгвин"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Personal Portrait of the Late Duchess"
-        ru = ""
+        ru = "Личный портрет покойной герцогини"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "A Nobleman's Guide to Writing Romantic Poetry"
-        ru = ""
+        ru = "Руководство вельможи по сочинению любовной поэзии"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Ornamental Boar Spear"
-        ru = ""
+        ru = "Декоративная рогатина"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Silver-Gilt Chamberstick"
-        ru = ""
+        ru = "Серебряный подсвечник с позолотой"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Antique Rosewood Pipe"
-        ru = ""
+        ru = "Старинная трубка из розового дерева"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Treaty of Shimmerlake"
-        ru = ""
+        ru = "Договор Мерцающего озера"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Folded Letters of Blackmail"
-        ru = ""
+        ru = "Сложенные письма с шантажом"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Crest of Nobility"
-        ru = ""
+        ru = "Дворянский герб"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Last Will and Testament of Dame Hennel"
-        ru = ""
+        ru = "Завещание и последняя воля дамы Хеннел"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Leather-Bound Book of Forgotten Tithes"
-        ru = ""
+        ru = "Книга забытых десятин в кожаном переплёте"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Whispering Locket"
-        ru = ""
+        ru = "Шепчущий медальон"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Polished Riding Spurs"
-        ru = ""
+        ru = "Начищенные шпоры для верховой езды"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Antique Map of Feudal Holdings"
-        ru = ""
+        ru = "Старинная карта феодальных владений"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Highly-polished Brass Armor"
-        ru = ""
+        ru = "Начищенный латунный доспех"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Silver Hunting Horn"
-        ru = ""
+        ru = "Серебряный охотничий рог"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Wax-Sealed Military Orders"
-        ru = ""
+        ru = "Военные приказы с восковой печатью"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Knightly Silk Sash"
-        ru = ""
+        ru = "Рыцарский шёлковый кушак"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Nobleman's Illustrated Guide to Horse Fashion"
-        ru = ""
+        ru = "Иллюстрированное руководство вельможи по конской моде"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Stuffed Weasel, Lord Whiskerford"
-        ru = ""
+        ru = "Чучело ласки, лорд Уискерфорд"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Luxury Monogrammed Bathrobe"
-        ru = ""
+        ru = "Роскошный халат с монограммой"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Wine Bottle of Rare Vintage"
-        ru = ""
+        ru = "Бутылка редкого выдержанного вина"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Arcane Signet"
-        ru = ""
+        ru = "Магический перстень"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Intimate Portrait of a Mistress"
-        ru = ""
+        ru = "Интимный портрет любовницы"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Heirloom Blade"
-        ru = ""
+        ru = "Клинок-наследие"
     }
     // context: return_item_contract.o.m.StolenItemNames
     {
         en = "Gilded Wedding Invitation"
-        ru = ""
+        ru = "Позолоченное свадебное приглашение"
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Brigands have stolen the %s from his lordship. He wants it back.",
         mode = "pattern"
-        en = "Brigands have stolen the %s from his lordship. He wants it back."
-        ru = ""
+        en = "Brigands have stolen the <item:str> from his lordship. He wants it back."
+        ru = "Разбойники украли у его сиятельства ценный предмет: <item>. Он хочет вернуть пропажу."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Some dastards have stolen the famed %s!",
         mode = "pattern"
-        en = "Some dastards have stolen the famed %s!"
-        ru = ""
+        en = "Some dastards have stolen the famed <item:str>!"
+        ru = "Какие-то мерзавцы украли знаменитую реликвию: <item>!"
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Follow the tracks, return the stolen %s.",
         mode = "pattern"
-        en = "Follow the tracks, return the stolen %s."
-        ru = ""
+        en = "Follow the tracks, return the stolen <item:str>."
+        ru = "Идите по следу и верните украденную вещь: <item>."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Thieves have made off with the %s!",
         mode = "pattern"
-        en = "Thieves have made off with the %s!"
-        ru = ""
+        en = "Thieves have made off with the <item:str>!"
+        ru = "Воры унесли ценную вещь: <item>!"
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Devious fraudsters have stolen quite the item from a local lord."
-        ru = ""
+        ru = "Коварные мошенники украли у местного лорда весьма ценную вещь."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Some thieves have stolen the %s from a noble lord, who is frankly astonished at their audacity.",
         mode = "pattern"
-        en = "Some thieves have stolen the %s from a noble lord, who is frankly astonished at their audacity."
-        ru = ""
+        en = "Some thieves have stolen the <item:str> from a noble lord, who is frankly astonished at their audacity."
+        ru = "Какие-то воры украли у знатного лорда ценную вещь: <item> — он, честно говоря, поражён их дерзостью."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "A local lord woke up to find his %s display case was emptier than a bard\'s promise.",
         mode = "pattern"
-        en = "A local lord woke up to find his %s display case was emptier than a bard's promise."
-        ru = ""
+        en = "A local lord woke up to find his <item:str> display case was emptier than a bard's promise."
+        ru = "Местный лорд проснулся и обнаружил, что витрина с его реликвией '<item>' оказалась пустее, чем обещание барда."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "A local lord discovered his cherished %s has vanished after hosting a banquet.",
         mode = "pattern"
-        en = "A local lord discovered his cherished %s has vanished after hosting a banquet."
-        ru = ""
+        en = "A local lord discovered his cherished <item:str> has vanished after hosting a banquet."
+        ru = "Местный лорд обнаружил, что после пира исчезла его любимая вещь: <item>."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "A noble lord is flabbergasted to find his cherished %s missing. He wants it found.",
         mode = "pattern"
-        en = "A noble lord is flabbergasted to find his cherished %s missing. He wants it found."
-        ru = ""
+        en = "A noble lord is flabbergasted to find his cherished <item:str> missing. He wants it found."
+        ru = "Знатный лорд ошеломлён пропажей своей любимой вещи: <item>. Он хочет, чтобы её нашли."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "His wife\'s cherished %s has been stolen. This nobleman needs you to track it down or he\'ll never hear the end of it.",
         mode = "pattern"
-        en = "His wife's cherished %s has been stolen. This nobleman needs you to track it down or he'll never hear the end of it."
-        ru = ""
+        en = "His wife's cherished <item:str> has been stolen. This nobleman needs you to track it down or he'll never hear the end of it."
+        ru = "Украдена любимая вещь его жены: <item>. Этот вельможа хочет, чтобы вы её разыскали, иначе ему до конца дней будут об этом твердить."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Enterprising thieves have made off with the %s, seeking to make a fortune.",
         mode = "pattern"
-        en = "Enterprising thieves have made off with the %s, seeking to make a fortune."
-        ru = ""
+        en = "Enterprising thieves have made off with the <item:str>, seeking to make a fortune."
+        ru = "Предприимчивые воры унесли ценную вещь: <item>, надеясь сколотить состояние."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Some scoundrels have pulled off quite the daring heist of his lordships private quarters."
-        ru = ""
+        ru = "Какие-то мерзавцы совершили дерзкое ограбление личных покоев его сиятельства."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         en = "A most urgent matter concerning his lordships private collection has arisen..."
-        ru = ""
+        ru = "Возникло срочнейшее дело, касающееся личной коллекции его сиятельства..."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "The prized %s has been stolen from his lordship by moonlight. Track down the thief for a reward.",
         mode = "pattern"
-        en = "The prized %s has been stolen from his lordship by moonlight. Track down the thief for a reward."
-        ru = ""
+        en = "The prized <item:str> has been stolen from his lordship by moonlight. Track down the thief for a reward."
+        ru = "Лунной ночью у его сиятельства украли ценную вещь: <item>. Выследите вора и получите награду."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "The %s has been stolen from under the nose of this lordship. Venture forth to reclaim it.",
         mode = "pattern"
-        en = "The %s has been stolen from under the nose of this lordship. Venture forth to reclaim it."
-        ru = ""
+        en = "The <item:str> has been stolen from under the nose of this lordship. Venture forth to reclaim it."
+        ru = "У лорда прямо из-под носа украли ценную вещь: <item>. Отправляйтесь вернуть её."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "A noble lord has what he terms a \'fetch\' quest for you to retrieve his missing %s.",
         mode = "pattern"
-        en = "A noble lord has what he terms a 'fetch' quest for you to retrieve his missing %s."
-        ru = ""
+        en = "A noble lord has what he terms a 'fetch' quest for you to retrieve his missing <item:str>."
+        ru = "Знатный лорд поручает вам то, что сам называет 'поручением принести': нужно вернуть пропавшую вещь: <item>."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Find the thieves, kill them if you want, just bring back the %s.",
         mode = "pattern"
-        en = "Find the thieves, kill them if you want, just bring back the %s."
-        ru = ""
+        en = "Find the thieves, kill them if you want, just bring back the <item:str>."
+        ru = "Найдите воров, можете убить их, если пожелаете, только верните украденное: <item>."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Reclaim the stolen %s before it falls into the wrong hands.",
         mode = "pattern"
-        en = "Reclaim the stolen %s before it falls into the wrong hands."
-        ru = ""
+        en = "Reclaim the stolen <item:str> before it falls into the wrong hands."
+        ru = "Верните похищенную вещь: <item>, прежде чем она попадёт не в те руки."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Hunt down some thieves to claim the reward and gratitude of the local ruler."
-        ru = ""
+        ru = "Выследите воров, чтобы получить награду и благодарность местного правителя."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Recover the stolen %s for his lordship and you may earn his gratitude.",
         mode = "pattern"
-        en = "Recover the stolen %s for his lordship and you may earn his gratitude."
-        ru = ""
+        en = "Recover the stolen <item:str> for his lordship and you may earn his gratitude."
+        ru = "Верните его сиятельству украденную вещь: <item> — и, быть может, заслужите его благодарность."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Track down some local thieves and kill them all to set an example to others."
-        ru = ""
+        ru = "Выследите местных воров и перебейте их всех, чтобы другим неповадно было."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Stealing from nobility is a crime punishable by death. Today you are the appointed executioner."
-        ru = ""
+        ru = "Кража у знати карается смертью. Сегодня вы — назначенный палач."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         en = "Given his dreadful reputation, you are amazed anyone had the stones to steal from his lordship in the first place."
-        ru = ""
+        ru = "Учитывая его ужасную репутацию, вы удивляетесь, как у кого-то вообще хватило духу обокрасть его сиятельство."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         en = "In the name of our lordship, pursue the thieves and reclaim what is rightfully his."
-        ru = ""
+        ru = "Именем его сиятельства преследуйте воров и верните то, что по праву принадлежит ему."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "His lordship\'s honor is at stake! Hunt down the thieves and return the stolen %s swiftly.",
         mode = "pattern"
-        en = "His lordship's honor is at stake! Hunt down the thieves and return the stolen %s swiftly."
-        ru = ""
+        en = "His lordship's honor is at stake! Hunt down the thieves and return the stolen <item:str> swiftly."
+        ru = "На кону честь его сиятельства! Выследите воров и быстро верните украденную вещь: <item>."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Pursue the thieves and recover the stolen %s with utmost haste. Their lives matter not.",
         mode = "pattern"
-        en = "Pursue the thieves and recover the stolen %s with utmost haste. Their lives matter not."
-        ru = ""
+        en = "Pursue the thieves and recover the stolen <item:str> with utmost haste. Their lives matter not."
+        ru = "Преследуйте воров и как можно скорее верните украденную вещь: <item>. Их жизни значения не имеют."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Pursue the footpads and bring back the missing %s directly to his lordship. No-one else.",
         mode = "pattern"
-        en = "Pursue the footpads and bring back the missing %s directly to his lordship. No-one else."
-        ru = ""
+        en = "Pursue the footpads and bring back the missing <item:str> directly to his lordship. No-one else."
+        ru = "Преследуйте разбойников и доставьте пропавшую вещь: <item> прямо его сиятельству. Никому другому."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Track down the thieves and ensure the stolen %s is returned to its rightful owner.",
         mode = "pattern"
-        en = "Track down the thieves and ensure the stolen %s is returned to its rightful owner."
-        ru = ""
+        en = "Track down the thieves and ensure the stolen <item:str> is returned to its rightful owner."
+        ru = "Выследите воров и проследите, чтобы украденная вещь: <item> вернулась к законному владельцу."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Seek out the knaves and restore the stolen %s to the noble lord\'s estate.",
         mode = "pattern"
-        en = "Seek out the knaves and restore the stolen %s to the noble lord's estate."
-        ru = ""
+        en = "Seek out the knaves and restore the stolen <item:str> to the noble lord's estate."
+        ru = "Найдите негодяев и верните украденную вещь: <item> в поместье знатного лорда."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         en = "In service to the local ruler, recover a stolen artifact and kill the thieves responsible."
-        ru = ""
+        ru = "На службе у местного правителя верните украденный артефакт и убейте воров, которые это сделали."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "The %s has been stolen from his lordships chambers!",
         mode = "pattern"
-        en = "The %s has been stolen from his lordships chambers!"
-        ru = ""
+        en = "The <item:str> has been stolen from his lordships chambers!"
+        ru = "Из покоев его сиятельства украдена ценная вещь: <item>!"
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "The local ruler has taken the theft of his %s rather badly. Find and kill everyone involved.",
         mode = "pattern"
-        en = "The local ruler has taken the theft of his %s rather badly. Find and kill everyone involved."
-        ru = ""
+        en = "The local ruler has taken the theft of his <item:str> rather badly. Find and kill everyone involved."
+        ru = "Местный правитель весьма тяжело переживает кражу своей вещи: <item>. Найдите и убейте всех причастных."
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "Those varlets! Those ruffians! Return his lordships %s at once!",
         mode = "pattern"
-        en = "Those varlets! Those ruffians! Return his lordships %s at once!"
-        ru = ""
+        en = "Those varlets! Those ruffians! Return his lordships <item:str> at once!"
+        ru = "Эти негодяи! Эти мерзавцы! Немедленно верните вещь его сиятельства: <item>!"
     }
     // context: return_item_contract.o.create.m.DescriptionTemplates
     {
         // "You had better return the stolen %s, lest his lordships ego never recover."
         mode = "pattern"
-        en = "You had better return the stolen %s, lest his lordships ego never recover."
-        ru = ""
+        en = "You had better return the stolen <item:str>, lest his lordships ego never recover."
+        ru = "Лучше верните украденную вещь: <item>, иначе самолюбие его сиятельства никогда не оправится."
     }
     // context: return_item_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_20.png[/img]{%employer% restlessly walks back and forth while explaining what troubles %them_employer%.%SPEECH_ON%There has been an audacious act of thievery! The despicable brigands stole my %itemLower% which is of immeasurable value to me. I implore you to hunt down those thieves and return that item to me.%SPEECH_OFF%%They_employer% lowers %their_employer% voice to an insisting tone.%SPEECH_ON%Not only will you get paid handsomely, but you would also set the worried minds of the good people of %townname% to rest!%SPEECH_OFF% | %employer%'s reading one of many scrolls. %They_employer% angrily tosses it onto a pile of others.%SPEECH_ON%The people of %townname% are rightfully furious. Do you know a brigand, possibly in league with other vagabonds, managed to steal my %itemLower% from us? That artifact is of immeasurable value to me! And... to the people, of course.%SPEECH_OFF%You shrug.%SPEECH_ON%And you want me to get it back for you?%SPEECH_OFF%The %person_employer% points a finger.%SPEECH_ON%Precisely, smart sellsword! That is exactly what I want you to do. Follow the footprints of thievery and return to me the item which I... the town, rightfully owns!%SPEECH_OFF% | %employer%'s turning an apple in hand. %They_employer% seems frustrated with it, almost as if %they_employer% wishes it were something else like a valuable trinket or perhaps just a tastier fruit.%SPEECH_ON%Have you ever lost something you loved?%SPEECH_OFF%You shrug and answer.%SPEECH_ON%There was this girl...%SPEECH_OFF%The %person_employer% shakes %their_employer% head.%SPEECH_ON%No, not some woman. More important. Because I have! Thieves stole my %itemLower%. How they managed to do get beyond my guards is, well, beyond me. But I know if I set you on them I'll be having what is rightfully mine back where it belongs. Isn't that right? Or have I been mislead as to the quality of your services?%SPEECH_OFF% | A dog is snoring at the feet of %employer%. %They_employer% leans forward to gently pet the hound behind its ears.%SPEECH_ON%I hear you have a nose for finding people, sellsword. For... solving problems.%SPEECH_OFF%You nod. It is true, after all.%SPEECH_ON%Good... good... I have a task for you. A simple one. Something of great value to me has been stolen, my %itemLower%. I need you to track down those who stole it, kill them, obviously, and then bring back the item.%SPEECH_OFF% | A bird is perched on %employer%'s window. The %person_employer%, seated, points at it.%SPEECH_ON%I wonder if that's how they got in. The brigands, I mean. I think they must've snuck through a window and then right back out. That's how they got away with my %itemLower%.%SPEECH_OFF%The %person_employer% slowly rises and stalks across the room. %They_employer% crouches, about ready to pounce on the bird, but the creature scatters before the %person_employer% can so much as flinch.%SPEECH_ON%Damn.%SPEECH_OFF%%They_employer% returns to %their_employer% seat, wiping %their_employer% hands as if %they_employer%'d worked up a sweat during %their_employer% attempted avian ambush.%SPEECH_ON%My task is simple, sellsword. Bring my property back to me. Kill the brigands, too, if you wouldn't mind.%SPEECH_OFF% | Dust covers %employer%'s table, but there is a spot oddly cleaner than the rest. %They_employer% gestures to it.%SPEECH_ON%That's where my %itemLower% used to sit. If you couldn't tell, it's gone.%SPEECH_OFF%You nod. It does appear to be missing.%SPEECH_ON%The thieves who took it should be easy to track down. They're good thinkers in the night, those brigands, but they make mistakes aplenty during the day. Footprints, crowns ill-spent... you should be able to track them down with ease.%SPEECH_OFF%%They_employer% looks at you with a stern eye.%SPEECH_ON%Do you understand, mercenary? I want you to get my property back. I want it placed right where it belongs. And... I want those thieves dead in the mud.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_20.png[/img]{%employer% беспокойно расхаживает взад-вперёд, объясняя, что его тревожит.%SPEECH_ON%Совершена дерзкая кража! Мерзкие разбойники украли мою вещь — %itemLower%, которая представляет для меня неоценимую ценность. Умоляю вас выследить этих воров и вернуть мне её.%SPEECH_OFF%Он понижает голос, и тот звучит настойчиво.%SPEECH_ON%Вам не только щедро заплатят, но вы ещё и успокоите встревоженных добрых жителей %townname%!%SPEECH_OFF% | %employer% читает один из многих свитков. Он сердито швыряет его на кипу других.%SPEECH_ON%Жители %townname% по праву в ярости. Вы знаете, что какой-то разбойник, возможно, в сговоре с другими бродягами, сумел украсть у нас мою вещь — %itemLower%? Этот артефакт представляет для меня неоценимую ценность! И... для народа, разумеется.%SPEECH_OFF%Вы пожимаете плечами.%SPEECH_ON%И вы хотите, чтобы я вернул её вам?%SPEECH_OFF%Он указывает пальцем.%SPEECH_ON%Именно так, смышлёный наёмник! Именно этого я от вас и хочу. Идите по следам воров и верните мне предмет, которым я... то есть город, по праву владеет!%SPEECH_OFF% | %employer% вертит в руке яблоко. Оно его, похоже, раздражает — словно он желал бы, чтобы это была какая-нибудь ценная безделушка или хотя бы фрукт повкуснее.%SPEECH_ON%Вы когда-нибудь теряли то, что любили?%SPEECH_OFF%Вы пожимаете плечами и отвечаете.%SPEECH_ON%Была одна девушка...%SPEECH_OFF%Он качает головой.%SPEECH_ON%Нет, не какая-то женщина. Нечто поважнее. Потому что я потерял! Воры украли мою вещь — %itemLower%. Как им удалось обойти мою стражу — ума не приложу. Но я знаю: если я пущу по их следу вас, то верну то, что по праву принадлежит мне, туда, где оно должно быть. Так ведь? Или меня ввели в заблуждение насчёт качества ваших услуг?%SPEECH_OFF% | У ног %employer% посапывает пёс. Он наклоняется вперёд и ласково почёсывает гончую за ушами.%SPEECH_ON%Говорят, вы умеете вынюхивать людей, наёмник. Ну... решать проблемы.%SPEECH_OFF%Вы киваете. Это правда, в конце концов.%SPEECH_ON%Хорошо... хорошо... У меня есть для вас задание. Простое. У меня украли нечто очень ценное — мою вещь, %itemLower%. Мне нужно, чтобы вы выследили воров, убили их, разумеется, а потом вернули предмет.%SPEECH_OFF% | На окне %employer% сидит птица. Он, не вставая с места, указывает на неё.%SPEECH_ON%Интересно, так ли они пробрались внутрь. Я о разбойниках. Думаю, они, должно быть, пролезли через окно, а потом тем же путём выбрались наружу. Так они и унесли мою вещь — %itemLower%.%SPEECH_OFF%Он медленно поднимается и крадётся через комнату. Приседает, уже готовый броситься на птицу, но та упорхает прежде, чем он успевает хотя бы вздрогнуть.%SPEECH_ON%Проклятье.%SPEECH_OFF%Он возвращается на место, вытирая руки так, словно взмок во время своей попытки птичьей засады.%SPEECH_ON%Задание простое, наёмник. Верните мне мою собственность. И разбойников тоже убейте, если не возражаете.%SPEECH_OFF% | Стол %employer% покрыт пылью, но одно место на нём на удивление чище остальных. Он указывает на него.%SPEECH_ON%Здесь стояла моя вещь — %itemLower%. Если вы не заметили, её нет.%SPEECH_OFF%Вы киваете. Действительно, её как будто не хватает.%SPEECH_ON%Воров, которые её взяли, будет легко выследить. Ночью эти разбойники хорошо соображают, но днём делают немало ошибок. Следы, неразумно потраченные кроны... вы без труда их выследите.%SPEECH_OFF%Он смотрит на вас суровым взглядом.%SPEECH_ON%Понимаете, наёмник? Я хочу, чтобы вы вернули мою собственность. Я хочу, чтобы она лежала ровно там, где ей место. И... я хочу, чтобы эти воры сдохли в грязи.%SPEECH_OFF%}"
     }
     // context: return_item_contract.o.createScreens.s.Options.Text
     {
         en = "I know a good deal when I see one. Hand over the crowns."
-        ru = ""
+        ru = "Я знаю выгодную сделку, когда вижу её. Отдавайте кроны."
     }
     // context: return_item_contract.o.createScreens.s.Options.getResult.updateAchievement()
-    {
-        en = "NeverTrustAMercenary"
-        ru = ""
-    }
+    // en = "NeverTrustAMercenary"  // идентификатор достижения
     // context: return_item_contract.o.createScreens.s.Options.Text
     {
         en = "We're paid %reward_completion% to return it, and that's what we'll do."
-        ru = ""
+        ru = "Нам платят %reward_completion% за то, чтобы вернуть её, и мы так и сделаем."
     }
     // context: return_item_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]{You clean the blood off your sword and then go to retrieve the item. As you bend over to pick it up, you spot a man watching you in the distance. He comes forth, his two hands totemed together with long sleeves.%SPEECH_ON%I see you've killed my benefactor's men.%SPEECH_OFF%Sheathing your sword, you nod at the man. He continues.%SPEECH_ON%My benefactor paid good money for that artifact. It appears those he paid are no longer owed, so maybe I can speak to you directly. I will give you %bribe% crowns for the item.%SPEECH_OFF%That... is a good amount of money. %employer%, however, will not be happy if you decide to accept... | After the battle, a man emerges from a tree line, clapping his hands together.%SPEECH_ON%I paid those men a great deal of crowns, but it appears I should have paid you. And now that all these skeevy brigands are dead, I can!%SPEECH_OFF%You tell the man to get to the point before you run him through with a sword. He gestures toward the artifact.%SPEECH_ON%I'll pay you %bribe% crowns (originally %reward_completion% crowns) for the item. It was what was originally owed to these thieves, plus a little more. What do you say?%SPEECH_OFF%%employer% won't take kindly to your betrayal, but that is a good bit of money... | The battle over, you pick up the %itemLower% and look it over. Was this really worth the lives of so many people?%SPEECH_ON%I know what you're thinking, sellsword.%SPEECH_OFF%The voice breaks in. You draw your sword and aim it at a stranger who has seemingly appeared from nowhere.%SPEECH_ON%You're thinking, what if someone paid good money to steal that there artifact? What if that someone would pay me a good deal of money? Perhaps... more than the man who paid you to retrieve it in the first place.%SPEECH_OFF%You lower your weapon and nod.%SPEECH_ON%An interesting thought.%SPEECH_OFF%The man smiles.%SPEECH_ON%%bribe% crowns (originally %reward_completion% crowns). That's how much I'll give you for it. That was the thieves' share plus extra. A more than fair deal. Of course, your employer will be most unhappy, but... well, that's not my choice to make.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]{Вы стираете кровь с меча и идёте за предметом. Наклоняясь, чтобы поднять его, вы замечаете вдали человека, который наблюдает за вами. Он выходит вперёд, держа руки вместе в длинных рукавах.%SPEECH_ON%Вижу, вы убили людей моего благодетеля.%SPEECH_OFF%Вложив меч в ножны, вы киваете ему. Он продолжает.%SPEECH_ON%Мой благодетель заплатил хорошие деньги за этот артефакт. Похоже, те, кому он платил, больше ничего не получат, так что, возможно, я могу поговорить с вами напрямую. Я дам вам %bribe% крон за этот предмет.%SPEECH_OFF%Это... немалая сумма. Однако %employer% будет недоволен, если вы решите согласиться... | После битвы из-за деревьев выходит человек, хлопая в ладоши.%SPEECH_ON%Я заплатил тем людям немало крон, но, похоже, заплатить следовало вам. И теперь, когда все эти грязные разбойники мертвы, я могу это сделать!%SPEECH_OFF%Вы велите человеку перейти к делу, прежде чем пронзить его мечом. Он указывает на артефакт.%SPEECH_ON%Я заплачу вам %bribe% крон (изначально %reward_completion% крон) за этот предмет. Это то, что причиталось этим ворам, да ещё немного сверху. Что скажете?%SPEECH_OFF%%employer% не оценит вашего предательства, но это немалая сумма... | Бой окончен, вы поднимаете предмет — %itemLower% — и рассматриваете его. Неужели это и вправду стоило стольких жизней?%SPEECH_ON%Я знаю, о чём вы думаете, наёмник.%SPEECH_OFF%Голос вторгается в ваши мысли. Вы обнажаете меч и направляете его на незнакомца, словно возникшего из ниоткуда.%SPEECH_ON%Вы думаете: а что, если кто-то заплатит хорошие деньги, чтобы украсть этот артефакт? Что, если этот кто-то даст мне за него кругленькую сумму? Возможно... больше, чем человек, который заплатил вам за то, чтобы вернуть его.%SPEECH_OFF%Вы опускаете оружие и киваете.%SPEECH_ON%Интересная мысль.%SPEECH_OFF%Мужчина улыбается.%SPEECH_ON%%bribe% крон (изначально %reward_completion% крон). Столько я дам вам за него. Это была доля воров плюс доплата. Более чем честная сделка. Разумеется, ваш наниматель будет крайне недоволен, но... что ж, это не мне решать.%SPEECH_OFF%}"
     }
     // context: return_item_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{The battle over, you retrieve the %itemLower% from the wasted clutches of your enemies and prepare to return to %employer%. %They_employer% will surely be happy to see of your success! | Those who stole the %itemLower% are dead, and thankfully you were able to find the item itself. %employer% will be most pleased with your work here. | Well, you found those responsible for stealing the %itemLower% and put them to the sword. Now you just need to put the %itemLower% back into %employer%'s hands and get your reward! | The battle is done and the %itemLower% was easy to find amongst the corpses of your enemies. You should probably return it to %employer% for your just reward!}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]{Бой окончен, вы забираете %itemLower% из мёртвых рук врагов и готовитесь вернуться к %employer%. Он наверняка будет рад вашим успехам! | Те, кто украл %itemLower%, мертвы, и, к счастью, сам предмет удалось найти. %employer% будет очень доволен вашей работой. | Что ж, вы нашли тех, кто украл %itemLower%, и предали их мечу. Теперь осталось только вернуть %itemLower% в руки %employer% и получить заслуженную награду! | Бой завершён, и %itemLower% легко отыскался среди трупов ваших врагов. Пожалуй, стоит вернуть его %employer%, чтобы получить честно заработанную награду!}"
     }
     // context: return_item_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%employer% takes the %itemLower% from you, hugging it close as though %they_employer%'d retrieved a lost child. %Their_employer% eyes get a little teary just looking at %their_employer% artifact.%SPEECH_ON%Thank you, sellsword. This means a lot to me... I mean, uh, the town. You have our gratitude!%SPEECH_OFF%%They_employer% pauses as you stare at %them_employer%. %Their_employer% eyes bounce to a corner of the room.%SPEECH_ON%Our... gratitude, sellsword...%SPEECH_OFF%A large wooden chest is opened by a guard. You count the crowns and go. | When you return to %employer%, %they_employer% is playing with a bird in a cage.%SPEECH_ON%Ah, the sellsword returns... and?%SPEECH_OFF%You hold up the artifact and then set it on %their_employer% desk. %They_employer% takes it, turns it, nods, then puts it away.%SPEECH_ON%Excellent. And for your troubles...%SPEECH_OFF%%They_employer% waves %their_employer% hand to a wooden chest filled with crowns. | %employer%'s resting %their_employer% legs on two dogs, each one passed out atop the other.%SPEECH_ON%These beasts could rip my throat out, yet... look at them. How does that happen? I didn't even train them. Someone else did. I'm a stranger to them yet there they are.%SPEECH_OFF%You place the artifact on the %person_employer%'s table and slide it across. %They_employer% leans forward, takes it, then places it under %their_employer% desk. When %their_employer% hand returns, %they're_employer% got a satchel in hand. %They_employer% tosses it over.%SPEECH_ON%As promised. Good work, sellsword.%SPEECH_OFF% | When you enter %employer%'s room, there are a host of guards surrounding %them_employer%. For a second, you think you've stumbled upon a coup, but the men clear out, leaving behind dice and cards. %employer% waves you in.%SPEECH_ON%Come, come. I just lost a good deal of crowns, sellsword. Perhaps you've brought something to help ease my pains...?%SPEECH_OFF%You take out the %itemLower% and hold it in your hand. Rather gingerly, the %person_employer% takes it.%SPEECH_ON%Good... very good... your pay, of course, is here.%SPEECH_OFF%%They_employer% hands over a satchel of crowns before turning around in %their_employer% chair. %They_employer% seems too consumed by the artifact to say anything else. | %employer% grins as you enter.%SPEECH_ON%Sellsword, sellsword, will you sell me word of your success?%SPEECH_OFF%You take out the artifact and place it on %their_employer% table.%SPEECH_ON%Sure.%SPEECH_OFF%The %person_employer% jolts forward in his chair and takes the item away. %They_employer% turns back to you, calming %themselves_employer% returning %their_employer% composure.%SPEECH_ON%Good. You did good. Very good. %reward_completion% crowns, as promised.%SPEECH_OFF%%They_employer% hands over a sack of coins.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{%employer% забирает у вас %itemLower% и прижимает к груди, словно вернул потерянного ребёнка. Глаза его слегка увлажняются при взгляде на артефакт.%SPEECH_ON%Спасибо, наёмник. Это много для меня значит... То есть, э-э, для города. Вы заслужили нашу благодарность!%SPEECH_OFF%Он умолкает, пока вы смотрите на него. Его взгляд метнулся в угол комнаты.%SPEECH_ON%Нашу... благодарность, наёмник...%SPEECH_OFF%Стражник открывает большой деревянный сундук. Вы пересчитываете кроны и уходите. | Когда вы возвращаетесь к %employer%, он играет с птицей в клетке.%SPEECH_ON%А, наёмник вернулся... и?%SPEECH_OFF%Вы поднимаете артефакт и кладёте его на стол. Он берёт его, поворачивает, кивает, затем убирает.%SPEECH_ON%Превосходно. А за ваши труды...%SPEECH_OFF%Он машет рукой в сторону деревянного сундука, полного крон. | %employer% положил ноги на двух собак; каждая лежит без чувств одна на другой.%SPEECH_ON%Эти звери могли бы перегрызть мне горло, но... посмотрите на них. Как такое получается? Я их даже не дрессировал. Кто-то другой. Я для них чужак, а они всё равно здесь.%SPEECH_OFF%Вы кладёте артефакт на стол и подвигаете его вперёд. Он наклоняется, берёт его и убирает под стол. Когда его рука возвращается, в ней уже кошель. Он швыряет его вам.%SPEECH_ON%Как и обещал. Хорошая работа, наёмник.%SPEECH_OFF% | Когда вы входите в комнату %employer%, там толпа стражников окружает его. На миг вам кажется, что вы стали свидетелем переворота, но мужчины расходятся, оставляя на столе кости и карты. %employer% машет вам рукой.%SPEECH_ON%Идите, идите. Я только что проиграл немало крон, наёмник. Быть может, вы принесли что-то, что облегчит мои страдания...?%SPEECH_OFF%Вы достаёте %itemLower% и держите в руке. Он довольно осторожно берёт его.%SPEECH_ON%Хорошо... очень хорошо... ваша плата, разумеется, здесь.%SPEECH_OFF%Он протягивает кошель с кронами, затем отворачивается в своём кресле. Кажется, артефакт поглотил его целиком, и он больше ничего не говорит. | %employer% ухмыляется, когда вы входите.%SPEECH_ON%Наёмник, наёмник, не продадите ли вы мне весть о своём успехе?%SPEECH_OFF%Вы достаёте артефакт и кладёте его на стол. %SPEECH_ON%Конечно.%SPEECH_OFF%Он резко подаётся вперёд в кресле и забирает предмет. Затем поворачивается к вам, успокаиваясь и возвращая себе самообладание.%SPEECH_ON%Хорошо. Вы хорошо справились. Очень хорошо. %reward_completion% крон, как и обещано.%SPEECH_OFF%Он протягивает вам мешок монет.}"
     }
     // context: return_item_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_75.png[/img]{You lower yourself to the earth, letting some dirt filter through your fingers. But it is only dirt - there are no footprints that have crossed its path. In fact, you haven't seen any footprints in a good while. %randombrother% joins you, crouching low and shrugging.%SPEECH_ON%Sir, I think we lost 'em.%SPEECH_OFF%You nod. %employer% won't be happy about this, but it is what it is. | You've been following the trail of the stolen %itemLower% for a good while now, but the leads have dried up. The commoners you pass know nothing, and the earth shows no footprints with which to track. For all intents and purposes, the %itemLower% is gone. %employer% will not be pleased. | A footprint left long enough is soon stepped on by another. And another. And another. You spent so long catching up to the thieves who stole the %itemLower% that the circuitry of the world, ever busy, has covered their tracks. You've no hope of finding them now and %employer% will be most displeased. | The tracks of the %itemLower%'s thieves have gone dry. The last set of footprints you followed took you to a homestead, and they didn't look like the thieving sort, nor did they know of any such fellows. %employer% won't be happy about the loss of his goods, but there's little you can do here now.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_75.png[/img]{Вы опускаетесь на землю, пропуская немного почвы сквозь пальцы. Но это лишь земля — на ней нет следов. Фактически вы уже давно не видели никаких следов. %randombrother% подходит к вам, присаживается и пожимает плечами.%SPEECH_ON%Сэр, похоже, мы их упустили.%SPEECH_OFF%Вы киваете. %employer% будет недоволен, но что есть, то есть. | Вы уже довольно долго идёте по следу украденного предмета — %itemLower%, но зацепки иссякли. Простолюдины, которых вы встречаете, ничего не знают, а на земле нет следов, по которым можно идти. По всему выходит, что %itemLower% исчез. %employer% будет недоволен. | След, оставленный давно, вскоре затаптывают другой. И ещё один. И ещё. Вы так долго догоняли воров, укравших %itemLower%, что вечно занятые дороги мира скрыли их следы. Теперь у вас нет надежды их найти, и %employer% будет крайне недоволен. | Следы воров, укравших %itemLower%, исчезли. Последняя цепочка следов привела вас к усадьбе, но её обитатели не походили на воров и ничего не знали о таких людях. %employer% будет недоволен пропажей своих вещей, но сейчас вы уже мало что можете сделать.}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\roaming_beasts_contract.nut
     // context: roaming_beasts_contract.o.create.m.Name
@@ -71774,337 +71771,333 @@ local pairs = [
     // context: legend_camp_legion_siege_contract.::inherit().create.m.Name
     {
         en = "Siege"
-        ru = ""
+        ru = "Осада"
     }
     // context: legend_camp_legion_siege_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "Lay siege to a noble house fortification."
-        ru = ""
+        ru = "Осадите укрепление знатного дома."
     }
     // context: legend_camp_legion_siege_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "Capture and destroy a stronghold."
-        ru = ""
+        ru = "Захватите и разрушьте крепость."
     }
     // context: legend_camp_legion_siege_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "Lay siege to a stronghold of the noble houses."
-        ru = ""
+        ru = "Осадите крепость знатных домов."
     }
     // context: legend_camp_legion_siege_contract.::inherit().start.m.Name
     {
-        // this.m.Name = "Siege " + this.m.Origin.getName();
         mode = "pattern"
-        en = "Siege <this.m.Origin.getName()>"
-        ru = ""
+        en = "Siege <origin:str>"
+        ru = "Осада: <origin>"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Travel to %objective% in the %direction%"
-        ru = ""
+        ru = "Добраться до %objective% в направлении %direction%"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Help in the siege"
-        ru = ""
+        ru = "Помочь в осаде"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Maintain the siege of %objective%"
-        ru = ""
+        ru = "Поддерживать осаду %objective%"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Intercept anyone trying to break through"
-        ru = ""
+        ru = "Перехватить всех, кто попытается прорваться"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().update.Contract.setScreen()
     // en = "Surrender"  // идентификатор экрана
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Partake in the assault on %objective%"
-        ru = ""
+        ru = "Принять участие в штурме %objective%"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Sneak into %objective% before the night is over"
-        ru = ""
+        ru = "Пробраться в %objective% до окончания ночи"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Assassinate the enemy's commander"
-        ru = ""
+        ru = "Убить вражеского командира"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Wait for the messenger to contact you."
-        ru = ""
+        ru = "Ждать, пока с вами свяжется гонец."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_45.png[/img]{%employer% is brief. There has been a decree issued. %objective% is to fall by any means and doing so will greatly carry the Emperor's favour. Several other legions have already made their way to the site. While in not direct competition with one another, your desire to ensure %companyname% persists outstrips their desire to see other legions do so.\n\n There is no mistake the siege will be long and bloody.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_45.png[/img]{%employer% краток. Издан указ. %objective% должен пасть любой ценой, и это во многом заслужит благосклонность Императора. Несколько других легионов уже направились к месту. Хотя прямого соперничества между ними нет, ваше желание сохранить %companyname% перевешивает их желание увидеть, как другие легионы добьются того же.\n\n Нет сомнений, осада будет долгой и кровавой.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "We need to discuss spoils."
-        ru = ""
+        ru = "Нам нужно обсудить добычу."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "We have other duties to attend to."
-        ru = ""
+        ru = "У нас есть другие обязанности."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Title
     {
         en = "At the siege..."
-        ru = ""
+        ru = "В осаде..."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%commander% greets you in the command tent, which is marked by years of campaigning. For now, all that is required of you is to wait — which sums up most of your life in the legion.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{%commander% приветствует вас в командном шатре, отмеченном годами походов. Пока от вас требуется лишь ждать — что описывает большую часть вашей жизни в легионе.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "The %companyname% will be ready."
-        ru = ""
+        ru = "Компания %companyname% будет готова."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%commander% pulls you from your rounds into his tent. A menial is currently digging a deep yet narrow trench through the in a perfectly straight line. Neither the commander or the digger appear worried about what is transpiring. %commander% has summoned the rest of the leaders from each legion involved in the conflict. The meeting goes on for hours and the same tw or three points are reiterated just as many times. Eventually, a stalemate is reached — a full assault or a continued siege. You appear to have the deciding vote on the matter...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{%commander% уводит вас с обхода в свой шатёр. Работник прямо сейчас роет глубокую, но узкую траншею идеально прямой линией. Ни командир, ни землекоп, кажется, не тревожатся о происходящем. %commander% созвал остальных предводителей легионов, участвующих в конфликте. Совещание длится часами, и одни и те же два-три довода повторяются столько же раз. В конце концов достигается тупик — полный штурм или продолжение осады. Похоже, решающий голос в этом вопросе у вас...}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Perform a full assault on the castle."
-        ru = ""
+        ru = "Начать полный штурм замка."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Continue the siege."
-        ru = ""
+        ru = "Продолжать осаду."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%commander% orders the legions into a battlefield formation — columns of creaking yet silent legionaries take the line. The garrison sees this, and in response sallies out with their own fighting force. The garrison commander is unwilling to commit his own force, and instead sends a screening group of several small mercenary companies to soften up your section of the line.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{%commander% приказывает легионам построиться в боевой порядок — колонны скрипящих, но безмолвных легионеров занимают строй. Гарнизон видит это и в ответ совершает вылазку собственными силами. Командир гарнизона не желает вводить в бой основные силы и вместо этого посылает заслон из нескольких небольших наёмных отрядов, чтобы измотать ваш участок линии.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_68.png[/img]{Pushing through the initial line of paid fodder, you are met with a fresh contingent of eager footsoldiers and their commander.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_68.png[/img]{Пробившись через первый ряд наёмного пушечного мяса, вы сталкиваетесь со свежим отрядом ретивых пехотинцев и их командиром.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Title
     {
         en = "At %objective%..."
-        ru = ""
+        ru = "В %objective%..."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%objective%'s gate has been taken, their commander lies dead in the mud.\n\n However, with the threat of certain death looming, the local militia has rounded up the peasants, who have been further galvanised by a surviving royal guard.\n They come now, farm tools in hand and sheer numbers on their side, ready to fight to the last.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{Ворота %objective% взяты, их командир лежит мёртвым в грязи.\n\n Однако перед лицом неминуемой смерти местное ополчение согнало крестьян, которых ещё больше воодушевил уцелевший королевский гвардеец.\n Теперь они идут с сельскохозяйственным инвентарём в руках и численным перевесом на своей стороне, готовые сражаться до последнего.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%objective%'s fort has fallen. You watch as %commander%'s personal guard and the other legions finish off survivors, setting fire to them. But not always in that order.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{Крепость %objective% пала. Вы смотрите, как личная стража %commander% и другие легионы добивают выживших, предавая их огню. Но не всегда в таком порядке.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Victory!"
-        ru = ""
+        ru = "Победа!"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_68.png[/img]{The prolonged siege worked like a charm. Those able to fight have long since been slain, and those left are simply too tired or hungry to put up a fight.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_68.png[/img]{Затянувшаяся осада сработала как по волшебству. Те, кто мог сражаться, давно перебиты, а оставшиеся просто слишком устали или голодны, чтобы оказывать сопротивление.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%commander% returns with news that the defenders might be weakening. He hopes to avoid a deadly assault and simply wait them out instead. You are instructed to stay with the siege camp until further notice.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{%commander% возвращается с вестью, что защитники, возможно, слабеют. Он надеется избежать смертельного штурма и просто переждать их. Вам приказано оставаться в осадном лагере до дальнейших распоряжений.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]{The siege drags on. %commander% orders you and your legion out on a patrol. While making the rounds, you spot a small contingent of poorly armed fighters loading carts in the forest. Why is unknown, but if any were to escape they will surely alert the garrison.\n\n Within the perfect dark, you are able to encircle and get almost within throwing distance of the caravan...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]{Осада затягивается. %commander% отправляет вас и ваш легион в дозор. Обходя окрестности, вы замечаете небольшой отряд плохо вооружённых бойцов, грузящих телеги в лесу. Зачем — неизвестно, но если кому-то из них удастся уйти, они наверняка предупредят гарнизон.\n\n В кромешной тьме вам удаётся окружить караван и подойти почти на расстояние броска...}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Get them!"
-        ru = ""
+        ru = "Взять их!"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]{In the chaos, a survivor takes a torch and tosses it into the cargo. The attached mare is burnt alive in a liquid explosion of flaming pitch.\n\n The fire spreads rapidly, getting hot enough that even your legionaries begin to sear. Bells roil out as the pyre turns the night into day. You are driven back by volleys of stones, arrows and bolts.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]{В суматохе один из выживших хватает факел и швыряет его в груз. Запряжённая кобыла сгорает заживо при взрыве горящей смолы.\n\n Огонь быстро распространяется, становится так жарко, что начинают обжигаться даже ваши легионеры. Звонят колокола, и погребальный костёр превращает ночь в день. Вас оттесняют залпы камней, стрел и болтов.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Damn it!"
-        ru = ""
+        ru = "Проклятье!"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]{The last militiaman makes a break for the caravan, only to be cut down.\n Cracking open a barrel it dawns on you the significance of the cargo — you look deep into the murky pitch and order your legionaries to make as many torches as they can.\n\n Torches are soon spaced out within the hills and forests beyond, clustered as if to appear as campfires. Soon, the vast array of light dwarfs even the siege camp itself. Not long after, there is more activity on the walls — you have gained a sizable audience who is now looking in two different directions.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]{Последний ополченец бросается к каравану, но его сражают.\n Вскрыв бочку, вы осознаёте значение груза — вы всматриваетесь в мутную смолу и приказываете легионерам сделать как можно больше факелов.\n\n Вскоре факелы расставляют по холмам и лесам вокруг, собирают в группы, чтобы они выглядели как лагерные костры. Вскоре это море огней затмевает даже сам осадный лагерь. Немного погодя на стенах начинается движение — у вас появилась немалая аудитория, которая теперь смотрит в двух разных направлениях.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "We'll give it time and see what happens..."
-        ru = ""
+        ru = "Мы дадим этому время и посмотрим, что будет..."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]{You failed to kill the defender's leader. Worse yet — they managed to escape the chaos and ride to the nearest settlement for aid. With more reinforcements almost certain and the siege no closer to an end, %commander% orders all the legions to pull out.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]{Вам не удалось убить предводителя защитников. Хуже того — он сумел вырваться из суматохи и ускакать в ближайшее поселение за помощью. Подкрепление почти наверняка прибудет, а осада так и не приблизилась к концу, поэтому %commander% приказывает всем легионам отступать.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Damnit!"
-        ru = ""
+        ru = "Проклятье!"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]At first there is growing concern the nobles have seen through the ruse, yet the activity in the camp reaches a fever pitch as the wall guards weigh their options between the small real camp and the unknowing, yet larger, fake one.\n\n Suddenly, the gates swing wide open, and the garrison commander leads a panicked push out towards the darkness with those he could muster — you legion rises from a trench and into full view. The commander has no choice now. He either goes through you or turns back around. If %companyname% catches him here, you are confident the siege will end."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]Сначала растёт тревога, что знать раскусила уловку, но активность в лагере достигает пика, пока стража на стенах взвешивает выбор между маленьким настоящим лагерем и неизвестным, но куда более крупным ложным.\n\n Внезапно ворота распахиваются, и комендант гарнизона во главе тех, кого успел собрать, в панике бросается в темноту — ваш легион поднимается из траншеи и оказывается на виду. Теперь у коменданта нет выбора. Либо прорываться через вас, либо поворачивать назад. Если %companyname% схватит его здесь, вы уверены, что осада закончится."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%objective%'s commander falls into the mud with a heavy thud — as if it were a clarion call, what remains of his force immediately panics and attempts to flee back into the gate, which is now only open a fraction. Most are crushed or trampled in the panic. Some make a break for it but are cut down by a closing net of legionaries.\n\n As you approach, the squeeze increases until the gate is pushed open further. Seeing the chance, you and the other legions rush in, pushing your way through the squall and into the settlement.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{Командир %objective% падает в грязь с тяжёлым стуком — и словно по сигналу горна остатки его войска тут же впадают в панику и пытаются сбежать обратно в ворота, приоткрытые лишь на щёлочку. Большинство давят и топчут в панике. Некоторые вырываются, но их срубает смыкающаяся сеть легионеров.\n\n Когда вы приближаетесь, давка усиливается, пока ворота не распахивают шире. Увидев шанс, вы и другие легионы врываетесь внутрь, пробиваясь сквозь бурю в поселение.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Another one down."
-        ru = ""
+        ru = "Ещё одним меньше."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]{Fighting like cornered dogs, the commander manages to escape the melee back into the settlement. The wait continues.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]{Сражаясь, словно загнанные псы, комендант ухитряется вырваться из схватки и уйти обратно в поселение. Ожидание продолжается.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_90.png[/img]{%commander%'s scouts return with news that a substantial group of mercenaries have been seen marching towards %objective%. It is unclear if they have been paid to lift the siege or just happen upon it — but will likely attempt to lift it for glory and gold either way, as is in their nature...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_90.png[/img]{Разведчики %commander% возвращаются с вестью, что замечен крупный отряд наёмников, идущий к %objective%. Неясно, заплатили ли им, чтобы снять осаду, или они просто наткнулись на неё — но в любом случае они, скорее всего, попытаются снять её ради славы и золота, такова уж их натура...}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Prepare for battle!"
-        ru = ""
+        ru = "Готовьтесь к бою!"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_86.png[/img]{The relief force has been defeated and beaten back off the field. %objective%'s defenders no doubt saw the whole battle and have taken a hit to their morale. It's likely only a matter of time until they surrender.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_86.png[/img]{Подкрепление разбито и отброшено с поля боя. Защитники %objective% несомненно видели весь бой, и их боевой дух упал. Скорее всего, их капитуляция — лишь вопрос времени.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "They can't hold out forever."
-        ru = ""
+        ru = "Вечно они не продержатся."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]A message from %objective% arrives coiled around an arrow shot near camp. The raid leaders, including yourself, can't make heads or tails of it.\n\n Down at the gates, %objective% has been abandoned — on closer inspection tunnels have been dug underneath the keep leading outwards into the forest. Livestock has been picked clean and not a crumb of food remains. What has not been consumed or fought over has succumbed to disease. Files swarm out of the stables and granary alike.\n Some defenders have stayed at their posts, rallied around a single unremarkable figure within the guard's tower, who meets their end all the same. A large contingent of nobles, now famished and ragged, have resorted to eating one another behind the barricaded doors and hallways of the keep. The last look one gives you reminds you more of a feral animal than a woman.\n\n Despite the escapees, the protracted siege was a success."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]Послание из %objective% прилетает, привязанное к стреле, пущенной возле лагеря. Предводители набега, включая вас, не могут понять, что оно значит.\n\n Там, у ворот, %objective% покинут — при ближайшем рассмотрении под донжоном прорыты туннели, ведущие наружу, в лес. Скотина обобрана дочиста, не осталось ни крошки еды. То, что не съели и не отвоевали, пало от болезней. Из конюшен и амбаров теперь тучами летят мухи.\n Некоторые защитники остались на постах, сплотившись вокруг одной непримечательной фигуры в сторожевой башне, но их постиг тот же конец. Большой отряд знати, изголодавшейся и оборванной, дошёл до того, что поедает друг друга за забаррикадированными дверями и в коридорах донжона. Последний взгляд одной из них напоминает вам скорее дикого зверя, чем женщину.\n\n Несмотря на беглецов, затянувшаяся осада удалась."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "%objective% has, finally, fallen..."
-        ru = ""
+        ru = "%objective%, наконец, пал..."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_78.png[/img]{A surge of activity is heard behind the gates of %objective%, the clamour steadily builds until the gates groan open to a rush of defenders. This is it.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_78.png[/img]{За воротами %objective% слышится всплеск активности, шум неуклонно нарастает, пока ворота не распахиваются со стоном навстречу натиску защитников. Вот он, момент.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Let's end this!"
-        ru = ""
+        ru = "Покончим с этим!"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]The defenders put up a valiant effort and are rewarded for it. Distantly, you cans ee the siege camp already being packed up and moved. You retreat as the siege crumbles and the other remaining legions fight to their second death."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]Защитники проявили доблесть и получили за это награду. Вдали вы видите, как осадный лагерь уже сворачивают и увозят. Вы отступаете, пока осада рушится, а остальные легионы сражаются до своей второй смерти."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "The siege has failed."
-        ru = ""
+        ru = "Осада провалилась."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{The defenders of %objective% have been annihilated and the fortifications left wide open. Another legion will finish what you have done here.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{Защитники %objective% уничтожены, а укрепления остались распахнутыми. Другой легион завершит то, что вы здесь начали.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "%objective% has fallen!"
-        ru = ""
+        ru = "%objective% пал!"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{Cinder fills the air, the population of %objective% is exterminated with brutal efficiency. Those still in the streets are cut down, as the rest are barricaded in their homes to be set alight.\n\n A desperate few make last stands in chokepoints and alleyways — only to be pushed out and cut down elsewhere. %employer% will be pleased.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Пепел наполняет воздух, население %objective% истреблено с жестокой эффективностью. Тех, кто ещё на улицах, срубают, а остальных заперли в домах, чтобы поджечь.\n\n Отчаянные немногие держат последние рубежи в узких проходах и переулках — лишь для того, чтобы их выбили оттуда и сразили в другом месте. %employer% будет доволен.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "%objective% has fallen."
-        ru = ""
+        ru = "%objective% пал."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]What a disaster. The battle is lost and you retreat to spare what legionaries you have left. %objective% will not fall anytime soon."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]Какая катастрофа. Битва проиграна, и вы отступаете, чтобы сберечь остатки легионеров. %objective% в ближайшее время не падёт."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Damn this place!"
-        ru = ""
+        ru = "Проклятое место!"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Title
     {
         en = "Along the way..."
-        ru = ""
+        ru = "По пути..."
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_36.png[/img]{The passage of time as a concept seems to have eluded you. Despite your absence, the siege tried to go on, but eventually collapsed without the expected help of the %companyname%. Don't bother returning to %employer%. | You were hired to help the siege, not abandon it. Without the %companyname% by their side, the soldiers will likely have to withdraw from the field. | You strayed too far from the siege! Without your help, the attackers had to retreat and %objective% was spared %employer%'s conquest. Considering that was what you were hired to help accomplish, it's probably for the best that you do not return.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_36.png[/img]{Похоже, само понятие времени ускользнуло от вас. Несмотря на ваше отсутствие, осада пыталась продолжаться, но в конце концов рухнула без ожидаемой помощи %companyname%. Не утруждайте себя возвращением к %employer%. | Вас наняли помочь в осаде, а не бросить её. Без %companyname% рядом солдатам, вероятно, придётся отступить с поля боя. | Вы слишком далеко оторвались от осады! Без вашей помощи нападавшие отступили, и %objective% был избавлен от завоевания %employer%. Учитывая, что именно в этом вы должны были помочь, пожалуй, лучше не возвращаться.}"
     }
     // context: legend_camp_legion_siege_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "Right, there was this siege..."
-        ru = ""
+        ru = "Точно, была же осада..."
     }
     // context: legend_camp_legion_siege_contract.::inherit().spawnSiege.party.::World.FactionManager.getFactionOfType(::Const.FactionType.UndeadArmy).spawnEntity()
     {
         en = "Legion Cohort"
-        ru = ""
+        ru = "Когорта легиона"
     }
     // context: legend_camp_legion_siege_contract.::inherit().spawnSiege.party.setDescription()
     {
         en = "An Undead Legion"
-        ru = ""
+        ru = "Легион нежити"
     }
     // context: legend_camp_legion_siege_contract.::inherit().spawnSiege.party.setDescription()
     {
         en = "Legionaries marching to war."
-        ru = ""
+        ru = "Легионеры, идущие на войну."
     }
     // context: legend_camp_legion_siege_contract.::inherit().destroySettlement.party.setDescription()
     {
         en = "A legion moving to sack a settlement."
-        ru = ""
+        ru = "Легион, идущий разграбить поселение."
     }
     // context: legend_camp_legion_siege_contract.::inherit().onPrepareVariables._vars.push()
-    {
-        en = "noblefamily"
-        ru = ""
-    }
+    // en = "noblefamily"  // имя переменной шаблона
     // FILE: scripts\contracts\contracts\legend_camp_nomads_raid_caravan_contract.nut
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().create.m.Name
     {
