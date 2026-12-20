@@ -10928,447 +10928,447 @@ local pairs = [
     // context: ::Const.Strings.ProfessionDescription.LegendAlchemy
     {
         en = "\nMixing volatile ingredients in the makeshift conditions of a field camp usually ends poorly, unless one knows exactly what one's doing.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Craft bolstering potions and deadly poisons while camping.\n\n• Refill spent throwable flasks and poisons after battle at the cost of ammunition.\n\n• Increases the crafting speed of potions and poisons.\n"
-        ru = ""
+        ru = "\nСмешивать летучие ингредиенты в походных условиях полевого лагеря обычно плохо кончается, если только точно не знаешь, что делаешь.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать укрепляющие зелья и смертельные яды в лагере.\n\n• Пополнять потраченные метательные флаконы и яды после боя за счёт боеприпасов.\n\n• Повышает скорость изготовления зелий и ядов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendAlcoholPreparation
     {
         en = "\nAny camp worth its salt has an alcohol still fashioned out of whatever could be pulled together.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Craft alcohol while camping.\n\n• Increases the crafting speed of alcohol.\n"
-        ru = ""
+        ru = "\nВ любом уважающем себя лагере есть самогонный аппарат, собранный из чего придётся.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать алкоголь в лагере.\n\n• Повышает скорость изготовления алкоголя.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendAmmoScrounger
     {
         en = "\nDigging through corpses to retrieve intact ammunition is just good economic sense.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Recovers a part of all ammunition used during battle.\n"
-        ru = ""
+        ru = "\nКопаться в трупах, выуживая целые боеприпасы, — просто разумная экономия.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Возвращает часть всех боеприпасов, использованных в бою.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendAncientKnowledge
     {
         en = "\nThe ancients were able to channel magic in a very controlled manner.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the minimum quality of crafted runes.\n"
-        ru = ""
+        ru = "\nДревние умели направлять магию очень тонко и точно.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает минимальное качество создаваемых рун.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendAmusingOurselvesToDeath
     {
         en = "\nShared japes and strong drink. Anything to keep the company from thinking ahead.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Brothers enjoy themselves more.\n\n• Reduces the chance of desertion by 50%.\n"
-        ru = ""
+        ru = "\nОбщие шуточки и крепкая выпивка. Что угодно, лишь бы компания не думала о будущем.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Братья веселятся больше.\n\n• Снижает шанс дезертирства на 50%.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendBalladeInTheMaking
     {
         en = "\nA tale of gruesome slaughter sounds almost pleasant to the ear when set to a lute and heavily exaggerated.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the renown gained by the company.\n"
-        ru = ""
+        ru = "\nИстория о жуткой резне звучит почти приятно, если положить её на лютню и хорошенько преувеличить.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает славу, получаемую компанией.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendBandageBales
     {
         en = "\nA heavy pack of clean linen and salves to close the deepest smiles a cleaver can open.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases medicine capacity.\n"
-        ru = ""
+        ru = "\nТяжёлый тюк чистого полотна и мазей, чтобы зашить самые глубокие улыбки, которые может оставить тесак.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает вместимость медицины.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendBigGameHunter
     {
         en = "\nThe greater the task, the bigger the payout. And the weapon one needs to prevail.\n\n[color=%passive%][u]Passive:[/u][/color]\n• More extremely high-threat contracts are offered to the company.\n"
-        ru = ""
+        ru = "\nЧем больше задача, тем больше плата. И тем серьёзнее оружие, нужное для победы.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Компании предлагают больше контрактов чрезвычайно высокой угрозы.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendBlackBook
     {
         en = "\nIt pays to keep a ledger filled with debts, transgressions and names of those willing to pay for collecting them.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gather bounties for slaying champions.\n"
-        ru = ""
+        ru = "\nВыгодно держать гроссбух, полный долгов, проступков и имён тех, кто готов заплатить за их взыскание.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получать награды за убийство чемпионов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendBountyHunter
     {
         en = "\nThey say its difficult to let go of some of the more refined tastes once one acquires them.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the chance of encountering champions.\n"
-        ru = ""
+        ru = "\nГоворят, от изысканных вкусов трудно отказаться, когда уже распробуешь.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает шанс встретить чемпионов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendBraggart
     {
         en = "\nIt was ten feet tall, breathed fire and I killed it with a spoon. Obviously.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the number of available recruits.\n"
-        ru = ""
+        ru = "\nВ нём было десять футов росту, оно дышало огнём, и я убил его ложкой. Разумеется.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Увеличивает число доступных новобранцев.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendBreadAndGames
     {
         en = "\nThe thrill of the fight can keep everyone entertained, both those partaking in the fight and those cheering from the stands.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the number of arena fights the company is willing to partake in per day.\n\n• Makes mercenaries in reserve never lose mood from not taking part in battles.\n"
-        ru = ""
+        ru = "\nАзарт боя развлекает всех — и участников, и болельщиков на трибунах.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Увеличивает число боёв на арене, в которых компания готова участвовать за день.\n\n• Наёмники в резерве никогда не теряют настроение из-за неучастия в боях.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendButcherBarber
     {
         en = "\nThey say that practice makes perfect. It just so happens that this one favours practicing the saw.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Every brother without a permanent injury is guaranteed to survive an otherwise fatal blow.\n\n• Adds a chance to lower the magnitude of permanent injuries.\n"
-        ru = ""
+        ru = "\nГоворят, повторение — мать учения. Просто в этом случае речь о практике пилы.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Каждый брат без постоянной травмы гарантированно переживёт смертельный удар.\n\n• Добавляет шанс снизить тяжесть постоянных травм.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendCarouser
     {
         en = "\nNothing loosens the tongues like a good drink. And no one drinks like a mercenary.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increase the number of rumours available at taverns.\n\n• Tavern rumours are more likely to contain useful information.\n"
-        ru = ""
+        ru = "\nНичто так не развязывает языки, как хорошая выпивка. А пьют как наёмники немногие.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Увеличивает число слухов, доступных в тавернах.\n\n• Тавернские слухи чаще содержат полезные сведения.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendCartographer
     {
         en = "\nKnowledge is power. Power is money. Selling accurate maps is money, too.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Gather bounties for discovering locations.\n\n• Legendary locations pay extra.\n"
-        ru = ""
+        ru = "\nЗнание — сила. Сила — деньги. Продажа точных карт — тоже деньги.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получать награды за обнаружение мест.\n\n• Легендарные места оплачиваются дополнительно.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendCharlatan
     {
         en = "\nA fool and his gold are easily parted, especially when one doesn't have any qualms about it.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Craft snake oil while camping.\n\n• Increases the crafting speed of snake oil.\n"
-        ru = ""
+        ru = "\nДурак и его золото легко расстаются, особенно если у кого-то нет на этот счёт сомнений.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать змеиное масло в лагере.\n\n• Повышает скорость изготовления змеиного масла.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendConvincingProposals
     {
         en = "\nA mercenary who knows how to count can be a tremendous asset. One that unfortunately also counts his pay.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the Haggling skill, improving prices and rewards from trade contracts.\n\n• Haggling skill begins falling off at higher total rates.\n\n• Increases the daily pay rate by [color=%negative%]+25%[/color].\n"
-        ru = ""
+        ru = "\nНаёмник, умеющий считать, — огромная ценность. К несчастью, он считает и своё жалованье.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает навык торга, улучшая цены и награды по торговым контрактам.\n\n• На высоких значениях эффективность торга начинает падать.\n\n• Увеличивает дневную ставку жалованья на [color=%negative%]+25%[/color].\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendCooking
     {
         en = "\nTaking gristle, bone, and whatever else the dog dragged in, and confidently calling it a stew.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the speed at which meals are prepared.\n"
-        ru = ""
+        ru = "\nХрящи, кости и всё остальное, что притащила собака, — и ты уверенно называешь это похлёбкой.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость приготовления блюд.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendCrafting
     {
         en = "\nWeave and spin, smith and seam, hammer and cut. The art of crafting.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the speed at which items are crafted.\n"
-        ru = ""
+        ru = "\nПлести и прясть, ковать и шить, стучать молотом и резать. Искусство ремесла.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость изготовления предметов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendCutToTheChase
     {
         en = "\nTime is money, and pleasantries can cost the company a drink.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Receiving a location rumour reveals it on the map.\n\n• Reveals the most expensive items in the rumoured location.\n"
-        ru = ""
+        ru = "\nВремя — деньги, а любезности могут стоить компании выпивки.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получение слуха о месте открывает его на карте.\n\n• Показывает самые дорогие предметы в упомянутом месте.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendDiplomacy
     {
         en = "\nKnowing when to bow, when to keep silent and when to laugh heartily can go a long way.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases relation gains.\n\n• Good relations decay slower.\n\n• Bad relations recover faster.\n"
-        ru = ""
+        ru = "\nУмение вовремя поклониться, вовремя промолчать и вовремя сердечно посмеяться может сослужить большую службу.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает рост отношений.\n\n• Хорошие отношения ухудшаются медленнее.\n\n• Плохие отношения восстанавливаются быстрее.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendDogBreeder
     {
         en = "\nA loyal hound asks for nothing but a fair meal and will gladly give its life in return.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Breed dogs while camping.\n\n• Increases the dog breeding speed.\n\n• Animals unleashed in battle have [color=%positive%]+20%[/color] Hitpoints.\n\n• An unleashed animal that is downed without being decapitated, disemboweled or smashed has a chance to survive the battle.\n"
-        ru = ""
+        ru = "\nВерный пёс не просит ничего, кроме честной кормёжки, и с радостью отдаст за неё жизнь.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Разводить собак в лагере.\n\n• Повышает скорость разведения собак.\n\n• Животные, выпущенные в бой, получают [color=%positive%]+20%[/color] ОЗ.\n\n• Выпущенное в бой животное, поверженное без обезглавливания, потрошения или размозжения, имеет шанс выжить в бою.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendDrillSergeant
     {
         en = "\nMove it, you maggots!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants extra experience to mercenaries below the veteran level.\n"
-        ru = ""
+        ru = "\nШевелись, червячьё!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт дополнительный опыт наёмникам ниже уровня ветерана.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendEfficientPacking
     {
         en = "\nA place for everything, and everything forcefully crammed into its rightful place.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants additional stash space.\n"
-        ru = ""
+        ru = "\nВсему своё место, и всё силой впихнуто на положенное место.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт дополнительное место в тайнике.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendEnchantersAssistant
     {
         en = "\nThe art of inscribing runes requires the right tools for the right material.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the rune creation speed.\n"
-        ru = ""
+        ru = "\nИскусство начертания рун требует подходящих инструментов для подходящего материала.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость создания рун.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendEyeForTalent
     {
         en = "\nHaving the ability to pick out a natural-born killer from a lineup of starving peasants is a useful gift.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants insight about the talents of potential recruits.\n"
-        ru = ""
+        ru = "\nУмение вычислить прирождённого убийцу в шеренге голодающих крестьян — полезный дар.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт сведения о талантах потенциальных новобранцев.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFavouredEnemyBeast
     {
         en = "\nEnforce your position at the top of the food chain.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants bonuses to Melee Skill, Ranged Skill and maximum damage while fighting Beasts. This bonus increases with every Beast kill made by this character.\n\n• At 10% or more increases the likelihood of receiving extremely difficult legendary contracts to hunt the following legendary Beasts: Redback Spiders, Rock Unholds, Skin Ghouls, Stollwurms and White Direwolves.\n"
-        ru = ""
+        ru = "\nЗакрепи своё место на вершине пищевой цепи.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт бонусы к навыку ближнего боя, навыку дальнего боя и максимальному урону в борьбе со Зверями. Бонус растёт с каждым убитым этим персонажем Зверем.\n\n• При 10% и выше повышает вероятность получить крайне сложные легендарные контракты на охоту на следующих легендарных Зверей: Красных пауков, Каменных троллей, Бледных упырей, Штолльвурмов и Белых лютоволков.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFavouredEnemyCivilization
     {
         en = "\nAnd you call that 'civilization'? Farkin', stinkin' people.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants bonuses to Melee Skill, Ranged Skill and maximum damage while fighting law-abiding citizens. This bonus increases with every Lawful kill made by this character.  \n\n• Increases the likelihood of encountering Lawful champions.\n\n• [color=%positive%]5%[/color] chance to get any items from slain enemies, that otherwise might not be available to loot. Stacks with itself and effects of a similar nature.\n"
-        ru = ""
+        ru = "\nИ это ты называешь 'цивилизацией'? Чёртовы вонючие людишки.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт бонусы к навыку ближнего боя, навыку дальнего боя и максимальному урону в борьбе с законопослушными гражданами. Бонус растёт с каждым убитым этим персонажем законопослушным.  \n\n• Повышает вероятность встретить чемпионов законопослушных.\n\n• [color=%positive%]5%[/color] шанс получить любые предметы с убитых врагов, которые иначе могли бы не попасть в добычу. Складывается сам с собой и с похожими эффектами.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFavouredEnemyGreenskin
     {
         en = "\nLumbering orcs and crafty goblins - a tide that could drown humanity if not for their constant feuds.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants bonuses to Melee Skill, Ranged Skill, maximum damage while fighting Greenskins. This bonus increases with every Greenskin kill made by this character.\n\n• Increases the likelihood of encountering Greenskin champions.\n"
-        ru = ""
+        ru = "\nНеуклюжие орки и хитрые гоблины — волна, которая могла бы захлестнуть человечество, если бы не их вечные распри.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт бонусы к навыку ближнего боя, навыку дальнего боя и максимальному урону в борьбе с Зеленокожими. Бонус растёт с каждым убитым этим персонажем Зеленокожим.\n\n• Повышает вероятность встретить чемпионов зеленокожих.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFavouredEnemyOccult
     {
         en = "\nA skeptical mind sees through the tricks of the occult, exposing what can be slashed with steel.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants bonuses to Melee Skill, Ranged Skill, maximum damage and Resolve while fighting the Occult. This bonus increases with every Occult kill made by this character.\n\n• At 10% or more increases the likelihood of receiving extremely difficult legendary contracts to hunt the following Occult leaders: Demon Alps, Greenwood Schrats and Hexe Coven Leaders.\n"
-        ru = ""
+        ru = "\nСкептический ум видит насквозь уловки оккультизма и обнажает то, что можно разрубить сталью.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт бонусы к навыку ближнего боя, навыку дальнего боя, максимальному урону и решимости в борьбе с Оккультизмом. Бонус растёт с каждым убитым этим персонажем оккультным врагом.\n\n• При 10% и выше повышает вероятность получить крайне сложные легендарные контракты на охоту на следующих предводителей оккультистов: демонов-альпов, могучих леших и глав ковена ведьм.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFavouredEnemyOutlaw
     {
         en = "\nThe uncivilized are a plague to be uprooted.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants bonuses to Melee Skill, Ranged Skill and maximum damage while fighting outlaws and criminals. This bonus increases with every Outlaw kill made by this character.\n\n• Increases the likelihood of encountering Outlaw champions.\n\n• At 10% or more increases the likelihood of receiving extremely difficult legendary contracts to stop a brigand army from taking over a settlement and to escort an important barbarian prisoner.\n"
-        ru = ""
+        ru = "\nНецивилизованные — чума, которую нужно вырвать с корнем.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт бонусы к навыку ближнего боя, навыку дальнего боя и максимальному урону в борьбе с разбойниками и преступниками. Бонус растёт с каждым убитым этим персонажем разбойником.\n\n• Повышает вероятность встретить чемпионов разбойников.\n\n• При 10% и выше повышает вероятность получить крайне сложные легендарные контракты, чтобы не дать армии разбойников захватить поселение и сопроводить важного варварского пленника.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFavouredEnemySwordmaster
     {
         en = "\nFor every famous swordmaster there is a throng of those who have fallen adding to that fame.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants bonuses to Melee Skill, Ranged Skill and maximum damage while fighting elite melee combatants. This bonus increases with every Swordmaster kill made by this character.\n\n• Increases the likelihood of encountering Swordmaster champions.\n\n• Unlocks a very difficult recurring encounter in which a Swordmaster champion challenges a brother to single combat.\n"
-        ru = ""
+        ru = "\nЗа каждым знаменитым мастером меча стоит толпа павших, приумноживших его славу.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт бонусы к навыку ближнего боя, навыку дальнего боя и максимальному урону в борьбе с элитными бойцами ближнего боя. Бонус растёт с каждым убитым этим персонажем Мастером меча.\n\n• Повышает вероятность встретить чемпионов-Мастеров меча.\n\n• Открывает очень сложную повторяющуюся встречу, в которой чемпион-Мастер меча вызывает брата на поединок.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFavouredEnemyUndead
     {
         en = "\nAmong there ruins of the old world, horrors lay sleepless in their graves.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants bonuses to Melee Skill, Ranged Skill, maximum damage and Resolve while fighting the Undead. This bonus increases with every Undead kill made by this character.\n\n• Increases the likelihood of encountering Undead champions.\n"
-        ru = ""
+        ru = "\nСреди руин старого мира ужасы лежат в своих могилах без сна.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт бонусы к навыку ближнего боя, навыку дальнего боя, максимальному урону и решимости в борьбе с Нежитью. Бонус растёт с каждым убитым этим персонажем представителем Нежити.\n\n• Повышает вероятность встретить чемпионов нежити.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFerretItOut
     {
         en = "\nNobody buries their valuables deep enough to hide them from a truly motivated looter.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants a chance to find additional loot.\n"
-        ru = ""
+        ru = "\nНикто не закапывает свои ценности достаточно глубоко, чтобы спрятать их от по-настоящему мотивированного мародёра.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт шанс найти дополнительную добычу.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFieldSurgery
     {
         en = "\nSew up the holes, saw off the rot, and pour boiling wine over whatever is left.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Injuries take one less day to heal.\n\n• Increases the chance of a brother surviving with a permanent injury when struck down.\n"
-        ru = ""
+        ru = "\nЗашей дыры, отпили гниль и залей всё оставшееся кипящим вином.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Травмы заживают на один день быстрее.\n\n• Повышает шанс, что поверженный брат выживет с постоянной травмой.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFletching
     {
         en = "\nReplenish what was used before they come again. And again. And again.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the speed at which ammunition is created.\n"
-        ru = ""
+        ru = "\nПополняй запас того, что израсходовано, прежде чем они придут снова. И снова. И снова.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость изготовления боеприпасов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFoodPreservation
     {
         en = "\nSalt, smoke, and careful packing ensure the food doesn't spoil prematurely.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Makes all provisions last longer.\n"
-        ru = ""
+        ru = "\nСоль, дым и аккуратная упаковка не дают еде испортиться раньше времени.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Все припасы хранятся дольше.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendForaging
     {
         en = "\nWhen striding into the unknown wilderness, one needs to be able to tend for oneself.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the effectiveness of Foraging while Gathering.\n"
-        ru = ""
+        ru = "\nОтправляясь в неведомую глушь, нужно уметь позаботиться о себе.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает эффективность Собирательства во время Сбора.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendFriendsInRightPlaces
     {
         en = "\nThe best wares are always kept in the back room, reserved for the very best clientele.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the amount of trade goods available for sale by in towns.\n"
-        ru = ""
+        ru = "\nЛучшие товары всегда держат в задней комнате — для самых лучших клиентов.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Увеличивает количество торговых товаров, доступных для продажи в городах.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendGathering
     {
         en = "\nKnowledge of the landscape and vegetation provides a wealth of opportunities for those willing to take advantage.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Improves the speed at which supplies are gathered.\n"
-        ru = ""
+        ru = "\nЗнание ландшафта и растительности открывает массу возможностей тем, кто готов ими воспользоваться.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость заготовки припасов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendGreasedPalms
     {
         en = "\nA few extra coins slipped to a caravan guard can expose exactly which wagons are worth raiding.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Reveals the most expensive items in a caravan.\n"
-        ru = ""
+        ru = "\nНесколько лишних монет, подсунутых охране каравана, точно укажут, какие повозки стоит грабить.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Показывает самые дорогие предметы в караване.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendHammerThemOut
     {
         en = "\nA shrewd mercenary learns to patch the holes in their gear swiftly whenever opportunity presents itself.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases repair speed.\n"
-        ru = ""
+        ru = "\nСметливый наёмник при любой возможности быстро латает дыры в снаряжении.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость ремонта.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendHealing
     {
         en = "\nWhen armor gives out, it is flesh that needs tending as much as the steel.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the speed at which wounds are healed.\n"
-        ru = ""
+        ru = "\nКогда броня подводит, заботиться приходится о плоти не меньше, чем о стали.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость заживления ран.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendHerbcraft
     {
         en = "\nThe woods can be a source of valuable materials, provided one knows the difference between healing leaves and deadly nightshade.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Create herbal remedies while camping.\n\n• Increases the herbal remedy crafting speed.\n"
-        ru = ""
+        ru = "\nЛеса могут стать источником ценных материалов, если умеешь отличать целебные листья от смертельного паслёна.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать травяные снадобья в лагере.\n\n• Повышает скорость изготовления травяных снадобий.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendHighwayman
     {
         en = "\nYour money or your life. Or both, more likely.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Show the position of some caravans outside the sight radius.\n"
-        ru = ""
+        ru = "\nКошелёк или жизнь. А вероятнее — и то и другое.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Показывает положение некоторых караванов за пределами радиуса обзора.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendHippology
     {
         en = "\nA good donkey is worth more than a bad mercenary, and it usually smells better, too.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the Hitpoints and carrying capacity of donkeys.\n"
-        ru = ""
+        ru = "\nХороший осёл дороже плохого наёмника, да и пахнет обычно лучше.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает ОЗ и грузоподъёмность ослов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendHunting
     {
         en = "\nIn many cases the art of hunting can be described as killing it before it kills you.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the effectiveness of Hunting while Gathering.\n"
-        ru = ""
+        ru = "\nВо многих случаях искусство охоты можно описать так: убей его, прежде чем он убьёт тебя.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает эффективность Охоты во время Сбора.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendInterpretation
     {
         en = "\nWords have hidden meanings, and every silken lie hides a single thread of truth.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Decipher the meaning of ancient texts.\n\n• Write scrolls while camping.\n\n• Increases the scroll writing speed.\n"
-        ru = ""
+        ru = "\nВ словах скрыт смысл, и во всякой шелковой лжи есть одна нить правды.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Расшифровывать смысл древних текстов.\n\n• Писать свитки в лагере.\n\n• Повышает скорость написания свитков.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendLayOfTheLand
     {
         en = "\nRumours of a fabled treasure are only rumours until one learns to connect the dots the right way.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the chance of gathering information to be drawn on maps after camp fights.\n"
-        ru = ""
+        ru = "\nСлухи о баснословных сокровищах остаются слухами, пока не научишься правильно связывать концы с концами.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает шанс, что после лагерных боёв появится информация для нанесения на карты.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendLeatherworking
     {
         en = "\nSkin, the most flexible and durable material known to man.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Craft leather equipment while camping.\n\n• Increases the crafting speed of leather equipment.\n"
-        ru = ""
+        ru = "\nКожа — самый гибкий и прочный материал, известный человеку.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать кожаное снаряжение в лагере.\n\n• Повышает скорость изготовления кожаного снаряжения.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendLookout
     {
         en = "\nLearn to find your enemies before they find you.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the sight radius on the world map.\n\n• Provides detailed information about footprints.\n"
-        ru = ""
+        ru = "\nУчись находить врагов раньше, чем они найдут тебя.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Увеличивает радиус обзора на карте мира.\n\n• Даёт подробные сведения о следах.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendMaterialist
     {
         en = "\nA careful hand can pick apart carrion and recover what yet may be worth precious coins.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Recover all broken equipment worn by your men on death.\n\n• Equipment looted from enemies can be recovered in slightly better condition.\n"
-        ru = ""
+        ru = "\nАккуратная рука может разобрать падаль и достать то, что ещё стоит драгоценных монет.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Возвращает всё сломанное снаряжение, надетое на ваших людей на момент гибели.\n\n• Снаряжение, снятое с врагов, попадает в добычу в чуть лучшем состоянии.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendMealPreparation
     {
         en = "\nNothing like a warm meal after a good deal of killing.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Cook tasty food while camping.\n\n• Increases the cooking speed.\n"
-        ru = ""
+        ru = "\nНет ничего лучше горячей еды после славной резни.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Готовить вкусную еду в лагере.\n\n• Повышает скорость готовки.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendMetalworking
     {
         en = "\nA quality armor can save one's life. Even if that life isn't worth the cost of said armor.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Craft metal equipment while camping.\n\n• Increases the crafting speed of metal equipment.\n"
-        ru = ""
+        ru = "\nКачественная броня может спасти жизнь. Даже если эта жизнь не стоит её цены.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать металлическое снаряжение в лагере.\n\n• Повышает скорость изготовления металлического снаряжения.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendMining
     {
         en = "\nThe earth itself carries a wealth of valuables. Rock and stone, ores and gems.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Allows the company to mine veins while Gathering.\n\n• Increases the effectiveness of Mining while Gathering.\n"
-        ru = ""
+        ru = "\nСама земля таит несметные ценности. Камни и порода, руды и самоцветы.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Позволяет компании добывать рудные жилы во время Сбора.\n\n• Повышает эффективность Добычи во время Сбора.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendNegotiator
     {
         en = "\nGetting paid more for doing less is what one calls a successful negotiation.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Improves the effects of negotiation.\n\n• Negotiation has a smaller effect on relations.\n"
-        ru = ""
+        ru = "\nПолучать больше за меньшую работу — вот что называют удачными переговорами.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Улучшает результаты переговоров.\n\n• Переговоры меньше влияют на отношения.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendNetRepair
     {
         en = "\nBetter be ready for the time when they just won't kindly come along.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Reduces the cost of repairing nets.\n"
-        ru = ""
+        ru = "\nЛучше заранее быть готовым к тому, что они не пойдут по-хорошему.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Снижает стоимость ремонта сетей.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendOffBookDeal
     {
         en = "\nThere is no such thing as 'not for sale' provided one names the right price.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Merchants gain extra stock at a premium price.\n"
-        ru = ""
+        ru = "\nНе бывает 'не продаётся', если назвать правильную цену.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• У торговцев появляются дополнительные товары по повышенной цене.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendOnTheGrapevine
     {
         en = "\nIt is amazing what one can hear about a place without ever setting foot there. Such is the strength of gossip.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Reveal contracts and situations in nearby settlements.\n\n• Reveal prices in nearby settlements.\n"
-        ru = ""
+        ru = "\nУдивительно, сколько можно услышать о месте, ни разу туда не ступив. Такова сила сплетен.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Открывает контракты и ситуации в соседних поселениях.\n\n• Открывает цены в соседних поселениях.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendPaymaster
     {
         en = "\nShifting numbers, negotiating pay terms and usury are all valid ways of driving down mercenary pay.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Lowers the wages in the company.\n\n• Prevents mercenaries from demanding more pay.\n"
-        ru = ""
+        ru = "\nИгра цифрами, обсуждение условий оплаты и ростовщичество — вполне действенные способы сбить жалованье наёмникам.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Снижает жалованье в компании.\n\n• Не даёт наёмникам требовать прибавку.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendPersonalSeal
     {
         en = "\nA mark of a craftsman can make steel famous without a hand wielding it.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Crafting equipment increases renown slightly.\n"
-        ru = ""
+        ru = "\nКлеймо мастера может прославить сталь, даже если её не держит рука.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготовление снаряжения немного повышает славу.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendPetardry
     {
         en = "\nOne can get used to everything. There comes a time when even explosions become mundane.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Craft bombs and grenades while camping.\n\n• Refill spent bombs after battle at the cost of ammunition.\n\n• Increases the crafting speed of bombs and grenades.\n"
-        ru = ""
+        ru = "\nКо всему можно привыкнуть. Приходит время, когда даже взрывы становятся обыденностью.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать бомбы и гранаты в лагере.\n\n• Пополнять потраченные бомбы после боя за счёт боеприпасов.\n\n• Повышает скорость изготовления бомб и гранат.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendProsthetics
     {
         en = "\nWhen you leave a part of yourself on a battlefield, a well-crafted prosthetic is the next best thing.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Craft prosthetics while camping.\n\n• Increases the crafting speed of prosthetics.\n"
-        ru = ""
+        ru = "\nКогда оставляешь часть себя на поле боя, хорошо сделанный протез — лучшее, что может быть.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать протезы в лагере.\n\n• Повышает скорость изготовления протезов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendRationing
     {
         en = "\nDiscipline is what keeps the larder from emptying too soon.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Lowers the food consumption rate in the company.\n"
-        ru = ""
+        ru = "\nДисциплина не даёт кладовой опустеть слишком быстро.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Снижает расход еды в компании.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendRepairing
     {
         en = "\nDented and damaged steel is no good at softening blows. Nor it is at dealing them.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the speed at which items are repaired.\n"
-        ru = ""
+        ru = "\nВмятая и повреждённая сталь плохо смягчает удары. И наносит их не лучше.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость ремонта предметов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendReserveBundles
     {
         en = "\nFor when they simply don't stop coming.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases ammunition capacity.\n"
-        ru = ""
+        ru = "\nНа случай, когда они просто не перестают идти.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает вместимость боеприпасов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendScholar
     {
         en = "\nBroadening one's perspective by reading at times gives better results than practice.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Education allows to understand certain things better.\n\n• Gains [color=%positive%]20%[/color] more profession experience.\n\n• Gains an extra profession point upon reaching profession level [color=%positive%]5[/color].\n"
-        ru = ""
+        ru = "\nРасширение кругозора чтением порой даёт лучшие плоды, чем практика.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Образование позволяет лучше понимать некоторые вещи.\n\n• Даёт на [color=%positive%]20%[/color] больше опыта профессии.\n\n• Даёт дополнительное очко профессии по достижении [color=%positive%]5[/color] уровня профессии.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendScrapEfficiency
     {
         en = "\nBroken blades, split shields, and rusted mail. Since it's now ours we might as well make use of it.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Salvaging needs less durability for every tool it makes.\n"
-        ru = ""
+        ru = "\nСломанные клинки, расколотые щиты, ржавая кольчуга. Раз уж теперь это наше, грех не пустить в дело.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Разборке требуется меньше прочности на каждый создаваемый инструмент.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendScrapping
     {
         en = "\nThe new quickly becomes the old, but even then it has its uses.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the speed at which items are scrapped.\n"
-        ru = ""
+        ru = "\nНовое быстро становится старым, но даже тогда оно годится в дело.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость разбора предметов в утиль.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendScouting
     {
         en = "\nSharp wits, keen eyes and acute ears. Three hallmarks of a mercenary who doesn't lie down to die.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the speed at which area is scouted.\n"
-        ru = ""
+        ru = "\nОстрый ум, зоркие глаза и чуткие уши. Три признака наёмника, который не собирается покорно умирать.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость разведки местности.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendShadyDeals
     {
         en = "\nThe most valuable goods often change hands in dark alleys, far away from the ruling class' gaze.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Unlocks the black market in towns.\n\n• Lowers the prices at the black markets.\n"
-        ru = ""
+        ru = "\nСамые ценные товары часто переходят из рук в руки в тёмных переулках, подальше от глаз властей.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Открывает Чёрный рынок в городах.\n\n• Снижает цены на Чёрном рынке.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendSilverTongued
     {
         en = "\nConvincing a farmhand to die for a fraction of the original price is the hallmark of a great recruiter.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Lowers the cost of hiring and trying out potential recruits.\n"
-        ru = ""
+        ru = "\nУговорить батрака умереть за малую часть обычной цены — отличительный признак великого вербовщика.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Снижает стоимость найма и проверки потенциальных новобранцев.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendSizeThemUp
     {
         en = "\nIt takes more than a quick glance to measure a man's worth - and his fatal weaknesses.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Get more accurate information on the attributes of potential recruits.\n"
-        ru = ""
+        ru = "\nЧтобы оценить человека — и его смертельные слабости — одного беглого взгляда мало.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт более точные сведения о характеристиках потенциальных новобранцев.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendSkillfulStacking
     {
         en = "\nBy creating neat stacks and tying gear down well ensure not a single inch goes to waste.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants additional stash space.\n"
-        ru = ""
+        ru = "\nАккуратные стопки и надёжно закреплённое снаряжение — и ни один дюйм места не пропадёт зря.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт дополнительное место в тайнике.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendSkinning
     {
         en = "\nKilling the beast is only half the work and a proper payday requires a careful hand.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants a chance to loot extra monster trophies.\n"
-        ru = ""
+        ru = "\nУбить зверя — только полдела, а для хорошей добычи нужна аккуратная рука.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт шанс получить дополнительно трофеи с монстров.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendSpareParts
     {
         en = "\nA snapped spear shaft today is a surprisingly effective tent peg tomorrow.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases tool efficiency.\n"
-        ru = ""
+        ru = "\nСломанное сегодня древко копья завтра — на удивление надёжный колышек для палатки.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает эффективность инструментов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendSpotTheTells
     {
         en = "\nA twitching eye, a sweating brow or a reddened ear - every liar reveals themselves eventually.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Get more accurate information on the traits of potential recruits.\n"
-        ru = ""
+        ru = "\nДёргающийся глаз, вспотевший лоб или покрасневшее ухо — рано или поздно каждый лжец себя выдаёт.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт более точные сведения о чертах потенциальных новобранцев.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendTailoring
     {
         en = "\nIt is the beautifully stitched cloak that distinguishes a feared professional from just another ragged killer.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Craft cloth equipment while camping.\n\n• Increases the crafting speed of light equipment.\n"
-        ru = ""
+        ru = "\nИменно искусно сшитый плащ отличает грозного профессионала от очередного оборванного убийцы.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать тканевое снаряжение в лагере.\n\n• Повышает скорость изготовления лёгкого снаряжения.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendThrifty
     {
         en = "\nWhy use it all when a small part will do? Wealth is built one coin at a time.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants a chance to save ingredients while crafting.\n"
-        ru = ""
+        ru = "\nЗачем тратить всё, если хватит малой части? Богатство строится по одной монете.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт шанс сэкономить ингредиенты при изготовлении.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendToolsDrawers
     {
         en = "\nA place for the right hammer for every nail.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases tool capacity.\n"
-        ru = ""
+        ru = "\nМесто для нужного молотка под каждый гвоздь.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает вместимость инструментов.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendTradesman
     {
         en = "\nTurning a tidy profit can do wonders for one's reputation.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Selling trade goods increases renown slightly.\n"
-        ru = ""
+        ru = "\nУмение получить солидную прибыль творит чудеса с репутацией.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Продажа торговых товаров немного повышает славу.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendTrailblazer
     {
         en = "\nAn experienced foot carves its own path instead of following winding roads.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases speed on difficult terrain.\n\n• Prevents sickness and accidents due to terrain.\n"
-        ru = ""
+        ru = "\nОпытная нога сама прокладывает путь, вместо того чтобы идти извилистыми дорогами.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость на сложной местности.\n\n• Защищает от болезней и происшествий из-за местности.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendTraining
     {
         en = "\nMy sword is my best friend. It is my life. I must master it as I must master my life.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the effectiveness of training in camp.\n"
-        ru = ""
+        ru = "\nМой меч — мой лучший друг. Это моя жизнь. Я должен овладеть им, как должен овладеть своей жизнью.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает эффективность тренировок в лагере.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendTrophyCarving
     {
         en = "\nSome trophies can be more than just a grisly remnant of a past kill.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Craft trophies while camping.\n\n• Increases the crafting speed of trophies.\n"
-        ru = ""
+        ru = "\nНекоторые трофеи могут быть не просто жуткими останками былой добычи.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать трофеи в лагере.\n\n• Повышает скорость изготовления трофеев.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendVulture
     {
         en = "\nThe dead have no use for their boots, and pride alone doesn't keep one's feet warm.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Recover tools and supplies for every armor destroyed during battle.\n"
-        ru = ""
+        ru = "\nМертвецам не нужны их сапоги, а одна лишь гордость ног не согреет.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Возвращает инструменты и припасы за каждую броню, разрушенную в бою.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendWheelMaintenance
     {
         en = "\nThere is a sickness in the ancient, pitted cobbles of the old imperial roads and one must prepare to traverse them.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Increases the speed on the world map.\n"
-        ru = ""
+        ru = "\nВ старых выщербленных булыжниках имперских дорог таится хворь, и к переходу по ним нужно готовиться.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Повышает скорость на карте мира.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendWhipThemIntoShape
     {
         en = "\nThere is no quicker school of war than on the battlefield.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Kills made by veterans grant experience to non-veterans.\n\n• Veterans are level 12 and above.\n"
-        ru = ""
+        ru = "\nЛучшей школы войны, чем поле боя, не бывает.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Убийства, совершённые ветеранами, дают опыт не-ветеранам.\n\n• Ветераны — это 12 уровень и выше.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendWoodcutting
     {
         en = "\nWhile any fool can wield an axe, there are certain intricacies to the art of cutting wood.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Allows the company to cut down trees while Gathering.\n\n• Increases the effectiveness of Woodcutting while Gathering.\n"
-        ru = ""
+        ru = "\nВсякий дурак махать топором горазд, но в искусстве рубки дерева есть свои тонкости.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Позволяет компании валить деревья во время Сбора.\n\n• Повышает эффективность Лесозаготовки во время Сбора.\n"
     }
     // context: ::Const.Strings.ProfessionDescription.LegendWoodworking
     {
         en = "\nWood bends, splinters, and breaks, but the right hands can shape them into a bulwark against death.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Craft wooden equipment while camping.\n\n• Increases the crafting speed of wooden equipment.\n"
-        ru = ""
+        ru = "\nДерево гнётся, щепится и ломается, но умелые руки могут превратить его в оплот против смерти.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Изготавливать деревянное снаряжение в лагере.\n\n• Повышает скорость изготовления деревянного снаряжения.\n"
     }
     // FILE: mod_legends\!!config\professions_defs.nut
     // context: ::Legends.Professions.defaultDef.ID.::format()
