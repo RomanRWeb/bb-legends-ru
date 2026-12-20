@@ -45504,66 +45504,66 @@ local pairs = [
     // context: hunting_lindwurms_contract.o.create.m.DescriptionTemplates
     {
         en = "Giant, serpentine monsters are ravaging the countryside, devouring cattle and men. None appear able to stop them."
-        ru = ""
+        ru = "Гигантские змееподобные чудовища разоряют окрестности, пожирая скот и людей. Кажется, никто не в силах их остановить."
     }
     // context: hunting_lindwurms_contract.o.create.m.DescriptionTemplates
     {
         en = "A creature of nightmare and legend, the Lindwurm is a massive serpent with razor-sharp fangs and venom that burns like fire."
-        ru = ""
+        ru = "Линдвурм — создание из кошмаров и легенд, огромная змея с острейшими клыками и ядом, жгучим, словно огонь."
     }
     // context: hunting_lindwurms_contract.o.create.m.DescriptionTemplates
     {
         en = "Monstrous serpents that usually prowl the depths of the wilderness, the Lindwurm is a primal force of nature that brooks no challengers to its dominion."
-        ru = ""
+        ru = "Линдвурм — чудовищная змея, обычно обитающая в глубине диких земель, первобытная сила природы, не терпящая соперников в своих владениях."
     }
     // context: hunting_lindwurms_contract.o.create.m.DescriptionTemplates
     {
         en = "A monstrous serpent with a hunger that knows no bounds is terrorising the area. None dare face it."
-        ru = ""
+        ru = "Чудовищная змея с ненасытным голодом терроризирует округу. Никто не смеет встретиться с ней."
     }
     // context: hunting_lindwurms_contract.o.create.m.DescriptionTemplates
     {
         en = "Colossal serpents with scales as hard as iron, few would ever dare to hunt such a creature."
-        ru = ""
+        ru = "Колоссальные змеи с чешуёй твёрдой, как железо; мало кто осмелится охотиться на такое создание."
     }
     // context: hunting_lindwurms_contract.o.create.m.DescriptionTemplates
     {
         en = "Hunt and eliminate the Lindwurm that has become a blight upon the region. Only the boldest need apply."
-        ru = ""
+        ru = "Выследите и уничтожьте линдвурма, ставшего бедствием для региона. Принимаются только самые смелые."
     }
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_77.png[/img]{%employer% is staring into a basket when you find %them_employer%. A few peasants are off in the corner scratching themselves and looking rather tense. You ask what is going on. Your potential employer brings you over to the basket and inside you find a snake slithering about. It's a docile one, and the colors aren't arranged in a manner to suggest it carries poison in its belly. You tell %them_employer% as much. %They_employer% shrugs and closes the lid.%SPEECH_ON%Gonna kill it and eat it anyhow, take its skin for a dagger sheath. What I need you to do is go find a much larger snake than this. I'm talking lindwurms, sellsword. Bigguns. Roaming about, eating folks in the hinterland. You the kind to see this situation sorted?%SPEECH_OFF% | You find %employer% mucking about %their_employer% personal library that's more cobweb than knowledge. %They_employer% seems to sense your entrance and asks if you know about lindwurms. Before you can answer %they_employer% wheels around, scroll in hand.%SPEECH_ON%I need you to go out to the hinterland. We got a couple of them monsters on our hands. They're killing farmers, peddlers. Hell, some of those folks were even well liked. I figure you'd be just the man we'd need to get these beasts off our backs. Are you interested?%SPEECH_OFF%You see %their_employer% scroll unfurl a bit to reveal a crudely drawn woman and her exposed breast. The %person_employer% hurriedly rolls it back up and stows it behind %their_employer% back. %They_employer% smiles.%SPEECH_ON%Well are ya?%SPEECH_OFF% | A line of peasants stand outside %employer%'s door. You cut by them all and when a few protest you grab the handle of your sword. %employer% jumps out of %their_employer% door and intervenes.%SPEECH_ON%Ease up, ease up everyone. This is the mercenary I wanted to hire. Sir, please, let me explain the short tempers. Lindwurms are ravaging the countryside and we need a strapping sellsword such as yourself to slay them all. Are you interested?%SPEECH_OFF%The once angry peons now stare at you as though you were a savior.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_77.png[/img]{%employer% разглядывает корзину, когда вы находите его. Несколько крестьян в углу чешутся и выглядят довольно напряжёнными. Вы спрашиваете, что происходит. Ваш потенциальный наниматель подводит вас к корзине, и внутри вы находите извивающуюся змею. Она ручная, и окрас не располагается так, чтобы предполагать яд в её брюхе. Вы говорите ему об этом. Он пожимает плечами и закрывает крышку.%SPEECH_ON%Всё равно убью и съем, а из шкуры сделаю чехол для кинжала. Мне нужно, чтобы вы нашли змею куда крупнее этой. Я о линдвурмах, наёмник. Здоровенных. Бродят по округе, жрут людей. Вы из тех, кто может уладить это дело?%SPEECH_OFF% | Вы находите %employer% копающимся в личной библиотеке, где больше паутины, чем знаний. Кажется, он чувствует ваше появление и спрашивает, знаете ли вы о линдвурмах. Прежде чем вы успеваете ответить, он разворачивается со свитком в руке.%SPEECH_ON%Мне нужно, чтобы вы отправились в окрестности. У нас там пара таких чудовищ. Они убивают фермеров, коробейников. Чёрт, некоторых из этих людей даже любили. Полагаю, вы как раз тот человек, который нужен, чтобы избавить нас от этих тварей. Вам интересно?%SPEECH_OFF%Вы видите, как его свиток разворачивается чуть больше, обнажая грубо нарисованную женщину и её обнажённую грудь. Он поспешно сворачивает его и прячет за спину. Он улыбается.%SPEECH_ON%Ну так что?%SPEECH_OFF% | Очередь крестьян стоит у двери %employer%. Вы проходите мимо всех, и когда несколько человек начинают протестовать, вы хватаетесь за рукоять меча. %employer% выскакивает из двери и вмешивается.%SPEECH_ON%Тише, тише все. Это тот наёмник, которого я хотел нанять. Сэр, прошу, позвольте объяснить вспыльчивость. Линдвурмы разоряют округу, и нам нужен такой крепкий наёмник, как вы, чтобы перебить их всех. Вам интересно?%SPEECH_OFF%Некогда злые простолюдины теперь смотрят на вас, словно вы их спаситель.}"
     }
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Banter"  // идентификатор экрана
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_66.png[/img]{%randombrother% holds a sleeve of scaly skin at the length of %their_randombrother% weapon. %They_randombrother% wiggles it around, the shedding scratching itself in dry rasps. You tell %them_randombrother% to put it down and to be on guard. The lindwurms are no doubt close. | %randombrother% states that %they_randombrother% once heard the story of a lindwurm that killed someone without eating them.%SPEECH_ON%That's right. They said it spewed green water and the man just melted into his own boots. Said it looked like soup with his shins for stirring.%SPEECH_OFF%A disgusting tale, but one that hopefully keeps the men rightfully on their toes. Those lindwurms can't be far. | The tracks have the grass flattened in a snaking pattern with holes set to the sides. %randombrother% crouches beside the patterns.%SPEECH_ON%Either a plough with no dig or this be the critters we're lookin' for.%SPEECH_OFF%You nod. The lindwurms can't be far.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_66.png[/img]{%randombrother% держит рукав из чешуйчатой кожи на длину своего оружия. Он шевелит им, и сброшенная кожа скрипит сухим шорохом. Вы велите ему убрать её и быть начеку. Линдвурмы, несомненно, близко. | %randombrother% рассказывает, что однажды слышал историю о линдвурме, который убил человека, не съев его.%SPEECH_ON%Вот именно. Говорят, он изверг зелёную воду, и человек просто растёкся в собственных сапогах. Сказали, это выглядело как суп, в котором его голени вместо ложки.%SPEECH_OFF%Отвратительная история, но, будем надеяться, она заставит людей как следует быть настороже. Эти линдвурмы не могут быть далеко. | Следы приминают траву извилистым узором, а по бокам зияют норы. %randombrother% приседает рядом со следами.%SPEECH_ON%Либо плуг без лемеха, либо это те самые твари, которых мы ищем.%SPEECH_OFF%Вы киваете. Линдвурмы не могут быть далеко.}"
     }
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_60.png[/img]{The battle is over. You have half your men go about skinning the lindwurms to show %employer% when you get back. The other half sift through the remains of the merchant's caravan. There is nothing of note to find, not even gold. Anything of value has been smashed to pieces in the fighting. The merchant himself has been torn in half and the legs sit a way away with their pockets turned out and empty, %randombrother% squatting beside the remains. %They_randombrother% nods.%SPEECH_ON%Well, that's a sorry way to go. Broke and even more broke.%SPEECH_OFF%You nod back and then holler at the men to pack their things. It's time to return to your employer and collect your pay.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_60.png[/img]{Бой окончен. Вы велите половине людей освежевать линдвурмов, чтобы показать %employer% по возвращении. Вторая половина роется в останках торгового каравана. Ничего примечательного найти не удаётся, даже золота. Всё ценное разбито в щепки в бою. Самого торговца разорвало пополам, а его ноги лежат поодаль с вывернутыми и пустыми карманами; %randombrother% присел рядом с останками. Он кивает.%SPEECH_ON%Что ж, паршивый способ уйти. Разорён и ещё больше разорён.%SPEECH_OFF%Вы киваете в ответ и кричите людям собирать вещи. Пора возвращаться к нанимателю и получать плату.}"
     }
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_130.png[/img]{Fighting the lindwurms was like taking a butterknife and jabbing it into a basket of vipers. They fought like something from another world, hissing and spewing and biting, but they were no match for the %companyname%'s resolve and skill. You have the men scalp and skin the creatures and ready them for a return to %employer% for a well earned payday. | The lindwurms lay in well earned ruin. Your company goes about poking the corpses at a distance, making sure the bastards are truly dead. A few gargle and flip over, but that's about the last of their living issuances. You order the overgrown lizards scalped and skinned. %employer% will be expecting proof, after all. | You crouch beside a lindwurm and take your hand over its skin. The way you figure, the scales are long and sharp enough to cut your fingers off if jammed in between the wedges. You then stand akimbo over the head and stare into its maw, getting a measure of its teeth with your hands and its gullet with the steel of your sword. %randombrother% comes to your side and asks what they're to do next. You unsheathe your sword from the lindwurm's throat, wipe it clean, and sheathe it proper. You order the men to skin a few of the beasts and ready a return to %employer%. | The battle over, you have the lindwurms skinned and dressed for anything of value. It isn't long for the field to stink of the skinks, the overly large lizards being shorn of the scales that once protected them. Their sickly, glistening musculature bared for all to see, a nakedness and vulnerability is wrought upon the once and always monsters. %randombrother% snorts and runs a sleeve beneath %their_randombrother% nose. %They_randombrother% nods at %their_randombrother% handiwork.%SPEECH_ON%Nothing more than a common creature, just a shade larger than it ought to be.%SPEECH_OFF%Damn right. You order the men to collect what they've got and ready a return to %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_130.png[/img]{Бой с линдвурмами был всё равно что тыкать масляным ножом в корзину с гадюками. Они сражались, как существа из другого мира: шипели, плевались и кусались, но не могли сравниться с решимостью и мастерством %companyname%. Вы велите людям снять с тварей скальпы и шкуры и готовиться к возвращению к %employer% за заслуженной платой. | Линдвурмы лежат в заслуженном ими разгроме. Ваша компания ходит вокруг и тычет в трупы на расстоянии, убеждаясь, что ублюдки действительно мертвы. Несколько ещё булькают и переворачиваются, но на этом их жизненные проявления, похоже, заканчиваются. Вы приказываете снять скальпы и шкуры с этих переросших ящериц. %employer% ведь будет ждать доказательств. | Вы приседаете рядом с линдвурмом и проводите рукой по его коже. Судя по всему, чешуйки длинные и острые настолько, что могут отрезать пальцы, если засунуть их между пластинами. Затем вы встаёте над головой, уперев руки в бока, и смотрите в его пасть, оценивая зубы руками, а глотку — сталью меча. %randombrother% подходит к вам и спрашивает, что делать дальше. Вы вынимаете меч из горла линдвурма, вытираете его начисто и как следует вкладываете в ножны. Вы велите людям освежевать нескольких тварей и готовиться к возвращению к %employer%. | Бой окончен, вы велите освежевать линдвурмов и разделать всё ценное. Вскоре поле начинает вонять ящерицами: огромных ящериц лишили чешуи, которая когда-то их защищала. Их болезненная, блестящая мускулатура выставлена на всеобщее обозрение — нагое и уязвимое состояние постигло тех, кто был и остаётся чудовищами. %randombrother% фыркает и проводит рукавом под носом. Он кивает плодам своего труда.%SPEECH_ON%Всего лишь обычная тварь, просто чуть крупнее, чем ей положено.%SPEECH_OFF%Вот именно. Вы велите людям собрать всё, что у них есть, и готовиться к возвращению к %employer%.}"
     }
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_77.png[/img]{You enter %employer%'s room dragging in some lindwurm flesh. %They_employer% looks up from %their_employer% desk, eyes the scales and long sleeve of reptilian skin, glances at you, then glances at %their_employer% paymaster and gives a steady nod. The paymaster takes a satchel of crowns and hands them over. %employer% returns to %their_employer% work, addressing you as %they_employer% writes with a quill.%SPEECH_ON%Good work, sellsword. Reports of the bastards have died off in total, so I wager our money here has been put to good use. Leave the skin. I've a man who can fix up some mean boots with it.%SPEECH_OFF%Did the %companyname% just work to get this fool new boots? You shake your head and make your leave. | %employer% welcomes you and your booty, a long, scratchy, scaly, scraping piece of lindwurm skin. You heave it across the floor where it skitters like a stiff leather jacket. The mayor nods.%SPEECH_ON%Very, very well done, good sir! Most excellent. Your pay, as promised.%SPEECH_OFF%The %person_employer% hands you a satchel heavy with well earned crowns. | %employer% is found warming %themselves_employer% beside a fire. %They_employer% turns around in the seat to see the lindwurm flesh you have brought in with you. The mayor nods.%SPEECH_ON%Quite alright work, sellsword. I'm curious, do the lizard bastards grow their limbs back? I've heard tales of the reptilian sort carrying such tricks.%SPEECH_OFF%You shrug and state each creature was slain with as much scientific curiosity a good sword can muster. %employer% purses %their_employer% lips.%SPEECH_ON%Ah. Right. Well your pay is in the corner there, as much as agreed upon.%SPEECH_OFF%%They_employer% returns to the fire, cozying %themselves_employer% up in a blanket and sipping at the lip of a steamy mug. | %employer% is found outside and surrounded by raucous peasants. You yell over the crowd and display the lindwurm skin which you've brought. The crowd quiets for a moment, whispers amongst its numbers, then returns to shouting. You purse your lips and elbow your way into the mob and demand the pay which you are owed. %employer% yells at the peons to spread out and let %them_employer% breathe. While two guards stand close, %they_employer% hands you a leather satchel.%SPEECH_ON%Good work, sellsword. If it ain't all there feel free to come back and kill me. I won't mind, not on this damned day.%SPEECH_OFF%As you take the satchel and leave, a peasant jabs his finger at the mayor.%SPEECH_ON%Tellin' ya, that damned bastard, my supposed 'neighborly neighbor', stole my birds and if he don't return them I'mma burn his whole farm to the farkin' ground!%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_77.png[/img]{Вы входите в комнату %employer%, волоча за собой кусок плоти линдвурма. Он поднимает взгляд от стола, рассматривает чешую и длинный рукав из рептильной кожи, бросает взгляд на вас, затем на казначея и уверенно кивает. Казначей берёт кошель с кронами и передаёт вам. %employer% возвращается к работе, обращаясь к вам, пока пишет пером.%SPEECH_ON%Хорошая работа, наёмник. Сообщения об этих ублюдках полностью прекратились, так что, полагаю, наши деньги потрачены с пользой. Оставьте шкуру. У меня есть человек, который соорудит из неё отличные сапоги.%SPEECH_OFF%Что, %companyname% работала только ради того, чтобы этот дурак получил новые сапоги? Вы качаете головой и уходите. | %employer% приветствует вас и вашу добычу — длинный, шершавый, чешуйчатый, царапающий кусок шкуры линдвурма. Вы швыряете его на пол, где он скользит, словно жёсткая кожаная куртка. Мэр кивает.%SPEECH_ON%Очень, очень хорошо сделано, добрый сэр! Превосходно. Ваша плата, как и обещано.%SPEECH_OFF%Он протягивает вам кошель, тяжёлый от честно заработанных крон. | Вы застаёте %employer% греющимся у огня. Он оборачивается на стуле и видит плоть линдвурма, которую вы принесли. Мэр кивает.%SPEECH_ON%Довольно неплохая работа, наёмник. Мне любопытно: эти ящерицы отращивают конечности обратно? Я слышал истории о рептилиях, владеющих такими трюками.%SPEECH_OFF%Вы пожимаете плечами и заявляете, что каждая тварь была убита с таким научным любопытством, какое только может проявить добрый меч. %employer% поджимает губы.%SPEECH_ON%А. Ясно. Что ж, ваша плата вон в том углу, ровно столько, сколько договаривались.%SPEECH_OFF%Он возвращается к огню, кутаясь в одеяло и отхлёбывая из края дымящейся кружки. | Вы находите %employer% снаружи в окружении шумных крестьян. Вы кричите поверх толпы и показываете шкуру линдвурма, которую принесли. Толпа на миг стихает, шепчется, а затем снова начинает кричать. Вы поджимаете губы, локтями пробираетесь сквозь толпу и требуете причитающуюся вам плату. %employer% кричит на своих людишек, чтобы расступились и дали ему вздохнуть. Пока два стражника стоят рядом, он протягивает вам кожаный кошель.%SPEECH_ON%Хорошая работа, наёмник. Если там не всё, можете вернуться и убить меня. Я не обижусь, только не в этот проклятый день.%SPEECH_OFF%Пока вы забираете кошель и уходите, один крестьянин тычет пальцем в мэра.%SPEECH_ON%Говорю вам, этот проклятый ублюдок, мой так называемый 'добрый сосед', украл моих птиц, и если не вернёт их, я сожгу всю его ферму к чёртовой матери!%SPEECH_OFF%}"
     }
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Failure"  // идентификатор экрана
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{You find %employer% in %their_employer% room and it is full of guards. Not sure what is going on, you display the lindwurm's flesh to the mayor and demand your pay. %Their_employer% fingers clap together before fanning forward like a lumber saw.%SPEECH_ON%I don't think that will be happening, sellsword. I don't know where you got that goddam skinsuit you're carrying, and trust me I can tell it's old as shite and not some new flay, but I'm still getting reports of lizards tearing the hinterlands a new arshole so if you don't mind, please kindly leave this town before I sic a whole different predator upon ya.%SPEECH_OFF%Taking a deep breath, you eye the guards. There's too many to fight off. %employer% sighs.%SPEECH_ON%If it's your honor you're thinking to protect, don't. I already talked these folks down from ambushing your arse the second you were to walk through that door. I did that out of little respect I have left. Don't waste it, hm?%SPEECH_OFF%Fair enough. It is what it is and you've no one else to blame but yourself anyhow. You close the door and take your leave.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{Вы находите %employer% в его комнате, полной стражников. Не понимая, что происходит, вы показываете мэру плоть линдвурма и требуете плату. Его пальцы смыкаются, а затем разводятся вперёд, словно полотно лесопильной пилы.%SPEECH_ON%Не думаю, что это произойдёт, наёмник. Не знаю, где вы взяли этот чёртов костюм из шкуры, который несёте, и поверьте, я вижу, что он старый, как дерьмо, а не свежесодранный, но мне всё ещё поступают сообщения о ящерицах, рвущих задницы в окрестностях. Так что, если не возражаете, будьте добры покинуть этот город, пока я не натравил на вас совсем другого хищника.%SPEECH_OFF%Глубоко вздохнув, вы коситесь на стражников. Их слишком много, чтобы перебить. %employer% вздыхает.%SPEECH_ON%Если вы думаете защитить свою честь, не стоит. Я уже уговорил этих людей не устраивать засаду на вашу задницу, как только вы войдёте в эту дверь. Я сделал это из того немногого уважения, что у меня осталось. Не тратьте его зря, а?%SPEECH_OFF%Справедливо. Что есть, то есть, и винить вам некого, кроме себя. Вы закрываете дверь и уходите.}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\hunting_sand_golems_contract.nut
     // context: hunting_sand_golems_contract.o.create.m.DescriptionTemplates
@@ -74057,44 +74057,44 @@ local pairs = [
     // context: legend_preemptive_beasts_contract.create.m.Name
     {
         en = "Taking Action"
-        ru = ""
+        ru = "Принять меры"
     }
     // context: legend_preemptive_beasts_contract.create.m.DescriptionTemplates
     {
         en = "Fell beasts have made a den nearby. The frightened locals are demanding action before attacks occur."
-        ru = ""
+        ru = "Рядом устроили логово лютые звери. Испуганные местные требуют действовать, пока не начались нападения."
     }
     // context: legend_preemptive_beasts_contract.create.m.DescriptionTemplates
     {
         en = "Not far from town, fell beasts lurk in the darkness, their eyes glowing like embers in the night."
-        ru = ""
+        ru = "Невдалеке от города в темноте таятся лютые звери, их глаза светятся, словно угли в ночи."
     }
     // context: legend_preemptive_beasts_contract.create.m.DescriptionTemplates
     {
         en = "The night is alive with the haunting cries of fell beasts, their sinister forms weaving through the moonlight."
-        ru = ""
+        ru = "Ночь полна призрачных криков лютых зверей, их зловещие силуэты скользят в лунном свете."
     }
     // context: legend_preemptive_beasts_contract.create.m.DescriptionTemplates
     {
         en = "Fear grips the hearts of villagers as fell beasts are sighted circling ominously near their den."
-        ru = ""
+        ru = "Страх сжимает сердца селян: лютых зверей видят зловеще кружащими возле их логова."
     }
     // context: legend_preemptive_beasts_contract.create.m.DescriptionTemplates
     {
         en = "Track and exterminate the deadly beasts allegedly denning near town."
-        ru = ""
+        ru = "Выследите и истребите смертоносных зверей, которые, как говорят, устроили логово рядом с городом."
     }
     // context: legend_preemptive_beasts_contract.create.m.DescriptionTemplates
     {
         en = "'Big as an 'orse! Wit sharp teef! Five eyez! Sp'licky as a jabber!' - The peasant reports are nonsense, but something is clearly out there."
-        ru = ""
+        ru = "'Огромный, как конь! С острыми зубами! Пять глаз! Колючий, как репей!' — рассказы крестьян — чушь, но там явно что-то есть."
     }
     // context: legend_preemptive_beasts_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         // "Raid the beast den near " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Raid the beast den near <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Raid the beast den near <home:str>"
+        ru = "Разорить логово зверей в окрестностях <home>"
     }
     // context: legend_preemptive_beasts_contract.createStates.m.States.push().update.Contract.setScreen()
     // en = "Poachers1"  // идентификатор экрана
@@ -74103,184 +74103,184 @@ local pairs = [
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{%employer% greets you with a worried expression on %their_employer% face.%SPEECH_ON%I'm glad you're here, sellsword. We've been receiving reports of dangerous beasts appearing around the outskirts of our town. A hunter followed their tracks back to their den.%SPEECH_OFF%You look around you, noticing the townsfolk going about their business completely oblivious to the precarious situation their lives are in.%SPEECH_ON%Thankfully, nothing terrible has happened... yet. With your help, we can make sure that it stays that way.%SPEECH_OFF% | %SPEECH_ON%Oi, sellsword! Come, quickly!%SPEECH_OFF%%employer% beckons to you, %their_employer% voice in hushed and hurried tones. You note the urgency in %their_employer% tone as you follow %them_employer% around an isolated corner. %They_employer% looks around agitatedly, as if to ensure you are alone. Preparing for the worst, you reach for your weapon - a move which immediately alarms %them_employer%.%SPEECH_ON%Stop! What are you doing?%SPEECH_OFF%You reply that you'd ask the same of them.%SPEECH_ON%I needed to speak with you in private. Now put that thing away before one of us gets hurt!%SPEECH_OFF%You raise an eyebrow as you rest your hand on the hilt of your weapon, wondering almost out loud just who exactly would be hurt. %employer% barely notices.%SPEECH_ON%Dangerous beasts have been spotted outside of town, and they have made a den nearby. Most folks in this town are blissfully unaware of it so far, and I would like to keep it that way. I want you to raid that den before they cause any trouble.%SPEECH_OFF% | You are greeted by %employer%, who cuts to the chase.%SPEECH_ON%A few days ago, some children claimed they heard strange sounds while they were playing near the edge of town. I had my guards investigate, and they came back saying they found monstrous tracks leading to a den outside town.%SPEECH_OFF%You turn to look at the guards. One of them is lazily leaning into a makeshift polearm in a manner that makes you fear for the safety of their right eye. Another is staring in awe at %randombrother%, dreamily confessing their desire to become a hero like %them_randombrother% someday. You refocus your attention on %employer%.%SPEECH_ON%Frankly, I wouldn't trust even my dog's life to any of my guards. I want you to head out to that den and kill these beasts before they cause any trouble for us, you hear?%SPEECH_OFF%Before %they_employer% could finish %their_employer% sentence, the guard who was resting against their polearm fell asleep standing, tipping over and stabbing the other guard who was fawning over %randombrother% in their left buttock. The %companyname% will never be left wanting for work in this town, it seems.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{%employer% приветствует вас с тревожным выражением на лице.%SPEECH_ON%Рад, что вы здесь, наёмник. К нам поступают сообщения об опасных зверях, появляющихся на окраинах города. Охотник проследил их следы до логова.%SPEECH_OFF%Вы оглядываетесь и замечаете, что горожане занимаются своими делами, совершенно не подозревая, в каком шатком положении оказались их жизни.%SPEECH_ON%К счастью, ничего ужасного пока не случилось... пока что. С вашей помощью мы можем убедиться, что так и останется.%SPEECH_OFF% | %SPEECH_ON%Эй, наёмник! Идите сюда, скорее!%SPEECH_OFF%%employer% манит вас, его голос звучит приглушённо и торопливо. Вы отмечаете срочность в его тоне, следуя за ним за уединённый угол. Он беспокойно озирается, словно проверяя, что вы одни. Готовясь к худшему, вы тянетесь к оружию — движение, которое тут же пугает его.%SPEECH_ON%Стойте! Что вы делаете?%SPEECH_OFF%Вы отвечаете, что хотели бы спросить о том же.%SPEECH_ON%Мне нужно было поговорить с вами наедине. Уберите эту штуку, пока кто-нибудь из нас не пострадал!%SPEECH_OFF%Вы поднимаете бровь и кладёте руку на рукоять, почти вслух размышляя, кто именно может пострадать. %employer% едва замечает это.%SPEECH_ON%За городом заметили опасных зверей, и они устроили логово неподалёку. Большинство здешних жителей пока, к счастью, об этом не знают, и я хотел бы сохранить это в тайне. Я хочу, чтобы вы разорили это логово, прежде чем они причинят беды.%SPEECH_OFF% | Вас приветствует %employer%, сразу переходя к делу.%SPEECH_ON%Несколько дней назад дети рассказали, что слышали странные звуки, играя на окраине города. Я отправил стражу проверить, и они вернулись с рассказами о чудовищных следах, ведущих к логову за городом.%SPEECH_OFF%Вы поворачиваетесь посмотреть на стражников. Один из них лениво навалился на самодельное древковое оружие так, что вы опасаетесь за сохранность его правого глаза. Другой с благоговением смотрит на %randombrother% и мечтательно признаётся в желании однажды стать героем, как он. Вы снова обращаете внимание на %employer%.%SPEECH_ON%Честно говоря, я не доверил бы ни одному из своих стражников даже жизнь своей собаки. Я хочу, чтобы вы отправились к этому логову и убили этих зверей, прежде чем они причинят нам неприятности, слышите?%SPEECH_OFF%Прежде чем он успевает закончить фразу, стражник, который опирался на своё оружие, засыпает стоя, заваливается и пронзает второго стражника, ворковавшего насчёт %randombrother%, в левую ягодицу. Похоже, %companyname% никогда не останется без работы в этом городе.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{What's this worth to you? | What is %townname% prepared to pay? | Let's talk pay.}"
-        ru = ""
+        ru = "{Сколько это стоит для вас? | Сколько %townname% готов заплатить? | Давайте поговорим об оплате.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{This doesn't sound like our kind of work. | I wish you luck, but we'll not be part of this.}"
-        ru = ""
+        ru = "{Не похоже, что это работа для нас. | Желаю удачи, но мы в этом не участвуем.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_07.png[/img]{These aren't beasts at all, but men in wolf's clothing! Having seen the 'true' face of this evil, the men are quite relieved that your enemy is one they know all too well. | As you close in on the monsters, you realize that the foul creatures are not beasts at all, but humans in disguise! You know not why they played such a game of dress-up, but they're drawing weapons. As far as you're concerned, beast or man, they all die the same. | You stumble upon a man removing a wolf head off his shoulders. He glances at you, the disguise still in hand, then quickly puts it back on. You draw your sword.%SPEECH_ON%It's a little late to be playing pretend.%SPEECH_OFF%The slash of your weapon knocks the man's mask off and he stumbles backward. Before you can run him through, he takes off, sprinting toward a collection of similarly skulking fellow. They draw their weapons at the very sight of you. Whatever reason these idiots were playing dress up, it doesn't matter now. | You come across a dead beast with a few arrows stuck in its back. The damage does not seem lethal... and when you tip your sword across the creature's mane, the head tips right off, revealing a human beneath.%SPEECH_ON%Didja do that?%SPEECH_OFF%A voice breaks in from ahead. There stand a few men removing their disguises: that of the beasts you were after. The one in the lead raises his voice.%SPEECH_ON%Kill them! Kill them all!%SPEECH_OFF%Nope, these are still beasts, just of a softer sort.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_07.png[/img]{Это вовсе не звери, а люди в волчьей шкуре! Увидев 'истинное' лицо этого зла, люди изрядно успокаиваются: их враг — тот, кого они прекрасно знают. | Приближаясь к чудовищам, вы понимаете, что мерзкие твари вовсе не звери, а переодетые люди! Вы не знаете, зачем они затеяли этот маскарад, но они обнажают оружие. Насколько вам есть дело, зверь или человек — все умирают одинаково. | Вы натыкаетесь на человека, снимающего волчью голову с плеч. Он бросает на вас взгляд, всё ещё держа маску в руке, а затем быстро надевает её обратно. Вы обнажаете меч.%SPEECH_ON%Немного поздновато для игры в переодевание.%SPEECH_OFF%Удар вашего оружия сбивает маску, и мужчина отшатывается назад. Прежде чем вы успеваете пронзить его, он срывается с места и бежит к группе таких же крадущихся товарищей. Они обнажают оружие при одном виде вас. Зачем эти идиоты играли в переодевание — теперь неважно. | Вы натыкаетесь на мёртвого зверя с несколькими стрелами в спине. Рана не кажется смертельной... и когда вы проводите мечом по гриве твари, голова слетает, обнажая человека под ней.%SPEECH_ON%Это вы сделали?%SPEECH_OFF%Голос раздаётся впереди. Там стоят несколько мужчин, снимающих свои маски — шкуры тех самых зверей, за которыми вы охотились. Главарь повышает голос.%SPEECH_ON%Убейте их! Убейте всех!%SPEECH_OFF%Нет, это всё-таки звери, просто более мягкого сорта.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_126.png[/img]{%randombrother% calls out to the party, calling everyone to a halt.%SPEECH_ON%Tracks! I've found some strange-looking tracks!%SPEECH_OFF%The %companyname% gather around %them_randombrother% and attempt to identify the tracks. | You come across some tracks around the outskirts of %townname%. Thankfully, it seems the beasts have not struck yet. You take a closer look and try to make out what the tracks are. | As you scan your surroundings for signs of the beasts, you notice some tracks not too far off. You approach the tracks to take a closer look.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_126.png[/img]{%randombrother% окликает отряд, приказывая всем остановиться.%SPEECH_ON%Следы! Я нашёл какие-то странные следы!%SPEECH_OFF%Члены %companyname% собираются вокруг него и пытаются определить, чьи это следы. | Вы натыкаетесь на следы на окраине %townname%. К счастью, звери, похоже, ещё не нападали. Вы наклоняетесь ближе и пытаетесь разобрать, что за следы. | Осматривая окрестности в поисках признаков зверей, вы замечаете неподалёку какие-то следы. Вы подходите ближе, чтобы рассмотреть их.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Be on your guard. It could be anything. | We'll find out what these beasts are soon enough. | Whatever these beasts are, they will meet their end soon.}"
-        ru = ""
+        ru = "{Будьте начеку. Это может быть что угодно. | Мы скоро выясним, что это за звери. | Кем бы ни были эти звери, они скоро встретят свой конец.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Options.push().Text
     {
         // Text = "(Poacher) " + poacher.getName() + " can help us.",
         mode = "pattern"
-        en = "(Poacher) <poacher.getName()> can help us."
-        ru = ""
+        en = "(Poacher) <poacher:str> can help us."
+        ru = "(Браконьер) <poacher> может нам помочь."
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Options.push().Text
     {
         // Text = "(Expert Hunter) " + expert.getName() + " has something to say.",
         mode = "pattern"
-        en = "(Expert Hunter) <expert.getName()> has something to say."
-        ru = ""
+        en = "(Expert Hunter) <expert:str> has something to say."
+        ru = "(Опытный охотник) <expert> хочет кое-что сказать."
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_126.png[/img]{%poacher% steps forward and takes a quick glance at the tracks.%SPEECH_ON%Aye, these must surely be the %beasts% that I saw the other day. Looking at these tracks, they must have headed to the %direction% of here.%SPEECH_OFF% | You turn to find %poacher%, who coincidentally just returned from a brief scouting trip. %They_poacher% hunches over the tracks, a wave of recognition immediately washing over %their_poacher% face.%SPEECH_ON%%beasts%! These are definitely the ones I just spotted as well. Their den lies to the %direction% of here. If we hurry, perhaps we can catch them in it before they cause any harm.%SPEECH_OFF% | %SPEECH_ON%It's %beasts%, I'm sure of it.%SPEECH_OFF%Before you are able to take a closer look to confirm what %they_poacher% said, %poacher% is already walking off towards the %direction%. You quickly order the %companyname% to move out.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_126.png[/img]{%poacher% выходит вперёд и быстро бросает взгляд на следы.%SPEECH_ON%Ага, это наверняка те самые %beasts%, которых я видел на днях. Судя по следам, они направились в направлении %direction% отсюда.%SPEECH_OFF% | Вы оборачиваетесь и находите %poacher%, который, как нарочно, только что вернулся с короткой разведки. Он склоняется над следами, и по его лицу тут же пробегает волна узнавания.%SPEECH_ON%%beasts%! Это точно те же, кого я только что заметил. Их логово в направлении %direction% отсюда. Если поспешим, возможно, застанем их там прежде, чем они причинят вред.%SPEECH_OFF% | %SPEECH_ON%Это %beasts%, я уверен.%SPEECH_OFF%Прежде чем вы успеваете присмотреться и подтвердить его слова, %poacher% уже шагает в направлении %direction%. Вы быстро приказываете %companyname% выдвигаться.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Let's get moving then. | Be careful, %beasts% are dangerous. | We're not paid by the hour. Get moving! | These %beasts% are in for a nasty surprise.}"
-        ru = ""
+        ru = "{Тогда выдвигаемся. | Осторожно, %beasts% опасны. | Нам платят не по часам. Пошевеливайтесь! | Эти %beasts% получат неприятный сюрприз.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_126.png[/img]{%experthunter% springs forward, and before you can stop %them_experthunter%, %they_experthunter% is already on all fours examining the tracks.%SPEECH_ON%Hmmm...%SPEECH_OFF%Wait a minute, is %they_experthunter% licking a piece of dirt from the tracks?%SPEECH_ON%Ah, yes. These must be %beasts% indeed.%SPEECH_OFF%Before you are able to ask %them_experthunter% how %they_experthunter% knows, %they_experthunter% gets up and points to the %direction%.%SPEECH_ON%Their den is that way. If we hurry, we can catch them in it before they hurt anyone.%SPEECH_OFF% | %experthunter% taps you on the shoulder from behind.%SPEECH_ON%It's %beasts%, boss. I saw them while I was scouting ahead.%SPEECH_OFF%You are about to ask when did %they_experthunter% even leave in the first place, but %they_experthunter% interrupts you.%SPEECH_ON%There's no time to waste. We should head towards the %direction% immediately if we want to make sure they don't cause any trouble.%SPEECH_OFF% | %SPEECH_ON%Those are definitely the tracks of %beasts% if I have ever seen them.%SPEECH_OFF%%experthunter% saunters over to your side and appears to be measuring the tracks with a stick. %They_experthunter% sniffs the air uncomfortably loudly.%SPEECH_ON%We should head %direction%. They can't be far now.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_126.png[/img]{%experthunter% прыгает вперёд, и прежде чем вы успеваете остановить его, он уже стоит на четвереньках, изучая следы.%SPEECH_ON%Хм-м-м...%SPEECH_OFF%Погодите, он что, слизывает комок грязи со следа?%SPEECH_ON%Ах, да. Это и впрямь должны быть %beasts%.%SPEECH_OFF%Прежде чем вы успеваете спросить, откуда он это знает, он встаёт и указывает в направлении %direction%.%SPEECH_ON%Их логово там. Если поспешим, застанем их внутри, прежде чем они успеют кому-то навредить.%SPEECH_OFF% | %experthunter% хлопает вас по плечу сзади.%SPEECH_ON%Это %beasts%, босс. Я видел их, пока разведывал впереди.%SPEECH_OFF%Вы уже собираетесь спросить, когда он вообще успел уйти, но он перебивает.%SPEECH_ON%Нельзя терять ни минуты. Нам стоит немедленно направиться в направлении %direction%, если мы хотим убедиться, что они не натворят бед.%SPEECH_OFF% | %SPEECH_ON%Если я когда-либо видел следы %beasts%, то это они.%SPEECH_OFF%%experthunter% неспешно подходит к вам и, кажется, измеряет следы палкой. Он неприятно громко принюхивается к воздуху.%SPEECH_ON%Нам следует идти в направлении %direction%. Они уже не могут быть далеко.%SPEECH_OFF%}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Let's go. | Good job. | Keep your eyes peeled.}"
-        ru = ""
+        ru = "{Пошли. | Хорошая работа. | Смотрите в оба.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Contract.m.ExpertHunter.improveMood()
     {
         en = "Experienced the thrill of the hunt"
-        ru = ""
+        ru = "Ощутил азарт охоты"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_56.png[/img]{The beasts slain, you order the men to take their pelts as evidence. Your employer, %employer%, should be most happy to see them. | Having killed the foul creatures, you begin skinning and scalping them. Gruesome creatures require gruesome evidence. Your employer, %employer%, might not believe your work here otherwise. | With the battle over, you have the men start collecting pelts to take back to %employer%, your employer. | Your employer, %employer%, might not believe what happened here without evidence. You order the men to begin taking pelts, trophies, scalps, whatever might show off your victory here.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_56.png[/img]{Звери убиты, и вы велите людям взять их шкуры как доказательство. Ваш наниматель, %employer%, будет очень рад их видеть. | Убив мерзких тварей, вы начинаете свежевать их и снимать скальпы. Ужасные твари требуют ужасных доказательств. Иначе ваш наниматель, %employer%, может не поверить в вашу работу. | Когда бой окончен, вы велите людям собирать шкуры, чтобы отнести их вашему нанимателю %employer%. | Ваш наниматель, %employer%, может не поверить в то, что здесь произошло, без доказательств. Вы приказываете людям взять шкуры, трофеи, скальпы — всё, что может показать вашу победу.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{Your mercenaries take the fools' disguises lest your employer, %employer%, not believe your doings here. | Your employer might not believe what was going on here. You order everyone to collect the disguises. %randombrother%, stripping a mask off one of the slain, starts to wonder.%SPEECH_ON%So they dressed themselves up as the sort of thing to attract us, and now they're all dead. I hope they didn't think it a game.%SPEECH_OFF%%randombrother2% cleans %their_randombrother2% blade in the folds of one of the disguises.%SPEECH_ON%Well, if it were a game, I sure enjoyed playing it.%SPEECH_OFF% | %randombrother% nods at the slain.%SPEECH_ON%It's mighty likely that %employer% wouldn't believe a group of brigands were dressing up as beasts.%SPEECH_OFF%Agreeing, you order everyone to begin collecting the masks and disguises as evidence. | You'll need evidence to show your employer, %employer%. These weren't the beasts you were looking for, but they do carry a lot of disguises that your employer would probably be most interested in seeing. One of your mercenaries wonders aloud.%SPEECH_ON%So what were they playing dress up for?%SPEECH_OFF%%randombrother2% folds some of the disguises over %their_randombrother2% arm as he goes about collecting them.%SPEECH_ON%Suicide by ceremony? Their dance and fun got our attention, after all.%SPEECH_OFF%%They_randombrother2% picks up one of the disguises only for the head of the dead to get slinged up with it. The sellsword laughs as %they_randombrother2% kicks the dead man's head out.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]{Ваши наёмники забирают маски дураков, чтобы ваш наниматель %employer% поверил в то, что вы здесь сделали. | Ваш наниматель может не поверить в то, что здесь произошло. Вы приказываете всем собирать маски. %randombrother%, снимая маску с одного из убитых, задумывается.%SPEECH_ON%Значит, они нарядились в то, что должно было привлечь нас, а теперь все мертвы. Надеюсь, они не считали это игрой.%SPEECH_OFF%%randombrother2% вытирает клинок о складки одной из масок.%SPEECH_ON%Что ж, если это была игра, то мне точно понравилось играть.%SPEECH_OFF% | %randombrother% кивает на убитых.%SPEECH_ON%Весьма вероятно, что %employer% не поверил бы, что шайка разбойников наряжалась в зверей.%SPEECH_OFF%Согласившись, вы приказываете всем собирать маски и одежды как доказательства. | Вам понадобятся доказательства для нанимателя, %employer%. Это были не те звери, которых вы искали, но при них было много масок, которые наверняка заинтересуют нанимателя. Один из ваших наёмников размышляет вслух.%SPEECH_ON%И зачем они вообще наряжались?%SPEECH_OFF%%randombrother2% перекидывает несколько масок через руку, собирая их.%SPEECH_ON%Самоубийство через церемонию? Их пляски и веселье всё-таки привлекли наше внимание.%SPEECH_OFF%Он поднимает одну из масок, и голова мертвеца поднимается вместе с ней. Наёмник смеётся и отпихивает голову ногой.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_123.png[/img]{You order your men to scour the field and collect as many parts as they can of the spiders. A few make the mistake of touching the hairs on the webknechts' legs, leaving them scratching quickly forming rashes. | The spiders litter the field like they would the corner of an attic. In death, they look like giant gloves stiffly clasped together. You have the men wrench the legs apart to harvest evidence of the bestial remains. | The mercenaries scour the field, hacking and sawing at the spiders' stiff remains to take back to %employer%. Even in death, the webknechts are ghastly, looking only a moment away from flinching back to life and wrapping themselves around the nearest breathing animal. Their horrifying features and surreal size does not stop some sellswords from dancing around, clicking their tongues and hissing, and all around preying upon the phobias of those less inclined to go near the damned things.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_123.png[/img]{Вы приказываете людям прочесать поле и собрать как можно больше частей пауков. Некоторые умудряются прикоснуться к волоскам на лапах сетеплётов и потом чешутся, покрываясь быстро выступающей сыпью. | Пауки усеивают поле, словно угол чердака. Мёртвые, они похожи на гигантские перчатки, крепко сжатые вместе. Вы велите людям разжать лапы, чтобы собрать доказательства звериных останков. | Наёмники прочёсывают поле, рубя и пиля окоченевшие останки пауков, чтобы отнести их к %employer%. Даже мёртвые сетеплёты омерзительны: кажется, ещё миг — и они вздрогнут, оживут и обовьются вокруг ближайшего дышащего существа. Их ужасающий вид и нереальный размер не мешают некоторым наёмникам плясать вокруг, щёлкать языками и шипеть, всячески играя на страхах тех, кто не решается подойти к проклятым тварям.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{You return to %employer% and lay one of the pelts clear across %their_employer% desk. Its limp claws rap against the side of the oak. The %person_employer% lifts one, then lets it fall again.%SPEECH_ON%I see you've found that den.%SPEECH_OFF%You tell %them_employer% of the battle. %They_employer% seems most pleased, taking a small wooden chest out from %their_employer% bookshelf and handing it over.%SPEECH_ON%%reward_completion% crowns, as agreed upon. The people of %townname% will never know how close such horrors came to their doors.%SPEECH_OFF% | When you step in %employer%'s room he recoils almost instantly.%SPEECH_ON%What in the hells of the gods is in your hand, sellsword?%SPEECH_OFF%You hold up the nape of a pelt. Black blood ropes out from the neck and splatters the floor.%SPEECH_ON%One of the beasts you were looking for. If you need evidence of the rest, I got those waiting outside...%SPEECH_OFF%The man holds his hand up, staying you.%SPEECH_ON%One is sufficient for my belief. Very good work, sellsword. Your pay will be with %randomname%, a councilman you probably passed in the halls. He's got the ugly mug on him and he'll be carrying the %reward_completion% crowns, as promised.%SPEECH_OFF%The man takes another look at the beast then slowly shakes his head.%SPEECH_ON%And to think, those foul creatures were nesting a short walk from our children. May it stay a story.%SPEECH_OFF% | %employer% welcomes your return with a goblet of wine.%SPEECH_ON%Drink up, beast-slayer.%SPEECH_OFF%You're curious as to how he already knows of your success. He waves off your curiosity.%SPEECH_ON%I've many eyes and ears in this land - not spies, of course, but the common folk has a big mouth. I should know, I am one! You did well on this one, sellsword, so have a sip. It's mighty fine wine.%SPEECH_OFF%It's alright. The reward of %reward_completion% crowns you walk out with is far better, though. %employer% stops you.%SPEECH_ON%Just so you know, mercenary, those beasts would have killed some good men and women before long. Those people might be scared of you, being the sellsword that you are, but they would be eternally grateful if they knew.%SPEECH_OFF%You weigh the crowns. Quite grateful, yes... | %employer% takes a few steps back.%SPEECH_ON%Ah, uh, I see you've killed the beasts. That's a mighty fine pelt you got there.%SPEECH_OFF%You drop what you've brought: a thick, heavy mane of beastly origin collapsing into a pile of fur and flesh. The man, almost too scared to get close, tosses you a satchel.%SPEECH_ON%%reward_completion% crowns, as agreed upon. I will go to the people and tell them of your success. Now we can all sleep easy.%SPEECH_OFF% | %employer%'s sitting at his table, legs up over a corner. His eyes are staring at the ceiling, the corners of his face pinched with withered folds. He looks at you.%SPEECH_ON%Welcome back. I've been getting word of your doings... of your battles with the monsters.%SPEECH_OFF%You nod, looking around for your reward. The man shows you the door.%SPEECH_ON%%randomname%, a fellow councilman of %townname%, has your payment outside. %reward_completion% crowns as agreed upon. And the people of %townname%, fear you though they may, are blessed all the same by your arrival here. Thank you, mercenary.%SPEECH_OFF% | %employer%'s feeding one of his dogs when you return. The mutt drops its bone to sniff at what you've brought. The man points at the pelt.%SPEECH_ON%What kind of foul thing is that?%SPEECH_OFF%You shrug and toss it onto his table. The dog pokes its nose at one of the claws, growls, then begins to lick it. %employer% smiles briefly, but then goes to his bookshelf, picking up a wooden chest and handing it to you.%SPEECH_ON%%reward_completion% crowns, was it? You should know that you've kept the peace for the people of %townname%.%SPEECH_OFF%You nod.%SPEECH_ON%Does their happiness also come in crowns?%SPEECH_OFF%%employer% frowns at your greedy humor.%SPEECH_ON%No, it does not. Have a good day, mercenary.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Вы возвращаетесь к %employer% и кладёте одну из шкур прямо на стол. Её безжизненные когти стучат по дубовой столешнице. Он поднимает один, затем снова опускает.%SPEECH_ON%Вижу, вы нашли то логово.%SPEECH_OFF%Вы рассказываете ему о бое. Он выглядит весьма довольным, достаёт из книжного шкафа небольшой деревянный сундук и протягивает его вам.%SPEECH_ON%%reward_completion% крон, как и договаривались. Жители %townname% никогда не узнают, как близко эти ужасы подобрались к их дверям.%SPEECH_OFF% | Когда вы входите в комнату %employer%, он едва не отшатывается.%SPEECH_ON%Что за боги, что у вас в руке, наёмник?%SPEECH_OFF%Вы поднимаете загривок шкуры. Чёрная кровь стекает с шеи и брызгает на пол.%SPEECH_ON%Одна из тварей, которых вы искали. Если нужны доказательства остальных, они ждут снаружи...%SPEECH_OFF%Мужчина поднимает руку, останавливая вас.%SPEECH_ON%Одной достаточно, чтобы я поверил. Отличная работа, наёмник. Плату получите у %randomname%, члена совета, мимо которого вы, вероятно, проходили в коридорах. У него та самая уродливая физиономия, и при нём будут %reward_completion% крон, как и обещано.%SPEECH_OFF%Мужчина ещё раз смотрит на тварь, затем медленно качает головой.%SPEECH_ON%И подумать только, эти мерзкие создания гнездились в двух шагах от наших детей. Пусть это останется лишь историей.%SPEECH_OFF% | %employer% встречает ваше возвращение кубком вина.%SPEECH_ON%Выпейте, истребитель чудовищ.%SPEECH_OFF%Вам любопытно, откуда он уже знает о вашем успехе. Он отмахивается от вашего любопытства.%SPEECH_ON%У меня в этой земле много глаз и ушей — не шпионов, разумеется, но у простого народа длинный язык. Мне ли не знать, я сам из таких! Вы хорошо справились, наёмник, так что отхлебните. Вино весьма неплохое.%SPEECH_OFF%Так себе. Зато награда в %reward_completion% крон, с которой вы выходите, куда лучше. %employer% останавливает вас.%SPEECH_ON%Просто чтобы вы знали, наёмник: эти твари рано или поздно убили бы немало добрых мужчин и женщин. Эти люди могут бояться вас, раз уж вы наёмник, но они были бы вечно благодарны, если бы знали.%SPEECH_OFF%Вы взвешиваете кроны в руке. Весьма благодарны, да... | %employer% отступает на несколько шагов.%SPEECH_ON%А, э-э, вижу, вы убили тварей. Славная у вас шкура.%SPEECH_OFF%Вы бросаете то, что принесли: густую, тяжёлую гриву звериного происхождения, оседающую в кучу меха и плоти. Мужчина, едва осмеливаясь приблизиться от страха, бросает вам кошель.%SPEECH_ON%%reward_completion% крон, как и договаривались. Я пойду к людям и расскажу о вашем успехе. Теперь мы все можем спать спокойно.%SPEECH_OFF% | %employer% сидит за столом, закинув ноги на его угол. Глаза устремлены в потолок, уголки лица покрыты увядшими складками. Он смотрит на вас.%SPEECH_ON%С возвращением. До меня доходили слухи о ваших делах... о ваших битвах с чудовищами.%SPEECH_OFF%Вы киваете, оглядываясь в поисках награды. Мужчина указывает на дверь.%SPEECH_ON%%randomname%, член совета %townname%, ждёт с вашей платой снаружи. %reward_completion% крон, как и договаривались. А жители %townname%, хоть и могут бояться вас, всё же благословенны вашим появлением здесь. Благодарю, наёмник.%SPEECH_OFF% | %employer% кормит одну из своих собак, когда вы возвращаетесь. Пёс роняет кость и принюхивается к тому, что вы принесли. Мужчина указывает на шкуру.%SPEECH_ON%Что это за мерзкая тварь?%SPEECH_OFF%Вы пожимаете плечами и бросаете её на стол. Собака тычет носом в один из когтей, рычит, затем начинает его лизать. %employer% ненадолго улыбается, но потом идёт к книжному шкафу, берёт деревянный сундук и протягивает его вам.%SPEECH_ON%%reward_completion% крон, так? Знайте, что вы сохранили мир для жителей %townname%.%SPEECH_OFF%Вы киваете.%SPEECH_ON%Их счастье тоже выдают кронами?%SPEECH_OFF%%employer% хмурится на вашу жадную шутку.%SPEECH_ON%Нет, не выдают. Хорошего дня, наёмник.%SPEECH_OFF%}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of direwolves"
-        ru = ""
+        ru = "Избавил город от лютоволков"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%employer% welcomes your return.%SPEECH_ON%I've already heard the, I suppose, splendid news. I can believe it, though. A bunch of brigands playing dress up. Wolves in... wolf clothing?%SPEECH_OFF%%They_employer% grins at you, expecting a laugh at his cheesy joke. You shrug. %They_employer% shrugs, too.%SPEECH_ON%Ah, well. Your payment, %reward_completion% crowns, is waiting for you outside. I will tell the people of %townname% that the monsters they fear are but men.%SPEECH_OFF% | You return with the costumes of the foolish brigands. %employer% tilts the disguises left to right.%SPEECH_ON%Interesting. They're very well done. I'd almost say the brigands were clever here.%SPEECH_OFF%%They_employer% picks up one of the masks and looks just about ready to try it on, then pauses as though %they_employer% shouldn't do this with an audience. %They_employer% puts it back down and smiles at you.%SPEECH_ON%Well, anyway, sellsword... good work. You'll have %reward_completion% crowns waiting for you outside with one of %townname%'s councilmen. %They_employer%'ll be looking out for you. Now, the people of %townname% can stop looking over their shoulders.%SPEECH_OFF% | %employer% reels in laughter at your reveal.%SPEECH_ON%Men? It was only men?%SPEECH_OFF%You nod, but try and get the man back on track.%SPEECH_ON%They would have killed a lot of peasants and they were still a dangerous lot.%SPEECH_OFF%Your employer nods.%SPEECH_ON%Of course, of course! I didn't mean to belittle anything or anyone. Don't dare assume things of me, sellsword, those are my friends and neighbors they were waiting for out there! Anyway, you did what I asked of you and for that I am very grateful.%SPEECH_OFF%%They_employer% hands over a satchel of crowns. You count %reward_completion% inside before making your leave. The %person_employer% hollers out to you.%SPEECH_ON%Surely you understand trying to find humor in this horrible world, right? Because it is I who would have gone to the funerals of all those slain. I will not go into the grave with a frown on my face, no matter how hard this damned place tries to force it on me.%SPEECH_OFF% | You show %employer% the evidence of the mischievous brigands. %They_employer% picks through the lumps of disguises, rubbing crusty blood off his fingers.%SPEECH_ON%That is the blood of men alright. Are you sure that they weren't just having fun playing pretend and the real monsters are still out there?%SPEECH_OFF%You purse your lips and explain that they attacked you with very not-pretend weapons. %employer% nods, seemingly understanding, though a little suspicious.%SPEECH_ON%Well, I suppose I could just wait and see if the monsters show up. If they do, well, a man betrayed makes for a mighty fine monster in and of itself, wouldn't you agree?%SPEECH_OFF%You just tell the man to pay you and wait and see if he should be so untrusting. %They_employer% nods, giving you %reward_completion% crowns and seeing you off.%SPEECH_ON%I truly do hope you are telling the truth, mercenary. %townname% could use a reprieve from the horrors that is constantly lashing out from this damned world.%SPEECH_OFF% | %employer% runs a finger along the edge of a disguise.%SPEECH_ON%The fur is soft to the touch. Very real...%SPEECH_OFF%%They_employer% looks up at you.%SPEECH_ON%I have to wonder if they killed the original monsters, and then... decided to wear their pelts? Why, though? Do you think they were cursed?%SPEECH_OFF%You shrug and answer.%SPEECH_ON%All I can say is that they had the guise of monsters, and the cruelty of them as well. They attacked us and paid for it. Have any of your locals spotted any creatures in awhile?%SPEECH_OFF%The man brings out a satchel of %reward_completion% crowns and slides it over to you.%SPEECH_ON%No, they haven't. In fact, the few who heard the stories are starting to venture out again. I don't mean down the roads, but leaving the safety of their front doors is a big step for some! You've definitely kept the peace here, sellsword, and for that we thank you.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{%employer% приветствует ваше возвращение.%SPEECH_ON%Я уже слышал, полагаю, чудесные новости. И могу в это поверить. Шайка разбойников играла в переодевания. Волки в... волчьей одежде?%SPEECH_OFF%Он ухмыляется вам, ожидая смеха над его пошлой шуткой. Вы пожимаете плечами. Он тоже пожимает плечами.%SPEECH_ON%Ах, ладно. Ваша плата, %reward_completion% крон, ждёт снаружи. Я скажу жителям %townname%, что чудовища, которых они боялись, — всего лишь люди.%SPEECH_OFF% | Вы возвращаетесь с одеяниями глупых разбойников. %employer% вертит маски слева направо.%SPEECH_ON%Любопытно. Очень хорошо сделано. Я бы даже сказал, разбойники проявили смекалку.%SPEECH_OFF%Он берёт одну из масок и, кажется, уже готов её примерить, но замирает, словно не стоит делать этого при зрителях. Он кладёт её обратно и улыбается вам.%SPEECH_ON%Ну, в общем, наёмник... хорошая работа. %reward_completion% крон будут ждать вас снаружи у одного из членов совета %townname%. Он присмотрит за вами. А жители %townname% теперь могут перестать оглядываться через плечо.%SPEECH_OFF% | %employer% заходится смехом от вашего разоблачения.%SPEECH_ON%Люди? Это были всего лишь люди?%SPEECH_OFF%Вы киваете, но пытаетесь вернуть его к делу.%SPEECH_ON%Они убили бы немало крестьян и всё равно были опасной шайкой.%SPEECH_OFF%Наниматель кивает.%SPEECH_ON%Разумеется, разумеется! Я не хотел никого и ничего принижать. Не смейте обо мне так думать, наёмник, ведь это мои друзья и соседи ждали их там снаружи! Как бы то ни было, вы сделали то, о чём я просил, и за это я очень благодарен.%SPEECH_OFF%Он протягивает кошель с кронами. Вы пересчитываете %reward_completion% внутри и уходите. Он кричит вам вслед.%SPEECH_ON%Вы ведь понимаете, что в этом ужасном мире нужно пытаться найти хоть что-то смешное, верно? Потому что именно мне пришлось бы пойти на похороны всех этих убитых. Я не лягу в могилу с угрюмым лицом, как бы это проклятое место ни старалось меня к этому принудить.%SPEECH_OFF% | Вы показываете %employer% доказательства проделок разбойников. Он перебирает комки одежды, стирая засохшую кровь с пальцев.%SPEECH_ON%Это уж точно человеческая кровь. А вы уверены, что они просто развлекались переодеванием, а настоящие чудовища всё ещё где-то рядом?%SPEECH_OFF%Вы поджимаете губы и объясняете, что они напали на вас вполне настоящим оружием. %employer% кивает, кажется, понимая, хотя и с некоторым подозрением.%SPEECH_ON%Что ж, полагаю, я могу просто подождать и посмотреть, появятся ли чудовища. Если появятся, что ж, преданный человек сам по себе может стать весьма недурным чудовищем, не согласны?%SPEECH_OFF%Вы просто велите ему заплатить и подумать, стоит ли быть таким недоверчивым. Он кивает, отдаёт вам %reward_completion% крон и провожает вас.%SPEECH_ON%Я искренне надеюсь, что вы говорите правду, наёмник. %townname% не помешала бы передышка от ужасов, которые постоянно обрушивает на нас этот проклятый мир.%SPEECH_OFF% | %employer% проводит пальцем по краю одежды.%SPEECH_ON%Мех на ощупь мягкий. Совсем настоящий...%SPEECH_OFF%Он поднимает на вас взгляд.%SPEECH_ON%Мне интересно, убили ли они настоящих чудовищ, а потом... решили надеть их шкуры? Но зачем? Вы думаете, их прокляли?%SPEECH_OFF%Вы пожимаете плечами и отвечаете.%SPEECH_ON%Сказать могу лишь, что они приняли облик чудовищ и обладали их жестокостью. Они напали на нас и поплатились. Ваши местные в последнее время видели каких-нибудь тварей?%SPEECH_OFF%Мужчина достаёт кошель с %reward_completion% кронами и подвигает его вам.%SPEECH_ON%Нет, не видели. Более того, те немногие, кто слышал эти истории, снова начинают выходить наружу. Я не о поездках по дорогам, но для некоторых выйти за порог собственного дома — уже большой шаг! Вы определённо сохранили здесь мир, наёмник, и за это мы вас благодарим.%SPEECH_OFF%}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Beast, men... what matters is the crowns."
-        ru = ""
+        ru = "Зверь, люди... главное — кроны."
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of brigands masquerading as direwolves"
-        ru = ""
+        ru = "Избавил город от разбойников, притворявшихся лютоволками"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{You find %employer% resting on %their_employer% laurels. %They_employer% stands and pulls %their_employer% pants up, a servant quickly retrieving a bucket from whence %they_employer% was sitting. The poor servant quickly rushes out of the room. %employer% points at the Nachzehrer head dangling from your hand.%SPEECH_ON%That is absolutely disgusting. %randomname%, give the %companyname% their pay. %reward_completion% crowns, was it?%SPEECH_OFF% | You place the Nachzehrer head onto %employer%'s desk. For some reason, fluids still issue from its neck, dribbling down the side of the oak and no doubt staining it. The %person_employer% leans back, tenting %their_employer% fingers on %their_employer% belly.%SPEECH_ON%Nachzehrers? And what else, ghosts?%SPEECH_OFF%The %person_employer% snickers to %themselves_employer%.%SPEECH_ON%Nothing is too difficult for you, sellsword.%SPEECH_OFF%%They_employer% snaps %their_employer% fingers and a servant comes up, handing you a satchel of %reward_completion% crowns. | Between the battle and walking to %employer%'s place, the maw of the Nachzehrer became filled with flies, its tongue replaced by a formless, throbbing black ball that's more buzz than bite. %employer% takes one look at it and puts a cloth to %their_employer% mouth.%SPEECH_ON%Yes, I get it, take it away, please.%SPEECH_OFF%%They_employer% waves one of %their_employer% guards over and you are handed a satchel of %reward_completion% crowns. | A steely eyed %employer% leans forward to get a good look at the Nachzehrer head you've brought in.%SPEECH_ON%That is quite the sight, mercenary. I'm happy you have brought it to me.%SPEECH_OFF%%They_employer% leans back.%SPEECH_ON%Leave it on my desk. Maybe I can scare the children with it. The little gits are getting too used to fineries methinks.%SPEECH_OFF%%They_employer% snaps his fingers and a servant comes to give you %reward_completion% crowns. | You bring the Nachzehrer head to %employer% who stares at it for a long time.%SPEECH_ON%That reminds me of someone. I can't quite put my finger on it, and I'm not sure I should. Excuse me, sellsword, I borrow your time without paying for it. Servant, give the %companyname% their money!%SPEECH_OFF%You are rewarded as promised. | %employer% takes the Nachzehrer head and holds it up. A few mewling cats seemingly appear out of nowhere, circling beneath it like buzzards would overhead. %They_employer% throws it out the window and the felines go running.%SPEECH_ON%Good work, sellsword. %reward_completion% crowns, as promised.%SPEECH_OFF% | You put a Nachzehrer head on %employer%'s table. %They_employer% looks up from a dinner plate, glances at the head, then at you.%SPEECH_ON%I was eating, sellsword.%SPEECH_OFF%The silverware clatters as the disgusted %person_employer% shoves the plate aside. A servant whisks the food away, probably to try and eat it himself. %employer% takes a satchel out and puts it on the table.%SPEECH_ON%%reward_completion% crowns as was promised.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Вы застаёте %employer% почивающим на лаврах. Он встаёт и натягивает штаны, а слуга поспешно забирает ведро из-под того места, где он сидел. Бедный слуга быстро выбегает из комнаты. %employer% указывает на голову нахцерера, болтающуюся у вас в руке.%SPEECH_ON%Это просто отвратительно. %randomname%, отдайте %companyname% их плату. %reward_completion% крон, так?%SPEECH_OFF% | Вы кладёте голову нахцерера на стол %employer%. Почему-то из шеи всё ещё сочатся жидкости, стекая по краю дубовой столешницы и, несомненно, оставляя пятна. Он откидывается назад, сложив пальцы домиком на животе.%SPEECH_ON%Нахцереры? А что дальше, призраки?%SPEECH_OFF%Он усмехается сам себе.%SPEECH_ON%Для вас нет ничего слишком сложного, наёмник.%SPEECH_OFF%Он щёлкает пальцами, подходит слуга и вручает вам кошель с %reward_completion% кронами. | Пока вы шли с поля боя к дому %employer%, пасть нахцерера наполнилась мухами, а язык заменил бесформенный пульсирующий чёрный шар, в котором больше жужжания, чем укуса. %employer% бросает на него один взгляд и прижимает ткань ко рту.%SPEECH_ON%Да, я понял, уберите это, пожалуйста.%SPEECH_OFF%Он подзывает одного из стражников, и вам вручают кошель с %reward_completion% кронами. | %employer% со стальным взглядом наклоняется вперёд, чтобы хорошенько разглядеть принесённую вами голову нахцерера.%SPEECH_ON%Вот это зрелище, наёмник. Я рад, что вы принесли её мне.%SPEECH_OFF%Он откидывается назад.%SPEECH_ON%Оставьте её на моём столе. Может, напугаю ею детей. Эти маленькие сорванцы, сдаётся мне, слишком привыкли к роскоши.%SPEECH_OFF%Он щёлкает пальцами, и слуга приносит вам %reward_completion% крон. | Вы приносите голову нахцерера %employer%, и тот долго смотрит на неё.%SPEECH_ON%Она напоминает мне кое-кого. Никак не могу вспомнить, кого именно, и не уверен, что стоит. Простите, наёмник, я отнимаю у вас время даром. Слуга, отдайте %companyname% их деньги!%SPEECH_OFF%Вас вознаграждают, как и обещали. | %employer% берёт голову нахцерера и поднимает её. Неоткуда появляются несколько мяукающих кошек и начинают кружить под ней, словно стервятники в небе. Он выбрасывает голову в окно, и кошки бросаются следом.%SPEECH_ON%Хорошая работа, наёмник. %reward_completion% крон, как и обещано.%SPEECH_OFF% | Вы кладёте голову нахцерера на стол %employer%. Он поднимает взгляд от тарелки, смотрит на голову, затем на вас.%SPEECH_ON%Я ел, наёмник.%SPEECH_OFF%Столовые приборы звенят, когда брезгливый хозяин отодвигает тарелку. Слуга уносит еду, вероятно, чтобы попытаться съесть её самому. %employer% достаёт кошель и кладёт его на стол.%SPEECH_ON%%reward_completion% крон, как и было обещано.%SPEECH_OFF%}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of nachzehrers"
-        ru = ""
+        ru = "Избавил город от нахцереров"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Title
     {
         en = "At %townname%"
-        ru = ""
+        ru = "В %townname%"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]{As you leave, a pair of poachers approach. They claim to have spotted the beasts recently, and offer to join your hunt in exchange for a share of %cut% crowns paid in advance.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]{Когда вы уходите, к вам подходят двое браконьеров. Они утверждают, что недавно заметили зверей, и предлагают присоединиться к охоте в обмен на долю в размере %cut% крон, выплаченную вперёд.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.getResult
     // en = "Poachers2"  // внутренний ключ
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Leave it to the professionals."
-        ru = ""
+        ru = "Предоставьте это профессионалам."
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Options.push().Text
     {
         en = "%peddler% has a business proposal"
-        ru = ""
+        ru = "%peddler% хочет сделать деловое предложение"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Options.push().getResult
     // en = "Peddler1"  // внутренний ключ
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]{The poachers grin as you hand over the crowns. They join your party}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]{Браконьеры ухмыляются, когда вы передаёте им кроны. Они присоединяются к вашему отряду}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "This better be worth it."
-        ru = ""
+        ru = "Лучше бы это того стоило."
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.List.push().text
     {
         // text = "You lose [color=" + ::Const.UI.Color.NegativeEventValue + "]" + this.Flags.get("Cut") + "[/color] Crowns"
         mode = "pattern"
-        en = "You lose [color=<::Const.UI.Color.NegativeEventValue>]<this.Flags.get(Cut)>[/color] Crowns"
-        ru = ""
+        en = "You lose [color=<color:word>]<cut:val>[/color] Crowns"
+        ru = "Вы теряете [color=<color>]<cut>[/color] крон"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.List.push().text.::Const.LegendMod.Language.arrayToText()
     {
         // text = ::Const.LegendMod.Language.arrayToText(poachers, "and", ::Const.UI.Color.getHighlightDarkBackgroundValue()) + " temporarily join your party",
         mode = "pattern"
-        en = "<::Const.LegendMod.Language.arrayToText(poachers, and, ::Const.UI.Color.getHighlightDarkBackgroundValue())> temporarily join your party"
-        ru = ""
+        en = "<poachers:str> temporarily join your party"
+        ru = "<poachers> временно присоединяются к вашему отряду"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Title
     {
         en = "A business proposal"
-        ru = ""
+        ru = "Деловое предложение"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_92.png[/img]{%peddler% clears %their_peddler% throat as %they_peddler% steps forward in front of the poachers.%SPEECH_ON%Excuse me? This is a once-in-a-lifetime opportunity to experience the adventurous life of a mercenary! Surely YOU should be paying US for this opportunity?%SPEECH_OFF% | %peddler% leaps forward like a starving dog unable to contain itself. Gesticulating wildly, %they_peddler% launches into an impossibly rehearsed spiel on how this is an incredibly rare opportunity to embark on a \"Mercenary Experience\" for a jaw-droppingly low price of %cut% crowns. | Practically quivering with excitement, %peddler% plants %their_peddler% face uncomfortably close to one of the poachers' own, spittle flying all over their face as %they_peddler% touts an \"all-inclusive package deal\" to experience mercenary work, the likes of which are hitherto unheard of in all the land.\n\nIt appears %peddler% has gone farking mad and is attempting to convince the poachers that they should be paying YOU instead.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]{%peddler% прочищает горло и выходит вперёд, встав перед браконьерами.%SPEECH_ON%Прошу прощения? Это уникальный шанс в жизни — испытать полную приключений жизнь наёмника! Неужели ВЫ должны платить НАМ за такую возможность?%SPEECH_OFF% | %peddler% прыгает вперёд, словно голодный пёс, не способный сдержаться. Отчаянно жестикулируя, он пускается в неправдоподобно отрепетированную речь о том, что это невероятно редкая возможность отправиться в 'Наёмное приключение' за ошеломляюще низкую цену в %cut% крон. | Практически дрожа от возбуждения, %peddler% тычет лицом вплотную к лицу одного из браконьеров, и слюна летит ему на щёки, пока он расхваливает 'всё включено' — пакетное предложение испытать наёмный труд, подобного которому доселе не слыхивали во всей округе.\n\nКажется, %peddler% совсем спятил и пытается убедить браконьеров, что платить должны ВЫ.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{How about it? | Deal?}"
-        ru = ""
+        ru = "{Как насчёт этого? | По рукам?}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.getResult
     // en = "Peddler2"  // внутренний ключ
@@ -74289,140 +74289,131 @@ local pairs = [
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start
     {
         en = "{Say what you want about %peddler%, but %they_peddler% somehow managed to pull it off. You quickly pick the coins off the outstretched palms of the very confused-looking poachers before they change their minds. | As the befuddled-looking poachers hand over their precious crowns, you wonder why %peddler% even needed to turn to a life of mercenary work. | To the astonishment of everyone except %peddler%, the poachers hand over a bag of crowns and eagerly fall in line with the %companyname%.}"
-        ru = ""
+        ru = "{Говорите что хотите о %peddler%, но он каким-то образом сумел это провернуть. Вы быстро подбираете монеты с протянутых ладоней весьма растерянных браконьеров, пока те не передумали. | Пока ошарашенные браконьеры отдают свои драгоценные кроны, вы задаётесь вопросом, зачем %peddler% вообще понадобилось подаваться в наёмники. | К изумлению всех, кроме %peddler%, браконьеры отдают мешок крон и с готовностью встают в строй %companyname%.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.List.push().text
     {
         // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]" + this.Flags.get("Cut") + "[/color] Crowns"
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]<this.Flags.get(Cut)>[/color] Crowns"
-        ru = ""
+        en = "You gain [color=<color:word>]<profit:val>[/color] Crowns"
+        ru = "Вы получаете [color=<color>]<profit>[/color] крон"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Contract.m.Peddler.improveMood()
     {
         en = "Bamboozled some poachers"
-        ru = ""
+        ru = "Обхитрил браконьеров"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Options.Text
     {
         en = "{Welcome to the experience of a lifetime. | I'm beginning to question who the real danger is...}"
-        ru = ""
+        ru = "{Добро пожаловать в приключение всей жизни. | Я начинаю задаваться вопросом, кто здесь настоящая опасность...}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start
     {
         en = "{The poachers look to each other as they consider %peddler%'s offer. Out of the corner of your eye you see %peddler% licking %their_peddler% lips in anticipation. They eventually come to a decision.%SPEECH_ON%Fine, we will pay you, but only after the contract is completed, so you better make sure we make it back safely!%SPEECH_OFF%}"
-        ru = ""
+        ru = "{Браконьеры переглядываются, обдумывая предложение %peddler%. Краем глаза вы замечаете, как %peddler% облизывает губы в предвкушении. Наконец они приходят к решению.%SPEECH_ON%Ладно, мы заплатим вам, но только после завершения контракта, так что позаботьтесь о том, чтобы мы вернулись живыми!%SPEECH_OFF%}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Options.Text
     {
         en = "{No promises. | Watch your step.}"
-        ru = ""
+        ru = "{Никаких обещаний. | Смотрите под ноги.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start
     {
         en = "{You rub your temples as the poachers end up haggling with %peddler%. After an eternity and no shortage of groans from various members of the company, %peddler% walks back over cheerfully and announces that they have arrived at a suitable compromise - the poachers will join your hunt for free.\n\nYou turn to the poachers and are met with faces of sheer exhaustion and weariness.}"
-        ru = ""
+        ru = "{Вы трёте виски, пока браконьеры торгуются с %peddler%. После целой вечности и немалого числа стонов от разных членов компании %peddler% радостно возвращается и объявляет, что они пришли к подходящему компромиссу — браконьеры присоединятся к охоте бесплатно.\n\nВы поворачиваетесь к браконьерам и видите лица, полные крайнего истощения и усталости.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Options.Text
     {
         en = "{How did we end up here? | I'm beginning to question who the real danger is... | Remember, you approached us first.}"
-        ru = ""
+        ru = "{Как мы до этого дошли? | Я начинаю задаваться вопросом, кто здесь настоящая опасность... | Помните, вы сами к нам подошли.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.List.push().text.::Const.LegendMod.Language.arrayToText()
     {
         // text = ::Const.LegendMod.Language.arrayToText(poachers, "and", ::Const.UI.Color.getHighlightDarkBackgroundValue()) + " temporarily " + ::Const.LegendMod.Language.pluralize(poachers.len(), "joins", "join") + " your party",
         mode = "pattern"
-        en = "<::Const.LegendMod.Language.arrayToText(poachers, and, ::Const.UI.Color.getHighlightDarkBackgroundValue())> temporarily <::Const.LegendMod.Language.pluralize(poachers.len(), joins, join)> your party"
-        ru = ""
+        en = "<poachers:str> temporarily <join:word> your party"
+        ru = "<poachers> временно присоединяются к вашему отряду"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]{Despite the best efforts of %peddler%, the poachers shake their heads and insist on being paid %cut% crowns for their services. | Remarkably, the poachers were able to resist the onslaught of words and gestures from %peddler%.%SPEECH_ON%You'll have to pay us %cut% crowns if you want us to risk our lives like that%SPEECH_OFF%You realize they're not talking about the beasts.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]{Несмотря на все старания %peddler%, браконьеры качают головами и настаивают на оплате в %cut% крон за свои услуги. | Как ни удивительно, браконьеры сумели устоять перед потоком слов и жестов %peddler%.%SPEECH_ON%Вам придётся заплатить нам %cut% крон, если хотите, чтобы мы так рисковали жизнями%SPEECH_OFF%Вы понимаете, что они говорят не о зверях.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Very well."
-        ru = ""
+        ru = "Очень хорошо."
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Forget it."
-        ru = ""
+        ru = "Забудьте."
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]{The poachers give you a slight nod before returning to their homes.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]{Браконьеры слегка кивают вам и возвращаются по домам.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Pleasure working with you."
-        ru = ""
+        ru = "Приятно было с вами поработать."
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]{The poachers excitedly recount to each other the adventure they'd had, happily handing over a bag of crowns to you before parting ways.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]{Браконьеры возбуждённо пересказывают друг другу пережитое приключение и радостно протягивают вам мешок с кронами, прежде чем разойтись.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start
     {
         en = "{%SPEECH_ON%We'll be sure to let the town know of the good work you've done.%SPEECH_OFF%}"
-        ru = ""
+        ru = "{%SPEECH_ON%Мы обязательно расскажем в городе о вашей хорошей работе.%SPEECH_OFF%}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.List.push().text.::Const.LegendMod.Language.arrayToText()
     {
         // text = ::Const.LegendMod.Language.arrayToText(poachers, "and", ::Const.UI.Color.getHighlightDarkBackgroundValue()) + ::Const.LegendMod.Language.pluralize(poachers.len()," leaves", " leave") + " your party",
         mode = "pattern"
-        en = "<::Const.LegendMod.Language.arrayToText(poachers, and, ::Const.UI.Color.getHighlightDarkBackgroundValue()) + ::Const.LegendMod.Language.pluralize(poachers.len(),  leaves,  leave)> your party"
-        ru = ""
+        en = "<poachers:str> <leave:word> your party"
+        ru = "<poachers> покидают ваш отряд"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]{Not all of the poachers who joined your hunt made it back alive, and as you part ways, you wonder if there was more you could've done.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]{Не все браконьеры, присоединившиеся к охоте, вернулись живыми, и, расставаясь с ними, вы задумываетесь, можно ли было сделать больше.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Mercenary work is dangerous."
-        ru = ""
+        ru = "Наёмная работа опасна."
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Text.format()
     {
         // this.Text = "[img]gfx/ui/events/event_10.png[/img]{" + format("The remaining %s %s over their share of the payment promised for the \"once-in-a-lifetime\" experience. For some, the experience did live up to its name.",::Const.LegendMod.Language.pluralize(poachers.len(),"poacher", "poachers"),::Const.LegendMod.Language.pluralize(poachers.len(),"hands", "hand")) + "}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_10.png[/img]{The remaining <::Const.LegendMod.Language.pluralize(poachers.len(), poacher, poachers)> <::Const.LegendMod.Language.pluralize(poachers.len(), hands, hand)> over their share of the payment promised for the \"once-in-a-lifetime\" experience. For some, the experience did live up to its name.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_10.png[/img]{The remaining <poacher:str> <hand:word> over their share of the payment promised for the \"once-in-a-lifetime\" experience. For some, the experience did live up to its name.}"
+        ru = "[img]gfx/ui/events/event_10.png[/img]{Оставшиеся браконьеры отдают свою долю обещанной платы за 'приключение всей жизни'. Для некоторых оно действительно оправдало своё название.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "{[img]gfx/ui/events/event_10.png[/img]The townsfolk notice the conspicuous absence of the poachers who left with you. You feel the judgement of their stares.\n\nYou count yourself lucky to endure merely the stares of the living rather than the dead, which might have been the case had you not been successful. | [img]gfx/ui/events/event_20.png[/img]The townsfolk barely notice your return - far too engrossed in their own business. Hopefully they do not notice that the poachers have not returned either. | [img]gfx/ui/events/event_20.png[/img]You turn to bid farewell to the poachers who joined you, completely forgetting the gruesome end they met in battle. You remind yourself that you should quit while you're ahead... someday.'}"
-        ru = ""
+        ru = "{[img]gfx/ui/events/event_10.png[/img]Горожане замечают подозрительное отсутствие браконьеров, ушедших с вами. Вы чувствуете на себе их осуждающие взгляды.\n\nВы считаете себя счастливчиком уже потому, что терпите взгляды живых, а не мёртвых, — а так могло бы случиться, будь вы менее удачливы. | [img]gfx/ui/events/event_20.png[/img]Горожане едва замечают ваше возвращение — они слишком поглощены своими делами. Будем надеяться, они не заметят, что браконьеры тоже не вернулись. | [img]gfx/ui/events/event_20.png[/img]Вы оборачиваетесь, чтобы попрощаться с присоединившимися к вам браконьерами, совершенно забыв, какую ужасную смерть они встретили в бою. Вы напоминаете себе, что пора бы остановиться, пока вы впереди... когда-нибудь.}"
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Whoops."
-        ru = ""
+        ru = "Упс."
     }
     // context: legend_preemptive_beasts_contract.onPrepareVariables._vars.push()
     // en = "cut"  // внутренний ключ
     // context: legend_preemptive_beasts_contract.onPrepareVariables._vars.push()
-    {
-        en = "peddler"
-        ru = ""
-    }
+    // en = "peddler"  // имя переменной шаблона
     // context: legend_preemptive_beasts_contract.onPrepareVariables._vars.push()
-    {
-        en = "poacher"
-        ru = ""
-    }
+    // en = "poacher"  // имя переменной шаблона
     // context: legend_preemptive_beasts_contract.onPrepareVariables._vars.push()
     // en = "experthunter"  // внутренний ключ
     // context: legend_preemptive_beasts_contract.onPrepareVariables._vars.push()
-    {
-        en = "beasts"
-        ru = ""
-    }
+    // en = "beasts"  // имя переменной шаблона
     // FILE: scripts\contracts\contracts\legend_spider_abductions_contract.nut
     // context: legend_spider_abductions_contract.create.m.Name
     {
