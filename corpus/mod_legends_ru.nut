@@ -56677,301 +56677,289 @@ local pairs = [
     // en = "ScenarioLineBattle::generate()"  // отладочный лог
     // FILE: mod_legends\hooks\scenarios\world\anatomists_scenario.nut
     // context: anatomists_scenario.o.m.LegendAnatomistPotions.Type
-    {
-        en = "Greenskins"
-        ru = ""
-    }
+    // en = "Greenskins"  // ключ типа зелья (сравнивается в коде)
     // context: anatomists_scenario.o.m.LegendAnatomistPotions.Entity
-    {
-        en = "Redback"
-        ru = ""
-    }
+    // en = "Redback"  // ключ типа зелья (сравнивается в коде)
     // context: anatomists_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{Captain? Is it alright if I call you captain? Ah, of course it is. What? No, we were not calling you by another name. Yers is a smooth costard, good sir, and we would not be of such derring-do to refer to you as a sellsword who is as ordinary as any of our coetaneous clodpolls, or state that we were in some sense importuning commerce by conducting business with a man of your particular skills. No sir, we would not. We are not children of perdition, sir.}"
-        ru = ""
+        ru = "{Капитан? Можно мне называть вас капитаном? Ах, ну конечно можно. Что? Нет, мы вовсе не называли вас как-то иначе. У вас, добрый сэр, славная голова, и мы бы не дерзнули звать вас наёмником, столь же заурядным, как любой из наших современников-остолопов, или утверждать, будто мы в некотором смысле набиваемся на торговлю, ведя дела с человеком ваших особых дарований. Нет, сэр, не стали бы. Мы не дети погибели, сэр.}"
     }
     // context: anatomists_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{Despite others' hesitancies, I've no qualms calling you a javel, sir. You are, after all, a javel. A scapegrace. Some sellsword or another, yes? I think only a man who trucks cowardice would avoid calling you what you are. That someone disrespects your intelligence, thinking you yourself know not yourself. Even I see that in you accepting who you are, you are quite a good specimen. I mean, sellsword.}"
-        ru = ""
+        ru = "{Несмотря на сомнения прочих, я без колебаний назову вас, сэр, прощелыгой. Вы ведь и есть прощелыга. Шалопай. Какой-то там наёмник, да? Полагаю, лишь человек, одержимый трусостью, стал бы избегать называть вас тем, кто вы есть. Это значило бы оскорблять ваш ум, полагая, будто вы сами себя не знаете. Даже я вижу: принимая себя таким, вы — весьма неплохой экземпляр. То есть наёмник.}"
     }
     // context: anatomists_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "{Though our quotidian dialogues are no doubt drollery, beneath the banausic surface I must admit I feel a touch of serotinous savagery lurking within you, coming to the fore as if my words be fire. Even our most desultory talks has me on edge, the way you stare at me with such hateful eyes. Well, know this, bounty hunter, I am no casuist, I speak in earnest. You are too fine a specimen-I mean captain to be lofting some sapskull's brickbats at. Understand?}"
-        ru = ""
+        ru = "{Хотя наши повседневные беседы, несомненно, забавны, под будничной поверхностью я должен признать: чувствую в вас толику запоздалой дикости — она выходит наружу, словно мои слова — огонь. Даже самые пустые наши разговоры держат меня в напряжении: как вы смотрите на меня такими ненавистными глазами. Что ж, знайте: охотник за головами, я не пустослов, я говорю искренне. Вы слишком хороший экземпляр — то есть капитан, — чтобы швырять в кого-то кирпичи какого-то недоумка. Понимаете?}"
     }
     // context: anatomists_scenario.o.onActorKilled.::World.Statistics.getFlags().set()
-    {
-        en = "Potion"
-        ru = ""
-    }
+    // en = "Potion"  // ключ категории (сравнивается в коде)
     // FILE: mod_legends\hooks\scenarios\world\beast_hunters_scenario.nut
     // context: beast_hunters_scenario.o.create.m.Name
     {
         en = "Beast Slayers"
-        ru = ""
+        ru = "Истребители чудовищ"
     }
     // context: beast_hunters_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_122.png[/img][/p][p]You and your kind make your living by hunting down the many beasts that beset villages on the fringes of civilization. It is dangerous work, but it pays well enough and there is always a bigger beast to slay and more crowns to earn.\n\n[color=#bcad8c]Beast Slayers:[/color] Start with three Beast Slayers and decent equipment, as well as some beast trophies. Beast Slayers gain a unique trait when fighting beasts. Chance to find others that support your cause.\n[color=#bcad8c]Expert Skulkers:[/color] See tracks from further away. Recruits gain a random Favoured Beast Enemy profession.\n[color=#bcad8c]Expert Skinners:[/color] Each beast you slay has a 50% chance to drop an additional trophy.\n[color=#bcad8c]Prejudice:[/color] Most people do not trust your kind, get 20% worse prices.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_122.png[/img][/p][p]Вы с вашими собратьями кормитесь, истребляя множество зверей, что докучают деревням на окраинах цивилизации. Работа опасная, но платят за неё достаточно хорошо, а чудовища всегда найдутся — были бы кроны.  [color=#bcad8c]Истребители чудовищ:[/color] Начинаете с тремя Истребителями чудовищ, достойным снаряжением и несколькими трофеями со зверей. Истребители чудовищ получают уникальную черту в бою со зверями. Есть шанс встретить других сторонников вашего дела. [color=#bcad8c]Искусные следопыты:[/color] Видите следы с большего расстояния. Новобранцы получают случайную профессию «Заклятый враг: Звери». [color=#bcad8c]Искусные свежеватели:[/color] С каждого убитого вами зверя с 50% шансом выпадает дополнительный трофей. [color=#bcad8c]Предубеждение:[/color] Большинство людей не доверяют вашему брату — цены у них на 20% хуже.[/p]"
     }
     // context: beast_hunters_scenario.o.onSpawnAssets.bro.improveMood()
     {
         en = "Has slain a dangerous witch"
-        ru = ""
+        ru = "Убил опасную ведьму"
     }
     // context: beast_hunters_scenario.o.onSpawnAssets.bro.worsenMood()
     {
         en = "Lost most of the company in a betrayal"
-        ru = ""
+        ru = "Потерял большую часть роты из-за предательства"
     }
     // context: beast_hunters_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "%name% saved you in the brigand's ambush that destroyed your band of slayers. The Guildmaster does not hang this fact over you, for you have saved %name% many a times yourself. This slayer of beasts suffers no emotion that does not bid well in this world, and that alone makes for a sound mercenary."
-        ru = ""
+        ru = "%name% спас вас в засаде разбойников, уничтожившей вашу ватагу истребителей. Гильдмастер не попрекает вас этим, ведь и вы не раз спасали %name%. Этот истребитель чудовищ не ведает чувств, что плохо бы смотрелись в этом мире, а уже одно это делает его добротным наёмником."
     }
     // context: beast_hunters_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "A young whelp from the city, %name% got a start in beast slaying by rooting out the warrens of 'vicious rabbits', as one puts it. You are not sure how true that is, but regardless %name% has demonstrated greats feats of arms on the battlefield more times than you can count."
-        ru = ""
+        ru = "Молодой щенок из города, %name% начал охотиться на чудовищ с того, что выкуривал «злобных кроликов» из их нор — как он сам выражается. Правда ли это, вы не уверены, но так или иначе %name% не раз и не два проявлял на поле боя чудеса ратного мастерства."
     }
     // context: beast_hunters_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "Grizzled vets are a rarity in beast slaying, and %name% sure ain't one. Instead, the 'slayer' started the foray into monster hunting by reading books instead of training the sword. Still a good enough warrior at heart, it is the study and preparation that gives %name% the edge in battle."
-        ru = ""
+        ru = "Седые ветераны среди истребителей чудовищ — редкость, и %name% явно не из них. Напротив, «истребитель» начал свой путь в охоте на монстров с книг, а не с меча. В душе он всё же достаточно хороший воин, но именно учёба и подготовка дают %name% преимущество в бою."
     }
     // context: beast_hunters_scenario.o.onGenerateBro.bro.improveMood()
     {
         en = "Hates beasts as much as you do"
-        ru = ""
+        ru = "Ненавидит зверей не меньше вашего"
     }
     // context: beast_hunters_scenario.o.onGenerateBro.bro.improveMood()
     {
         en = "Excited to teach the new blood"
-        ru = ""
+        ru = "Рад обучить молодую поросль"
     }
     // context: beast_hunters_scenario.o.onGenerateBro.bro.improveMood()
     {
         en = "Feels at one with nature"
-        ru = ""
+        ru = "Чувствует единение с природой"
     }
     // context: beast_hunters_scenario.o.onGenerateBro.bro.worsenMood()
     {
         en = "Has heard worrying things about your kind..."
-        ru = ""
+        ru = "Слышал тревожные вещи о вашем брате..."
     }
     // FILE: mod_legends\hooks\scenarios\world\cultists_scenario.nut
     // context: cultists_scenario.o.create.m.Name
     {
         en = "Davkul Cultists"
-        ru = ""
+        ru = "Культисты Давкула"
     }
     // context: cultists_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_140.png[/img][/p][p]Davkul awaits. You lead a small flock devoted to the elder god, and it is time to spread the word. Find more followers, acquire riches, and please Davkul with sacrifices.\n\n[color=#bcad8c]Cultists:[/color] Start with a group of five cultists and encounter fanatical special cultists in towns.\n[color=#bcad8c]Sacrifices:[/color] Davkul will occasionally demand sacrifices from you, but also bestow boons upon those loyal to him. Davkul will not sacrifice his chosen elite. Cultists cost 25% less to hire and maintain.\n[color=#c90000]Let the Blood Flow:[/color] All cultists gain bonus melee skill and the [color=#008060]True Believer[/color] perk.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_140.png[/img][/p][p]Давкул ждёт. Вы ведёте небольшую паству, преданную древнему богу, и пришло время нести слово. Найдите новых последователей, накопите богатства и ублажите Давкула жертвоприношениями.  [color=#bcad8c]Культисты:[/color] Начинаете с группой из пяти культистов и встречаете в городах особых фанатичных культистов. [color=#bcad8c]Жертвы:[/color] Давкул время от времени будет требовать от вас жертв, но и одаривать тех, кто ему верен. Давкул не станет требовать в жертву своих избранных. Культисты обходятся на 25% дешевле при найме и содержании. [color=#c90000]Пусть льётся кровь:[/color] Все культисты получают бонус к навыку ближнего боя и навык [color=#008060]Истинно верующий[/color].[/p]"
     }
     // context: cultists_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "When %name% joined, the cultist warmly called you captain, saying \"tis a proper manner to pursue the path into the Black from whence we came\"."
-        ru = ""
+        ru = "Когда %name% вступил в отряд, культист тепло назвал вас капитаном, сказав, что «сие есть подобающий способ следовать тропой во Тьму, откуда мы пришли»."
     }
     // context: cultists_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "%name% found you upon the road, stating with certainty you were a mercenary captain. You wore but ordinary cloth at that moment, but %name% said that by Davkul's darkness you had an aura of wanted Black about you."
-        ru = ""
+        ru = "%name% встретил вас на дороге и с уверенностью заявил, что вы — капитан наёмников. В тот миг на вас была лишь обычная одежда, но %name% сказал, что во тьме Давкула вы носите ауру желанной Тьмы."
     }
     // context: cultists_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "A quiet figure, %name% has shadows beneath the fingerprints, running like the brine beneath a pallid shore. When you exchanged a handshake, it was as though you could hear the hissing of your sanity."
-        ru = ""
+        ru = "Тихая фигура, %name%: под отпечатками пальцев у него таятся тени, струящиеся, как рассол под бледным берегом. Когда вы обменялись рукопожатием, вам почудилось, будто вы слышите шипение собственного рассудка."
     }
     // context: cultists_scenario.o.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "%name% banded with you outside a tavern. The first time you saw the cultist, there were scars running up %name%'s arms and across veins that could not be survived. But each morning it appears as though the scars move, slowly creeping in one direction: toward the forehead."
-        ru = ""
+        ru = "%name% примкнул к вам у таверны. Впервые увидев этого культиста, вы заметили шрамы, бегущие по рукам %name% и поперёк вен, такое не переживают. Но каждое утро кажется, будто шрамы движутся, медленно ползя в одну сторону — ко лбу."
     }
     // context: cultists_scenario.o.onHiredByScenario._bro.improveMood()
     {
         en = "Embraced by Davkul"
-        ru = ""
+        ru = "Объят Давкулом"
     }
     // context: cultists_scenario.o.onHiredByScenario._bro.worsenMood()
     {
         en = "What madness have I walked into!?"
-        ru = ""
+        ru = "В какое безумие я ввязался!?"
     }
     // context: cultists_scenario.o.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "[color=%positive%]+10[/color] Melee Skill from being a cultist in a cultist mercenary company"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к навыку ближнего боя за то, что культист в наёмной роте культистов"
     }
     // context: cultists_scenario.o.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "[color=%positive%]+10[/color] Melee Skill from being a cultist in a cultist mercenary company and will never be offered up to be sacrificed"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к навыку ближнего боя за то, что культист в наёмной роте культистов, и его никогда не предложат в жертву"
     }
     // FILE: mod_legends\hooks\scenarios\world\deserters_scenario.nut
     // context: deserters_scenario.o.create.m.Name
     {
         en = "Deserters"
-        ru = ""
+        ru = "Дезертиры"
     }
     // context: deserters_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_88.png[/img][/p][p]For too long have you been dragged from one bloody battle to another at the whim of lords sitting in high towers. Last night, you absconded from camp together with three others. You're dressed like soldiers still, but you're deserters, and the noose will be your end if you stay here for too long.\n[color=#bcad8c]Deserters:[/color] Start with three deserters and decent armor, but lower funds, you can only be joined by outlaws or combat backgrounds, and a noble house that wants to hunt you down.\n[color=#bcad8c]First to Run:[/color] Your men always are first to act in the very first round of combat.\n[color=#c90000]Like Minded:[/color] Increased chance of finding craven dastards, deserters and the disowned. [/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_88.png[/img][/p][p]Слишком долго вас гоняли из одной кровавой битвы в другую по прихоти лордов, восседающих в высоких башнях. Прошлой ночью вы с тремя другими сбежали из лагеря. Одежда на вас всё ещё солдатская, но вы дезертиры, и петля станет вашим концом, если задержитесь здесь надолго.\n[color=#bcad8c]Дезертиры:[/color] Начинаете с тремя дезертирами и неплохой бронёй, но с меньшим запасом средств; к вам могут присоединиться только преступники или бойцы боевых предысторий, а один знатный дом жаждет вас выследить.\n[color=#bcad8c]Первые бегут:[/color] Ваши люди всегда действуют первыми в самом первом раунде боя.\n[color=#c90000]Родственные души:[/color] Повышенный шанс встретить трусливых подлецов, дезертиров и отвергнутых роднёй.[/p]"
     }
     // context: deserters_scenario.o.setupBro._bro.worsenMood()
     {
         en = "Was dragged from one bloody battle to the next"
-        ru = ""
+        ru = "Тащили из одной кровавой битвы в другую"
     }
     // context: deserters_scenario.o.setupBro._bro.improveMood()
     {
         en = "Deserted from the army"
-        ru = ""
+        ru = "Дезертировал из армии"
     }
     // context: deserters_scenario.o.onSpawnPlayer.f.addPlayerRelation()
     {
         en = "You and your men deserted"
-        ru = ""
+        ru = "Вы и ваши люди дезертировали"
     }
     // context: deserters_scenario.o.onSpawnPlayer.bros[0].getBackground().m.RawDescription
     {
         en = "{Prior to conscription into the army, %name% was a failed, illiterate baker. Poor work and frequent dessert errors made it prone to pull %name% into military ranks. Having always hated the life, the deserter was quick to join your cause and company.}"
-        ru = ""
+        ru = "{До призыва в армию %name% был неудачливым неграмотным пекарём. Плохая работа и вечные промахи с десертами и привели %name% в армейские ряды. Всегда ненавидя такую жизнь, дезертир быстро присоединился к вашему делу и роте.}"
     }
     // context: deserters_scenario.o.onSpawnPlayer.bros[1].getBackground().m.RawDescription
     {
         en = "{A fine fighter by any judgment, %name% simply hated the low pay of being a soldier in the army. The pursuit of the sellsword's life makes sense. Though quite flighty, you believe %name%'s transient sense of allegiance will be buffered by a steady flow of good coin.}"
-        ru = ""
+        ru = "{Отличный боец, каких поискать, %name% просто ненавидел мизерную солдатскую плату. Стремление к наёмничьей жизни вполне понятно. Хотя %name% довольно ветреный, вы верите, что его шаткая верность будет подкреплена ровным потоком хорошей монеты.}"
     }
     // context: deserters_scenario.o.onSpawnPlayer.bros[2].getBackground().m.RawDescription
     {
         en = "{%name% is like many deserters. You can see the spirit of a fighter, but the heart for it is withering. It doesn't make %name% a coward, as many assume deserters to be, but instead simply someone who may need change. Hopefully the coin of mercenary work can provide it.}"
-        ru = ""
+        ru = "{%name% — как многие дезертиры. В нём виден дух бойца, но сердце для этого увядает. Это не делает %name% трусом, как многие думают о дезертирах, — просто это человек, которому, возможно, нужны перемены. Будем надеяться, наёмничья монета их обеспечит.}"
     }
     // context: deserters_scenario.o.onGenerateBro.bro.improveMood()
     {
         en = "Is excited at becoming a deserter"
-        ru = ""
+        ru = "Рад тому, что стал дезертиром"
     }
     // context: deserters_scenario.o.onGetBackgroundTooltip._tooltip.push().text
     {
         en = "Always acts first in the very first round of combat"
-        ru = ""
+        ru = "Всегда действует первым в самом первом раунде боя"
     }
     // FILE: mod_legends\hooks\scenarios\world\early_access_scenario.nut
     // context: early_access_scenario.o.create.m.Name
     {
         en = "A New Company"
-        ru = ""
+        ru = "Новая компания"
     }
     // context: early_access_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]After years of bloodying your sword for meager pay, you've saved enough crowns to start your very own mercenary company. With you are three experienced mercenaries with whom you've fought side by side in the shieldwall before.\n\n[color=#bcad8c]A quick start into the world, without any particular advantages or disadvantages.[/color][/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]Годы кровью на мече за скудную плату — и вот вы накопили достаточно крон, чтобы основать собственную наёмную компанию. С вами трое опытных наёмников, с которыми вы не раз стояли плечом к плечу в стене щитов.\n\n[color=#bcad8c]Быстрый старт в мир — без особых преимуществ и недостатков.[/color][/p]"
     }
     // context: early_access_scenario.o.onSpawnAssets.bro.improveMood()
     {
         en = "Joined a mercenary company"
-        ru = ""
+        ru = "Вступил в наёмную компанию"
     }
     // context: early_access_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each other's asses' debt.}"
-        ru = ""
+        ru = "{Вы спасли жизнь %name% в бою против разбойников, а он отплатил услугой за услугу в засаде воров в переулке. Учитывая, что обычные преступники на пару уровней пониже разбойников, вы частенько подшучиваете над ним, что он всё ещё слегка не расплатился по долгу «спасения задниц друг друга».}"
     }
     // context: early_access_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{Whatever is wrong with %name% you hope he never fixes it. A character with a particular taste for battling, whoring, gambling, singing, dogfighting, skirt chasing, weirdly dish washing, vomiting and, of course, drinking, he has always been a gift to have around. He also just happens to be an excellent fighter in his own right.}"
-        ru = ""
+        ru = "{Что бы ни было не так с %name%, вы надеетесь, что он никогда этого не исправит. Персонаж с особой страстью к дракам, гулянкам, азартным играм, песням, собачьим боям, погоне за юбками, странной любви к мытью посуды, блеванию и, конечно, выпивке, он всегда был ценным приобретением. К тому же он просто отличный боец.}"
     }
     // context: early_access_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "You crossed paths with %name% a number of times prior to his joining the company. First time you were both simple laborers. The second time you were sellswords. And now is the third go of it with him joining your company. If all goes well, he'll finally stick around this time and you'll both find the riches you seek."
-        ru = ""
+        ru = "Вы пересекались с %name% несколько раз ещё до того, как он вступил в роту. Впервые вы оба были простыми работягами. Во второй раз — наёмниками. И вот третий заход: он вступает в вашу компанию. Если всё пойдёт хорошо, на этот раз он наконец останется, и вы оба найдёте богатство, которое ищете."
     }
     // FILE: mod_legends\hooks\scenarios\world\gladiators_scenario.nut
     // context: gladiators_scenario.o.create.m.Name
     {
         en = "Gladiators"
-        ru = ""
+        ru = "Гладиаторы"
     }
     // context: gladiators_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_155.png[/img][/p][p]You've fought in the arenas of the south for years. First for your freedom, then for crowns, and finally to become immortal. What else does fate have in stock for you?\n\n[color=#bcad8c]Gladiators:[/color] Start with three experienced gladiators with good equipment, but very high daily wages.\n[color=#bcad8c]Legends of the Arena:[/color] Each gladiator has a unique trait in combat.\n[color=#bcad8c]Glorious Three:[/color] You can never have more than 16 fighters in your roster, and if all of your three starting men should die, your campaign ends.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_155.png[/img][/p][p]Вы годами сражались на аренах юга. Сначала за свободу, потом за кроны, а наконец — за бессмертие. Что ещё судьба припасла для вас?\n\n[color=#bcad8c]Гладиаторы:[/color] Начинаете с тремя опытными гладиаторами с хорошим снаряжением, но очень высоким дневным жалованьем.\n[color=#bcad8c]Легенды арены:[/color] У каждого гладиатора есть уникальная черта в бою.\n[color=#bcad8c]Великолепная троица:[/color] В вашем отряде никогда не может быть больше 16 бойцов, а если все трое стартовых людей погибнут, кампания закончится.[/p]"
     }
     // context: gladiators_scenario.o.onSpawnAssets.bros[0].setTitle()
     {
         en = "the Lion"
-        ru = ""
+        ru = "Лев"
     }
     // context: gladiators_scenario.o.onSpawnAssets.bros[0].improveMood()
     {
         en = "Eager to prove himself outside the arena"
-        ru = ""
+        ru = "Рвётся доказать себя вне арены"
     }
     // context: gladiators_scenario.o.onSpawnAssets.bros[1].setTitle()
     {
         en = "the Bear"
-        ru = ""
+        ru = "Медведь"
     }
     // context: gladiators_scenario.o.onSpawnAssets.bros[2].setTitle()
     {
         en = "the Viper"
-        ru = ""
+        ru = "Гадюка"
     }
     // context: gladiators_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
-        // bros[0].getBackground().m.RawDescription = "{%fullname% thinks muscles make for glory. Wrong. Captain, it is I, " + bros[2].getName() + ", who commands the ladies of this realm. Need not ask me how. Behold! Look at it! Look at the size of it! Yeah. That\'s what I thought. Fools, train all you want, you can\'t have this!}";
         mode = "pattern"
-        en = "{%fullname% thinks muscles make for glory. Wrong. Captain, it is I, <bros[2].getName()>, who commands the ladies of this realm. Need not ask me how. Behold! Look at it! Look at the size of it! Yeah. That's what I thought. Fools, train all you want, you can't have this!}"
-        ru = ""
+        en = "{%fullname% thinks muscles make for glory. Wrong. Captain, it is I, <name:str>, who commands the ladies of this realm. Need not ask me how. Behold! Look at it! Look at the size of it! Yeah. That's what I thought. Fools, train all you want, you can't have this!}"
+        ru = "{%fullname% думает, что славу добывают мышцы. Ошибка. Капитан, это я, <name>, повелеваю дамами этого королевства. Не спрашивайте, как. Гляньте! Посмотрите на него! Посмотрите, какой размер! Ага. Так я и думал. Глупцы, тренируйтесь сколько угодно — такого вам не видать!}"
     }
     // context: gladiators_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
-        // bros[1].getBackground().m.RawDescription = "{%fullname% is not the best warrior here, let\'s be clear. Captain, look at my muscles, is it not I, " + bros[0].getName() + ", who commands the greatest reward of life: the fear of one\'s own enemies! Look, if I lather a little and catch the light, the muscles gleam. Would it not be that the heavens were mistakened for above, when all the women say they find them right here, particularly here, upon my glorious pecs?}";
         mode = "pattern"
-        en = "{%fullname% is not the best warrior here, let's be clear. Captain, look at my muscles, is it not I, <bros[0].getName()>, who commands the greatest reward of life: the fear of one's own enemies! Look, if I lather a little and catch the light, the muscles gleam. Would it not be that the heavens were mistakened for above, when all the women say they find them right here, particularly here, upon my glorious pecs?}"
-        ru = ""
+        en = "{%fullname% is not the best warrior here, let's be clear. Captain, look at my muscles, is it not I, <name:str>, who commands the greatest reward of life: the fear of one's own enemies! Look, if I lather a little and catch the light, the muscles gleam. Would it not be that the heavens were mistakened for above, when all the women say they find them right here, particularly here, upon my glorious pecs?}"
+        ru = "{%fullname% здесь не лучший воин, будем откровенны. Капитан, взгляните на мои мышцы — разве не я, <name>, владею величайшей наградой жизни: страхом собственных врагов! Смотрите: если чуть вспотею и поймаю свет — мышцы заблестят. Не потому ли небеса ошибочно ищут наверху, когда все женщины говорят, что нашли их прямо здесь, особенно здесь, на моих славных грудных мышцах?}"
     }
     // context: gladiators_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
-        // bros[2].getBackground().m.RawDescription = "{Why are you looking at %fullname%? Captain, it is I, " + bros[1].getName() + ", who is your greatest gladiator. I am the one who swept the legs of a lindwurm and choked it out with its own tail! What you bastards say? You call that a tall tale? Pah! \'Tis a horizontal lizard at best.}";
         mode = "pattern"
-        en = "{Why are you looking at %fullname%? Captain, it is I, <bros[1].getName()>, who is your greatest gladiator. I am the one who swept the legs of a lindwurm and choked it out with its own tail! What you bastards say? You call that a tall tale? Pah! 'Tis a horizontal lizard at best.}"
-        ru = ""
+        en = "{Why are you looking at %fullname%? Captain, it is I, <name:str>, who is your greatest gladiator. I am the one who swept the legs of a lindwurm and choked it out with its own tail! What you bastards say? You call that a tall tale? Pah! 'Tis a horizontal lizard at best.}"
+        ru = "{Что вы уставились на %fullname%? Капитан, величайший ваш гладиатор — это я, <name>. Это я подкосил ноги линдвурму и придушил его собственным хвостом! Что вы там брехать изволите, ублюдки? Зовёте это небылицей? Тьфу! Да это всего лишь горизонтальная ящерица.}"
     }
     // context: gladiators_scenario.o.onCombatFinished.bro.getBackground().m.RawDescription
     {
         en = "{%fullname% is somber about the passing of a good friend, but he looks to the future knowing that he has someone behind him at all times. Behind him in a brotherly way, that is. And spiritually. Brotherly and spiritually, only.}"
-        ru = ""
+        ru = "{%fullname% скорбит о кончине доброго друга, но смотрит в будущее, зная, что рядом с ним всегда кто-то есть. Рядом — в братском смысле. И в духовном. Только братском и духовном.}"
     }
     // context: gladiators_scenario.o.onCombatFinished.bro.getBackground().m.RawDescription
     {
         en = "{You should know something, captain. I'm glad you stay out of the fray. I haven't felt this alive in what must be ten years. And if you see me out there about to go down, you stay right where you are, because I'll be right where I want to be.}"
-        ru = ""
+        ru = "{Вы должны кое-что знать, капитан. Я рад, что вы держитесь в стороне от свалки. Я не чувствовал себя настолько живым, наверное, уже лет десять. И если увидите, что я там едва держусь, — стойте где стоите, потому что я буду именно там, где хочу быть.}"
     }
     // FILE: mod_legends\hooks\scenarios\world\lone_wolf_scenario.nut
     // context: lone_wolf_scenario.o.create.m.Name
     {
         en = "Lone Wolf"
-        ru = ""
+        ru = "Одинокий волк"
     }
     // context: lone_wolf_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_35.png[/img][/p][p]You have been traveling for a long time, taking part in tourneys and sparring with young nobles. A hedge knight as tall as a tree, you never needed anybody for long. Is it true still?\n\n[color=#bcad8c]Lone Wolf:[/color] Start with a single experienced hedge knight with great equipment but low funds. All encounters are two-thirds harder than normal.\n[color=#bcad8c]Elite Few:[/color] Can never have more than 12 fighters in your roster. You may encounter other champions and special allies through events to join your cause.\n[color=#bcad8c]Avatar:[/color] If your lone wolf dies, the campaign ends.\n[color=#c90000]Living Legend:[/color] As your renown grows, the more recruits will be present in towns. Higher renown increases quality of hires, but you will start with being unable to hire anyone.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_35.png[/img][/p][p]Вы долго странствовали, участвуя в турнирах и спаррингуясь с молодыми дворянами. Безземельный рыцарь ростом с дерево, вы никогда надолго не нуждались ни в ком. Так ли это до сих пор?\n\n[color=#bcad8c]Одинокий волк:[/color] Начинаете с одним опытным безземельным рыцарем с отличным снаряжением, но с малым запасом средств. Все встречи на две трети сложнее обычных.\n[color=#bcad8c]Избранные немногие:[/color] В вашем отряде никогда не может быть больше 12 бойцов. Через события вы можете встретить других чемпионов и особых союзников, готовых присоединиться к вашему делу.\n[color=#bcad8c]Аватар:[/color] Если ваш одинокий волк погибнет, кампания закончится.\n[color=#c90000]Живая легенда:[/color] По мере роста вашей славы в городах будет появляться всё больше новобранцев. Более высокая слава повышает качество нанимаемых, но поначалу вы не сможете нанять никого.[/p]"
     }
     // context: lone_wolf_scenario.o.onSpawnAssets.bros[0].setTitle()
     {
         en = "the Lone Wolf"
-        ru = ""
+        ru = "Одинокий волк"
     }
     // FILE: mod_legends\hooks\scenarios\world\manhunters_scenario.nut
     // context: manhunters_scenario.o.create.m.Description
