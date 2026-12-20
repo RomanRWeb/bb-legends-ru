@@ -65821,3107 +65821,2920 @@ local pairs = [
     // context: tooltip_events.o.general_queryUIProfessionTooltipData.ret.push().text
     {
         en = "Available, but this character has no profession point to spend"
-        ru = ""
+        ru = "Доступно, но у этого персонажа нет свободных очков профессии"
     }
     // context: tooltip_events.o.general_queryUIProfessionTooltipData.ret.push().text
     {
-        // text = "Locked until " + (profession.Unlocks - player.getProfessionPointsSpent()) + " more profession points are spent"
         mode = "pattern"
-        en = "Locked until <profession.Unlocks-player.getProfessionPointsSpent()> more profession points are spent"
-        ru = ""
+        plural = "n"
+        en = "Locked until <n:int> more profession points are spent"
+        n1 = "Заблокировано, пока не потратят ещё <n> очко профессии"
+        n2 = "Заблокировано, пока не потратят ещё <n> очка профессии"
+        n5 = "Заблокировано, пока не потратят ещё <n> очков профессии"
     }
     // context: tooltip_events.o.general_queryUIProfessionTooltipData.ret.push().text
     {
-        // text = "Locked until " + (profession.Unlocks - player.getProfessionPointsSpent()) + " more profession point is spent"
         mode = "pattern"
-        en = "Locked until <profession.Unlocks-player.getProfessionPointsSpent()> more profession point is spent"
-        ru = ""
+        en = "Locked until <n:int> more profession point is spent"
+        ru = "Заблокировано, пока не потратят ещё <n> очко профессии"
     }
     // context: tooltip_events.o.helper_addCraftsToItemTooltip.text
     {
-        // local text = "Used to craft " + crafts.reduce(@(_a, _b) _a + ", " + _b);
         mode = "pattern"
-        en = "Used to craft <crafts.reduce>"
-        ru = ""
+        en = "Used to craft <crafts:str>"
+        ru = "Используется для изготовления: <crafts>"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
-        // text = "Produced in " + ::Legends.Text.highlightForLightBackground(_item.getOriginSettlement().getName()),
         mode = "pattern"
-        en = "Produced in <::Legends.Text.highlightForLightBackground(_item.getOriginSettlement().getName())>"
-        ru = ""
+        en = "Produced in <place:str_tag>"
+        ru = "Произведено в <place>"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text.::Const.UI.getColorized()
     {
-        // text = ::Const.UI.getColorized("Imported", ::Const.UI.Color.NegativeValue) + " from " + ::Legends.Text.highlightForLightBackground(_item.getOriginSettlement().getName()) + " to " + ::Legends.Text.highlightForLightBackground(_item.getTradeHistorySettlements()[0].getName()),
         mode = "pattern"
-        en = "<::Const.UI.getColorized(Imported, ::Const.UI.Color.NegativeValue)> from <::Legends.Text.highlightForLightBackground(_item.getOriginSettlement().getName())> to <::Legends.Text.highlightForLightBackground(_item.getTradeHistorySettlements()[0].getName())>"
-        ru = ""
+        en = "<imported:str_tag> from <origin:str_tag> to <dest:str_tag>"
+        ru = "Ввезено из <origin> в <dest>"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text.::Const.UI.getColorized()
     {
-        // text = ::Const.UI.getColorized("Imported", ::Const.UI.Color.NegativeValue) + " from " + ::Legends.Text.highlightForLightBackground(_item.getOriginSettlement().getName()) + " to " + ::Legends.Text.highlightForLightBackground(arr[arr.len() - 1]) + " via " + ::Const.LegendMod.Language.arrayToText(slice, "and"),
         mode = "pattern"
-        en = "<::Const.UI.getColorized(Imported, ::Const.UI.Color.NegativeValue)> from <::Legends.Text.highlightForLightBackground(_item.getOriginSettlement().getName())> to <::Legends.Text.highlightForLightBackground(arr[arr.len()-1])> via <::Const.LegendMod.Language.arrayToText(slice, and)>"
-        ru = ""
+        en = "<imported:str_tag> from <origin:str_tag> to <dest:str_tag> via <via:str>"
+        ru = "Ввезено из <origin> в <dest> через <via>"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
-        // text = "Not enough Action Points to change items ([b][color=%negative%]" + _activeEntity.getItems().getActionCost([
-        //  _item
-        // ]) + "[/color][/b] required)"
         mode = "pattern"
-        en = "Not enough Action Points to change items ([b][color=%negative%]<_activeEntity.getItems().getActionCost([_item])>[/color][/b] required)"
-        ru = ""
+        en = "Not enough Action Points to change items ([b][color=%negative%]<cost:int>[/color][/b] required)"
+        ru = "Недостаточно очков действия для смены предметов (требуется [b][color=%negative%]<cost>[/color][/b])"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Equip item in offhand"
-        ru = ""
+        ru = "Экипировать предмет в левую руку"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Equip item in mainhand"
-        ru = ""
+        ru = "Экипировать предмет в правую руку"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
-        // text = "Equip item ([b][color=%positive%]" + _activeEntity.getItems().getActionCost([
-        //  _item,
-        //  _entity.getItems().getItemAtSlot(_item.getSlotType()),
-        //  _entity.getItems().getItemAtSlot(_item.getBlockedSlotType())
-        // ]) + "[/color][/b] AP)"
         mode = "pattern"
-        en = "Equip item ([b][color=%positive%]<_activeEntity.getItems().getActionCost([_item, _entity.getItems().getItemAtSlot(_item.getSlotType()), _entity.getItems().getItemAtSlot(_item.getBlockedSlotType())])>[/color][/b] AP)"
-        ru = ""
+        en = "Equip item ([b][color=%positive%]<cost:int>[/color][/b] AP)"
+        ru = "Экипировать предмет ([b][color=%positive%]<cost>[/color][/b] ОД)"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
-        // text = "Drop item on ground ([b][color=%positive%]" + _activeEntity.getItems().getActionCost([
-        //  _item
-        // ]) + "[/color][/b] AP)"
         mode = "pattern"
-        en = "Drop item on ground ([b][color=%positive%]<_activeEntity.getItems().getActionCost([_item])>[/color][/b] AP)"
-        ru = ""
+        en = "Drop item on ground ([b][color=%positive%]<cost:int>[/color][/b] AP)"
+        ru = "Бросить предмет на землю ([b][color=%positive%]<cost>[/color][/b] ОД)"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Equip item"
-        ru = ""
+        ru = "Экипировать предмет"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Place item in stash"
-        ru = ""
+        ru = "Положить предмет в обоз"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
-        // text = "Place item in bag ([b][color=%positive%]" + _activeEntity.getItems().getActionCost([
-        //  _item
-        // ]) + "[/color][/b] AP)"
         mode = "pattern"
-        en = "Place item in bag ([b][color=%positive%]<_activeEntity.getItems().getActionCost([_item])>[/color][/b] AP)"
-        ru = ""
+        en = "Place item in bag ([b][color=%positive%]<cost:int>[/color][/b] AP)"
+        ru = "Положить предмет в сумку ([b][color=%positive%]<cost>[/color][/b] ОД)"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Place item in bag"
-        ru = ""
+        ru = "Положить предмет в сумку"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Use item"
-        ru = ""
+        ru = "Использовать предмет"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Right-click or left-click and drag onto the armor of the currently selected character to attach."
-        ru = ""
+        ru = "Нажмите правой кнопкой мыши или перетащите левой кнопкой на броню выбранного персонажа, чтобы прикрепить."
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Hold Shift and drag onto an armor in the stash to attach."
-        ru = ""
+        ru = "Удерживая Shift, перетащите на броню в обозе, чтобы прикрепить."
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Set item to be salvaged"
-        ru = ""
+        ru = "Назначить предмет на разборку"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.text
     {
         en = "Set item to be repaired"
-        ru = ""
+        ru = "Назначить предмет на ремонт"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.text
     {
         en = "Set item to not be salvaged or repaired"
-        ru = ""
+        ru = "Снять предмет с разборки и ремонта"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Clear the automation mark"
-        ru = ""
+        ru = "Снять метку автоматизации"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Mark for autosalvage"
-        ru = ""
+        ru = "Пометить для авторазборки"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Mark for autorepair"
-        ru = ""
+        ru = "Пометить для авторемонта"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Mark for autorepair and sale"
-        ru = ""
+        ru = "Пометить для авторемонта и продажи"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Mark for sale"
-        ru = ""
+        ru = "Пометить для продажи"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Drop item on the ground"
-        ru = ""
+        ru = "Бросить предмет на землю"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Put item into stash"
-        ru = ""
+        ru = "Положить предмет в обоз"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Stash is full"
-        ru = ""
+        ru = "Обоз переполнен"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
-        // text = "Sell item for [img]gfx/ui/tooltips/money.png[/img]" + _item.getSellPrice()
         mode = "pattern"
-        en = "Sell item for [img]gfx/ui/tooltips/money.png[/img]<_item.getSellPrice()>"
-        ru = ""
+        en = "Sell item for [img]gfx/ui/tooltips/money.png[/img]<price:int>"
+        ru = "Продать предмет за [img]gfx/ui/tooltips/money.png[/img]<price>"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
-        // text = "Pay [img]gfx/ui/tooltips/money.png[/img]" + price + " to have it repaired"
         mode = "pattern"
-        en = "Pay [img]gfx/ui/tooltips/money.png[/img]<price> to have it repaired"
-        ru = ""
+        en = "Pay [img]gfx/ui/tooltips/money.png[/img]<price:int> to have it repaired"
+        ru = "Заплатить [img]gfx/ui/tooltips/money.png[/img]<price> за ремонт"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
         en = "Not enough crowns to pay for repairs!"
-        ru = ""
+        ru = "Недостаточно крон для оплаты ремонта!"
     }
     // context: tooltip_events.o.tactical_helper_addHintsToTooltip.tooltip.push().text
     {
-        // text = "Buy item for [img]gfx/ui/tooltips/money.png[/img]" + _item.getBuyPrice()
         mode = "pattern"
-        en = "Buy item for [img]gfx/ui/tooltips/money.png[/img]<_item.getBuyPrice()>"
-        ru = ""
+        en = "Buy item for [img]gfx/ui/tooltips/money.png[/img]<price:int>"
+        ru = "Купить предмет за [img]gfx/ui/tooltips/money.png[/img]<price>"
     }
     // context: tooltip_events.o.general_queryUIPerkTooltipData.ret.push().text
     {
         en = "Available, but this character has no perk point to spend"
-        ru = ""
+        ru = "Доступно, но у этого персонажа нет свободного очка навыка"
     }
     // context: tooltip_events.o.general_queryUIPerkTooltipData.ret.push().text
     {
-        // text = "Locked until " + (perk.Unlocks - player.getPerkPointsSpent()) + " more perk points are spent"
         mode = "pattern"
-        en = "Locked until <perk.Unlocks-player.getPerkPointsSpent()> more perk points are spent"
-        ru = ""
+        plural = "n"
+        en = "Locked until <n:int> more perk points are spent"
+        n1 = "Заблокировано, пока не потратят ещё <n> очко навыка"
+        n2 = "Заблокировано, пока не потратят ещё <n> очка навыка"
+        n5 = "Заблокировано, пока не потратят ещё <n> очков навыка"
     }
     // context: tooltip_events.o.general_queryUIPerkTooltipData.ret.push().text
     {
-        // text = "Locked until " + (perk.Unlocks - player.getPerkPointsSpent()) + " more perk point is spent"
         mode = "pattern"
-        en = "Locked until <perk.Unlocks-player.getPerkPointsSpent()> more perk point is spent"
-        ru = ""
+        en = "Locked until <n:int> more perk point is spent"
+        ru = "Заблокировано, пока не потратят ещё <n> очко навыка"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = "Lord of " + s.getName()
         mode = "pattern"
-        en = "Lord of <s.getName()>"
-        ru = ""
+        en = "Lord of <place:str>"
+        ru = "Лорд города <place>"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.L[2]
     {
-        // L[2] = L[2] + " [color=%positive%]" + bm + "%[/color] Haggling";
         mode = "pattern"
-        en = "<L[2]> [color=%positive%]<bm>%[/color] Haggling"
-        ru = ""
+        en = "<bg:str> [color=%positive%]<bm:str>%[/color] Haggling"
+        ru = "<bg> [color=%positive%]<bm>%[/color] к торгу"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Crowns"
-        ru = ""
+        ru = "Кроны"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The amount of coin your mercenary company has. Used to pay every mercenary daily at noon, as well as to hire new people and purchase equipment.\n\nYou currently don't pay anyone."
-        ru = ""
+        ru = "Количество монет, которыми располагает ваша наёмная компания. Они идут на ежедневную оплату наёмников в полдень, а также на наём новых людей и покупку снаряжения.\n\nСейчас вы никому не платите."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
-        // text = "The amount of coin your mercenary company has. Used to pay every mercenary daily at noon, as well as to hire new people and purchase equipment.\n\nYou pay out [color=%negative%]" + dailyMoney + "[/color] crowns per day. Your [color=%positive%]" + money + "[/color] crowns will last you for [color=%positive%]" + time + "[/color] more days."
         mode = "pattern"
-        en = "The amount of coin your mercenary company has. Used to pay every mercenary daily at noon, as well as to hire new people and purchase equipment.\n\nYou pay out [color=%negative%]<dailyMoney>[/color] crowns per day. Your [color=%positive%]<money>[/color] crowns will last you for [color=%positive%]<time>[/color] more days."
-        ru = ""
+        plural = "time"
+        en = "The amount of coin your mercenary company has. Used to pay every mercenary daily at noon, as well as to hire new people and purchase equipment.\n\nYou pay out [color=%negative%]<dailyMoney:int>[/color] crowns per day. Your [color=%positive%]<money:int>[/color] crowns will last you for [color=%positive%]<time:int>[/color] more days."
+        n1 = "Количество монет, которыми располагает ваша наёмная компания. Они идут на ежедневную оплату наёмников в полдень, а также на наём новых людей и покупку снаряжения.\n\nВы тратите [color=%negative%]<dailyMoney>[/color] крон в день. Ваших [color=%positive%]<money>[/color] крон хватит ещё на [color=%positive%]<time>[/color] день."
+        n2 = "Количество монет, которыми располагает ваша наёмная компания. Они идут на ежедневную оплату наёмников в полдень, а также на наём новых людей и покупку снаряжения.\n\nВы тратите [color=%negative%]<dailyMoney>[/color] крон в день. Ваших [color=%positive%]<money>[/color] крон хватит ещё на [color=%positive%]<time>[/color] дня."
+        n5 = "Количество монет, которыми располагает ваша наёмная компания. Они идут на ежедневную оплату наёмников в полдень, а также на наём новых людей и покупку снаряжения.\n\nВы тратите [color=%negative%]<dailyMoney>[/color] крон в день. Ваших [color=%positive%]<money>[/color] крон хватит ещё на [color=%positive%]<time>[/color] дней."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
-        // text = "The amount of coin your mercenary company has. Used to pay every mercenary daily, as well as to hire new people and purchase equipment.\n\nYou pay out [color=%positive%]" + dailyMoney + "[/color] crowns per day.\n\n[color=%negative%]You have no more crowns to pay your fighters with! Earn some crowns fast or let some people go before they desert you one by one.[/color]"
         mode = "pattern"
-        en = "The amount of coin your mercenary company has. Used to pay every mercenary daily, as well as to hire new people and purchase equipment.\n\nYou pay out [color=%positive%]<dailyMoney>[/color] crowns per day.\n\n[color=%negative%]You have no more crowns to pay your fighters with! Earn some crowns fast or let some people go before they desert you one by one.[/color]"
-        ru = ""
+        en = "The amount of coin your mercenary company has. Used to pay every mercenary daily, as well as to hire new people and purchase equipment.\n\nYou pay out [color=%positive%]<dailyMoney:int>[/color] crowns per day.\n\n[color=%negative%]You have no more crowns to pay your fighters with! Earn some crowns fast or let some people go before they desert you one by one.[/color]"
+        ru = "Количество монет, которыми располагает ваша наёмная компания. Они идут на ежедневную оплату наёмников, а также на наём новых людей и покупку снаряжения.\n\nВы тратите [color=%positive%]<dailyMoney>[/color] крон в день.\n\n[color=%negative%]У вас больше нет крон, чтобы платить бойцам! Быстро заработайте кроны или отпустите часть людей, прежде чем они начнут покидать вас один за другим.[/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = "[color=%positive%]+" + haggleMult + "[/color]% Haggling Multiplier"
         mode = "pattern"
-        en = "[color=%positive%]+<haggleMult>[/color]% Haggling Multiplier"
-        ru = ""
+        en = "[color=%positive%]+<haggleMult:val>[/color]% Haggling Multiplier"
+        ru = "[color=%positive%]+<haggleMult>[/color]% Множитель торга"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Hiring Fee"
-        ru = ""
+        ru = "Плата за наём"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The hiring fee will be paid immediately on hiring a mercenary for signing up and proving you can back up your words with coin."
-        ru = ""
+        ru = "Плата за наём вносится сразу при найме наёмника — за подписание договора и подтверждение того, что вы умеете подкреплять слова монетой."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Up Front Costs"
-        ru = ""
+        ru = "Предварительные расходы"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "This fee will have to be paid up front for services to be rendered."
-        ru = ""
+        ru = "Эту плату придётся внести заранее, прежде чем услуги будут оказаны."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Tryout Fee"
-        ru = ""
+        ru = "Плата за проверку"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "This fee will be paid immediately on giving this recruit a proper inspection to reveal their character traits, if any."
-        ru = ""
+        ru = "Эта плата вносится сразу при тщательном осмотре новобранца, который выявляет его черты характера, если они есть."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Daily Wage"
-        ru = ""
+        ru = "Дневное жалованье"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The daily wage will be paid every single day as payment for serving under your command. The wage is increased automatically by a cumulative 10% per level until the 11th, and then 3% afterwards."
-        ru = ""
+        ru = "Дневное жалованье выплачивается каждый день за службу под вашим началом. Оно автоматически растёт на 10% за уровень накопительно до 11-го уровня, а затем на 3% за каждый следующий."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Provisions"
-        ru = ""
+        ru = "Провиант"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
-        // text = "The total amount of provisions you carry. The average mercenary requires 2 provisions per day, more on difficult terrain or when in reserve. Your mercenaries will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=%positive%]" + dailyFood + "[/color] provisions per day. Your [color=%positive%]" + food + "[/color] provisions will last you for [color=%positive%]" + time + "[/color] more days at most. Keep in mind that individual provisions will eventually turn bad!"
         mode = "pattern"
-        en = "The total amount of provisions you carry. The average mercenary requires 2 provisions per day, more on difficult terrain or when in reserve. Your mercenaries will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=%positive%]<dailyFood>[/color] provisions per day. Your [color=%positive%]<food>[/color] provisions will last you for [color=%positive%]<time>[/color] more days at most. Keep in mind that individual provisions will eventually turn bad!"
-        ru = ""
+        plural = "time"
+        en = "The total amount of provisions you carry. The average mercenary requires 2 provisions per day, more on difficult terrain or when in reserve. Your mercenaries will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=%positive%]<dailyFood:int>[/color] provisions per day. Your [color=%positive%]<food:int>[/color] provisions will last you for [color=%positive%]<time:int>[/color] more days at most. Keep in mind that individual provisions will eventually turn bad!"
+        n1 = "Общее количество провианта, который вы несёте. Среднему наёмнику требуется 2 порции провианта в день, а в труднопроходимой местности или в резерве — больше. Ваши наёмники сначала съедят провиант, ближайший к истечению срока. Нехватка провианта снизит боевой дух и в конце концов приведёт к тому, что ваши люди покинут вас, прежде чем умрут от голода.\n\nВы расходуете [color=%positive%]<dailyFood>[/color] провианта в день. Вашего [color=%positive%]<food>[/color] провианта хватит максимум ещё на [color=%positive%]<time>[/color] день. Помните, что отдельные запасы со временем испортятся!"
+        n2 = "Общее количество провианта, который вы несёте. Среднему наёмнику требуется 2 порции провианта в день, а в труднопроходимой местности или в резерве — больше. Ваши наёмники сначала съедят провиант, ближайший к истечению срока. Нехватка провианта снизит боевой дух и в конце концов приведёт к тому, что ваши люди покинут вас, прежде чем умрут от голода.\n\nВы расходуете [color=%positive%]<dailyFood>[/color] провианта в день. Вашего [color=%positive%]<food>[/color] провианта хватит максимум ещё на [color=%positive%]<time>[/color] дня. Помните, что отдельные запасы со временем испортятся!"
+        n5 = "Общее количество провианта, который вы несёте. Среднему наёмнику требуется 2 порции провианта в день, а в труднопроходимой местности или в резерве — больше. Ваши наёмники сначала съедят провиант, ближайший к истечению срока. Нехватка провианта снизит боевой дух и в конце концов приведёт к тому, что ваши люди покинут вас, прежде чем умрут от голода.\n\nВы расходуете [color=%positive%]<dailyFood>[/color] провианта в день. Вашего [color=%positive%]<food>[/color] провианта хватит максимум ещё на [color=%positive%]<time>[/color] дней. Помните, что отдельные запасы со временем испортятся!"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
-        // text = "The total amount of provisions you carry. The average mercenary requires 2 provisions per day and more on difficult terrain. Your mercenaries will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=%positive%]" + dailyFood + "[/color] provisions per day.\n\n[color=%negative%]You are almost out of provisions to feed your company! Buy new provisions as fast as possible or your mercenaries will desert you one by one before they starve![/color]"
         mode = "pattern"
-        en = "The total amount of provisions you carry. The average mercenary requires 2 provisions per day and more on difficult terrain. Your mercenaries will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=%positive%]<dailyFood>[/color] provisions per day.\n\n[color=%negative%]You are almost out of provisions to feed your company! Buy new provisions as fast as possible or your mercenaries will desert you one by one before they starve![/color]"
-        ru = ""
+        en = "The total amount of provisions you carry. The average mercenary requires 2 provisions per day and more on difficult terrain. Your mercenaries will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=%positive%]<dailyFood:int>[/color] provisions per day.\n\n[color=%negative%]You are almost out of provisions to feed your company! Buy new provisions as fast as possible or your mercenaries will desert you one by one before they starve![/color]"
+        ru = "Общее количество провианта, который вы несёте. Среднему наёмнику требуется 2 порции провианта в день, а в труднопроходимой местности — больше. Ваши наёмники сначала съедят провиант, ближайший к истечению срока. Нехватка провианта снизит боевой дух и в конце концов приведёт к тому, что ваши люди покинут вас, прежде чем умрут от голода.\n\nВы расходуете [color=%positive%]<dailyFood>[/color] провианта в день.\n\n[color=%negative%]У вас почти не осталось провианта, чтобы кормить компанию! Купите новый провиант как можно скорее, иначе ваши наёмники начнут покидать вас один за другим ещё до того, как умрут с голоду![/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
-        // text = "The total amount of provisions you carry. The average mercenary requires 2 provisions per day, more on difficult terrain or when in reserve. Your mercenaries will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=%positive%]" + dailyFood + "[/color] provisions per day.\n\n[color=%negative%]You have no more provisions to feed your company! Buy new provisions as fast as possible or your mercenaries will desert you one by one before they starve![/color]"
         mode = "pattern"
-        en = "The total amount of provisions you carry. The average mercenary requires 2 provisions per day, more on difficult terrain or when in reserve. Your mercenaries will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=%positive%]<dailyFood>[/color] provisions per day.\n\n[color=%negative%]You have no more provisions to feed your company! Buy new provisions as fast as possible or your mercenaries will desert you one by one before they starve![/color]"
-        ru = ""
+        en = "The total amount of provisions you carry. The average mercenary requires 2 provisions per day, more on difficult terrain or when in reserve. Your mercenaries will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=%positive%]<dailyFood:int>[/color] provisions per day.\n\n[color=%negative%]You have no more provisions to feed your company! Buy new provisions as fast as possible or your mercenaries will desert you one by one before they starve![/color]"
+        ru = "Общее количество провианта, который вы несёте. Среднему наёмнику требуется 2 порции провианта в день, а в труднопроходимой местности или в резерве — больше. Ваши наёмники сначала съедят провиант, ближайший к истечению срока. Нехватка провианта снизит боевой дух и в конце концов приведёт к тому, что ваши люди покинут вас, прежде чем умрут от голода.\n\nВы расходуете [color=%positive%]<dailyFood>[/color] провианта в день.\n\n[color=%negative%]У вас больше нет провианта, чтобы кормить компанию! Купите новый провиант как можно скорее, иначе ваши наёмники начнут покидать вас один за другим ещё до того, как умрут с голоду![/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Daily Provisions"
-        ru = ""
+        ru = "Дневной провиант"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The amount of provisions a mercenary requires each day. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation."
-        ru = ""
+        ru = "Количество провианта, которое требуется наёмнику каждый день. Нехватка провианта снизит боевой дух и в конце концов приведёт к тому, что ваши люди покинут вас, прежде чем умрут от голода."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
-        // text = "Assorted arrows, bolts and throwing weapons used to automatically refill quivers after battle. Replacing one arrow or bolt will take up one point of ammunition, replacing one shot of a Handgonne will take up two points, and replacing one throwing weapon or charge of a Fire Lance will take up three. Running out of ammunition will leave your quivers empty and your people with nothing to shoot with. You can carry no more than " + ::World.Assets.getMaxAmmo() + " units at a time."
         mode = "pattern"
-        en = "Assorted arrows, bolts and throwing weapons used to automatically refill quivers after battle. Replacing one arrow or bolt will take up one point of ammunition, replacing one shot of a Handgonne will take up two points, and replacing one throwing weapon or charge of a Fire Lance will take up three. Running out of ammunition will leave your quivers empty and your people with nothing to shoot with. You can carry no more than <::World.Assets.getMaxAmmo()> units at a time."
-        ru = ""
+        en = "Assorted arrows, bolts and throwing weapons used to automatically refill quivers after battle. Replacing one arrow or bolt will take up one point of ammunition, replacing one shot of a Handgonne will take up two points, and replacing one throwing weapon or charge of a Fire Lance will take up three. Running out of ammunition will leave your quivers empty and your people with nothing to shoot with. You can carry no more than <maxAmmo:int> units at a time."
+        ru = "Разные стрелы, болты и метательное оружие, используемые для автоматического пополнения колчанов после боя. Замена одной стрелы или болта занимает одно очко боеприпасов, замена одного выстрела ручницы — два очка, а замена одного метательного оружия или заряда огненного копья — три. Когда боеприпасы закончатся, ваши колчаны опустеют, и людям будет нечем стрелять. Вы можете переносить не более <maxAmmo> единиц за раз."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Assorted tools and supplies to keep your weapons, armor, helmets, and shields in good condition. Running out of supplies may result in weapons breaking during combat and will leave your armor damaged and useless. More tools can be purchased in town or salvaged from equipment while camping."
-        ru = ""
+        ru = "Разные инструменты и припасы, чтобы содержать оружие, броню, шлемы и щиты в хорошем состоянии. Нехватка припасов может привести к тому, что оружие сломается в бою, а броня останется повреждённой и бесполезной. Больше инструментов можно купить в городе или получить при разборке снаряжения на привале."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData
     {
         en = "\n\nItems can be repaired while camping or out in the open. However, in that case, only one item can be repaired at a time per bro."
-        ru = ""
+        ru = "\n\nПредметы можно ремонтировать на привале или под открытым небом. Однако в этом случае каждый боец может ремонтировать только один предмет за раз."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData
     {
-        // desc += "\n\nYou can carry [color=%positive%]" + ::World.Assets.getMaxArmorParts() + "[/color] units at most.";
         mode = "pattern"
-        en = "\n\nYou can carry [color=%positive%]<::World.Assets.getMaxArmorParts()>[/color] units at most."
-        ru = ""
+        en = "\n\nYou can carry [color=%positive%]<max:int>[/color] units at most."
+        ru = "\n\nВы можете нести не более [color=%positive%]<max>[/color] единиц."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData
     {
         en = "\n\nTool efficiency when repairing damaged items may be increased by recruiting specialized backgrounds. Tool efficiency is capped at [color=%negative%]50%[/color]."
-        ru = ""
+        ru = "\n\nЭффективность инструментов при ремонте повреждённых предметов можно повысить, нанимая специализированные предыстории. Эффективность инструментов ограничена [color=%negative%]50%[/color]."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = "[color=%positive%]" + ::Math.round((1 - toolEfficiency) * 100) + "%[/color] Tool Efficiency"
         mode = "pattern"
-        en = "[color=%positive%]<::Math.round(1-toolEfficiency*100)>%[/color] Tool Efficiency"
-        ru = ""
+        en = "[color=%positive%]<eff:int>%[/color] Tool Efficiency"
+        ru = "[color=%positive%]<eff>%[/color] Эффективность инструментов"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = "[color=%positive%]" + ::Math.round(toolEfficiency * 100) + "%[/color] Tools Usage"
         mode = "pattern"
-        en = "[color=%positive%]<::Math.round(toolEfficiency*100)>%[/color] Tools Usage"
-        ru = ""
+        en = "[color=%positive%]<usage:int>%[/color] Tools Usage"
+        ru = "[color=%positive%]<usage>%[/color] Расход инструментов"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
-        // local desc = "Number of tools on hand to repair equipment. One tool is required to repair " + tent.getConversionRate() + " points of item condition. More tools can be purchased in towns or can be salvaged from equipment while camping ";
         mode = "pattern"
-        en = "Number of tools on hand to repair equipment. One tool is required to repair <tent.getConversionRate()> points of item condition. More tools can be purchased in towns or can be salvaged from equipment while camping "
-        ru = ""
+        en = "Number of tools on hand to repair equipment. One tool is required to repair <rate:str> points of item condition. More tools can be purchased in towns or can be salvaged from equipment while camping "
+        ru = "Количество инструментов для ремонта снаряжения. Один инструмент требуется для ремонта <rate> единиц прочности предмета. Больше инструментов можно купить в городах или получить при разборке снаряжения на привале "
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
-        // desc = desc + ("  You can carry " + ::World.Assets.getMaxArmorParts() + " units at most.");
         mode = "pattern"
-        en = "<desc>  You can carry <::World.Assets.getMaxArmorParts()> units at most."
-        ru = ""
+        en = "<desc:str>  You can carry <max:int> units at most."
+        ru = "<desc:t>  Вы можете нести не более <max> единиц."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
-        // local desc = "Number of tools required to repair the selected equipment. One tool is required to repair " + tent.getConversionRate() + " points of item condition.";
         mode = "pattern"
-        en = "Number of tools required to repair the selected equipment. One tool is required to repair <tent.getConversionRate()> points of item condition."
-        ru = ""
+        en = "Number of tools required to repair the selected equipment. One tool is required to repair <rate:str> points of item condition."
+        ru = "Количество инструментов, необходимых для ремонта выбранного снаряжения. Один инструмент требуется для ремонта <rate> единиц прочности предмета."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Required Supplies"
-        ru = ""
+        ru = "Необходимые припасы"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Number of people assigned to repair duty. The more assigned, the quicker equipment can be repaired."
-        ru = ""
+        ru = "Количество людей, назначенных на ремонт. Чем больше назначено, тем быстрее можно отремонтировать снаряжение."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Assigned Brothers"
-        ru = ""
+        ru = "Назначенные бойцы"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
-        // text = "Total repair modifier is [color=%positive%]" + repair.Craft + " units per hour[/color]"
         mode = "pattern"
-        en = "Total repair modifier is [color=%positive%]<repair.Craft> units per hour[/color]"
-        ru = ""
+        en = "Total repair modifier is [color=%positive%]<craft:str> units per hour[/color]"
+        ru = "Общий модификатор ремонта: [color=%positive%]<craft> единиц в час[/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = "[color=%positive%]" + bro[0] + " units/hour [/color] " + bro[1] + " (" + bro[2] + ")"
         mode = "pattern"
-        en = "[color=%positive%]<bro[0]> units/hour [/color] <bro[1]> (<bro[2]>)"
-        ru = ""
+        en = "[color=%positive%]<rate:str> units/hour [/color] <name:str> (<bg:str>)"
+        ru = "[color=%positive%]<rate> ед./ч [/color] <name> (<bg>)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Total number of hours required to repair all the queued equipment. Assign more people to this task to decrease the amount of time required. Some backgrounds are quicker than others!"
-        ru = ""
+        ru = "Общее количество часов, необходимое для ремонта всего снаряжения в очереди. Назначьте на эту задачу больше людей, чтобы сократить требуемое время. Некоторые предыстории работают быстрее других!"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Time Required"
-        ru = ""
+        ru = "Требуемое время"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Medical supplies consist of bandages, herbs, salves and the like, and are used to heal the more severe injuries sustained by your fighters in battle. One point of medical supplies is required each day for every injury to improve and ultimately heal. Lost hitpoints heal while encamped.\n\nRunning out of medical supplies will leave your fighters unable to recover from severe injuries."
-        ru = ""
+        ru = "Медицинские припасы состоят из бинтов, трав, мазей и тому подобного и используются для лечения более тяжёлых травм, полученных вашими бойцами в бою. Каждый день на каждую травму требуется одно очко медицинских припасов, чтобы она заживала и в итоге исцелилась. Потерянные ОЗ восстанавливаются на привале.\n\nЕсли медицинские припасы закончатся, ваши бойцы не смогут оправиться от тяжёлых травм."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
-        // desc = desc + ("\n\nHealing up all your fighters will take between [color=%positive%]" + heal.DaysMin + "[/color] and [color=%positive%]" + heal.DaysMax + "[/color] days and requires between ");
         mode = "pattern"
-        en = "<desc>\n\nHealing up all your fighters will take between [color=%positive%]<heal.DaysMin>[/color] and [color=%positive%]<heal.DaysMax>[/color] days and requires between "
-        ru = ""
+        en = "<desc:str>\n\nHealing up all your fighters will take between [color=%positive%]<daysMin:int>[/color] and [color=%positive%]<daysMax:int>[/color] days and requires between "
+        ru = "<desc:t>\n\nИсцеление всех ваших бойцов займёт от [color=%positive%]<daysMin>[/color] до [color=%positive%]<daysMax>[/color] дней и потребует от "
+    }
+    // context: tooltip_events.o.general_queryUIElementTooltipData.desc
+    // en = "<desc + heal.MedicineMin>[/color] and "  // фрагмент склейки строки описания (не отдельная строка UI)
+    // context: tooltip_events.o.general_queryUIElementTooltipData.desc
+    // en = "<desc + heal.MedicineMax>[/color] Medical Supplies."  // фрагмент склейки строки описания (не отдельная строка UI)
+    // context: tooltip_events.o.general_queryUIElementTooltipData.desc
+    {
+        mode = "pattern"
+        en = "<desc:str> You need [color=%negative%]<meds:int>[/color] units each day to maintain your supply of flesh and bones for summoning."
+        ru = "<desc:t> Вам нужно [color=%negative%]<meds>[/color] единиц в день, чтобы поддерживать запас плоти и костей для призыва."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
-        // desc = desc + (heal.MedicineMin + "[/color] and ");
         mode = "pattern"
-        en = "<desc + heal.MedicineMin>[/color] and "
-        ru = ""
-    }
-    // context: tooltip_events.o.general_queryUIElementTooltipData.desc
-    {
-        // desc = desc + (heal.MedicineMax + "[/color] Medical Supplies.");
-        mode = "pattern"
-        en = "<desc + heal.MedicineMax>[/color] Medical Supplies."
-        ru = ""
-    }
-    // context: tooltip_events.o.general_queryUIElementTooltipData.desc
-    {
-        // desc = desc + (" You need [color=%negative%]" + meds + "[/color] units each day to maintain your supply of flesh and bones for summoning.");
-        mode = "pattern"
-        en = "<desc> You need [color=%negative%]<meds>[/color] units each day to maintain your supply of flesh and bones for summoning."
-        ru = ""
-    }
-    // context: tooltip_events.o.general_queryUIElementTooltipData.desc
-    {
-        // desc = desc + ("\n\nYou can carry " + ::World.Assets.getMaxMedicine() + " units at most.");
-        mode = "pattern"
-        en = "<desc>\n\nYou can carry <::World.Assets.getMaxMedicine()> units at most."
-        ru = ""
+        en = "<desc:str>\n\nYou can carry <max:int> units at most."
+        ru = "<desc:t>\n\nВы можете нести не более <max> единиц."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "Injuries:"
-        ru = ""
+        ru = "Травмы:"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = bro[2] + " [color=%negative%]" + bro[0] + "[/color] to [color=%negative%]" + bro[1] + "[/color] days"
         mode = "pattern"
-        en = "<bro[2]> [color=%negative%]<bro[0]>[/color] to [color=%negative%]<bro[1]>[/color] days"
-        ru = ""
+        en = "<name:str> [color=%negative%]<min:int>[/color] to [color=%negative%]<max:int>[/color] days"
+        ru = "<name> [color=%negative%]<min>[/color] до [color=%negative%]<max>[/color] дн."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Roster (I, C)"
-        ru = ""
+        ru = "Состав отряда (I, C)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Show the roster of the fighting force of your mercenary company. Increase your Renown to increase the Roster Size!"
-        ru = ""
+        ru = "Показывает состав боевых сил вашей наёмной компании. Повышайте славу, чтобы увеличить размер отряда!"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text.::format()
     {
-        // text = ::format("Next Roster Size increase at %d Renown, current: %d", nextRenown, ::World.Assets.getBusinessReputation())
         mode = "pattern"
-        en = "Next Roster Size increase at <nextRenown> Renown, current: <::World.Assets.getBusinessReputation()>"
-        ru = ""
+        en = "Next Roster Size increase at <nextRenown:val> Renown, current: <current:val>"
+        ru = "Следующее увеличение размера отряда произойдёт при славе <nextRenown>, текущая: <current>"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text.::format()
     {
-        // text = ::format("Maximum Roster Size achieved! Current Renown: %d", ::World.Assets.getBusinessReputation())
         mode = "pattern"
-        en = "Maximum Roster Size achieved! Current Renown: <::World.Assets.getBusinessReputation()>"
-        ru = ""
+        en = "Maximum Roster Size achieved! Current Renown: <current:val>"
+        ru = "Максимальный размер отряда достигнут! Текущая слава: <current>"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "Terrain Movement Speed:"
-        ru = ""
+        ru = "Скорость передвижения по местности:"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = "Company Strength: " + ::World.State.getPlayer().getStrength()
         mode = "pattern"
-        en = "Company Strength: <::World.State.getPlayer().getStrength()>"
-        ru = ""
+        en = "Company Strength: <strength:val>"
+        ru = "Сила компании: <strength>"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = "L" + bro.Level + "  " + bro.Name + " (" + bro.Background + ")"
         mode = "pattern"
-        en = "L<bro.Level>  <bro.Name> (<bro.Background>)"
-        ru = ""
+        en = "L<lvl:int>  <name:str> (<bg:str>)"
+        ru = "Ур.<lvl>  <name> (<bg>)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = "... and " + (data.Brothers.len() - brothersLimit) + " others."
         mode = "pattern"
-        en = "... and <data.Brothers.len()-brothersLimit> others."
-        ru = ""
+        en = "... and <count:int> others."
+        ru = "... и ещё <count> других."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
-        // text = "Renown: " + ::World.Assets.getBusinessReputationAsText() + " (" + ::World.Assets.getBusinessReputation() + ")"
         mode = "pattern"
-        en = "Renown: <::World.Assets.getBusinessReputationAsText()> (<::World.Assets.getBusinessReputation()>)"
-        ru = ""
+        en = "Renown: <rank:str> (<score:val>)"
+        ru = "Слава: <rank> (<score>)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Your renown is your repute as a professional mercenary company and reflects how reliable and competent people judge you to be. The higher your renown, the higher-paid and more difficult contracts people will entrust you with. Renown increases on successfully completing ambitions and contracts, and winning battles, and decreases on failing to do so."
-        ru = ""
+        ru = "Ваша слава — это репутация профессиональной наёмной компании, отражающая, насколько надёжными и умелыми вас считают люди. Чем выше ваша слава, тем более высокооплачиваемые и сложные контракты вам доверяют. Слава растёт при успешном выполнении амбиций и контрактов, а также при победах в боях, и падает при неудаче."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
-        // text = "Reputation: " + ::World.Assets.getMoralReputationAsText() + " (" + ::World.Assets.getMoralReputation() + ")"
         mode = "pattern"
-        en = "Reputation: <::World.Assets.getMoralReputationAsText()> (<::World.Assets.getMoralReputation()>)"
-        ru = ""
+        en = "Reputation: <rep:str> (<score:val>)"
+        ru = "Репутация: <rep> (<score>)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Your reputation reflects how people in the world judge your mercenary company to conduct itself based on past actions. Do you show mercy to your enemies? Do you burn down farmsteads and massacre the peasantry? Based on your reputation, people may offer you different kinds of contracts, and both contracts and events may play out differently."
-        ru = ""
+        ru = "Ваша репутация отражает то, как люди в мире судят о поведении вашей наёмной компании, исходя из прошлых поступков. Проявляете ли вы милосердие к врагам? Сжигаете ли хутора и вырезаете ли крестьян? В зависимости от репутации люди могут предлагать вам разные виды контрактов, а сами контракты и события могут развиваться по-разному."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "Cancel Ambition"
-        ru = ""
+        ru = "Отменить амбицию"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Ambition"
-        ru = ""
+        ru = "Амбиция"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "You have not announced any ambition for your company to pursue. You'll be asked to do so as the game progresses."
-        ru = ""
+        ru = "Вы ещё не объявили ни одной амбиции, к которой должна стремиться ваша компания. Вас попросят выбрать её по ходу игры."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Capacity"
-        ru = ""
+        ru = "Вместимость"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Shows the current and maximum load of the stash, your global inventory."
-        ru = ""
+        ru = "Показывает текущую и максимальную загрузку обоза — вашего общего инвентаря."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Fighters in Company"
-        ru = ""
+        ru = "Бойцы в компании"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The total number of fighters under your control. Toggle fighters into reserves using the camp icon at the top left near their portrait."
-        ru = ""
+        ru = "Общее число бойцов под вашим началом. Чтобы перевести бойцов в резерв, используйте значок лагеря вверху слева рядом с их портретом."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Fighters in Fighting Line"
-        ru = ""
+        ru = "Бойцы в боевом строю"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Shows the current and maximum number of fighters out of reserves and ready to fight in the next battle."
-        ru = ""
+        ru = "Показывает текущее и максимальное число бойцов, не находящихся в резерве и готовых сражаться в следующем бою."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Ground"
-        ru = ""
+        ru = "Земля"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Shows the current items laying on the ground."
-        ru = ""
+        ru = "Показывает предметы, лежащие на земле в данный момент."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Action Points"
-        ru = ""
+        ru = "Очки действия"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Action Points (AP) are spent for every action, like moving or using a skill. Once all points are spent, the current character's turn ends automatically. AP are fully refreshed each turn."
-        ru = ""
+        ru = "Очки действия (ОД) тратятся на каждое действие, например на перемещение или использование умения. Когда все очки потрачены, ход текущего персонажа автоматически заканчивается. В начале каждого хода ОД полностью восстанавливаются."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.text
     {
         en = "Hitpoints represent the damage a character can take before dying. Once these reach zero, the character is considered dead. The higher the maximum hitpoints, the less likely it is a character will suffer debilitating injuries when hit."
-        ru = ""
+        ru = "ОЗ показывают, какой урон персонаж может выдержать до смерти. Когда они достигают нуля, персонаж считается мёртвым. Чем выше максимальные ОЗ, тем меньше вероятность получить тяжёлую травму при попадании."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
     {
-        // text = "Base: " + b.Hitpoints
         mode = "pattern"
-        en = "Base: <b.Hitpoints>"
-        ru = ""
+        en = "Base: <value:val>"
+        ru = "База: <value>"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
     {
-        // text = "Bonus: " + ::Legends.Text.addSignAndColorize(c.Hitpoints - b.Hitpoints)
         mode = "pattern"
-        en = "Bonus: <::Legends.Text.addSignAndColorize(c.Hitpoints-b.Hitpoints)>"
-        ru = ""
+        en = "Bonus: <bonus:str>"
+        ru = "Бонус: <bonus>"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
     {
-        // text = "Mult: " + ::Legends.Text.colorize(c.HitpointsMult, c.HitpointsMult, 1)
         mode = "pattern"
-        en = "Mult: <::Legends.Text.colorize(c.HitpointsMult, c.HitpointsMult, 1)>"
-        ru = ""
+        en = "Mult: <mult:str>"
+        ru = "Множитель: <mult>"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Morale"
-        ru = ""
+        ru = "Боевой дух"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Morale is one of five states and represents the mental condition of combatants and their effectiveness in battle. At the lowest state, fleeing, a character will be outside your control - although they may eventually rally again. Morale changes as the battle unfolds, with characters that have high resolve less likely to fall to low morale states. Many of your opponents are affected by morale as well.\n\nMorale checks trigger on these occasions:\n- Killing an enemy\n- Seeing an enemy be killed\n- Seeing an ally be killed\n- Seeing an ally flee\n- Being hit for 15 or more damage to hitpoints\n- Being engaged by more than one opponent\n- Using certain skills, like 'Rally'"
-        ru = ""
+        ru = "Боевой дух — одно из пяти состояний, отражающее моральное состояние бойцов и их эффективность в бою. В самом низком состоянии, 'Отступает', персонаж выходит из-под вашего контроля, хотя со временем может снова собраться с духом. Боевой дух меняется по ходу боя; персонажи с высокой решимостью реже впадают в низкие состояния духа. Многие ваши противники также подвержены боевому духу.\n\nПроверки боевого духа происходят в следующих случаях:\n- Убийство врага\n- Наблюдение за гибелью врага\n- Наблюдение за гибелью союзника\n- Наблюдение за бегством союзника\n- Получение 15 или более урона по ОЗ\n- Бой более чем с одним противником\n- Использование некоторых умений, например 'Сплочение'"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.text
     {
         en = "Fatigue is gained for every action, like moving or using skills, and when being hit in combat or dodging in melee. It is reduced at a fixed rate of 15 each turn or as much as necessary for a character to start every turn with 15 less than their maximum fatigue. If a character accumulates too much fatigue they may need to rest a turn (i.e. do nothing) before being able to use more specialized skills again."
-        ru = ""
+        ru = "Усталость накапливается при каждом действии — перемещении или использовании умений, — а также от попаданий в бою или уклонения в ближнем бою. Она снижается с фиксированной скоростью 15 за ход или настолько, сколько нужно, чтобы персонаж начинал каждый ход с запасом на 15 меньше максимальной выносливости. Если персонаж накопит слишком много усталости, ему может понадобиться отдохнуть ход (то есть ничего не делать), прежде чем снова использовать более специализированные умения."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Base: " + b.Stamina
-        mode = "pattern"
-        en = "Base: <b.Stamina>"
-        ru = ""
-    }
+    // en = "Base: <b.Stamina>"  // дубль правила Base/Bonus/Mult (тот же формат строки, что для ОЗ)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Bonus: " + ::Legends.Text.addSignAndColorize(c.Stamina - b.Stamina)
-        mode = "pattern"
-        en = "Bonus: <::Legends.Text.addSignAndColorize(c.Stamina-b.Stamina)>"
-        ru = ""
-    }
+    // en = "Bonus: <::Legends.Text.addSignAndColorize(c.Stamina-b.Stamina)>"  // дубль правила Base/Bonus/Mult (тот же формат строки, что для ОЗ)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Mult: " + ::Legends.Text.colorize(c.StaminaMult, c.StaminaMult, 1)
-        mode = "pattern"
-        en = "Mult: <::Legends.Text.colorize(c.StaminaMult, c.StaminaMult, 1)>"
-        ru = ""
-    }
+    // en = "Mult: <::Legends.Text.colorize(c.StaminaMult, c.StaminaMult, 1)>"  // дубль правила Base/Bonus/Mult (тот же формат строки, что для ОЗ)
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Maximum Fatigue"
-        ru = ""
+        ru = "Максимальная выносливость"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Maximum Fatigue is the amount of fatigue a character can accumulate before being unable to take any more actions and having to recuperate. It is reduced by wearing heavy equipment, especially armor."
-        ru = ""
+        ru = "Максимальная выносливость — это объём усталости, который персонаж может накопить, прежде чем не сможет больше действовать и ему придётся восстанавливаться. Она снижается при ношении тяжёлого снаряжения, особенно брони."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Head Armor"
-        ru = ""
+        ru = "Шлем"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Head Armor protects, surprisingly, the head, which is harder to hit than the body, but more vulnerable to damage. The more head armor, the less damage will be applied to hitpoints on taking a hit to the head."
-        ru = ""
+        ru = "Шлем защищает, как ни странно, голову, по которой сложнее попасть, чем по телу, но которая более уязвима к урону. Чем больше брони на голове, тем меньше урона пройдёт по ОЗ при попадании в голову."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = " The more body armor, the less damage will be applied to hitpoints on taking a hit to the body."
-        ru = ""
+        ru = " Чем больше брони на теле, тем меньше урона пройдёт по ОЗ при попадании в тело."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.text
     {
         en = "Determines the base probability of hitting a target with a melee attack, such as with swords and spears. Can be increased as the character gains experience."
-        ru = ""
+        ru = "Определяет базовую вероятность попадания по цели атакой ближнего боя, например мечом или копьём. Может повышаться по мере получения персонажем опыта."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Base: " + b.MeleeSkill
-        mode = "pattern"
-        en = "Base: <b.MeleeSkill>"
-        ru = ""
-    }
+    // en = "Base: <b.MeleeSkill>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Bonus: " + ::Legends.Text.addSignAndColorize(c.MeleeSkill - b.MeleeSkill)
-        mode = "pattern"
-        en = "Bonus: <::Legends.Text.addSignAndColorize(c.MeleeSkill-b.MeleeSkill)>"
-        ru = ""
-    }
+    // en = "Bonus: <::Legends.Text.addSignAndColorize(c.MeleeSkill-b.MeleeSkill)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Mult: " + ::Legends.Text.colorize(c.MeleeSkillMult, c.MeleeSkillMult, 1)
-        mode = "pattern"
-        en = "Mult: <::Legends.Text.colorize(c.MeleeSkillMult, c.MeleeSkillMult, 1)>"
-        ru = ""
-    }
+    // en = "Mult: <::Legends.Text.colorize(c.MeleeSkillMult, c.MeleeSkillMult, 1)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.text
     {
         en = "Determines the base probability of hitting a target with a ranged attack, such as with bows and crossbows. Can be increased as the character gains experience."
-        ru = ""
+        ru = "Определяет базовую вероятность попадания по цели атакой дальнего боя, например из лука или арбалета. Может повышаться по мере получения персонажем опыта."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Base: " + b.RangedSkill
-        mode = "pattern"
-        en = "Base: <b.RangedSkill>"
-        ru = ""
-    }
+    // en = "Base: <b.RangedSkill>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Bonus: " + ::Legends.Text.addSignAndColorize(c.RangedSkill - b.RangedSkill)
-        mode = "pattern"
-        en = "Bonus: <::Legends.Text.addSignAndColorize(c.RangedSkill-b.RangedSkill)>"
-        ru = ""
-    }
+    // en = "Bonus: <::Legends.Text.addSignAndColorize(c.RangedSkill-b.RangedSkill)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Mult: " + ::Legends.Text.colorize(c.RangedSkillMult, c.RangedSkillMult, 1)
-        mode = "pattern"
-        en = "Mult: <::Legends.Text.colorize(c.RangedSkillMult, c.RangedSkillMult, 1)>"
-        ru = ""
-    }
+    // en = "Mult: <::Legends.Text.colorize(c.RangedSkillMult, c.RangedSkillMult, 1)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.text
     {
         en = "A higher melee defense reduces the probability of being hit with a melee attack, such as the thrust of a spear. It can be increased as the character gains experience and by equipping a good shield. Diminishing returns above 50."
-        ru = ""
+        ru = "Более высокая защита в ближнем бою снижает вероятность получить попадание атакой ближнего боя, например уколом копья. Её можно повысить по мере получения персонажем опыта, а также экипировав хороший щит. Свыше 50 действует убывающая отдача."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Base: " + b.MeleeDefense
-        mode = "pattern"
-        en = "Base: <b.MeleeDefense>"
-        ru = ""
-    }
+    // en = "Base: <b.MeleeDefense>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
+    // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
+    // en = "Bonus: <::Legends.Text.addSignAndColorize(c.MeleeDefense-b.MeleeDefense)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
+    // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
+    // en = "Mult: <::Legends.Text.colorize(c.MeleeDefenseMult, c.MeleeDefenseMult, 1)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
     {
-        // text = "Bonus: " + ::Legends.Text.addSignAndColorize(c.MeleeDefense - b.MeleeDefense)
         mode = "pattern"
-        en = "Bonus: <::Legends.Text.addSignAndColorize(c.MeleeDefense-b.MeleeDefense)>"
-        ru = ""
-    }
-    // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Mult: " + ::Legends.Text.colorize(c.MeleeDefenseMult, c.MeleeDefenseMult, 1)
-        mode = "pattern"
-        en = "Mult: <::Legends.Text.colorize(c.MeleeDefenseMult, c.MeleeDefenseMult, 1)>"
-        ru = ""
-    }
-    // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Effective: " + ::Legends.Text.colorize(effectiveDef, effectiveDef)
-        mode = "pattern"
-        en = "Effective: <::Legends.Text.colorize(effectiveDef, effectiveDef)>"
-        ru = ""
+        en = "Effective: <value:str>"
+        ru = "Итог: <value>"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.text
     {
         en = "A higher ranged defense reduces the probability of being hit with a ranged attack, such as an arrow shot from afar. It can be increased as the character gains experience and by equipping a good shield. Diminishing returns above 50."
-        ru = ""
+        ru = "Более высокая защита в дальнем бою снижает вероятность получить попадание атакой дальнего боя, например выпущенной издалека стрелой. Её можно повысить по мере получения персонажем опыта, а также экипировав хороший щит. Свыше 50 действует убывающая отдача."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Base: " + b.RangedDefense
-        mode = "pattern"
-        en = "Base: <b.RangedDefense>"
-        ru = ""
-    }
+    // en = "Base: <b.RangedDefense>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Bonus: " + ::Legends.Text.addSignAndColorize(c.RangedDefense - b.RangedDefense)
-        mode = "pattern"
-        en = "Bonus: <::Legends.Text.addSignAndColorize(c.RangedDefense-b.RangedDefense)>"
-        ru = ""
-    }
+    // en = "Bonus: <::Legends.Text.addSignAndColorize(c.RangedDefense-b.RangedDefense)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Mult: " + ::Legends.Text.colorize(c.RangedDefenseMult, c.RangedDefenseMult, 1)
-        mode = "pattern"
-        en = "Mult: <::Legends.Text.colorize(c.RangedDefenseMult, c.RangedDefenseMult, 1)>"
-        ru = ""
-    }
+    // en = "Mult: <::Legends.Text.colorize(c.RangedDefenseMult, c.RangedDefenseMult, 1)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Vision"
-        ru = ""
+        ru = "Обзор"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Vision, or view range, determines how far a character can see to uncover the fog of war, discover threats and hit with ranged attacks. Heavier helmets and night time can reduce vision."
-        ru = ""
+        ru = "Обзор, или дальность видимости, определяет, насколько далеко персонаж видит, чтобы раскрывать туман войны, обнаруживать угрозы и попадать атаками дальнего боя. Более тяжёлые шлемы и ночное время могут снижать обзор."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Damage"
-        ru = ""
+        ru = "Урон"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The base damage the currently equipped weapon does. Will be applied in full against hitpoints if no armor is protecting the target. If the target is protected by armor, the damage is applied to armor instead based on the weapon's effectiveness against armor. The actual damage done is modified by the skill used and the target hit."
-        ru = ""
+        ru = "Базовый урон текущего экипированного оружия. Он наносится в полном объёме по ОЗ, если цель не защищена бронёй. Если цель защищена бронёй, урон сначала наносится по броне с учётом эффективности оружия против брони. Фактический нанесённый урон зависит от используемого умения и выбранной цели."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Effectiveness against Armor"
-        ru = ""
+        ru = "Эффективность против брони"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The base percentage of damage that will be applied when hitting a target protected by armor. Once the armor is destroyed, the weapon damage applies at 100% to hitpoints. The actual damage done is modified by the skill used and the target hit."
-        ru = ""
+        ru = "Базовый процент урона, который применяется при попадании по цели, защищённой бронёй. Как только броня уничтожена, урон оружия наносится по ОЗ на 100%. Фактический нанесённый урон зависит от используемого умения и выбранной цели."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Block"
-        ru = ""
+        ru = "Блок"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The damage that is taken off every hit this character receives, before armor and hitpoints are damaged. A hit that loses all of its damage this way is blocked. Mostly granted by shields, and doubled for them by Shield Mastery. Some attacks ignore part of it."
-        ru = ""
+        ru = "Урон, который вычитается из каждого полученного этим персонажем попадания, прежде чем будет нанесён урон броне и ОЗ. Попадание, весь урон которого поглощён таким образом, считается заблокированным. В основном даётся щитами и удваивается для них навыком 'Мастерство щита'. Некоторые атаки игнорируют часть блока."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Chance to hit head"
-        ru = ""
+        ru = "Шанс попадания в голову"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The base percentage chance to hit a target's head for increased damage. The final chance can be modified by the skill used."
-        ru = ""
+        ru = "Базовый процентный шанс попасть в голову цели, чтобы нанести повышенный урон. Итоговый шанс может изменяться используемым умением."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.text
     {
         en = "The higher this value, the earlier the position in the turn order. Initiative is reduced by the current fatigue, as well as any penalty to maximum fatigue (such as from heavy armor). In general, someone in light armor will act before someone in heavy armor, and someone fresh will act before someone fatigued."
-        ru = ""
+        ru = "Чем выше это значение, тем раньше персонаж действует в порядке хода. Инициатива снижается на текущую усталость, а также на любой штраф к максимальной выносливости (например, от тяжёлой брони). Как правило, тот, кто в лёгкой броне, действует раньше того, кто в тяжёлой, а свежий боец — раньше уставшего."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Base: " + b.Initiative
-        mode = "pattern"
-        en = "Base: <b.Initiative>"
-        ru = ""
-    }
+    // en = "Base: <b.Initiative>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Bonus: " + ::Legends.Text.addSignAndColorize(selectedEntity.getInitiative() - ::Math.floor(b.Initiative * c.InitiativeMult))
-        mode = "pattern"
-        en = "Bonus: <::Legends.Text.addSignAndColorize(selectedEntity.getInitiative()-::Math.floor(b.Initiative*c.InitiativeMult))>"
-        ru = ""
-    }
+    // en = "Bonus: <::Legends.Text.addSignAndColorize(selectedEntity.getInitiative()-::Math.floor(b.Initiative*c.InitiativeMult))>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Mult: " + ::Legends.Text.colorize(c.InitiativeMult, c.InitiativeMult, 1)
-        mode = "pattern"
-        en = "Mult: <::Legends.Text.colorize(c.InitiativeMult, c.InitiativeMult, 1)>"
-        ru = ""
-    }
+    // en = "Mult: <::Legends.Text.colorize(c.InitiativeMult, c.InitiativeMult, 1)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.text
     {
         en = "Resolve represents the willpower and bravery of characters. The higher, the less likely that characters fall to lower morale states at negative events, and the more likely that characters gain confidence from positive events. Resolve also acts as defense against certain mental attacks that inflict panic, fear or mind control. See also: Morale."
-        ru = ""
+        ru = "Решимость отражает силу воли и храбрость персонажей. Чем она выше, тем меньше вероятность, что персонажи впадут в низкие состояния боевого духа при негативных событиях, и тем больше вероятность, что они обретут уверенность при позитивных событиях. Решимость также служит защитой от некоторых психических атак, вызывающих панику, страх или контроль разума. См. также: Боевой дух."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Base: " + b.Bravery
-        mode = "pattern"
-        en = "Base: <b.Bravery>"
-        ru = ""
-    }
+    // en = "Base: <b.Bravery>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Bonus: " + ::Legends.Text.addSignAndColorize(c.Bravery - b.Bravery)
-        mode = "pattern"
-        en = "Bonus: <::Legends.Text.addSignAndColorize(c.Bravery-b.Bravery)>"
-        ru = ""
-    }
+    // en = "Bonus: <::Legends.Text.addSignAndColorize(c.Bravery-b.Bravery)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.tooltip.extend().text
-    {
-        // text = "Mult: " + ::Legends.Text.colorize(c.BraveryMult, c.BraveryMult, 1)
-        mode = "pattern"
-        en = "Mult: <::Legends.Text.colorize(c.BraveryMult, c.BraveryMult, 1)>"
-        ru = ""
-    }
+    // en = "Mult: <::Legends.Text.colorize(c.BraveryMult, c.BraveryMult, 1)>"  // дубль правила Base/Bonus/Mult (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Talent"
-        ru = ""
+        ru = "Талант"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "TODO"
-        ru = ""
+        ru = "В РАЗРАБОТКЕ"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "UNDEFINED"
-        ru = ""
+        ru = "НЕ ОПРЕДЕЛЕНО"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Higher Level"
-        ru = ""
+        ru = "Повышенный уровень"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "This character already has experience in combat and starts with a higher level."
-        ru = ""
+        ru = "Этот персонаж уже имеет боевой опыт и начинает на более высоком уровне."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Load Campaign"
-        ru = ""
+        ru = "Загрузить кампанию"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Load the selected campaign."
-        ru = ""
+        ru = "Загрузить выбранную кампанию."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Cancel"
-        ru = ""
+        ru = "Отмена"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Return to the main menu."
-        ru = ""
+        ru = "Вернуться в главное меню."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Delete Campaign"
-        ru = ""
+        ru = "Удалить кампанию"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "[color=%negative%]WARNING:[/color] Deletes the selected campaign without any further warning."
-        ru = ""
+        ru = "[color=%negative%]ВНИМАНИЕ:[/color] Удаляет выбранную кампанию без дополнительного предупреждения."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Save Campaign"
-        ru = ""
+        ru = "Сохранить кампанию"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Save campaign at the selected slot."
-        ru = ""
+        ru = "Сохранить кампанию в выбранном слоте."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Company Name"
-        ru = ""
+        ru = "Название компании"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The name your mercenary company will be known by throughout the lands."
-        ru = ""
+        ru = "Название, под которым ваша наёмная компания будет известна по всей земле."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Map Seed"
-        ru = ""
+        ru = "Сид карты"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "A map seed is a unique string that determines how the world in your campaign will look like. You can see the seed of ongoing campaigns in the game menu accessible by pressing the Escape key, and then share it with friends to have them play in the same world."
-        ru = ""
+        ru = "Сид карты — уникальная строка, определяющая, как будет выглядеть мир в вашей кампании. Сид текущих кампаний можно посмотреть в игровом меню, открываемом клавишей Escape, и поделиться им с друзьями, чтобы они играли в том же мире."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Beginner Difficulty"
-        ru = ""
+        ru = "Сложность 'Новичок'"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "We all start somewhere.\n\n Enemy scaling rarely matches your own company strength one-to-one, often giving you an innate advantage in battles. Your fighters will gain bonus experience and retreating from battle is easier and less risky. You have a slight base positive hitchance modifier while your enemies have a negative one. \n\nRecommended for players new to the game or still learning."
-        ru = ""
+        ru = "Все мы с чего-то начинаем.\n\n Масштабирование врагов редко совпадает с силой вашей компании один к одному, часто давая вам врождённое преимущество в боях. Ваши бойцы получают бонус к опыту, а отступление из боя проще и менее рискованно. У вас небольшой базовый положительный модификатор шанса попадания, а у врагов — отрицательный. \n\nРекомендуется для новичков или тех, кто ещё учится."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Veteran Difficulty"
-        ru = ""
+        ru = "Сложность 'Ветеран'"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Provides for a balanced playing experience that can be quite challenging at times.\n\n Enemy scaling typically matches your company strength one-to-one. You may experience some difficult fights, but rarely anything you cannot handle — unless you seek one out. You have a slight base positive hitchance modifier for all attacks against your enemies. \n\nRecommended for players who enjoy a firm but fair experience in battles."
-        ru = ""
+        ru = "Обеспечивает сбалансированный игровой опыт, который временами может быть весьма непростым.\n\n Масштабирование врагов обычно совпадает с силой вашей компании один к одному. Вам могут встретиться сложные бои, но редко такие, с которыми вы не справитесь, — если только вы не ищете их сами. У вас есть небольшой базовый положительный модификатор шанса попадания для всех атак по врагам. \n\nРекомендуется игрокам, которым нравится суровый, но справедливый бой."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Expert Difficulty"
-        ru = ""
+        ru = "Сложность 'Эксперт'"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The odds are against you. This is the intended difficulty and the one Legends is balanced around.\n\n Scaling is easier early game, then 1.5x as hard as normal for mid to late game. Enemies have a slight base hitchance modifier to strike you. \n\nRecommended for players who have mastered Vanilla and enjoy a tough, yet tactical experience."
-        ru = ""
+        ru = "Шансы против вас. Это задуманный уровень сложности, под который сбалансированы Legends.\n\n Масштабирование проще в начале игры, затем в середине и конце игры оно становится в 1,5 раза жёстче обычного. У врагов есть небольшой базовый модификатор шанса попадания по вам. \n\nРекомендуется игрокам, освоившим ванилу и любящим суровый, но тактический опыт."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Legendary Difficulty"
-        ru = ""
+        ru = "Легендарная сложность"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Evil lurks in every corner — this is where legends are forged.\n\n All enemies gain new perks, some have new effects entirely. Scaling and mechanics is about that of Expert early game, but will rapidly increase mid-late game. Expect to see more champions earlier and harder enemies much sooner — along with the experience and equipment they bring... \n\nRecommended for those who enjoy a tactical challenge and can accept losses for a greater good."
-        ru = ""
+        ru = "Зло таится в каждом углу — здесь куются легенды.\n\n Все враги получают новые навыки, а некоторые — и новые эффекты. Масштабирование и механики в начале игры примерно соответствуют сложности 'Эксперт', но в середине и конце игры резко возрастают. Ожидайте, что чемпионы появятся раньше, а сильные враги — гораздо скорее, вместе с опытом и снаряжением, которое они приносят... \n\nРекомендуется тем, кому нравится тактический вызов и кто готов принять потери ради общего блага."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The world is mostly at peace and has been for several generations, many goods are plentiful and life is fruitful — for most. \n\n Prices are 5% better than normal and you will gain a base +10% from contract payments. \nQuantity of recruits is doubled and deserters will give their equipment to the company stash when they leave. \n\nRecommended for players new to the game or have played little of Vanilla at all."
-        ru = ""
+        ru = "Мир в основном пребывает в покое уже несколько поколений, многие товары в изобилии, а жизнь благодатна — для большинства. \n\n Цены на 5% лучше обычных, а с контрактов вы получаете базовые +10%. \nКоличество новобранцев удвоено, а дезертиры при уходе оставляют снаряжение в обозе компании. \n\nРекомендуется новичкам или тем, кто почти не играл в ванилу."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Join the world at a time of relative stability, provides for a balanced playing experience with some challenges. \n\n You will only have a base healing and repair rate of 66% outside camp. \nQuantity of recruits is increased by half and deserters will give their equipment to the company stash when they leave. \n\nRecommended for those who are new to legends and have mastered Vanilla at expert difficulty."
-        ru = ""
+        ru = "Мир встречает вас временем относительной стабильности и предлагает сбалансированный игровой опыт с рядом испытаний. \n\n Вне лагеря базовая скорость лечения и ремонта у вас составит всего 66%. \nКоличество новобранцев увеличено наполовину, а дезертиры при уходе оставляют снаряжение в обозе компании. \n\nРекомендуется тем, кто новичок в Legends и освоил ванилу на сложности 'Эксперт'."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The economic difficulty Legends is balanced around. You will need to plan ahead and budget accordingly.\n\n You will only have a base healing and repair rate of 33% outside camp. You will also suffer -5% to buying, selling and contract payments. \nDeserters will take their equipment with them. \n\nRecommended for those who want to experience Legends as orginally intended."
-        ru = ""
+        ru = "Экономическая сложность, под которую сбалансированы Legends. Вам придётся планировать заранее и соответственно распределять средства.\n\n Вне лагеря базовая скорость лечения и ремонта у вас составит всего 33%. Кроме того, вы получаете -5% к покупке, продаже и оплате по контрактам. \nДезертиры уходят вместе со своим снаряжением. \n\nРекомендуется тем, кто хочет испытать Legends так, как задумывали изначально."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The intended economic difficulty for Legends. Resources are hard to come by, you will need to persevere with what you are given — time will not be your friend.\n\n You will only have a base healing and repair rate of 10% outside camp. You will also suffer -10% to buying, selling and contract payments. \nRecruit quantity and quality reduced by half and deserters will take their equipment with them. \n\nRecommended for those who have mastered hard difficulty want the most challenging experience."
-        ru = ""
+        ru = "Задуманная экономическая сложность Legends. Ресурсы добываются трудно, вам придётся упорно обходиться тем, что дают, — время будет не на вашей стороне.\n\n Вне лагеря базовая скорость лечения и ремонта у вас составит всего 10%. Кроме того, вы получаете -10% к покупке, продаже и оплате по контрактам. \nКоличество и качество новобранцев уменьшены вдвое, а дезертиры уходят вместе со своим снаряжением. \n\nРекомендуется тем, кто освоил высокую сложность и хочет самого трудного испытания."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "High Starting Funds"
-        ru = ""
+        ru = "Большие стартовые средства"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "You'll start with more crowns, stash space and resources of your chosen story origin. \n\nRecommended for new players or those who do not wish to manage their inventory at all."
-        ru = ""
+        ru = "Вы начинаете с большим количеством крон, местом в обозе и ресурсами выбранного сюжетного происхождения. \n\nРекомендуется новичкам или тем, кто вообще не хочет управлять инвентарём."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Medium Starting Funds"
-        ru = ""
+        ru = "Средние стартовые средства"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "You'll start with half the regular starting resources of your chosen story origin. \n\nRecommended for a balanced experience."
-        ru = ""
+        ru = "Вы начинаете с половиной обычных стартовых ресурсов выбранного сюжетного происхождения. \n\nРекомендуется для сбалансированного опыта."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Low Starting Funds"
-        ru = ""
+        ru = "Малые стартовые средства"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "You'll start with reduced stash space and no bonus resources for your starting story origin. \n\nRecommended for experienced players who wish to build their company from the ground up by themselves."
-        ru = ""
+        ru = "Вы начинаете с уменьшенным местом в обозе и без бонусных ресурсов для стартового сюжетного происхождения. \n\nРекомендуется опытным игрокам, которые хотят построить компанию с нуля самостоятельно."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "No Starting Funds"
-        ru = ""
+        ru = "Без стартовых средств"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "You'll start without crowns or resources, unless your starting story origin takes pity and gives them to you. \n\nRecommended for those who have a keen logistic mind and can manage an inventory well."
-        ru = ""
+        ru = "Вы начинаете без крон и ресурсов, если только выбранное сюжетное происхождение не сжалится и не выдаст их вам. \n\nРекомендуется тем, у кого острый логистический ум и кто умеет хорошо вести инвентарь."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Starting Scenario"
-        ru = ""
+        ru = "Стартовый сценарий"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Choose how your company starts out in the world. Depending on your choice, you'll start with different fighters, equipment, resources, and special rules."
-        ru = ""
+        ru = "Выберите, как ваша компания начинает свой путь в мире. В зависимости от выбора вы начнёте с разными бойцами, снаряжением, ресурсами и особыми правилами."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Ironman"
-        ru = ""
+        ru = "Железный человек"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Not recommended in Legends. Ironman mode disables manual saving. Only a single save will exist for the company, and the game is automatically saved during the game and on exiting it. Losing the whole company means losing the save. Not recommended in while Legends is in Beta due to possible save corruptions.\n\nNote that on weaker computers autosaves may result in the game pausing for a few seconds."
-        ru = ""
+        ru = "Не рекомендуется в Legends. Режим 'Железный человек' отключает ручное сохранение. Для компании будет существовать только одно сохранение, и игра автоматически сохраняется во время игры и при выходе. Потеря всей компании означает потерю сохранения. Не рекомендуется, пока Legends находится в бете, из-за возможного повреждения сохранений.\n\nУчтите, что на слабых компьютерах автосохранение может приводить к паузе в игре на несколько секунд."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Unexplored Map"
-        ru = ""
+        ru = "Неисследованная карта"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "An optional way to play the game where the map is entirely unexplored and not visible to you at the start of your campaign. You'll have to discover everything on your own, which makes your campaign more difficult, but potentially also more exciting.\n\nRecommended only for experienced players that know what they're doing."
-        ru = ""
+        ru = "Дополнительный способ игры, при котором карта полностью не исследована и не видна вам в начале кампании. Вам придётся открывать всё самостоятельно, что усложняет кампанию, но потенциально делает её интереснее.\n\nРекомендуется только опытным игрокам, которые знают, что делают."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Random Late Game Crisis"
-        ru = ""
+        ru = "Случайный кризис поздней игры"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "All crises will be randomly chosen between the options below."
-        ru = ""
+        ru = "Все кризисы будут случайно выбраны из вариантов ниже."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "No Crisis"
-        ru = ""
+        ru = "Без кризиса"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "There will be no late game crisis, and you can keep on playing the sandbox experience forever. Note that with this option selected, a significant part of the game's content and late game challenge won't be accessible. Not recommended for the best experience."
-        ru = ""
+        ru = "Кризиса поздней игры не будет, и вы можете бесконечно продолжать игру в режиме песочницы. Учтите, что при выборе этого варианта значительная часть контента и испытаний поздней игры станет недоступна. Не рекомендуется для лучшего опыта."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Permanent Destruction"
-        ru = ""
+        ru = "Постоянное разрушение"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Cities, towns and castles can be permanently destroyed during a late game crisis, and having the world go down in flames is one of the many ways you can lose your campaign."
-        ru = ""
+        ru = "Города, посёлки и замки могут быть навсегда разрушены во время кризиса поздней игры, а охвативший мир пожар — один из многих способов проиграть кампанию."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "War"
-        ru = ""
+        ru = "Война"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The first late game crisis will be a ruthless war for power between noble houses. If you survive for long enough, the following ones will be chosen at random."
-        ru = ""
+        ru = "Первый кризис поздней игры будет безжалостной войной за власть между знатными домами. Если вы продержитесь достаточно долго, последующие будут выбраны случайно."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Greenskin Invasion"
-        ru = ""
+        ru = "Нашествие зеленокожих"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The first late game crisis will be an invasion of greenskin hordes threatening to sweep away the world of man. If you survive for long enough, the following ones will be chosen at random."
-        ru = ""
+        ru = "Первый кризис поздней игры станет нашествием орд зеленокожих, грозящих смести мир людей. Если вы продержитесь достаточно долго, последующие будут выбраны случайно."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Undead Scourge"
-        ru = ""
+        ru = "Нашествие нежити"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The first late game crisis will be the ancient dead arising again to take back what was once theirs. If you survive for long enough, the following ones will be chosen at random."
-        ru = ""
+        ru = "Первый кризис поздней игры станет возвращением древних мертвецов, которые придут вернуть то, что когда-то принадлежало им. Если вы продержитесь достаточно долго, последующие будут выбраны случайно."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Holy War"
-        ru = ""
+        ru = "Священная война"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The first late game crisis will be a holy war between northern and southern cultures. If you survive for long enough, the following ones will be chosen at random."
-        ru = ""
+        ru = "Первый кризис поздней игры станет священной войной между северной и южной культурами. Если вы продержитесь достаточно долго, последующие будут выбраны случайно."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Depth of Field"
-        ru = ""
+        ru = "Глубина резкости"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Enabling the Depth of Field effect will render height levels below the camera in tactical combat slightly out of focus (i.e. blurry), giving more of a miniature vibe and making it easier to differentiate heights, but potentially at the expense of some detail."
-        ru = ""
+        ru = "Включение эффекта глубины резкости сделает уровни высоты ниже камеры в тактическом бою слегка не в фокусе (то есть размытыми), придавая ощущение миниатюры и облегчая различение высот, но потенциально в ущерб некоторым деталям."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "UI Scale"
-        ru = ""
+        ru = "Масштаб интерфейса"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Change the scale of the user interface, i.e. menus and texts."
-        ru = ""
+        ru = "Изменить масштаб пользовательского интерфейса, то есть меню и текстов."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Scene Scale"
-        ru = ""
+        ru = "Масштаб сцены"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Change the scale of the scene, i.e. everything that isn't the user interface, such as the characters shown on the battlefield."
-        ru = ""
+        ru = "Изменить масштаб сцены, то есть всего, что не является интерфейсом, например персонажей на поле боя."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Edge of Screen"
-        ru = ""
+        ru = "Край экрана"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Scroll the screen by moving the mouse cursor to the edge of the screen."
-        ru = ""
+        ru = "Прокручивать экран, перемещая курсор мыши к краю экрана."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Drag with Mouse"
-        ru = ""
+        ru = "Перетаскивание мышью"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Scroll the screen by pressing the left mouse button and dragging it (default)."
-        ru = ""
+        ru = "Прокручивать экран, зажав левую кнопку мыши и перетаскивая её (по умолчанию)."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Use Hardware Cursor"
-        ru = ""
+        ru = "Аппаратный курсор"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Using the hardware cursor minimizes input lag when moving the mouse in the game. Disable this if you experience problems with the mouse cursor."
-        ru = ""
+        ru = "Использование аппаратного курсора сводит к минимуму задержку ввода при движении мыши в игре. Отключите этот параметр, если у вас возникают проблемы с курсором мыши."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Use Hardware Sound"
-        ru = ""
+        ru = "Аппаратный звук"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Use hardware-accelerated sound playback for better performance. Disable this if you experience any issues related to sound."
-        ru = ""
+        ru = "Использовать аппаратно-ускоренное воспроизведение звука для лучшей производительности. Отключите этот параметр, если у вас возникают какие-либо проблемы со звуком."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Always Focus AI Movement"
-        ru = ""
+        ru = "Всегда следить за движением ИИ"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Always have the camera centered on any AI movement visible to you."
-        ru = ""
+        ru = "Всегда центрировать камеру на любом видимом вам движении ИИ."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Auto-Adjust Height Levels"
-        ru = ""
+        ru = "Автонастройка уровней высоты"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Automatically adjust the camera's height level to see the currently active character in combat. Disabling this will prevent the camera from changing height levels when it isn't strictly necessary, but will also require manual adjustment of height levels when characters happen to be obstructed by terrain."
-        ru = ""
+        ru = "Автоматически подстраивать уровень высоты камеры, чтобы видеть текущего активного персонажа в бою. Отключение этого параметра не даст камере менять уровни высоты, когда в этом нет строгой необходимости, но также потребует ручной настройки уровней высоты, если персонажи окажутся заслонены рельефом."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Always Show Hitpoint Bars"
-        ru = ""
+        ru = "Всегда показывать полосы ОЗ"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Always show bars for hitpoints and armor floating above characters in combat, as opposed to only when characters get hit."
-        ru = ""
+        ru = "Всегда показывать полосы ОЗ и брони, парящие над персонажами в бою, а не только при получении удара."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show Orientation Icons"
-        ru = ""
+        ru = "Показывать значки направления"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show icons at the edges of your screen indicating the direction in which any characters currently outside the screen are on the map."
-        ru = ""
+        ru = "Показывать у краёв экрана значки, указывающие направление, в котором находятся персонажи, в данный момент выходящие за пределы экрана."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Faster Player Movement"
-        ru = ""
+        ru = "Ускоренное движение игрока"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Speed up the movement of any characters controlled by you in combat significantly. Does not affect movement-related skills."
-        ru = ""
+        ru = "Существенно ускоряет движение любых персонажей под вашим управлением в бою. Не влияет на умения, связанные с перемещением."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Auto-Loot"
-        ru = ""
+        ru = "Автосбор добычи"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Always and automatically loot everything found after combat once you close the loot screen - as long as you have the space to carry it."
-        ru = ""
+        ru = "Всегда автоматически подбирать всё найденное после боя при закрытии экрана добычи — если у вас есть место, чтобы это унести."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Reset Equipment After Battle"
-        ru = ""
+        ru = "Сброс снаряжения после боя"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Automatically place equipment back into the inventory slot it was in before battle, if possible. For example, if a character starts battle with a crossbow, but changes to a pike during battle, they'll automatically have the crossbow in hand again when the battle is concluded."
-        ru = ""
+        ru = "Автоматически возвращать снаряжение в ту ячейку инвентаря, в которой оно было до боя, если это возможно. Например, если персонаж начинает бой с арбалетом, но в ходе боя меняет его на пику, после окончания боя в руках у него автоматически снова окажется арбалет."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Auto-Pause After Leaving City"
-        ru = ""
+        ru = "Автопауза после выхода из города"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Automatically pause the game after leaving a city so that you don't waste any time - but at the expense of having to manually unpause each time."
-        ru = ""
+        ru = "Автоматически ставить игру на паузу после выхода из города, чтобы не терять времени впустую, — но ценой необходимости каждый раз снимать паузу вручную."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Always Hide Trees"
-        ru = ""
+        ru = "Всегда скрывать деревья"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Always render the top of trees and other large map objects semi-transparent, as opposed to only when they're actually occluding something."
-        ru = ""
+        ru = "Всегда отрисовывать верхушки деревьев и другие крупные объекты на карте полупрозрачными, а не только когда они действительно что-то заслоняют."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Auto-End Turns"
-        ru = ""
+        ru = "Автозавершение ходов"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Automatically end turns of characters controlled by you once you don't have any Action Points left to perform any action."
-        ru = ""
+        ru = "Автоматически завершать ходы персонажей под вашим управлением, когда у них не осталось очков действия для каких-либо действий."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Expands or retracts the Combat Event Log."
-        ru = ""
+        ru = "Разворачивает или сворачивает журнал боевых событий."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Allies"
-        ru = ""
+        ru = "Союзники"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The number of Battle Brothers controlled by you and allies controlled by the AI on the battlefield."
-        ru = ""
+        ru = "Количество бойцов под вашим управлением и союзников под управлением ИИ на поле боя."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Opponents"
-        ru = ""
+        ru = "Противники"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The number of opponents currently on the battlefield."
-        ru = ""
+        ru = "Количество противников, находящихся в данный момент на поле боя."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Round"
-        ru = ""
+        ru = "Раунд"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The number of rounds played since the battle began."
-        ru = ""
+        ru = "Количество раундов, сыгранных с начала боя."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Normal Speed (F1)"
-        ru = ""
+        ru = "Обычная скорость (F1)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Regular combat speed."
-        ru = ""
+        ru = "Обычная скорость боя."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Fast Speed (F2)"
-        ru = ""
+        ru = "Быстрая скорость (F2)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Faster combat speed."
-        ru = ""
+        ru = "Более быстрая скорость боя."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Very Fast Speed (F3)"
-        ru = ""
+        ru = "Очень быстрая скорость (F3)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Even faster combat speed. Use judiciously."
-        ru = ""
+        ru = "Ещё более быстрая скорость боя. Используйте рассудительно."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Super Fast Speed (F4)"
-        ru = ""
+        ru = "Сверхбыстрая скорость (F4)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Much faster combat speed. Use judiciously."
-        ru = ""
+        ru = "Гораздо более быстрая скорость боя. Используйте рассудительно."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Center Camera (Shift)"
-        ru = ""
+        ru = "Центрировать камеру (Shift)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Center the camera on the currently acting character."
-        ru = ""
+        ru = "Центрировать камеру на текущем действующем персонаже."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Toggle between showing and hiding red overlays that indicate tiles blocked with environmental objects (such as trees) that characters can not move onto."
-        ru = ""
+        ru = "Переключать показ и скрытие красных наложений, обозначающих клетки, заблокированные объектами окружения (например, деревьями), на которые персонажи не могут встать."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Raise Camera Level (+)"
-        ru = ""
+        ru = "Поднять камеру (+)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Raise camera level to see the more elevated parts of the map."
-        ru = ""
+        ru = "Поднять уровень камеры, чтобы увидеть более возвышенные участки карты."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Lower Camera Level (-)"
-        ru = ""
+        ru = "Опустить камеру (-)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Lower camera level and hide elevated parts of the map."
-        ru = ""
+        ru = "Опустить уровень камеры и скрыть возвышенные участки карты."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Toggle between showing and hiding armor and hitpoint bars, as well as status effect icons, ontop every visible character."
-        ru = ""
+        ru = "Переключать показ и скрытие полос брони и ОЗ, а также значков эффектов состояния над каждым видимым персонажем."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Toggle between showing and hiding trees and other large objects on the map."
-        ru = ""
+        ru = "Переключать показ и скрытие деревьев и других крупных объектов на карте."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.extend().text
     {
         en = "End combat"
-        ru = ""
+        ru = "Завершить бой"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.extend().text
     {
         en = "The enemy is fleeing the battle. There is no point in running them down."
-        ru = ""
+        ru = "Враг отступает с поля боя. Нет смысла его преследовать."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.extend().text
     {
         en = "Retreat from combat"
-        ru = ""
+        ru = "Отступить из боя"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.extend().text
     {
         en = "Retreat from combat and run for your lives. Better to fight another day than to die here pointlessly."
-        ru = ""
+        ru = "Отступить из боя и бежать ради спасения жизни. Лучше сразиться в другой день, чем бессмысленно погибнуть здесь."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "You cannot retreat from this particular fight"
-        ru = ""
+        ru = "Вы не можете отступить из этого боя"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Open Menu (Esc)"
-        ru = ""
+        ru = "Открыть меню (Esc)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Open menu to adjust game options."
-        ru = ""
+        ru = "Открыть меню для настройки параметров игры."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "End Turn (Enter, F)"
-        ru = ""
+        ru = "Завершить ход (Enter, F)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "End the active character's turn and have the next character in line act."
-        ru = ""
+        ru = "Завершить ход активного персонажа, после чего действует следующий в очереди."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Wait Turn (Spacebar, End)"
-        ru = ""
+        ru = "Ждать (пробел, End)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
-        // text = "Pause the active character\'s turn and move them to the end of the queue. Waiting this turn will also have you act later (as though you only had " + (::Const.Combat.InitiativeAfterWaitMult * 100).tointeger() + "% of your initiative) next turn."
         mode = "pattern"
-        en = "Pause the active character's turn and move them to the end of the queue. Waiting this turn will also have you act later (as though you only had <::Const.Combat.InitiativeAfterWaitMult*100.tointeger()>% of your initiative) next turn."
-        ru = ""
+        en = "Pause the active character's turn and move them to the end of the queue. Waiting this turn will also have you act later (as though you only had <mult:int>% of your initiative) next turn."
+        ru = "Приостановить ход активного персонажа и переместить его в конец очереди. Если прождать этот ход, в следующем ходу вы тоже будете действовать позже (как будто у вас осталось лишь <mult>% вашей инициативы)."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "End Round (R)"
-        ru = ""
+        ru = "Завершить раунд (R)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "End the current round and have all your men skip their turn until the next round starts."
-        ru = ""
+        ru = "Завершить текущий раунд, и все ваши люди пропустят свои ходы до начала следующего раунда."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Wait Round (E)"
-        ru = ""
+        ru = "Ждать до конца раунда (E)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Have all your men who can still wait this round do so, one after another, until the first of them is up again."
-        ru = ""
+        ru = "Заставить всех ваших людей, которые ещё могут ждать в этом раунде, сделать это по очереди, пока первый из них снова не получит ход."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Open Inventory (I, C)"
-        ru = ""
+        ru = "Открыть инвентарь (I, C)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Open the character screen and inventory for the active Battle Brother."
-        ru = ""
+        ru = "Открыть экран персонажа и инвентарь активного бойца."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Leave"
-        ru = ""
+        ru = "Уйти"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Leave tactical combat and return to the world map."
-        ru = ""
+        ru = "Покинуть тактический бой и вернуться на карту мира."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.text
     {
         en = "Leveled Up"
-        ru = ""
+        ru = "Повышение уровня"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.text
     {
         en = "This character just leveled up! Find them in your roster, accessible on the worldmap, to raise their attributes and select a perk."
-        ru = ""
+        ru = "Этот персонаж только что повысил уровень! Найдите его в списке отряда на карте мира, чтобы повысить характеристики и выбрать навык."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.text
     {
         en = "Light Wounds"
-        ru = ""
+        ru = "Лёгкие раны"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.text
     {
         en = "Light bruises, flesh wounds, loss of blood and similar that caused this character to lose hitpoints without impairing their abilities."
-        ru = ""
+        ru = "Лёгкие ушибы, поверхностные ранения, потеря крови и тому подобное, из-за которых персонаж потерял ОЗ, но не лишился способностей."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.push().text
     {
-        // text = "Will heal in [color=%negative%]" + entity.getDaysWounded() + "[/color] days"
         mode = "pattern"
-        en = "Will heal in [color=%negative%]<entity.getDaysWounded()>[/color] days"
-        ru = ""
+        en = "Will heal in [color=%negative%]<days:int>[/color] days"
+        ru = "Заживёт через [color=%negative%]<days>[/color] дн."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Kills"
-        ru = ""
+        ru = "Убийства"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The number of kills this character had during the battle."
-        ru = ""
+        ru = "Количество убийств, совершённых этим персонажем за бой."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Experience Gained"
-        ru = ""
+        ru = "Полученный опыт"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The number of experience points gained during the battle from fighting and killing opponents. Gaining enough experience points will allow this mercenary to level up, increase attributes and gain new perks."
-        ru = ""
+        ru = "Количество очков опыта, полученных за бой в сражениях и убийствах противников. Набор достаточного количества опыта позволит этому наёмнику повысить уровень, улучшить характеристики и получить новые навыки."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.text
     {
         en = "Damage Dealt"
-        ru = ""
+        ru = "Нанесённый урон"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.text
     {
         en = "The damage dealt by this character during battle, against hitpoints and against armor."
-        ru = ""
+        ru = "Урон, нанесённый этим персонажем за бой, по ОЗ и по броне."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.push().text
     {
-        // text = "Dealt [color=%positive%]" + combatStats.DamageDealtHitpoints + "[/color] damage to hitpoints"
         mode = "pattern"
-        en = "Dealt [color=%positive%]<combatStats.DamageDealtHitpoints>[/color] damage to hitpoints"
-        ru = ""
+        en = "Dealt [color=%positive%]<dmg:val>[/color] damage to hitpoints"
+        ru = "Нанесено [color=%positive%]<dmg>[/color] урона по ОЗ"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.push().text
     {
-        // text = "Dealt [color=%positive%]" + combatStats.DamageDealtArmor + "[/color] damage to armor"
         mode = "pattern"
-        en = "Dealt [color=%positive%]<combatStats.DamageDealtArmor>[/color] damage to armor"
-        ru = ""
+        en = "Dealt [color=%positive%]<dmg:val>[/color] damage to armor"
+        ru = "Нанесено [color=%positive%]<dmg>[/color] урона по броне"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.text
     {
         en = "Damage Received"
-        ru = ""
+        ru = "Полученный урон"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.text
     {
         en = "The damage received by this character, split into damage to hitpoints and damage to armor. The value is after any possible damage reduction."
-        ru = ""
+        ru = "Урон, полученный этим персонажем, разделённый на урон по ОЗ и урон по броне. Значение указано с учётом любого возможного снижения урона."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.push().text
     {
-        // text = "Received [color=%negative%]" + combatStats.DamageReceivedHitpoints + "[/color] hitpoint damage"
         mode = "pattern"
-        en = "Received [color=%negative%]<combatStats.DamageReceivedHitpoints>[/color] hitpoint damage"
-        ru = ""
+        en = "Received [color=%negative%]<dmg:val>[/color] hitpoint damage"
+        ru = "Получено [color=%negative%]<dmg>[/color] урона по ОЗ"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.push().text
     {
-        // text = "Received [color=%negative%]" + combatStats.DamageReceivedArmor + "[/color] armor damage"
         mode = "pattern"
-        en = "Received [color=%negative%]<combatStats.DamageReceivedArmor>[/color] armor damage"
-        ru = ""
+        en = "Received [color=%negative%]<dmg:val>[/color] armor damage"
+        ru = "Получено [color=%negative%]<dmg>[/color] урона по броне"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Loot all Items"
-        ru = ""
+        ru = "Забрать всю добычу"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Loot all items found until the stash is full."
-        ru = ""
+        ru = "Забрать все найденные предметы, пока обоз не заполнится."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Loot Items by Current Value"
-        ru = ""
+        ru = "Забрать предметы по текущей стоимости"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Pick the items with the highest current value from both current and looted items."
-        ru = ""
+        ru = "Выбрать предметы с наибольшей текущей стоимостью среди имеющихся и добытых."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Loot Items by Potential Value"
-        ru = ""
+        ru = "Забрать предметы по потенциальной стоимости"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Pick the items with the highest potential value from both current and looted items based on the thresholds set in character screen.\n\nWARNING: this will reorder the items in the inventory and sort and layer items by value"
-        ru = ""
+        ru = "Выбрать предметы с наибольшей потенциальной стоимостью среди имеющихся и добытых с учётом порогов, заданных на экране персонажа.\n\nВНИМАНИЕ: это изменит порядок предметов в инвентаре, а также отсортирует и сложит предметы по стоимости"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Organize Layers"
-        ru = ""
+        ru = "Упорядочить слои"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Join layered items based on chosen automation flags."
-        ru = ""
+        ru = "Объединять многослойные предметы согласно выбранным флагам автоматизации."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Change Name & Title"
-        ru = ""
+        ru = "Изменить имя и титул"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Click here to change the character's name and title."
-        ru = ""
+        ru = "Нажмите здесь, чтобы изменить имя и титул персонажа."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Experience"
-        ru = ""
+        ru = "Опыт"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Characters gain experience as they or their allies slay enemies in battles. If a character has accumulated sufficient experience, they'll level up and be able to increase attributes and pick a perk that grants a unique bonus.\n\nBeyond the 12th character level, avatars gain a perk every two levels, and normal characters gain a perk every four levels."
-        ru = ""
+        ru = "Персонажи получают опыт, когда они или их союзники убивают врагов в бою. Если персонаж накопит достаточно опыта, он повысит уровень и сможет улучшить характеристики и выбрать навык, дающий уникальный бонус.\n\nПосле 12-го уровня персонажа аватары получают навык каждые два уровня, а обычные персонажи — каждые четыре уровня."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The character's level measures experience in battle. Characters rise in levels as they gain experience and are able to increase their attributes and gain perks that make them better at the mercenary profession.\n\nBeyond the 12th character level, avatars gain a perk every two levels, and normal characters gain a perk every four levels."
-        ru = ""
+        ru = "Уровень персонажа отражает боевой опыт. Персонажи повышают уровни по мере получения опыта и могут улучшать характеристики и получать навыки, делающие их лучше в наёмном ремесле.\n\nПосле 12-го уровня персонажа аватары получают навык каждые два уровня, а обычные персонажи — каждые четыре уровня."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.result.text
     {
         en = "This character has leveled up. Increase their attributes and select a perk!"
-        ru = ""
+        ru = "Этот персонаж повысил уровень. Улучшите его характеристики и выберите навык!"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "This character is currently in the fighting line. Click to toggle character into reserves status. (Hotkey 'S', 'A' and 'D' to cycle bros)"
-        ru = ""
+        ru = "Этот персонаж сейчас в боевом строю. Нажмите, чтобы перевести его в резерв. (Горячие клавиши 'S', 'A' и 'D' для переключения бойцов)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "This character is currently in reserves. Click to toggle character into the fighting line. While in reserves, character will eat and drink more supplies, and only participate in combat if company is under attack. (Hotkey 'S', 'A' and 'D' to cycle bros)"
-        ru = ""
+        ru = "Этот персонаж сейчас в резерве. Нажмите, чтобы перевести его в боевой строй. В резерве персонаж расходует больше провианта, а в бою участвует только если компания подверглась нападению. (Горячие клавиши 'S', 'A' и 'D' для переключения бойцов)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Dismiss"
-        ru = ""
+        ru = "Уволить"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Dismiss this character from your roster to save daily wage and make room for someone else. Indebted characters will be freed from slavery and leave your company."
-        ru = ""
+        ru = "Уволить этого персонажа из отряда, чтобы сэкономить дневное жалованье и освободить место для кого-то ещё. Должники будут освобождены из рабства и покинут вашу компанию."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Switch to viewing the global stash of your mercenary company, or the ground beneath the currently selected character while in combat."
-        ru = ""
+        ru = "Переключиться на просмотр общего обоза вашей наёмной компании или земли под выбранным персонажем в бою."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Switch to viewing the perks of the currently selected character.\n\nThe number in braces, if any, is the number of available perk points."
-        ru = ""
+        ru = "Переключиться на просмотр навыков выбранного персонажа.\n\nЧисло в скобках, если оно есть, — количество доступных очков навыков."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Switch to viewing the professions of the currently selected character.\n\nThe number in braces, if any, is the number of available profession points."
-        ru = ""
+        ru = "Переключиться на просмотр профессий выбранного персонажа.\n\nЧисло в скобках, если оно есть, — количество доступных очков профессий."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Formations"
-        ru = ""
+        ru = "Построения"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Switch to viewing the formation configurations for your mercenary company."
-        ru = ""
+        ru = "Переключиться на просмотр конфигураций построений вашей компании."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Close (ESC)"
-        ru = ""
+        ru = "Закрыть (ESC)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Close this screen."
-        ru = ""
+        ru = "Закрыть этот экран."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Sort Items"
-        ru = ""
+        ru = "Сортировать предметы"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Sort items by type."
-        ru = ""
+        ru = "Сортировать предметы по типу."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Cycle filtering by type"
-        ru = ""
+        ru = "Переключать фильтр по типу"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "- all items\n- weapons, offensive tools and accessories\n- armor, helmets and shields\n- supplies, food, treasure and miscellaneous\n- items usable in inventory mode"
-        ru = ""
+        ru = "- все предметы\n- оружие, боевые инструменты и принадлежности\n- броня, шлемы и щиты\n- припасы, еда, сокровища и разное\n- предметы, используемые в режиме инвентаря"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Cycle filtering modes"
-        ru = ""
+        ru = "Переключать режимы фильтрации"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show advanced armor and helmet filtering settings"
-        ru = ""
+        ru = "Показать расширенные настройки фильтрации брони и шлемов"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter items by type"
-        ru = ""
+        ru = "Фильтровать предметы по типу"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show all items."
-        ru = ""
+        ru = "Показать все предметы."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show only weapons, offensive tools and accessories."
-        ru = ""
+        ru = "Показать только оружие, боевые инструменты и принадлежности."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show only armor, helmets and shields."
-        ru = ""
+        ru = "Показать только броню, шлемы и щиты."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Toggle this filter"
-        ru = ""
+        ru = "Переключить этот фильтр"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show advanced filter settings"
-        ru = ""
+        ru = "Показать расширенные настройки фильтра"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show only supplies, food, treasure and miscellaneous."
-        ru = ""
+        ru = "Показать только припасы, еду, сокровища и разное."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show only items usable in inventory mode, like paint or armor upgrades."
-        ru = ""
+        ru = "Показать только предметы, используемые в режиме инвентаря, например краску или улучшения брони."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Sell Marked For Sale"
-        ru = ""
+        ru = "Продать отмеченные на продажу"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Sell all items marked for sale and fully repaired items marked for repair and sale."
-        ru = ""
+        ru = "Продать все предметы, отмеченные на продажу, а также полностью отремонтированные предметы, отмеченные на ремонт и продажу."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Sell Marked For Salvage"
-        ru = ""
+        ru = "Продать отмеченные на разборку"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Sell all items marked for salvage."
-        ru = ""
+        ru = "Продать все предметы, отмеченные на разборку."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Toggle item state visibility"
-        ru = ""
+        ru = "Переключать отображение состояния предметов"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Toggles item state visibility in shop view."
-        ru = ""
+        ru = "Переключает отображение состояния предметов в магазине."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Toggle between showing and hiding the mood of your men."
-        ru = ""
+        ru = "Переключать показ и скрытие настроения ваших людей."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Organize Layers and Unlayer"
-        ru = ""
+        ru = "Упорядочить и разъединить слои"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Join layered items based on chosen automation flags and unlayer the unmatched upgrades."
-        ru = ""
+        ru = "Объединять многослойные предметы согласно выбранным флагам автоматизации и разъединять неподходящие улучшения."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Mark items for repair"
-        ru = ""
+        ru = "Пометить предметы на ремонт"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Marks items for repair if their repaired value is greater than the threshold"
-        ru = ""
+        ru = "Помечает предметы на ремонт, если их стоимость после ремонта превышает порог"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Set items for repair"
-        ru = ""
+        ru = "Назначить предметы на ремонт"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Set repair threshold"
-        ru = ""
+        ru = "Задать порог ремонта"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Mark items for salvage"
-        ru = ""
+        ru = "Пометить предметы на разборку"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Marks items for repair if their salvaged value is greater than the threshold"
-        ru = ""
+        ru = "Помечает предметы на разборку, если их стоимость при разборке превышает порог"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Set items for salvage"
-        ru = ""
+        ru = "Назначить предметы на разборку"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Set salvage threshold"
-        ru = ""
+        ru = "Задать порог разборки"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Change Formation"
-        ru = ""
+        ru = "Сменить построение"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Change company formation and equipment loadouts."
-        ru = ""
+        ru = "Изменить построение компании и комплекты снаряжения."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Clear Formation Loadout"
-        ru = ""
+        ru = "Очистить экипировку построения"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Remove all items and weapons from brothers and place in inventory."
-        ru = ""
+        ru = "Снять с бойцов все предметы и оружие и поместить их в инвентарь."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Change Formation Name"
-        ru = ""
+        ru = "Переименовать построение"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Give this formation a descriptive label for your reference."
-        ru = ""
+        ru = "Дайте этому построению понятное название для удобства."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Perk Books"
-        ru = ""
+        ru = "Книги навыков"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Number of books read by this character."
-        ru = ""
+        ru = "Количество прочитанных этим персонажем книг."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Perk Scrolls"
-        ru = ""
+        ru = "Свитки навыков"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Number of scrolls read by this character."
-        ru = ""
+        ru = "Количество прочитанных этим персонажем свитков."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Level Required"
-        ru = ""
+        ru = "Требуемый уровень"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Level required for all the acquired and planned perks."
-        ru = ""
+        ru = "Уровень, необходимый для всех полученных и запланированных навыков."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Tentative Perks"
-        ru = ""
+        ru = "Намеченные навыки"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Number of perks marked as tentative."
-        ru = ""
+        ru = "Количество навыков, отмеченных как намеченные."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Profession Experience"
-        ru = ""
+        ru = "Опыт профессии"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Profession level and the % progress to the next one. Levels grant profession points. Experience is earned every hour working at camp, at a rate equal to average speed of all brothers working at that camping station. Reduced by 90% while not actively working, and by 80% when working while injured."
-        ru = ""
+        ru = "Уровень профессии и прогресс в процентах до следующего. Уровни дают очки профессии. Опыт начисляется за каждый час работы в лагере со скоростью, равной средней скорости всех бойцов, работающих на этой лагерной станции. Снижается на 90%, когда персонаж не работает активно, и на 80% при работе в травмированном состоянии."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = level < levels.len() ? ::format("%.1f", ::Math.floor(entity.getProfessionExp() * 10) / 10.0) + " / " + levels[level] + " hours of work for the next level" : "Highest profession level reached"
         mode = "pattern"
-        en = "<::Math.floor(entity.getProfessionExp()*10)/10.0> / <levels[level]> hours of work for the next level"
-        ru = ""
+        en = "<exp:val> / <need:val> hours of work for the next level"
+        ru = "<exp> / <need> ч. работы до следующего уровня"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         // text = level < levels.len() ? ::format("%.1f", ::Math.floor(entity.getProfessionExp() * 10) / 10.0) + " / " + levels[level] + " hours of work for the next level" : "Highest profession level reached"
         en = "Highest profession level reached"
-        ru = ""
+        ru = "Достигнут наивысший уровень профессии"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Camp Work"
-        ru = ""
+        ru = "Работа в лагере"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
-        // text = "The camp station this character is assigned to and how fast they would work at each station. Injured characters only work at " + ::Math.round(::Legends.Camp.InjuredWorkMult * 100) + "% of their speed at dangerous stations."
         mode = "pattern"
-        en = "The camp station this character is assigned to and how fast they would work at each station. Injured characters only work at <::Math.round(::Legends.Camp.InjuredWorkMult*100)>% of their speed at dangerous stations."
-        ru = ""
+        en = "The camp station this character is assigned to and how fast they would work at each station. Injured characters only work at <mult:int>% of their speed at dangerous stations."
+        ru = "Лагерная станция, к которой приписан этот персонаж, и то, как быстро он будет работать на каждой станции. Раненые персонажи работают на опасных станциях лишь со скоростью <mult>% от обычной."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Profession Level Required"
-        ru = ""
+        ru = "Требуемый уровень профессии"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Profession level required for all the acquired and planned professions."
-        ru = ""
+        ru = "Уровень профессии, необходимый для всех освоенных и запланированных профессий."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Tentative Professions"
-        ru = ""
+        ru = "Намеченные профессии"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Number of professions marked as tentative."
-        ru = ""
+        ru = "Количество профессий, отмеченных как намеченные."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Start Battle"
-        ru = ""
+        ru = "Начать бой"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Start the battle using the selected equipment."
-        ru = ""
+        ru = "Начать бой с выбранным снаряжением."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Attribute Points"
-        ru = ""
+        ru = "Очки характеристик"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Spend these points to increase any 3 out of 8 attributes per levelup by a random amount. A single attribute can only be increased once per levelup.\n\nStars mean that a character is especially talented with a specific attribute, resulting in consistently better dice rolls."
-        ru = ""
+        ru = "Тратьте эти очки, чтобы при каждом повышении уровня случайным образом увеличить любые 3 из 8 характеристик. Одну характеристику можно повысить только один раз за уровень.\n\nЗвёзды означают, что персонаж особенно одарён к определённой характеристике, благодаря чему его броски кубиков стабильно лучше."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Compensation"
-        ru = ""
+        ru = "Компенсация"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Paying a compensation, gratuity or pension for the time spent with the company will allow the dismissed to leave with dignity and something to start a new life with, and it will prevent others in the company from reacting with anger over the dismissal.\n\nIndebted characters are paid reparations instead for their time with the company. Other indebted will appreciate it if you pay these, but no one will react with anger if you don't."
-        ru = ""
+        ru = "Выплата компенсации, выходного пособия или пенсии за время, проведённое в компании, позволит уволенному уйти с достоинством и с чем-то для начала новой жизни, а также не даст остальным в компании разозлиться из-за увольнения.\n\nДолжникам вместо этого выплачивают возмещение за время в компании. Другие должники оценят такие выплаты, но никто не разозлится, если вы их не сделаете."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter Items: All"
-        ru = ""
+        ru = "Фильтр предметов: Все"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show all recipes."
-        ru = ""
+        ru = "Показать все рецепты."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter Items: Tailoring"
-        ru = ""
+        ru = "Фильтр предметов: Портняжное дело"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show tailoring recipes."
-        ru = ""
+        ru = "Показать рецепты портняжного дела."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter Items: Leatherworking"
-        ru = ""
+        ru = "Фильтр предметов: Кожевенное дело"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show leatherworking recipes."
-        ru = ""
+        ru = "Показать рецепты кожевенного дела."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter Items: Metalworking"
-        ru = ""
+        ru = "Фильтр предметов: Кузнечное дело"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show metalworking recipes."
-        ru = ""
+        ru = "Показать рецепты кузнечного дела."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter Items: Woodworking"
-        ru = ""
+        ru = "Фильтр предметов: Столярное дело"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show woodworking recipes."
-        ru = ""
+        ru = "Показать рецепты столярного дела."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter Items: Trophy Carving"
-        ru = ""
+        ru = "Фильтр предметов: Резьба по трофеям"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show trophy carving recipes."
-        ru = ""
+        ru = "Показать рецепты резьбы по трофеям."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter Items: Alchemy"
-        ru = ""
+        ru = "Фильтр предметов: Алхимия"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show alchemy recipes."
-        ru = ""
+        ru = "Показать рецепты алхимии."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter Items: Herbcraft"
-        ru = ""
+        ru = "Фильтр предметов: Травничество"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show herbcraft recipes."
-        ru = ""
+        ru = "Показать рецепты травничества."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter Items: Charlatan"
-        ru = ""
+        ru = "Фильтр предметов: Шарлатанство"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show charlatan recipes."
-        ru = ""
+        ru = "Показать рецепты шарлатанства."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Filter Items: Other"
-        ru = ""
+        ru = "Фильтр предметов: Прочее"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show other recipes."
-        ru = ""
+        ru = "Показать прочие рецепты."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Pause (Spacebar)"
-        ru = ""
+        ru = "Пауза (пробел)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Pause the game."
-        ru = ""
+        ru = "Поставить игру на паузу."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Normal Speed (1)"
-        ru = ""
+        ru = "Обычная скорость (1)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Set time to pass normally. (1x Speed)"
-        ru = ""
+        ru = "Установить обычный ход времени. (Скорость 1x)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Fast Speed (2)"
-        ru = ""
+        ru = "Быстрая скорость (2)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Set time to pass faster than normal. (2x Speed)"
-        ru = ""
+        ru = "Установить более быстрый ход времени, чем обычно. (Скорость 2x)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Very Fast Speed (3)"
-        ru = ""
+        ru = "Очень быстрая скорость (3)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Set time to pass even faster than normal. Use judiciously."
-        ru = ""
+        ru = "Установить ещё более быстрый ход времени, чем обычно. Используйте рассудительно."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Super Fast Speed (4)"
-        ru = ""
+        ru = "Сверхбыстрая скорость (4)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Set time to pass much faster than normal. Use judiciously."
-        ru = ""
+        ru = "Установить гораздо более быстрый ход времени, чем обычно. Используйте рассудительно."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Active Contract"
-        ru = ""
+        ru = "Активный контракт"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show details of your active contract."
-        ru = ""
+        ru = "Показать подробности текущего активного контракта."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show Factions & Relations (R)"
-        ru = ""
+        ru = "Показать фракции и отношения (R)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "See all factions known to you and your relation to them."
-        ru = ""
+        ru = "Посмотреть все известные вам фракции и ваши отношения с ними."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Center Camera (Return, Shift)"
-        ru = ""
+        ru = "Центрировать камеру (Return, Shift)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Move the camera to center and zoom in on your mercenary company."
-        ru = ""
+        ru = "Переместить камеру к центру и приблизить вашу компанию."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Toggle Lock Camera (X)"
-        ru = ""
+        ru = "Переключить фиксацию камеры (X)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Lock or unlock the camera to always be centered on your mercenary company."
-        ru = ""
+        ru = "Заблокировать или разблокировать камеру, чтобы она всегда была центрирована на вашей компании."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Toggle Tracking Footprints (F)"
-        ru = ""
+        ru = "Переключить отслеживание следов (F)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show or hide the footprints left by other parties roaming the world so you can follow or avoid them more easily."
-        ru = ""
+        ru = "Показывать или скрывать следы, оставленные другими отрядами, блуждающими по миру, чтобы вам было проще следовать за ними или избегать их."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Camp (T)"
-        ru = ""
+        ru = "Лагерь (T)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Make or break camp. While encamped, time will go faster and your mercenaries will heal and repair their equipment at a faster rate. You'll also be able to make use of any camp tents you have unlocked. However, you're also more vulnerable to being caught in a surprise attack."
-        ru = ""
+        ru = "Разбить или свернуть лагерь. В лагере время идёт быстрее, а наёмники лечатся и ремонтируют снаряжение быстрее. Вы также сможете использовать любые разблокированные лагерные шатры. Однако вас легче застать врасплох внезапным нападением."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "[color=%negative%]Unable to camp while travelling with other parties[/color]"
-        ru = ""
+        ru = "[color=%negative%]Нельзя разбить лагерь, пока вы путешествуете с другими отрядами[/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Camping Tools (P)"
-        ru = ""
+        ru = "Походные инструменты (P)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Purchase tools to upgrade the camp to gain various advantages outside combat, and upgrade your cart for more inventory space."
-        ru = ""
+        ru = "Покупайте инструменты для улучшения лагеря, чтобы получать различные преимущества вне боя, и улучшайте повозку для увеличения места в инвентаре."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Obituary (O)"
-        ru = ""
+        ru = "Некролог (O)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "See the obituary which lists those who have fallen in service to the company since you took command."
-        ru = ""
+        ru = "Посмотреть некролог со списком тех, кто пал на службе компании с тех пор, как вы приняли командование."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Open menu to save or load your game, adjust game options or quit the campaign and return to the main menu."
-        ru = ""
+        ru = "Открыть меню, чтобы сохранить или загрузить игру, изменить параметры игры или выйти из кампании и вернуться в главное меню."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Cancel Contract"
-        ru = ""
+        ru = "Расторгнуть контракт"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Cancel the current contract."
-        ru = ""
+        ru = "Расторгнуть текущий контракт."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The character's name."
-        ru = ""
+        ru = "Имя персонажа."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Days"
-        ru = ""
+        ru = "Дни"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The number of days that the character served in the company until their demise."
-        ru = ""
+        ru = "Количество дней, которые персонаж прослужил в компании до своей гибели."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Battles"
-        ru = ""
+        ru = "Бои"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The number of battles that the character fought in until their demise."
-        ru = ""
+        ru = "Количество боёв, в которых персонаж участвовал до своей гибели."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "The number of kills that the character scored in battle until their demise."
-        ru = ""
+        ru = "Количество убийств, совершённых персонажем в боях до своей гибели."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Demise"
-        ru = ""
+        ru = "Гибель"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "How the character ultimately died."
-        ru = ""
+        ru = "Как персонаж в итоге погиб."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Leave and return to the world map."
-        ru = ""
+        ru = "Покинуть и вернуться на карту мира."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = "Contract Category: [color=%positive%]" + contract.getCategory() + "[/color]"
         mode = "pattern"
-        en = "Contract Category: [color=%positive%]<contract.getCategory()>[/color]"
-        ru = ""
+        en = "Contract Category: [color=%positive%]<category:str>[/color]"
+        ru = "Категория контракта: [color=%positive%]<category>[/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "The terms of this contract have been negotiated. All that's left is for you to sign it."
-        ru = ""
+        ru = "Условия этого контракта согласованы. Осталось только подписать его."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "[color=%negative%]You already have a contract![/color]"
-        ru = ""
+        ru = "[color=%negative%]У вас уже есть контракт![/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "You can only have one contract active at a time. Contract offers will remain while you fulfill your current contract, as long as the problem doesn't go away in the meantime."
-        ru = ""
+        ru = "Одновременно у вас может быть только один активный контракт. Предложения контрактов будут оставаться, пока вы выполняете текущий контракт, если только проблема за это время не исчезнет."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Contracts locked"
-        ru = ""
+        ru = "Контракты заблокированы"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Only contracts by the noble house owning this fortification are available here, but they don't recognize you as worthy of their attention. Increase your renown and fulfill the ambition of noble houses to take notice of the company in order to unlock new contracts!"
-        ru = ""
+        ru = "Здесь доступны только контракты знатного дома, владеющего этим укреплением, но они не считают вас достойными своего внимания. Повышайте славу и выполняйте амбиции знатных домов, чтобы компанию заметили и открыли новые контракты!"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Hire"
-        ru = ""
+        ru = "Наём"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Hire new mercenaries for your company. The quality and quantity of volunteers depends on the size and type of settlement, as well as your reputation here. Every few days, new people will arrive, and others will travel on."
-        ru = ""
+        ru = "Нанимайте новых наёмников в компанию. Качество и количество добровольцев зависят от размера и типа поселения, а также вашей репутации здесь. Каждые несколько дней будут приходить новые люди, а другие — уходить."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Tavern"
-        ru = ""
+        ru = "Таверна"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "A large tavern filled with patrons from all over the lands, offering beverages, food and a lively atmosphere in which to share news and rumors."
-        ru = ""
+        ru = "Большая таверна, полная посетителей со всех земель, предлагающая напитки, еду и оживлённую атмосферу для обмена новостями и слухами."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "A refuge from the harsh world outside. You can seek healing here for your wounded and pray for salvation of your eternal soul."
-        ru = ""
+        ru = "Убежище от сурового внешнего мира. Здесь вы можете искать исцеления для раненых и молиться о спасении вашей вечной души."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Training Hall"
-        ru = ""
+        ru = "Тренировочный зал"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "A meeting point for those of the fighting profession. Have your mercenaries train with and learn from experienced fighters here, so you can mold them faster into hardened mercenaries."
-        ru = ""
+        ru = "Место встречи тех, кто выбрал боевое ремесло. Здесь ваши наёмники могут тренироваться у опытных бойцов и учиться у них, чтобы быстрее превратить их в закалённых наёмников."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         // text = building == null ? "Taxidermist" : "Taxidermist (" + ::Legends.Professions.ProfessionDefObjects[building.m.TaxidermistSpecialization].Name + ")"
         en = "Taxidermist"
-        ru = ""
+        ru = "Таксидермист"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
-        // text = building == null ? "Taxidermist" : "Taxidermist (" + ::Legends.Professions.ProfessionDefObjects[building.m.TaxidermistSpecialization].Name + ")"
         mode = "pattern"
-        en = "Taxidermist (<::Legends.Professions.ProfessionDefObjects[building.m.TaxidermistSpecialization].Name>)"
-        ru = ""
+        en = "Taxidermist (<spec:str>)"
+        ru = "Таксидермист (<spec>)"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "For the right price, a taxidermist can create useful items from all kinds of trophies you bring them."
-        ru = ""
+        ru = "За подходящую цену таксидермист может создать полезные предметы из всевозможных трофеев, которые вы ему принесёте."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Kennel"
-        ru = ""
+        ru = "Псарня"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "A kennel where strong and fast dogs are bred for war."
-        ru = ""
+        ru = "Псарня, где выращивают сильных и быстрых боевых псов."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Barber"
-        ru = ""
+        ru = "Цирюльник"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Customize the appearance of your mercenaries at the barber. Have their hair cut and their beards trimmed or buy dubious potions to change their appearance."
-        ru = ""
+        ru = "Измените внешность ваших наёмников у цирюльника. Постригите им волосы и подровняйте бороды или купите сомнительные зелья, чтобы изменить их облик."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "A fletcher offering all kinds of expertly crafted ranged weaponry."
-        ru = ""
+        ru = "Мастер по лукам и стрелам, предлагающий всевозможное искусно изготовленное оружие дальнего боя."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Alchemist"
-        ru = ""
+        ru = "Алхимик"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "An alchemist offering exotic and quite dangerous contraptions for a tidy sum."
-        ru = ""
+        ru = "Алхимик, предлагающий экзотические и довольно опасные устройства за кругленькую сумму."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Arena"
-        ru = ""
+        ru = "Арена"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "The arena offers an opportunity to earn gold and fame in fights that are to the death, and in front of crowds that cheer for the most gruesome manner in which lives are dispatched."
-        ru = ""
+        ru = "Арена предлагает возможность заработать золото и славу в боях не на жизнь, а на смерть, на глазах у толпы, которая ликует, когда жизни обрываются самым жутким образом."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = "There are " + ttinfo[0] + " / " + ttinfo[1] + " fights available today."
         mode = "pattern"
-        en = "There are <ttinfo[0]> / <ttinfo[1]> fights available today."
-        ru = ""
+        en = "There are <left:int> / <total:int> fights available today."
+        ru = "Сегодня доступно боёв: <left> / <total>."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "No more matches take place here today. Come back tomorrow!"
-        ru = ""
+        ru = "Сегодня здесь больше не проводится боёв. Приходите завтра!"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "You cannot fight in the arena while contracted to do other work"
-        ru = ""
+        ru = "Вы не можете сражаться на арене, пока связаны контрактом на другую работу."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "You need at least 5 empty inventory slots to fight in the ongoing tournament"
-        ru = ""
+        ru = "Для участия в идущем турнире вам нужно как минимум 5 свободных ячеек инвентаря."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "You need at least 3 empty inventory slots to fight in the arena"
-        ru = ""
+        ru = "Для боя на арене вам нужно не менее 3 свободных ячеек инвентаря."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Harbor"
-        ru = ""
+        ru = "Гавань"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "A harbor that serves both foreign trading ships and local fishermen. You'll likely be able to book passage by sea to other parts of the continent here."
-        ru = ""
+        ru = "Гавань, обслуживающая и иностранные торговые корабли, и местных рыбаков. Здесь вы, скорее всего, сможете купить морской проезд в другие части континента."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "You cannot use the harbor while contracted to escort a caravan"
-        ru = ""
+        ru = "Вы не можете воспользоваться гаванью, пока связаны контрактом на сопровождение каравана."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Marketplace"
-        ru = ""
+        ru = "Рынок"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "A lively market offering all sorts of goods common in the region. New wares will be on offer every few days, and when trading caravans reach this settlement."
-        ru = ""
+        ru = "Оживлённый рынок, предлагающий всевозможные товары, распространённые в регионе. Новые товары будут появляться каждые несколько дней и с прибытием торговых караванов в это поселение."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Stables"
-        ru = ""
+        ru = "Конюшни"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "A sturdy and spacious wooden building that will sell you donkeys and seems to care for horses for the local nobility."
-        ru = ""
+        ru = "Прочное и просторное деревянное здание, где вам продадут ослов и, похоже, присматривают за лошадьми местной знати."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Black Market"
-        ru = ""
+        ru = "Чёрный рынок"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "A shady setup populated with shadier individuals - deals for luxuries, 'loaned' items and curiosities can be made here, for a price."
-        ru = ""
+        ru = "Тёмное заведение с ещё более тёмными личностями: здесь за плату можно провернуть сделки на предметы роскоши, 'одолженные' вещи и диковинки."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Weaponsmith"
-        ru = ""
+        ru = "Оружейник"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "A weapon smith's workshop displaying all kinds of well crafted weapons. Damaged equipment can also be repaired here for a price."
-        ru = ""
+        ru = "Мастерская оружейника, где выставлено всевозможное искусно изготовленное оружие. Повреждённое снаряжение здесь также можно отремонтировать за плату."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Armorer"
-        ru = ""
+        ru = "Бронник"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "This armorer's workshop is the right place to look for well-made and durable protection. Damaged equipment can also be repaired here for a price."
-        ru = ""
+        ru = "Мастерская бронника — подходящее место, чтобы искать хорошо сделанную и надёжную защиту. Повреждённое снаряжение здесь также можно отремонтировать за плату."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Leave this screen and return to the previous one."
-        ru = ""
+        ru = "Покинуть этот экран и вернуться к предыдущему."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Hire Recruit"
-        ru = ""
+        ru = "Нанять новобранца"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Hire the selected recruit and have them join your roster."
-        ru = ""
+        ru = "Нанять выбранного новобранца и зачислить его в состав отряда."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Try Out Recruit"
-        ru = ""
+        ru = "Проверить новобранца"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Give the selected recruit a proper tryout to reveal their hidden character traits, if any."
-        ru = ""
+        ru = "Тщательно проверить выбранного новобранца, чтобы раскрыть его скрытые черты характера, если они есть."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Dismiss Recruit"
-        ru = ""
+        ru = "Отклонить новобранца"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Selected recruit doesn't make the cut, give'em the boot."
-        ru = ""
+        ru = "Выбранный новобранец не подходит — гоните его прочь."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Purchase Tools"
-        ru = ""
+        ru = "Купить инструменты"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Purchase the selected tools for your camp."
-        ru = ""
+        ru = "Купить выбранные инструменты для вашего лагеря."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Unknown Character Trait"
-        ru = ""
+        ru = "Неизвестная черта характера"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "This character has an unknown trait. You can pay for a tryout to reveal these."
-        ru = ""
+        ru = "У этого персонажа есть неизвестная черта. Вы можете заплатить за проверку, чтобы раскрыть её."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Unknown Character Perks"
-        ru = ""
+        ru = "Неизвестные навыки персонажа"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "This character has unknown perks. You can pay for a tryout to reveal these."
-        ru = ""
+        ru = "У этого персонажа есть неизвестные навыки. Вы можете заплатить за проверку, чтобы раскрыть их."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Character Perk Groups"
-        ru = ""
+        ru = "Группы навыков персонажа"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "[color=%negative%]Click to view all perks[/color]"
-        ru = ""
+        ru = "[color=%negative%]Нажмите, чтобы посмотреть все навыки[/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Craft"
-        ru = ""
+        ru = "Изготовить"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Pay the indicated fee, and hand over the necessary components, to receive the crafted item in return."
-        ru = ""
+        ru = "Оплатите указанную плату и передайте необходимые компоненты, чтобы получить изготовленный предмет."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Travel"
-        ru = ""
+        ru = "Путешествие"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Book passage for your company and fast travel to the selected destination."
-        ru = ""
+        ru = "Купить вашему отряду морской проезд и быстро добраться до выбранного пункта назначения."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Leave Shop"
-        ru = ""
+        ru = "Покинуть лавку"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Sparring Fight"
-        ru = ""
+        ru = "Спарринг"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Have your mercenary participate in a sparring fight with experienced opponents and various fighting styles. The bruises collected and lessons learned will result in [color=%positive%]+50%[/color] Experience Gain for the next battle."
-        ru = ""
+        ru = "Пусть ваш наёмник проведёт учебный бой с опытными противниками и разными боевыми стилями. Собранные синяки и усвоенные уроки дадут [color=%positive%]+50%[/color] к получению опыта в следующем бою."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Veteran's Lessons"
-        ru = ""
+        ru = "Уроки ветерана"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Have your mercenary learn valuable lessons and insights from a true veteran of the trade. The knowledge imparted will result in [color=%positive%]+35%[/color] Experience Gain for the duration of three battles."
-        ru = ""
+        ru = "Пусть ваш наёмник усвоит ценные уроки и озарения от настоящего ветерана ремесла. Переданные знания дадут [color=%positive%]+35%[/color] к получению опыта на протяжении трёх боёв."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Rigorous Schooling"
-        ru = ""
+        ru = "Суровая школа"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Have your mercenary undergo a rigorous training regimen to shape them into a skilled fighter. The blood and sweat spent today will benefit your mercenary in the long run with [color=%positive%]+20%[/color] Experience Gain for the duration of five battles."
-        ru = ""
+        ru = "Пусть ваш наёмник пройдёт строгую программу тренировок, чтобы превратить его в умелого бойца. Кровь и пот, пролитые сегодня, принесут пользу в долгосрочной перспективе: [color=%positive%]+20%[/color] к получению опыта на протяжении пяти боёв."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Thorough Training"
-        ru = ""
+        ru = "Основательная тренировка"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Utilize settlement facilities to train faster. The bruises collected and lessons learned will result in [color=%positive%]1[/color] point towards training progress. Requires participating in 2 battles to be ready for next training."
-        ru = ""
+        ru = "Используйте возможности поселения, чтобы тренироваться быстрее. Собранные синяки и усвоенные уроки дадут [color=%positive%]1[/color] очко к прогрессу тренировки. Для готовности к следующей тренировке нужно поучаствовать в 2 боях."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Intense Training"
-        ru = ""
+        ru = "Интенсивная тренировка"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Fence with a Freifechter to train faster. The bruises collected and lessons learned will result in up to [color=%positive%]3[/color] points towards training progress. Requires participating in 5 battles to be ready for next training."
-        ru = ""
+        ru = "Фехтуйте с фрайфехтером, чтобы тренироваться быстрее. Собранные синяки и усвоенные уроки дадут до [color=%positive%]3[/color] очков к прогрессу тренировки. Для готовности к следующей тренировке нужно поучаствовать в 5 боях."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Merciless Regimen"
-        ru = ""
+        ru = "Беспощадный режим"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Spare with local swordmasters and use the knowledge of veterans to adjust and perfect your skills. Rerolls trait gained during Training. Requires participating in 5 battles to be ready for next training. Cost increases with each reroll."
-        ru = ""
+        ru = "Спарингуйте с местными мастерами меча и используйте знания ветеранов, чтобы отточить и усовершенствовать свои навыки. Перебрасывает черту, полученную во время тренировки. Для готовности к следующей тренировке нужно поучаствовать в 5 боях. Стоимость растёт с каждым перебросом."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Unable to work"
-        ru = ""
+        ru = "Не может работать"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
-        // text = "Selected activity cannot be performed while escorting, or is performed at " + ::Math.round(::Legends.Camp.InjuredWorkMult * 100) + "% efficiency while Injured."
         mode = "pattern"
-        en = "Selected activity cannot be performed while escorting, or is performed at <::Math.round(::Legends.Camp.InjuredWorkMult*100)>% efficiency while Injured."
-        ru = ""
+        en = "Selected activity cannot be performed while escorting, or is performed at <mult:int>% efficiency while Injured."
+        ru = "Выбранное занятие нельзя выполнять во время сопровождения, либо оно выполняется с эффективностью <mult>% в состоянии травмы."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Quit Game"
-        ru = ""
+        ru = "Выйти из игры"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Quit this game and return to the main menu. Your progress here will not be saved."
-        ru = ""
+        ru = "Выйти из этой игры и вернуться в главное меню. Ваш прогресс здесь не сохранится."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Relations"
-        ru = ""
+        ru = "Отношения"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Your relations with a faction determine whether they'll fight or deal peacefully with you, their willingness to hire you for contracts, as well as the prices they give you and the number of recruits available to you at their settlements.\n\nRelations increase when working successfully for factions, and decrease on failing to do so, betraying or attacking them. Over time, relations slowly trend back towards neutral."
-        ru = ""
+        ru = "Ваши отношения с фракцией определяют, будут ли они сражаться с вами или мирно иметь дело, их готовность нанимать вас на контракты, а также цены, которые они вам предлагают, и количество новобранцев, доступных вам в их поселениях.\n\nОтношения растут при успешной работе на фракции и падают при невыполнении обязательств, предательстве или нападении на них. Со временем отношения медленно стремятся обратно к нейтральным."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "A mercenary company has to carry a lot of equipment and supplies. By using carts and wagons, you can expand your available inventory space and carry even more."
-        ru = ""
+        ru = "Наёмной компании приходится перевозить немало снаряжения и припасов. Используя телеги и повозки, вы можете расширить доступное место в инвентаре и перевозить ещё больше."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
-        // text = ::Const.Strings.InventoryUpgradeHeader[::World.Retinue.getInventoryUpgrades()] + " for [img]gfx/ui/tooltips/money.png[/img]" + ::Const.Strings.InventoryUpgradeCosts[::World.Retinue.getInventoryUpgrades()]
         mode = "pattern"
-        en = "<::Const.Strings.InventoryUpgradeHeader[::World.Retinue.getInventoryUpgrades()]> for [img]gfx/ui/tooltips/money.png[/img]<::Const.Strings.InventoryUpgradeCosts[::World.Retinue.getInventoryUpgrades()]>"
-        ru = ""
+        en = "<name:str> for [img]gfx/ui/tooltips/money.png[/img]<cost:int>"
+        ru = "<name> за [img]gfx/ui/tooltips/money.png[/img]<cost>"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "The free Lindwurm DLC adds a challenging new beast, a new player banner, as well as a new famed armor, helmet and shield. "
-        ru = ""
+        ru = "Бесплатное DLC 'Линдвурм' добавляет нового опасного зверя, новый баннер игрока, а также новые прославленные броню, шлем и щит. "
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData
     {
         en = "\n\n[color=%positive%]This DLC has been installed.[/color]"
-        ru = ""
+        ru = "\n\n[color=%positive%]Это DLC установлено.[/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData
     {
         en = "\n\n[color=%negative%]This DLC is missing. It's available for free on Steam and GOG! ALL DLC IS NEEDED TO PLAY LEGENDS![/color]"
-        ru = ""
+        ru = "\n\n[color=%negative%]Это DLC отсутствует. Оно доступно бесплатно в Steam и GOG! ДЛЯ ИГРЫ В LEGENDS НУЖНЫ ВСЕ DLC![/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         en = "Open store page in browser"
-        ru = ""
+        ru = "Открыть страницу магазина в браузере"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Beasts & Exploration"
-        ru = ""
+        ru = "Звери и исследования"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "The Beasts & Exploration DLC adds a variety of new beasts roaming the wilds, a new crafting system to create items from trophies, legendary locations with unique rewards to discover, many new contracts and events, a new system of armor attachments, new weapons, armor and usable items, and more. Legends will not work without this DLC"
-        ru = ""
+        ru = "DLC 'Звери и исследования' добавляет множество новых зверей, бродящих по диким землям, новую систему ремесла для создания предметов из трофеев, легендарные места с уникальными наградами, множество новых контрактов и событий, новую систему улучшений брони, новое оружие, броню и используемые предметы и многое другое. Legends не будет работать без этого DLC"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData
     {
         en = "\n\n[color=%negative%]This DLC is missing. It's available for purchase on Steam and GOG! ALL DLC IS NEEDED TO PLAY LEGENDS![/color]"
-        ru = ""
+        ru = "\n\n[color=%negative%]Это DLC отсутствует. Его можно приобрести в Steam и GOG! ДЛЯ ИГРЫ В LEGENDS НУЖНЫ ВСЕ DLC![/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Show only items that are currently equipped."
-        ru = ""
+        ru = "Показывать только предметы, которые сейчас экипированы."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Assign All"
-        ru = ""
+        ru = "Назначить все"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Add all equipment to the repair queue."
-        ru = ""
+        ru = "Добавить всё снаряжение в очередь ремонта."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Remove all"
-        ru = ""
+        ru = "Убрать все"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Remove all equipment from the repair queue."
-        ru = ""
+        ru = "Убрать всё снаряжение из очереди ремонта."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Add all equipment to the salvage queue."
-        ru = ""
+        ru = "Добавить всё снаряжение в очередь разборки."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Remove all equipment from the salvage queue."
-        ru = ""
+        ru = "Убрать всё снаряжение из очереди разборки."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
-        // local desc = "Number of tools that will be salvaged from selected equipment. " + tent.getConversionRate() + " points of item condition equals 1 tool. Once a tools condition reaches zero it will be destroyed.";
         mode = "pattern"
-        en = "Number of tools that will be salvaged from selected equipment. <tent.getConversionRate()> points of item condition equals 1 tool. Once a tools condition reaches zero it will be destroyed."
-        ru = ""
+        en = "Number of tools that will be salvaged from selected equipment. <rate:str> points of item condition equals 1 tool. Once a tools condition reaches zero it will be destroyed."
+        ru = "Количество инструментов, которое будет получено при разборке выбранного снаряжения. <rate> единиц прочности предмета равно 1 инструменту. Когда прочность инструмента достигает нуля, он разрушается."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Tools Produced"
-        ru = ""
+        ru = "Полученные инструменты"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Number of people assigned to repair duty. The more assigned, the quicker equipment can be salvaged."
-        ru = ""
+        ru = "Количество людей, назначенных на разборку. Чем больше назначено, тем быстрее можно разобрать снаряжение."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Total number of hours required to salvage all the queued equipment. Assign more people to this task to decrease the amount of time required. Some backgrounds are quicker than others!"
-        ru = ""
+        ru = "Общее количество часов, необходимое для разборки всего снаряжения в очереди. Назначьте на эту задачу больше людей, чтобы сократить требуемое время. Некоторые предыстории работают быстрее других!"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Number of people assigned to crafting duty. The more assigned, the quicker items can be crafted."
-        ru = ""
+        ru = "Количество людей, назначенных на изготовление. Чем больше назначено, тем быстрее можно изготовлять предметы."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Total number of hours required to craft all the queued items. Assign more people to this task to decrease the amout of time required. Some backgrounds are quicker than others!"
-        ru = ""
+        ru = "Общее количество часов, необходимое для изготовления всех предметов в очереди. Назначьте на эту задачу больше людей, чтобы сократить требуемое время. Некоторые предыстории работают быстрее других!"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Continuously Craft"
-        ru = ""
+        ru = "Непрерывное изготовление"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Sets this item to be crafted repeatedly as long as there are enough ingredients."
-        ru = ""
+        ru = "Настраивает этот предмет на повторное изготовление, пока хватает ингредиентов."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Medicine on hand to heal injuries. Medicine can be purchased in towns or can foraged for while camping "
-        ru = ""
+        ru = "Лекарства для лечения травм. Лекарства можно купить в городах или собрать на привале "
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
-    {
-        // desc = desc + ("  You can carry " + ::World.Assets.getMaxMedicine() + " units at most.");
-        mode = "pattern"
-        en = "<desc>  You can carry <::World.Assets.getMaxMedicine()> units at most."
-        ru = ""
-    }
+    // en = "<desc>  You can carry <::World.Assets.getMaxMedicine()> units at most."  // дубль правила '<desc:str>  You can carry <max:int> units at most.' (тот же формат строки)
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Quantity of Medicine required to treat selected injuries."
-        ru = ""
+        ru = "Количество лекарств, необходимое для лечения выбранных травм."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Required Medicine"
-        ru = ""
+        ru = "Необходимые лекарства"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Number of people assigned to tent duty. The more assigned, the quicker injuries can be treated."
-        ru = ""
+        ru = "Количество людей, назначенных на работу в лазарете. Чем больше назначено, тем быстрее лечатся травмы."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
-        // text = "Total treatment modifier is [color=%positive%]" + repair.Craft + " units per hour[/color]"
         mode = "pattern"
-        en = "Total treatment modifier is [color=%positive%]<repair.Craft> units per hour[/color]"
-        ru = ""
+        en = "Total treatment modifier is [color=%positive%]<craft:str> units per hour[/color]"
+        ru = "Общий модификатор лечения: [color=%positive%]<craft> единиц в час[/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
         en = "Total number of hours required to treat all the selected injuries. Assign more people to this task to decrease the amount of time required. Some backgrounds are better than others!"
-        ru = ""
+        ru = "Общее количество часов, необходимое для лечения всех выбранных травм. Назначьте на эту задачу больше людей, чтобы сократить требуемое время. Некоторые предыстории справляются лучше других!"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Intensive Care"
-        ru = ""
+        ru = "Интенсивная терапия"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Allow the usage of extra medical attention to heal faster at the cost of additional medicine supplies. Requires the Surgeon Table upgrade."
-        ru = ""
+        ru = "Позволяет уделять дополнительное медицинское внимание, чтобы лечить быстрее, ценой дополнительного расхода лекарств. Требует улучшения 'Хирургический стол'."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Camp"
-        ru = ""
+        ru = "Лагерь"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
         en = "Setup camp."
-        ru = ""
+        ru = "Разбить лагерь."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Warriors of the North"
-        ru = ""
+        ru = "Воины Севера"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "The Warriors of the North DLC adds a new human faction of northern barbarians with their own fighting style and equipment, different starting scenarios for your company, new nordic and rus inspired equipment, as well as new contracts and events."
-        ru = ""
+        ru = "DLC 'Воины Севера' добавляет новую человеческую фракцию северных варваров с собственным боевым стилем и снаряжением, разные стартовые сценарии для вашей компании, новое снаряжение в скандинавском и древнерусском стиле, а также новые контракты и события."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Blazing Deserts"
-        ru = ""
+        ru = "Пылающие пустыни"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "The Blazing Deserts DLC adds a new desert region to the south inspired by medieval Arabic and Persian cultures, a new late game crisis involving a holy war, a retinue of non-combat followers with which to customize your company, alchemical contraptions and primitive firearms, new human and beastly opponents, new contracts and events, and more."
-        ru = ""
+        ru = "DLC 'Пылающие пустыни' добавляет новый пустынный регион на юге, вдохновлённый средневековыми арабской и персидской культурами, новый кризис поздней игры, связанный со священной войной, свиту небоевых спутников для настройки вашей компании, алхимические устройства и примитивное огнестрельное оружие, новых человеческих и звериных противников, новые контракты и события и многое другое."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "Of Flesh and Faith"
-        ru = ""
+        ru = "Плоть и вера"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {
         en = "The free Of Flesh and Faith DLC adds two new and very unique origins for you to play as: The Anatomists and the Oathtakers. In addition, there's two new banners, new equipment, new backgrounds to hire and lots of new events."
-        ru = ""
+        ru = "Бесплатное DLC 'Плоть и вера' добавляет два новых и очень необычных происхождения для игры: Анатомы и Клятвенники. Кроме того, в нём два новых баннера, новое снаряжение, новые предыстории для найма и множество новых событий."
     }
     // context: tooltip_events.o.onQuerySkillTooltipData.tooltip.text
     {
-        // text = "Switch to " + item.getName()
         mode = "pattern"
-        en = "Switch to <item.getName()>"
-        ru = ""
+        en = "Switch to <item:str>"
+        ru = "Переключиться на <item>"
     }
     // context: tooltip_events.o.onQuerySkillTooltipData.tooltip.text
     {
         en = "Quickly switch to another item from your bag"
-        ru = ""
+        ru = "Быстро переключиться на другой предмет из вашей сумки"
     }
     // context: tooltip_events.o.onQuerySkillTooltipData.tooltip.text
     {
-        // text = "Costs [b][color=%positive%] " + entity.getItems().getActionCost(currentItem != null ? [
-        //  currentItem,
-        //  item
-        // ] : [
-        //  item
-        // ]) + "[/color][/b] AP to switch"
         mode = "pattern"
-        en = "Costs [b][color=%positive%] <entity.getItems().getActionCost([currentItem, item])>[/color][/b] AP to switch"
-        ru = ""
+        en = "Costs [b][color=%positive%] <cost:int>[/color][/b] AP to switch"
+        ru = "Переключение стоит [b][color=%positive%] <cost>[/color][/b] ОД"
     }
     // context: tooltip_events.o.onQuerySkillTooltipData.tooltip.text
     // en = "Costs [b][color=%positive%] <entity.getItems().getActionCost([item])>[/color][/b] AP to switch"  // ключ шаблона/цвета
     // context: tooltip_events.o.onQueryFollowerTooltipData.ret.text
     {
         en = "Free Space"
-        ru = ""
+        ru = "Свободное место"
     }
     // context: tooltip_events.o.onQueryFollowerTooltipData.ret.text
     {
         en = "There's space here to buy more equipment for your company specialists to use."
-        ru = ""
+        ru = "Здесь есть место, чтобы купить больше снаряжения для специалистов вашей компании."
     }
     // context: tooltip_events.o.onQueryFollowerTooltipData.ret.text
     {
         en = "Buy Equipment"
-        ru = ""
+        ru = "Купить снаряжение"
     }
     // FILE: mod_legends\hooks\ui\screens\world\modules\topbar\world_screen_topbar_daytime_module.nut
     // context: world_screen_topbar_daytime_module.o.showMessage._primary
@@ -106600,6 +106413,18 @@ local pairs = [
     {
         en = "Salvage equipment to produce tools in order left to right, top to bottom. Assign workers in the commanders tent."
         ru = ""
+    }
+    // context: tooltip_events.o.general_queryUIElementTooltipData.desc (helper: склейка описания Supplies)
+    {
+        mode = "pattern"
+        en = "<desc:str>\n\nItems can be repaired while camping or out in the open. However, in that case, only one item can be repaired at a time per bro.\n\nYou can carry [color=%positive%]<max:int>[/color] units at most.\n\nTool efficiency when repairing damaged items may be increased by recruiting specialized backgrounds. Tool efficiency is capped at [color=%negative%]50%[/color]."
+        ru = "<desc:t>\n\nПредметы можно ремонтировать на привале или под открытым небом. Однако в этом случае каждый боец может ремонтировать только один предмет за раз.\n\nВы можете нести не более [color=%positive%]<max>[/color] единиц.\n\nЭффективность инструментов при ремонте повреждённых предметов можно повысить, нанимая специализированные предыстории. Эффективность инструментов ограничена [color=%negative%]50%[/color]."
+    }
+    // context: tooltip_events.o.general_queryUIElementTooltipData.desc (helper: склейка описания Medical Supplies)
+    {
+        mode = "pattern"
+        en = "<desc:str>\n\nHealing up all your fighters will take between [color=%positive%]<daysMin:int>[/color] and [color=%positive%]<daysMax:int>[/color] days and requires between <c1:tag><mmin:int>[/color] and <c2:tag><mmax:int>[/color] Medical Supplies."
+        ru = "<desc:t>\n\nИсцеление всех ваших бойцов займёт от [color=%positive%]<daysMin>[/color] до [color=%positive%]<daysMax>[/color] дней и потребует от <c1><mmin>[/color] до <c2><mmax>[/color] медицинских припасов."
     }
 ]
 ::Rosetta.add(rosetta, pairs);
