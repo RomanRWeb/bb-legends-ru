@@ -102769,1056 +102769,981 @@ local pairs = [
     // context: legend_headache_effect.create.m.Description
     {
         en = "Not so loud! This character suffers a serious headache."
-        ru = ""
+        ru = "Не так громко! Этот персонаж страдает от сильной головной боли."
     }
     // context: legend_headache_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-15%[/color] Resolve"
-        ru = ""
+        ru = "[color=%negative%]-15%[/color] к решимости"
     }
     // context: legend_headache_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-15%[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%negative%]-15%[/color] к навыку ближнего боя"
     }
     // context: legend_headache_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-15%[/color] Ranged Skill"
-        ru = ""
+        ru = "[color=%negative%]-15%[/color] к навыку дальнего боя"
     }
     // context: legend_headache_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-15%[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%negative%]-15%[/color] к защите в ближнем бою"
     }
     // context: legend_headache_effect.getTooltip.ret.text
     {
         en = "[color=%negative%]-15%[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%negative%]-15%[/color] к защите в дальнем бою"
     }
     // context: legend_headache_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%negative%]-15%[/color] " + ::Legends.Text.inlineIcons(["melee_skill", "ranged_skill", "melee_defense", "ranged_defense", "initiative", "bravery"]);
         mode = "pattern"
-        en = "[color=%negative%]-15%[/color] <::Legends.Text.inlineIcons([melee_skill, ranged_skill, melee_defense, ranged_defense, initiative, bravery])>"
-        ru = ""
+        en = "[color=%negative%]-15%[/color] <debuff_icons:str>"
+        ru = "[color=%negative%]-15%[/color] <debuff_icons>"
     }
     // FILE: scripts\skills\effects_world\legend_irritable_effect.nut
     // context: legend_irritable_effect.create.m.Description
     {
         en = "Repeated attempts to study have made this character more than irritable. The negative effects will disappear by the next day, but this effect is not treatable and prevents the character from reading books and scrolls."
-        ru = ""
+        ru = "Повторные попытки учёбы довели этого персонажа до крайней раздражительности. Негативные эффекты исчезнут к следующему дню, но этот эффект не поддаётся лечению и не позволяет персонажу читать книги и свитки."
     }
     // context: legend_irritable_effect.getTooltip.ret.text
     {
-        // text = "Will recover in " + this.m.HealingTime + " days"
         mode = "pattern"
-        en = "Will recover in <this.m.HealingTime> days"
-        ru = ""
+        en = "Will recover in <days:int> days"
+        ru = "Пройдёт через <days> дн."
     }
     // FILE: scripts\skills\effects_world\legend_well_tended_effect.nut
     // context: legend_well_tended_effect.create.m.Description
     {
         en = "This mercenary has been tended at a temple, and is feeling much more capable thanks to well treated wounds and some rest."
-        ru = ""
+        ru = "Этот наёмник получил лечение в храме и чувствует себя гораздо бодрее благодаря хорошо обработанным ранам и отдыху."
     }
     // context: legend_well_tended_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+5%[/color] Health"
-        ru = ""
+        ru = "[color=%positive%]+5%[/color] ОЗ"
     }
     // context: legend_well_tended_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+3%[/color] Fatigue"
-        ru = ""
+        ru = "[color=%positive%]+3%[/color] к выносливости"
     }
     // context: legend_well_tended_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+5%[/color] Melee skill"
-        ru = ""
+        ru = "[color=%positive%]+5%[/color] к навыку ближнего боя"
     }
     // context: legend_well_tended_effect.getTooltip.ret.text
     {
         en = "[color=%positive%]+5%[/color] Ranged skill"
-        ru = ""
+        ru = "[color=%positive%]+5%[/color] к навыку дальнего боя"
     }
     // context: legend_well_tended_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%positive%]+5%[/color] " + ::Legends.Text.inlineIcons(["health", "melee_skill", "ranged_skill"]) + ", [color=%positive%]+3%[/color] " + ::Legends.Text.inlineIcons("fatigue") + ", [color=%positive%]+5[/color] " + ::Legends.Text.inlineIcons("bravery");
         mode = "pattern"
-        en = "[color=%positive%]+5%[/color] <::Legends.Text.inlineIcons([health, melee_skill, ranged_skill])>, [color=%positive%]+3%[/color] <::Legends.Text.inlineIcons(fatigue)>, [color=%positive%]+5[/color] <::Legends.Text.inlineIcons(bravery)>"
-        ru = ""
+        en = "[color=%positive%]+5%[/color] <icons:str>, [color=%positive%]+3%[/color] <fatigue_icon:str>, [color=%positive%]+5[/color] <bravery_icon:str>"
+        ru = "[color=%positive%]+5%[/color] <icons>, [color=%positive%]+3%[/color] <fatigue_icon>, [color=%positive%]+5[/color] <bravery_icon>"
     }
     // FILE: scripts\skills\injury_permanent\legend_burned_injury.nut
     // context: legend_burned_injury.create.m.Name
     {
         en = "Burned"
-        ru = ""
+        ru = "Обожжён"
     }
     // context: legend_burned_injury.create.m.Description
     {
         en = "Horribly burned and disfigured. Got too close to the fire. Defense and Attack skills all reduced by 10%, but the sight of it strikes fear into all enemies"
-        ru = ""
+        ru = "Ужасно обожжён и обезображен. Слишком близко подошёл к огню. Все навыки защиты и атаки снижены на 10%, но один его вид вселяет страх во всех врагов."
     }
     // context: legend_burned_injury.getTooltip.ret.text
     {
         en = "[color=%negative%]-10%[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] к навыку ближнего боя"
     }
     // context: legend_burned_injury.getTooltip.ret.text
     {
         en = "Reduces the Resolve of any opponent engaged in melee by [color=%negative%]-10[/color]"
-        ru = ""
+        ru = "Снижает решимость любого противника, находящегося в ближнем бою, на [color=%negative%]-10[/color]"
     }
     // context: legend_burned_injury.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%negative%]-10%[/color] " + ::Legends.Text.inlineIcons(["melee_skill", "ranged_skill", "melee_defense", "ranged_defense"]) + ", [color=%negative%]-1[/color] " + ::Legends.Text.inlineIcons("vision") + ", [color=%negative%]-10[/color] " + ::Legends.Text.inlineIcons("bravery") + " of surrounding enemies";
         mode = "pattern"
-        en = "[color=%negative%]-10%[/color] <::Legends.Text.inlineIcons([melee_skill, ranged_skill, melee_defense, ranged_defense])>, [color=%negative%]-1[/color] <::Legends.Text.inlineIcons(vision)>, [color=%negative%]-10[/color] <::Legends.Text.inlineIcons(bravery)> of surrounding enemies"
-        ru = ""
+        en = "[color=%negative%]-10%[/color] <icons:str>, [color=%negative%]-1[/color] <vision_icon:str>, [color=%negative%]-10[/color] <bravery_icon:str> of surrounding enemies"
+        ru = "[color=%negative%]-10%[/color] <icons>, [color=%negative%]-1[/color] <vision_icon>, [color=%negative%]-10[/color] <bravery_icon> у окружающих врагов"
     }
     // FILE: scripts\skills\injury_permanent\legend_infected_injury.nut
     // context: legend_infected_injury.create.m.Name
     {
         en = "Vermesthrope"
-        ru = ""
+        ru = "Верместроф"
     }
     // context: legend_infected_injury.create.m.Description
     {
         en = "This character is cursed with vermesthropy and will transform into a rat, dropping all gear and attacking wildly unless controlled."
-        ru = ""
+        ru = "Этот персонаж проклят верместрофией и превратится в крысу, сбросив всё снаряжение и нападая без разбора, если его не контролировать."
     }
     // context: legend_infected_injury.getTooltip.ret.text
     {
         en = "The infection has unlocked a new set of perks which help manage the disease. These perks will give you control over their transformations, and let them wield weapons and armor while transformed."
-        ru = ""
+        ru = "Инфекция открыла новый набор навыков, помогающих держать болезнь под контролем. Эти навыки дадут вам власть над его превращениями и позволят ему пользоваться оружием и бронёй во время превращения."
     }
     // context: legend_infected_injury.getTooltip.ret.push().text
     {
         en = "10% chance to transform per turn during battle in daylight."
-        ru = ""
+        ru = "10% шанс превращения за ход в бою днём."
     }
     // context: legend_infected_injury.getTooltip.ret.push().text
     {
         en = "20% chance to transform per turn during battle at night."
-        ru = ""
+        ru = "20% шанс превращения за ход в бою ночью."
     }
     // context: legend_infected_injury.getTooltip.ret.push().text
     {
         en = "it is currently a full moon, the transformation will happen during any battle tonight"
-        ru = ""
+        ru = "сейчас полнолуние, превращение случится в любом бою этой ночью"
     }
     // FILE: scripts\skills\injury_permanent\legend_scarred_injury.nut
     // context: legend_scarred_injury.create.m.Name
     {
         en = "Scarred"
-        ru = ""
+        ru = "Со шрамами"
     }
     // context: legend_scarred_injury.create.m.Description
     {
         en = "A blade to the face. Scarred and battle hardened"
-        ru = ""
+        ru = "Клинок в лицо. Со шрамами и боевой закалкой."
     }
     // context: legend_scarred_injury.getTooltip.ret.text
     {
         en = "[color=%negative%]-10%[/color] Hitpoints"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] ОЗ"
     }
     // context: legend_scarred_injury.getTooltip.ret.text
     {
         en = "[color=%negative%]-10%[/color] Max Fatigue"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] к выносливости"
     }
     // context: legend_scarred_injury.getTooltip.ret.text
     {
         en = "Has a [color=%positive%]75%[/color] chance to survive if struck down and not killed by a fatality"
-        ru = ""
+        ru = "Имеет [color=%positive%]75%[/color] шанс выжить, будучи поверженным, но не убитым насмерть"
     }
     // context: legend_scarred_injury.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%negative%]-10%[/color] " + ::Legends.Text.inlineIcons(["health", "fatigue"]);
         mode = "pattern"
-        en = "[color=%negative%]-10%[/color] <::Legends.Text.inlineIcons([health, fatigue])>"
-        ru = ""
+        en = "[color=%negative%]-10%[/color] <icons:str>"
+        ru = "[color=%negative%]-10%[/color] <icons>"
     }
     // FILE: scripts\skills\perks\perk_legend_ambidextrous.nut
     // context: perk_legend_ambidextrous.getTooltip.ret.text
     {
         en = "Fluid"
-        ru = ""
+        ru = "Плавность"
     }
     // context: perk_legend_ambidextrous.getTooltip.ret.text
     {
         en = "Fluid like water!\n\nThis character will follow up any attack with a punch from their off hand!"
-        ru = ""
+        ru = "Плавен, как вода!\n\nЭтот персонаж после каждой атаки будет бить второй рукой!"
     }
     // context: perk_legend_ambidextrous.getTooltip.ret.text
     {
         en = "Will follow up any attack with a punch from their off hand"
-        ru = ""
+        ru = "После каждой атаки бьёт второй рукой"
     }
     // context: perk_legend_ambidextrous.getTooltip.ret.extend().text
     {
         en = "[color=%positive%]+5[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к навыку ближнего боя"
     }
     // context: perk_legend_ambidextrous.getActorHoverTooltip.result
     {
         en = "Follows up attacks with off-hand"
-        ru = ""
+        ru = "Добивает атаки второй рукой"
     }
     // FILE: scripts\skills\perks\perk_legend_anchor.nut
     // context: perk_legend_anchor.getDescription
     {
         en = "Hold your ground!"
-        ru = ""
+        ru = "Держи позицию!"
     }
     // context: perk_legend_anchor.getTooltip.text
     {
-        // text = "[color=%positive%]+" + (this.m.Bonuses[this.m.Stacks]) + "[/color] Melee Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Bonuses[this.m.Stacks]>[/color] Melee Skill"
-        ru = ""
+        en = "[color=%positive%]+<anchor_bonus:int>[/color] Melee Skill"
+        ru = "[color=%positive%]+<anchor_bonus>[/color] к навыку ближнего боя"
     }
     // context: perk_legend_anchor.getTooltip.text
     {
-        // text = "[color=%positive%]+" + (this.m.Bonuses[this.m.Stacks]) + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Bonuses[this.m.Stacks]>[/color] Ranged Skill"
-        ru = ""
+        en = "[color=%positive%]+<anchor_bonus:int>[/color] Ranged Skill"
+        ru = "[color=%positive%]+<anchor_bonus>[/color] к навыку дальнего боя"
     }
     // context: perk_legend_anchor.getTooltip.text
     {
-        // text = "[color=%positive%]+" + (this.m.Bonuses[this.m.Stacks]) + "[/color]Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Bonuses[this.m.Stacks]>[/color]Melee Defense"
-        ru = ""
+        en = "[color=%positive%]+<anchor_bonus:int>[/color]Melee Defense"
+        ru = "[color=%positive%]+<anchor_bonus>[/color] к защите в ближнем бою"
     }
     // context: perk_legend_anchor.getTooltip.text
     {
         en = "If you would get Staggered instead remove a stack of Anchor"
-        ru = ""
+        ru = "Если вы должны получить 'Пошатнулся', вместо этого снимите один заряд 'Якоря'."
     }
     // FILE: scripts\skills\perks\perk_legend_athlete.nut
     // context: perk_legend_athlete.getDynamicTooltip.text
     {
-        // text = "[color=%positive%]" + ::Math.round(this.getBonus(_actor) * 100) + "%[/color] Fatigue cost multiplier"
         mode = "pattern"
-        en = "[color=%positive%]<::Math.round(this.getBonus(_actor)*100)>%[/color] Fatigue cost multiplier"
-        ru = ""
+        en = "[color=%positive%]<value:int>%[/color] Fatigue cost multiplier"
+        ru = "[color=%positive%]<value>%[/color] множитель затрат выносливости"
     }
     // FILE: scripts\skills\perks\perk_legend_back_to_basics.nut
     // context: perk_legend_back_to_basics.create.m.Description
     {
         en = "Years of practice lead this character to fall back to %their% instincts and basic training under extreme stress."
-        ru = ""
+        ru = "Годы практики заставляют этого персонажа под крайним давлением полагаться на инстинкты и базовую выучку."
     }
     // context: perk_legend_back_to_basics.getTooltip.tooltip.push().text
     {
-        // text = "Gaining an additional [color=%positive%]" + this.m.Stacks * 5 + "[/color] melee defense."
         mode = "pattern"
-        en = "Gaining an additional [color=%positive%]<this.m.Stacks*5>[/color] melee defense."
-        ru = ""
+        en = "Gaining an additional [color=%positive%]<bonus:int>[/color] melee defense."
+        ru = "Получаете дополнительно [color=%positive%]<bonus>[/color] к защите в ближнем бою."
     }
     // context: perk_legend_back_to_basics.getTooltip.tooltip.push().text
     {
         en = "If this character take damage, they have a chance to rally. The chance is equal to half their resolve."
-        ru = ""
+        ru = "Если этот персонаж получает урон, у него есть шанс сплотиться. Шанс равен половине его решимости."
     }
     // FILE: scripts\skills\perks\perk_legend_backswing.nut
     // context: perk_legend_backswing.getDescription
     {
         en = "Use your built up inertia to wreak havoc on the next swing."
-        ru = ""
+        ru = "Используйте накопленную инерцию, чтобы следующий взмах устроил разгром."
     }
     // FILE: scripts\skills\perks\perk_legend_balance.nut
     // context: perk_legend_balance.create.m.Description
     {
         en = "%name% gains increased Melee and Ranged defense by balancing %their% armor weight."
-        ru = ""
+        ru = "%name% получает повышенную защиту в ближнем и дальнем бою, уравновешивая вес своих доспехов."
     }
     // context: perk_legend_balance.getTooltip.text
     {
-        // text = "[color=%positive%]+" + (::Math.max(0, this.m.BonusMax - bonus)) + "[/color] Ranged Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<::Math.max(0, this.m.BonusMax-bonus)>[/color] Ranged Defense"
-        ru = ""
+        en = "[color=%positive%]+<balance_bonus:int>[/color] Ranged Defense"
+        ru = "[color=%positive%]+<balance_bonus>[/color] к защите в дальнем бою"
     }
     // FILE: scripts\skills\perks\perk_legend_barrage.nut
     // context: perk_legend_barrage.onTargetHit.grantEffect()
     {
         en = "debilitated"
-        ru = ""
+        ru = "ослабленным"
     }
     // context: perk_legend_barrage.onTargetHit.grantEffect()
     {
         en = "baffled"
-        ru = ""
+        ru = "озадаченным"
     }
     // context: perk_legend_barrage.onTargetHit.grantEffect()
     {
         en = "shellshocked"
-        ru = ""
+        ru = "контуженным"
     }
     // context: perk_legend_barrage.grantEffect.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_user) + " struck a hit that leaves " + ::Const.UI.getColorizedEntityName(_targetEntity) + " " + _string);
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_user)> struck a hit that leaves <::Const.UI.getColorizedEntityName(_targetEntity)> <_string>"
-        ru = ""
+        en = "<user:str_tag> struck a hit that leaves <target:str_tag> <adjective:word>"
+        ru = "<user> наносит удар, оставляя <target> <adjective>"
     }
     // FILE: scripts\skills\perks\perk_legend_blend_in.nut
     // context: perk_legend_blend_in.getDescription
     {
         en = "Hold yourself in a way that makes you seem more trouble than its worth, lean into trees, place objects between you and an enemy, and hide behind allies."
-        ru = ""
+        ru = "Держись так, чтобы казаться противнику не стоящей хлопот целью: прижимайся к деревьям, ставь предметы между собой и врагом и прячься за союзниками."
     }
     // context: perk_legend_blend_in.getTooltip.tooltip.text
     {
         en = "[color=%positive%]+3[/color] Melee Defense."
-        ru = ""
+        ru = "[color=%positive%]+3[/color] к защите в ближнем бою."
     }
     // context: perk_legend_blend_in.getTooltip.tooltip.text
     {
         en = "[color=%positive%]+5[/color] Ranged Defense."
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к защите в дальнем бою."
     }
     // context: perk_legend_blend_in.getActorHoverTooltip
     {
-        // return "[color=%positive%]+3[/color] " + ::Legends.Text.inlineIcons("melee_defense") + ", [color=%positive%]+5[/color] " + ::Legends.Text.inlineIcons("ranged_defense") + ", less likely to get attacked";
         mode = "pattern"
-        en = "[color=%positive%]+3[/color] <::Legends.Text.inlineIcons(melee_defense)>, [color=%positive%]+5[/color] <::Legends.Text.inlineIcons(ranged_defense)>, less likely to get attacked"
-        ru = ""
+        en = "[color=%positive%]+3[/color] <md_icon:str>, [color=%positive%]+5[/color] <rd_icon:str>, less likely to get attacked"
+        ru = "[color=%positive%]+3[/color] <md_icon>, [color=%positive%]+5[/color] <rd_icon>, реже подвергается атакам"
     }
     // FILE: scripts\skills\perks\perk_legend_bloodbath.nut
     // context: perk_legend_bloodbath.getTooltip.tooltip.extend().text
     {
-        // text = "Gain an additional [color=%positive%]+" + count + "[/color] Melee Skill"
         mode = "pattern"
-        en = "Gain an additional [color=%positive%]+<count>[/color] Melee Skill"
-        ru = ""
+        en = "Gain an additional [color=%positive%]+<count:int>[/color] Melee Skill"
+        ru = "Получаете дополнительно [color=%positive%]+<count>[/color] к навыку ближнего боя"
     }
     // context: perk_legend_bloodbath.getTooltip.tooltip.extend().text
     {
-        // text = "Gain an additional [color=%positive%]+" + count + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "Gain an additional [color=%positive%]+<count>[/color] Ranged Skill"
-        ru = ""
+        en = "Gain an additional [color=%positive%]+<count:int>[/color] Ranged Skill"
+        ru = "Получаете дополнительно [color=%positive%]+<count>[/color] к навыку дальнего боя"
     }
     // context: perk_legend_bloodbath.getTooltip.tooltip.extend().text
     {
-        // text = "Gain an additional [color=%positive%]+" + count + "[/color] Resolve"
         mode = "pattern"
-        en = "Gain an additional [color=%positive%]+<count>[/color] Resolve"
-        ru = ""
+        en = "Gain an additional [color=%positive%]+<count:int>[/color] Resolve"
+        ru = "Получаете дополнительно [color=%positive%]+<count>[/color] к решимости"
     }
     // context: perk_legend_bloodbath.getTooltip.tooltip.extend().text
     {
-        // text = "[color=%positive%]+" + ::Math.min(count, 5) + "[/color] Fatigue Recovery per turn"
         mode = "pattern"
-        en = "[color=%positive%]+<::Math.min(count, 5)>[/color] Fatigue Recovery per turn"
-        ru = ""
+        en = "[color=%positive%]+<value:int>[/color] Fatigue Recovery per turn"
+        ru = "[color=%positive%]+<value>[/color] к восстановлению выносливости за ход"
     }
     // context: perk_legend_bloodbath.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%positive%]+" + bonus + "[/color] " + ::Legends.Text.inlineIcons("melee_skill") + ::Legends.Text.inlineIcons("ranged_skill") + ::Legends.Text.inlineIcons("bravery") + ", [color=%positive%]+" + ::Math.min(5, bonus) + "[/color] " + ::Legends.Text.inlineIcons("fatigue_recovery_up");
         mode = "pattern"
-        en = "[color=%positive%]+<bonus>[/color] <::Legends.Text.inlineIcons(melee_skill) + ::Legends.Text.inlineIcons(ranged_skill) + ::Legends.Text.inlineIcons(bravery)>, [color=%positive%]+<::Math.min(5, bonus)>[/color] <::Legends.Text.inlineIcons(fatigue_recovery_up)>"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] <skill_icons:str>, [color=%positive%]+<recovery_bonus:int>[/color] <recovery_icon:str>"
+        ru = "[color=%positive%]+<bonus>[/color] <skill_icons>, [color=%positive%]+<recovery_bonus>[/color] <recovery_icon>"
     }
     // FILE: scripts\skills\perks\perk_legend_clarity.nut
     // context: perk_legend_clarity.create.m.Description
     {
         en = "A well honed mind can perceive more in each moment, making time appear slower in key instants of need."
-        ru = ""
+        ru = "Хорошо отточенный разум способен воспринимать больше в каждый миг, отчего время в ключевые мгновения кажется медленнее."
     }
     // context: perk_legend_clarity.getTooltip.tooltip.extend().text
     {
         en = "[color=%positive%]+10%[/color] of any damage ignores armor"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] любого урона игнорируют броню"
     }
     // context: perk_legend_clarity.getTooltip.tooltip.extend().text
     {
-        // text = "Immune to being [color=%status%]Dazed[/color] or [color=%status%]Taunted[/color]"
         mode = "pattern"
         en = "Immune to being [color=%status%]Dazed[/color] or [color=%status%]Taunted[/color]"
-        ru = ""
+        ru = "Иммунитет к состояниям [color=%status%]Выбит дух[/color] и [color=%status%]Провокация[/color]"
     }
     // context: perk_legend_clarity.getActorHoverTooltip
     {
-        // return "[color=%positive%]+10%[/color] " + ::Legends.Text.inlineIcons("direct_damage") + ", immune to Daze and Taunt";
         mode = "pattern"
-        en = "[color=%positive%]+10%[/color] <::Legends.Text.inlineIcons(direct_damage)>, immune to Daze and Taunt"
-        ru = ""
+        en = "[color=%positive%]+10%[/color] <damage_icon:str>, immune to Daze and Taunt"
+        ru = "[color=%positive%]+10%[/color] <damage_icon>, иммунитет к состояниям 'Выбит дух' и 'Провокация'"
     }
     // FILE: scripts\skills\perks\perk_legend_feint.nut
     // context: perk_legend_feint.onTargetMissed.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " feinted " + ::Const.UI.getColorizedEntityName(_targetEntity) + " leaving them exposed!");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> feinted <::Const.UI.getColorizedEntityName(_targetEntity)> leaving them exposed!"
-        ru = ""
+        en = "<actor:str_tag> feinted <target:str_tag> leaving them exposed!"
+        ru = "<actor> обманывает <target> и оставляет без прикрытия!"
     }
     // FILE: scripts\skills\perks\perk_legend_grappler.nut
     // context: perk_legend_grappler.onAnySkillExecuted.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " has grappled " + ::Const.UI.getColorizedEntityName(_targetEntity) + " for two turns");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> has grappled <::Const.UI.getColorizedEntityName(_targetEntity)> for two turns"
-        ru = ""
+        en = "<actor:str_tag> has grappled <target:str_tag> for two turns"
+        ru = "<actor> захватывает <target> на два хода"
     }
     // FILE: scripts\skills\perks\perk_legend_heightened_reflexes.nut
     // context: perk_legend_heightened_reflexes.create.m.Description
     {
         en = "Everyone makes mistakes if you are quick enough."
-        ru = ""
+        ru = "Каждый ошибается, если ты достаточно быстр."
     }
     // context: perk_legend_heightened_reflexes.getDynamicTooltip.text
     {
-        // text = "[color=%positive%]+" + (this.getBonus(_actor) * 100) + "%[/color] Damage dealt"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus(_actor)*100>%[/color] Damage dealt"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>%[/color] Damage dealt"
+        ru = "[color=%positive%]+<bonus>%[/color] к наносимому урону"
     }
     // FILE: scripts\skills\perks\perk_legend_himshaw.nut
     // context: perk_legend_himshaw.getDynamicTooltip.tooltip.text
     {
-        // text = "[color=%positive%]" + this.getBonus(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Head), 0.1) + "[/color] Head Armor repaired at the start of the next day"
         mode = "pattern"
-        en = "[color=%positive%]<this.getBonus(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Head), 0.1)>[/color] Head Armor repaired at the start of the next day"
-        ru = ""
+        en = "[color=%positive%]<amount:int>[/color] Head Armor repaired at the start of the next day"
+        ru = "В начале следующего дня прочность шлема восстановится на [color=%positive%]<amount>[/color]"
     }
     // context: perk_legend_himshaw.getDynamicTooltip.tooltip.text
     {
-        // text = "[color=%positive%]" + this.getBonus(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Body), 0.1) + "[/color] Body Armor repaired at the start of the next day"
         mode = "pattern"
-        en = "[color=%positive%]<this.getBonus(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Body), 0.1)>[/color] Body Armor repaired at the start of the next day"
-        ru = ""
+        en = "[color=%positive%]<amount:int>[/color] Body Armor repaired at the start of the next day"
+        ru = "В начале следующего дня прочность доспеха восстановится на [color=%positive%]<amount>[/color]"
     }
     // context: perk_legend_himshaw.getDynamicTooltip.tooltip.extend().text
     {
-        // text = "[color=%positive%]" + this.getBonus(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Head), 0.2) + "[/color] Head Armor repaired at the end of combat"
         mode = "pattern"
-        en = "[color=%positive%]<this.getBonus(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Head), 0.2)>[/color] Head Armor repaired at the end of combat"
-        ru = ""
+        en = "[color=%positive%]<amount:int>[/color] Head Armor repaired at the end of combat"
+        ru = "В конце боя прочность шлема восстановится на [color=%positive%]<amount>[/color]"
     }
     // context: perk_legend_himshaw.getDynamicTooltip.tooltip.extend().text
     {
-        // text = "[color=%positive%]" + this.getBonus(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Body), 0.2) + "[/color] Body Armor repaired at the end of combat"
         mode = "pattern"
-        en = "[color=%positive%]<this.getBonus(_actor.getItems().getItemAtSlot(::Const.ItemSlot.Body), 0.2)>[/color] Body Armor repaired at the end of combat"
-        ru = ""
+        en = "[color=%positive%]<amount:int>[/color] Body Armor repaired at the end of combat"
+        ru = "В конце боя прочность доспеха восстановится на [color=%positive%]<amount>[/color]"
     }
     // context: perk_legend_himshaw.getDynamicTooltip.tooltip.push().text
     {
         en = "Already repaired after combat today"
-        ru = ""
+        ru = "Уже отремонтировано после сегодняшнего боя"
     }
     // FILE: scripts\skills\perks\perk_legend_immovable_object.nut
     // context: perk_legend_immovable_object.getDynamicTooltip.tooltip.text
     {
-        // text = "Current Weight: [color=%positive%]" + bonus * 10 + "[/color]"
         mode = "pattern"
-        en = "Current Weight: [color=%positive%]<bonus*10>[/color]"
-        ru = ""
+        en = "Current Weight: [color=%positive%]<weight:val>[/color]"
+        ru = "Текущий вес: [color=%positive%]<weight>[/color]"
     }
     // context: perk_legend_immovable_object.getDynamicTooltip.tooltip.text
     {
-        // text = "[color=%positive%]+" + ::Math.floor(bonus) + "[/color] Resolve"
         mode = "pattern"
-        en = "[color=%positive%]+<::Math.floor(bonus)>[/color] Resolve"
-        ru = ""
+        en = "[color=%positive%]+<bonus_resolve:int>[/color] Resolve"
+        ru = "[color=%positive%]+<bonus_resolve>[/color] к решимости"
     }
     // context: perk_legend_immovable_object.getDynamicTooltip.tooltip.text
     {
-        // text = "[color=%positive%]" + ::Math.round(100 * ((1.0 - 0.01 * bonus))) + "%[/color] Direct Damage received"
         mode = "pattern"
-        en = "[color=%positive%]<::Math.round(100*1.0-0.01*bonus)>%[/color] Direct Damage received"
-        ru = ""
+        en = "[color=%positive%]<percent:int>%[/color] Direct Damage received"
+        ru = "[color=%positive%]<percent>%[/color] к получаемому прямому урону"
     }
     // context: perk_legend_immovable_object.getDynamicTooltip.tooltip.push().text
     {
         en = "Incoming Stuns are reduced to Dazes"
-        ru = ""
+        ru = "Получаемое оглушение сменяется состоянием 'Выбит дух'"
     }
     // context: perk_legend_immovable_object.getDynamicTooltip.tooltip.push().text
     {
         en = "Immune to knockback and grab"
-        ru = ""
+        ru = "Иммунитет к отбрасыванию и захвату"
     }
     // FILE: scripts\skills\perks\perk_legend_in_the_zone.nut
     // context: perk_legend_in_the_zone.create.m.Description
     {
         en = "%name% utilizes %their% armor's blend of protection and mobility to deal increased damage and gain increased accuracy when foes miss attacks against %them%."
-        ru = ""
+        ru = "%name% использует удачное сочетание защиты и подвижности своих доспехов, чтобы наносить больше урона и повышать точность, когда враги промахиваются атаками."
     }
     // context: perk_legend_in_the_zone.getTooltip.tooltip.push().text
     {
-        // text = "+[color=%positive%]" + bonus + "%[/color] Melee Skill"
         mode = "pattern"
-        en = "+[color=%positive%]<bonus>%[/color] Melee Skill"
-        ru = ""
+        en = "+[color=%positive%]<bonus:str>%[/color] Melee Skill"
+        ru = "+[color=%positive%]<bonus>%[/color] к навыку ближнего боя"
     }
     // context: perk_legend_in_the_zone.getTooltip.tooltip.push().text
     {
-        // text = "+[color=%positive%]" + bonus + "%[/color] Melee Damage"
         mode = "pattern"
-        en = "+[color=%positive%]<bonus>%[/color] Melee Damage"
-        ru = ""
+        en = "+[color=%positive%]<bonus:str>%[/color] Melee Damage"
+        ru = "+[color=%positive%]<bonus>%[/color] к урону в ближнем бою"
     }
     // context: perk_legend_in_the_zone.getTooltip.tooltip.push().text
     {
         en = "The Melee Damage bonus will be [color=%positive%]doubled[/color] when engaged in melee"
-        ru = ""
+        ru = "Бонус к урону в ближнем бою [color=%positive%]удваивается[/color], когда персонаж участвует в ближнем бою."
     }
     // context: perk_legend_in_the_zone.getActorHoverTooltip
     {
-        // return "[color=%positive%]+" + this.getBonus() + "[/color] " + ::Legends.Text.inlineIcons("melee_skill") + "[color=%positive%]+" + this.getBonus() * 2 + "[/color] Melee " + ::Legends.Text.inlineIcons("damage_dealt");
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus()>[/color] <::Legends.Text.inlineIcons(melee_skill)>[color=%positive%]+<this.getBonus()*2>[/color] Melee <::Legends.Text.inlineIcons(damage_dealt)>"
-        ru = ""
+        en = "[color=%positive%]+<bonus:val>[/color] <skill_icon:str>[color=%positive%]+<double_bonus:val>[/color] Melee <damage_icon:str>"
+        ru = "[color=%positive%]+<bonus>[/color] <skill_icon>, [color=%positive%]+<double_bonus>[/color] к урону в ближнем бою <damage_icon>"
     }
     // context: perk_legend_in_the_zone.getActorHoverTooltip
     {
-        // return "[color=%positive%]+" + this.getBonus() + "[/color] Melee " + ::Legends.Text.inlineIcons(["damage_dealt", "melee_skill"]);
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus()>[/color] Melee <::Legends.Text.inlineIcons([damage_dealt, melee_skill])>"
-        ru = ""
+        en = "[color=%positive%]+<bonus:val>[/color] Melee <icons:str>"
+        ru = "[color=%positive%]+<bonus>[/color] к урону в ближнем бою и навыку ближнего боя <icons>"
     }
     // FILE: scripts\skills\perks\perk_legend_keen_eyesight.nut
     // context: perk_legend_keen_eyesight.setBonus.positiveVision.::MSU.isIn()
+    // en = "Upgrades"  // ключ таблицы улучшений шлема
+    // context: perk_legend_keen_eyesight.getDynamicTooltip.tooltip.extend().text
     {
-        en = "Upgrades"
-        ru = ""
+        mode = "pattern"
+        en = "[color=%positive%]+<keen_bonus:int>[/color] Melee Skill"
+        ru = "[color=%positive%]+<keen_bonus>[/color] к навыку ближнего боя"
     }
     // context: perk_legend_keen_eyesight.getDynamicTooltip.tooltip.extend().text
     {
-        // text = "[color=%positive%]+" + this.m.MeleeSkillBonus + "[/color] Melee Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.MeleeSkillBonus>[/color] Melee Skill"
-        ru = ""
+        en = "[color=%positive%]+<keen_bonus:int>[/color] Ranged Skill"
+        ru = "[color=%positive%]+<keen_bonus>[/color] к навыку дальнего боя"
     }
     // context: perk_legend_keen_eyesight.getDynamicTooltip.tooltip.extend().text
     {
-        // text = "[color=%positive%]+" + this.m.RangedSkillBonus + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.RangedSkillBonus>[/color] Ranged Skill"
-        ru = ""
+        en = "[color=%positive%]+<keen_bonus:int>[/color] Melee Defense"
+        ru = "[color=%positive%]+<keen_bonus>[/color] к защите в ближнем бою"
     }
     // context: perk_legend_keen_eyesight.getDynamicTooltip.tooltip.extend().text
     {
-        // text = "[color=%positive%]+" + this.m.MeleeDefenseBonus + "[/color] Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.MeleeDefenseBonus>[/color] Melee Defense"
-        ru = ""
-    }
-    // context: perk_legend_keen_eyesight.getDynamicTooltip.tooltip.extend().text
-    {
-        // text = "[color=%positive%]+" + this.m.RangedDefenseBonus + "[/color] Ranged Defense"
-        mode = "pattern"
-        en = "[color=%positive%]+<this.m.RangedDefenseBonus>[/color] Ranged Defense"
-        ru = ""
+        en = "[color=%positive%]+<keen_bonus:int>[/color] Ranged Defense"
+        ru = "[color=%positive%]+<keen_bonus>[/color] к защите в дальнем бою"
     }
     // FILE: scripts\skills\perks\perk_legend_lacerate.nut
     // context: perk_legend_lacerate.onTargetHit.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(user) + " lacerated " + ::Const.UI.getColorizedEntityName(_targetEntity) + " leaving them grazed");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(user)> lacerated <::Const.UI.getColorizedEntityName(_targetEntity)> leaving them grazed"
-        ru = ""
+        en = "<user:str_tag> lacerated <target:str_tag> leaving them grazed"
+        ru = "<user> иссекает <target>, оставляя кровоточащие царапины"
     }
     // FILE: scripts\skills\perks\perk_legend_last_stand.nut
     // context: perk_legend_last_stand.getTooltip.tooltip.push().text
     {
-        // text = "Your melee and ranged defense are increased by [color=%positive%]" + bonus + "[/color]."
         mode = "pattern"
-        en = "Your melee and ranged defense are increased by [color=%positive%]<bonus>[/color]."
-        ru = ""
+        en = "Your melee and ranged defense are increased by [color=%positive%]<bonus:int>[/color]."
+        ru = "Ваша защита в ближнем и дальнем бою повышается на [color=%positive%]<bonus>[/color]."
     }
     // context: perk_legend_last_stand.getTooltip.tooltip.push().text
     {
         en = "Immune to the effects of fresh injuries, and not upset by health losses."
-        ru = ""
+        ru = "Иммунитет к эффектам свежих травм; потеря ОЗ не влияет на боевой дух."
     }
     // context: perk_legend_last_stand.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // result += ", " + ::Legends.Text.inlineIcons("immunity") + " to fresh Injuries and morale checks on " + ::Legends.Text.inlineIcons("damage_received");
         mode = "pattern"
-        en = ", <::Legends.Text.inlineIcons(immunity)> to fresh Injuries and morale checks on <::Legends.Text.inlineIcons(damage_received)>"
-        ru = ""
+        en = ", <immunity_icon:str> to fresh Injuries and morale checks on <damage_icon:str>"
+        ru = ", <immunity_icon> к свежим травмам и проверкам боевого духа при получении урона <damage_icon>"
     }
     // FILE: scripts\skills\perks\perk_legend_lithe.nut
     // context: perk_legend_lithe.create.m.Description
     {
         en = "Lithe like a lizard! %name% is able to partially deflect attacks at the last moment, turning them into glancing hits."
-        ru = ""
+        ru = "Гибкий, как ящерица! %name% в последний момент частично отклоняет атаки, превращая их в скользящие удары."
     }
     // context: perk_legend_lithe.getDynamicTooltip.tooltip.push().text
     {
-        // text = "Only receive [color=%positive%]" + (100 - bonus) + "%[/color] of any damage to Armor from attacks"
         mode = "pattern"
-        en = "Only receive [color=%positive%]<100-bonus>%[/color] of any damage to Armor from attacks"
-        ru = ""
+        en = "Only receive [color=%positive%]<percent:int>%[/color] of any damage to Armor from attacks"
+        ru = "Получаете только [color=%positive%]<percent>%[/color] урона по броне от атак"
     }
     // context: perk_legend_lithe.getDynamicTooltip.tooltip.push().text
     {
-        // text = "Only receive [color=%positive%]" + (100 - bonusWithoutDura) + "%[/color] of any damage to Hitpoints from attacks"
         mode = "pattern"
-        en = "Only receive [color=%positive%]<100-bonusWithoutDura>%[/color] of any damage to Hitpoints from attacks"
-        ru = ""
+        en = "Only receive [color=%positive%]<percent:int>%[/color] of any damage to Hitpoints from attacks"
+        ru = "Получаете только [color=%positive%]<percent>%[/color] урона по ОЗ от атак"
     }
     // context: perk_legend_lithe.getDynamicTooltip.tooltip.push().text
     {
         en = "[color=%negative]This character is not wearing any body armor and hence receives no bonus damage reduction[/color]"
-        ru = ""
+        ru = "[color=%negative]Этот персонаж не носит броню на теле и потому не получает бонуса к снижению урона[/color]"
     }
     // FILE: scripts\skills\perks\perk_legend_mastery_shields.nut
     // context: perk_legend_mastery_shields.getDescription
     {
         en = "This character has mastered the use of a shield. Even when they are hit, they are able to partially deflect the impact and reduce the damage. Their dedicated practice has made forming a shieldwall as natural as breathing for them."
-        ru = ""
+        ru = "Этот персонаж в совершенстве освоил щит. Даже при попадании он способен частично отклонить удар и снизить урон. Упорные тренировки сделали для него построение стены щитов таким же естественным, как дыхание."
     }
     // context: perk_legend_mastery_shields.getTooltip.ret.push().text
     {
-        // text = "[color=%positive%]" + this.m.TurnsLeft + "[/color] instances of auto shieldwall on turn end left"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.TurnsLeft>[/color] instances of auto shieldwall on turn end left"
-        ru = ""
+        en = "[color=%positive%]<turns:int>[/color] instances of auto shieldwall on turn end left"
+        ru = "Осталось срабатываний автоматической 'Стены щитов' в конце хода: [color=%positive%]<turns>[/color]"
     }
     // context: perk_legend_mastery_shields.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+10%[/color] damage reduction while using a shield"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к снижению получаемого урона при использовании щита"
     }
     // FILE: scripts\skills\perks\perk_legend_mind_over_body.nut
     // context: perk_legend_mind_over_body.create.m.Description
     {
         en = "Push your body beyond what is humanly possible through your sheer force of will."
-        ru = ""
+        ru = "Толкай тело за пределы человеческих возможностей одной лишь силой воли."
     }
     // context: perk_legend_mind_over_body.getDynamicTooltip.tooltip.push().text
     {
-        // text = "Fatigue costs reduced by [color=%positive%]-" + reduction + "%[/color]"
         mode = "pattern"
-        en = "Fatigue costs reduced by [color=%positive%]-<reduction>%[/color]"
-        ru = ""
+        en = "Fatigue costs reduced by [color=%positive%]-<reduction:int>%[/color]"
+        ru = "Затраты выносливости снижены на [color=%positive%]-<reduction>%[/color]"
     }
     // context: perk_legend_mind_over_body.getDynamicTooltip.tooltip.push().text
     {
         en = "This character does not have enough Resolve to benefit from Mind Over Body."
-        ru = ""
+        ru = "Этому персонажу не хватает решимости, чтобы получить пользу от навыка 'Разум превыше тела'."
     }
     // context: perk_legend_mind_over_body.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return (bonus > 1 ? "[color=%negative%]-" + ::Math.round((1 - 1 / ::Math.pow(bonus, 0.5)) * 100) + "%[/color] " + ::Legends.Text.inlineIcons("fatigue") + " costs" : null);
         mode = "pattern"
-        en = "[color=%negative%]-<::Math.round(1-1/::Math.pow(bonus, 0.5)*100)>%[/color] <::Legends.Text.inlineIcons(fatigue)> costs"
-        ru = ""
+        en = "[color=%negative%]-<reduction:int>%[/color] <fatigue_icon:str> costs"
+        ru = "[color=%negative%]-<reduction>%[/color] к затратам выносливости <fatigue_icon>"
     }
     // FILE: scripts\skills\perks\perk_legend_muscularity.nut
     // context: perk_legend_muscularity.create.m.Description
     {
         en = "Pull your full weight into every blow!"
-        ru = ""
+        ru = "Вкладывай весь свой вес в каждый удар!"
     }
     // context: perk_legend_muscularity.getDynamicTooltip.text
     {
-        // text = "[color=%positive%]+" + ::Math.round(this.getBonus(_actor) * 100) + "%[/color] Damage (based on current Hitpoints and Fatigue)"
         mode = "pattern"
-        en = "[color=%positive%]+<::Math.round(this.getBonus(_actor)*100)>%[/color] Damage (based on current Hitpoints and Fatigue)"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>%[/color] Damage (based on current Hitpoints and Fatigue)"
+        ru = "[color=%positive%]+<bonus>%[/color] к урону (зависит от текущих ОЗ и выносливости)"
     }
     // FILE: scripts\skills\perks\perk_legend_near_death_experience.nut
     // context: perk_legend_near_death_experience.create.m.Description
     {
         en = "Your often and close experience with near death has left you robust and resilient."
-        ru = ""
+        ru = "Частые и близкие встречи со смертью сделали тебя крепким и стойким."
     }
     // context: perk_legend_near_death_experience.getTooltip.tooltip.push().text
     {
-        // text = "Only receive [color=%positive%]" + (100 - this.m.Bonus * 5) + "%[/color] of any damage to hitpoints from attacks"
         mode = "pattern"
-        en = "Only receive [color=%positive%]<100-this.m.Bonus*5>%[/color] of any damage to hitpoints from attacks"
-        ru = ""
+        en = "Only receive [color=%positive%]<percent:int>%[/color] of any damage to hitpoints from attacks"
+        ru = "Получаете только [color=%positive%]<percent>%[/color] урона по ОЗ от атак"
     }
     // FILE: scripts\skills\perks\perk_legend_night_raider.nut
     // context: perk_legend_night_raider.getTooltip.ret.push().text
     {
         en = "[color=%negative%]%penalty%[/color] Resolve to adjacent enemies"
-        ru = ""
+        ru = "[color=%negative%]%penalty%[/color] к решимости соседних врагов"
     }
     // context: perk_legend_night_raider.getTooltip.ret.push().param
-    {
-        en = "penalty"
-        ru = ""
-    }
+    // en = "penalty"  // имя параметра шаблона (не отображается)
     // context: perk_legend_night_raider.getTooltip.ret.push().text
     {
         en = "Gain [color=%positive%]%modifier%%[/color] Melee Skill"
-        ru = ""
+        ru = "Получаете [color=%positive%]%modifier%%[/color] к навыку ближнего боя"
     }
     // context: perk_legend_night_raider.getTooltip.ret.push().text
     {
         en = "Gain [color=%positive%]%modifier%%[/color] Ranged Skill"
-        ru = ""
+        ru = "Получаете [color=%positive%]%modifier%%[/color] к навыку дальнего боя"
     }
     // context: perk_legend_night_raider.getDescription
     {
         en = "Gain tactical advantages at night."
-        ru = ""
+        ru = "Получаете тактические преимущества ночью."
     }
     // context: perk_legend_night_raider.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return "[color=%positive%]+" + (this.m.MeleeSkillMult * 100 - 100) + "%[/color] " + ::Legends.Text.inlineIcons("melee_skill") + ::Legends.Text.inlineIcons("ranged_skill") + ", [color=%negative%]-" + this.m.ThreatModifier + "[/color] " + ::Legends.Text.inlineIcons("bravery") + " of adjacent enemies";
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.MeleeSkillMult*100-100>%[/color] <::Legends.Text.inlineIcons(melee_skill) + ::Legends.Text.inlineIcons(ranged_skill)>, [color=%negative%]-<this.m.ThreatModifier>[/color] <::Legends.Text.inlineIcons(bravery)> of adjacent enemies"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>%[/color] <skill_icons:str>, [color=%negative%]-<threat:int>[/color] <bravery_icon:str> of adjacent enemies"
+        ru = "[color=%positive%]+<bonus>%[/color] <skill_icons>, [color=%negative%]-<threat>[/color] <bravery_icon> у соседних врагов"
     }
     // FILE: scripts\skills\perks\perk_legend_onslaught.nut
     // context: perk_legend_onslaught.create.m.Description
     {
         en = "The only real power comes behind a heavy blade."
-        ru = ""
+        ru = "Настоящая сила приходит только с тяжёлым клинком."
     }
     // context: perk_legend_onslaught.onTargetHit.::Tactical.EventLog.log()
     {
-        // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(user) + " battered " + ::Const.UI.getColorizedEntityName(_targetEntity) + " leaving them baffled");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(user)> battered <::Const.UI.getColorizedEntityName(_targetEntity)> leaving them baffled"
-        ru = ""
+        en = "<user:str_tag> battered <target:str_tag> leaving them baffled"
+        ru = "<user> избивает <target>, оставляя озадаченным"
     }
     // context: perk_legend_onslaught.getDynamicTooltip.text
     {
-        // text = "[color=%positive%]+" + this.getBonus(_actor) + "%" + "[/color] Melee Damage dealt"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus(_actor)>%[/color] Melee Damage dealt"
-        ru = ""
+        en = "[color=%positive%]+<bonus:str>%[/color] Melee Damage dealt"
+        ru = "[color=%positive%]+<bonus>%[/color] к наносимому урону в ближнем бою"
     }
     // context: perk_legend_onslaught.getActorHoverTooltip
     {
-        // return "[color=%positive%]+" + ::Math.round(this.getBonus()) + "%[/color] " + ::Legends.Text.inlineIcons("damage_dealt") + ", [color=%positive%]50%[/color] to Baffle enemies on hit";
         mode = "pattern"
-        en = "[color=%positive%]+<::Math.round(this.getBonus())>%[/color] <::Legends.Text.inlineIcons(damage_dealt)>, [color=%positive%]50%[/color] to Baffle enemies on hit"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>%[/color] <damage_icon:str>, [color=%positive%]50%[/color] to Baffle enemies on hit"
+        ru = "[color=%positive%]+<bonus>%[/color] <damage_icon>, [color=%positive%]50%[/color] шанс озадачить врага при попадании"
     }
     // FILE: scripts\skills\perks\perk_legend_pacifist.nut
     // context: perk_legend_pacifist.onCombatFinished.actor.worsenMood()
     {
         en = "Was forced to attack someone against their wishes"
-        ru = ""
+        ru = "Пришлось атаковать кого-то против своей воли"
     }
     // FILE: scripts\skills\perks\perk_legend_penance.nut
     // context: perk_legend_penance.create.m.Description
     {
         en = "This character is gaining increased Maximum Damage because of adjacent opponents."
-        ru = ""
+        ru = "Этот персонаж получает повышенный максимальный урон из-за противников рядом."
     }
     // context: perk_legend_penance.getTooltip.ret.push().text
     {
-        // text = "[color=%positive%]" + (damageBonus * 100) + "%[/color] of equipped weapon's Maximum Damage as additional Maximum Damage"
         mode = "pattern"
-        en = "[color=%positive%]<damageBonus*100>%[/color] of equipped weapon's Maximum Damage as additional Maximum Damage"
-        ru = ""
+        en = "[color=%positive%]<percent:str>%[/color] of equipped weapon's Maximum Damage as additional Maximum Damage"
+        ru = "Дополнительный максимальный урон равен [color=%positive%]<percent>%[/color] от максимального урона экипированного оружия"
     }
     // context: perk_legend_penance.getTooltip.ret.push().text
     {
-        // text = "[color=%positive%]+" + resolveBonus + "[/color] Resolve due to missing health and wearing cultist items"
         mode = "pattern"
-        en = "[color=%positive%]+<resolveBonus>[/color] Resolve due to missing health and wearing cultist items"
-        ru = ""
+        en = "[color=%positive%]+<resolve_bonus:int>[/color] Resolve due to missing health and wearing cultist items"
+        ru = "[color=%positive%]+<resolve_bonus>[/color] к решимости за потерю ОЗ и ношение предметов культистов"
     }
     // context: perk_legend_penance.getActorHoverTooltip
     {
-        // return "[color=%positive%]+" + (this.getDamageBonus() * 100) + "%[/color] Maximum " + ::Legends.Text.inlineIcons("regular_damage") + ", [color=%positive%]+" + this.getResolveBonus() + "[/color] " + ::Legends.Text.inlineIcons("bravery");
         mode = "pattern"
-        en = "[color=%positive%]+<this.getDamageBonus()*100>%[/color] Maximum <::Legends.Text.inlineIcons(regular_damage)>, [color=%positive%]+<this.getResolveBonus()>[/color] <::Legends.Text.inlineIcons(bravery)>"
-        ru = ""
+        en = "[color=%positive%]+<damage_bonus:str>%[/color] Maximum <damage_icon:str>, [color=%positive%]+<resolve_bonus:int>[/color] <bravery_icon:str>"
+        ru = "[color=%positive%]+<damage_bonus>%[/color] к максимальному урону <damage_icon>, [color=%positive%]+<resolve_bonus>[/color] к решимости <bravery_icon>"
     }
     // FILE: scripts\skills\perks\perk_legend_perfect_fit.nut
     // context: perk_legend_perfect_fit.create.m.Description
     {
         en = "Leveraging the superior fit of %their% armor, %name% is gaining increased speed and endurance."
-        ru = ""
+        ru = "Благодаря идеальной посадке своих доспехов %name% получает больше скорости и выносливости."
     }
     // context: perk_legend_perfect_fit.getDynamicTooltip.tooltip.extend().text
     {
-        // text = "[color=%positive%]+" + this.getInitiativeBonus(bonus) + "%[/color] Initiative"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getInitiativeBonus(bonus)>%[/color] Initiative"
-        ru = ""
+        en = "[color=%positive%]+<init_bonus:int>%[/color] Initiative"
+        ru = "[color=%positive%]+<init_bonus>%[/color] к инициативе"
     }
     // context: perk_legend_perfect_fit.getDynamicTooltip.tooltip.extend().text
     {
-        // text = "Fatigue cost of skills reduced by [color=%positive%]" + this.getFatCostReductionBonus(bonus) + "%[/color]"
         mode = "pattern"
-        en = "Fatigue cost of skills reduced by [color=%positive%]<this.getFatCostReductionBonus(bonus)>%[/color]"
-        ru = ""
+        en = "Fatigue cost of skills reduced by [color=%positive%]<reduction:int>%[/color]"
+        ru = "Затраты выносливости на умения снижены на [color=%positive%]<reduction>%[/color]"
     }
     // context: perk_legend_perfect_fit.getDynamicTooltip.tooltip.push().text
     {
         en = "This character is not wearing any body armor and hence receives no bonus from this perk"
-        ru = ""
+        ru = "Этот персонаж не носит броню на теле и потому не получает бонуса от этого навыка"
     }
     // context: perk_legend_perfect_fit.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
-        // return (bonus > 0 ? ("[color=%positive%]+" + this.getInitiativeBonus(bonus) + "[/color] " + ::Legends.Text.inlineIcons("initiative") + ", [color=%negative%]-" + this.getFatCostReductionBonus(bonus) + "%[/color] " + ::Legends.Text.inlineIcons("fatigue") + " cost of skills") : null);
         mode = "pattern"
-        en = "[color=%positive%]+<this.getInitiativeBonus(bonus)>[/color] <::Legends.Text.inlineIcons(initiative)>, [color=%negative%]-<this.getFatCostReductionBonus(bonus)>%[/color] <::Legends.Text.inlineIcons(fatigue)> cost of skills"
-        ru = ""
+        en = "[color=%positive%]+<init_bonus:int>[/color] <init_icon:str>, [color=%negative%]-<fat_reduction:int>%[/color] <fatigue_icon:str> cost of skills"
+        ru = "[color=%positive%]+<init_bonus>[/color] <init_icon>, [color=%negative%]-<fat_reduction>%[/color] <fatigue_icon> к затратам на умения"
     }
     // FILE: scripts\skills\perks\perk_legend_point_blank.nut
     // context: perk_legend_point_blank.create.m.Description
     {
         en = "Don't fire until you see the whites of their eyes!"
-        ru = ""
+        ru = "Не стреляй, пока не увидишь белки их глаз!"
     }
     // context: perk_legend_point_blank.getTooltip.tooltip.extend().text
     {
         en = "Allows you to use throwing weapons in melee"
-        ru = ""
+        ru = "Позволяет использовать метательное оружие в ближнем бою."
     }
     // context: perk_legend_point_blank.getTooltip.tooltip.extend().text
     {
-        // text = "Ranged weapon Damage dealt increased by [color=%positive%]" + bonus + "%[/color] at a range of 4 tiles or less"
         mode = "pattern"
-        en = "Ranged weapon Damage dealt increased by [color=%positive%]<bonus>%[/color] at a range of 4 tiles or less"
-        ru = ""
+        en = "Ranged weapon Damage dealt increased by [color=%positive%]<bonus:int>%[/color] at a range of 4 tiles or less"
+        ru = "Наносимый урон дальнобойного оружия повышен на [color=%positive%]<bonus>%[/color] на расстоянии 4 клеток или меньше"
     }
     // FILE: scripts\skills\perks\perk_legend_promised_potential.nut
     // context: perk_legend_promised_potential.getDynamicTooltip.text
     {
         // text = "[color=%positive%]+" + this.getBonus(::Const.Attributes.Hitpoints, _actor) + "[/color] Health"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus(::Const.Attributes.Hitpoints, _actor)>[/color] Health"
-        ru = ""
+        en = "[color=%positive%]+<pp_hp:int>[/color] Health"
+        ru = "[color=%positive%]+<pp_hp>[/color] ОЗ"
     }
     // context: perk_legend_promised_potential.getDynamicTooltip.text
     {
         // text = "[color=%positive%]+" + this.getBonus(::Const.Attributes.Fatigue, _actor) + "[/color] Fatigue"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus(::Const.Attributes.Fatigue, _actor)>[/color] Fatigue"
-        ru = ""
+        en = "[color=%positive%]+<pp_fatigue:int>[/color] Fatigue"
+        ru = "[color=%positive%]+<pp_fatigue>[/color] к выносливости"
     }
     // context: perk_legend_promised_potential.getDynamicTooltip.text
     {
         // text = "[color=%positive%]+" + this.getBonus(::Const.Attributes.Bravery, _actor) + "[/color] Resolve"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus(::Const.Attributes.Bravery, _actor)>[/color] Resolve"
-        ru = ""
+        en = "[color=%positive%]+<pp_resolve:int>[/color] Resolve"
+        ru = "[color=%positive%]+<pp_resolve>[/color] к решимости"
     }
     // context: perk_legend_promised_potential.getDynamicTooltip.text
     {
         // text = "[color=%positive%]+" + this.getBonus(::Const.Attributes.Initiative, _actor) + "[/color] Initiative"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus(::Const.Attributes.Initiative, _actor)>[/color] Initiative"
-        ru = ""
+        en = "[color=%positive%]+<pp_initiative:int>[/color] Initiative"
+        ru = "[color=%positive%]+<pp_initiative>[/color] к инициативе"
     }
     // context: perk_legend_promised_potential.getDynamicTooltip.text
     {
         // text = "[color=%positive%]+" + this.getBonus(::Const.Attributes.MeleeSkill, _actor) + "[/color] Melee Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus(::Const.Attributes.MeleeSkill, _actor)>[/color] Melee Skill"
-        ru = ""
+        en = "[color=%positive%]+<pp_melee_skill:int>[/color] Melee Skill"
+        ru = "[color=%positive%]+<pp_melee_skill>[/color] к навыку ближнего боя"
     }
     // context: perk_legend_promised_potential.getDynamicTooltip.text
     {
         // text = "[color=%positive%]+" + this.getBonus(::Const.Attributes.RangedSkill, _actor) + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus(::Const.Attributes.RangedSkill, _actor)>[/color] Ranged Skill"
-        ru = ""
+        en = "[color=%positive%]+<pp_ranged_skill:int>[/color] Ranged Skill"
+        ru = "[color=%positive%]+<pp_ranged_skill>[/color] к навыку дальнего боя"
     }
     // context: perk_legend_promised_potential.getDynamicTooltip.text
     {
         // text = "[color=%positive%]+" + this.getBonus(::Const.Attributes.MeleeDefense, _actor) + "[/color] Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus(::Const.Attributes.MeleeDefense, _actor)>[/color] Melee Defense"
-        ru = ""
+        en = "[color=%positive%]+<pp_melee_defense:int>[/color] Melee Defense"
+        ru = "[color=%positive%]+<pp_melee_defense>[/color] к защите в ближнем бою"
     }
     // context: perk_legend_promised_potential.getDynamicTooltip.text
     {
         // text = "[color=%positive%]+" + this.getBonus(::Const.Attributes.RangedDefense, _actor) + "[/color] Ranged Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus(::Const.Attributes.RangedDefense, _actor)>[/color] Ranged Defense"
-        ru = ""
+        en = "[color=%positive%]+<pp_ranged_defense:int>[/color] Ranged Defense"
+        ru = "[color=%positive%]+<pp_ranged_defense>[/color] к защите в дальнем бою"
     }
     // FILE: scripts\skills\perks\perk_legend_rebound.nut
     // context: perk_legend_rebound.create.m.Description
     {
         en = "The Gods' work does not care for exhaustion."
-        ru = ""
+        ru = "Дело богов не считается с усталостью."
     }
     // context: perk_legend_rebound.getTooltip.tooltip.extend().text
     {
         // text = "[color=%positive%]+" + this.getBonus() + "[/color] Fatigue regenerated every turn"
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus()>[/color] Fatigue regenerated every turn"
-        ru = ""
+        en = "[color=%positive%]+<rebound_bonus:int>[/color] Fatigue regenerated every turn"
+        ru = "[color=%positive%]+<rebound_bonus>[/color] к восстановлению выносливости за ход"
     }
     // FILE: scripts\skills\perks\perk_legend_recuperation.nut
     // context: perk_legend_recuperation.getDynamicTooltip.text
     {
         // text = "[color=%positive%]" + this.getBonus(_actor) + "[/color] healed at the end of combat"
         mode = "pattern"
-        en = "[color=%positive%]<this.getBonus(_actor)>[/color] healed at the end of combat"
-        ru = ""
+        en = "[color=%positive%]<recup_healed:int>[/color] healed at the end of combat"
+        ru = "Восстанавливает [color=%positive%]<recup_healed>[/color] ОЗ в конце боя"
     }
     // FILE: scripts\skills\perks\perk_legend_return_favor.nut
     // context: perk_legend_return_favor.onCounterFire.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(_info.User) + " has dodged the attack and is performing a counter attack.");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_info.User)> has dodged the attack and is performing a counter attack."
-        ru = ""
+        en = "<return_favor_user:str_tag> has dodged the attack and is performing a counter attack."
+        ru = "<return_favor_user> уклоняется от атаки и наносит ответный удар."
     }
     // context: perk_legend_return_favor.getDynamicTooltip.text
     {
         en = "[color=%positive%]%_rdef%%[/color] to return fire on being missed with a ranged attack"
-        ru = ""
+        ru = "[color=%positive%]%_rdef%%[/color] на ответный выстрел при промахе по вам дальней атакой"
     }
     // context: perk_legend_return_favor.getDynamicTooltip.text
     {
         en = "This character's Ranged Defense is too low to offer any benefit"
-        ru = ""
+        ru = "Защита в дальнем бою этого персонажа слишком низка, чтобы принести хоть какую-то пользу"
     }
     // context: perk_legend_return_favor.getActorHoverTooltip
     {
         // return (rDef > 0 ? ("[color=%positive%]" + rDef + "%[/color] to return fire on being missed with a ranged attack") : null);
         mode = "pattern"
-        en = "[color=%positive%]<rDef>%[/color] to return fire on being missed with a ranged attack"
-        ru = ""
+        en = "[color=%positive%]<return_favor_rdef:int>%[/color] to return fire on being missed with a ranged attack"
+        ru = "[color=%positive%]<return_favor_rdef>%[/color] на ответный выстрел при промахе по вам дальней атакой"
     }
     // FILE: scripts\skills\perks\perk_legend_shields_up.nut
     // context: perk_legend_shields_up.onCombatStarted.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(ally) + " uses Shieldwall due to the Shields Up perk");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(ally)> uses Shieldwall due to the Shields Up perk"
-        ru = ""
+        en = "<shields_up_ally:str_tag> uses Shieldwall due to the Shields Up perk"
+        ru = "<shields_up_ally> применяет 'Стену щитов' благодаря навыку 'Щиты вверх!'"
     }
     // FILE: scripts\skills\perks\perk_legend_sleight_of_hand.nut
     // context: perk_legend_sleight_of_hand.onNewRound.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + " gains one extra ammo for " + weapon.getName() + ".");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this.getContainer().getActor())> gains one extra ammo for <weapon.getName()>."
-        ru = ""
+        en = "<sleight_actor:str_tag> gains one extra ammo for <sleight_weapon:str>."
+        ru = "<sleight_actor> получает один дополнительный боеприпас для <sleight_weapon>."
     }
     // FILE: scripts\skills\perks\perk_legend_smackdown.nut
     // context: perk_legend_smackdown.onTargetHit.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(user) + " has knocked back " + ::Const.UI.getColorizedEntityName(_targetEntity));
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(user)> has knocked back <::Const.UI.getColorizedEntityName(_targetEntity)>"
-        ru = ""
+        en = "<smackdown_user:str_tag> has knocked back <smackdown_target:str_tag>"
+        ru = "<smackdown_user> отбрасывает <smackdown_target>"
     }
     // FILE: scripts\skills\perks\perk_legend_small_target.nut
     // context: perk_legend_small_target.create.m.Description
     {
         en = "Use your physique to minimize your hit profile."
-        ru = ""
+        ru = "Используйте своё телосложение, чтобы свести к минимуму площадь поражения."
     }
     // context: perk_legend_small_target.getTooltip.tooltip.push().text
     {
         en = "This character is not wearing any body armor and receives no bonus from this perk."
-        ru = ""
+        ru = "Этот персонаж не носит доспехов и не получает бонуса от этого навыка."
     }
     // context: perk_legend_small_target.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]+" + currentBonus + "[/color] Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<currentBonus>[/color] Melee Defense"
-        ru = ""
+        en = "[color=%positive%]+<small_target_melee:int>[/color] Melee Defense"
+        ru = "[color=%positive%]+<small_target_melee>[/color] к защите в ближнем бою"
     }
     // context: perk_legend_small_target.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]+" + currentBonus + "[/color] Ranged Defense"
         mode = "pattern"
-        en = "[color=%positive%]+<currentBonus>[/color] Ranged Defense"
-        ru = ""
+        en = "[color=%positive%]+<small_target_ranged:int>[/color] Ranged Defense"
+        ru = "[color=%positive%]+<small_target_ranged>[/color] к защите в дальнем бою"
     }
     // context: perk_legend_small_target.getTooltip.tooltip.push().text
     {
         en = "This character has too much combined Hitpoints and Armor to make use of this perk."
-        ru = ""
+        ru = "У этого персонажа слишком много суммарных ОЗ и брони, чтобы извлечь пользу из этого навыка."
     }
     // context: perk_legend_small_target.getTooltip.tooltip.push().text
     {
         en = "Increases the character's action points by [color=%positive%]1[/color]."
-        ru = ""
+        ru = "Увеличивает ОД персонажа на [color=%positive%]1[/color]."
     }
     // FILE: scripts\skills\perks\perk_legend_specialist_butcher.nut
     // context: perk_legend_specialist_butcher.specialistWeaponTooltip.text
     {
         en = "Inflicts additional stacking [color=%positive%]2[/color] graze bleeding damage per turn, for 5 turns"
-        ru = ""
+        ru = "Наносит дополнительно [color=%positive%]2[/color] накапливаемого урона кровотечения от царапин за ход в течение 5 ходов"
     }
     // context: perk_legend_specialist_butcher.onTargetHit.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(user) + " filleted " + ::Const.UI.getColorizedEntityName(_targetEntity) + " leaving them grazed");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(user)> filleted <::Const.UI.getColorizedEntityName(_targetEntity)> leaving them grazed"
-        ru = ""
+        en = "<butcher_user:str_tag> filleted <butcher_target:str_tag> leaving them grazed"
+        ru = "<butcher_user> разделывает <butcher_target>, оставляя глубокие царапины"
     }
     // FILE: scripts\skills\perks\perk_legend_specialist_gravedigger.nut
     // context: perk_legend_specialist_gravedigger.getDescription.getDefaultSpecialistSkillDescription()
     {
         en = "Two Handed Handed Maces"
-        ru = ""
+        ru = "Двуручные булавы"
     }
     // FILE: scripts\skills\perks\perk_legend_specialist_poacher.nut
     // context: perk_legend_specialist_poacher.onAnySkillUsed.::Legends.Text.isPatternInText()
-    {
-        // if (::Legends.Text.isPatternInText("Piercing", ammo.getName()))
-        mode = "pattern"
-        en = "<::Legends.Text.isPatternInText(Piercing, ammo.getName())>"
-        ru = ""
-    }
+    // en = "<::Legends.Text.isPatternInText(Piercing, ammo.getName())>"  // regexp-шаблон isPatternInText для названия боеприпаса, не отображается
     // context: perk_legend_specialist_poacher.onAnySkillUsed.::Legends.Text.isPatternInText()
-    {
-        // else if (::Legends.Text.isPatternInText("Broad Head", ammo.getName()))
-        mode = "pattern"
-        en = "<::Legends.Text.isPatternInText(Broad Head, ammo.getName())>"
-        ru = ""
-    }
+    // en = "<::Legends.Text.isPatternInText(Broad Head, ammo.getName())>"  // regexp-шаблон isPatternInText для названия боеприпаса, не отображается
     // FILE: scripts\skills\perks\perk_legend_swagger.nut
     // context: perk_legend_swagger.getDynamicTooltip.ret.extend().text
     {
         // text = "[color=%positive%]+" + ::Math.floor(bonus) + "[/color] armor condition added at start of combat"
         mode = "pattern"
-        en = "[color=%positive%]+<::Math.floor(bonus)>[/color] armor condition added at start of combat"
-        ru = ""
+        en = "[color=%positive%]+<swagger_armor:int>[/color] armor condition added at start of combat"
+        ru = "[color=%positive%]+<swagger_armor>[/color] к прочности брони в начале боя"
     }
     // context: perk_legend_swagger.getDynamicTooltip.ret.extend().text
     {
         // text = "[color=%positive%]+" + ::Math.floor(bonus / 2) + "[/color] helmet condition added at start of combat"
         mode = "pattern"
-        en = "[color=%positive%]+<::Math.floor(bonus/2)>[/color] helmet condition added at start of combat"
-        ru = ""
+        en = "[color=%positive%]+<swagger_helmet:int>[/color] helmet condition added at start of combat"
+        ru = "[color=%positive%]+<swagger_helmet>[/color] к прочности шлема в начале боя"
     }
     // context: perk_legend_swagger.getDynamicTooltip.ret.push().text
     {
         en = "This character is not wearing armor or their armor is too cheap to gain a bonus"
-        ru = ""
+        ru = "Этот персонаж не носит броню или его броня слишком дешёвая, чтобы получить бонус"
     }
     // FILE: scripts\skills\perks\perk_legend_true_believer.nut
     // context: perk_legend_true_believer.create.m.Description
     {
         en = "Dangerous is the man who puts an absolute trust in something he can't see."
-        ru = ""
+        ru = "Опасен тот, кто безгранично верит в то, чего не видит."
     }
     // context: perk_legend_true_believer.getTooltip.tooltip.extend().text
     {
         // text = "[color=%positive%]+" + (bonus * 100) + "%[/color] Resolve"
         mode = "pattern"
-        en = "[color=%positive%]+<bonus*100>%[/color] Resolve"
-        ru = ""
+        en = "[color=%positive%]+<believer_bonus:int>%[/color] Resolve"
+        ru = "[color=%positive%]+<believer_bonus>%[/color] к решимости"
     }
     // context: perk_legend_true_believer.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return (bonus > 0 ? "[color=%positive%]+" + (this.getBonus() * 100) + "%[/color] " + ::Legends.Text.inlineIcons("bravery") : null);
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus()*100>%[/color] <::Legends.Text.inlineIcons(bravery)>"
-        ru = ""
+        en = "[color=%positive%]+<believer_hover:int>%[/color] <believer_icon:str>"
+        ru = "[color=%positive%]+<believer_hover>%[/color] <believer_icon>"
     }
     // FILE: scripts\skills\perks\perk_legend_tumble.nut
     // context: perk_legend_tumble.teleport.::logDebug()
@@ -103827,164 +103752,164 @@ local pairs = [
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_entity) + " is repelled!");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_entity)> is repelled!"
-        ru = ""
+        en = "<tumble_entity:str_tag> is repelled!"
+        ru = "<tumble_entity> получает отпор!"
     }
     // FILE: scripts\skills\perks\perk_legend_unburdened.nut
     // context: perk_legend_unburdened.getDescription
     {
         en = "True berserkers prefer to shed their armor, trusting fully in their sharp instincts while reveling in the unadulterated primal slaughter."
-        ru = ""
+        ru = "Истинные берсерки предпочитают сбрасывать с себя броню, полностью доверяя своим острым инстинктам и упиваясь чистой первобытной резнёй."
     }
     // context: perk_legend_unburdened.getTooltip.tooltip.push().text
     {
         // text = "Only receive [color=%positive%]" + ::Math.round(this.m.DamageMult * 100) + "%[/color] of any damage to hitpoints from attacks"
         mode = "pattern"
-        en = "Only receive [color=%positive%]<::Math.round(this.m.DamageMult*100)>%[/color] of any damage to hitpoints from attacks"
-        ru = ""
+        en = "Only receive [color=%positive%]<unburdened_mult:int>%[/color] of any damage to hitpoints from attacks"
+        ru = "Получаете лишь [color=%positive%]<unburdened_mult>%[/color] любого урона по ОЗ от атак"
     }
     // context: perk_legend_unburdened.getTooltip.tooltip.push().text
     {
         en = "[color=%negative%]Effect disabled as the character is currently using armor.[/color]"
-        ru = ""
+        ru = "[color=%negative%]Эффект отключён, так как персонаж сейчас носит броню.[/color]"
     }
     // FILE: scripts\skills\perks\perk_legend_underdog.nut
     // context: perk_legend_underdog.create.m.Description
     {
         en = "This character is used to getting underestimated so it's just a matter of time before they strike back"
-        ru = ""
+        ru = "Этот персонаж привык к тому, что его недооценивают, поэтому лишь вопрос времени, когда он нанесёт ответный удар."
     }
     // context: perk_legend_underdog.getTooltip.tooltip.extend().text
     {
         // text = "[color=%positive%]+" + this.m.Stacks * 10 + "%[/color] chance to hit on the next attack"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Stacks*10>%[/color] chance to hit on the next attack"
-        ru = ""
+        en = "[color=%positive%]+<underdog_stacks:int>%[/color] chance to hit on the next attack"
+        ru = "[color=%positive%]+<underdog_stacks>%[/color] к шансу попадания при следующей атаке"
     }
     // context: perk_legend_underdog.getActorHoverTooltip
     {
         // return "[color=%positive%]+" + this.m.Stacks * 10 + "%[/color] chance to hit";
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.Stacks*10>%[/color] chance to hit"
-        ru = ""
+        en = "[color=%positive%]+<underdog_hover:int>%[/color] chance to hit"
+        ru = "[color=%positive%]+<underdog_hover>%[/color] к шансу попадания"
     }
     // FILE: scripts\skills\perks\perk_legend_vala_premonition.nut
     // context: perk_legend_vala_premonition.getTooltip.ret.push().text
     {
         // text = "[color=%positive%]+" + bonus + "%[/color] chance to have any attacker require two successful attack rolls in order to hit"
         mode = "pattern"
-        en = "[color=%positive%]+<bonus>%[/color] chance to have any attacker require two successful attack rolls in order to hit"
-        ru = ""
+        en = "[color=%positive%]+<premonition_chance:int>%[/color] chance to have any attacker require two successful attack rolls in order to hit"
+        ru = "[color=%positive%]+<premonition_chance>%[/color] к шансу, что любому атакующему понадобятся два успешных броска атаки, чтобы попасть"
     }
     // context: perk_legend_vala_premonition.getTooltip.ret.push().text
     {
         // text = "Makes enemies less likely to attack you instead of an ally by [color=%negative%]" + bonus + "%[/color]"
         mode = "pattern"
-        en = "Makes enemies less likely to attack you instead of an ally by [color=%negative%]<bonus>%[/color]"
-        ru = ""
+        en = "Makes enemies less likely to attack you instead of an ally by [color=%negative%]<premonition_penalty:int>%[/color]"
+        ru = "Враги на [color=%negative%]<premonition_penalty>%[/color] реже атакуют вас вместо союзника"
     }
     // context: perk_legend_vala_premonition.getActorHoverTooltip
     {
         // return "[color=%positive%]+" + this.getBonus() + "%[/color] less threat and chance for attacker to require two attack rolls to hit";
         mode = "pattern"
-        en = "[color=%positive%]+<this.getBonus()>%[/color] less threat and chance for attacker to require two attack rolls to hit"
-        ru = ""
+        en = "[color=%positive%]+<premonition_hover:int>%[/color] less threat and chance for attacker to require two attack rolls to hit"
+        ru = "[color=%positive%]+<premonition_hover>%[/color] меньше угрозы и шанс, что атакующему понадобятся два броска атаки для попадания"
     }
     // FILE: scripts\skills\perks\perk_legend_vala_trance_malevolent.nut
     // context: perk_legend_vala_trance_malevolent.getCostString
     {
         // return "[i]Costs [b][color=%negative%]all (at least 6) AP[/color][/b] to use and builds up " + (this.isAffordableBasedOnFatiguePreview() ? "[b][color=%positive%]" + this.getFatigueCost() : "[b][color=%negative%]" + this.getFatigueCost()) + " Fatigue[/color][/b][/i]\n";
         mode = "pattern"
-        en = "[i]Costs [b][color=%negative%]all (at least 6) AP[/color][/b] to use and builds up [b][color=%positive%]<this.getFatigueCost()> Fatigue[/color][/b][/i]\n"
-        ru = ""
+        en = "[i]Costs [b][color=%negative%]all (at least 6) AP[/color][/b] to use and builds up [b][color=%positive%]<cost_positive:int> Fatigue[/color][/b][/i]\n"
+        ru = "[i]Стоит [b][color=%negative%]все ОД (минимум 6)[/color][/b] для использования и накапливает [b][color=%positive%]<cost_positive> усталости[/color][/b][/i]\n"
     }
     // context: perk_legend_vala_trance_malevolent.getCostString
     {
         // return "[i]Costs [b][color=%negative%]all (at least 6) AP[/color][/b] to use and builds up " + (this.isAffordableBasedOnFatiguePreview() ? "[b][color=%positive%]" + this.getFatigueCost() : "[b][color=%negative%]" + this.getFatigueCost()) + " Fatigue[/color][/b][/i]\n";
         mode = "pattern"
-        en = "[i]Costs [b][color=%negative%]all (at least 6) AP[/color][/b] to use and builds up [b][color=%negative%]<this.getFatigueCost()> Fatigue[/color][/b][/i]\n"
-        ru = ""
+        en = "[i]Costs [b][color=%negative%]all (at least 6) AP[/color][/b] to use and builds up [b][color=%negative%]<cost_negative:int> Fatigue[/color][/b][/i]\n"
+        ru = "[i]Стоит [b][color=%negative%]все ОД (минимум 6)[/color][/b] для использования и накапливает [b][color=%negative%]<cost_negative> усталости[/color][/b][/i]\n"
     }
     // context: perk_legend_vala_trance_malevolent.getTooltip.ret.push().text
     {
         en = "If the Vala is successful in her dealings with these harmful spirits, they will haunt and weaken her opponents. Lowers damage, lowers maximum fatigue, increases fatigue cost for skills."
-        ru = ""
+        ru = "Если вёльва преуспеет в общении с этими злыми духами, они станут преследовать и ослаблять её противников. Снижает урон, снижает максимальную выносливость, повышает затраты выносливости на умения."
     }
     // context: perk_legend_vala_trance_malevolent.getTooltip.ret.push().text
     {
         en = "[color=%negative%]Requires the Vala's staff.[/color]"
-        ru = ""
+        ru = "[color=%negative%]Требуется посох вёльвы.[/color]"
     }
     // context: perk_legend_vala_trance_malevolent.getTooltip.ret.push().text
     {
         en = "[color=%negative%]Cannot enter a trance while chanting.[/color]"
-        ru = ""
+        ru = "[color=%negative%]Нельзя войти в транс, пока персонаж поёт.[/color]"
     }
     // context: perk_legend_vala_trance_malevolent.getTooltip.ret.push().text
     {
         en = "[color=%negative%]Cannot enter a trance while engaged in melee.[/color]"
-        ru = ""
+        ru = "[color=%negative%]Нельзя войти в транс, находясь в ближнем бою.[/color]"
     }
     // context: perk_legend_vala_trance_malevolent.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " trembles and hums as they drift into a trance.");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> trembles and hums as they drift into a trance."
-        ru = ""
+        en = "<trance_actor:str_tag> trembles and hums as they drift into a trance."
+        ru = "<trance_actor> дрожит и напевает, погружаясь в транс."
     }
     // FILE: scripts\skills\perks\perk_legend_vala_warden.nut
     // context: perk_legend_vala_warden.create.m.Description
     {
         en = "Each individual has a Warden spirit that follows their soul from birth to death."
-        ru = ""
+        ru = "У каждого есть дух-Смотритель, что следует за его душой от рождения до смерти."
     }
     // context: perk_legend_vala_warden.getTooltip.tooltip.push().text
     {
         // text = "Absorbs [color=%positive%]" + ::Math.min(50, ::Math.round(10.0 + (this.getContainer().getActor().getBravery() / 4.0))) + "%[/color] of the Vala\'s incoming health damage."
         mode = "pattern"
-        en = "Absorbs [color=%positive%]<::Math.min(50, ::Math.round(10.0 + this.getContainer().getActor().getBravery()/4.0))>%[/color] of the Vala's incoming health damage."
-        ru = ""
+        en = "Absorbs [color=%positive%]<warden_pct:int>%[/color] of the Vala's incoming health damage."
+        ru = "Поглощает [color=%positive%]<warden_pct>%[/color] входящего урона по ОЗ вёльвы."
     }
     // context: perk_legend_vala_warden.summonWarden.entity.setName()
     {
         // entity.setName(actor.m.Name + "\'s Warden");
         mode = "pattern"
-        en = "<actor.m.Name>'s Warden"
-        ru = ""
+        en = "<warden_owner:str>'s Warden"
+        ru = "Смотритель <warden_owner>"
     }
     // FILE: scripts\skills\perks\perk_legend_versatile.nut
     // context: perk_legend_versatile.getTooltip.ret.push().text
     {
         // text = "[color=%positive%]+" + (this.m.RangedStacks * 10) + "%[/color] Ranged Damage"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.RangedStacks*10>%[/color] Ranged Damage"
-        ru = ""
+        en = "[color=%positive%]+<vers_ranged_stacks:int>%[/color] Ranged Damage"
+        ru = "[color=%positive%]+<vers_ranged_stacks>%[/color] к урону в дальнем бою"
     }
     // context: perk_legend_versatile.getTooltip.ret.push().text
     {
         // text = "[color=%positive%]+" + (this.m.MeleeStacks * 10) + "%[/color] Melee Damage"
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.MeleeStacks*10>%[/color] Melee Damage"
-        ru = ""
+        en = "[color=%positive%]+<vers_melee_stacks:int>%[/color] Melee Damage"
+        ru = "[color=%positive%]+<vers_melee_stacks>%[/color] к урону в ближнем бою"
     }
     // context: perk_legend_versatile.getDescription
     {
         en = "Oftentimes better than a master of one."
-        ru = ""
+        ru = "Часто лучше, чем мастер одного дела."
     }
     // context: perk_legend_versatile.getActorHoverTooltip
     {
         // tooltip += "[color=%positive%]+" + this.m.MeleeStacks * 10 + "%[/color] Melee " + ::Legends.Text.inlineIcons("damage_dealt");
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.MeleeStacks*10>%[/color] Melee <::Legends.Text.inlineIcons(damage_dealt)>"
-        ru = ""
+        en = "[color=%positive%]+<vers_melee_hover:int>%[/color] Melee <vers_icon:str>"
+        ru = "[color=%positive%]+<vers_melee_hover>%[/color] к урону в ближнем бою <vers_icon>"
     }
     // context: perk_legend_versatile.getActorHoverTooltip
     {
         // tooltip += "[color=%positive%]+" + this.m.RangedStacks * 10 + "%[/color] Ranged " + ::Legends.Text.inlineIcons("damage_dealt");
         mode = "pattern"
-        en = "[color=%positive%]+<this.m.RangedStacks*10>%[/color] Ranged <::Legends.Text.inlineIcons(damage_dealt)>"
-        ru = ""
+        en = "[color=%positive%]+<vers_ranged_hover:int>%[/color] Ranged <vers_icon2:str>"
+        ru = "[color=%positive%]+<vers_ranged_hover>%[/color] к урону в дальнем бою <vers_icon2>"
     }
     // FILE: scripts\skills\perks\perk_legend_wide_swings.nut
     // context: perk_legend_wide_swings.onTargetKilled.executeFollowup.::logDebug()
@@ -103993,695 +103918,685 @@ local pairs = [
     // context: profession_legend_alchemy.getDynamicTooltip.ret.text
     {
         en = "Crafting speed"
-        ru = ""
+        ru = "Скорость изготовления"
     }
     // context: profession_legend_alchemy.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (::Legends.Professions.getProfessionEffect(_def, 0) == 0 ? 1 : ::Legends.Professions.getProfessionEffect(_def, 0)) * 100 + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<1*100>%[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<alch_cur_fixed:int>%[/color]"
+        ru = "Сейчас: [color=%positive%]<alch_cur_fixed>%[/color]"
     }
     // context: profession_legend_alchemy.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (::Legends.Professions.getProfessionEffect(_def, 0) == 0 ? 1 : ::Legends.Professions.getProfessionEffect(_def, 0)) * 100 + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<::Legends.Professions.getProfessionEffect(_def, 0)*100>%[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<alch_cur_bonus:int>%[/color]"
+        ru = "Сейчас: [color=%positive%]<alch_cur_bonus>%[/color]"
     }
     // context: profession_legend_alchemy.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + ::Legends.Professions.getProfessionEffect(_def, 1) * 100 + "%[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<::Legends.Professions.getProfessionEffect(_def, 1)*100>%[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<alch_next_bonus:int>%[/color]"
+        ru = "Далее: [color=%positive%]<alch_next_bonus>%[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_ammo_scrounger.nut
     // context: profession_legend_ammo_scrounger.getDynamicTooltip.ret.text
     {
         en = "Ammo recovered after combat"
-        ru = ""
+        ru = "Возврат боеприпасов после боя"
     }
     // FILE: scripts\skills\professions\profession_legend_amusing_ourselves_to_death.nut
     // context: profession_legend_amusing_ourselves_to_death.getDynamicTooltip.ret.text
     {
         en = "Mood gain"
-        ru = ""
+        ru = "Рост настроения"
     }
     // context: profession_legend_amusing_ourselves_to_death.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (1 + ::Legends.Professions.getProfessionEffect(_def, 0)) * 100 + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<1 + ::Legends.Professions.getProfessionEffect(_def, 0)*100>%[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<mood_cur_fixed:int>%[/color]"
+        ru = "Сейчас: [color=%positive%]<mood_cur_fixed>%[/color]"
     }
     // context: profession_legend_amusing_ourselves_to_death.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + (1 + ::Legends.Professions.getProfessionEffect(_def, 1)) * 100 + "%[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<1 + ::Legends.Professions.getProfessionEffect(_def, 1)*100>%[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<mood_next_bonus:int>%[/color]"
+        ru = "Далее: [color=%positive%]<mood_next_bonus>%[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_ancient_knowledge.nut
     // context: profession_legend_ancient_knowledge.getDynamicTooltip.ret.text
     {
         en = "Minimum quality of crafted runes"
-        ru = ""
+        ru = "Минимальное качество создаваемых рун"
     }
     // FILE: scripts\skills\professions\profession_legend_ballade_in_the_making.nut
     // context: profession_legend_ballade_in_the_making.getDynamicTooltip.ret.text
     {
         en = "Renown gain"
-        ru = ""
+        ru = "Прирост славы"
     }
     // FILE: scripts\skills\professions\profession_legend_bandage_bales.nut
     // context: profession_legend_bandage_bales.getDynamicTooltip.ret.text
     {
         en = "Extra medicine slots"
-        ru = ""
+        ru = "Дополнительные ячейки для медицины"
     }
     // context: profession_legend_bandage_bales.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (::Legends.Professions.getProfessionEffect(_def, 0)) + "[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<::Legends.Professions.getProfessionEffect(_def, 0)>[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<meds_cur:int>[/color]"
+        ru = "Сейчас: [color=%positive%]<meds_cur>[/color]"
     }
     // context: profession_legend_bandage_bales.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + ::Legends.Professions.getProfessionEffect(_def, 1) + "[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<::Legends.Professions.getProfessionEffect(_def, 1)>[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<meds_next:int>[/color]"
+        ru = "Далее: [color=%positive%]<meds_next>[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_big_game_hunter.nut
     // context: profession_legend_big_game_hunter.getDynamicTooltip.ret.text
     {
         en = "Legendary contract availability"
-        ru = ""
+        ru = "Доступность легендарных контрактов"
     }
     // FILE: scripts\skills\professions\profession_legend_black_book.nut
     // context: profession_legend_black_book.getDynamicTooltip.ret.text
     {
         en = "Extra gold for champion kills"
-        ru = ""
+        ru = "Дополнительное золото за убийство чемпионов"
     }
     // context: profession_legend_black_book.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (1 + ::Legends.Professions.getProfessionEffect(_def, 0)) * 100 + "%[/color] of champion XP value as gold"
         mode = "pattern"
-        en = "Current: [color=%positive%]<1 + ::Legends.Professions.getProfessionEffect(_def, 0)*100>%[/color] of champion XP value as gold"
-        ru = ""
+        en = "Current: [color=%positive%]<champ_cur:int>%[/color] of champion XP value as gold"
+        ru = "Сейчас: [color=%positive%]<champ_cur>%[/color] от ценности опыта чемпиона в золоте"
     }
     // context: profession_legend_black_book.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + (1 + ::Legends.Professions.getProfessionEffect(_def, 1)) * 100 + "%[/color] of champion XP value as gold"
         mode = "pattern"
-        en = "Next: [color=%positive%]<1 + ::Legends.Professions.getProfessionEffect(_def, 1)*100>%[/color] of champion XP value as gold"
-        ru = ""
+        en = "Next: [color=%positive%]<champ_next:int>%[/color] of champion XP value as gold"
+        ru = "Далее: [color=%positive%]<champ_next>%[/color] от ценности опыта чемпиона в золоте"
     }
     // FILE: scripts\skills\professions\profession_legend_bounty_hunter.nut
     // context: profession_legend_bounty_hunter.getDynamicTooltip.ret.text
     {
         en = "Chance to encounter champions"
-        ru = ""
+        ru = "Шанс встретить чемпионов"
     }
     // context: profession_legend_bounty_hunter.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + ::Legends.Professions.getProfessionEffect(_def, 0) + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<::Legends.Professions.getProfessionEffect(_def, 0)>%[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<bounty_cur:int>%[/color]"
+        ru = "Сейчас: [color=%positive%]<bounty_cur>%[/color]"
     }
     // context: profession_legend_bounty_hunter.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + ::Legends.Professions.getProfessionEffect(_def, 1) + "%[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<::Legends.Professions.getProfessionEffect(_def, 1)>%[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<bounty_next:int>%[/color]"
+        ru = "Далее: [color=%positive%]<bounty_next>%[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_braggart.nut
     // context: profession_legend_braggart.getDynamicTooltip.ret.text
     {
         en = "Extra recruits"
-        ru = ""
+        ru = "Дополнительные новобранцы"
     }
     // context: profession_legend_braggart.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + ::Legends.Professions.getProfessionEffect(_def, 0) + " - " + ::Legends.Professions.getProfessionEffect(_def, 0) * 2 + "[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<::Legends.Professions.getProfessionEffect(_def, 0)> - <::Legends.Professions.getProfessionEffect(_def, 0)*2>[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<bragg_cur_min:int> - <bragg_cur_max:int>[/color]"
+        ru = "Сейчас: [color=%positive%]<bragg_cur_min> - <bragg_cur_max>[/color]"
     }
     // context: profession_legend_braggart.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + ::Legends.Professions.getProfessionEffect(_def, 1) + " - " + ::Legends.Professions.getProfessionEffect(_def, 1) * 2 + "[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<::Legends.Professions.getProfessionEffect(_def, 1)> - <::Legends.Professions.getProfessionEffect(_def, 1)*2>[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<bragg_next_min:int> - <bragg_next_max:int>[/color]"
+        ru = "Далее: [color=%positive%]<bragg_next_min> - <bragg_next_max>[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_bread_and_games.nut
     // context: profession_legend_bread_and_games.getDynamicTooltip.ret.text
     {
         en = "Extra arena fights per day"
-        ru = ""
+        ru = "Дополнительные бои на арене за день"
     }
     // FILE: scripts\skills\professions\profession_legend_butcher_barber.nut
     // context: profession_legend_butcher_barber.getDynamicTooltip.ret.text
     {
         en = "Chance to limit the injury"
-        ru = ""
+        ru = "Шанс снизить тяжесть травмы"
     }
     // context: profession_legend_butcher_barber.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + 100 * ::Legends.Professions.getProfessionEffect(_def, 0) + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<100*::Legends.Professions.getProfessionEffect(_def, 0)>%[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<barber_cur:int>%[/color]"
+        ru = "Сейчас: [color=%positive%]<barber_cur>%[/color]"
     }
     // context: profession_legend_butcher_barber.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + 100 * ::Legends.Professions.getProfessionEffect(_def, 1) + "%[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<100*::Legends.Professions.getProfessionEffect(_def, 1)>%[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<barber_next:int>%[/color]"
+        ru = "Далее: [color=%positive%]<barber_next>%[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_carouser.nut
     // context: profession_legend_carouser.getDynamicTooltip.ret.text
     {
         en = "Extra rumours at the tavern"
-        ru = ""
+        ru = "Дополнительные слухи в тавернах"
     }
     // FILE: scripts\skills\professions\profession_legend_cartographer.nut
     // context: profession_legend_cartographer.getDynamicTooltip.ret.text
     {
         en = "Extra gold for locations discovered"
-        ru = ""
+        ru = "Дополнительное золото за обнаруженные места"
     }
     // context: profession_legend_cartographer.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (1 + ::Legends.Professions.getProfessionEffect(_def, 0)) * 100 + "%[/color] baseline"
         mode = "pattern"
-        en = "Current: [color=%positive%]<1 + ::Legends.Professions.getProfessionEffect(_def, 0)*100>%[/color] baseline"
-        ru = ""
+        en = "Current: [color=%positive%]<carto_cur:int>%[/color] baseline"
+        ru = "Сейчас: [color=%positive%]<carto_cur>%[/color] от базового уровня"
     }
     // context: profession_legend_cartographer.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + (1 + ::Legends.Professions.getProfessionEffect(_def, 1)) * 100 + "%[/color] baseline"
         mode = "pattern"
-        en = "Next: [color=%positive%]<1 + ::Legends.Professions.getProfessionEffect(_def, 1)*100>%[/color] baseline"
-        ru = ""
+        en = "Next: [color=%positive%]<carto_next:int>%[/color] baseline"
+        ru = "Далее: [color=%positive%]<carto_next>%[/color] от базового уровня"
     }
     // FILE: scripts\skills\professions\profession_legend_convincing_proposals.nut
     // context: profession_legend_convincing_proposals.getDynamicTooltip.ret.text
     {
         en = "Extra haggling"
-        ru = ""
+        ru = "Дополнительный торг"
     }
     // FILE: scripts\skills\professions\profession_legend_cooking.nut
     // context: profession_legend_cooking.getDynamicTooltip.text
     {
         en = "[color=%positive%]10%[/color] increased personal Cooking skill."
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к личному навыку готовки."
     }
     // FILE: scripts\skills\professions\profession_legend_crafting.nut
     // context: profession_legend_crafting.getDynamicTooltip.text
     {
         en = "[color=%positive%]10%[/color] increased personal Crafting skill."
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к личному навыку ремесла."
     }
     // FILE: scripts\skills\professions\profession_legend_cut_to_the_chase.nut
     // context: profession_legend_cut_to_the_chase.getDynamicTooltip.ret.text
     {
         en = "Items shown in rumoured locations"
-        ru = ""
+        ru = "Предметы, показываемые в местах из слухов"
     }
     // FILE: scripts\skills\professions\profession_legend_diplomacy.nut
     // context: profession_legend_diplomacy.getDynamicTooltip.ret.text
     {
         en = "Relation gain"
-        ru = ""
+        ru = "Прирост отношений"
     }
     // FILE: scripts\skills\professions\profession_legend_dog_breeder.nut
     // context: profession_legend_dog_breeder.getDynamicTooltip.ret.extend().text
     {
         en = "Chance for a downed animal to survive"
-        ru = ""
+        ru = "Шанс, что поверженное животное выживет"
     }
     // context: profession_legend_dog_breeder.getDynamicTooltip.ret.extend().text
     {
         // text = "Current: [color=%positive%]" + 100 * ::Legends.Professions.getAnimalSurvivalChance(0) + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<100*::Legends.Professions.getAnimalSurvivalChance(0)>%[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<dog_cur:int>%[/color]"
+        ru = "Сейчас: [color=%positive%]<dog_cur>%[/color]"
     }
     // context: profession_legend_dog_breeder.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + 100 * ::Legends.Professions.getAnimalSurvivalChance(1) + "%[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<100*::Legends.Professions.getAnimalSurvivalChance(1)>%[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<dog_next:int>%[/color]"
+        ru = "Далее: [color=%positive%]<dog_next>%[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_drill_sergeant.nut
     // context: profession_legend_drill_sergeant.getDynamicTooltip.ret.text
     {
         en = "Extra experience for non-veterans"
-        ru = ""
+        ru = "Дополнительный опыт для не-ветеранов"
     }
     // FILE: scripts\skills\professions\profession_legend_efficient_packing.nut
     // context: profession_legend_efficient_packing.getDynamicTooltip.ret.text
     {
         en = "Extra inventory slots"
-        ru = ""
+        ru = "Дополнительные ячейки в обозе"
     }
     // FILE: scripts\skills\professions\profession_legend_eye_for_talent.nut
     // context: profession_legend_eye_for_talent.getDynamicTooltip.ret.text
     {
         en = "Stars visible while recruiting"
-        ru = ""
+        ru = "Звёзды, видимые при найме"
     }
     // FILE: scripts\skills\professions\profession_legend_favoured_enemy.nut
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.text
     {
         // text = "[color=%positive%]+" + stats.HitChance + "[/color] Melee Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<stats.HitChance>[/color] Melee Skill"
-        ru = ""
+        en = "[color=%positive%]+<fav_melee:int>[/color] Melee Skill"
+        ru = "[color=%positive%]+<fav_melee>[/color] к навыку ближнего боя"
     }
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.text
     {
         // text = "[color=%positive%]+" + stats.HitChance + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<stats.HitChance>[/color] Ranged Skill"
-        ru = ""
+        en = "[color=%positive%]+<fav_ranged:int>[/color] Ranged Skill"
+        ru = "[color=%positive%]+<fav_ranged>[/color] к навыку дальнего боя"
     }
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.text
     {
         // text = "[color=%positive%]+" + stats.HitChance + "%[/color] Maximum Damage"
         mode = "pattern"
-        en = "[color=%positive%]+<stats.HitChance>%[/color] Maximum Damage"
-        ru = ""
+        en = "[color=%positive%]+<fav_damage:int>%[/color] Maximum Damage"
+        ru = "[color=%positive%]+<fav_damage>%[/color] к максимальному урону"
     }
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.text.format().format()
-    {
-        // text = format((stats.Kills > 0 ? format("This character has already made %s favored enemy kills for a total of %s XP", ::Legends.Text.highlightForLightBackground(stats.Kills), ::Legends.Text.highlightForLightBackground(stats.XP)) : "This character has not made any favored enemy kills yet"))
-        mode = "pattern"
-        en = "<format(This character has already made ::Legends.Text.highlightForLightBackground(stats.Kills) favored enemy kills for a total of ::Legends.Text.highlightForLightBackground(stats.XP) XP)>"
-        ru = ""
-    }
+    // en = "<format(This character has already made ::Legends.Text.highlightForLightBackground(stats.Kills) favored enemy kills for a total of ::Legends.Text.highlightForLightBackground(stats.XP) XP)>"  // подсказка вложенного format(); слияние допускает только один захват, поэтому шаблон с двумя захватами отклоняется
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.text.format().format()
-    {
-        // text = format((stats.Kills > 0 ? format("This character has already made %s favored enemy kills for a total of %s XP", ::Legends.Text.highlightForLightBackground(stats.Kills), ::Legends.Text.highlightForLightBackground(stats.XP)) : "This character has not made any favored enemy kills yet"))
-        mode = "pattern"
-        en = "<format(This character has not made any favored enemy kills yet)>"
-        ru = ""
-    }
+    // en = "<format(This character has not made any favored enemy kills yet)>"  // подсказка в обёртке format(); слияние допускает только один захват, поэтому литеральный перевод отклоняется
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]+" + ::Math.floor((this.m.BraveryMult - 1.0) * 100.0) + "%[/color] Resolve"
         mode = "pattern"
-        en = "[color=%positive%]+<::Math.floor(this.m.BraveryMult-1.0*100.0)>%[/color] Resolve"
-        ru = ""
+        en = "[color=%positive%]+<fav_resolve:int>%[/color] Resolve"
+        ru = "[color=%positive%]+<fav_resolve>%[/color] к решимости"
     }
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.push().text
     {
         en = " XP"
-        ru = ""
+        ru = " опыта"
     }
     // FILE: scripts\skills\professions\profession_legend_ferret_it_out.nut
     // context: profession_legend_ferret_it_out.getDynamicTooltip.ret.text
     {
         en = "Extra loot chance"
-        ru = ""
+        ru = "Дополнительный шанс добычи"
     }
     // FILE: scripts\skills\professions\profession_legend_field_surgery.nut
     // context: profession_legend_field_surgery.getDynamicTooltip.ret.text
     {
         en = "Survival chance when struck down"
-        ru = ""
+        ru = "Шанс выжить при смертельном ударе"
     }
     // FILE: scripts\skills\professions\profession_legend_fletching.nut
     // context: profession_legend_fletching.getDynamicTooltip.text
     {
         en = "[color=%positive%]10%[/color] increased personal Fletching skill."
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к личному навыку изготовления боеприпасов."
     }
     // FILE: scripts\skills\professions\profession_legend_food_preservation.nut
     // context: profession_legend_food_preservation.getDynamicTooltip.ret.text
     {
         en = "Extra days before food spoils"
-        ru = ""
+        ru = "Дополнительные дни до порчи еды"
     }
     // FILE: scripts\skills\professions\profession_legend_foraging.nut
     // context: profession_legend_foraging.getDynamicTooltip.text
     {
         en = "Foraging yields better rewards."
-        ru = ""
+        ru = "Собирательство приносит лучшие награды."
     }
     // FILE: scripts\skills\professions\profession_legend_friends_in_right_places.nut
     // context: profession_legend_friends_in_right_places.getDynamicTooltip.ret.text
     {
         en = "Extra trade goods in cities"
-        ru = ""
+        ru = "Дополнительные торговые товары в городах"
     }
     // FILE: scripts\skills\professions\profession_legend_gathering.nut
     // context: profession_legend_gathering.getDynamicTooltip.text
     {
         en = "[color=%positive%]10%[/color] increased personal Gathering skill."
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к личному навыку Сбора."
     }
     // FILE: scripts\skills\professions\profession_legend_greased_palms.nut
     // context: profession_legend_greased_palms.getDynamicTooltip.ret.text
     {
         en = "Items shown in caravans"
-        ru = ""
+        ru = "Предметы, показанные в караванах"
     }
     // FILE: scripts\skills\professions\profession_legend_hammer_them_out.nut
     // context: profession_legend_hammer_them_out.getDynamicTooltip.ret.text
     {
         en = "Repair speed"
-        ru = ""
+        ru = "Скорость ремонта"
     }
     // FILE: scripts\skills\professions\profession_legend_healing.nut
     // context: profession_legend_healing.getDynamicTooltip.text
     {
         en = "[color=%positive%]10%[/color] increased personal Healing skill."
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к личному навыку Лечения."
     }
     // FILE: scripts\skills\professions\profession_legend_highwayman.nut
     // context: profession_legend_highwayman.getDynamicTooltip.ret.text
     {
         en = "Caravan reveal distance"
-        ru = ""
+        ru = "Дальность обнаружения караванов"
     }
     // FILE: scripts\skills\professions\profession_legend_hippology.nut
     // context: profession_legend_hippology.getDynamicTooltip.ret.text
     {
         en = "Extra animal hp"
-        ru = ""
+        ru = "Дополнительные ОЗ животных"
     }
     // FILE: scripts\skills\professions\profession_legend_hunting.nut
     // context: profession_legend_hunting.getDynamicTooltip.text
     {
         en = "Hunting yields better rewards."
-        ru = ""
+        ru = "Охота даёт лучшие награды."
     }
     // FILE: scripts\skills\professions\profession_legend_lay_of_the_land.nut
     // context: profession_legend_lay_of_the_land.getDynamicTooltip.ret.text
     {
         en = "Extra chance to find maps"
-        ru = ""
+        ru = "Дополнительный шанс найти карты"
     }
     // FILE: scripts\skills\professions\profession_legend_lookout.nut
     // context: profession_legend_lookout.getDynamicTooltip.ret.text
     {
         en = "Vision radius"
-        ru = ""
+        ru = "Радиус обзора"
     }
     // FILE: scripts\skills\professions\profession_legend_materialist.nut
     // context: profession_legend_materialist.getDynamicTooltip.ret.text
     {
         en = "Looted item repair state"
-        ru = ""
+        ru = "Прочность добытого снаряжения"
     }
     // context: profession_legend_materialist.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (0.35 + ::Legends.Professions.getProfessionEffect(_def, 0)) * 100 + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<0.35 + ::Legends.Professions.getProfessionEffect(_def, 0)*100>%[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<matCur:str>%[/color]"
+        ru = "Сейчас: [color=%positive%]<matCur>%[/color]"
     }
     // context: profession_legend_materialist.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + (0.35 + ::Legends.Professions.getProfessionEffect(_def, 1)) * 100 + "%[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<0.35 + ::Legends.Professions.getProfessionEffect(_def, 1)*100>%[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<matNext:str>%[/color]"
+        ru = "Далее: [color=%positive%]<matNext>%[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_mining.nut
     // context: profession_legend_mining.getDynamicTooltip.text
     {
         en = "Mining yields better rewards."
-        ru = ""
+        ru = "Добыча даёт лучшие награды."
     }
     // FILE: scripts\skills\professions\profession_legend_negotiator.nut
     // context: profession_legend_negotiator.getDynamicTooltip.ret.text
     {
         en = "Improved negotiation payout"
-        ru = ""
+        ru = "Улучшенная оплата по переговорам"
     }
     // FILE: scripts\skills\professions\profession_legend_net_repair.nut
     // context: profession_legend_net_repair.getDynamicTooltip.ret.text
     {
         en = "Net repair cost"
-        ru = ""
+        ru = "Стоимость ремонта сетей"
     }
     // context: profession_legend_net_repair.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (::Legends.Professions.getProfessionEffect(_def) != 0 ? ::Math.round(15 / ::Legends.Professions.getProfessionEffect(_def)) : 15) + "[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<::Math.round(15/::Legends.Professions.getProfessionEffect(_def))>[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<netCurDyn:int>[/color]"
+        ru = "Сейчас: [color=%positive%]<netCurDyn>[/color]"
     }
     // context: profession_legend_net_repair.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (::Legends.Professions.getProfessionEffect(_def) != 0 ? ::Math.round(15 / ::Legends.Professions.getProfessionEffect(_def)) : 15) + "[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<15>[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<netCurInt:int>[/color]"
+        ru = "Сейчас: [color=%positive%]<netCurInt>[/color]"
     }
     // context: profession_legend_net_repair.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + ::Math.round(15 / ::Legends.Professions.getProfessionEffect(_def, 1)) + "[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<::Math.round(15/::Legends.Professions.getProfessionEffect(_def, 1))>[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<netNext:int>[/color]"
+        ru = "Далее: [color=%positive%]<netNext>[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_off_book_deal.nut
     // context: profession_legend_off_book_deal.getDynamicTooltip.ret.text
     {
         en = "Off Book Deal prices"
-        ru = ""
+        ru = "Цены неофициальных сделок"
     }
     // context: profession_legend_off_book_deal.getDynamicTooltip.ret.push().text
     {
         // text = "Current: [color=%negative%]" + Math.ceil((2 / ::Legends.Professions.getProfessionEffect(_def, 0)) * 100) + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%negative%]<Math.ceil(2/::Legends.Professions.getProfessionEffect(_def, 0)*100)>%[/color]"
-        ru = ""
+        en = "Current: [color=%negative%]<offCur:int>%[/color]"
+        ru = "Сейчас: [color=%negative%]<offCur>%[/color]"
     }
     // context: profession_legend_off_book_deal.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%negative%]" + Math.ceil((2 / ::Legends.Professions.getProfessionEffect(_def, 1)) * 100) + "%[/color]"
         mode = "pattern"
-        en = "Next: [color=%negative%]<Math.ceil(2/::Legends.Professions.getProfessionEffect(_def, 1)*100)>%[/color]"
-        ru = ""
+        en = "Next: [color=%negative%]<offNext:int>%[/color]"
+        ru = "Далее: [color=%negative%]<offNext>%[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_on_the_grapevine.nut
     // context: profession_legend_on_the_grapevine.getDynamicTooltip.ret.text
     {
         en = "Closest settlements revealed"
-        ru = ""
+        ru = "Раскрытие ближайших поселений"
     }
     // FILE: scripts\skills\professions\profession_legend_paymaster.nut
     // context: profession_legend_paymaster.getDynamicTooltip.ret.text
     {
         en = "Wages multiplier"
-        ru = ""
+        ru = "Множитель жалованья"
     }
     // context: profession_legend_paymaster.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (::Legends.Professions.getProfessionEffect(_def, 0) == 0 ? 100 : ::Math.round(100 / ::Legends.Professions.getProfessionEffect(_def, 0))) + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<100>%[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<payCurBase:int>%[/color]"
+        ru = "Сейчас: [color=%positive%]<payCurBase>%[/color]"
     }
     // context: profession_legend_paymaster.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + (::Legends.Professions.getProfessionEffect(_def, 0) == 0 ? 100 : ::Math.round(100 / ::Legends.Professions.getProfessionEffect(_def, 0))) + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<::Math.round(100/::Legends.Professions.getProfessionEffect(_def, 0))>%[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<payCurDyn:int>%[/color]"
+        ru = "Сейчас: [color=%positive%]<payCurDyn>%[/color]"
     }
     // context: profession_legend_paymaster.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + ::Math.round(100 / ::Legends.Professions.getProfessionEffect(_def, 1)) + "%[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<::Math.round(100/::Legends.Professions.getProfessionEffect(_def, 1))>%[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<payNext:int>%[/color]"
+        ru = "Далее: [color=%positive%]<payNext>%[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_personal_seal.nut
     // context: profession_legend_personal_seal.getDynamicTooltip.ret.text
     {
         en = "Renown for crafting equipment"
-        ru = ""
+        ru = "Слава за изготовление снаряжения"
     }
     // context: profession_legend_personal_seal.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + ::Legends.Professions.getProfessionEffect(_def, 0) + "%[/color] gold value"
         mode = "pattern"
-        en = "Current: [color=%positive%]<::Legends.Professions.getProfessionEffect(_def, 0)>%[/color] gold value"
-        ru = ""
+        en = "Current: [color=%positive%]<sealCur:str>%[/color] gold value"
+        ru = "Сейчас: [color=%positive%]<sealCur>%[/color] от стоимости в золоте"
     }
     // context: profession_legend_personal_seal.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + ::Legends.Professions.getProfessionEffect(_def, 1) + "%[/color] gold value"
         mode = "pattern"
-        en = "Next: [color=%positive%]<::Legends.Professions.getProfessionEffect(_def, 1)>%[/color] gold value"
-        ru = ""
+        en = "Next: [color=%positive%]<sealNext:str>%[/color] gold value"
+        ru = "Далее: [color=%positive%]<sealNext>%[/color] от стоимости в золоте"
     }
     // FILE: scripts\skills\professions\profession_legend_rationing.nut
     // context: profession_legend_rationing.getDynamicTooltip.ret.text
     {
         en = "Food consumed multiplier"
-        ru = ""
+        ru = "Множитель расхода еды"
     }
     // FILE: scripts\skills\professions\profession_legend_repairing.nut
     // context: profession_legend_repairing.getDynamicTooltip.text
     {
         en = "[color=%positive%]10%[/color] increased personal Repair skill."
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к личному навыку Ремонта."
     }
     // FILE: scripts\skills\professions\profession_legend_reserve_bundles.nut
     // context: profession_legend_reserve_bundles.getDynamicTooltip.ret.text
     {
         en = "Extra ammunition slots"
-        ru = ""
+        ru = "Дополнительные ячейки для боеприпасов"
     }
     // FILE: scripts\skills\professions\profession_legend_scholar.nut
     // context: profession_legend_scholar.getDynamicTooltip.text
     {
         en = "[color=%positive%]20%[/color] more profession experience gained."
-        ru = ""
+        ru = "[color=%positive%]20%[/color] больше опыта профессии."
     }
     // context: profession_legend_scholar.getDynamicTooltip.text
     {
         // text = "Gains an extra profession point upon reaching profession level [color=%positive%]" + ::Legends.Professions.Exp.ScholarPointLevel + "[/color]."
         mode = "pattern"
-        en = "Gains an extra profession point upon reaching profession level [color=%positive%]<::Legends.Professions.Exp.ScholarPointLevel>[/color]."
-        ru = ""
+        en = "Gains an extra profession point upon reaching profession level [color=%positive%]<scholarLvl:int>[/color]."
+        ru = "Даёт дополнительное очко профессии по достижении [color=%positive%]<scholarLvl>[/color] уровня профессии."
     }
     // FILE: scripts\skills\professions\profession_legend_scouting.nut
     // context: profession_legend_scouting.getDynamicTooltip.text
     {
         en = "[color=%positive%]10%[/color] increased personal Scouting skill."
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к личному навыку Разведки."
     }
     // FILE: scripts\skills\professions\profession_legend_scrap_efficiency.nut
     // context: profession_legend_scrap_efficiency.getDynamicTooltip.ret.text
     {
         en = "Less durability salvaged for each tool"
-        ru = ""
+        ru = "Меньше прочности требуется на каждый инструмент при разборке"
     }
     // context: profession_legend_scrap_efficiency.getDynamicTooltip.ret.text
     {
         // text = "Current: [color=%positive%]" + ::Math.round(::Math.minf(0.4, ::Legends.Professions.getProfessionEffect(_def, 0)) * 100) + "%[/color]"
         mode = "pattern"
-        en = "Current: [color=%positive%]<::Math.round(::Math.minf(0.4, ::Legends.Professions.getProfessionEffect(_def, 0))*100)>%[/color]"
-        ru = ""
+        en = "Current: [color=%positive%]<scrapCur:int>%[/color]"
+        ru = "Сейчас: [color=%positive%]<scrapCur>%[/color]"
     }
     // context: profession_legend_scrap_efficiency.getDynamicTooltip.ret.push().text
     {
         // text = "Next: [color=%positive%]" + ::Math.round(::Math.minf(0.4, ::Legends.Professions.getProfessionEffect(_def, 1)) * 100) + "%[/color]"
         mode = "pattern"
-        en = "Next: [color=%positive%]<::Math.round(::Math.minf(0.4, ::Legends.Professions.getProfessionEffect(_def, 1))*100)>%[/color]"
-        ru = ""
+        en = "Next: [color=%positive%]<scrapNext:int>%[/color]"
+        ru = "Далее: [color=%positive%]<scrapNext>%[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_scrapping.nut
     // context: profession_legend_scrapping.getDynamicTooltip.text
     {
         en = "[color=%positive%]10%[/color] increased personal Scrapping skill."
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к личному навыку Разборки."
     }
     // FILE: scripts\skills\professions\profession_legend_shady_deals.nut
     // context: profession_legend_shady_deals.getDynamicTooltip.ret.text
     {
         en = "Black market price multiplier"
-        ru = ""
+        ru = "Множитель цен чёрного рынка"
     }
     // FILE: scripts\skills\professions\profession_legend_silver_tongued.nut
     // context: profession_legend_silver_tongued.getDynamicTooltip.ret.text
     {
         en = "Recruitment and tryout cost multiplier"
-        ru = ""
+        ru = "Множитель стоимости найма и проверки"
     }
     // FILE: scripts\skills\professions\profession_legend_size_them_up.nut
     // context: profession_legend_size_them_up.getDynamicTooltip.ret.text
     {
         en = "Recruitment attribute range precision"
-        ru = ""
+        ru = "Точность диапазона характеристик при найме"
     }
     // FILE: scripts\skills\professions\profession_legend_skinning.nut
     // context: profession_legend_skinning.getDynamicTooltip.ret.text
     {
         en = "Extra beast trophy chance:"
-        ru = ""
+        ru = "Дополнительный шанс на трофей со зверя:"
     }
     // FILE: scripts\skills\professions\profession_legend_spare_parts.nut
     // context: profession_legend_spare_parts.getDynamicTooltip.ret.text
     {
         en = "Extra tool efficiency"
-        ru = ""
+        ru = "Дополнительная эффективность инструментов"
     }
     // FILE: scripts\skills\professions\profession_legend_spot_the_tells.nut
     // context: profession_legend_spot_the_tells.getDynamicTooltip.ret.text
     {
         en = "Chance to recognize traits on recruitment"
-        ru = ""
+        ru = "Шанс распознать черты при найме"
     }
     // FILE: scripts\skills\professions\profession_legend_thrifty.nut
     // context: profession_legend_thrifty.getDynamicTooltip.ret.text
     {
         en = "Chance to save materials while crafting"
-        ru = ""
+        ru = "Шанс сэкономить материалы при изготовлении"
     }
     // FILE: scripts\skills\professions\profession_legend_tools_drawers.nut
     // context: profession_legend_tools_drawers.getDynamicTooltip.ret.text
     {
         en = "Extra tool slots"
-        ru = ""
+        ru = "Дополнительные ячейки для инструментов"
     }
     // FILE: scripts\skills\professions\profession_legend_tradesman.nut
     // context: profession_legend_tradesman.getDynamicTooltip.ret.text
     {
         en = "Renown for selling goods"
-        ru = ""
+        ru = "Слава за продажу товаров"
     }
     // FILE: scripts\skills\professions\profession_legend_trailblazer.nut
     // context: profession_legend_trailblazer.getDynamicTooltip.ret.text
     {
         en = "Extra speed on difficult terrain"
-        ru = ""
+        ru = "Дополнительная скорость на сложной местности"
     }
     // FILE: scripts\skills\professions\profession_legend_training.nut
     // context: profession_legend_training.getDynamicTooltip.text
     {
         en = "[color=%positive%]10%[/color] increased personal Training skill."
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к личному навыку Тренировки."
     }
     // FILE: scripts\skills\professions\profession_legend_vulture.nut
     // context: profession_legend_vulture.getDynamicTooltip.ret.text
     {
         en = "Tools recovered after combat"
-        ru = ""
+        ru = "Инструменты, возвращаемые после боя"
     }
     // FILE: scripts\skills\professions\profession_legend_wheel_maintenance.nut
     // context: profession_legend_wheel_maintenance.getDynamicTooltip.ret.text
     {
         en = "Extra speed on world map"
-        ru = ""
+        ru = "Дополнительная скорость на карте мира"
     }
     // FILE: scripts\skills\professions\profession_legend_whip_them_into_shape.nut
     // context: profession_legend_whip_them_into_shape.getDynamicTooltip.ret.text
     {
         en = "XP granted to non-veterans on veteran kill"
-        ru = ""
+        ru = "Опыт не-ветеранам за убийство ветераном"
     }
     // FILE: scripts\skills\professions\profession_legend_woodcutting.nut
     // context: profession_legend_woodcutting.getDynamicTooltip.text
     {
         en = "Woodcutting yields better rewards."
-        ru = ""
+        ru = "Лесозаготовка даёт лучшие награды."
     }
     // FILE: scripts\skills\racial\legend_cluster_spider_racial.nut
     // context: legend_cluster_spider_racial.getActorHoverTooltip.::Legends.Text.inlineIcons()
@@ -104974,1002 +104889,1008 @@ local pairs = [
     // context: legend_aggressive_trait.create.m.Description
     {
         en = "This character is pretty aggressive, even to their own detriment."
-        ru = ""
+        ru = "Этот персонаж довольно агрессивен, даже себе во вред."
     }
     // context: legend_aggressive_trait.create.m.Titles
     {
         en = "the Boar"
-        ru = ""
+        ru = "Кабан"
     }
     // context: legend_aggressive_trait.create.m.Titles
     {
         en = "the Fire"
-        ru = ""
+        ru = "Огонь"
     }
     // context: legend_aggressive_trait.create.m.Titles
     {
         en = "the Crazy"
-        ru = ""
+        ru = "Безумный"
     }
     // context: legend_aggressive_trait.getTooltip.text
     {
         en = "[color=%positive%]+15%[/color] Melee Damage"
-        ru = ""
+        ru = "[color=%positive%]+15%[/color] к урону в ближнем бою"
     }
     // context: legend_aggressive_trait.getTooltip.text
     {
         en = "[color=%negative%]-5[/color] Defense from each surrounding enemy"
-        ru = ""
+        ru = "[color=%negative%]-5[/color] к защите от каждого окружающего врага"
     }
     // context: legend_aggressive_trait.getTooltip.text
     {
         en = "Will never start combat at wavering morale"
-        ru = ""
+        ru = "Никогда не начинает бой с нерешительным боевым духом"
     }
     // FILE: scripts\skills\traits\legend_ambitious_trait.nut
     // context: legend_ambitious_trait.create.m.Description
     {
         en = "Determined to be a hero."
-        ru = ""
+        ru = "Твёрдо намерен стать героем."
     }
     // context: legend_ambitious_trait.create.m.Titles
     {
         en = "the Talented"
-        ru = ""
+        ru = "Талантливый"
     }
     // context: legend_ambitious_trait.create.m.Titles
     {
         en = "the Smart"
-        ru = ""
+        ru = "Умный"
     }
     // context: legend_ambitious_trait.create.m.Titles
     {
         en = "the Future"
-        ru = ""
+        ru = "Будущее"
     }
     // context: legend_ambitious_trait.create.m.Titles
     {
         en = "the Thirsty"
-        ru = ""
+        ru = "Жаждущий"
     }
     // context: legend_ambitious_trait.create.m.Titles
     {
         en = "the Hope"
-        ru = ""
+        ru = "Надежда"
     }
     // context: legend_ambitious_trait.getTooltip.text
     {
         en = "[color=%positive%]+3[/color] Initiative"
-        ru = ""
+        ru = "[color=%positive%]+3[/color] к инициативе"
     }
     // FILE: scripts\skills\traits\legend_arena_champion_trait.nut
     // context: legend_arena_champion_trait.create.m.Description
     {
         en = "Every man and woman in the area stand secretly wants to be %fullname%, children play in streets dressed and fighting like %they% does. As they should."
-        ru = ""
+        ru = "Каждый мужчина и каждая женщина на трибунах втайне мечтают стать %fullname%, а дети на улицах играют, наряжаясь и сражаясь, как %fullname%. Так и должно быть."
     }
     // context: legend_arena_champion_trait.getTooltip.won
     {
         en = "all"
-        ru = ""
+        ru = "все"
     }
     // context: legend_arena_champion_trait.getTooltip.text
     {
         // text = this.getDescription() + " So far, this character has fought in " + matches + " matches and won " + won + " of them."
         mode = "pattern"
-        en = "<this.getDescription()> So far, this character has fought in <matches> matches and won <won> of them."
-        ru = ""
+        en = "<desc:str> So far, this character has fought in <matches:int> matches and won <won:word> of them."
+        plural = "matches"
+        n1 = "<desc> На данный момент этот персонаж провёл <matches> бой и выиграл <won:t> из них."
+        n2 = "<desc> На данный момент этот персонаж провёл <matches> боя и выиграл <won:t> из них."
+        n5 = "<desc> На данный момент этот персонаж провёл <matches> боёв и выиграл <won:t> из них."
     }
     // context: legend_arena_champion_trait.getTooltip.text
     {
         en = "[color=%positive%]+15[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+15[/color] к решимости"
     }
     // context: legend_arena_champion_trait.getTooltip.text
     {
         en = "[color=%positive%]+5[/color] Hitpoints"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] ОЗ"
     }
     // context: legend_arena_champion_trait.getTooltip.text
     {
         en = "[color=%positive%]+5%[/color] Damage"
-        ru = ""
+        ru = "[color=%positive%]+5%[/color] к урону"
     }
     // context: legend_arena_champion_trait.getTooltip.text
     {
         en = "Has a [color=%positive%]50%[/color] chance to survive if struck down and not killed by a fatality"
-        ru = ""
+        ru = "Имеет [color=%positive%]50%[/color] шанс выжить, будучи поверженным, если удар не окажется смертельным"
     }
     // FILE: scripts\skills\traits\legend_arena_invictus_trait.nut
     // context: legend_arena_invictus_trait.create.m.Description
     {
         en = "With a single fist raised, %fullname% stops the crowd cheering. With both raised, they shout %their% name from the stands. Gladiators rather wrestle a Lindwurm than fight %them% in the arena."
-        ru = ""
+        ru = "Поднимая один кулак, %fullname% заставляет толпу смолкнуть. Когда подняты оба, с трибун скандируют имя %fullname%. Гладиаторы скорее схватятся с Линдвурмом, чем выйдут против %fullname% на арене."
     }
     // context: legend_arena_invictus_trait.getTooltip.ret.text
     {
         en = "[color=%positive%]+18[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+18[/color] к решимости"
     }
     // context: legend_arena_invictus_trait.getTooltip.ret.text
     {
         en = "[color=%positive%]+10[/color] Hitpoints"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] ОЗ"
     }
     // context: legend_arena_invictus_trait.getTooltip.ret.push().text
     {
         en = "Increases the penalty to the morale check from fearsome by [color=%positive%]10%[/color] of your arena wins"
-        ru = ""
+        ru = "Увеличивает штраф к проверке боевого духа от навыка 'Устрашающий' на [color=%positive%]10%[/color] от ваших побед на арене"
     }
     // context: legend_arena_invictus_trait.getTooltip.ret.push().text
     {
         en = "Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent with a penalty equal to [color=%positive%]10%[/color] of your arena wins"
-        ru = ""
+        ru = "Любая атака, наносящая хотя бы 1 урон по ОЗ, вызывает у противника проверку боевого духа со штрафом, равным [color=%positive%]10%[/color] от ваших побед на арене"
     }
     // FILE: scripts\skills\traits\legend_cannibalistic_trait.nut
     // context: legend_cannibalistic_trait.create.m.Description
     {
         en = "This character has tasted forbidden meat and has since developed a craving for it."
-        ru = ""
+        ru = "Этот персонаж отведал запретного мяса и с тех пор постоянно жаждет его."
     }
     // context: legend_cannibalistic_trait.getTooltip.text
     {
         en = "Provides additional recipes at camp crafting"
-        ru = ""
+        ru = "Даёт дополнительные рецепты для изготовления в лагере"
     }
     // FILE: scripts\skills\traits\legend_charming_trait.nut
     // context: legend_charming_trait.create.m.Description
     {
         en = "Some say you can get almost anywhere with a trustworthy demeanor and a warm smile."
-        ru = ""
+        ru = "Говорят, с внушающим доверие видом и тёплой улыбкой можно добиться почти всего."
     }
     // context: legend_charming_trait.getTooltip.text
     {
         en = "Has a [color=%positive%]10%[/color] chance to boost up company morale at the start of a combat"
-        ru = ""
+        ru = "Имеет [color=%positive%]10%[/color] шанс поднять боевой дух компании в начале боя"
     }
     // FILE: scripts\skills\traits\legend_deathly_spectre_trait.nut
     // context: legend_deathly_spectre_trait.create.m.Description
     {
         en = "The shadow of undeath follows this character due to having a necromancer nearby, they will probably be resurrected after death but retain any injuries sustained."
-        ru = ""
+        ru = "Тень нежити преследует этого персонажа, поскольку рядом находится некромант: после смерти его, вероятно, воскресят, но все полученные травмы сохранятся."
     }
     // context: legend_deathly_spectre_trait.create.m.Titles
     {
         en = "the Forsaken"
-        ru = ""
+        ru = "Отверженный"
     }
     // context: legend_deathly_spectre_trait.create.m.Titles
     {
         en = "the Dying"
-        ru = ""
+        ru = "Умирающий"
     }
     // context: legend_deathly_spectre_trait.getTooltip.text
     {
         en = "Has a [color=%positive%]66%[/color] chance to be resurrected as undead when killed, any injuries will be retained"
-        ru = ""
+        ru = "Имеет [color=%positive%]66%[/color] шанс воскреснуть после гибели в виде нежити; полученные травмы сохранятся"
     }
     // FILE: scripts\skills\traits\legend_disciple_of_the_inquisition_trait.nut
     // context: legend_disciple_of_the_inquisition_trait.create.m.Description
     {
         en = "This character is a disciple of the Old Gods, an individual with unquestionable loyalty to the faith. They embrace physical pain and peril as bringing them closer to salvation."
-        ru = ""
+        ru = "Этот персонаж — последователь Старых богов, безоговорочно преданный вере. Он принимает телесную боль и опасности, поскольку они приближают его к спасению."
     }
     // context: legend_disciple_of_the_inquisition_trait.getTooltip.text
     {
         en = "[color=%positive%]+20[/color] Hitpoints"
-        ru = ""
+        ru = "[color=%positive%]+20[/color] ОЗ"
     }
     // context: legend_disciple_of_the_inquisition_trait.getTooltip.text
     {
         en = "Is not affected by fresh injuries sustained during the current battle"
-        ru = ""
+        ru = "На него не действуют свежие травмы, полученные в текущем бою."
     }
     // FILE: scripts\skills\traits\legend_double_tongued_trait.nut
     // context: legend_double_tongued_trait.create.m.Description
     {
         en = "The nature of humanity brings out the destructive side in many, however this one appears to be worse than the usual."
-        ru = ""
+        ru = "Человеческая природа пробуждает во многих разрушительное начало, но у этого персонажа оно, похоже, сильнее обычного."
     }
     // context: legend_double_tongued_trait.getTooltip.text
     {
         en = "Has a [color=%negative%]5%[/color] chance to start ranting about the inevitability of entropy and depress company morale at the start of a combat"
-        ru = ""
+        ru = "Имеет [color=%negative%]5%[/color] шанс в начале боя пуститься в рассуждения о неизбежности энтропии и подорвать боевой дух компании"
     }
     // context: legend_double_tongued_trait.getTooltip.text
     {
         en = "Mercenaries who are Pessimistic, Superstitious, Paranoid, Traumatized, or have a Deathwish are strangely inspired by these dark speeches and gain [color=%positive%]+2[/color] Action Points"
-        ru = ""
+        ru = "Наёмники-пессимисты, суеверные, параноики, перенёсшие душевную травму или жаждущие смерти странным образом воодушевляются этими мрачными речами и получают [color=%positive%]+2[/color] очка действий"
     }
     // context: legend_double_tongued_trait.getTooltip.text
     {
         en = "Considers death unavoidable, experiences no morale check when allies die"
-        ru = ""
+        ru = "Считает смерть неизбежной и не проходит проверку боевого духа, когда гибнут союзники"
     }
     // FILE: scripts\skills\traits\legend_fear_nobles_trait.nut
     // context: legend_fear_nobles_trait.create.m.Description
     {
         en = "Some past event or particularly convincing story in this character's life has left them scared of what nobles are capable of, making this character less reliable when facing nobles on the battlefield."
-        ru = ""
+        ru = "Какое-то событие из прошлого или особенно убедительная история в жизни этого персонажа внушили ему страх перед тем, на что способна знать, из-за чего он менее надёжен в бою против знати."
     }
     // context: legend_fear_nobles_trait.getTooltip.text
     {
         en = "[color=%negative%]-10[/color] Resolve when in battle with nobles"
-        ru = ""
+        ru = "[color=%negative%]-10[/color] к решимости в бою против знати"
     }
     // context: legend_fear_nobles_trait.getTooltip.text
     {
         en = "[color=%negative%]-5%[/color] Melee Skill when in battle with nobles"
-        ru = ""
+        ru = "[color=%negative%]-5%[/color] к навыку ближнего боя в бою против знати"
     }
     // context: legend_fear_nobles_trait.getTooltip.text
     {
         en = "[color=%negative%]-5%[/color] Ranged Skill when in battle with nobles"
-        ru = ""
+        ru = "[color=%negative%]-5%[/color] к навыку дальнего боя в бою против знати"
     }
     // FILE: scripts\skills\traits\legend_fleshless_trait.nut
     // context: legend_fleshless_trait.create.m.Description
     {
         en = "Only bones remain, with all skin rotten or torn away."
-        ru = ""
+        ru = "Остались лишь кости, а вся кожа сгнила или сорвана."
     }
     // context: legend_fleshless_trait.getTooltip.ret.text
     {
         en = "Immune to Bleeding, poison and most fresh injuries."
-        ru = ""
+        ru = "Иммунитет к кровотечению, яду и большинству свежих травм."
     }
     // context: legend_fleshless_trait.getTooltip.ret.text
     {
         en = "Recovers hitpoints at only 20% of the normal rate. Requires no food and has resistance to piercing type attacks."
-        ru = ""
+        ru = "Восстанавливает ОЗ лишь на 20% от обычной скорости. Не нуждается в еде и устойчив к колющим атакам."
     }
     // context: legend_fleshless_trait.getTooltip.ret.text
     {
         en = "Effected by fatigue at 10% normal rate."
-        ru = ""
+        ru = "Усталость накапливается со скоростью лишь 10% от обычной."
     }
     // context: legend_fleshless_trait.getTooltip.ret.text
     {
         en = "Not affected by morale checks or allies fleeing or dying."
-        ru = ""
+        ru = "Не подвержен проверкам боевого духа, а также бегству или гибели союзников."
     }
     // FILE: scripts\skills\traits\legend_hate_nobles_trait.nut
     // context: legend_hate_nobles_trait.create.m.Description
     {
         en = "Some past event in this character's life has fueled a burning hatred for all things upper class"
-        ru = ""
+        ru = "Какое-то событие в прошлом этого персонажа разожгло в нём жгучую ненависть ко всему, что связано со знатью"
     }
     // context: legend_hate_nobles_trait.getTooltip.text
     {
         en = "[color=%positive%]+10[/color] Resolve when in a battle against nobles"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к решимости в бою против знати"
     }
     // context: legend_hate_nobles_trait.getTooltip.text
     {
         en = "[color=%positive%]+5%[/color] Melee Skill when in a battle against nobles"
-        ru = ""
+        ru = "[color=%positive%]+5%[/color] к навыку ближнего боя в бою против знати"
     }
     // context: legend_hate_nobles_trait.getTooltip.text
     {
         en = "[color=%positive%]+5%[/color] Ranged Skill when in a battle against nobles"
-        ru = ""
+        ru = "[color=%positive%]+5%[/color] к навыку дальнего боя в бою против знати"
     }
     // FILE: scripts\skills\traits\legend_horse_trait.nut
     // context: legend_horse_trait.create.m.Description
     {
         en = "A horse eats more than humans, can't wear human armor, moves much better on flat terrain, but worse on rough terrain"
-        ru = ""
+        ru = "Лошадь ест больше человека, не может носить человеческие доспехи, намного лучше движется по ровной местности, но хуже — по пересечённой."
     }
     // context: legend_horse_trait.create.m.Titles
     {
         en = "the Horse"
-        ru = ""
+        ru = "Лошадь"
     }
     // context: legend_horse_trait.create.m.Titles
     {
         en = "the Stallion"
-        ru = ""
+        ru = "Жеребец"
     }
     // context: legend_horse_trait.create.m.Titles
     {
         en = "the Mare"
-        ru = ""
+        ru = "Кобыла"
     }
     // FILE: scripts\skills\traits\legend_intensive_training_trait.nut
     // context: legend_intensive_training_trait.create.m.Description
     {
         en = "This character has some military training but will take time to find their feet.\n Place them in the training camp to hone their skills. Training progress points will be earned over time.\n At 15 points, this character will gain a perk point and one positive trait relevant to their combat style.\n\n [color=%negative%]You can only gain training progress points with the upgraded training retinue![/color]"
-        ru = ""
+        ru = "У этого персонажа есть кое-какая военная выучка, но ему потребуется время, чтобы освоиться.\n Поместите его в тренировочный лагерь, чтобы отточить навыки. Очки прогресса тренировок будут начисляться со временем.\n Набрав 15 очков, этот персонаж получит очко навыков и одну положительную черту, подходящую его боевому стилю.\n\n [color=%negative%]Очки прогресса тренировок можно получать только при наличии улучшенного тренировочного плаца![/color]"
     }
     // context: legend_intensive_training_trait.finishedTraining.m.Description
     {
         en = "This character has completed basic training.\n Experience gained from all sources has been permanently increased by [color=%positive%]+5%[/color].\n This character can still get perk and attribute points from training."
-        ru = ""
+        ru = "Этот персонаж прошёл базовую подготовку.\n Получаемый из всех источников опыт навсегда увеличен на [color=%positive%]+5%[/color].\n Этот персонаж всё ещё может получать очки навыков и характеристик за тренировки."
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         en = "The donkey looks at you, somewhat confused..."
-        ru = ""
+        ru = "Осёл смотрит на вас в некотором недоумении..."
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = this.isMaxReached() ? "Training results:": "Training results so far:"
         en = "Training results:"
-        ru = ""
+        ru = "Результаты тренировок:"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = this.isMaxReached() ? "Training results:": "Training results so far:"
         en = "Training results so far:"
-        ru = ""
+        ru = "Результаты тренировок на данный момент:"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + getStatsIncreased() + "[/color] total skill points"
         mode = "pattern"
-        en = "[color=%positive%]<getStatsIncreased()>[/color] total skill points"
-        ru = ""
+        en = "[color=%positive%]<totalStats:int>[/color] total skill points"
+        ru = "[color=%positive%]<totalStats>[/color] всего очков характеристик"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + this.m.HitpointsAdded + "[/color] Hitpoints"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.HitpointsAdded>[/color] Hitpoints"
-        ru = ""
+        en = "[color=%positive%]<hpAdded:int>[/color] Hitpoints"
+        ru = "[color=%positive%]<hpAdded>[/color] ОЗ"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + this.m.StaminaAdded + "[/color] Fatigue"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.StaminaAdded>[/color] Fatigue"
-        ru = ""
+        en = "[color=%positive%]<fatAdded:int>[/color] Fatigue"
+        ru = "[color=%positive%]<fatAdded>[/color] к выносливости"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + this.m.BraveAdded + "[/color] Resolve"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.BraveAdded>[/color] Resolve"
-        ru = ""
+        en = "[color=%positive%]<braveAdded:int>[/color] Resolve"
+        ru = "[color=%positive%]<braveAdded>[/color] к решимости"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + this.m.IniAdded + "[/color] Initiative"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.IniAdded>[/color] Initiative"
-        ru = ""
+        en = "[color=%positive%]<iniAdded:int>[/color] Initiative"
+        ru = "[color=%positive%]<iniAdded>[/color] к инициативе"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + this.m.MatkAdded + "[/color] Melee Skill"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.MatkAdded>[/color] Melee Skill"
-        ru = ""
+        en = "[color=%positive%]<matkAdded:int>[/color] Melee Skill"
+        ru = "[color=%positive%]<matkAdded>[/color] к навыку ближнего боя"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + this.m.RatkAdded + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.RatkAdded>[/color] Ranged Skill"
-        ru = ""
+        en = "[color=%positive%]<ratkAdded:int>[/color] Ranged Skill"
+        ru = "[color=%positive%]<ratkAdded>[/color] к навыку дальнего боя"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + this.m.MdefAdded + "[/color] Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.MdefAdded>[/color] Melee Defense"
-        ru = ""
+        en = "[color=%positive%]<mdefAdded:int>[/color] Melee Defense"
+        ru = "[color=%positive%]<mdefAdded>[/color] к защите в ближнем бою"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + this.m.RdefAdded + "[/color] Ranged Defense"
         mode = "pattern"
-        en = "[color=%positive%]<this.m.RdefAdded>[/color] Ranged Defense"
-        ru = ""
+        en = "[color=%positive%]<rdefAdded:int>[/color] Ranged Defense"
+        ru = "[color=%positive%]<rdefAdded>[/color] к защите в дальнем бою"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + 1 + "[/color] Perk point",
         mode = "pattern"
-        en = "[color=%positive%]<1>[/color] Perk point"
-        ru = ""
+        en = "[color=%positive%]<perkPoint:int>[/color] Perk point"
+        ru = "[color=%positive%]<perkPoint>[/color] очко навыков"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]" + ::Legends.Traits.get(this, this.m.TraitGained).getName() + "[/color] trait"
         mode = "pattern"
-        en = "[color=%positive%]<::Legends.Traits.get(this, , , this.m.TraitGained).getName()>[/color] trait"
-        ru = ""
+        en = "[color=%positive%]<traitGained:str>[/color] trait"
+        ru = "черта: [color=%positive%]<traitGained>[/color]"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         en = "This character has not started training"
-        ru = ""
+        ru = "Этот персонаж ещё не начал тренироваться"
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         en = "Cannot train in settlements anymore."
-        ru = ""
+        ru = "Больше не может тренироваться в поселениях."
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         en = "Can train in settlements."
-        ru = ""
+        ru = "Может тренироваться в поселениях."
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "Can train in settlements again after [color=%positive%]" + this.m.SettlementTrainingDelay + "[/color] battles."
         mode = "pattern"
-        en = "Can train in settlements again after [color=%positive%]<this.m.SettlementTrainingDelay>[/color] battles."
-        ru = ""
+        en = "Can train in settlements again after [color=%positive%]<trainDelay:int>[/color] battles."
+        plural = "trainDelay"
+        n1 = "Снова сможет тренироваться в поселениях через [color=%positive%]<trainDelay>[/color] бой."
+        n2 = "Снова сможет тренироваться в поселениях через [color=%positive%]<trainDelay>[/color] боя."
+        n5 = "Снова сможет тренироваться в поселениях через [color=%positive%]<trainDelay>[/color] боёв."
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         en = "Can change trained trait in settlements."
-        ru = ""
+        ru = "Может сменить выученную черту в поселениях."
     }
     // context: legend_intensive_training_trait.getTooltip.tooltip.push().text
     {
         // text = "Can change trained trait in settlements again after [color=%positive%]" + this.m.TraitRerollDelay + "[/color] battles."
         mode = "pattern"
-        en = "Can change trained trait in settlements again after [color=%positive%]<this.m.TraitRerollDelay>[/color] battles."
-        ru = ""
+        en = "Can change trained trait in settlements again after [color=%positive%]<rerollDelay:int>[/color] battles."
+        plural = "rerollDelay"
+        n1 = "Снова сможет сменить выученную черту в поселениях через [color=%positive%]<rerollDelay>[/color] бой."
+        n2 = "Снова сможет сменить выученную черту в поселениях через [color=%positive%]<rerollDelay>[/color] боя."
+        n5 = "Снова сможет сменить выученную черту в поселениях через [color=%positive%]<rerollDelay>[/color] боёв."
     }
     // context: legend_intensive_training_trait.onDeserialize.m.Name
     {
         en = "Training fulfilled"
-        ru = ""
+        ru = "Обучение завершено"
     }
     // context: legend_intensive_training_trait.onDeserialize.m.Description
     {
         en = "This character has completed all their training and cannot learn more from training in camp.\n Experience gained from training has been permanently increased by [color=%positive%]+5%[/color].\n This character won't get perk and attribute points from training in camp anymore."
-        ru = ""
+        ru = "Этот персонаж завершил всё обучение и больше не может ничему научиться на тренировках в лагере.\n Опыт, полученный за тренировки, навсегда увеличен на [color=%positive%]+5%[/color].\n Этот персонаж больше не будет получать очки навыков и характеристик за тренировки в лагере."
     }
     // FILE: scripts\skills\traits\legend_light_trait.nut
     // context: legend_light_trait.create.m.Description
     {
         en = "Being exceptionally light, this character's strikes don't really hurt, however they're also extremely fast."
-        ru = ""
+        ru = "Этот персонаж на редкость лёгок, поэтому его удары почти не ранят, зато он чрезвычайно быстр."
     }
     // context: legend_light_trait.create.m.Titles
     {
         en = "the Feather"
-        ru = ""
+        ru = "Перо"
     }
     // context: legend_light_trait.create.m.Titles
     {
         en = "the Rabbit"
-        ru = ""
+        ru = "Кролик"
     }
     // context: legend_light_trait.create.m.Titles
     {
         en = "the Lightning"
-        ru = ""
+        ru = "Молния"
     }
     // context: legend_light_trait.getTooltip.text
     {
         en = "[color=%negative%]-10%[/color] Melee Damage"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] к урону в ближнем бою"
     }
     // FILE: scripts\skills\traits\legend_lone_wolf_relationship_trait.nut
     // context: legend_lone_wolf_relationship_trait.create.m.Description
     {
         en = "If you can see this something is fucked up"
-        ru = ""
+        ru = "Если вы это видите, значит, всё пошло к чертям."
     }
     // context: legend_lone_wolf_relationship_trait.getTooltip.text
     {
         en = "[color=%positive%]Costs no upkeep[/color]"
-        ru = ""
+        ru = "[color=%positive%]Не требует содержания[/color]"
     }
     // context: legend_lone_wolf_relationship_trait.getTooltip.text
     {
         en = "[color=%positive%]Gains bonuses based on how many allies are nearby, this is amplified by their current level[/color]"
-        ru = ""
+        ru = "[color=%positive%]Получает бонусы в зависимости от числа союзников поблизости; их текущий уровень усиливает этот эффект[/color]"
     }
     // FILE: scripts\skills\traits\legend_lumbering_trait.nut
     // context: legend_lumbering_trait.create.m.Description
     {
         en = "Being exceptionally purposeful, this character's strikes hurt plenty, but they're also slower."
-        ru = ""
+        ru = "Отличаясь исключительной целеустремлённостью, этот персонаж наносит крайне болезненные удары, но делает это медленнее."
     }
     // context: legend_lumbering_trait.create.m.Titles
     {
         en = "the Ox"
-        ru = ""
+        ru = "Вол"
     }
     // context: legend_lumbering_trait.create.m.Titles
     {
         en = "the Iron"
-        ru = ""
+        ru = "Железный"
     }
     // context: legend_lumbering_trait.create.m.Titles
     {
         en = "the Tower"
-        ru = ""
+        ru = "Башня"
     }
     // context: legend_lumbering_trait.create.m.Titles
     {
         en = "the Bull"
-        ru = ""
+        ru = "Бык"
     }
     // FILE: scripts\skills\traits\legend_martial_trait.nut
     // context: legend_martial_trait.create.m.Description
     {
         en = "Better not shake a hand with this one."
-        ru = ""
+        ru = "Лучше не пожимать ему руку."
     }
     // context: legend_martial_trait.create.m.Titles
     {
         en = "the Steady"
-        ru = ""
+        ru = "Уравновешен"
     }
     // context: legend_martial_trait.create.m.Titles
     {
         en = "the Nail"
-        ru = ""
+        ru = "Гвоздь"
     }
     // context: legend_martial_trait.getTooltip.text
     {
         en = "[color=%positive%]+5%[/color] Melee Damage"
-        ru = ""
+        ru = "[color=%positive%]+5%[/color] к урону в ближнем бою"
     }
     // FILE: scripts\skills\traits\legend_natural_order_trait.nut
     // context: legend_natural_order_trait.create.m.Description
     {
         en = "Nature is not for the faint of heart — those that dwell on the fringes of society not only thrive in the danger, but know the natural order of things will eat them alive. Quite literally."
-        ru = ""
+        ru = "Природа не для слабонервных — те, кто живёт на задворках общества, не только процветают в опасности, но и знают, что естественный порядок вещей сожрёт их заживо. В самом буквальном смысле."
     }
     // context: legend_natural_order_trait.getTooltip.text
     {
         en = "[color=%positive%]+5[/color] Resolve when in battle with beasts"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к решимости в сражении со зверями"
     }
     // context: legend_natural_order_trait.getTooltip.text
     {
         en = "[color=%positive%]+10%[/color] Melee damage when in battle with beasts"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к урону в ближнем бою в сражении со зверями"
     }
     // context: legend_natural_order_trait.getTooltip.text
     {
         en = "[color=%positive%]+10%[/color] Ranged damage when in battle with beasts"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к урону в дальнем бою в сражении со зверями"
     }
     // context: legend_natural_order_trait.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%positive%]+10%[/color] " + ::Legends.Text.inlineIcons("damage_dealt") + ", [color=%positive%]+5[/color] " + ::Legends.Text.inlineIcons("bravery");
         mode = "pattern"
-        en = "[color=%positive%]+10%[/color] <::Legends.Text.inlineIcons(damage_dealt)>, [color=%positive%]+5[/color] <::Legends.Text.inlineIcons(bravery)>"
-        ru = ""
+        en = "[color=%positive%]+10%[/color] <damage_dealt:str>, [color=%positive%]+5[/color] <bravery:str>"
+        ru = "[color=%positive%]+10%[/color] <damage_dealt>, [color=%positive%]+5[/color] <bravery>"
     }
     // FILE: scripts\skills\traits\legend_noble_killer_trait.nut
     // context: legend_noble_killer_trait.create.m.Description
     {
         en = "This character has learned from birth how to fight noble houses"
-        ru = ""
+        ru = "Этот персонаж с рождения учился сражаться со знатными домами"
     }
     // context: legend_noble_killer_trait.getTooltip.text
     {
         en = "[color=%positive%]+10[/color] Melee Skill when in a battle against a noble house"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к навыку ближнего боя в бою против знатного дома"
     }
     // context: legend_noble_killer_trait.getTooltip.text
     {
         en = "[color=%positive%]+10[/color] Ranged Skill when in a battle against a noble house"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к навыку дальнего боя в бою против знатного дома"
     }
     // FILE: scripts\skills\traits\legend_nyctophobia_trait.nut
     // context: legend_nyctophobia_trait.create.m.Description
     {
         en = "A dislike of the dark can be a childish fear for some, but with what's been running around in the wilds lately, maybe it isn't as odd anymore..."
-        ru = ""
+        ru = "Нелюбовь к темноте для некоторых может быть детским страхом, но с тем, что в последнее время шастает по диким землям, возможно, это уже не так странно..."
     }
     // context: legend_nyctophobia_trait.getTooltip.text
     {
         en = "[color=%negative%]-10[/color] Resolve during Nighttime"
-        ru = ""
+        ru = "[color=%negative%]-10[/color] к решимости ночью"
     }
     // context: legend_nyctophobia_trait.getTooltip.text
     {
         en = "[color=%negative%]-20[/color] Resolve when attacked by mental effects during Nighttime"
-        ru = ""
+        ru = "[color=%negative%]-20[/color] к решимости при атаках психическими эффектами ночью"
     }
     // context: legend_nyctophobia_trait.getTooltip.text
     {
         en = "[color=%positive%]+5[/color] Resolve during daytime"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к решимости днём"
     }
     // FILE: scripts\skills\traits\legend_pragmatic_trait.nut
     // context: legend_pragmatic_trait.create.m.Description
     {
         en = "Concerned more with matters of fact than with what could or should be."
-        ru = ""
+        ru = "Его больше занимают факты, чем то, что могло бы или должно было бы быть."
     }
     // context: legend_pragmatic_trait.getTooltip.text
     {
         en = "[color=%negative%]-10%[/color] Chance To Hit Head"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] к шансу попадания в голову"
     }
     // FILE: scripts\skills\traits\legend_predictable_trait.nut
     // context: legend_predictable_trait.create.m.Description
     {
         en = "It is always quite clear what this character is about to do, announcing hits before they come and looking intently for a moment before deciding to move. This gives time for enemies to dodge away."
-        ru = ""
+        ru = "Всегда довольно ясно, что этот персонаж собирается делать: он заранее возвещает о своих ударах и на мгновение пристально смотрит, прежде чем решиться на движение. Это даёт врагам время увернуться."
     }
     // context: legend_predictable_trait.getTooltip.text
     {
         en = "[color=%negative%]-5[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-5[/color] к инициативе"
     }
     // FILE: scripts\skills\traits\legend_prosthetic_ear_trait.nut
     // context: legend_prosthetic_ear_trait.create.m.Description
     {
         en = "A wax ear stitched into one's head. Hardly a proper replacement, but some sense of balance is returned and very faint noises can be heard."
-        ru = ""
+        ru = "Восковое ухо, пришитое к голове. Вряд ли это полноценная замена, но оно отчасти возвращает чувство равновесия, а также позволяет слышать очень тихие звуки."
     }
     // context: legend_prosthetic_ear_trait.create.m.Name
     {
         en = "Enhanced Prosthetic Ear"
-        ru = ""
+        ru = "Улучшенный протез уха"
     }
     // context: legend_prosthetic_ear_trait.create.m.Description
     {
         en = "Until you look closely this prosthetic is hard to distinguish from a real ear and seems to convey sound as good as a real ear. An otherworldly scream is a lot less frightening when one can choose if they want to hear it at all, so against your better judgement, a gate is installed to filter out noise. Sadly your orders also fall on deaf ears."
-        ru = ""
+        ru = "Пока не присмотришься, этот протез трудно отличить от настоящего уха, и звук он, кажется, передаёт не хуже. Потусторонний вопль уже не так пугает, когда можешь сам выбрать, слышать его или нет, поэтому, вопреки здравому смыслу, в протез встраивают заслонку, отсеивающую шум. Увы, ваши приказы тоже падают на глухие уши."
     }
     // context: legend_prosthetic_ear_trait.getTooltip.ret.push().text
     {
         en = "[color=%negative%]-5%[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-5%[/color] к инициативе"
     }
     // context: legend_prosthetic_ear_trait.getTooltip.ret.push().text
     {
         en = "[color=%negative%]-5%[/color] Block"
-        ru = ""
+        ru = "[color=%negative%]-5%[/color] к блоку"
     }
     // context: legend_prosthetic_ear_trait.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+10[/color] Resolve at morale checks against fear, panic or mind control effects"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к решимости в проверках боевого духа против страха, паники или эффектов контроля разума"
     }
     // FILE: scripts\skills\traits\legend_prosthetic_eye_trait.nut
     // context: legend_prosthetic_eye_trait.create.m.Description
     {
         en = "My, what pretty eyes! This one seems a bit off, however, and the owner has to constantly shift their pupil back into position to look straight."
-        ru = ""
+        ru = "Ого, какие красивые глаза! Правда, этот слегка косит, и его владельцу приходится постоянно возвращать зрачок на место, чтобы смотреть прямо."
     }
     // context: legend_prosthetic_eye_trait.getTooltip.ret.push().text
     {
         en = "[color=%negative%]-2[/color] Vision"
-        ru = ""
+        ru = "[color=%negative%]-2[/color] к обзору"
     }
     // FILE: scripts\skills\traits\legend_prosthetic_finger_trait.nut
     // context: legend_prosthetic_finger_trait.getTooltip.ret.text
     {
         en = "[color=%negative%]-2%[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%negative%]-2%[/color] к навыку ближнего боя"
     }
     // context: legend_prosthetic_finger_trait.getTooltip.ret.text
     {
         en = "[color=%negative%]-2%[/color] Ranged Skill"
-        ru = ""
+        ru = "[color=%negative%]-2%[/color] к навыку дальнего боя"
     }
     // FILE: scripts\skills\traits\legend_prosthetic_foot_trait.nut
     // context: legend_prosthetic_foot_trait.create.m.Description
     {
         en = "Amputation is a thing of life, and the wearer of this prosthetic foot was lucky enough to be given a replacement after the removal of their maimed one. It's awful to walk on, but at least you can walk."
-        ru = ""
+        ru = "Ампутация — обычное дело в жизни, и носящему этот протез повезло: после удаления искалеченной ступни ему дали замену. Ходить с ней ужасно, но хотя бы можно ходить."
     }
     // context: legend_prosthetic_foot_trait.create.m.Name
     {
         en = "Enhanced Prosthetic Foot"
-        ru = ""
+        ru = "Улучшенный протез ступни"
     }
     // context: legend_prosthetic_foot_trait.create.m.Description
     {
         en = "Amputation might be a part of mercenary life, but not only can the replacement be comfortable to walk with but also useful."
-        ru = ""
+        ru = "Ампутация, быть может, и часть жизни наёмника, но замена может быть не только удобной при ходьбе, но и полезной."
     }
     // context: legend_prosthetic_foot_trait.getTooltip.text
     {
         en = "Builds up [color=%negative%]%_fat%[/color] more fatigue for each tile travelled"
-        ru = ""
+        ru = "Накапливает на [color=%negative%]%_fat%[/color] больше усталости за каждую пройденную клетку"
     }
     // context: legend_prosthetic_foot_trait.getTooltip.text
     {
         en = "[color=%negative%]-%_ini%%[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-%_ini%%[/color] к инициативе"
     }
     // context: legend_prosthetic_foot_trait.getTooltip.text
     {
         en = "[color=%negative%]-%_ini%%[/color] Block"
-        ru = ""
+        ru = "[color=%negative%]-%_ini%%[/color] к блоку"
     }
     // FILE: scripts\skills\traits\legend_prosthetic_forearm_trait.nut
     // context: legend_prosthetic_forearm_trait.create.m.Description
     {
         en = "A brand new arm for a sword to be swung with. Of course, the user loses most control in their arm, all feeling, and must manually change the position of their fingers with their other hand. But still, at least it's something."
-        ru = ""
+        ru = "Совсем новая рука, которой можно размахивать мечом. Правда, её обладатель почти теряет контроль над рукой и всякую чувствительность, а положение пальцев приходится вручную менять другой рукой. Но всё же это хоть что-то."
     }
     // FILE: scripts\skills\traits\legend_prosthetic_hand_trait.nut
     // context: legend_prosthetic_hand_trait.create.m.Description
     {
         en = "Fine craftsmanship allows the wearer of this prosthetic to articulate the joints with some effort, allowing the fingers to be bent to hold a shield or a sword. Of course, you lose quite a bit of finesse with such an item."
-        ru = ""
+        ru = "Тонкая работа позволяет владельцу этого протеза с некоторым усилием шевелить суставами, сгибая пальцы, чтобы держать щит или меч. Разумеется, с такой штукой вы изрядно теряете в ловкости."
     }
     // context: legend_prosthetic_hand_trait.create.m.Name
     {
         en = "Enhanced Prosthetic Hand"
-        ru = ""
+        ru = "Улучшенный протез руки"
     }
     // context: legend_prosthetic_hand_trait.create.m.Description
     {
         en = "A masterwork prosthetic hand which articulates joints without resistance. The fingers grip whatever they are holding very tightly, making it near impossible to knock a weapon from this hand. Spikes were added to make punches hurt even more."
-        ru = ""
+        ru = "Искусно сделанная протезная рука, чьи суставы двигаются без сопротивления. Пальцы очень крепко сжимают всё, что держат, так что выбить оружие из этой руки почти невозможно. Для пущей боли от ударов кулаком на неё добавили шипы."
     }
     // context: legend_prosthetic_hand_trait.getTooltip.ret.extend().text
     {
         // text = "[color=%negative%]-" + malus + "%[/color] Melee Defense when using a shield"
         mode = "pattern"
-        en = "[color=%negative%]-<malus>%[/color] Melee Defense when using a shield"
-        ru = ""
+        en = "[color=%negative%]-<malus:int>%[/color] Melee Defense when using a shield"
+        ru = "[color=%negative%]-<malus>%[/color] к защите в ближнем бою при использовании щита"
     }
     // context: legend_prosthetic_hand_trait.getTooltip.ret.extend().text
     {
         // text = "[color=%negative%]-" + malus + "%[/color] Ranged Defense when using a shield"
         mode = "pattern"
-        en = "[color=%negative%]-<malus>%[/color] Ranged Defense when using a shield"
-        ru = ""
+        en = "[color=%negative%]-<malus:int>%[/color] Ranged Defense when using a shield"
+        ru = "[color=%negative%]-<malus>%[/color] к защите в дальнем бою при использовании щита"
     }
     // context: legend_prosthetic_hand_trait.getTooltip.ret.extend().text
     {
         // text = "[color=%negative%]-" + malus + "%[/color] Melee Skill when NOT using a shield"
         mode = "pattern"
-        en = "[color=%negative%]-<malus>%[/color] Melee Skill when NOT using a shield"
-        ru = ""
+        en = "[color=%negative%]-<malus:int>%[/color] Melee Skill when NOT using a shield"
+        ru = "[color=%negative%]-<malus>%[/color] к навыку ближнего боя, если щит НЕ используется"
     }
     // context: legend_prosthetic_hand_trait.getTooltip.ret.extend().text
     {
         // text = "[color=%negative%]-" + malus + "%[/color] Ranged Skill when NOT using a shield"
         mode = "pattern"
-        en = "[color=%negative%]-<malus>%[/color] Ranged Skill when NOT using a shield"
-        ru = ""
+        en = "[color=%negative%]-<malus:int>%[/color] Ranged Skill when NOT using a shield"
+        ru = "[color=%negative%]-<malus>%[/color] к навыку дальнего боя, если щит НЕ используется"
     }
     // FILE: scripts\skills\traits\legend_prosthetic_leg_trait.nut
     // context: legend_prosthetic_leg_trait.create.m.Description
     {
         en = "A fake leg of wood and metal. Not much to run on, but at least it'll let a man hobble. While it makes the most annoying clanking noise you've ever heard, it'll ensure a mercenary is able to walk."
-        ru = ""
+        ru = "Искусственная нога из дерева и металла. На ней особо не побегаешь, но хотя бы с ней можно ковылять. Она издаёт самый раздражающий лязг, какой вы когда-либо слышали, зато гарантирует, что наёмник сможет ходить."
     }
     // context: legend_prosthetic_leg_trait.create.m.Name
     {
         en = "Enhanced Prosthetic Leg"
-        ru = ""
+        ru = "Улучшенный протез ноги"
     }
     // context: legend_prosthetic_leg_trait.create.m.Description
     {
         en = "Lovingly recrafted prosthetic leg, which due to some mechanical marvel moves almost like a real leg. It still doesn't perform like a normal leg, but walking with it doesn't resemble shambling. Some reinforced pieces with spikes allow the wearer's kicks to be very damaging."
-        ru = ""
+        ru = "С любовью переделанный протез ноги, который благодаря некоему механическому чуду двигается почти как настоящая нога. Он всё ещё уступает обычной ноге, но ходьба с ним уже не похожа на шарканье. Несколько усиленных шипами деталей позволяют владельцу наносить очень болезненные пинки."
     }
     // context: legend_prosthetic_leg_trait.getTooltip.ret.text
     {
         en = "[color=%negative%]-20%[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-20%[/color] к инициативе"
     }
     // context: legend_prosthetic_leg_trait.getTooltip.ret.push().text
     {
         en = "[color=#400080]Kick[/color] will now deal 15-30 damage"
-        ru = ""
+        ru = "[color=#400080]Пинок[/color] теперь наносит 15-30 урона"
     }
     // FILE: scripts\skills\traits\legend_prosthetic_nose_trait.nut
     // context: legend_prosthetic_nose_trait.create.m.Description
     {
         en = "A roughly made fake nose that does more to ensure the wearer can actually breath than actually make them look nice. Try not to lie."
-        ru = ""
+        ru = "Грубо сработанный фальшивый нос, который больше помогает владельцу дышать, чем украшает его. Постарайтесь не врать."
     }
     // context: legend_prosthetic_nose_trait.create.m.Name
     {
         en = "Enhanced Prosthetic Nose"
-        ru = ""
+        ru = "Улучшенный протез носа"
     }
     // context: legend_prosthetic_nose_trait.create.m.Description
     {
         en = "Lovingly recrafted to both ensure the wearer can breath normally, but also has a mechanism that slowly releases vapors from berserker mushrooms that allows the user to enter a sort of combat trance. Will not feel injuries and has increased aggression."
-        ru = ""
+        ru = "С любовью переделан так, чтобы владелец мог нормально дышать, а также получил механизм, медленно выпускающий пары грибов берсерка, которые вводят его в некое подобие боевого транса. Он не чувствует травм и становится агрессивнее."
     }
     // context: legend_prosthetic_nose_trait.getTooltip.ret.push().text
     {
         en = "[color=%negative%]-5%[/color] Max Fatigue"
-        ru = ""
+        ru = "[color=%negative%]-5%[/color] к выносливости"
     }
     // context: legend_prosthetic_nose_trait.getTooltip.ret.extend().text
     {
         en = "[color=%positive%]+10%[/color] Damage in Melee"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к урону в ближнем бою"
     }
     // FILE: scripts\skills\traits\legend_rotting_flesh_trait.nut
     // context: legend_rotting_flesh_trait.create.m.Description
     {
         en = "With flesh is pale and gaunt, this one rots away as merely a souless animal."
-        ru = ""
+        ru = "Его плоть бледна и измождена, а сам он гниёт, словно бездушная тварь."
     }
     // context: legend_rotting_flesh_trait.getTooltip.text
     {
         en = "Recovers hitpoints at only 10% of the normal rate and requires 2 medicine per day to maintain instead of food. Is immune to most types of injuries including bleeding and poison."
-        ru = ""
+        ru = "Восстанавливает ОЗ со скоростью лишь 10% от обычной и требует 2 единицы медицины в день для поддержания вместо еды. Иммунен к большинству видов травм, включая кровотечение и яд."
     }
     // context: legend_rotting_flesh_trait.getTooltip.text
     {
         en = "Movement costs +1 Action Point per tile"
-        ru = ""
+        ru = "Передвижение стоит на 1 ОД больше за каждую клетку"
     }
     // context: legend_rotting_flesh_trait.getTooltip.text
     {
         en = "Not affected by fatigue buildup"
-        ru = ""
+        ru = "Не подвержен накоплению усталости"
     }
     // context: legend_rotting_flesh_trait.getTooltip.text
     {
         en = "Not affected by morale or mood and requires no pay"
-        ru = ""
+        ru = "Не подвержен влиянию боевого духа или настроения и не требует жалованья"
     }
     // context: legend_rotting_flesh_trait.getTooltip.text
     {
         en = "Experience is gained at 75% normal rate"
-        ru = ""
+        ru = "Опыт начисляется в размере 75% от обычной нормы"
     }
     // context: legend_rotting_flesh_trait.onAdded.actor.m.Flags.add()
-    {
-        en = "undead"
-        ru = ""
-    }
+    // en = "undead"  // флаг состояния, проверяется в коде
     // FILE: scripts\skills\traits\legend_seductive_trait.nut
     // context: legend_seductive_trait.create.m.Description
     {
         en = "Although many things can be taken at the point of a sword, some things will always be more potent than cold steel; the flash of an eyelash, the locking of a gaze..."
-        ru = ""
+        ru = "Хотя многое можно взять остриём меча, кое-что всегда будет могущественнее холодной стали: взмах ресниц, задержанный взгляд..."
     }
     // context: legend_seductive_trait.getTooltip.text
     {
         en = "[color=%positive%]+0.3%[/color] haggling skill"
-        ru = ""
+        ru = "[color=%positive%]+0.3%[/color] к навыку торга"
     }
     // FILE: scripts\skills\traits\legend_slack_trait.nut
     // context: legend_slack_trait.create.m.Description
     {
         en = "Doesn't really care what you are doing. Just here for salary and food."
-        ru = ""
+        ru = "Ему всё равно, чем вы тут занимаетесь. Он здесь только ради жалованья и еды."
     }
     // context: legend_slack_trait.create.m.Titles
     {
         en = "the Slack"
-        ru = ""
+        ru = "Бездельник"
     }
     // context: legend_slack_trait.create.m.Titles
     {
         en = "the Lazy"
-        ru = ""
+        ru = "Лентяй"
     }
     // context: legend_slack_trait.getTooltip.text
     {
         en = "[color=%negative%]-3[/color] Initiative"
-        ru = ""
+        ru = "[color=%negative%]-3[/color] к инициативе"
     }
     // context: legend_slack_trait.getTooltip.text
     {
         en = "[color=%negative%]-3[/color] Resolve"
-        ru = ""
+        ru = "[color=%negative%]-3[/color] к решимости"
     }
     // context: legend_slack_trait.getTooltip.text
     {
         en = "[color=%negative%]-5%[/color] Experience Gain"
-        ru = ""
+        ru = "[color=%negative%]-5%[/color] к получению опыта"
     }
     // FILE: scripts\skills\traits\legend_steady_hands_trait.nut
     // context: legend_steady_hands_trait.create.m.Description
     {
         en = "Having particularly steady hands, this character can shoot straighter than most"
-        ru = ""
+        ru = "Руки у него особенно твёрдые, поэтому он стреляет точнее большинства."
     }
     // context: legend_steady_hands_trait.create.m.Titles
     {
         en = "the Still"
-        ru = ""
+        ru = "Неподвижный"
     }
     // FILE: scripts\skills\traits\legend_sureshot_trait.nut
     // context: legend_sureshot_trait.create.m.Description
     {
         en = "Takes time to hit the exact right spot on a target, this in turn makes them an easier target"
-        ru = ""
+        ru = "Не спешит, чтобы угодить точно в нужное место на цели, но из-за этого сам становится более лёгкой мишенью."
     }
     // context: legend_sureshot_trait.getTooltip.text
     {
         en = "[color=%positive%]+10%[/color] Ranged Damage"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к урону в дальнем бою"
     }
     // FILE: scripts\skills\traits\legend_talented_trait.nut
     // context: legend_talented_trait.create.m.Description
     {
         en = "Has natural skills, talents and abilities. Born to be successful."
-        ru = ""
+        ru = "Обладает природными задатками, талантами и способностями. Рождён для успеха."
     }
     // context: legend_talented_trait.create.m.Titles
     {
         en = "the Natural"
-        ru = ""
+        ru = "Прирождённый"
     }
     // context: legend_talented_trait.create.m.Titles
     {
         en = "the Gifted"
-        ru = ""
+        ru = "Одарённый"
     }
     // context: legend_talented_trait.getTooltip.text
     {
         en = "[color=%positive%]+2[/color] to every attribute"
-        ru = ""
+        ru = "[color=%positive%]+2[/color] ко всем характеристикам"
     }
     // FILE: scripts\skills\traits\legend_undead_killer_trait.nut
     // context: legend_undead_killer_trait.create.m.Description
     {
         en = "This character has learned the hard way how to kill things that won't stay dead"
-        ru = ""
+        ru = "Этот персонаж на собственном горьком опыте узнал, как убивать то, что не хочет оставаться мёртвым."
     }
     // context: legend_undead_killer_trait.getTooltip.text
     {
         en = "[color=%positive%]+10[/color] Melee Skill when in battle with undead"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к навыку ближнего боя в бою с нежитью"
     }
     // context: legend_undead_killer_trait.getTooltip.text
     {
         en = "[color=%positive%]+10[/color] Ranged Skill when in a battle with undead"
-        ru = ""
+        ru = "[color=%positive%]+10[/color] к навыку дальнего боя в бою с нежитью"
     }
     // FILE: scripts\skills\traits\legend_united_in_chains_trait.nut
     // context: legend_united_in_chains_trait.create.m.Description
     {
         en = "This character has formed a bond with other former slaves. For every other Indebted on the field, this character gets [color=%positive%]+1[/color] Melee Skill, Ranged Skill, Melee Defense, Ranged Defense, and Resolve."
-        ru = ""
+        ru = "Этот персонаж сблизился с другими бывшими рабами. За каждого другого Должника на поле боя этот персонаж получает [color=%positive%]+1[/color] к навыку ближнего боя, навыку дальнего боя, защите в ближнем бою, защите в дальнем бою и решимости."
     }
     // FILE: scripts\skills\traits\legend_unpredictable_trait.nut
     // context: legend_unpredictable_trait.create.m.Description
     {
         en = "It is unclear what this character will ever do next, often dodging, faking and feinting moves. This makes it easier to score good hits."
-        ru = ""
+        ru = "Никогда неясно, что этот персонаж выкинет в следующий раз: он часто уклоняется, блефует и делает обманные выпады. Это помогает ему наносить более удачные удары."
     }
     // context: legend_unpredictable_trait.create.m.Titles
     {
         en = "the Dicey"
-        ru = ""
+        ru = "Непредсказуемый"
     }
     // context: legend_unpredictable_trait.getTooltip.text
     {
         en = "[color=%positive%]+5[/color] Initiative"
-        ru = ""
+        ru = "[color=%positive%]+5[/color] к инициативе"
     }
     // FILE: scripts\skills\traits\legend_withering_aura_trait.nut
     // context: legend_withering_aura_trait.create.m.Description
     {
         en = "This character is under the effect of a dark aura. They are slow, sluggish and have difficulty fighting. However, the numbness has yielded beneficial side effects..."
-        ru = ""
+        ru = "Этот персонаж находится под действием тёмной ауры. Он медлителен, вял и с трудом сражается. Однако онемение принесло и благотворные побочные эффекты..."
     }
     // context: legend_withering_aura_trait.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+25%[/color] less damage received"
-        ru = ""
+        ru = "[color=%positive%]+25%[/color] меньше получаемого урона"
     }
     // context: legend_withering_aura_trait.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+10%[/color] Health"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] ОЗ"
     }
     // context: legend_withering_aura_trait.getTooltip.ret.push().text
     {
         en = "[color=%negative%]-5%[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%negative%]-5%[/color] к навыку ближнего боя"
     }
     // context: legend_withering_aura_trait.getTooltip.ret.push().text
     {
         en = "[color=%negative%]-5%[/color] Ranged Skill"
-        ru = ""
+        ru = "[color=%negative%]-5%[/color] к навыку дальнего боя"
     }
     // FILE: scripts\states\world\camp_manager.nut
     // context: camp_manager.updateAssignments.text
