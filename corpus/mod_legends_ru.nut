@@ -57248,151 +57248,151 @@ local pairs = [
     // context: raiders_scenario.o.create.m.Name
     {
         en = "Northern Raiders"
-        ru = ""
+        ru = "Северные налётчики"
     }
     // context: raiders_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_135.png[/img][/p][p]For all your adult life you have been raiding and pillaging in these lands. But with the local peasantry poor as mice, you may want to finally expand into the profitable field of mercenary work - that is, if your potential employers are willing to forgive your past transgressions.\n[color=#bcad8c]Warband:[/color] Start with three experienced barbarians, and increased chance of finding [color=#c90000]bloodthirsty brutes, barbarians, killers and assassins[/color].\n[color=#bcad8c]Pillagers:[/color] [color=%positive%]15%[/color] chance to get any items from slain enemies, that might not otherwise be available to loot.\n[color=#bcad8c]Outlaws:[/color] Start with [color=#c90000]perks for hunting civilians[/color], bad relations to most human factions, only other outlaws are keen to work for you.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_135.png[/img][/p][p]Всю взрослую жизнь вы разоряли и грабили эти земли. Но местные крестьяне бедны как мыши, так что, возможно, пора наконец податься в прибыльное ремесло наёмника — если, конечно, ваши потенциальные наниматели готовы простить прошлые прегрешения.\n[color=#bcad8c]Боевая ватага:[/color] Начинаете с тремя опытными варварами, а шанс встретить [color=#c90000]кровожадных громил, варваров, убийц и ассасинов[/color] повышен.\n[color=#bcad8c]Грабители:[/color] [color=%positive%]15%[/color] шанс получить любые предметы с убитых врагов, которые иначе могли бы не попасть в добычу.\n[color=#bcad8c]Изгои:[/color] Начинаете с [color=#c90000]навыками охоты на мирных жителей[/color], плохими отношениями с большинством человеческих фракций; работать на вас готовы только другие изгои.[/p]"
     }
     // context: raiders_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "A sturdy warrior, %name% has been through many campaigns of raiding and pillaging. Although a %person% of few words, the raider is an absolutely vicious specimen in battle. Even for a raider, what %they% does to defeated villagers irks many. It is likely %they% came with you to satiate %their% more sadistic lusts."
-        ru = ""
+        ru = "Крепкий воин, %name% прошёл через множество походов, грабежей и разорений. Хотя этот налётчик не слишком разговорчив, в бою он — сущий зверь. Даже для налётчика то, что он делает с побеждёнными селянами, многих коробит. Вероятно, он пошёл с вами, чтобы утолить свои более садистские желания."
     }
     // context: raiders_scenario.o.onSpawnAssets.bros[0].improveMood()
     {
         en = "Had a successful raid"
-        ru = ""
+        ru = "Совершил удачный налёт"
     }
     // context: raiders_scenario.o.onSpawnAssets.warhound.m.Name
     {
         en = "Fenrir the Warhound"
-        ru = ""
+        ru = "Фенрир Боевой Пёс"
     }
     // context: raiders_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "%name% was a %child% when taken from a southern village and raised amongst the barbarians of the wastes. While %they% learned the language and culture, %they% never fit in and was a constant victim of cruel jokes and games. You are not sure if %they% has followed you to return home or to get away from %their% northern 'family'."
-        ru = ""
+        ru = "%name% был ребёнком, когда его забрали из южной деревни и вырастили среди варваров пустошей. Он выучил язык и обычаи, но так и не прижился и постоянно становился жертвой жестоких шуток и забав. Вы не уверены, пошёл ли он с вами, чтобы вернуться домой или сбежать от своей северной «семьи»."
     }
     // context: raiders_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "Barbarian raiders often take from lands foreign to them. Most see their raids as a matter of material and women, but occasionally they will enslave formidable boys with great potential. %name%, a northerner, was such a child and %they% was raised to be a raider %themselves%. Half %their% life was with %their% primitive clan, and the other half with those who took %them%. This has made %them% as hardy and brutish a warrior as one can get."
-        ru = ""
+        ru = "Варварские налётчики часто берут добычу в чужих землях. Большинство видят в налётах источник добра и женщин, но иногда они порабощают и крепких мальчишек с большим потенциалом. %name%, северянин, был таким ребёнком, и его вырастили налётчиком. Половину жизни он провёл со своим примитивным кланом, а другую половину — с теми, кто его забрал. Это сделало его таким закалённым и свирепым воином, каких мало."
     }
     // context: raiders_scenario.o.onSpawnAssets.bros[3].getBackground().m.RawDescription
     {
         en = "The man who put you on the path, you believe %name% may serve some greater role to your attaining immense treasures. You have seen northern gimps and one-armed men who would best %them% in combat, but %their% knowledge and intelligence may be sharper blades in good time."
-        ru = ""
+        ru = "Человек, наставивший вас на путь, — вы верите, что %name% ещё может сыграть важную роль в обретении вами несметных сокровищ. Вы видели северных калек и одноруких, что справились бы с ним в бою, но его знания и ум могут со временем оказаться клинками поострее."
     }
     // context: raiders_scenario.o.onSpawnAssets.bros[3].improveMood()
     {
         en = "Thinks he managed to convince you to give up raiding and pillaging"
-        ru = ""
+        ru = "Считает, что сумел убедить вас оставить грабежи и разорения"
     }
     // context: raiders_scenario.o.onSpawnPlayer.houses[i].Faction.addPlayerRelation()
     {
         en = "You are considered outlaws and barbarians"
-        ru = ""
+        ru = "Вас считают изгоями и варварами"
     }
     // context: raiders_scenario.o.onHiredByScenario._bro.worsenMood()
     {
         en = "Is uncomfortable with joining raiders"
-        ru = ""
+        ru = "Не в восторге от того, что примкнул к налётчикам"
     }
     // context: raiders_scenario.o.onHiredByScenario._bro.improveMood()
     {
         en = "Is excited at becoming a raider"
-        ru = ""
+        ru = "Рад тому, что стал налётчиком"
     }
     // FILE: mod_legends\hooks\scenarios\world\random_scenario.nut
     // context: random_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_74.png[/img][/p][p]Start a campaign with a randomly picked origin. How exciting![/p] [p]Tip: move the scroll bar slowly to view all scenarios[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_74.png[/img][/p][p]Начните кампанию со случайно выбранным происхождением. Как захватывающе![/p] [p]Совет: медленно двигайте полосу прокрутки, чтобы просмотреть все сценарии[/p]"
     }
     // FILE: mod_legends\hooks\scenarios\world\rangers_scenario.nut
     // context: rangers_scenario.o.create.m.Name
     {
         en = "Band of Poachers"
-        ru = ""
+        ru = "Банда браконьеров"
     }
     // context: rangers_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_10.png[/img][/p][p]For years you have made a decent living by poaching in the local woods, evading your lord's men by being quick on your feet. But pickings have become slimmer and slimmer, and you are faced with a decision - how to make a living when all you know is how to use a bow?\n\n[color=#bcad8c]Hunters:[/color] Start with a group of three woodsmen.\n[color=#bcad8c]Expert Scouts:[/color] You move faster and can always get a scouting report for any enemies near you.\n[color=#bcad8c]Travel Light:[/color] You can carry fewer items in your company's inventory.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_10.png[/img][/p][p]Годами вы неплохо жили браконьерством в местных лесах, уходя от людей лорда благодаря быстрым ногам. Но добыча становилась всё скуднее и скуднее, и перед вами встал выбор: как жить, если единственное твоё умение — стрелять из лука?\n\n[color=#bcad8c]Охотники:[/color] Начинаете с группой из трёх лесных жителей.\n[color=#bcad8c]Искусные разведчики:[/color] Вы двигаетесь быстрее и всегда можете получить разведдонесение о любых врагах поблизости.\n[color=#bcad8c]Налегке:[/color] Вы можете носить меньше предметов в инвентаре компании.[/p]"
     }
     // context: rangers_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{A bit of a devious runt, though a good person at heart. %name% used to hunt for the local liege, but when the nobleman died falling into an unseen ravine the hunter was blamed and kicked out of court. With some guile, %name% turned hunting talents into poaching and fur trade. Has a merchant's mind and was quick to engender the idea of mercenary work because of it.}"
-        ru = ""
+        ru = "{Немного плутоватый недомерок, но в душе хороший человек. %name% прежде охотился на местного сюзерена, но когда дворянин погиб, свалившись в невидимый овраг, охотника обвинили и выгнали из двора. Смекалкой %name% превратил охотничьи таланты в браконьерство и торговлю мехом. У него ум торговца, и именно он быстро подал идею наёмничества.}"
     }
     // context: rangers_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{%name% fell into poaching after a drought ravaged the personal farmstead. Like most poachers, %name% is not truly of the criminal mind. Long grouped together in the hunting gangs, the poacher was quick to nominate you as captain of the new sellsword outfit.}"
-        ru = ""
+        ru = "{%name% занялся браконьерством после того, как засуха разорила личную ферму. Как и большинство браконьеров, %name% вовсе не преступник по натуре. Долго промышлявший в охотничьих ватагах, он быстро предложил вас в капитаны нового наёмного отряда.}"
     }
     // context: rangers_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "{A former jester whose gag was to shoot three water jugs out of the sky. You do not know how %name% got into poaching and you sense bitterness about some jester-related drama, but an excellent archer nonetheless. Likes to pretend being a far better shot than you. Nonsense, of course.}"
-        ru = ""
+        ru = "{Бывший шут, чья коронная шутка — сбить в воздухе три кувшина с водой. Вы не знаете, как %name% попал в браконьеры, и чувствуете горечь от какой-то шутовской драмы, но стрелок он отличный. Любит делать вид, что стреляет куда лучше вас. Вздор, разумеется.}"
     }
     // context: rangers_scenario.o.onSpawnPlayer.f.addPlayerRelation()
     {
         en = "Heard rumors of you poaching in their woods"
-        ru = ""
+        ru = "Слышал слухи, что вы браконьерствуете в их лесах"
     }
     // FILE: mod_legends\hooks\scenarios\world\southern_quickstart_scenario.nut
     // context: southern_quickstart_scenario.o.create.m.Name
     {
         en = "Southern Mercenaries"
-        ru = ""
+        ru = "Южные наёмники"
     }
     // context: southern_quickstart_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_156.png[/img][/p][p]You and your small band of mercenaries have done the dirty work of small-time merchants for years, yet you are barely a step above brigands. You want to be bigger than that. You want it all. And the Gilder will reveal the way to you.\n\n[color=#bcad8c]A quick start into the southern part of the world, without any particular advantages or disadvantages.[/color][/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_156.png[/img][/p][p]Вы и ваша небольшая шайка наёмников годами делали грязную работу для мелких торговцев, но едва ли поднялись выше разбойников. Вы хотите большего. Вы хотите всё. И Златоликий укажет вам путь.\n\n[color=#bcad8c]Быстрый старт в южной части мира, без особых преимуществ и недостатков.[/color][/p]"
     }
     // context: southern_quickstart_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{%name% was once in a Vizier's elite vanguard. A pitched battle saw the entire legion annihilated and %name% buried beneath their bodies. Abandoned to the desert, %name% survived by means that even to this day shall not be told. But the unerring loyalty to you speaks more than any war story ever could.}"
-        ru = ""
+        ru = "{%name% когда-то служил в элитном авангарде визиря. В решающей битве весь легион уничтожили, и %name% оказался погребён под телами. Брошенный в пустыне, %name% выжил способами, о которых не расскажут и по сей день. Но непоколебимая верность вам говорит больше любой военной истории.}"
     }
     // context: southern_quickstart_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{If loyalty was gold, this might be the wealthiest person to stand beneath the Gilder's eye. You found %name% being ambushed in an alley and promptly fought off the thieves. The southerner swore allegiance to you for one year. And it has been many since. Despite a lousy first fighting impression, %name% is a formidable warrior when not getting bushwhacked.}"
-        ru = ""
+        ru = "{Если бы верность была золотом, это был бы самый богатый человек под оком Златоликого. Вы наткнулись на %name%, когда его в переулке подстерегали воры, и мигом отбили нападение. Южанин поклялся в верности вам на один год. С тех пор прошло много лет. Несмотря на скверное первое впечатление от боя, %name% — грозный воин, когда его не бьют из-за угла.}"
     }
     // context: southern_quickstart_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "{You are not entirely sure of %name%'s past, only that the path traveled has not had as much shine as one would hope. %name% has attempted to live many lives, but the army said no, the city guard refused and the brothels closed their doors shut. A life as a Crownling it is then. %name% thinks a glorious and hastened death will mean a faster trip to the Gilder's eye so the two of them can discuss why exactly the life lived was so troublesome. When the southerner is not moping about, %name% can be cheerful and funny. Just keep the mercenary away from drinks and priests.}"
-        ru = ""
+        ru = "{Вы не вполне уверены в прошлом %name%, знаете лишь, что пройденный путь не был так блестящ, как хотелось бы. %name% пытался прожить много жизней, но армия сказала нет, городская стража отказала, а бордели захлопнули двери. Значит, быть ему кроновцем. %name% считает, что славная и скорая смерть означает более быстрый путь к оку Златоликого, где они вдвоём обсудят, отчего же жизнь была так тяжела. Когда южанин не хандрит, он бывает весёлым и забавным. Только держите наёмника подальше от выпивки и жрецов.}"
     }
     // FILE: mod_legends\hooks\scenarios\world\trader_scenario.nut
     // context: trader_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_41.png[/img][/p]You are running a small trading caravan and have most of your crowns invested into trading goods. But the roads have become dangerous - brigands and greenskins lay in ambush, and there are rumors of even worse things out there.\n\n [color=#bcad8c]Not a Warrior:[/color] Start with no renown, every non-combat recruit gains the Peaceable perk. Professional soldiers will cost 25% more and have a high chance of having additional bad traits and be less eager to stick around if things get tough. Cannot recruit outlaws.\n [color=#bcad8c]Avatar:[/color] Start with a cunning and wealthy merchant, the caravan will be dissolved if they die.\n [color=#bcad8c]Bribery:[/color] Pay off human enemies instead of fighting them. Peddlers cost 25% less.\n\n"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_41.png[/img][/p]Вы ведёте небольшой торговый караван, и большая часть ваших крон вложена в товары. Но дороги стали опасны: разбойники и зеленокожие устраивают засады, а слухи говорят и о вещах похуже.\n\n[color=#bcad8c]Не воин:[/color] Начинаете без славы; каждый небоевой новобранец получает навык «Миролюбивый». Профессиональные солдаты обойдутся на 25% дороже, у них высокий шанс иметь дополнительные дурные черты, и они менее охотно остаются, когда становится трудно. Нельзя нанимать изгоев.\n\n[color=#bcad8c]Аватар:[/color] Начинаете с хитрым и богатым торговцем; караван распадётся, если он погибнет.\n\n[color=#bcad8c]Подкуп:[/color] Откупайтесь от врагов-людей вместо того, чтобы сражаться. Коробейники обходятся на 25% дешевле.\n\n"
     }
     // context: trader_scenario.o.onSpawnAssets.bro.worsenMood()
     {
         en = "Encountered another caravan slaughtered by greenskins"
-        ru = ""
+        ru = "Наткнулся на ещё один караван, вырезанный зеленокожими"
     }
     // context: trader_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "You found %name% being thrown out of a pub and at first glance thought that was little more than a drunken miscreant. But you watched as off three would-be muggers were soon on the ground. They still managed to take off with a coin purse in the end, sure, but they could not truly defeat %name%. Impressed, you took the newly-impoverished fighter on as a caravan hand."
-        ru = ""
+        ru = "Вы нашли %name%, когда его вышвыривали из паба, и на первый взгляд приняли за пьяного негодяя. Но вы видели, как трое грабителей мигом оказались на земле. Правда, кошелёк они всё-таки унесли, но одолеть %name% так и не смогли. Впечатлённый, вы взяли новоиспечённого бедняка в караванщики."
     }
     // context: trader_scenario.o.onHiredByScenario._bro.worsenMood()
     {
         en = "Unhappy they will need to do all the fighting"
-        ru = ""
+        ru = "Не в восторге от того, что драться придётся им"
     }
     // context: trader_scenario.o.onHiredByScenario._bro.improveMood()
     {
         en = "Glad to be out of the fighting line"
-        ru = ""
+        ru = "Рад, что оказался вне первой линии"
     }
     // FILE: mod_legends\hooks\scenarios\world\tutorial_scenario.nut
     // context: tutorial_scenario.o.create.m.Name
