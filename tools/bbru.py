@@ -328,12 +328,40 @@ def corpus_stats(bs):
     return buckets
 
 
+def content_kind(b: Bloque) -> str:
+    """Эвристическая метка типа контента пары (для шапки партии и отчётов)."""
+    c = (b.contexto or "")
+    cl = c.lower()
+    if is_rule_pair(b.texto):
+        return "паттерн"
+    if "entitytype" in cl or "addnew()" in cl:
+        return "имя"
+    if (re.search(r"\.m\.names$", cl) or "namelist" in cl
+            or re.search(r"::const\.strings\.[a-z]*names", cl)
+            or "titles" in cl or "mottos" in cl):
+        return "список имён"
+    if (cl.endswith(".name") or cl.endswith("().name") or "perkname." in cl
+            or cl.endswith(".m.name") or cl.endswith(".title")):
+        return "имя"
+    if "description" in cl:
+        return "описание"
+    if "tooltip" in cl or "getdefaulttooltip" in cl or "gethitfactors" in cl:
+        return "тултип"
+    if re.search(r"\.options?(\.|\[|$)|\.button\b|options\.text|\.choices?\b", cl):
+        return "ответ/кнопка"
+    if "screens" in cl or "setscreen" in cl or re.search(r"\.text\b", cl):
+        return "текст экрана"
+    return "текст"
+
+
 def cmd_status(args):
     texto = CORPUS.read_text(encoding="utf-8")
     bs = bloques(texto)
     buckets = corpus_stats(bs)
     total = len(bs)
-    print(f"корпус: {total} пар  dist: {len(buckets['dist'])}  wip: {len(buckets['wip'])}  drop: {len(buckets['drop'])}")
+    internos = len(re.findall(r"^\s*// en = ", texto, re.M))
+    print(f"корпус: {total} пар  dist: {len(buckets['dist'])}  wip: {len(buckets['wip'])}  "
+          f"drop: {len(buckets['drop'])}  внутренних (// en =): {internos}")
     if args.files:
         from collections import Counter
         c = Counter(b.file for b in bs)
@@ -610,6 +638,7 @@ def render_lote(n: int, lote: list[Bloque], glosario: list[Termino], es_idx: dic
             lineas.append(f"    // FILE: {file}")
         if b.contexto:
             lineas.append(f"    // context: {b.contexto}")
+        lineas.append(f"    // kind: {content_kind(b)}")
         es = es_idx.get(b.en)
         if es:
             lineas.append(f"    // es: {literal(es)}")
@@ -844,6 +873,173 @@ def cmd_dudas(args):
     return 0
 
 
+# --------------------------------------------------------------------------
+# Триаж внутренних строк и отчёт по омонимам
+# --------------------------------------------------------------------------
+
+def cargar_internos_es() -> dict[str, tuple[str, str, str]]:
+    """en -> (file, context, reason) из испанского корпуса v19.
+
+    Берём только вердикты «внутренняя строка / идентификатор экрана», без
+    «en base_es» (в испанском корпусе base_es перекрывал базовый перевод).
+    """
+    if not ES_CORPUS.exists():
+        return {}
+    lineas = ES_CORPUS.read_text(encoding="utf-8").split("\n")
+    file, ctx, out = "?", None, {}
+    ign_re = re.compile(r'^    // en = ("(?:[^"\\]|\\.)*")(.*)$')
+    f_re = re.compile(r"^\s*// FILE: (.+)$")
+    c_re = re.compile(r"^\s*// context: (.+)$")
+    for i, l in enumerate(lineas):
+        m = f_re.match(l)
+        if m:
+            file = m.group(1).strip()
+            continue
+        m = c_re.match(l)
+        if m:
+            ctx = m.group(1).strip()
+            continue
+        m = ign_re.match(l)
+        if not m:
+            continue
+        en = ast.literal_eval(m.group(1))
+        rest = m.group(2).strip()
+        r = ""
+        if "//" in rest:
+            r = rest.split("//", 1)[1].strip()
+        else:
+            for j in range(i + 1, min(i + 3, len(lineas))):
+                t = lineas[j].strip()
+                if not t:
+                    continue
+                if (t.startswith("//") and not t.startswith("// en =")
+                        and not t.startswith("// FILE:") and not t.startswith("// context:")):
+                    r = t[2:].strip()
+                break
+        if r and r != "en base_es":
+            out[en] = (file, ctx, r)
+    return out
+
+
+def _motivo_es_ru(r: str) -> str:
+    rl = r.lower()
+    if "identificador de pantalla" in rl:
+        return "идентификатор экрана"
+    if "string.replace" in rl:
+        return "строка для MSU.String.replace (экран)"
+    if any(w in rl for w in ("color", "plantilla", "patrón", "cubierto")):
+        return "ключ шаблона/цвета"
+    if any(w in rl for w in ("log", "depuración", "debug", "error del registro", "mensaje de error")):
+        return "отладочный лог"
+    if any(w in rl for w in ("clave", "identificador", "constante", "etiqueta", "variable",
+                             "hash", "índice", "nombre de", "id de", "id interno", "sufijo")):
+        return "внутренний ключ"
+    return "внутренняя строка (v19)"
+
+
+def motivo_interno(b: Bloque, es_map: dict[str, tuple[str, str, str]]) -> str | None:
+    """Причина пометить пару внутренней или None."""
+    en = b.en or ""
+    ctx = b.contexto or ""
+    cl = ctx.lower()
+    f = b.file.lower()
+    if en in es_map:
+        old_file, _old_ctx, old_r = es_map[en]
+        # вердикт v19 переносим, только если файл тот же (иначе смысл строки мог смениться)
+        if old_file.lower() == f:
+            return _motivo_es_ru(old_r)
+    if re.search(r"log(Debug|Info|Warning|Error)|::log\b", ctx, re.I):
+        return "отладочный лог"
+    if "z_legends_language.nut" in f:
+        return "таблица английских местоимений Legends"
+    if "defs_helpers" in f and "minorwords" in cl:
+        return "служебное слово генератора имён"
+    if "defs_helpers" in f and ("converttosnakecase" in cl or "converttodisplayname" in cl):
+        return "шаблон генератора имён"
+    if "z_randomized_perk_tiers.nut" in f:
+        return "идентификатор оружия (имя скрипта)"
+    if "tnf_debugmode_lib.nut" in f:
+        return "отладочный режим (tnf_debug)"
+    if "_tooltip_templates.nut" in f and cl == "colors":
+        return "ключ шаблона/цвета"
+    if "debug_scenario" in f and "onspawnassets" in cl:
+        return "идентификатор оружия (отладочный сценарий)"
+    if re.search(r"\.id(\.::format\(\))?$", cl) or "defaultdef.id" in cl:
+        return "внутренний идентификатор"
+    if re.search(r"setScreen\(\)|Screens\.hook\(\)", ctx) and re.fullmatch(r"[A-Za-z][A-Za-z0-9]*", en):
+        return "идентификатор экрана"
+    return None
+
+
+def cmd_triage(args):
+    bs = load_corpus()
+    es_map = cargar_internos_es()
+    pend = [b for b in bs if not b.ru]
+    found = []
+    for b in pend:
+        r = motivo_interno(b, es_map)
+        if r:
+            found.append((b, r))
+    from collections import Counter
+    c = Counter(r for _, r in found)
+    print(f"кандидатов во внутренние: {len(found)} (из {len(pend)} непереведённых)")
+    for r, n in c.most_common():
+        print(f"  {n:4d}  {r}")
+    by_reason: dict[str, list[Bloque]] = {}
+    for b, r in found:
+        by_reason.setdefault(r, []).append(b)
+    if args.show:
+        n = args.show
+        for r, arr in sorted(by_reason.items(), key=lambda kv: -len(kv[1])):
+            print(f"--- {r} ({len(arr)}) ---")
+            for b in arr[:n]:
+                print(f"   {b.en[:44]!r:48} {b.file.split(chr(92))[-1][:26]:26} ctx: {(b.contexto or '')[:48]}")
+    BUILD.mkdir(parents=True, exist_ok=True)
+    filas = ["en\treason\tfile\tcontext"]
+    for b, r in sorted(found, key=lambda x: (x[1], x[0].file, x[0].en or "")):
+        filas.append("\t".join([(b.en or "").replace("\n", "\\n"), r, b.file, (b.contexto or "")]))
+    (BUILD / "triage.tsv").write_text("\n".join(filas) + "\n", encoding="utf-8", newline="\n")
+    print(f"отчёт: {(BUILD / 'triage.tsv').relative_to(REPO)}")
+    if not args.apply:
+        if not args.show:
+            print("(пробный прогон; для применения: triage --apply)")
+        return
+    texto = CORPUS.read_bytes().decode("utf-8")
+    lineas = texto.split("\n")
+    for b, r in sorted(found, key=lambda x: x[0].inicio, reverse=True):
+        lineas[b.inicio:b.fin + 1] = [f"    // en = {literal(b.en)}  // {r}"]
+    CORPUS.write_bytes("\n".join(lineas).encode("utf-8"))
+    print(f"помечено внутренними: {len(found)}; корпус обновлён")
+
+
+def cmd_homonyms(args):
+    bs = load_corpus()
+    pend = [b for b in bs if not b.ru]
+    rows = []
+    for b in pend:
+        en = (b.en or "").strip()
+        if len(en.split()) != 1 or not re.fullmatch(r"[A-Za-z][A-Za-z'’\-]*", en):
+            continue
+        k = content_kind(b)
+        if k == "список имён" or "character_names" in b.file or "world_location_names" in b.file:
+            continue
+        rows.append((k, b))
+    from collections import Counter
+    c = Counter(k for k, _ in rows)
+    print(f"однословных непереведённых (без списков имён): {len(rows)}")
+    for k, n in c.most_common():
+        print(f"  {n:4d}  {k}")
+    BUILD.mkdir(parents=True, exist_ok=True)
+    filas = ["en\tkind\tfile\tcontext"]
+    for k, b in sorted(rows, key=lambda x: (x[0], x[1].file, x[1].en or "")):
+        filas.append("\t".join([b.en or "", k, b.file, b.contexto or ""]))
+    (BUILD / "homonyms.tsv").write_text("\n".join(filas) + "\n", encoding="utf-8", newline="\n")
+    print(f"отчёт: {(BUILD / 'homonyms.tsv').relative_to(REPO)}")
+    if args.list:
+        for k, b in rows[:args.list]:
+            print(f"  {k:12} {b.en!r:20} {b.file.split(chr(92))[-1][:28]:28} {(b.contexto or '')[:50]}")
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
     ap = argparse.ArgumentParser(prog="bbru.py", description=__doc__,
@@ -882,6 +1078,15 @@ def main(argv=None):
     p = sub.add_parser("dudas", help="список // DUDA: из партий")
     p.add_argument("--out", default=None)
     p.set_defaults(func=cmd_dudas)
+
+    p = sub.add_parser("triage", help="найти (и пометить) внутренние строки, которые не переводятся")
+    p.add_argument("--apply", action="store_true")
+    p.add_argument("--show", type=int, default=0, help="показать по N примеров на причину")
+    p.set_defaults(func=cmd_triage)
+
+    p = sub.add_parser("homonyms", help="отчёт по однословным строкам (потенциальные омонимы)")
+    p.add_argument("--list", type=int, default=0)
+    p.set_defaults(func=cmd_homonyms)
 
     args = ap.parse_args(argv)
     rc = args.func(args)

@@ -12,89 +12,37 @@ else if (::Hooks.SQClass.ModVersion(::Rosetta.Version) < ::Hooks.SQClass.ModVers
 local pairs = [
     // FILE: mod_legends\!!config\!defs_helpers.nut
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "of"
-        ru = ""
-    }
+    // en = "of"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "the"
-        ru = ""
-    }
+    // en = "the"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "and"
-        ru = ""
-    }
+    // en = "and"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "in"
-        ru = ""
-    }
+    // en = "in"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "on"
-        ru = ""
-    }
+    // en = "on"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "at"
-        ru = ""
-    }
+    // en = "at"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "to"
-        ru = ""
-    }
+    // en = "to"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "for"
-        ru = ""
-    }
+    // en = "for"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "a"
-        ru = ""
-    }
+    // en = "a"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "an"
-        ru = ""
-    }
+    // en = "an"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "with"
-        ru = ""
-    }
+    // en = "with"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "or"
-        ru = ""
-    }
+    // en = "or"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.MinorWords
-    {
-        en = "by"
-        ru = ""
-    }
+    // en = "by"  // служебное слово генератора имён
     // context: ::Legends.DefsHelpers.convertToSnakeCase.::Legends.DefsHelpers.tokenizeConst(_string).map(@(_str)_str.tolower()).reduce().::format()
-    {
-        // return ::Legends.DefsHelpers.tokenizeConst(_string).map(@(_str) _str.tolower()).reduce(@(p, c) ::format("%s_%s", p, c));
-        mode = "pattern"
-        en = "<p>_<c>"
-        ru = ""
-    }
+    // en = "<p>_<c>"  // шаблон генератора имён
     // context: ::Legends.DefsHelpers.convertToDisplayName._strip
-    {
-        en = "Legend"
-        ru = ""
-    }
+    // en = "Legend"  // шаблон генератора имён
     // context: ::Legends.DefsHelpers.convertToDisplayName.transformedWords.reduce().::format()
-    {
-        // return transformedWords.reduce(@(p, c) ::format("%s %s", p, c));
-        mode = "pattern"
-        en = "<p> <c>"
-        ru = ""
-    }
+    // en = "<p> <c>"  // шаблон генератора имён
     // FILE: mod_legends\!!config\_global.nut
     // context: ::Const.EntityType.BanditRabble.::Const.EntityType.addNew()
     {
@@ -938,58 +886,26 @@ local pairs = [
     }
     // FILE: mod_legends\!!config\_tooltip_templates.nut
     // context: colors
-    {
-        en = "rune"
-        ru = ""
-    }
+    // en = "rune"  // ключ шаблона/цвета
     // context: colors
-    {
-        en = "passive"
-        ru = ""
-    }
+    // en = "passive"  // ключ шаблона/цвета
     // context: colors
-    {
-        en = "active"
-        ru = ""
-    }
+    // en = "active"  // ключ шаблона/цвета
     // context: colors
-    {
-        en = "status"
-        ru = ""
-    }
+    // en = "status"  // ключ шаблона/цвета
     // context: colors
-    {
-        en = "skill"
-        ru = ""
-    }
+    // en = "skill"  // ключ шаблона/цвета
     // context: colors
-    {
-        en = "perk"
-        ru = ""
-    }
+    // en = "perk"  // ключ шаблона/цвета
     // context: colors
-    {
-        en = "positive"
-        ru = ""
-    }
+    // en = "positive"  // ключ шаблона/цвета
     // context: colors
-    {
-        en = "negative"
-        ru = ""
-    }
+    // en = "negative"  // ключ шаблона/цвета
     // context: colors
-    {
-        en = "damage"
-        ru = ""
-    }
+    // en = "damage"  // ключ шаблона/цвета
     // FILE: mod_legends\!!config\actives_defs.nut
     // context: ::Legends.Actives.defaultDef.ID.::format()
-    {
-        // ID = ::format("actives.%s", snakeCase),
-        mode = "pattern"
-        en = "actives.<snakeCase>"
-        ru = ""
-    }
+    // en = "actives.<snakeCase>"  // внутренний идентификатор
     // context: ::Legends.Active.AlpTeleport.Name
     {
         en = "Fade"
@@ -1472,12 +1388,7 @@ local pairs = [
     }
     // FILE: mod_legends\!!config\backgrounds_defs.nut
     // context: ::Legends.Backgrounds.defaultDef.ID.::format()
-    {
-        // ID = ::format("background.%s", snakeCase),
-        mode = "pattern"
-        en = "background.<snakeCase>"
-        ru = ""
-    }
+    // en = "background.<snakeCase>"  // внутренний идентификатор
     // context: ::Legends.Background.AssassinSouthern.Name
     {
         en = "Assassin"
@@ -1675,10 +1586,7 @@ local pairs = [
     }
     // FILE: mod_legends\!!config\camp_contracts.nut
     // context: ::Legends.CampContracts.IntroBarbarians.ID
-    {
-        en = "Intro"
-        ru = ""
-    }
+    // en = "Intro"  // внутренний идентификатор
     // context: ::Legends.CampContracts.IntroBarbarians.Title
     {
         en = "Negotiations"
@@ -1807,15 +1715,9 @@ local pairs = [
     }
     // FILE: mod_legends\!!config\character_backgrounds.nut
     // context: ::Legends.Backgrounds.Tag.Skeleton
-    {
-        en = "skeleton"
-        ru = ""
-    }
+    // en = "skeleton"  // внутренний ключ
     // context: ::Legends.Backgrounds.Tag.Zombie
-    {
-        en = "zombie"
-        ru = ""
-    }
+    // en = "zombie"  // внутренний ключ
     // FILE: mod_legends\!!config\character_heads.nut
     // context: ::Const.Hair.BarberFemale
     {
@@ -6987,10 +6889,7 @@ local pairs = [
     }
     // FILE: mod_legends\!!config\contract_template_items.nut
     // context: ::Const.Contracts.NegotiationItemsOnly.ID
-    {
-        en = "Negotiation"
-        ru = ""
-    }
+    // en = "Negotiation"  // внутренний идентификатор
     // context: ::Const.Contracts.NegotiationItemsOnly.start.Options.push().getResult.Contract.m.BulletpointsPayment.push()
     {
         // this.Contract.m.BulletpointsPayment.push("Get " + this.Contract.m.Payment.Items.len() + " various items on completion");
@@ -7055,19 +6954,9 @@ local pairs = [
     }
     // FILE: mod_legends\!!config\effects_defs.nut
     // context: ::Legends.Effects.defaultDef.ID.::format()
-    {
-        // ID = ::format("%s.%s", _def.Type == "effects_world" ? "effects" : _def.Type, snakeCase),
-        mode = "pattern"
-        en = "effects.<snakeCase>"
-        ru = ""
-    }
+    // en = "effects.<snakeCase>"  // внутренний идентификатор
     // context: ::Legends.Effects.defaultDef.ID.::format()
-    {
-        // ID = ::format("%s.%s", _def.Type == "effects_world" ? "effects" : _def.Type, snakeCase),
-        mode = "pattern"
-        en = "<_def.Type>.<snakeCase>"
-        ru = ""
-    }
+    // en = "<_def.Type>.<snakeCase>"  // внутренний идентификатор
     // context: ::Legends.Effects.defaultDef.IconMini.::format()
     {
         // IconMini = ::format("%s_effect_mini", snakeCase),
@@ -10754,12 +10643,7 @@ local pairs = [
     }
     // FILE: mod_legends\!!config\perks_defs.nut
     // context: ::Legends.Perks.defaultDef.ID.::format()
-    {
-        // ID = ::format("perk.%s", snakeCase),
-        mode = "pattern"
-        en = "perk.<snakeCase>"
-        ru = ""
-    }
+    // en = "perk.<snakeCase>"  // внутренний идентификатор
     // context: ::Legends.Perk.Underdog.Name
     {
         en = "Ironside"
@@ -11488,12 +11372,7 @@ local pairs = [
     }
     // FILE: mod_legends\!!config\professions_defs.nut
     // context: ::Legends.Professions.defaultDef.ID.::format()
-    {
-        // ID = ::format("profession.%s", snakeCase),
-        mode = "pattern"
-        en = "profession.<snakeCase>"
-        ru = ""
-    }
+    // en = "profession.<snakeCase>"  // внутренний идентификатор
     // context: ::Legends.Profession.LegendEnchantersAssistant.Name
     {
         en = "Enchanter's Assistant"
@@ -11551,12 +11430,7 @@ local pairs = [
         ru = ""
     }
     // context: ::Legends.Traits.defaultDef.ID.::format()
-    {
-        // ID = ::format("%s.%s", type, snakeCase),
-        mode = "pattern"
-        en = "<type>.<snakeCase>"
-        ru = ""
-    }
+    // en = "<type>.<snakeCase>"  // внутренний идентификатор
     // context: ::Legends.Traits.defaultDef.Script.::format()
     {
         // Script = ::format("scripts/skills/%s/%s_%s", (type == "trait" ? "traits" : type), snakeCase, type),
@@ -11708,10 +11582,7 @@ local pairs = [
     }
     // FILE: mod_legends\!config\ai.nut
     // context: ::Const.AI.Behavior.Name.extend()
-    {
-        en = "Corruption"
-        ru = ""
-    }
+    // en = "Corruption"  // отладочный лог
     // context: ::Const.AI.Behavior.Name.extend()
     {
         en = "Haftstrike"
@@ -11740,36 +11611,18 @@ local pairs = [
     }
     // FILE: mod_legends\!config\outfit\armors.nut
     // context: ::Legends.Armor.Standard.apron.ID
-    {
-        en = "apron"
-        ru = ""
-    }
+    // en = "apron"  // внутренний ключ
     // context: ::Legends.Armor.Standard.gambeson.ID
-    {
-        en = "gambeson"
-        ru = ""
-    }
+    // en = "gambeson"  // внутренний ключ
     // context: ::Legends.Armor.Standard.sackcloth.ID
-    {
-        en = "sackcloth"
-        ru = ""
-    }
+    // en = "sackcloth"  // внутренний ключ
     // FILE: mod_legends\!config\outfit\helmets.nut
     // context: ::Legends.Helmet.Standard.headscarf.ID
-    {
-        en = "headscarf"
-        ru = ""
-    }
+    // en = "headscarf"  // внутренний ключ
     // context: ::Legends.Helmet.Standard.hood.ID
-    {
-        en = "hood"
-        ru = ""
-    }
+    // en = "hood"  // внутренний ключ
     // context: ::Legends.Helmet.Standard.cervelliere.ID
-    {
-        en = "cervelliere"
-        ru = ""
-    }
+    // en = "cervelliere"  // внутренний ключ
     // FILE: mod_legends\!config\strings.nut
     // context: ::Const.Strings.EngageEnemyNumbersNames.Few
     {
@@ -12291,15 +12144,9 @@ local pairs = [
     }
     // FILE: mod_legends\afterHooks\perk_tooltips.nut
     // context: ::Legends.updatePerkGroupTooltips.pre
-    {
-        en = "[color=#0b0084]From the "
-        ru = ""
-    }
+    // en = "[color=#0b0084]From the "  // внутренняя строка (v19)
     // context: ::Legends.updatePerkGroupTooltips.ap
-    {
-        en = "perk group[/color]"
-        ru = ""
-    }
+    // en = "perk group[/color]"  // внутренняя строка (v19)
     // context: ::Legends.updatePerkGroupTooltips
     {
         // mid += array[array.len() - 2] + " or ";
@@ -12308,17 +12155,9 @@ local pairs = [
         ru = ""
     }
     // context: ::Legends.updatePerkGroupTooltips.ap
-    {
-        en = "perk groups[/color]"
-        ru = ""
-    }
+    // en = "perk groups[/color]"  // внутренняя строка (v19)
     // context: ::Legends.updatePerkGroupTooltips.strArray[strArray.len()-1]
-    {
-        // strArray[strArray.len() - 1] = "color=#0b0084]From the " + mid + ap;
-        mode = "pattern"
-        en = "color=#0b0084]From the <mid + ap>"
-        ru = ""
-    }
+    // en = "color=#0b0084]From the <mid + ap>"  // внутренняя строка (v19)
     // FILE: mod_legends\afterHooks\profession_tooltips.nut
     // context: trees.push().Name
     {
@@ -12737,12 +12576,7 @@ local pairs = [
     }
     // FILE: mod_legends\config\blueprint_defs.nut
     // context: ::Legends.Blueprints.defaultDef.ID.::format()
-    {
-        // ID = ::format("blueprint.%s", snakeCase),
-        mode = "pattern"
-        en = "blueprint.<snakeCase>"
-        ru = ""
-    }
+    // en = "blueprint.<snakeCase>"  // внутренний идентификатор
     // context: ::Legends.Blueprints.defaultDef.BlueprintType
     {
         en = "Crafting"
@@ -12926,12 +12760,7 @@ local pairs = [
         ru = ""
     }
     // context: ::Legends.EventList.addItems.list.push().text.::format()
-    {
-        // text = _prefix + (entry.count > 1 ? ::format("%dx ", entry.count) : ::Const.Strings.getArticle(entry.item.getName())) + entry.item.getName()
-        mode = "pattern"
-        en = "<_prefix + ><entry.count>x <entry.item.getName()>"
-        ru = ""
-    }
+    // en = "<_prefix + ><entry.count>x <entry.item.getName()>"  // ключ шаблона/цвета
     // FILE: mod_legends\config\obituary.nut
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.Level"]
     {
@@ -14326,10 +14155,7 @@ local pairs = [
     }
     // FILE: mod_legends\config\world_entity_common.nut
     // context: ::Const.World.Common.DynamicTroops.Templates
-    {
-        en = "Fixed"
-        ru = ""
-    }
+    // en = "Fixed"  // ключ шаблона/цвета
     // FILE: mod_legends\config\z_legends_camp_gathering_target_defs.nut
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].Dates.Name
     {
@@ -14629,12 +14455,7 @@ local pairs = [
     }
     // FILE: mod_legends\config\z_legends_hex.nut
     // context: ::Const.LegendMod.Hex.getCoordsWithinRadius
-    {
-        // ret["R" + i] <- ::Const.LegendMod.Hex.traverseCircle( _center, i, _minSquareX, _minSquareY, _maxSquareX, _maxSquareY);
-        mode = "pattern"
-        en = "R<i>"
-        ru = ""
-    }
+    // en = "R<i>"  // внутренний ключ
     // context: ::Const.LegendMod.Hex.getCoordsWithinRadius
     {
         en = "MinR"
@@ -14647,385 +14468,157 @@ local pairs = [
     }
     // FILE: mod_legends\config\z_legends_language.nut
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "They"
-        ru = ""
-    }
+    // en = "They"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "they"
-        ru = ""
-    }
+    // en = "they"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Them"
-        ru = ""
-    }
+    // en = "Them"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "them"
-        ru = ""
-    }
+    // en = "them"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Their"
-        ru = ""
-    }
+    // en = "Their"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "their"
-        ru = ""
-    }
+    // en = "their"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Theirs"
-        ru = ""
-    }
+    // en = "Theirs"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "theirs"
-        ru = ""
-    }
+    // en = "theirs"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Themselves"
-        ru = ""
-    }
+    // en = "Themselves"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "themselves"
-        ru = ""
-    }
+    // en = "themselves"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Person"
-        ru = ""
-    }
+    // en = "Person"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "person"
-        ru = ""
-    }
+    // en = "person"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "People"
-        ru = ""
-    }
+    // en = "People"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "people"
-        ru = ""
-    }
+    // en = "people"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "swordsman"
-        ru = ""
-    }
+    // en = "swordsman"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Swordsman"
-        ru = ""
-    }
+    // en = "Swordsman"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "noble"
-        ru = ""
-    }
+    // en = "noble"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Sibling"
-        ru = ""
-    }
+    // en = "Sibling"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "sibling"
-        ru = ""
-    }
+    // en = "sibling"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Sib"
-        ru = ""
-    }
+    // en = "Sib"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "sib"
-        ru = ""
-    }
+    // en = "sib"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Child"
-        ru = ""
-    }
+    // en = "Child"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "child"
-        ru = ""
-    }
+    // en = "child"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Offspring"
-        ru = ""
-    }
+    // en = "Offspring"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "offspring"
-        ru = ""
-    }
+    // en = "offspring"  // внутренний ключ
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Partner"
-        ru = ""
-    }
+    // en = "Partner"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "partner"
-        ru = ""
-    }
+    // en = "partner"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "Viscount"
-        ru = ""
-    }
+    // en = "Viscount"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.Pronouns
-    {
-        en = "viscount"
-        ru = ""
-    }
+    // en = "viscount"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.PronounTable.they
-    {
-        en = "he"
-        ru = ""
-    }
+    // en = "he"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.they
-    {
-        en = "she"
-        ru = ""
-    }
+    // en = "she"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.them
-    {
-        en = "him"
-        ru = ""
-    }
+    // en = "him"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.them
-    {
-        en = "her"
-        ru = ""
-    }
+    // en = "her"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.their
-    {
-        en = "his"
-        ru = ""
-    }
+    // en = "his"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.theirs
-    {
-        en = "hers"
-        ru = ""
-    }
+    // en = "hers"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.themselves
-    {
-        en = "himself"
-        ru = ""
-    }
+    // en = "himself"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.themselves
-    {
-        en = "herself"
-        ru = ""
-    }
+    // en = "herself"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.person
-    {
-        en = "man"
-        ru = ""
-    }
+    // en = "man"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.person
-    {
-        en = "woman"
-        ru = ""
-    }
+    // en = "woman"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.people
-    {
-        en = "men"
-        ru = ""
-    }
+    // en = "men"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.people
-    {
-        en = "women"
-        ru = ""
-    }
+    // en = "women"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.swordsman
-    {
-        en = "swordswoman"
-        ru = ""
-    }
+    // en = "swordswoman"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.noble
-    {
-        en = "nobleman"
-        ru = ""
-    }
+    // en = "nobleman"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.PronounTable.noble
-    {
-        en = "noblewoman"
-        ru = ""
-    }
+    // en = "noblewoman"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.sibling
-    {
-        en = "brother"
-        ru = ""
-    }
+    // en = "brother"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.PronounTable.sibling
-    {
-        en = "sister"
-        ru = ""
-    }
+    // en = "sister"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.sib
-    {
-        en = "bro"
-        ru = ""
-    }
+    // en = "bro"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.PronounTable.sib
-    {
-        en = "sis"
-        ru = ""
-    }
+    // en = "sis"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.child
-    {
-        en = "boy"
-        ru = ""
-    }
+    // en = "boy"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.child
-    {
-        en = "girl"
-        ru = ""
-    }
+    // en = "girl"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.offspring
-    {
-        en = "son"
-        ru = ""
-    }
+    // en = "son"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.offspring
-    {
-        en = "daughter"
-        ru = ""
-    }
+    // en = "daughter"  // внутренний ключ
     // context: ::Const.LegendMod.PronounTable.partner
-    {
-        en = "wife"
-        ru = ""
-    }
+    // en = "wife"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.PronounTable.partner
-    {
-        en = "husband"
-        ru = ""
-    }
+    // en = "husband"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.PronounTable.viscount
-    {
-        en = "viscountess"
-        ru = ""
-    }
+    // en = "viscountess"  // таблица английских местоимений Legends
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "they are"
-        ru = ""
-    }
+    // en = "they are"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "he is"
-        ru = ""
-    }
+    // en = "he is"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "she is"
-        ru = ""
-    }
+    // en = "she is"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "they were"
-        ru = ""
-    }
+    // en = "they were"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "he was"
-        ru = ""
-    }
+    // en = "he was"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "she was"
-        ru = ""
-    }
+    // en = "she was"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "they will"
-        ru = ""
-    }
+    // en = "they will"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "he will"
-        ru = ""
-    }
+    // en = "he will"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "she will"
-        ru = ""
-    }
+    // en = "she will"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "they're"
-        ru = ""
-    }
+    // en = "they're"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "he's"
-        ru = ""
-    }
+    // en = "he's"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "she's"
-        ru = ""
-    }
+    // en = "she's"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "they'll"
-        ru = ""
-    }
+    // en = "they'll"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "he'll"
-        ru = ""
-    }
+    // en = "he'll"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "she'll"
-        ru = ""
-    }
+    // en = "she'll"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "are they"
-        ru = ""
-    }
+    // en = "are they"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "is he"
-        ru = ""
-    }
+    // en = "is he"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "is she"
-        ru = ""
-    }
+    // en = "is she"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "were they"
-        ru = ""
-    }
+    // en = "were they"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "was he"
-        ru = ""
-    }
+    // en = "was he"  // внутренний ключ
     // context: ::Const.LegendMod.ToBeVerbPronouns
-    {
-        en = "was she"
-        ru = ""
-    }
+    // en = "was she"  // внутренний ключ
     // FILE: mod_legends\config\z_mod_factions.nut
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Name
     {
@@ -17174,10 +16767,7 @@ local pairs = [
         ru = ""
     }
     // context: ::Const.FreeCompanyOneTimeList.ID
-    {
-        en = "Gilded"
-        ru = ""
-    }
+    // en = "Gilded"  // внутренний идентификатор
     // context: ::Const.FreeCompanyOneTimeList.Names
     {
         en = "Gilded Wraiths"
@@ -18373,105 +17963,45 @@ local pairs = [
     }
     // FILE: mod_legends\config\z_randomized_perk_tiers.nut
     // context: ::Const.RandomizedCharacterInfo["Default"].WeaponsAndTrees
-    {
-        en = "knife"
-        ru = ""
-    }
+    // en = "knife"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.Peasant].WeaponsAndTrees
-    {
-        en = "pitchfork"
-        ru = ""
-    }
+    // en = "pitchfork"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.Peasant].WeaponsAndTrees
-    {
-        en = "pickaxe"
-        ru = ""
-    }
+    // en = "pickaxe"  // идентификатор оружия (имя скрипта)
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.CaravanHand].WeaponsAndTrees
-    {
-        en = "dagger"
-        ru = ""
-    }
+    // en = "dagger"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.CaravanHand].WeaponsAndTrees
-    {
-        en = "hatchet"
-        ru = ""
-    }
+    // en = "hatchet"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.CaravanHand].WeaponsAndTrees
-    {
-        en = "bludgeon"
-        ru = ""
-    }
+    // en = "bludgeon"  // идентификатор оружия (имя скрипта)
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.CaravanHand].WeaponsAndTrees
-    {
-        en = "scramasax"
-        ru = ""
-    }
+    // en = "scramasax"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.CaravanHand].WeaponsAndTrees
-    {
-        en = "shortsword"
-        ru = ""
-    }
+    // en = "shortsword"  // идентификатор оружия (имя скрипта)
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.CaravanGuard].WeaponsAndTrees
-    {
-        en = "falchion"
-        ru = ""
-    }
+    // en = "falchion"  // идентификатор оружия (имя скрипта)
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.BanditRabble].WeaponsAndTrees
-    {
-        en = "lute"
-        ru = ""
-    }
+    // en = "lute"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.BanditThug].WeaponsAndTrees
-    {
-        en = "goedendag"
-        ru = ""
-    }
+    // en = "goedendag"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.BanditRaider].WeaponsAndTrees
-    {
-        en = "pike"
-        ru = ""
-    }
+    // en = "pike"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.BanditRaider].WeaponsAndTrees
-    {
-        en = "warbrand"
-        ru = ""
-    }
+    // en = "warbrand"  // идентификатор оружия (имя скрипта)
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.BanditRaider].WeaponsAndTrees
-    {
-        en = "longaxe"
-        ru = ""
-    }
+    // en = "longaxe"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.BanditRaider].WeaponsAndTrees
-    {
-        en = "greatsword"
-        ru = ""
-    }
+    // en = "greatsword"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.BanditRaider].WeaponsAndTrees
-    {
-        en = "longsword"
-        ru = ""
-    }
+    // en = "longsword"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.BanditRaider].WeaponsAndTrees
-    {
-        en = "flail"
-        ru = ""
-    }
+    // en = "flail"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.LegendCaravanPolearm].WeaponsAndTrees
-    {
-        en = "warfork"
-        ru = ""
-    }
+    // en = "warfork"  // внутренний ключ
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.NobleEliteFootman].WeaponsAndTrees
-    {
-        en = "warhammer"
-        ru = ""
-    }
+    // en = "warhammer"  // идентификатор оружия (имя скрипта)
     // context: ::Const.RandomizedCharacterInfo[::Const.EntityType.NoblePollax].WeaponsAndTrees
-    {
-        en = "polehammer"
-        ru = ""
-    }
+    // en = "polehammer"  // внутренний ключ
     // FILE: mod_legends\helper\arena.nut
     // context: ::Legends.Arena.getLootEntry.text
     {
@@ -18780,12 +18310,7 @@ local pairs = [
     }
     // FILE: mod_legends\helper\jimmys_tooltips.nut
     // context: pushSection.::logDebug()
-    {
-        // ::logDebug("Error: Tooltip with a null name in tooltips. (id + " + item.getID() + ", description: " + item.getDescription() + ")");
-        mode = "pattern"
-        en = "Error: Tooltip with a null name in tooltips. (id + <item.getID()>, description: <item.getDescription()>)"
-        ru = ""
-    }
+    // en = "Error: Tooltip with a null name in tooltips. (id + <item.getID()>, description: <item.getDescription()>)"  // отладочный лог
     // context: pushSection
     {
         // text += (" [color=%negative%]" + "x" + stacks[name] + "[/color]");
@@ -18944,45 +18469,20 @@ local pairs = [
     }
     // FILE: mod_legends\helper\maps.nut
     // context: ::Legends.Maps.markVisited.::World.Flags.add()
-    {
-        // ::World.Flags.add("LegendsMap-" + _target.Target);
-        mode = "pattern"
-        en = "LegendsMap-<_target.Target>"
-        ru = ""
-    }
+    // en = "LegendsMap-<_target.Target>"  // внутренний ключ
     // context: ::Legends.Maps.markVisited.::World.Flags.add()
-    {
-        // ::World.Flags.add("LegendsMap-" + _target);
-        mode = "pattern"
-        en = "LegendsMap-<_target>"
-        ru = ""
-    }
+    // en = "LegendsMap-<_target>"  // внутренний ключ
     // context: ::Legends.Maps.generateLegendary.Target
-    {
-        en = "x"
-        ru = ""
-    }
+    // en = "x"  // внутренняя строка (v19)
     // FILE: mod_legends\helper\skills\actives.nut
     // context: ::Legends.Actives.grant.container.::Legends.Actives.getContainer()
-    {
-        en = "on grant"
-        ru = ""
-    }
+    // en = "on grant"  // внутренний ключ
     // context: ::Legends.Actives.get.container.::Legends.Actives.getContainer()
-    {
-        en = "on get"
-        ru = ""
-    }
+    // en = "on get"  // внутренний ключ
     // context: ::Legends.Actives.has.::Legends.Actives.getContainer()
-    {
-        en = "on has"
-        ru = ""
-    }
+    // en = "on has"  // внутренний ключ
     // context: ::Legends.Actives.remove.container.::Legends.Actives.getContainer()
-    {
-        en = "on remove"
-        ru = ""
-    }
+    // en = "on remove"  // внутренний ключ
     // FILE: mod_legends\helper\skills\effects.nut
     // context: ::Legends.Effects.Immunities.IsImmuneToDamageReflection
     {
@@ -19069,55 +18569,21 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\ai\tactical\behaviors\ai_engage_melee.nut
     // context: ai_engage_melee.o.onEvaluate.::logDebug()
-    {
-        en = "AI_ENGAGE_MELEE: Illegal potential destination."
-        ru = ""
-    }
+    // en = "AI_ENGAGE_MELEE: Illegal potential destination."  // отладочный лог
     // context: ai_engage_melee.o.onEvaluate.::logDebug()
-    {
-        en = "AI_ENGAGE_MELEE: Illegal path after clipping."
-        ru = ""
-    }
+    // en = "AI_ENGAGE_MELEE: Illegal path after clipping."  // отладочный лог
     // context: ai_engage_melee.o.onEvaluate.::logDebug()
-    {
-        en = "AI_ENGAGE_MELEE: Spearwall hasNextTile Bug"
-        ru = ""
-    }
+    // en = "AI_ENGAGE_MELEE: Spearwall hasNextTile Bug"  // отладочный лог
     // context: ai_engage_melee.o.onEvaluate.logDebug()
-    {
-        // this.logDebug("Entity: " + _entity.getName());
-        mode = "pattern"
-        en = "Entity: <_entity.getName()>"
-        ru = ""
-    }
+    // en = "Entity: <_entity.getName()>"  // отладочный лог
     // context: ai_engage_melee.o.onEvaluate.logDebug()
-    {
-        // this.logDebug("My Tile: " + myTile.X + "," + myTile.Y);
-        mode = "pattern"
-        en = "My Tile: <myTile.X>,<myTile.Y>"
-        ru = ""
-    }
+    // en = "My Tile: <myTile.X>,<myTile.Y>"  // отладочный лог
     // context: ai_engage_melee.o.onEvaluate.logDebug()
-    {
-        // this.logDebug("Target Destination Tile: " + t.Tile.X + "," + t.Tile.Y);
-        mode = "pattern"
-        en = "Target Destination Tile: <t.Tile.X>,<t.Tile.Y>"
-        ru = ""
-    }
+    // en = "Target Destination Tile: <t.Tile.X>,<t.Tile.Y>"  // отладочный лог
     // context: ai_engage_melee.o.onEvaluate.logDebug()
-    {
-        // this.logDebug("MovementCosts.Tiles: " + movementCosts.Tiles);
-        mode = "pattern"
-        en = "MovementCosts.Tiles: <movementCosts.Tiles>"
-        ru = ""
-    }
+    // en = "MovementCosts.Tiles: <movementCosts.Tiles>"  // отладочный лог
     // context: ai_engage_melee.o.onEvaluate.logDebug()
-    {
-        // if (typeof movementCosts.End == "instance") this.logDebug("MovementCosts.End Pos: " + movementCosts.End.X + "," + movementCosts.End.Y);
-        mode = "pattern"
-        en = "MovementCosts.End Pos: <movementCosts.End.X>,<movementCosts.End.Y>"
-        ru = ""
-    }
+    // en = "MovementCosts.End Pos: <movementCosts.End.X>,<movementCosts.End.Y>"  // отладочный лог
     // FILE: mod_legends\hooks\ai\world\orders\conquer_order.nut
     // context: conquer_order.o.onExecute._entity.setOrders()
     {
@@ -19180,10 +18646,7 @@ local pairs = [
         ru = ""
     }
     // context: ambition.o.buildText.::Const.LegendMod.extendVarsWithPronouns()
-    {
-        en = "veteranbrother"
-        ru = ""
-    }
+    // en = "veteranbrother"  // внутренний ключ
     // context: ambition.o.buildText.::Const.LegendMod.extendVarsWithPronouns()
     {
         en = "lowesthp"
@@ -42423,15 +41886,9 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\config\world_ai.nut
     // context: ::Const.World.AI.Behavior.Name.extend()
-    {
-        en = "Dock"
-        ru = ""
-    }
+    // en = "Dock"  // внутренний ключ
     // context: ::Const.World.AI.Behavior.Name.extend()
-    {
-        en = "Free Company"
-        ru = ""
-    }
+    // en = "Free Company"  // внутренний ключ
     // FILE: mod_legends\hooks\config\world_location_names.nut
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
@@ -44172,12 +43629,7 @@ local pairs = [
         ru = ""
     }
     // context: contract.o.addUnitsToEntity.key
-    {
-        // local key = "Enemy" + t.Type.ID;
-        mode = "pattern"
-        en = "Enemy<t.Type.ID>"
-        ru = ""
-    }
+    // en = "Enemy<t.Type.ID>"  // внутренний ключ
     // context: contract.o.buildText.vars
     {
         en = "randomname"
@@ -44234,10 +43686,7 @@ local pairs = [
         ru = ""
     }
     // context: contract.o.getCategory.::Legends.Mod.Debug.printWarning()
-    {
-        en = "Contract Overhaul: Missing Category for settlement contract: "
-        ru = ""
-    }
+    // en = "Contract Overhaul: Missing Category for settlement contract: "  // отладочный лог
     // context: contract.o.getUIBulletpoints.entry.items.extend().::Legends.EventList.addItems(this.m.Payment.Items).map().text
     {
         // text = _item.text + " on completion"
@@ -44296,15 +43745,9 @@ local pairs = [
         ru = ""
     }
     // context: arena_contract.o.createScreens.s.start.Text.::String.replace()
-    {
-        en = "The arena master"
-        ru = ""
-    }
+    // en = "The arena master"  // строка для MSU.String.replace (экран)
     // context: arena_contract.o.createScreens.s.start.Text.::String.replace()
-    {
-        en = " The arena master"
-        ru = ""
-    }
+    // en = " The arena master"  // строка для MSU.String.replace (экран)
     // context: arena_contract.o.createScreens.s.Options.push().Text
     {
         en = "I'll pass on this fight. (Uses up one of today's arena attempts)"
@@ -44336,19 +43779,9 @@ local pairs = [
         ru = ""
     }
     // context: arena_contract.o.prepareBroVariables._vars.push()
-    {
-        // "bro" + currentBro++ + "name",
-        mode = "pattern"
-        en = "bro<currentBro++>name"
-        ru = ""
-    }
+    // en = "bro<currentBro++>name"  // внутренний ключ
     // context: arena_contract.o.prepareBroVariables._vars.push()
-    {
-        // "bro" + i + "name",
-        mode = "pattern"
-        en = "bro<i>name"
-        ru = ""
-    }
+    // en = "bro<i>name"  // внутренний ключ
     // FILE: mod_legends\hooks\contracts\contracts\arena_tournament_contract.nut
     // context: arena_tournament_contract.o.create.m.DescriptionTemplates
     {
@@ -44427,30 +43860,21 @@ local pairs = [
         ru = ""
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Victory"
-        ru = ""
-    }
+    // en = "Victory"  // идентификатор экрана
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_145.png[/img]{The Barbarian King is dead. Though he adorned himself the title of royalty, he lies amongst the dead like any other of his people. A savage. A primitive. With a slightly hardier body and some accoutrements native to his warring and pillaging and ravaging. Little else distinguishes him. You chop into his neck with your sword and put your boot to his face as you cut him clean off the shoulders. %randombrother% takes the heavy head and drops it into a knapsack. You order the men to scavenge what they can before preparing a return to %employer%.}"
         ru = ""
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "AGreaterThreat2"
-        ru = ""
-    }
+    // en = "AGreaterThreat2"  // идентификатор экрана
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_136.png[/img]{You spit and nod toward the elder.%SPEECH_ON%We walked past burned homes, raped women, and slain men just to find your sorry lot, and now you want to band together? We ain't allies. We ain't friends. Tell your so-called 'King' to pray to whatever shit gods you...%SPEECH_OFF%The elder holds his hand up and talks with the king in their native tongue. The two men nod, turn, and leave. %randombrother% laughs.%SPEECH_ON%Brevity is the soul of scorn, captain.%SPEECH_OFF%You tell the %person_randombrother% to get back to the battle line and prepare for the fight ahead.}"
         ru = ""
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "AGreaterThreat5"
-        ru = ""
-    }
+    // en = "AGreaterThreat5"  // идентификатор экрана
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = "You gain " + item.makeName()
@@ -44459,20 +43883,14 @@ local pairs = [
         ru = ""
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Success1"
-        ru = ""
-    }
+    // en = "Success1"  // идентификатор экрана
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%employer% takes the Barbarian King's head and rolls it out of the sack. It tumbles freely, knocking over a tray of goblets which go scattering and clattering about. Even in death the savage is a purveyor of chaos.%SPEECH_ON%Thank you, sellsword.%SPEECH_OFF%Your employer says, nodding to %themselves_employer% as %they_employer% rights the head and tilts it onto the flap of neck.%SPEECH_ON%He is an ugly mutt, isn't he? Look at those teeth. Look at them! There's holes in those teeth. Absolutely disgusting.%SPEECH_OFF%You tell the %person_employer% to pay you and %they_employer% does so as agreed. But %they_employer% keeps shaking %their_employer% head and %they_employer% bares %their_employer% own teeth and mimics picking at them.%SPEECH_ON%How do you clean teeth like that? With a rope?%SPEECH_OFF%Shrugging, you head out the door, not bothering to tell %employer% that the first thing your men did to that godforsaken head is knife the gold out of its mouth. | You dump the Barbarian King's head onto %employer%'s table. %They_employer% stares at it, then at you.%SPEECH_ON%That's the biggest fucking head I've ever seen.%SPEECH_OFF%Nodding, you ask for your pay and it is delivered in appropriate sum. Your employer starts pushing the savage's face around, as though %they_employer% was a sorcerer looking to steal its secrets.%SPEECH_ON%I'd wager this is where tales of ogres come from, yeah? Like a child sees this ugly thing and there it is, his imagination is set alight, and so the monster is born.%SPEECH_OFF%If only things were that simple. | Even without its massive body the head of the Barbarian King makes quite the splash when shown to %employer%. A host of nobles and servants ooh and ahh at the size of it. A man in a black robe is quick to pay you what you're owed. %employer% %themselves_employer% picks the head up and tosses it into the air as to weigh it.%SPEECH_ON%By the old gods, it is truly heavy! Oy %randomname%.%SPEECH_OFF%A servant steps forward. Your employer grins.%SPEECH_ON%Fetch me a pike. We're going to hoist this horror head high into the heavens.%SPEECH_OFF%A suitable stop for a savage. | Mere moments after giving %employer% the head of the Barbarian King it is being used as a plaything. Children of noblemen roll it back and forth across the stone floor, the savage's head knocking over walls of goblets and fortresses of dinner trays. A dog barks as it tracks the head back and forth. %employer% claps you on the shoulder.%SPEECH_ON%Outstanding work, sellsword. Truly. My scouts tell me it was a hell of a fight, that you were almost like a primitive yourself. But I suppose that's what it had to take, right? A savage to fight a savage? Spirit of such primacy can't be contained by our civilized ways!%SPEECH_OFF%One of the kids kicks the King in the face, breaking its jaw and cutting the child's foot on the teeth. The kid screams for help and, perhaps defending its owner, the dog sets upon the head and starts dragging it around by the flap of neck. %employer% smiles again.%SPEECH_ON%Your pay is waiting for you outside. It is in full, as promised.%SPEECH_OFF% | A man in knight's armor takes the Barbarian King's head from you. Immediately, you draw your sword, but %employer% leaps in to end any start to violence.%SPEECH_ON%Oy, sellsword, it is quite alright. Your pay, as promised.%SPEECH_OFF%The %person_employer% hands you a satchel of crowns, but behind %them_employer% you see the head being given to a man in a black cloak. You nod and ask what they intend to do with it. %employer% grins.%SPEECH_ON%Frankly, steins await me, sellsword, and I'm quite thirsty.%SPEECH_OFF%The %person_employer% quickly walks past you. You do not see any ale, or any drink at all, %they_employer% simply follows the man in the cloak. | %employer% stares at the Barbarian King's head like a cat would meanly stare at anything not its own self.%SPEECH_ON%Interesting. I think I'll have it stuffed and put upon my mantle.%SPEECH_OFF%Speaking slightly out of turn, you remind your employer that it is the head of a man he is referring to. %employer% shrugs.%SPEECH_ON%So? It is a monstrosity. There cannot be coexistence between the civilized and the savage. By having it properly taken care of I will ruminate on that reality. What will you do? Advise me again?%SPEECH_OFF%Pursing your lips, you ask for your pay. The %person_employer% points toward the corner.%SPEECH_ON%In the satchel there. You did well, sellsword, but don't speak to me in such a manner again. Good day.%SPEECH_OFF%}"
         ru = ""
     }
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Success2"
-        ru = ""
-    }
+    // en = "Success2"  // идентификатор экрана
     // context: barbarian_king_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{%employer% welcomes you reluctantly.%SPEECH_ON%You realize I have scouts and spies everywhere, don't you?%SPEECH_OFF%Holding up your empty hands, you tell %them_employer% you had no intent on lying. The 'barbarian king' will bother the lands no more. Your employer taps %their_employer% fingers together a few times then nods.%SPEECH_ON%Your honesty is refreshing, though I must say it is quite unfortunate the man and his warband still live. That said, all reports suggest they are moving away so I suppose your work is done all the same, a fat pagan head or not. Your pay, as agreed upon.%SPEECH_OFF%}"
@@ -44648,10 +44066,7 @@ local pairs = [
         ru = ""
     }
     // context: confront_warlord_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Berserkers2"
-        ru = ""
-    }
+    // en = "Berserkers2"  // идентификатор экрана
     // context: confront_warlord_contract.o.createScreens.::Legends.Screens.hook()._screen.start.entry.::Legends.EventList.changeMood()
     {
         en = "You didn't help wardogs being eaten by orcs"
@@ -44756,10 +44171,7 @@ local pairs = [
         ru = ""
     }
     // context: decisive_battle_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Ambush"
-        ru = ""
-    }
+    // en = "Ambush"  // идентификатор экрана
     // context: decisive_battle_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]{As you near the farmers, a shout comes from your sides and out jumps a group of well-armed men. This is an ambush! | Closing in on the farmhouses, the food-filled carts begin to trundle backwards. As they shuffle away, they slowly reveal a troop of well-armed men. The farmers quickly clear out. %randombrother% draws %their_randombrother% weapon.%SPEECH_ON%This is an ambush!%SPEECH_OFF% | You draw in on the food carts. The farmers step aside as %randombrother% goes forward and throws the tarp off one of the wagons. There's nothing inside. Suddenly, an arrow slams against the wagon side with a wooden thwang. The farmers duck down and run off as well-armed men stream in from the sides. This is an ambush!}"
@@ -44811,20 +44223,14 @@ local pairs = [
         ru = ""
     }
     // context: decisive_battle_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Deserters1"
-        ru = ""
-    }
+    // en = "Deserters1"  // идентификатор экрана
     // context: decisive_battle_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_96.png[/img]{You enter %commander%'s tent just in time to watch a candle go flying by your face. Its wick sizzles into the mud as you watch a table follow after it, flipping over and over with all its maps going flying. A red-faced %commander% stands at the foot of the carnage, %their_commander% hands on %their_commander% hips, breathing heavy as %they_commander% recollects %themselves_commander%. %They_commander% explains %themselves_commander%.%SPEECH_ON%Deserters! They've deserted! On the eve of the most important battle of my life, I can't even keep my goddam men around. Look, I cannot have this army coming apart at the seams. I need you to go and find those deserters and bring them back to me. If they refuse to return, well, kill them all. One of the sentries said he saw them going %direction% of here. Now hurry up!%SPEECH_OFF% | Just as you are about to enter %commander%'s tent, a man comes flying out. %commander% rushes forth from the tent and slams %them_commander% into the mud. %They_commander% grabs him by the collars and picks him up like a ragdoll.%SPEECH_ON%Where did they go? I swear by the old gods I will have you begging for death if you do not answer me honestly!%SPEECH_OFF%The man cries out and points.%SPEECH_ON%%direction%! They went that way, I swear!%SPEECH_OFF%%commander% drops the man who is quickly dragged away by a pair of guards. The commander stands up straight and runs a hand through %their_commander% hair.%SPEECH_ON%Sellsword, a few of my men thought it best to desert the camp. Find them. Bring them back. Got it?%SPEECH_OFF%You nod, but ask what if the men refuse. The commander shrugs.%SPEECH_ON%Slaughter them, of course.%SPEECH_OFF% | You enter %commander%'s tent to find %them_commander% stepping away from a seated man. The commander has pliers in %their_commander% hands and there's a white tooth clamped in between the prongs. You notice that the seated man is passed out, head lolling, blood dripping from his mouth. %commander% throws the pliers on %their_commander% table and runs a reddened hand through %their_commander% hair.%SPEECH_ON%A few of my men have deserted. I cannot risk this army coming undone, not at this hour, not when the battle is so close. My little friend here, when he was still speaking anyway, told me that his compatriots saw fit to run off %direction% of here. Go, sellsword, and bring those deserters back to me.%SPEECH_OFF%Before you go, you ask what to do if the deserters refuse to return. The commander glares at you.%SPEECH_ON%What do you think? Kill them all!%SPEECH_OFF% | You find %commander% brooding over %their_commander% maps. %Their_commander% knuckles turn into %their_commander% table, the legs groaning and wobbling. %They_commander% looks up. %Their_commander% eyes flash, a quick glance of unbelievable anger.%SPEECH_ON%A few of my men saw fit to desert my army. The sentries tell me they saw them running %direction% of here. Go and bring them back.%SPEECH_OFF%You ask if %they_commander% wants them alive. %They_commander% nods.%SPEECH_ON%I want them back healthy as can be so I can better remind them what it means to abandon my army. Of course, if they absolutely refuse then I want them dead. That is also a good reminder to not abandon the army, wouldn't you agree?%SPEECH_OFF% | %commander%'s got one of %their_commander% lieutenants tied to one of the tent poles. The commander's got a long stick in hand and uses it bash the lieutenant across the chest and legs. The man cries out, spinning himself around only for his back to be beaten. When the lieutenant spins back around, his purpled face is snorting into unconsciousness.\n\n %commander% throws the stick down and starts pulling splinters out of %their_commander% fingers.%SPEECH_ON%Glad you came, sellsword. A few of my men have deserted and I need you to go and find them. Bring them back alive, kill them all if they refuse. This here friend of mine said that they ran %direction%. For his sake, I hope he's telling the truth.%SPEECH_OFF%You hope he's telling the truth, too.}"
         ru = ""
     }
     // context: decisive_battle_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Deserters2"
-        ru = ""
-    }
+    // en = "Deserters2"  // идентификатор экрана
     // context: decisive_battle_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_88.png[/img]{You come upon the deserters sitting around a smoldering campfire, one of them desperately kicking dust over the coals. He stops when he sees you. The rest of the deserters follow his gaze before springing to their feet.%SPEECH_ON%We ain't going back. You can tell %commander% to go to hell.%SPEECH_OFF% | The deserters are arguing amongst themselves when you crash their little runaway party. One of the men jumps back.%SPEECH_ON%%commander% sent you, didn't %they_commander%? Well, you can tell %them_commander% to go to hell.%SPEECH_OFF%Another man pumps his fist.%SPEECH_ON%Yeah, we ain't going back!%SPEECH_OFF%They're an unruly bunch, no doubt. | %randombrother% points out a group of men standing at a road sign. They're arguing too loudly amongst themselves to hear you approach. You give out a sharp whistle which simultaneously silences and spins the men around. One rears back.%SPEECH_ON%That rat commander sent mercenaries after us?%SPEECH_OFF%You nod and explain that they should come on back with you. Another deserter shakes his head.%SPEECH_ON%Go on back? How about you go on and get the hell out of here? We ain't going back so you go on and tell the commander just that.%SPEECH_OFF% | The deserters are found sharing food out of a wool sack. They pause at the sight of you and one elects to try and swallow his food whole. He chokes. The rest of the men don't move. The choker scrambles around for help, his face going purple. His legs scissor over the wool sack, kicking food everywhere. You nod.%SPEECH_ON%Help your man.%SPEECH_OFF%The deserters quickly run to the choking man and knock the food out of his throat. He gasps for air. You begin to explain what %commander% has asked of you, but one of the deserters interrupts.%SPEECH_ON%No. We are not going back. This war is a waste and we want no part of it.%SPEECH_OFF%}"
@@ -44886,10 +44292,7 @@ local pairs = [
         ru = ""
     }
     // context: decisive_battle_contract.o.generateActors.name.::String.replace()
-    {
-        en = "Sir"
-        ru = ""
-    }
+    // en = "Sir"  // строка для MSU.String.replace (экран)
     // context: decisive_battle_contract.o.onPrepareVariables.::Const.LegendMod.extendVarsWithPronouns()
     {
         en = "commander"
@@ -44950,10 +44353,7 @@ local pairs = [
         ru = ""
     }
     // context: defend_holy_site_southern_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Preparation3"
-        ru = ""
-    }
+    // en = "Preparation3"  // идентификатор экрана
     // context: defend_holy_site_southern_contract.o.createScreens.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = "You gain [color=%positiveEvent%]+" + amount + "[/color] Tools and Supplies."
@@ -44972,10 +44372,7 @@ local pairs = [
         ru = ""
     }
     // context: defend_holy_site_southern_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Success"
-        ru = ""
-    }
+    // en = "Success"  // идентификатор экрана
     // context: defend_holy_site_southern_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%employer% is found in a small priory far from %their_employer% palace. It is an unusual place to find %them_employer%, and there's but a small crowd of impoverished followers at %their_employer% feet, listening as %they_employer% speaks. The Vizier glances at you, and then, mid-talk, nods at someone else. A moment later, a bearded man with two swords approaches. He looks you up and down, then moves aside to reveal two servants carrying a chest.%SPEECH_ON%The Vizier wishes to thank you Crownling. And may you forever travel the Gilded path.%SPEECH_OFF%Of course, you're ushered right back out the moment the money is transferred. Not so much as a nod or wave comes from the Vizier as the doors close behind you. | You are led down a long hall and are brought to an empty room. For a moment, you wonder if you are meant to be betrayed here. Betrayals rarely come in places where a mess would be unwanted. While you stare at the clean stone flooring, %employer% enters from the opposite side. %They_employer% stands many feet away and the room echoes %their_employer% voice.%SPEECH_ON%It is said that you fought well, and that the northerners proved themselves shrill dogs in battle. I imagine this latter statement is an untruth meant to induce my personal happiness. But I am a thinker and a realist. I imagine you found the enemy's determination to be quite formidable, just as they would ours. You will be rewarded our agreed price, Crownling.%SPEECH_OFF%A group of men suddenly file into the room behind the Vizier and, again, you wonder if they are meant there for another purpose entirely. Much to your relief, they carry with them purses of coin. When you look back toward the door, %employer% is gone and a moment later %their_employer% servants are gone as well. | %employer% welcomes you into a room with %themselves_employer% and a few select religious figures. Each of these modest priors comes and briefly bows before you. The Vizier does not partake, but %they_employer% does snap %their_employer% fingers and %their_employer% servants lug over a large chest of crowns. Finally, the religious men now turn to the Vizier and in a similar procession bow before %them_employer%. They also kiss %their_employer% feet and a ring, things not on the docket for yourself. %employer% speaks.%SPEECH_ON%My path has been ever gilded, Crownling. For the Gilder to bestow upon me such knowledge that you, a modest sellsword many would overlook, should be the one I hire to spare %holysite%. I am blessed. Truly.%SPEECH_OFF%You take the gold and go, and the last thing you see are the frocked men going back around for seconds.}"
@@ -45118,10 +44515,7 @@ local pairs = [
         ru = ""
     }
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Plea"
-        ru = ""
-    }
+    // en = "Plea"  // идентификатор экрана
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{Leaving %employer% with a rejection, you come across a man who laughs and shakes his head.%SPEECH_ON%Hey now, the greenskins ain't that way, unless, of course, that was in your plan you no good coward.%SPEECH_OFF%You draw out your sword, letting its steel scratch the scabbard good and long. The man laughs.%SPEECH_ON%Oh, and what are you going to do with that? Run me through? Alright. Go ahead. Do worse than the greenskins, I dare ya.%SPEECH_OFF%A woman rushes out, grabbing the man and dragging him back.%SPEECH_ON%Get the children, would ya? We need to leave, now!%SPEECH_OFF%The huddled pair shuffles off, but your head is still swimming with the peasant's accusation of cowardice. | The peasants are already packing the road to get the hell out of %townname%. A few glance at you and one even steps forward, an old man with a stick of a cane.%SPEECH_ON%See, this is what it's like in today's world! All the good men are dead, and only those left are the cowards like this so called swordsman here.%SPEECH_OFF%%randombrother% steps forward, heaving %their_randombrother% weapon out and looking ready to kill.%SPEECH_ON%You dare insult %companyname%? I'll have your tongue and then your head, old man!%SPEECH_OFF%You grab the mercenary by the shoulder. The last thing these people need is violence, but the %person_randombrother% spoke good and loud. Now you wonder who heard %them_randombrother% and who will live to spread the weight behind %their_randombrother% words. | A woman clutches onto you as you try and get back to the company.%SPEECH_ON%Mister, please! You mustn't leave us to this fate! You know not what the greenskins will do to us!%SPEECH_OFF%You actually have a very strong notion, but keep it to yourself. The woman drops to her knees and clutches both your ankles. You manage to step out of her grasp. For a brief moment she scrambles after you, slopping through the mud, then stops and begins sobbing.%SPEECH_ON%You don't know what it's like. It don't ever seem to get better for us. For me.%SPEECH_OFF%By the gods that is pathetic, but you find a tiny bit of sympathy welling up within you. | As you leave %employer% with the rejection, a man steps out from his dwelling. He's petting a chicken and there's tears in his eyes.%SPEECH_ON%Sir, if you'd stay, you can have her.%SPEECH_OFF%The peasant kisses the chicken. It squawks mindlessly, not exactly mirroring the anguish in its owner's face.%SPEECH_ON%Just stay and help save this town. You can have her. Just stay, please.%SPEECH_OFF%Oh boy, is this really what it's going to come down to? | A disheveled and very old man steps toward you.%SPEECH_ON%So, you decided not to help? I suppose I can't fault that.%SPEECH_OFF%He fans an arm out to a few peasants standing nearby. They have crates of goods with them, stuffed belongings that range from moldy vegetables to a chicken or two, or maybe those two chickens are one just tiny and squawky lamb.%SPEECH_ON%Those people would like to you to stay and help. But I understand why you wouldn't. I was there at the Battle of Many Names. I know what it's like to fight those beasts. I won't fault you. It takes a man of great measure to take them on. So it is, so it is, yessir, and I won't fault ya, not one bit.%SPEECH_OFF%He slowly hobbles away and it is then that you notice that one of his legs is replaced by a wooden peg. A few children run to him and he speaks with the group of peasants. He looks back at you, then back to them, and shakes his head. You can almost feel the sadness and disappointment wash over you.}"
@@ -45133,20 +44527,14 @@ local pairs = [
         ru = ""
     }
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Kidnapping1"
-        ru = ""
-    }
+    // en = "Kidnapping1"  // идентификатор экрана
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_30.png[/img]{While keeping watch for the greenskins, a peasant comes up telling you that a group of the beasts attacked nearby and they seem to have made off with a good lot of hostages. You shake your head in disbelief. How were the brutes able to sneak in and do this? The layman shakes his head, too.%SPEECH_ON%I thought y'all were supposed to help us. Why didn't you do anything?%SPEECH_OFF%You ask if the greenskins have gotten far. The peasant shrugs, but he thinks they're still close enough to catch. Looks like you still have a shot to get those poor people back before the gods know what happens to them. | A man wearing rags and carrying a broken pitchfork sprints up to your company. He drops and wails at your feet.%SPEECH_ON%The greenskinns attacked! Ohh, they were just like my grandfather said they was! And where were you? They killed people... burned some... and... I think they ate a few... oh by the gods. But that's not the worst of it! The greenskins took some poor folks prisoner! Please, go and save them!%SPEECH_OFF%You eye %randombrother% and nod.%SPEECH_ON%Get the men ready. We need to chase these foul beasts down before they escape entirely.%SPEECH_OFF% | You have your eyes peeled to the horizons, looking for any sight or sound of the foul greenskins. Suddenly, %randombrother% comes to you with a woman by %their_randombrother% side. %They_randombrother% pushes her forward and nods. Clutching her chest, she sobs and tells a story about how the greenskins already attacked, tearing through a nearby hamlet. She explains that they didn't just kill people, though, but instead grabbed a few as prisoners. The mercenary nods.%SPEECH_ON%Looks like they snuck past us, sir.%SPEECH_OFF%You've only one choice now - go and get those people back! | Stationing yourself close to %townname%, you await the greenskins' assault. You thought this would be easy, but the sudden arrival of a crazed layman says otherwise. The peasant explains that the foul marauders have already ambushed a small village in the hinterland. They slaughtered everyone they could, then, with their bloodlust satiated, made off with a few men, women, and children. The peasant, either drunk or in shock, slurs his pleas.%SPEECH_ON%Get... get them back, would ya?%SPEECH_OFF% | A few angry peasants take the roads, storming toward you in a swirl of mobly anger.%SPEECH_ON%I thought we were paying you to protect us! Where were you?%SPEECH_ON%They are covered in blood. Some are half-clothed. One man cradles an arm against his chest. The limb is missing a hand. You ask the group what it is they are talking about. A woman steps forward with children huddled around her feet. She covers their ears.%SPEECH_ON%What is it we're talking about? You damned sellswords! The greenskins came, who else? You were s'posed to protect us, but must've been too busy wanking one another off and shatting the bed to realize they'd already slipped through! We escaped, but those who couldn't got taken prisoner! Do you know what happens to those taken by the greenskins? Because, well, I mean I don't, but I suspect it ain't songs and pie!\n\n You tell the woman to shut it before her mouth starts plucking chickens her body can't eat.%SPEECH_ON%We'll get them back.%SPEECH_OFF%}"
         ru = ""
     }
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Kidnapping3"
-        ru = ""
-    }
+    // en = "Kidnapping3"  // идентификатор экрана
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_53.png[/img]{Unfortunately, the greenskins got away with the hostages. May the gods be with those sorry souls. | You couldn't do it - you couldn't save those poor peasants. Now only the gods know what will happen to them. Actually, you do too, but you'll play dumb just so you can sleep at night. | Sadly, the foul beasts got away with their human cargo in tow. Those poor folks will have to fend for themselves now. The stories you hear, however, tell you they will not fare well at all. | The greenskins got away, their prisoners alongside with them. You've no idea what will happen to those people now, but you know it isn't good. Slavery. Torture. Death. You're not sure which is the worst. | The greenskins and their unfortunate hostages got away. You wish those people the best, but as the wind curls around, blowing an empty and stiff song, you know damn well that no wish or prayer is going to save those sorry souls. | Well, the greenskins got away. The trail of gnawed human bones and piles of peeled flesh speak volumes about your failure. | You pick up a scrap of clothing to find it had been resting atop a pile of bones.%SPEECH_ON%Well, shit.%SPEECH_OFF%There's a trail of 'food' scraps leading away from the site. The greenskins got away and the poor prisoners have disappeared along with them. | %randombrother% calls you over. When you stand next to %them_randombrother% %they_randombrother% points at a pile of shite on the ground. You shrug.%SPEECH_ON%Yeah. It smells. What else?%SPEECH_OFF%%They_randombrother% kicks a piece of white, lifting what appears to be a bone from the goop.%SPEECH_ON%That's a human bone. Them prisoners been ate, sir.%SPEECH_OFF%You look about the grass and see even more remains. Footprints lead away from the site, the greenskins clearly having escaped your chase. You sigh and tell the men to get ready to leave.}"
@@ -45163,40 +44551,28 @@ local pairs = [
         ru = ""
     }
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Success3"
-        ru = ""
-    }
+    // en = "Success3"  // идентификатор экрана
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%employer% welcomes your return with a chest of %reward% crowns.%SPEECH_ON%You've earned this one, sellsword, I'll say that much. Unfortunately, the greenskins managed to abduct a few of our own. I'm withholding some of your pay to help compensate those who trusted their lives with you.%SPEECH_OFF%%They_employer% pauses as you stare at the chest. You nod, both understanding of the peasants' plight, but realizing that any arguments here would not suit your future prospects. | You find %employer% feeding some of %their_employer% dogs. %They_employer% pets one over and over as it chows down on dinner scraps.%SPEECH_ON%I really thought I'd have to give all this up.%SPEECH_OFF%%They_employer% gives the mutt one final pat before turning %their_employer% eyes to you.%SPEECH_ON%But not all of us made it. Your pay is in the corner, but it will be less than agreed upon. I must see to the comforts of those who were abducted, I'm sure you understand why I'm taking that pay from you.%SPEECH_OFF% | %employer%'s got a gang of men and women surrounding %them_employer%. When you enter the room they turn to you in creepy unison. %employer% is handing them crowns. %They_employer% speaks to you as %they_employer% does this.%SPEECH_ON%Your pay is outside with one of my guards. It will be light, for I have taken some to help comfort those who were lost in the battle.%SPEECH_OFF%You glance at the poor souls lingering about the room. They must be related to those the greenskins kidnapped. | %employer%'s looking out %their_employer% window when you return to %them_employer%. Outside, militiamen are running about and the towns people are hugging one another.%SPEECH_ON%The town proper has been spared, but I must regret to tell you that there will be fewer people treading its roads in the coming days.%SPEECH_OFF%%They_employer% smiles as %they_employer% hands over a satchel of crowns that feels a little bit lighter than it should.%SPEECH_ON%You went above and beyond this day, sellsword, but not all could be saved. Those who were taken by the greenskins left behind family, and those families I will seek to comfort in these dire times.%SPEECH_OFF% | Finding %employer% wasn't easy: the entire town is in an uproar of celebrations. They're plucking chickens so fast the birds sometimes manage to escape, running half-cocked and half-feathered down the roads while children giddily give chase. %employer% manages to sneak up on you in the midst of the festivities. The %person_employer% hands over a satchel of goods and it weighs down in your grip.%SPEECH_ON%Not everyone can be so jovial, sellsword. Those kidnapped souls whom you cannot save? They left behind families, and to those families goes some of your pay. I'm sure you understand.%SPEECH_OFF% | You find %employer% rearranging a bookshelf. %They_employer% seems to be restocking %their_employer% wares, carefully counting and numbering %their_employer% goods like a shopkeep. %They_employer% jumps when the door slams shut behind you.%SPEECH_ON%Ah, sellsword! You spooked me there.%SPEECH_OFF%%They_employer% grabs a chest off one of the bookshelves and hands it over to you.%SPEECH_ON%I had planned to take all these books, all these scrolls, and run for it. Now, though, I shan't need to and that's all thanks to you.%SPEECH_OFF%%Their_employer% smile sours.%SPEECH_ON%Not everyone was so lucky to see this day. Locals have told me what happened, that the greenskins kidnapped some of our own and you could not save them. Failing them is understandable, but I'm sure you personally understand, then, that I took some of your pay to help those surviving families along.%SPEECH_OFF%}"
         ru = ""
     }
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Success4"
-        ru = ""
-    }
+    // en = "Success4"  // идентификатор экрана
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_30.png[/img]{%employer% welcomes your return with a lighter than expected satchel. %They_employer% explains.%SPEECH_ON%The outskirts were nearly destroyed and a great number of people kidnapped. I'm sorry, sellsword, but I needed the money to help this town recover. You can threaten me if you want, but it is what it is.%SPEECH_OFF%You decide to accept the losses and move on. | You find %employer% surveying the town. A few fires burn along the outskirts, piping black smoke into the skies. Weary peasants trudge along the roads. They carry what things they can, some carrying one another for their wounds are horrid. %employer% nods at the scene.%SPEECH_ON%A great deal of destruction, sellsword. You and I both know that I was paying you to save the town in whole, and to keep its people safe. Neither truly happened, but at the very least we're still talking, so you'll still be getting a piece of the reward, as promised.%SPEECH_OFF%%They_employer% hands over a satchel of crowns. It is, indeed, lighter than what was agreed upon, but for the sake of future prospects you don't argue over it. | %employer%'s found looking out %their_employer% window. %They're_employer% got a scroll and pen in each hand, making notes here and then. %They_employer% speaks without looking at you.%SPEECH_ON%Well, we're alive and well, that's good. What's not good are those fires ravaging the outskirts of town, are the horrid news that the greenskins kidnapped some of our own.%SPEECH_OFF%Finally, %they_employer% pauses writing just long enough to turn and stare at you.%SPEECH_ON%Your pay is out in the hall. It's less than what you were expecting. If you want to argue about it, I'm all, and will only be, ears.%SPEECH_OFF%You realize it would be pointless arguing over the pay and simply take what you've earned.}"
         ru = ""
     }
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Failure1"
-        ru = ""
-    }
+    // en = "Failure1"  // идентификатор экрана
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_30.png[/img]{When you enter %employer%'s room, %they_employer% tells you to close the door behind you. Just as the latch clicks, the man slams you with a stream of obscenities which you couldn't hope to keep track of. Calming down, %their_employer% voice - and language - return to some level of normalcy.%SPEECH_ON%Every bit of our outskirts were destroyed. What is it, exactly, did you think I was paying you for? Get out of here.%SPEECH_OFF% | %employer%'s slamming back goblets of wine when you enter. There's the din of angry peasants squalling outside %their_employer% window.%SPEECH_ON%Hear that? They'll have my head if I pay you, sellsword. You had one job, one job! Protect this town. And you couldn't do it. So now you could do one thing right and it comes free: get the hell out of my sight.%SPEECH_OFF% | %employer% clasps %their_employer% hands over %their_employer% desk.%SPEECH_ON%What is it, exactly, are you expecting to get here? I'm surprised you returned to me at all. Half the town is on fire and the other half is already ash. I didn't hire you to produce smoke and desolation, sellsword. Get the hell out of here.%SPEECH_OFF% | When you return to %employer%, %they're_employer% holding a mug of ale. %Their_employer% hand is shaking. %Their_employer% face is red.%SPEECH_ON%It's taking everything in me to not throw this in your face right now.%SPEECH_OFF%Just in case, the %person_employer% finishes the drink in one big gulp. %They_employer% slams it on %their_employer% desk.%SPEECH_ON%This town expected you protect them. Instead, the greenskins swarmed the outskirts like they were taking a goddam leisure trip! I'm not in the business of giving greenskins a good ol' time in destroying my town, sellsword. Get the farkin' hell out of here!%SPEECH_OFF%}"
         ru = ""
     }
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Failure2"
-        ru = ""
-    }
+    // en = "Failure2"  // идентификатор экрана
     // context: defend_settlement_greenskins_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_30.png[/img]{%employer% is nowhere to be found. One of %their_employer% guards comes up to you.%SPEECH_ON%If you're looking for my boss, you best give up. Half this town is destroyed and %they're_employer% out there trying to fix it.%SPEECH_OFF%You inquire about your pay. The man bursts into sad, rough laughter.%SPEECH_ON%Pay? Sorry, you sword-selling bum. %They_employer% wasn't paying you to fail. And that money is going right back into the town, anyway.%SPEECH_OFF% | You search the burning wastes of %townname% in search of %employer%. %They're_employer% found pulling black bodies out of a smoldering ruin that was once a house. Dropping a charred corpse at %their_employer% feet, %they_employer% just about stares a hole through you.%SPEECH_ON%What is it you want, sellsword? I hope it isn't pay because this shit right here is not what I was paying you to do.%SPEECH_OFF% | %employer%'s found staring out his window. The entire horizon is aflame, as though there were two suns to set on this world. %They_employer% shakes %their_employer% head when %they_employer% sees you.%SPEECH_ON%The hell you doing here? Did we agree to pay you for letting the town go to ash? I don't think so, sellsword. Get out of here.%SPEECH_OFF%}"
@@ -45362,10 +44738,7 @@ local pairs = [
         ru = ""
     }
     // context: destroy_goblin_camp_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Betrayal1"
-        ru = ""
-    }
+    // en = "Betrayal1"  // идентификатор экрана
     // context: destroy_goblin_camp_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_78.png[/img]{As you finish the last goblin you are suddenly greeted by a heavily armed group of men. Their lieutenant steps forward, his thumbs hooked into a belt holding up a sword.%SPEECH_ON%Well, well, you really are stupid. %employer% does not forget easily - and %they_employer% hasn't forgotten the last time you betrayed %them_employer%. Consider this a little... return of the favor.%SPEECH_OFF%Suddenly, all the men behind the lieutenant charge forth. Arm yourselves, this was an ambush! | Cleaning gobbo blood off your sword, you suddenly spot a group of men walking toward you. They're carrying %employer%'s banner and are drawing their weapons. The realization that you've been setup dawns on you just as the men begin to charge. They let you fight the goblins first, the bastards! Let them have it! | A man seemingly from nowhere comes to greet you. He's well armed, well armored, and apparently quite happy, grinning sheepishly as he approaches.%SPEECH_ON%Evening, mercenaries. Good work on those greenskins, eh?%SPEECH_OFF%He pauses to let his smile fade.%SPEECH_ON%%employer% sends %their_employer% regards.%SPEECH_OFF%Just then, a group of men swarm out from the sides of the road. It's an ambush! That damned nobleman has betrayed you! | A group of armed men wearing the colors of %faction% fall in behind you, the group fanning out to stare at your company. Their leader sizes you up.%SPEECH_ON%I'm going to enjoy prying that sword from your cold, dead hands.%SPEECH_OFF%You shrug and ask why you've been setup.%SPEECH_ON%%employer% doesn't forget those who doublecross %them_employer% or the house. That's about all you need to know. Not like anything I say here will do you good when you're dead.%SPEECH_OFF%To arms, then, for this is an ambush! | Your men scour the goblin camp and find not a soul. Suddenly, men in the colors of %faction% appear behind you, the lieutenant of the group walking forward with ill intent. He's got a cloth embroidered with %employer%'s sigil.%SPEECH_ON%A shame those greenskins couldn't finish you off. If you're wondering why I'm here, it is to collect a debt owed to %employer%. You promised a task well done. You could not own up to that promise. Now you die.%SPEECH_OFF%You unsheathe your sword and flash its blade at the lieutenant.%SPEECH_ON%Looks like %employer% is about to have another promise broken.%SPEECH_OFF%}"
@@ -45546,60 +44919,42 @@ local pairs = [
         ru = ""
     }
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Survivors1"
-        ru = ""
-    }
+    // en = "Survivors1"  // идентификатор экрана
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{With the battle drawing to a close, a few enemies drop to their knees and beg for mercy. %randombrother% looks to you for what to do next. | After the battle, your men round-up what brigands remain. The survivors beg for their lives. One looks more like a kid than a man, but he is the quietest of them all. | Realizing their defeat, the few last standing brigands drop their weapons and ask for mercy. You now wonder what they would do were the shoe on the other foot. | The battle's over, but decisions are still yet to be made: a few brigands survived the battle. %randombrother% stands over one, %their_randombrother% sword to the prisoner's neck, and %they_randombrother% asks you what you wish to do.}"
         ru = ""
     }
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Survivors2"
-        ru = ""
-    }
+    // en = "Survivors2"  // идентификатор экрана
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{Altruism is for the naive. You have the prisoners slaughtered. | You recall how many times brigands slew hapless merchants. The thought is barely out of your mind when you give the order to have the prisoners executed. They pipe up a brief protest, but it is cut short by swords and spears. | You turn away.%SPEECH_ON%Through their necks. Make it quick.%SPEECH_OFF%The mercenaries follow the order and you soon here the gargling of dying men. It is not quick at all. | You shake your head 'no'. The prisoners cry out, but the men are already upon them, hacking and slashing and stabbing. The lucky ones are decapitated before they can even realize the immediacy of their own demise. Those with some fight in them suffer to the very end. | Mercy requires time. Time to look over your shoulder. Time to wonder if it was the right decision. You've no time. You've no mercy. The prisoners are executed and that takes little time at all.}"
         ru = ""
     }
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Survivors3"
-        ru = ""
-    }
+    // en = "Survivors3"  // идентификатор экрана
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{There's been enough killing and dying today. You let the prisoners go, taking their arms and armor before sending them off. | Clemency for thieves and brigands doesn't come often, so when you let the prisoners go they practically kiss your feet as though they were attached to a god. | You think for a time, then nod.%SPEECH_ON%Mercy it is. Take their equipment and cut them loose.%SPEECH_OFF%The prisoners are let go, leaving behind what arms and armor they had with them. | You have the brigands strip to their skivvies - if they even have them - then let the men go. %randombrother% rummages through what equipment is left behind as you watch a group of half-naked men hurry away.}"
         ru = ""
     }
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Volunteer1"
-        ru = ""
-    }
+    // en = "Volunteer1"  // идентификатор экрана
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{Just as the battle ends and things begin to quiet, you hear a %person_dude% shouting. You move toward the noise to find a prisoner of the brigands. %They're_dude% got ropes over %their_dude% mouth and hands which you quickly undo. As he catches %their_dude% breath, %they_dude% meekly asks if maybe %they_dude% could join your outfit. | You find a prisoner tied up in the brigands' camp. Freeing %them_dude%, %they_dude% explains that %they_dude% is from %randomtown%, and was kidnapped by the vagabonds just a few days ago. %They_dude% asks if maybe %they_dude% could join your band of mercenaries. | Rummaging what's left of the brigands' camp, you discover a prisoner of theirs. Freeing %them_dude%, the %person_dude% sits up and explains that the brigands kidnapped %them_dude% as %they_dude% was traveling to %randomtown% in seek of work. You wonder if maybe %they_dude% could work for you instead... | A %person_dude% is left behind after the battle. %They're_dude% not a brigand, but in fact a prisoner of theirs. When you ask who %they_dude% is, %they_dude% mentions that %they_dude% is from %randomtown% and that %they're_dude% looking for work. You ask if %they_dude% can wield a sword. %They_dude% nods.}"
         ru = ""
     }
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Volunteer2"
-        ru = ""
-    }
+    // en = "Volunteer2"  // идентификатор экрана
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{The %person_dude% joins your ranks, immersing %themselves_dude% in a crowd of brothers who seem to take to %them_dude% warmly enough for a group of paid killers. The newly hired states %they're_dude% good with all weapons, but you figure you'll be the one to decide what %they're_dude% best with. | The prisoner grins from ear to ear as you wave %them_dude% in. A few brothers ask what weapons they should give %them_dude%, but you shrug and figure you'll see to yourself what to arm the %person_dude% with.}"
         ru = ""
     }
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Volunteer3"
-        ru = ""
-    }
+    // en = "Volunteer3"  // идентификатор экрана
     // context: drive_away_bandits_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{You shake your head no. The %person_dude% frowns.%SPEECH_ON%Are you sure? I'm pretty good with...%SPEECH_OFF%You cut %them_dude% off.%SPEECH_ON%I'm sure. Now enjoy your newfound freedom, stranger.%SPEECH_OFF% | You appraise the %person_dude% and figure %they're_dude% not fit for the life of a sellsword.%SPEECH_ON%We appreciate the offer, stranger, but the mercenary life is a dangerous one. Go home to your family, your work, your home.%SPEECH_OFF% | You've enough men to see you through, although you find yourself tempted to replace %randombrother% just to see the %person_randombrother%'s reaction to a demotion. Instead, you offer the prisoner a handshake and send %them_dude% on %their_dude% way. Although disappointed, %they_dude% does thank you for freeing %them_dude%.}"
@@ -45729,20 +45084,14 @@ local pairs = [
         ru = ""
     }
     // context: drive_away_nomads_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Treasure1"
-        ru = ""
-    }
+    // en = "Treasure1"  // идентификатор экрана
     // context: drive_away_nomads_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_54.png[/img]{The nomads are surprisingly stationary and surprisingly many, but it appears there's a reason for that: you find the sand dwellers huddled around a hole in the ground. They've constructed pullies around it and are working feverishly to drag up whatever it is they've found in the desert. Based upon the grin of the man overseeing the operation, it is no doubt a trove of treasure.\n\nYou could attack now, and face more opposition, or you could wait until they're done and have left with whatever they're digging up.}"
         ru = ""
     }
     // context: drive_away_nomads_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Treasure2"
-        ru = ""
-    }
+    // en = "Treasure2"  // идентификатор экрана
     // context: drive_away_nomads_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{A servant heads you off from meeting %employer%. He hands you a scroll as well as a satchel. Despite having already handed you the paper, the servant puts his hands behind his back and looks at the ceiling as he recites.%SPEECH_ON%The Crownling is rewarded %reward_completion% crowns as per prior arrangements. Having taken his reward, he is dismissed from the property posthaste.%SPEECH_OFF%The servant looks down at you and nods.%SPEECH_ON%Leave.%SPEECH_OFF%He says. | You try to enter %employer%'s room but a large, scarred guard lowers the business end of a polearm across the door.%SPEECH_ON%No visitors.%SPEECH_OFF%You state that you have business with the Vizier. The guard shakes his head. A servant comes up behind you and puts a satchel in your arms and then departs just as fast. The guard returns the polearm to his side.%SPEECH_ON%Your trivialities with the Vizier concluded when you first departed %their_employer% presence. You are not to poison %their_employer% mood any further. Leave. Now. Before you poison mine.%SPEECH_OFF% | As you approach %employer%'s room, a woman claps from across the lobby. You look over and she's already far too close. Four birds perch upon her shoulders and they sway with her every step.%SPEECH_ON%Crownling.%SPEECH_OFF%She produces a satchel and hands it over.%SPEECH_ON%%employer% need not smell you once more, this far into %their_employer% home is sufficient. Count it if you wish to insult us, leave if you wish to please us.%SPEECH_OFF%She turns on her heels and walks away, her otherworldly dress flowing side to side. One of the birds rotates on her shoulder and squawks at you.}"
@@ -45900,15 +45249,9 @@ local pairs = [
         ru = ""
     }
     // context: escort_caravan_contract.o.createStates.s.update.Contract.setScreen()
-    {
-        en = "Vampires1"
-        ru = ""
-    }
+    // en = "Vampires1"  // идентификатор экрана
     // context: escort_caravan_contract.o.createStates.s.update.Contract.setScreen()
-    {
-        en = "Prisoner1"
-        ru = ""
-    }
+    // en = "Prisoner1"  // идентификатор экрана
     // context: escort_caravan_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_98.png[/img]{Nested in towers and aviaries, bells and birds alike echo in the air like the rattled voluntaries of a caged city. Beneath the noise, in the dull marbled halls of a palace, you find %employer% ordering the death of a servant. The offense is unknown to you, not that it bothers the Vizier in the slightest as he approaches you with a smile and clean hands.%SPEECH_ON%A number of councilmen are sending goods to %objective%, a good %days% to the %direction%. These goods must arrive in a shape that is passable to the awaiting merchants. I believe a Crownling such as yourself can see to this task, yes?%SPEECH_OFF% | You find a few of the councilmen and aldermen of %employer%, the resident Vizier. They approach you with a document stamped with his emblem.%SPEECH_ON%We shall soon be off to %objective% with a caravan of goods. The city guard refuse to aide us in defending our wares, however we are still bright beneath the Gilder's eye, and our pockets full of shine. We'll pay you, Crownling, to help us to our destination for the next %days%.%SPEECH_OFF% | A servant boy carries a leash of slaves in one hand and a note in the other. He presents the latter which carries written instruction to meet with a set of merchants. They announce that they are traveling to %objective%, around %days% to the %direction%, under orders of the Gilder and Vizier alike, and need protection. For this, your services are needed and will be paid for quite handsomely. | The town's merchant square is rife with business and, apparently, you are wanted to be a part of it. A few of the Vizier's 'finest' peddlers are wanting to take a caravan of goods to %objective%, a good %days% of travel. One explains tersely.%SPEECH_ON%If the Gilder might look the other way, I pray the so-called 'soldiers' of this town find the world of shade. You, Crownling, I suspect you'd be willing to help us where others are not? For coin, of course.%SPEECH_OFF% | You watch as slaves bundle goods and load them into a series of wagons. The caravan's owners spot you and seek you out, pushing their workforce out of the way or smacking them for apparently no reason at all other than it brings some unknown pleasure to do so. One beams with delight as he greets you. He puts one hand out, but you do not shake it.%SPEECH_ON%Ah, Crownling, it is true that this hand has profaned itself with the flesh of an indebted, but you shouldn't be so shy. We are all bright beneath the Gilder's eye, are we not? We've a task for you, one of some import given the governance of our suzerain %employer%. The caravan is heading to %objective%, a good %days%'s travel, and requires a fair bit of guard so that it may arrive in good health. Is this task amenable to your coin-seeking interests?%SPEECH_OFF%}"
@@ -46261,10 +45604,7 @@ local pairs = [
         ru = ""
     }
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Banter"
-        ru = ""
-    }
+    // en = "Banter"  // идентификатор экрана
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_66.png[/img]{%randombrother% holds a sleeve of scaly skin at the length of %their_randombrother% weapon. %They_randombrother% wiggles it around, the shedding scratching itself in dry rasps. You tell %them_randombrother% to put it down and to be on guard. The lindwurms are no doubt close. | %randombrother% states that %they_randombrother% once heard the story of a lindwurm that killed someone without eating them.%SPEECH_ON%That's right. They said it spewed green water and the man just melted into his own boots. Said it looked like soup with his shins for stirring.%SPEECH_OFF%A disgusting tale, but one that hopefully keeps the men rightfully on their toes. Those lindwurms can't be far. | The tracks have the grass flattened in a snaking pattern with holes set to the sides. %randombrother% crouches beside the patterns.%SPEECH_ON%Either a plough with no dig or this be the critters we're lookin' for.%SPEECH_OFF%You nod. The lindwurms can't be far.}"
@@ -46286,10 +45626,7 @@ local pairs = [
         ru = ""
     }
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Failure"
-        ru = ""
-    }
+    // en = "Failure"  // идентификатор экрана
     // context: hunting_lindwurms_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{You find %employer% in %their_employer% room and it is full of guards. Not sure what is going on, you display the lindwurm's flesh to the mayor and demand your pay. %Their_employer% fingers clap together before fanning forward like a lumber saw.%SPEECH_ON%I don't think that will be happening, sellsword. I don't know where you got that goddam skinsuit you're carrying, and trust me I can tell it's old as shite and not some new flay, but I'm still getting reports of lizards tearing the hinterlands a new arshole so if you don't mind, please kindly leave this town before I sic a whole different predator upon ya.%SPEECH_OFF%Taking a deep breath, you eye the guards. There's too many to fight off. %employer% sighs.%SPEECH_ON%If it's your honor you're thinking to protect, don't. I already talked these folks down from ambushing your arse the second you were to walk through that door. I did that out of little respect I have left. Don't waste it, hm?%SPEECH_OFF%Fair enough. It is what it is and you've no one else to blame but yourself anyhow. You close the door and take your leave.}"
@@ -46373,20 +45710,14 @@ local pairs = [
         ru = ""
     }
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Encounter"
-        ru = ""
-    }
+    // en = "Encounter"  // идентификатор экрана
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_107.png[/img]{While standing around getting a lay of the land, %randombrother% calls out that there's something moving in the distance. As you come to %their_randombrother% side, %they_randombrother% points a finger into the foliage and draws %their_randombrother% sword. A great tree is marching toward you, shambling from side to side like an old man in a library's familiar corridors. You draw your own sword and order the men into formation. | %randombrother% is sitting on a fallen tree when %they_randombrother% suddenly jumps up yelling and grabbing %their_randombrother% weapon. You look over to see the tree itself rising up into the air, clumps of earth raining below and a great wet ditch left as though it had bedded there for eons. It leans against its healthier brethren like a drunkard would into a friend's shoulder. Slowly, it twists its body around, a pair of green eyes flared from somewhere deep in its trunk, and its sharp branches wheel around with it, splayed wide with their shadows falling over the company like a web. You grab your sword and order the men into formation.}"
         ru = ""
     }
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Glade"
-        ru = ""
-    }
+    // en = "Glade"  // идентификатор экрана
     // context: hunting_schrats_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_121.png[/img]{As you're departing the battlefield, %randombrother% remarks that the surrounding area looks rather ripe. You turn around to see that %they're_randombrother% indeed correct: a beautiful crop of trees served host to the schrats, presumably chosen for good reason. And if the schrats took it for a good home, then it surely means the wood is very fine. You order the men to make use of this quality glade and chop as many trees down as time and energy permits. The harvested timber is very fine indeed.\n\n It begins to rain as you depart the impromptu lumbermill.}"
@@ -46506,10 +45837,7 @@ local pairs = [
         ru = ""
     }
     // context: hunting_unholds_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "SignsOfAFight"
-        ru = ""
-    }
+    // en = "SignsOfAFight"  // идентификатор экрана
     // context: hunting_unholds_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_113.png[/img]{With the giants slain, you get the men ready for a return to %employer%, but %randombrother% fetches your attention with a bit of quiver in %their_randombrother% throat. You head on over to see %them_randombrother% standing before one of the felled unholds. %They_randombrother% points across its flesh which has been torn asunder in slices and hangs like the ears of a corn stalk. The damage is far beyond the ability of your own weaponry. The sellsword turns and looks past you with %their_randombrother% eyes widening.%SPEECH_ON%What do you imagine did that?%SPEECH_OFF%Further along the skin are concave scars shaped like saucers with punctures rent right into the holes. You climb atop the unhold and crank your sword into one of these divots, wrenching free a tooth about the length of your forearm. Along its edges are barbs, teeth upon teeth it seems. The men see this and start muttering amongst themselves and you wished you'd never saw it at all for you've no sense to make of it.}"
@@ -46594,10 +45922,7 @@ local pairs = [
         ru = ""
     }
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Survivor"
-        ru = ""
-    }
+    // en = "Survivor"  // идентификатор экрана
     // context: hunting_webknechts_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_123.png[/img]{The battle over, you find a %person_dude% dangling by webbing attached to %their_dude% feet. Half of %their_dude% body is bound in the filaments and more dangle from %their_dude% hip like a shredded dress. Seems the spiders deserted %them_dude% upon the %companyname%'s arrival. %They_dude% smiles at the sight of you.%SPEECH_ON%Hey there. Mercenaries ain't ya? Yeah I see it. You've no mind being here lest it was coin that brought ya, and you fought like bastards that'd been bet on. Absolute savages.%SPEECH_OFF%You ask the %person_dude% what you'll get for cutting %them_dude% down. %They_dude% turns %their_dude% head up, %their_dude% whole body then starting to swing about and at times twist %them_dude% away from you entirely. %They_dude% speaks, either to you or to whichever direction %they're_dude% facing.%SPEECH_ON%Aye, good question! Well, you may not see it here and now, but I'm a sellsword m'self, and wouldn't you know that my company and its captain all been done stringed up and consumed whole by them spiders! Cut me down and I've nowhere else better to go than your company. That is, if you'd have me.%SPEECH_OFF%You have the %person_dude% cut free and debate what to do before returning to %employer%.}"
@@ -46743,30 +46068,21 @@ local pairs = [
         ru = ""
     }
     // context: investigate_cemetery_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Necromancer0"
-        ru = ""
-    }
+    // en = "Necromancer0"  // идентификатор экрана
     // context: investigate_cemetery_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_56.png[/img]{Having slain all the undead, you find a piece of cloth that glows purple in your hand. You're not sure what it is, but for some reason are drawn to keep it. %randombrother% thinks this is stupid, but %they're_randombrother% not the one in charge. | After the battle, %randombrother% finds a shovelhead with what appears to be a symbol burned into it. %They_randombrother% wonders if maybe %employer%, your employer, knows something about it. You agree, taking the scrap of metal with you to see if the local %person_employer% can identify it. | With the monstrosities laid low, you sheathe your sword and scour the battlefield. In your search, you find an odd talisman of crow feathers and cow leather. You pocket it, figuring %employer%, your employer, might know something about it.}"
         ru = ""
     }
     // context: investigate_cemetery_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Necromancer1"
-        ru = ""
-    }
+    // en = "Necromancer1"  // идентификатор экрана
     // context: investigate_cemetery_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_63.png[/img]{Returning to %employer%, you quickly explain that there were no graverobbers, but instead a group of undead. %They_employer% seems shocked, but when you produce the artifact you found %they_employer% purses %their_employer% lips and solemnly nods.%SPEECH_ON%That's... that's from %necromancer_location%. We thought we could ignore that place, but it appears I was wrong. Go there, sellsword, and end that ghoulish domain's terror once and for all!%SPEECH_OFF%The %person_employer% lowers the theatrics a bit.%SPEECH_ON%Oh, and I'm prepared to pay you another %reward_completion% crowns in addition to the %reward_completion% crowns for the original job, of course.%SPEECH_OFF% | You find %employer% in %their_employer% study, solemnly sipping on a goblet.%SPEECH_ON%I've already heard the news. The dead are walking, oh, it's ghastly to even say it!%SPEECH_OFF%You nod and produce the artifact you found in the cemetery.%SPEECH_ON%You know anything about this?%SPEECH_OFF%The %person_employer% glances at it as if %they_employer% already knew you had it.%SPEECH_ON%Aye, that belongs to %necromancer_location%. We thought we could ignore the horror coming from there but... well, look. Maybe you can go there? Maybe you can destroy %necromancer_location% and set us free from its terror? Here's your original payment, as agreed upon, but if you help us with %necromancer_location% you'll get another %reward_completion% crowns. Does that sound good to you?%SPEECH_OFF% | You walk into %employer%'s room and slam the artifact down on %their_employer% desk. %They_employer% slaps it away with %their_employer% hand.%SPEECH_ON%Where did you get that?%SPEECH_OFF%Pointing a finger at it, you press the %person_employer%.%SPEECH_ON%Did you know about the undead in the cemetery?%SPEECH_OFF%%They_employer% sheepishly looks away, then nods.%SPEECH_ON%Yes... I knew. They, and that artifact, come from %necromancer_location%. Some kind of dark sorcerer dwells there and he's been giving us these... problems for a while now. Please, could you go there and destroy it? Here's your payment for the original contract, but you will be compensated greatly for ridding us of that damned.. whatever he is. Let's say... another %reward_completion% crowns?%SPEECH_OFF% | You explain to %employer% that there were no graverobbers at the cemetery, nor humans of any sort for that matter. Before %they_employer% can speak, you produce the artifact, holding it in the light so %they_employer% can see. %They_employer% quickly backs away.%SPEECH_ON%Put that down!%SPEECH_OFF%Like a voice of fire, %their_employer% shout turns the artifact alight and it burns painlessly out of your very fingertips, only swirling ash all that remains. %employer% puts %their_employer% head in %their_employer% hands.%SPEECH_ON%It's from %necromancer_location%. A... necromancer lives there, a puppeteer that holds the strings to make the dead arise. Please, mercenary, go there and destroy it. We will be so grateful...%SPEECH_OFF%%They_employer% pauses to produce a satchel of crowns.%SPEECH_ON%This is for what we originally agreed upon. But if you kill that horrid man at %necromancer_location% there will be another %reward_completion% crowns waiting for you on your return.%SPEECH_OFF% | You present the artifact you found in the cemetery. %employer% gasps at the very sight of it, but %their_employer% expression quickly turns to one of somber acceptance.%SPEECH_ON%I'll be honest with you, sellsword. There is a necromancer who lives in %necromancer_location% not far from here.%SPEECH_OFF%%They_employer% procures a satchel of crowns and hands it over to you.%SPEECH_ON%That is for the original job. However, I will offer another %reward_completion% crowns, everything we can muster, if you go and kill that evil man right now.%SPEECH_OFF%%They_employer% leans back, looking very hopeful that you'll accept these new terms.}"
         ru = ""
     }
     // context: investigate_cemetery_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Necromancer3"
-        ru = ""
-    }
+    // en = "Necromancer3"  // идентификатор экрана
     // context: investigate_cemetery_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_56.png[/img]{%necromancer_location%'s been cleansed. You almost feel holy about it, but then remember you did this for pay, not some righteous cause. Not that you'd ever prefer the latter, anyway. | The necromancer is dead and you've got his head in hand. Now it's time to go tell that sap, %employer%, about it so %they_employer% can pay you what you've earned. | It wasn't an easy fight, but %necromancer_location% is destroyed. The necromancer died and, like any man, fell into a pile of his own flesh and bones. Curious that his wizard tricks could raise the dead, but not be cast while being dead. Curious, but not unfortunate, either. You take the heathen's head, just in case. | You've slain the necromancer but, worried that his tricks might go beyond the grave, cut his head off his shoulders and stick it in a sack. %employer%, your employer, should be most happy to see it. | The battle over, you take a sword to the necromancer's neck and remove his head from his shoulders. It comes almost too freely, as though it wanted to be in your holding. Well, whatever the case, %employer%, your employer, will want to see it as proof of your doings here.}"
@@ -46856,20 +46172,14 @@ local pairs = [
         ru = ""
     }
     // context: last_stand_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Wave2"
-        ru = ""
-    }
+    // en = "Wave2"  // идентификатор экрана
     // context: last_stand_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_73.png[/img]{As the %companyname% rests, cleaning sickly slough off their blades, another signal comes from the bell tower. The undead are attacking again! | The lieutenant of the guards goes around making sure his men are resting and drinking water. Just as he gets to you for a talk, the town bell tolls and the watchman hollers out that another attack is coming! You grin and clap the lieutenant on the shoulder.%SPEECH_ON%We just do what we're supposed to. Nothing simpler, right?%SPEECH_OFF%The lieutenant nods and goes to get his men prepared. | You watch as %randombrother% scrubs %their_randombrother% blades of pale flesh and sopped clothing.%SPEECH_ON%By the old gods do they leave a mess.%SPEECH_OFF%Just then, a watchman whistles and barks out that the undead are attacking again! The mercenary angrily flings a strand of brain off %their_randombrother% weapon.%SPEECH_ON%And just as I was starting to see my reflection!%SPEECH_OFF%You help the %person_randombrother% to %their_randombrother% feet, clapping %them_randombrother% on the shoulder.%SPEECH_ON%Trust me, you ain't missing much.%SPEECH_OFF% | One of the guards breaks a hard roll into crumbs and starts doling out the scraps. Another guard asks where he got it and the man answers bluntly.%SPEECH_ON%Found it in the pockets of one of them dead fellas.%SPEECH_OFF%The eaters spit out the food and one even vomits. You watch as the men start fighting, but it's quickly broken up by the whistle of a watchman. The guard atop one of the towers is pointing toward the horizon.%SPEECH_ON%Here they come again! To battle!%SPEECH_OFF%Prepare for battle and try hard to not loot food off corpses that see you yourself as lunch. | As your men rest and recuperate, one of the watchman calls out.%SPEECH_ON%Here they come again!%SPEECH_OFF%War rarely gives one a proper break, especially wars with the undead. | You see %randombrother% wiping %their_randombrother% face with mud. %They_randombrother% pauses, glancing at your staring.%SPEECH_ON%Mudbath, sir. You know, to clean off the... bloodbath.%SPEECH_OFF%You roll your eyes. Just then, the town bell starts bonging and a watchman calls out, having sighted another attack on the way! You tell the sellsword to finish up %their_randombrother% 'bath' and get ready for battle. | You find %randombrother% washing strings of grey innards out from behind %their_randombrother% ears.%SPEECH_ON%Momma always said get behind yer ears, but I don't think she foresaw this mess!%SPEECH_OFF%You tell %them_randombrother% a good mother foresees all. The %person_randombrother% laughs and nods.%SPEECH_ON%Yeah, she'd just yell at me and ask where I got that mess from!%SPEECH_OFF%Just then, one of the watchmen along the towers calls out that the undead are attacking again. You turn to the sellsword.%SPEECH_ON%Well, time to get ourselves dirty again.%SPEECH_OFF% | You find one of the peasants carving lines into a stonewall. Seeing you, he explains himself.%SPEECH_ON%Just accounting for the lost. There's been so many I can't keep their names in order, but I can count.%SPEECH_OFF%You look down the length of the wall to see that it slowly traded names for numbers.%SPEECH_ON%We do what we can to remember, you know?%SPEECH_OFF%You nod and then, as if on cue, the watchmen call out, announcing another attack is on the way. The peasant grabs you by the arm with a pleading look.%SPEECH_ON%Tell me yer name and I'll put it up for ya if the time comes.%SPEECH_OFF%You yank your arm free and glare at the man, shrinking him down with a furious stare.%SPEECH_ON%I'm a killer you fool, not your friend. The only thing separating my blade from your neck is who pays me. If you ask me that question again I'll put your number on that wall and I'll do it for free, got it?%SPEECH_OFF%The man nods. You nod back and leave to prepare your mercenaries for battle. | Just as you and the men settle down for a rest, the watchmen holler out and the town bell begins to toll. Another attack is on the way! You order the %companyname% to prepare for battle. | You climb %objective%'s walls and find the lieutenant of the guard. He sighs.%SPEECH_ON%They're attacking. Again.%SPEECH_OFF%You stare toward the horizon and, indeed, there's another wave on its way. The lieutenant goes to collect his men for another fight and you do the same.}"
         ru = ""
     }
     // context: last_stand_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Wave3"
-        ru = ""
-    }
+    // en = "Wave3"  // идентификатор экрана
     // context: last_stand_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_73.png[/img]{As all the fighters rest, one of the watchman, is voice hoarse, yells out, defeated and despondent.%SPEECH_ON%Again. Here they come... again.%SPEECH_OFF%The %companyname% must rise to the challenge if %objective% is to survive! | One of the guardsman is staring into a fire, his hands shaking. He's mumbling to himself, but slowly gets louder for everyone to hear.%SPEECH_ON%Yeah, that's what we'll do! We can parlay! Let's make a deal with them! Let's talk to them! I'll do it, I'll talk to them!%SPEECH_OFF%The man gets up. A few try to drag him down, but he escapes their efforts. He runs to the walls and bails over. You rush to see the deranged fool sprinting across the fields - and right toward a huge wave of undead! Another guardsman starts shaking as he watches.%SPEECH_ON%By the old gods, more are coming? How could there possibly be more?%SPEECH_OFF%You ignore him and watch as the lunatic disappears in the crowd of corpses. Their ranks stagger to consume the intrusion before continuing on, like a pale pond briefly rippling from a rock. You yell out to your men.%SPEECH_ON%To battle, men! Into the fire we go again!%SPEECH_OFF% | One of the watchmen spots another attack coming! The man screams out so hard his voice breaks and he passes out. %objective%'s milita is at its wit's end, hopefully this is the last of the assaults! | A watchman whistles out a warning that more undead are coming. The lieutenant of the guards shakes his head.%SPEECH_ON%By the old gods, will they ever stop coming? You're truly earning your keep this day, sellsword.%SPEECH_OFF%You think to joke about how you should earn more, but it just doesn't seem like a good time. Instead, you nod and go off to prepare the %companyname% for another battle. | While you and the lieutenant of the guard exchange war stories, a militiaman comes up. You notice that he's the man supposed to be watching the walls. He talks bluntly.%SPEECH_ON%Sirs, they're attacking again.%SPEECH_OFF%And just like that he turns on his heels and marches toward the town armory. You get up and help the lieutenant to his feet. He claps you on the shoulder with a terse, solemn smile.%SPEECH_ON%Into the fray again, huh?%SPEECH_OFF%You can only shrug.%SPEECH_ON%This is what we are here for. See you on the field, lieutenant.%SPEECH_OFF% | You stare over the walls of %objective% and see another wave of undead coming. All the excitement of previous attacks has gone. Now the defenders silently watch as the corpses shamble and shuffles onward. The lieutenant of the guard comes to your side.%SPEECH_ON%It has been an honor fighting by your side, sellsword.%SPEECH_OFF%You nod and respond.%SPEECH_ON%Mmm, honor, of course.%SPEECH_OFF%The lieutenant eyes you.%SPEECH_ON%You're thinking about your pay, aren't you?%SPEECH_OFF%Nodding again, you respond.%SPEECH_ON%I'm thinking about what it'll buy: a warm bed, a warmer meal, and an even warmer wench.%SPEECH_OFF% | You stand at the walls of %objective% and look across the horizon. Another attack is coming, but there's no excitement in facing it. No screaming, no hysterics. Not anymore. It simply comes. A bulbous, shuffling ill-shapen army of corpses, bubbling and trundling forth, asking for yet another lancing. You order the %companyname% to prepare themselves. %randombrother% incredulously opens %their_randombrother% arms, half %their_randombrother% body caked in the sopping remains of undead torn asunder.%SPEECH_ON%Sir, I think we got it.%SPEECH_OFF%The men laugh and laugh, the militia joining in, and soon the hilarity fills the air, in part joined by the groaning of an increasingly close undead, madness made legion. | %randombrother% walks over to a campfire, drawing long strands of innards off %their_randombrother% shoulders and slinging them away. A peasant eyes the viscera as though he's about one stomach growl away from taking a bite. The mercenary sits down with a discomfited plop.%SPEECH_ON%If I see one more corpse walking at me like it's lunchtime I'm gonna...%SPEECH_OFF%Before %they_randombrother% can even finish the sentence, a watchman along the walls gasses himself out on a horn, bellowing a warning for all to hear. He drops it at his side, face red and out of breath.%SPEECH_ON%The... undead... they're attacking again!%SPEECH_OFF%The mercenary's face goes dead still. %They_randombrother% stands up and, not saying a word, slowly goes to arm %themselves_randombrother%. | A farmer stands at the gates of %objective%. He's arguing with its keepers.%SPEECH_ON%Lemme out! You've surely fought them all and I wish to return to my farms. I'll have you know, I own two cows!%SPEECH_OFF%The man jets two fingers forward in case the listeners didn't get it. They shrug and open the gate, but the farmer doesn't move. Instead, he takes a step back.%SPEECH_ON%On second thought, the cows can wait for me to come home.%SPEECH_OFF%Beyond the walls, you see a huge horde of undead breaking over the horizon. Not a moment later, the warning signals are sent out and %objective% is busy with men running to and fro' to arm themselves for yet another battle. | You meet the lieutenant of the guards along the walls. He's sharing bread with some of the militiamen and offers you a piece. You decline and ask what's on the horizon. The lieutenant points out toward the field.%SPEECH_ON%Oh, not much, they're just attacking again.%SPEECH_OFF%He hands you a scope. Looking through it, you see a huge crowd of corpses shambling toward %objective%. You lower the glass and ask the man why he hasn't raised the alarms. He shrugs.%SPEECH_ON%Giving the men an extra minute or two. The walking dead might want to kill us all, but they're not in a hurry about it, you know?%SPEECH_OFF%Understandable. You go ahead and have that bread on offer, then after another minute or two you go and prepare the %companyname% for battle. | One of the militiaman has taken a living dead man behind the walls. He's got it on the length of a chain, the corpse's arms cut off. There's a long, lolling tongue where the mouth should be. The lieutenant of the guards comes down. His face is so flush red he looks like he's gotta cuss like a drowning man needs to breathe.%SPEECH_ON%What in your mother's arsefarkin' bastard shite cuckchild hells do you think you're doing?%SPEECH_OFF%The militiaman yanks on the chain, pulling the undead to the ground. He nervously explains himself.%SPEECH_ON%Maybe we can learn something from them? Learn what makes them go, learn how to, I dunno, maybe bring them back?%SPEECH_OFF%Before the argument continues any longer, a shout breaks over the men. A guard atop the watchtower is warning of another assault. Spinning around, blade in hand, the lieutenant swiftly decapitates the dead man. Its chinless head rolls right off the neck, the tongue flailing around the base like a snake in a jar. The lieutenant pulls the militiaman over by his collar.%SPEECH_ON%Don't you farkin' pull this shite again, you got it? They're dead. That's all there is to it. Now grab your goddam weapon.%SPEECH_OFF%The %companyname% already stands at the ready, not needing your say so. | You find the town blacksmith hammering away on %objective%'s 'finest' weapons. His burly arms swing hammers and grasp tongs like they were made of sticks. He's got a lemniscate tattooed on the curve of his hand. Ember flares spiraling around like firebugs, he quickly notices your shadow casting madly around his open-air shop.%SPEECH_ON%Hey there, sellsword.%SPEECH_OFF%Genuinely curious and sincerely bored, you ask how he's doing. He flattens out some steel and turns it over, repeating the process.%SPEECH_ON%Been better, naturally. Could be worse, supposedly. How's this look?%SPEECH_OFF%The smith turns the blade up for your appraisal. Before you can answer, tolling alarm bells bong loudly, drawing a flurry of action as men rush to defend the town. Militias start running past, grabbing arms off the hooks that ring his shop. He lowers the blade, laughing.%SPEECH_ON%Bah, go on and fight, sellsword. It was one of them rhetorical questions anyway.%SPEECH_OFF% | %objective%'s scribe walks about with a scroll of parchment. He's using the back of a servant to write whatever he's seeing. And you're curious, in this field of chaos, what is it he's seeing? The man answers you bluntly.%SPEECH_ON%Studying emotions. I feel sadness is a disease and it is spreading here.%SPEECH_OFF%A curious answer to a curious question demands a second round. You inquire about his research. He ignores the question and looks you up and down.%SPEECH_ON%By my metrics, you're in excellent health, sellsword. Well, except your body. You carry a limp like a maimed dog and you wince when you turn to the left. Easily noticed. But I can see the pain doesn't hold you back. In fact, I'd say it... drives you. Are you making up for something taken from you?%SPEECH_OFF%Before you can answer, which would have been to tell him to shut his mouth, alarm bells interrupt sound off. Men starting rushing to action and getting ready for the next undead attack. When you turn back, the scribe is already gone, standing in some far corner, using his sharp quill pen to furiously write on the back of his grimacing servant. | As you prepare to settle down and get some rest, alarm bells sound off and the watchmen along the walls chase the sound with a good dose of screaming. It appears the undead are attacking again! You hurry to get the %companyname% ready for another battle. | You notice that the tips of the walls have been blackened with buzzards. The large birds stare into the town, watching like a cloaked funeral procession. Suddenly, a militiaman emerges out the door of a watchtower and smashes one of the birds with a stick. There's a brief squawk and the rest of the buzzards shift on their feet like lily pads on a rippling pond. And then the militiaman cracks a second bird upside the head and the scavengers get a good inkling of what's going on and take flight. The hunter swings his haul by the feet and proudly returns to the watchtower.%SPEECH_ON%Hey.%SPEECH_OFF%The lieutenant of the guard taps your shoulder. When you turn, he thumbs over his own.%SPEECH_ON%Undead are attacking again. I ordered the men to keep the alarms quiet. You know, in case all our hollering and hysterics are actually drawing more of those bastards here.%SPEECH_OFF%Seems like a reasonable idea.}"
@@ -47849,10 +47159,7 @@ local pairs = [
         ru = ""
     }
     // context: restore_location_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Empty"
-        ru = ""
-    }
+    // en = "Empty"  // идентификатор экрана
     // context: restore_location_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_71.png[/img]{Arriving at the %location%, you have the men fan out and slowly creep into the area. You march in yourself, carefully weaving your way toward the buildings whose windows whistle as a spurting wind comes through. Investigating further, there doesn't appear to be anyone here. Not even evidence that they'd just left, either. You gather your men and head back to inform %employer%. | %location% is surprisingly empty. You mosey about one of the homes, picking up dusted cups and flipping over straw beds, but find neither insect nor man. The place has been wholly abandoned. You head back to tell %employer% of the news. | A deerscare nods and tips at the edge of %location%, its wooden chiming the only thing around that seems to be alive. If anyone was living here, they left a long time ago. Buildings stand empty. Hollowed out. You can tell just by looking at them that no one is inside. The old gods themselves could destroy this place and not a single person would know or care. Sad. Best let %employer% know of the 'good' news. | %location%'s abandoned, just as you figured, but there is not a bandit or vagabond in sight. You can't blame them for not wanting the place: even though there's few buildings around, everything about them make you on edge. Old, frail... haunted? As though they were home to immeasurable crimes. Maybe %employer%'s workers will tear them down and start anew. | Not a bandit is to be found at %location%. Half the buildings are destroyed while the other half stand empty and abandoned. A few of %employer%'s workers could probably get this place into shape so you'd best go inform %them_employer%. | You find a weathervane stuck in the mud and a cow carcass beside it. A pig pen is layered with fresh green grass. One of the buildings has been verdantly painted by a crawl of vines. The cemetery's markings are tilted and some flat on the ground. You find a shovel and a hole beside it. Water's filled the unused grave and there blue birds are bathing. You wonder if this place would be best left as is, but it's not your place to wonder. You head back to inform %employer% on the state of things. | You enter the %location% and have the men fan out and start searching the buildings. Not one to leave an investigation entirely to a bunch of sellswords, you enter a nearby home. The door peels open and almost immediately your foot kicks through a pile of pots and pans left on the earthen floor. Trudging in, you spot a few dead mice in the corner of the place, their skeletons still in a state of scurrying, and adjacent to them is a dead cat. There's a bird nest in the rafters. Yellowed eggs wink their shelled hoods, but you have yet to see much less hear a bird.\n\n%randombrother% comes in through the door and says nothing has been found. If brigands were here, they left long ago. You tell the mercenary to gather the men as it is time to report your findings to %employer%.}"
@@ -47864,30 +47171,21 @@ local pairs = [
         ru = ""
     }
     // context: restore_location_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Refugees1"
-        ru = ""
-    }
+    // en = "Refugees1"  // идентификатор экрана
     // context: restore_location_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_59.png[/img]{The %location% is full of people, alright, but they aren't brigands. Refugees clutter the place like moving trash looking for somewhere to rest. The disgusting men and women and even children walk meekly around the premise, altogether too weak to pay mind to the mercenary band before them. %randombrother% comes to your side and asks what should be done.\n\n If they are left to stay, %employer% won't be very happy and you'll probably not be seeing any pay. On the other hand... just look at the miserable lot. They deserve a rest from whatever troubles drove them here. | You take the spyglass from your eye and shake your head. The %location% is filled - or perhaps infested - with refugees. Better than brigands, you suppose, but still an issue. %employer% won't be very happy about them, you know that much. On the other hand, the people down there... ragged... looking more bone than flesh... tired... they don't deserve to be put out on the road again, do they? | %randombrother% turns and spits. %They're_randombrother% got %their_randombrother% fists to %their_randombrother% hips and shakes %their_randombrother% head.%SPEECH_ON%Goddammit.%SPEECH_OFF%Standing before you and the rest of the company is a motley group of refugees. Twenty, thirty maybe. Mostly men. You figure the rest of the group, the women and the children, are hiding in the hinterlands for now. The tired lot seems too exhausted to really communicate with you. They just exchange glances and the occasional, subservient shrug.\n\n A brother speaks to one side of you.%SPEECH_ON%We gotta kick them out if we want %employer%'s money...%SPEECH_OFF%But then another brother pipes in from your other side...%SPEECH_ON%Yeah, but look at these people. Can we really send them back out into the world? Let 'em stay, I say.%SPEECH_OFF% | Refugees have taken to the %location%, presumably survivors from some wayward war. They've scoured the area for resources and now seem rather entrenched. You know %employer% won't be happy about their presence - they don't seem particularly local. %randombrother% comes to your side and nods toward the ragged band of tired strangers.%SPEECH_ON%I could take a few men and drive them out, sir. It'd be real easy.%SPEECH_OFF% | There's not a bandit in sight. Instead, you've come to find a large group of refugees has occupied the %location%. A throng of tired souls has taken to the place quite well: they've got a few stewpots cooking over crackling fires and seem rather happy about their new 'home.' But %employer% will not be happy about their being there. Not at all. You don't want to believe it, but the cold truth here is that if you want to get paid these people have got to go.}"
         ru = ""
     }
     // context: restore_location_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Refugees2"
-        ru = ""
-    }
+    // en = "Refugees2"  // идентификатор экрана
     // context: restore_location_contract.o.createScreens.::Legends.Screens.hook()._screen.Options[0].Text
     {
         en = "Get lost, you rabble! (Decrease Moral Reputation)"
         ru = ""
     }
     // context: restore_location_contract.o.createScreens.::Legends.Screens.hook()
-    {
-        en = "Refugees3"
-        ru = ""
-    }
+    // en = "Refugees3"  // идентификатор экрана
     // context: restore_location_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_59.png[/img]{You leave the refugees where they are. Might as well not return to %employer% because %they_employer% won't be happy about this at all. | The men, women, and children look like they've had enough of getting pushed around. You decide to leave them be. | These people have had enough of this world. You don't think they'd survive another trip out into the wilds and decide to leave them where they've settled. | The haggard and harried people don't deserve to be booted from this place. You figure to leave 'em be. They'll turn it into a workable area soon enough, although %employer% won't be happy not having %their_employer% own people in the area. | %employer% wants %their_employer% own people settled here, but you figure these folks got to it first. That, and they don't look like they could live any longer being put out into the wild.}"
@@ -48870,10 +48168,7 @@ local pairs = [
         ru = ""
     }
     // context: roaming_beasts_contract.o.createStates.s.update.Contract.setScreen()
-    {
-        en = "Success5"
-        ru = ""
-    }
+    // en = "Success5"  // идентификатор экрана
     // context: roaming_beasts_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_60.png[/img]{You stumble across a corpse in the grass. Ordinarily, the dead aren't that much of a surprise, there are people everywhere so it's only a matter of time until you see a body here and there. Except this one has huge gash marks down the back and its organs missing.\n\n%helpfulbrother% walks up.%SPEECH_ON%The organs are gone cause of wolves, or maybe even rabbits. What, you ain't ever heard of a really hungry rabbit?%SPEECH_OFF%%They_helpful% spits and chews on a fingernail.%SPEECH_ON%Anyhow, the markings, that ain't the work of no rabbit or hound or whatever. That's something... bigger... more dangerous.%SPEECH_OFF%You thank the %person_helpful% for his astute observations and tell him to rejoin the ranks. | A peasant comes up to you with his clothes in shredded rags about him. With fair modesty, he's got his hands covering his groin.%SPEECH_ON%Please, sirs, come take a look at this... horror.%SPEECH_OFF%When you question what he's talking about, he throws his hands up, thrusting his hips at you. He turns afoot like a puppet spun about and takes off running, hooting and hollering. A woman walks up to you in the wake of the man's madness. She's got her hands against her bosom.%SPEECH_ON%He's gone mad on account of his brother being torn apart by the beasts.%SPEECH_OFF%You turn to her, half-expecting the lady to rip off her clothes and wobble her shapes in whatever direction she pleases. Instead, she simply stares at you.%SPEECH_ON%I know %townname% has hired some men to take care of these beasts and you certainly look the part of a hired hand. Please, sir, protect us from these evils... and the evils that they spread...%SPEECH_OFF% | You come across an eviscerated cow with half of it cast atop a fenceline and the other half scattered a good distance across the grass, about as far apart as its entrails would allow. An attachment of gore if there ever was one.\n\nA farmer approaches, tipping his hat up out of his eyes.%SPEECH_ON%Beasts done that. I didn't see them, if you was wondering, but I did hear this goatfark of a fiasco before you. Hearing it was good enough for me to stay low and out of sight. Please, if you are here to find those creatures, do so quickly because I can't afford to lose anymore livestock like this.%SPEECH_OFF% | A peasant hacking firewood straightens up before you.%SPEECH_ON%By the gods it is nice to see ya, sirs. I thought I heard word of some sellswords stomping about looking for the beasts terrorizing these parts.%SPEECH_OFF%You ask if he's seen anything that might help. He pitches his hands over the pommel of his axe.%SPEECH_ON%Can't say I have, no. But I've heard some things. I know a man and woman not far from here got taken. Well, they disappeared together. Word has it they dead in the woods now. Barnacled up in the trees, hanging loosely by the gut, ya know? Or, wait, maybe they just gone off on their feetsies to shack up together! Hell... hell! That gal hated her father and the kid was just a nobody with a flair of good looks and a charming tongue. Yeah, that makes sense.%SPEECH_OFF%He pauses and then glances at you.%SPEECH_ON%Anyhow, I'm certain those monsters are afoot. Keep an eye out, sellsword.%SPEECH_OFF% | A woman runs out of her hut to stop you. Almost out of breath, she asks if you've seen a boy. You shake your head no. She puts her hand out.%SPEECH_ON%He's about yeigh big. Mop of brown hair. Not naturally, but the kid sure likes his mud. When he smiles his teeth are like the stars, bright and scattered.%SPEECH_OFF%You shake your head no a second time.%SPEECH_ON%He can throw a good rock. Throws it far. I told him to not show his strength when the lord's men were 'round, lest they take him into the army.%SPEECH_OFF%She huffs, blowing a loose strand of hair out of her eyes.%SPEECH_ON%Well shite, anyway, if you see him, let me know. I think he's mine. Also, beware the dark. Beasts be bushwhacking folks around here.%SPEECH_OFF%Before you can say anything, the woman picks up her long clothes and trundles back to her hut. | You come across a man kneeling over a thoroughly destroyed dog. You take a knee next to him.%SPEECH_ON%Did the beasts do this?%SPEECH_OFF%He shakes his head no.%SPEECH_ON%Hell, I did this. Finally. Damned thing ain't gonna keep me up anymore.%SPEECH_OFF%Just then, a hut across the way opens up and a man sprints out of it screaming.%SPEECH_ON%Is that my damned dog you sonuvabitch?%SPEECH_OFF%The dogkiller quickly stands up.%SPEECH_ON%The beasts! They visited again last night!%SPEECH_OFF%You quietly leave the dispute where the dog lies.}"
@@ -48947,10 +48242,7 @@ local pairs = [
         ru = ""
     }
     // context: roaming_beasts_contract.o.onPrepareVariables._vars.push()
-    {
-        en = "bro2"
-        ru = ""
-    }
+    // en = "bro2"  // внутренний ключ
     // context: roaming_beasts_contract.o.onPrepareVariables._vars.push()
     {
         en = "direction"
@@ -49211,12 +48503,7 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\entity\tactical\actor.nut
     // context: actor.o.resetPerks.logDebug()
-    {
-        // this.logDebug("perks before: " + perks);
-        mode = "pattern"
-        en = "perks before: <perks>"
-        ru = ""
-    }
+    // en = "perks before: <perks>"  // отладочный лог
     // context: actor.o.kill.::Tactical.EventLog.logEx()
     {
         // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(this) + "\'s " + ::Const.Strings.BodyPartName[this.m.HitInfo.BodyPart] + " is hit for [b]" + ::Math.floor(this.m.HitInfo.DamageInflictedHitpoints) + "[/b] damage");
@@ -49226,10 +48513,7 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\entity\tactical\enemies\alp.nut
     // context: alp.o.create.m.Flags.add()
-    {
-        en = "alp"
-        ru = ""
-    }
+    // en = "alp"  // внутренняя строка (v19)
     // context: alp.o.onDeath._tile.Properties.set()
     {
         en = "Corpse"
@@ -49248,10 +48532,7 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\entity\tactical\objects\hook_tree_bush_rock_supply_objects.nut
     // context: rocks
-    {
-        en = "boulder"
-        ru = ""
-    }
+    // en = "boulder"  // внутренний ключ
     // FILE: mod_legends\hooks\entity\tactical\player.nut
     // context: player.o.getHiringTalents.attributes
     {
@@ -49886,10 +49167,7 @@ local pairs = [
         ru = ""
     }
     // context: party.o.create.m.StashInventory.setID()
-    {
-        en = "caravan"
-        ru = ""
-    }
+    // en = "caravan"  // внутренний ключ
     // context: party.o.onUpdate.setOrders()
     {
         en = "Fighting"
@@ -50388,87 +49666,31 @@ local pairs = [
         ru = ""
     }
     // context: event.o.addPronounVars._vars.extend()
-    {
-        // "they" + _suffix,
-        mode = "pattern"
-        en = "they<_suffix>"
-        ru = ""
-    }
+    // en = "they<_suffix>"  // внутренний ключ
     // context: event.o.addPronounVars._vars.extend()
-    {
-        // "them" + _suffix,
-        mode = "pattern"
-        en = "them<_suffix>"
-        ru = ""
-    }
+    // en = "them<_suffix>"  // внутренний ключ
     // context: event.o.addPronounVars._vars.extend()
-    {
-        // "their" + _suffix,
-        mode = "pattern"
-        en = "their<_suffix>"
-        ru = ""
-    }
+    // en = "their<_suffix>"  // внутренний ключ
     // context: event.o.addPronounVars._vars.extend()
-    {
-        // "theirs" + _suffix,
-        mode = "pattern"
-        en = "theirs<_suffix>"
-        ru = ""
-    }
+    // en = "theirs<_suffix>"  // внутренний ключ
     // context: event.o.addPronounVars._vars.extend()
-    {
-        // "themselves" + _suffix,
-        mode = "pattern"
-        en = "themselves<_suffix>"
-        ru = ""
-    }
+    // en = "themselves<_suffix>"  // внутренний ключ
     // context: event.o.addPronounVars._vars.extend()
-    {
-        // "They" + _suffix,
-        mode = "pattern"
-        en = "They<_suffix>"
-        ru = ""
-    }
+    // en = "They<_suffix>"  // внутренний ключ
     // context: event.o.addPronounVars._vars.extend()
-    {
-        // "Them" + _suffix,
-        mode = "pattern"
-        en = "Them<_suffix>"
-        ru = ""
-    }
+    // en = "Them<_suffix>"  // внутренний ключ
     // context: event.o.addPronounVars._vars.extend()
-    {
-        // "Their" + _suffix,
-        mode = "pattern"
-        en = "Their<_suffix>"
-        ru = ""
-    }
+    // en = "Their<_suffix>"  // внутренний ключ
     // context: event.o.addPronounVars._vars.extend()
-    {
-        // "Theirs" + _suffix,
-        mode = "pattern"
-        en = "Theirs<_suffix>"
-        ru = ""
-    }
+    // en = "Theirs<_suffix>"  // внутренний ключ
     // context: event.o.addPronounVars._vars.extend()
-    {
-        // "Themselves" + _suffix,
-        mode = "pattern"
-        en = "Themselves<_suffix>"
-        ru = ""
-    }
+    // en = "Themselves<_suffix>"  // внутренний ключ
     // FILE: mod_legends\hooks\events\event_manager.nut
     // context: event_manager.o.selectEvent.logDebug()
-    {
-        en = "no event???"
-        ru = ""
-    }
+    // en = "no event???"  // отладочный лог
     // FILE: mod_legends\hooks\events\events\adopt_wardog_event.nut
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()
-    {
-        en = "E"
-        ru = ""
-    }
+    // en = "E"  // идентификатор экрана
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()._screen.start.item.m.Name
     {
         en = "Battle Brother"
@@ -50482,20 +49704,14 @@ local pairs = [
         ru = ""
     }
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()
-    {
-        en = "F"
-        ru = ""
-    }
+    // en = "F"  // идентификатор экрана
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_37.png[/img]A rugged dog such as he would make for a great mascot. The little mutt could definitely boost morale. You order %bro% to feed it some food in the hopes that it'll tag along. %They_bro% goes out with a scrap of leftovers and crouches down.%SPEECH_ON%Good dog.%SPEECH_OFF%The mongrel sniffs the food, then chomps down on it - and the mercenary's hand along with it. The brother jumps back, nestling %their_bro% arm into %their_bro% chest as though %they_bro% might lose it otherwise. The dog, on the other hand, swallows the scrap and then runs off."
         ru = ""
     }
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()
-    {
-        en = "G"
-        ru = ""
-    }
+    // en = "G"  // идентификатор экрана
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_27.png[/img]You ask %houndmaster% the houndmaster if %they_houndmaster% can try and 'woo' this dog. %They_houndmaster% nods and steps toward it. The wild mongrel's ears go from pinned to pointed. Crouched, the houndmaster slowly edges %their_houndmaster% way toward the beast. %They_houndmaster% keeps %their_houndmaster% hand out with a piece of meat in the palm. Hunger overcomes heedfulness and the dog sniffs its way ever closer to the houndmaster's hand. The dog tongues it out of %their_houndmaster% palm and chows down. The dog trainer feeds him another bite. %They_houndmaster% scruffs him up and finds the sweet spot behind his ears. Looking back, %houndmaster% nods.%SPEECH_ON%Aye, it's an agreeable beast and will be easily trained.%SPEECH_OFF%That's great. You ask if it can fight. The houndmaster purses %their_houndmaster% lips.%SPEECH_ON%A dog is akin to a man. If it can breathe, it can fight.%SPEECH_OFF%"
@@ -50503,10 +49719,7 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\events\events\aging_swordmaster_event.nut
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()
-    {
-        en = "A"
-        ru = ""
-    }
+    // en = "A"  // идентификатор экрана
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         // _screen.Text = "[img]gfx/ui/events/event_17.png[/img]You find %swordmaster% struggling to set %themselves_swordmaster% down on a tree stump. As %they_swordmaster% gingerly lowers, you see %their_swordmaster% legs quaking as though they can barely bend at all. %They_swordmaster% lets out a long sigh after %they_swordmaster% takes %their_swordmaster% seat. %Their_swordmaster% sword is beside %them_swordmaster%. It is younger than the hands that own it, a replacement of a replacement of a replacement. %They_swordmaster% shows no fondness for it, but when %they_swordmaster% touches it you sense there is a reflection in the very idea of a sword, of how a %person_swordmaster% lengthens %themselves_swordmaster% with it, and how %they_swordmaster% shortens others by its very blade. You turn to leave, hoping to give the swordmaster time to %themselves_swordmaster%, but %they_swordmaster% notices your departure and calls out.%SPEECH_ON%Hey there, captain. Didn\'t mean for you to see that.%SPEECH_OFF%";
@@ -50515,20 +49728,14 @@ local pairs = [
         ru = ""
     }
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()
-    {
-        en = "B"
-        ru = ""
-    }
+    // en = "B"  // идентификатор экрана
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_17.png[/img]%They_swordmaster% leans back, rubbing one of %their_swordmaster% knees with a calloused hand. A bit of wind throws %their_swordmaster% tufts of greyed hair around.%SPEECH_ON%Old. That's how I'm doing. And I don't mean my age. By the years, I've been old for a while now. I mean I'm old in the bones. I suppose I get by on reputation a lot more than skills these days.%SPEECH_OFF%You immediately disagree, telling %them_swordmaster% that %they're_swordmaster% one of the deadliest %people_swordmaster% you've ever met.%SPEECH_ON%Save the niceties for the others, captain. My vision's going. You probably don't want to hear that, but it is. My lead foot doesn't step like it used to. The knee clicks, seizes up. One day that is going to cost me. My off-hand has no feeling.%SPEECH_OFF%The swordmaster clenches and unclenches his free-hand."
         ru = ""
     }
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()
-    {
-        en = "C"
-        ru = ""
-    }
+    // en = "C"  // идентификатор экрана
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_17.png[/img]%SPEECH_ON%Nothing. I suppose the nerves are dying. And sometimes I forget things. I don't mean where I left my boots, either. I forget if there is someone standing behind me or not. My sense of my surroundings, my real blade, has been dulled. For all my speed and instinct it was time that has crept upon me, slow and steady, with no heat nor cold to give it away, it simply was and is and will be. I always thought I'd be bested by another swordsman. Someone of talent. But I suppose I was too good for that.%SPEECH_OFF%The swordmaster grins playfully. You ask if %they_swordmaster% fears a death with no honor.%SPEECH_ON%I realized a long time ago that, when you become someone of my reputation, any route to death is going to be a disappointing one. They'll write it in the books how someone below my stature slew the great swordmaster. It's hogwash. If you want the truth I'll tell ya. I fear what I know is coming. That my body will betray me in the last moments. With time at its side, my body is what is going to kill me. The knee will lock, the grip will loosen, the shoulder will weaken. I don't fear death. I was too good for death, so death'll have to wait. My body is going to kill me first, then death can have what's left, the sorry blackened sod. The writers and historians? Piss on 'em. If I wanted eternal glory I would've fought an army by myself.%SPEECH_OFF%"
@@ -50654,20 +49861,14 @@ local pairs = [
         ru = ""
     }
     // context: ball_on_roof_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Bad"
-        ru = ""
-    }
+    // en = "Bad"  // идентификатор экрана
     // context: ball_on_roof_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]You send %otherbrother% to try and retrieve the ball. %They_other% climbs the tree and jumps across a branch to land atop the roof. Mission complete, %they_other% tosses the ball to the kid. Unfortunately, the boy lets go of the tree branch to try and catch it. He slips off the branch and falls a good fifteen feet to the earth. The wallop of his landing has the whole company cringing. When you check on him he isn't moving and his back has taken a new shape. %otherother% yells at the idiot still standing in shock on the roof.%SPEECH_ON%What the hell were you thinking? Holy shit, %person_other%!%SPEECH_OFF%The mercenary climbs down off the roof. %They_other% looks at the kid and then nervously looks around.%SPEECH_ON%Well he, uh, he's got the ball. Let's get the hell out of here. Our... our work here is done.%SPEECH_OFF%What a goatfuck of a situation. You and the company quickly leave the scene before the parents get back."
         ru = ""
     }
     // context: ball_on_roof_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Surefooted"
-        ru = ""
-    }
+    // en = "Surefooted"  // идентификатор экрана
     // context: ball_on_roof_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         // _screen.Text = "[img]gfx/ui/events/event_97.png[/img]%surefooted% clears %their_surefooted% throat and steps forward.%SPEECH_ON%I\'ll be your hero, kid.%SPEECH_OFF%%They_surefooted% opens %their_surefooted% arms and the kid jumps down into them. The boy is set aside and the sellsword points a finger to the earth.%SPEECH_ON%Stay down here.%SPEECH_OFF%The surefooted mercenary easily clambers up the tree and jumps over to the roof. %They_surefooted% picks the ball up and spins it on a finger before %they_surefooted% pirouettes off the eave like a tornado, landing right on %their_surefooted% toes with catlike grace. The boy claps excitedly and takes the toy and even the most cynical of mercenaries in the company are warmed by his happiness.";
@@ -50738,15 +49939,9 @@ local pairs = [
         ru = ""
     }
     // context: beggar_begs_event.o.onPrepareVariables._vars.push()
-    {
-        en = "justbeggar"
-        ru = ""
-    }
+    // en = "justbeggar"  // внутренний ключ
     // context: beggar_begs_event.o.onPrepareVariables._vars.push()
-    {
-        en = "formerbeggar"
-        ru = ""
-    }
+    // en = "formerbeggar"  // внутренний ключ
     // FILE: mod_legends\hooks\events\events\bowyer_crafts_masterwork_event.nut
     // context: bowyer_crafts_masterwork_event.o.create.s.Text
     {
@@ -50759,10 +49954,7 @@ local pairs = [
         ru = ""
     }
     // context: bowyer_crafts_masterwork_event.o.create.s.Options[0].getResult
-    {
-        en = "BA"
-        ru = ""
-    }
+    // en = "BA"  // внутренний ключ
     // context: bowyer_crafts_masterwork_event.o.create.s.start.List.push().text
     {
         // text = "You lose " + item.getName()
@@ -50841,10 +50033,7 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\events\events\broken_cart_event.nut
     // context: broken_cart_event.o.create.::Legends.Screens.hook()
-    {
-        en = "D"
-        ru = ""
-    }
+    // en = "D"  // идентификатор экрана
     // context: broken_cart_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_55.png[/img]You order the men to search the cart and take what they can. %randombrother% draws %their_randombrother% sword and looks ready to slay the donkey, the animal looking stupidly at its own mortality in the reflection of the blade. The merchant cries out and you hold your hand out, staying the execution.%SPEECH_ON%Leave the draught animal where it stands.%SPEECH_OFF%The trader offers meager thanks as a line of your men walk behind him, his very goods in their hands."
@@ -50915,20 +50104,14 @@ local pairs = [
         ru = ""
     }
     // context: childrens_crusade_event.o.create.s.start.Options.push().getResult
-    {
-        en = "Shieldmaiden"
-        ru = ""
-    }
+    // en = "Shieldmaiden"  // идентификатор экрана
     // context: childrens_crusade_event.o.create.s.start.Options.push().Text
     {
         en = "%doubter%, you've travelled up there. Say something."
         ru = ""
     }
     // context: childrens_crusade_event.o.create.s.start.Options.push().getResult
-    {
-        en = "Doubter"
-        ru = ""
-    }
+    // en = "Doubter"  // идентификатор экрана
     // context: childrens_crusade_event.o.create.s.start.Options.push().Text
     {
         en = "%walker%, you've travelled up there. Say something."
@@ -51011,15 +50194,9 @@ local pairs = [
         ru = ""
     }
     // context: childrens_crusade_event.o.onPrepareVariables._vars.push()
-    {
-        en = "doubter"
-        ru = ""
-    }
+    // en = "doubter"  // внутренний ключ
     // context: childrens_crusade_event.o.onPrepareVariables._vars.push()
-    {
-        en = "shieldmaiden"
-        ru = ""
-    }
+    // en = "shieldmaiden"  // внутренний ключ
     // FILE: mod_legends\hooks\events\events\cocky_vs_iron_lungs_event.nut
     // context: cocky_vs_iron_lungs_event.o.create.::Legends.Screens.hook()._screen.Text
     {
@@ -51097,10 +50274,7 @@ local pairs = [
         ru = ""
     }
     // context: cow_tipping_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Strong"
-        ru = ""
-    }
+    // en = "Strong"  // идентификатор экрана
     // context: cow_tipping_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         // _screen.Text = "[img]gfx/ui/events/event_72.png[/img]You figure the strong and burly %strong% could give the cow a good tipping. Your awkward wording alone has the men laughing, but %strong% respectfully bows.%SPEECH_ON%I am honored, sir.%SPEECH_OFF%%They_strong% rolls up %their_strong% sleeves and strolls across the field, striding over cow patties like a merchant stepping over the homeless. The cow looks over, raising a curious eyebrow. %strong% nods.%SPEECH_ON%That\'s right, I\'m coming.%SPEECH_OFF%More phrasing issues abound. Despite the laughter of the company, %strong% charges the cow. At first, %they_strong% simply presses against its side, muscled and heaving with breath. The men laugh as %their_strong% efforts get %them_strong% nowhere, but they quickly quiet down when the cow slides across the mud and grass. With a mighty roar, %strong% surges forward and the cow goes falling sideways with a confused moo.\n\n %otherbrother% stands there, slackjawed.%SPEECH_ON%It was a joke... I didn\'t think it was actually possible...%SPEECH_OFF%The company erupts in cheers for the strong man\'s incredible feat!";
@@ -51109,10 +50283,7 @@ local pairs = [
         ru = ""
     }
     // context: cow_tipping_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Cocky"
-        ru = ""
-    }
+    // en = "Cocky"  // идентификатор экрана
     // context: cow_tipping_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_72.png[/img]Before you can even finish your sentence, %cocky% beats %their_cocky% chest and steps forward.%SPEECH_ON%I will fell that petty cow!%SPEECH_OFF%You remind %them_cocky% that the company has no beef with the bovine creature and that this is all for fun and games. %They_cocky% stands there, arms tent-poled with %their_cocky% fists at %their_cocky% hips.%SPEECH_ON%Nonsense. The company laughs and thinks this an impossibility, but I'm here to show them all just how wrong they are!%SPEECH_OFF%The cocksure sellsword steps into the field and immediately cuts %their_cocky% boot across a cow patty. %They_cocky% sidewinders forward, arms flailing for balance, but it's all for naught as %they_cocky% slams to the ground. The men burst into laughter. The cow glances over before simply walking off. %cocky% cleans %themselves_cocky% up.%SPEECH_ON%A minor misstep. But look! The cowardly cattle wants no part of me!%SPEECH_OFF%%otherbrother% laughs and points at the sellsword's stained garb.%SPEECH_ON%Maybe, but it looks like you got a little part of her.%SPEECH_OFF%The cocky sellsword quickly swipes the shite off %their_cocky% shirt. Despite the failure, %they_cocky% is undeterred and the men are almost passing out they're laughing so hard."
@@ -51592,10 +50763,7 @@ local pairs = [
         ru = ""
     }
     // context: alp_captured_in_hole_event.o.create.s.start.Options.push().getResult
-    {
-        en = "guildmaster"
-        ru = ""
-    }
+    // en = "guildmaster"  // идентификатор экрана
     // context: alp_captured_in_hole_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_122.png[/img]{%beastslayer% the beast slayer walks up to the hole and stares in, nodding.%SPEECH_ON%You don't have it captured. Alps cannot be captured.%SPEECH_OFF%The monster enslaver looks over and asks how so. The slayer laughs.%SPEECH_ON%Because that is no ordinary creature. This alp is biding its time. You said it sends nightmares to people looking in, yeah? Yeah, that's right. Fear is its blade and it is sharpening it right and steady. It is practicing its craft the best it can. Alps use environments to put their victims in and currently it's making do with the dirt. But eventually you'll look in and it'll be looking up, ready for the very moment, and you'll find yourself in the hole with it. Not you, yourself. No, the body would be spared. It will take your mind into that hole. And it will be there. You and that monstrosity alone in all the dark this world has to spare. For how long? Days, weeks. A very dangerous alp can cage your mind for what seems like years. You'll come out of it a fool, broken and slobbering and begging for death, that is if you still have the capacity to speak by then.%SPEECH_OFF%The slayer takes a bow from one of the enslaver's guards and nocks an arrow. The alp looks up and its mouth blossoms open to rows of razor sharp teeth. The slayer shoots it right in the maw killing it instantly, before handing the bow back and unfurling a journeyman sheet.%SPEECH_ON%This is the pay I am owed. Extra for saving your soul and mind from an alp's forever harvest. I'll also be taking the alp's skin. Agreed?%SPEECH_OFF%The enslaver hurriedly nods.%SPEECH_ON%Yes, yes of course!%SPEECH_OFF%}"
@@ -51697,10 +50865,7 @@ local pairs = [
         ru = ""
     }
     // context: collector_wants_trophy_event.o.onPrepareVariables._vars.push()
-    {
-        en = "merchant"
-        ru = ""
-    }
+    // en = "merchant"  // внутренний ключ
     // FILE: mod_legends\hooks\events\events\dlc2\corpses_in_forest_event.nut
     // context: corpses_in_forest_event.o.create.s.Text
     {
@@ -51778,20 +50943,14 @@ local pairs = [
         ru = ""
     }
     // context: hate_greenskins_event.o.m.excludedTraits
-    {
-        en = "craven"
-        ru = ""
-    }
+    // en = "craven"  // внутренний ключ
     // context: hate_greenskins_event.o.m.excludedTraits
     {
         en = "fainthearted"
         ru = ""
     }
     // context: hate_greenskins_event.o.m.excludedTraits
-    {
-        en = "weasel"
-        ru = ""
-    }
+    // en = "weasel"  // внутренний ключ
     // FILE: mod_legends\hooks\events\events\dlc2\hate_undead_event.nut
     // context: hate_undead_event.o.create.::Legends.Screens.hook()._screen.Text
     {
@@ -51845,10 +51004,7 @@ local pairs = [
         ru = ""
     }
     // context: kid_blacksmith_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Apprentice"
-        ru = ""
-    }
+    // en = "Apprentice"  // идентификатор экрана
     // context: kid_blacksmith_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         // _screen.Text = "[img]gfx/ui/events/event_97.png[/img]{%apprentice% the young apprentice is tasked with helping the kid. %They_apprentice% saunters over to the smithy and starts helping the kid. But %they_apprentice% does more than just help: %they_apprentice% fashions the sword back together in such a way that is stronger than it was to begin with. The blacksmith returns to find the handiwork and demands to know how to do it, almost begging for insight. %apprentice% laughs.%SPEECH_ON%You give me this sword and I\'ll give you the secret my meister passed down to me.%SPEECH_OFF%You didn\'t even know the apprentice knew how to do any of this, but the %sib_apprentice% is nothing if not a sponge in boots. A trade is made with the blacksmith and both parties leave more than happy.}";
@@ -51857,10 +51013,7 @@ local pairs = [
         ru = ""
     }
     // context: kid_blacksmith_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Killer"
-        ru = ""
-    }
+    // en = "Killer"  // идентификатор экрана
     // context: kid_blacksmith_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]{You ask %killer% the murderer to help the kid. The %person_killer% obliges with a smile to which the kid seems intuitively offended by. He takes a few steps back and waves the help away.%SPEECH_ON%No sir, I think I'm quite alright. Th-thank you. After all, a man's gotta do what a man's gotta do, right?%SPEECH_OFF%The killer smiles, crouches, and puts a thumb to the kid's cheek and leaves it laying there.%SPEECH_ON%That's right, boy. That's right. A man does what he needs.%SPEECH_OFF%Now you're offended and ask %killer% to go count inventory. %They_killer% rubs the lad's hair and then rises and departs. The kid runs off, but quickly returns with a dagger.%SPEECH_ON%H-here, take this. Keep that creep all the hells away from me, please sir. Got it? I want no business with that %person_killer% and would sooner seek a blacksmith's hiding than see %them_killer% ever again. You take the weapon, you keep %them_killer% away. Deal? Deal, yeah? Take it!%SPEECH_OFF%You measure that the kid's never bargained in his life, that or this is the first time he's felt his life on the line. Either way, you accept the dagger. The kid sighs in relief before returning to the smithy, there working away, and there always keeping an eye over his shoulder.}"
@@ -51899,30 +51052,21 @@ local pairs = [
         ru = ""
     }
     // context: ancient_temple_enter_event.o.create.::Legends.Screens.hook()
-    {
-        en = "H"
-        ru = ""
-    }
+    // en = "H"  // идентификатор экрана
     // context: ancient_temple_enter_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_111.png[/img]{As soon as the word leaves your lips the gate jolts up. You pensively stare at the remaining gap. %volunteer% crouches down and slings %their_volunteer% arm under the gateway's top and gets up at the vial. %Their_volunteer% fingers scrape its glass while the gate's spires rattle in their catches like a bear reluctantly letting someone brush its teeth. The %person_volunteer% finally pinches the vial between two fingers and scissor-flips it into the safe embrace of %their_volunteer% palm. %They_volunteer% stands up and hands it over.%SPEECH_ON%Simple enough, eh?%SPEECH_OFF%You nod but then turn around with your torch and yell out, demanding to know who was talking. There is no answer. A brief search in the darkness turns up no hidey-holes or dugouts, but you do find scraps and notes with drawings on them. The pages seem to indicate the vials are capable of killing wiedergangers with but a single touch of the liquid within each flask. There is also a sticky paper with a crudely drawn woman on it. Whoever was here, you don't care. You take the vials back out and return to the %companyname%. They draw swords at the sound of you, then sheepishly sheathe them once they see your face.%SPEECH_ON%Sorry captain, thought ya a mite dead. And walking. A walking dead man.%SPEECH_OFF%}"
         ru = ""
     }
     // context: ancient_temple_enter_event.o.create.::Legends.Screens.hook()
-    {
-        en = "I"
-        ru = ""
-    }
+    // en = "I"  // идентификатор экрана
     // context: ancient_temple_enter_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_111.png[/img]{As soon as the word leaves your lips the gate jolts up. You pensively stare at the remaining gap. %volunteer% crouches down and slings %their_volunteer% arm under the gateway's top and gets up at the vial. %Their_volunteer% fingers scrape its glass while the gate's spires rattle in their catches. The voice suddenly booms back in.%SPEECH_ON%G-go fark myself? How about fark you, uh, pal!%SPEECH_OFF%With that, the gate's catch fails and its tips sink down and spear %volunteer%'s arm. The %person_volunteer% yells out and you drop to your knees and yank the gate back up. It's heavier than expected and when you let go it slams with unnerving finality, a strip of the sellsword's arm here, a gush of %their_volunteer% veins there. You wrap the wound and help the %person_volunteer% toward the exit, all the while waving the torch around to ward off any would be ambush. However, while heading out, you pause and look at the skeleton's you found beside the first flask. You take a drop from the vial and touch it to your fingertips. No response. You then put your finger on one of the bones and it sizzles and smokes. %volunteer% laughs.%SPEECH_ON%That's why you're captain, sir. Intuition like that can take you far!%SPEECH_OFF%You never hear the mysterious voice again and, not wanting to sound insane, make no reference of the riddler to the %companyname%.\n\n %volunteer%'s wounds won't be the end of %them_volunteer%. Tis but a small price to pay for the ancient vials.}"
         ru = ""
     }
     // context: ancient_temple_enter_event.o.create.::Legends.Screens.hook()
-    {
-        en = "K"
-        ru = ""
-    }
+    // en = "K"  // идентификатор экрана
     // context: ancient_temple_enter_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_111.png[/img]{The man's eyes gleam in the dark and each glance is like an ember scattered.%SPEECH_ON%Ya mean it? I can join ya? Alright!%SPEECH_OFF%He slowly gets to his feet as though quick action might lead to even quicker reneging. He puts a hand out, which you do not shake.%SPEECH_ON%My name's %idiot%. I've got half a brain, rest is wood and pulp. I'm kindling, of course. Kidding. Kindling. Get it?%SPEECH_OFF%You look at %volunteer% who stabs the man in the chest. The idiot's face goes tense as he looks down at the sword impaling his heart.%SPEECH_ON%Hey. I think you killed me.%SPEECH_OFF%%volunteer% nods.%SPEECH_ON%Aye. I did. You got seconds. Speech?%SPEECH_OFF%The riddler thinks briefly.%SPEECH_ON%Well, I didn't prepare one, but... since... ya... asked...%SPEECH_OFF%He dies on the word and the blade. The sellsword cleans the blood and picks through the body, finding only musty rat bones in his pockets. When %they_volunteer% lets the corpse go it clunks the tile rather hollowly. You crouch and feel the man's skull and find he actually wasn't kidding, its half made of wood! You look at %volunteer% who shrugs.%SPEECH_ON%He could have shat gold for all I care, I ain't putting up with his mouth. Besides, look at his eyes! That fool was blind as a bat.%SPEECH_OFF%The riddler's eyes are a blank grey. Who knows how long he spent in this temple.}"
@@ -51970,10 +51114,7 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\events\events\dlc2\location\waterwheel_enter_event.nut
     // context: waterwheel_enter_event.o.create.::Legends.Screens.hook()
-    {
-        en = "D2"
-        ru = ""
-    }
+    // en = "D2"  // идентификатор экрана
     // context: waterwheel_enter_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_109.png[/img]{The %weapon% then falls and you reach to catch it, but a ghostly hand steals it away. You look up to see the elder unsheathing the blade, revealing its fire and ice as though he brokered a new day and gloomy night in the very spectrum of its steel. He chokes with laughter.%SPEECH_ON%'Avenge my son!' 'Be worthy!' Idle doings for simpletons. You did well to chase the carrot, sellsword, and for that I will kill you quick.%SPEECH_OFF%Pauldrons and bracers and a chest plate rise out of the mill well, sheets of grain streaming off them to reveal their garish shapes, and the metals twist and float to the elder, fiercely striking his body as though they meant to armor the very anvil that helped craft them. The suit of steel comes together as its occupant croaks with laughter. Hands grab you by your shoulders and drag you out of the house. You are shielded by the %companyname%. The elder geist turns his head.%SPEECH_ON%A mob of morons, is it? Depart, the lot of you, and you shall be spared. I only ask that you leave me the captain as I have already promised his demise.%SPEECH_OFF%%randombrother% draws %their_randombrother% weapon and the rest of the company follows suit. The elder holds up the crepuscular sword in return. Though the steel is firmly real, the elder's body is rippling to and fro like a thinly veiled curtain on a moonlit night. He sighs and parts of blue ether drift from his lips. He turns the blade so its edge faces you.%SPEECH_ON%So be it.%SPEECH_OFF%}"
@@ -52228,30 +51369,18 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\events\events\dlc4\crisis\undead_boy_who_cried_event.nut
     // context: undead_boy_who_cried_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Accept1A"
-        ru = ""
-    }
+    // en = "Accept1A"  // идентификатор экрана
     // context: undead_boy_who_cried_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Accept2A"
-        ru = ""
-    }
+    // en = "Accept2A"  // идентификатор экрана
     // context: undead_boy_who_cried_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Accept3A"
-        ru = ""
-    }
+    // en = "Accept3A"  // идентификатор экрана
     // context: undead_boy_who_cried_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]{Warily, you return to the boy's home. The second you open the door, you see the family enjoying a game of cards, so without further ado you turn around and grab the kid by his throat and slam him against the wall. You kick the door closed so no one can see. The father gets up and tells you that's his son you're manhandling. You tell the father to give you the switch used to beat his boy. Cautiously, he does as told. This time, you punish the kid yourself and when you're finished he's a welted, weeping mess.\n\nYou throw the switch at the crumpled child and tell the parents to pay you for your time, informing them that a 'sellsword never works for free.'}"
         ru = ""
     }
     // context: undead_boy_who_cried_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Accept3B"
-        ru = ""
-    }
+    // en = "Accept3B"  // идентификатор экрана
     // FILE: mod_legends\hooks\events\events\dlc4\cultist_origin_armor_event.nut
     // context: cultist_origin_armor_event.o.create.s.Text
     {
@@ -52468,10 +51597,7 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\events\events\dlc4\location\icy_cave_enter_event.nut
     // context: icy_cave_enter_event.o.create.::Legends.Screens.hook()
-    {
-        en = "A1"
-        ru = ""
-    }
+    // en = "A1"  // идентификатор экрана
     // context: icy_cave_enter_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Title
     {
         en = "As you approach..."
@@ -52500,10 +51626,7 @@ local pairs = [
         ru = ""
     }
     // context: icy_cave_enter_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Defeat"
-        ru = ""
-    }
+    // en = "Defeat"  // идентификатор экрана
     // context: icy_cave_enter_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_144.png[/img]{Through the icicles you can see the madman cutting down %chosen%. Even as %they_champion% lies dead on the ground, the stranger continues to hack away at %them_champion%, and each time a muffled thump echoes through the cave. What will you do now?}"
@@ -53951,10 +53074,7 @@ local pairs = [
         ru = ""
     }
     // context: herbs_along_the_way_event.o.onPrepareVariables._vars.push()
-    {
-        en = "herbalist"
-        ru = ""
-    }
+    // en = "herbalist"  // внутренний ключ
     // FILE: mod_legends\hooks\events\events\hidden_cache_forest_event.nut
     // context: hidden_cache_forest_event.o.create.::Legends.Screens.hook()._screen.Text
     {
@@ -54016,10 +53136,7 @@ local pairs = [
         ru = ""
     }
     // context: how_far_is_the_sun_event.o.create.s.start.Options.insert().getResult
-    {
-        en = "Dervish"
-        ru = ""
-    }
+    // en = "Dervish"  // идентификатор экрана
     // context: how_far_is_the_sun_event.o.create.s.start.Options.insert().Text
     {
         // Text = "Our %southerner% from the learned south must surely have gleamed the truth of this?",
@@ -54028,10 +53145,7 @@ local pairs = [
         ru = ""
     }
     // context: how_far_is_the_sun_event.o.create.s.start.Options.insert().getResult
-    {
-        en = "Southerner"
-        ru = ""
-    }
+    // en = "Southerner"  // идентификатор экрана
     // context: how_far_is_the_sun_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%historian% the historian starts in on the conversation.%SPEECH_ON%I doubt the veracity of that claim about shooting it with a bow. Here's a much more truthful tale I've read of: there are men in the mountains of the east who have big spyglasses to stare up at the night sky. They think the sun is quite far away. At least ten thousand miles, even. They also think the nightlights are other suns and not the souls of dead heroes.%SPEECH_OFF%%otherbrother% gets up.%SPEECH_ON%Watch yer mouth, fool, and don't speak ill of our ancestors.%SPEECH_OFF%The historian nods.%SPEECH_ON%Of course! It was only an idea.%SPEECH_OFF%What hogwash. Pretty dumb shite for a supposed 'smart' %person_historian% like %historian%. A few of the brothers have a laugh at the historian's silly notions."
@@ -54128,15 +53242,9 @@ local pairs = [
         ru = ""
     }
     // context: how_far_is_the_sun_event.o.onPrepareVariables._vars.push()
-    {
-        en = "dervish"
-        ru = ""
-    }
+    // en = "dervish"  // внутренний ключ
     // context: how_far_is_the_sun_event.o.onPrepareVariables._vars.push()
-    {
-        en = "southerner"
-        ru = ""
-    }
+    // en = "southerner"  // внутренний ключ
     // FILE: mod_legends\hooks\events\events\hunt_food_event.nut
     // context: hunt_food_event.o.create.s.Text
     {
@@ -55205,10 +54313,7 @@ local pairs = [
         ru = ""
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Witchhunter"
-        ru = ""
-    }
+    // en = "Witchhunter"  // идентификатор экрана
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Witchhunter.improveMood()
     {
         en = "Killed an evil spirit"
@@ -55406,10 +54511,7 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\events\events\traveling_troupe_event.nut
     // context: traveling_troupe_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Entertainer"
-        ru = ""
-    }
+    // en = "Entertainer"  // идентификатор экрана
     // context: traveling_troupe_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]%entertainer% steps forward and picks up some of the troupe's tools of trade.  %entertainer% tests them out, impressing the entertainers with how well the mercenary is able to use their own equipment. The mime asks if perhaps they could play a couple of tunes together. Joining the entertainers with a nod, putting on a show that's for the ages. When it's all over, the troupe is so impressed that they try and recruit the mercenary. You tell them that ain't happening and %entertainer% nods.%SPEECH_ON%My time is with the %companyname% now, but I appreciate the compliment.%SPEECH_OFF%You ask how much for the show, but the troupe leader shakes his head.%SPEECH_ON%No need. It was a pleasure playing. We've not put on a show like that in some time and the practice will do us well.%SPEECH_OFF%"
@@ -55421,10 +54523,7 @@ local pairs = [
         ru = ""
     }
     // context: traveling_troupe_event.o.create.::Legends.Screens.hook()
-    {
-        en = "Robbing"
-        ru = ""
-    }
+    // en = "Robbing"  // идентификатор экрана
     // context: traveling_troupe_event.o.create.::Legends.Screens.hook()._screen.start.bro.improveMood()
     {
         en = "Enjoyed beating up a traveling troupe"
@@ -55549,10 +54648,7 @@ local pairs = [
         ru = ""
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().getResult
-    {
-        en = "X"
-        ru = ""
-    }
+    // en = "X"  // идентификатор экрана
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().Text
     {
         en = "Fine, the company will cover the damages."
@@ -55564,10 +54660,7 @@ local pairs = [
         ru = ""
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().getResult
-    {
-        en = "T"
-        ru = ""
-    }
+    // en = "T"  // идентификатор экрана
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.Options.Text
     {
         en = "To hell with your shop."
@@ -55658,20 +54751,11 @@ local pairs = [
         ru = ""
     }
     // context: wildman_causes_havoc_event.o.onPrepareVariables._vars.push()
-    {
-        en = "trader"
-        ru = ""
-    }
+    // en = "trader"  // внутренний ключ
     // context: wildman_causes_havoc_event.o.onPrepareVariables._vars.push()
-    {
-        en = "berserker"
-        ru = ""
-    }
+    // en = "berserker"  // внутренний ключ
     // context: wildman_causes_havoc_event.o.onPrepareVariables._vars.push()
-    {
-        en = "vandal"
-        ru = ""
-    }
+    // en = "vandal"  // внутренний ключ
     // context: wildman_causes_havoc_event.o.onPrepareVariables._vars.push()
     {
         en = "compensation"
@@ -55783,10 +54867,7 @@ local pairs = [
         ru = ""
     }
     // context: build_unique_locations_action.o.onExecute.::logDebug()
-    {
-        en = ", retrying..."
-        ru = ""
-    }
+    // en = ", retrying..."  // отладочный лог
     // FILE: mod_legends\hooks\factions\actions\defend_bandits_action.nut
     // context: defend_bandits_action.o.onExecute.party.getFaction().spawnEntity()
     {
@@ -56046,78 +55127,27 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\factions\faction.nut
     // context: faction.o.addContract
-    {
-        en = "Wildcard"
-        ru = ""
-    }
+    // en = "Wildcard"  // внутренний ключ
     // context: faction.o.addContract.str
-    {
-        // local str = "Contract Overhaul: Settlement {" + s.getName() + "} has added Contract {" + _c.getName() + "} with missing or unrecognised Category {" + cat + "} to Slot {Wildcard}";
-        mode = "pattern"
-        en = "Contract Overhaul: Settlement {<s.getName()>} has added Contract {<_c.getName()>} with missing or unrecognised Category {<cat>} to Slot {Wildcard}"
-        ru = ""
-    }
+    // en = "Contract Overhaul: Settlement {<s.getName()>} has added Contract {<_c.getName()>} with missing or unrecognised Category {<cat>} to Slot {Wildcard}"  // отладочный лог
     // context: faction.o.addContract.str
-    {
-        // local str = "Contract Overhaul: Settlement {" + s.getName() + "} has added Contract {" + _c.getName() + "} with Category {" + cat + "} to Slot {" + cat + "}";
-        mode = "pattern"
-        en = "Contract Overhaul: Settlement {<s.getName()>} has added Contract {<_c.getName()>} with Category {<cat>} to Slot {<cat>}"
-        ru = ""
-    }
+    // en = "Contract Overhaul: Settlement {<s.getName()>} has added Contract {<_c.getName()>} with Category {<cat>} to Slot {<cat>}"  // отладочный лог
     // context: faction.o.addContract.str
-    {
-        // local str = "Contract Overhaul: Settlement {" + s.getName() + "} has added Contract {" + _c.getName() + "} with Category {" + cat + "} to Slot {Wildcard}";
-        mode = "pattern"
-        en = "Contract Overhaul: Settlement {<s.getName()>} has added Contract {<_c.getName()>} with Category {<cat>} to Slot {Wildcard}"
-        ru = ""
-    }
+    // en = "Contract Overhaul: Settlement {<s.getName()>} has added Contract {<_c.getName()>} with Category {<cat>} to Slot {Wildcard}"  // отладочный лог
     // context: faction.o.addContract
-    {
-        // error += "Failed to add contract: " + _c.getName() + " (category=" + cat + ") | Settlement: " + s.getName() + " (size=" + s.getSize() + ")";
-        mode = "pattern"
-        en = "Failed to add contract: <_c.getName()> (category=<cat>) | Settlement: <s.getName()> (size=<s.getSize()>)"
-        ru = ""
-    }
+    // en = "Failed to add contract: <_c.getName()> (category=<cat>) | Settlement: <s.getName()> (size=<s.getSize()>)"  // отладочный лог
     // context: faction.o.addContract
-    {
-        // error += " | Existing contracts of relevant category: " + cat + "=" + this.m.ContractsByCategory[cat].len() + ", Wildcard=" + this.m.ContractsByCategory["Wildcard"].len();
-        mode = "pattern"
-        en = " | Existing contracts of relevant category: <cat>=<this.m.ContractsByCategory[cat].len()>, Wildcard=<this.m.ContractsByCategory[>Wildcard<].len()>"
-        ru = ""
-    }
+    // en = " | Existing contracts of relevant category: <cat>=<this.m.ContractsByCategory[cat].len()>, Wildcard=<this.m.ContractsByCategory[>Wildcard<].len()>"  // отладочный лог
     // context: faction.o.removeContract.error
-    {
-        // local error = "Attempting to remove contract: " + _c.getName() + " from {" + this.getName() + "}" + " but it has no Category";
-        mode = "pattern"
-        en = "Attempting to remove contract: <_c.getName()> from {<this.getName()>} but it has no Category"
-        ru = ""
-    }
+    // en = "Attempting to remove contract: <_c.getName()> from {<this.getName()>} but it has no Category"  // отладочный лог
     // context: faction.o.removeContract.str
-    {
-        // local str = "Removing Contract " + _c.getName() + " with Category=" + _c.getCategory() + " from {" + this.getName() + "}";
-        mode = "pattern"
-        en = "Removing Contract <_c.getName()> with Category=<_c.getCategory()> from {<this.getName()>}"
-        ru = ""
-    }
+    // en = "Removing Contract <_c.getName()> with Category=<_c.getCategory()> from {<this.getName()>}"  // отладочный лог
     // context: faction.o.removeContract
-    {
-        // error += "Attempting to remove contract: " + _c.getName();
-        mode = "pattern"
-        en = "Attempting to remove contract: <_c.getName()>"
-        ru = ""
-    }
+    // en = "Attempting to remove contract: <_c.getName()>"  // отладочный лог
     // context: faction.o.removeContract
-    {
-        // error += " (Category=" + _c.getCategory() + ",StoredAsWildcard=" + _c.m.Flags.get("StoredAsWildcard") + ")" + " from {" + this.getName() + "}";
-        mode = "pattern"
-        en = " (Category=<_c.getCategory()>,StoredAsWildcard=<_c.m.Flags.get(StoredAsWildcard)>) from {<this.getName()>}"
-        ru = ""
-    }
+    // en = " (Category=<_c.getCategory()>,StoredAsWildcard=<_c.m.Flags.get(StoredAsWildcard)>) from {<this.getName()>}"  // отладочный лог
     // context: faction.o.removeContract
-    {
-        en = " but it could not be found in any Category"
-        ru = ""
-    }
+    // en = " but it could not be found in any Category"  // отладочный лог
     // FILE: mod_legends\hooks\factions\faction_manager.nut
     // context: faction_manager.o.createFreeCompany.f.setName()
     {
@@ -56267,12 +55297,7 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\items\accessory\special\arena_collar_item.nut
     // context: arena_collar_item.o.onEquip.skills.removeByID()
-    {
-        // skills.removeByID("actives." + skill);
-        mode = "pattern"
-        en = "actives.<skill>"
-        ru = ""
-    }
+    // en = "actives.<skill>"  // внутренний ключ
     // FILE: mod_legends\hooks\items\accessory\spider_poison_item.nut
     // context: spider_poison_item.o.create.m.Description
     {
@@ -57646,16 +56671,10 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\retinue\retinue_manager.nut
     // context: retinue_manager.o.getCurrentFollowersForUI.ret[i].ID
-    {
-        en = "locked"
-        ru = ""
-    }
+    // en = "locked"  // внутренний идентификатор
     // FILE: mod_legends\hooks\scenarios\tactical\scenario_line_battle_lindwurm.nut
     // context: scenario_line_battle_lindwurm.o.generate.logDebug()
-    {
-        en = "ScenarioLineBattle::generate()"
-        ru = ""
-    }
+    // en = "ScenarioLineBattle::generate()"  // отладочный лог
     // FILE: mod_legends\hooks\scenarios\world\anatomists_scenario.nut
     // context: anatomists_scenario.o.m.LegendAnatomistPotions.Type
     {
@@ -60479,10 +59498,7 @@ local pairs = [
         ru = ""
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.capacities.key
-    {
-        en = "Stash"
-        ru = ""
-    }
+    // en = "Stash"  // внутренний ключ
     // context: character_background.o.getBackgroundDescriptionTooltip.capacities.name
     {
         en = "Inventory Space"
@@ -60499,10 +59515,7 @@ local pairs = [
         ru = ""
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.capacities.key
-    {
-        en = "Meds"
-        ru = ""
-    }
+    // en = "Meds"  // внутренний ключ
     // context: character_background.o.getBackgroundDescriptionTooltip.capacities.name
     {
         en = "Medical Supplies"
@@ -60514,10 +59527,7 @@ local pairs = [
         ru = ""
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.skills.key
-    {
-        en = "Injury"
-        ru = ""
-    }
+    // en = "Injury"  // внутренний ключ
     // context: character_background.o.getBackgroundDescriptionTooltip.skills.name
     {
         en = "Treating Injuries"
@@ -60600,10 +59610,7 @@ local pairs = [
         ru = ""
     }
     // context: character_background.o.buildDescription.vars
-    {
-        en = "randomnamefemale"
-        ru = ""
-    }
+    // en = "randomnamefemale"  // внутренний ключ
     // context: character_background.o.buildDescription.vars.push()
     {
         en = "fullname"
@@ -60658,10 +59665,7 @@ local pairs = [
         ru = ""
     }
     // context: companion_1h_background.o.onPrepareVariables._vars.push()
-    {
-        en = "2h"
-        ru = ""
-    }
+    // en = "2h"  // внутренний ключ
     // context: companion_1h_background.o.onPrepareVariables._vars.push()
     {
         en = "ranged"
@@ -63418,19 +62422,9 @@ local pairs = [
         ru = ""
     }
     // context: dodge_effect.o.getTooltip.tooltip.extend().text
-    {
-        // text = "[color=%positive%]+" + bonus + "[/color] Melee Defense"
-        mode = "pattern"
-        en = "[color=%positive%]+<bonus>[/color] Melee Defense"
-        ru = ""
-    }
+    // en = "[color=%positive%]+<bonus>[/color] Melee Defense"  // ключ шаблона/цвета
     // context: dodge_effect.o.getTooltip.tooltip.extend().text
-    {
-        // text = "[color=%positive%]+" + bonus + "[/color] Ranged Defense"
-        mode = "pattern"
-        en = "[color=%positive%]+<bonus>[/color] Ranged Defense"
-        ru = ""
-    }
+    // en = "[color=%positive%]+<bonus>[/color] Ranged Defense"  // ключ шаблона/цвета
     // FILE: mod_legends\hooks\skills\effects\double_strike_effect.nut
     // context: double_strike_effect.o.getDescription
     {
@@ -64478,19 +63472,9 @@ local pairs = [
         ru = ""
     }
     // context: whipped_effect.o.getTooltip.tooltip.extend().text
-    {
-        // text = "[color=%positive%]+" + (12 + this.m.Level) + "[/color] Melee Skill"
-        mode = "pattern"
-        en = "[color=%positive%]+<12 + this.m.Level>[/color] Melee Skill"
-        ru = ""
-    }
+    // en = "[color=%positive%]+<12 + this.m.Level>[/color] Melee Skill"  // ключ шаблона/цвета
     // context: whipped_effect.o.getTooltip.tooltip.extend().text
-    {
-        // text = "[color=%positive%]+" + (14 + this.m.Level) + "[/color] Ranged Skill"
-        mode = "pattern"
-        en = "[color=%positive%]+<14 + this.m.Level>[/color] Ranged Skill"
-        ru = ""
-    }
+    // en = "[color=%positive%]+<14 + this.m.Level>[/color] Ranged Skill"  // ключ шаблона/цвета
     // context: whipped_effect.o.getTooltip.tooltip.extend().text
     {
         // text = "[color=%negative%]-" + (5 + this.m.Level) + "[/color] Resolve"
@@ -64506,19 +63490,9 @@ local pairs = [
         ru = ""
     }
     // context: whipped_effect.o.getTooltip.tooltip.extend().text
-    {
-        // text = "[color=%positive%]+" + (5 + this.m.Level) + "[/color] Melee Defense"
-        mode = "pattern"
-        en = "[color=%positive%]+<5 + this.m.Level>[/color] Melee Defense"
-        ru = ""
-    }
+    // en = "[color=%positive%]+<5 + this.m.Level>[/color] Melee Defense"  // ключ шаблона/цвета
     // context: whipped_effect.o.getTooltip.tooltip.extend().text
-    {
-        // text = "[color=%positive%]+" + (5 + this.m.Level) + "[/color] Ranged Defense"
-        mode = "pattern"
-        en = "[color=%positive%]+<5 + this.m.Level>[/color] Ranged Defense"
-        ru = ""
-    }
+    // en = "[color=%positive%]+<5 + this.m.Level>[/color] Ranged Defense"  // ключ шаблона/цвета
     // context: whipped_effect.o.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%positive%]+" + (12 + this.m.Level) + "[/color] " + ::Legends.Text.inlineIcons("melee_skill") + ", [color=%positive%]+" + (14 + this.m.Level) + "[/color] " + ::Legends.Text.inlineIcons("ranged_skill") + ", [color=%positive%]+" + (5 + this.m.Level) + "[/color] " + ::Legends.Text.inlineIcons(["melee_defense", "ranged_defense"]) + ", [color=%positive%]+" + (9 + this.m.Level) + "[/color] " + ::Legends.Text.inlineIcons("initiative") + ", [color=%negative%]-" + (5 + this.m.Level) + "[/color] " + ::Legends.Text.inlineIcons("bravery");
@@ -65107,12 +64081,7 @@ local pairs = [
         ru = ""
     }
     // context: perk_nimble.o.getDynamicTooltip.tooltip.push().text
-    {
-        // text = "Only receive [color=%positive%]" + fm + "%[/color] of any damage to armor from attacks"
-        mode = "pattern"
-        en = "Only receive [color=%positive%]<fm>%[/color] of any damage to armor from attacks"
-        ru = ""
-    }
+    // en = "Only receive [color=%positive%]<fm>%[/color] of any damage to armor from attacks"  // ключ шаблона/цвета
     // FILE: mod_legends\hooks\skills\perks\perk_nine_lives.nut
     // context: perk_nine_lives.o.getActorHoverTooltip
     {
@@ -66562,12 +65531,7 @@ local pairs = [
         ru = ""
     }
     // context: tactical_state.o.turnsequencebar_onNextRound.logDebug()
-    {
-        // this.logDebug("INFO: Next round issued: " + _round);
-        mode = "pattern"
-        en = "INFO: Next round issued: <_round>"
-        ru = ""
-    }
+    // en = "INFO: Next round issued: <_round>"  // отладочный лог
     // context: tactical_state.o.spawnHolyFlameOnTile.effect.Tooltip
     {
         en = "This is hallowed ground.\n\nAllies gain the Sanctified effect, becoming immune to injuries, bleeding, poison, and morale checks when taking damage.\n\nUndead and Cultists gain the Consecrated effect, dealing damage to them each turn and removing any immunity to injuries, bleeding, and being poisoned.\n\nAdditionally, Undead are unable to resurrect in the area while the flame is active."
@@ -66621,11 +65585,7 @@ local pairs = [
         ru = ""
     }
     // context: asset_manager.o.create.m.FormationNames.push()
-    {
-        // this.m.FormationNames.push(i == 0 ? "Formation 1" : "NULL");
-        en = "NULL"
-        ru = ""
-    }
+    // en = "NULL"  // внутренняя строка (v19)
     // context: asset_manager.o.update.bro.worsenMood()
     {
         en = "Did not get paid"
@@ -66667,85 +65627,40 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\states\world_state.nut
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "World Speed set to x3.0"
-        ru = ""
-    }
+    // en = "World Speed set to x3.0"  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "World Speed set to x4.0"
-        ru = ""
-    }
+    // en = "World Speed set to x4.0"  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "World Speed set to x5.0"
-        ru = ""
-    }
+    // en = "World Speed set to x5.0"  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "World Speed set to x6.0"
-        ru = ""
-    }
+    // en = "World Speed set to x6.0"  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "World Speed set to x7.0"
-        ru = ""
-    }
+    // en = "World Speed set to x7.0"  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "World Speed set to x8.0"
-        ru = ""
-    }
+    // en = "World Speed set to x8.0"  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "World Speed set to x9.0"
-        ru = ""
-    }
+    // en = "World Speed set to x9.0"  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "Player can now be attacked."
-        ru = ""
-    }
+    // en = "Player can now be attacked."  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "Player can NOT be attacked."
-        ru = ""
-    }
+    // en = "Player can NOT be attacked."  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "Player is consuming assets."
-        ru = ""
-    }
+    // en = "Player is consuming assets."  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "Player is NOT consuming assets."
-        ru = ""
-    }
+    // en = "Player is NOT consuming assets."  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "Fog Of War activated."
-        ru = ""
-    }
+    // en = "Fog Of War activated."  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
-    {
-        en = "Fog Of War deactivated."
-        ru = ""
-    }
+    // en = "Fog Of War deactivated."  // отладочный лог
     // context: world_state.o.helper_handleDeveloperKeyInput.party.faction.spawnEntity()
     {
         en = "TEST GROUP"
         ru = ""
     }
     // context: world_state.o.helper_handleContextualKeyInput.logDebug()
-    {
-        en = "*** DEVELOPER MODE ENABLED ***"
-        ru = ""
-    }
+    // en = "*** DEVELOPER MODE ENABLED ***"  // отладочный лог
     // context: world_state.o.helper_handleContextualKeyInput.logDebug()
-    {
-        en = "*** DEVELOPER MODE DISABLED ***"
-        ru = ""
-    }
+    // en = "*** DEVELOPER MODE DISABLED ***"  // отладочный лог
     // context: world_state.o.showCombatDialog.entities.push().Name
     {
         en = "Fortifications"
@@ -66851,12 +65766,7 @@ local pairs = [
         ru = ""
     }
     // context: character_screen.o.queryData.logDebug()
-    {
-        // this.logDebug("Generating stash list info :" + result.stashSpaceUsed + " : " + result.stashSpaceMax);
-        mode = "pattern"
-        en = "Generating stash list info :<result.stashSpaceUsed> : <result.stashSpaceMax>"
-        ru = ""
-    }
+    // en = "Generating stash list info :<result.stashSpaceUsed> : <result.stashSpaceMax>"  // отладочный лог
     // FILE: mod_legends\hooks\ui\screens\menu\main_menu_screen.nut
     // context: main_menu_screen.o.connect.m.JSHandle.asyncCall()
     {
@@ -66896,10 +65806,7 @@ local pairs = [
         ru = ""
     }
     // context: main_menu_screen.o.show.m.JSHandle.asyncCall()
-    {
-        en = "noshow"
-        ru = ""
-    }
+    // en = "noshow"  // внутренняя строка (v19)
     // FILE: mod_legends\hooks\ui\screens\tactical\modules\turn_sequence_bar\turn_sequence_bar.nut
     // context: turn_sequence_bar.o.onWaitTurnAllButtonPressed.::Tactical.State.showDialogPopup()
     {
@@ -70012,17 +68919,7 @@ local pairs = [
         ru = ""
     }
     // context: tooltip_events.o.onQuerySkillTooltipData.tooltip.text
-    {
-        // text = "Costs [b][color=%positive%] " + entity.getItems().getActionCost(currentItem != null ? [
-        //  currentItem,
-        //  item
-        // ] : [
-        //  item
-        // ]) + "[/color][/b] AP to switch"
-        mode = "pattern"
-        en = "Costs [b][color=%positive%] <entity.getItems().getActionCost([item])>[/color][/b] AP to switch"
-        ru = ""
-    }
+    // en = "Costs [b][color=%positive%] <entity.getItems().getActionCost([item])>[/color][/b] AP to switch"  // ключ шаблона/цвета
     // context: tooltip_events.o.onQueryFollowerTooltipData.ret.text
     {
         en = "Free Space"
@@ -71520,10 +70417,7 @@ local pairs = [
         ru = ""
     }
     // context: tooltip.addTitle()
-    {
-        en = "TooltipUI"
-        ru = ""
-    }
+    // en = "TooltipUI"  // внутренний ключ
     // context: tooltip.addTitle()
     {
         en = "UI"
@@ -71615,10 +70509,7 @@ local pairs = [
         ru = ""
     }
     // context: betterobituary.addDivider()
-    {
-        en = "Divider"
-        ru = ""
-    }
+    // en = "Divider"  // внутренний ключ
     // context: betterobituary.addBooleanSetting()
     {
         en = "Hide Dismiss Option"
@@ -71877,10 +70768,7 @@ local pairs = [
     }
     // FILE: mod_legends\system\debug_logging.nut
     // context: ::Const.LegendMod.Debug.Flags.Default
-    {
-        en = "default"
-        ru = ""
-    }
+    // en = "default"  // внутренний ключ
     // context: ::Const.LegendMod.Debug.FlagDefs.Description
     {
         en = "This is the MSU default for logs which haven't been given any specific flag"
@@ -71917,26 +70805,11 @@ local pairs = [
         ru = ""
     }
     // context: ::Const.LegendMod.Debug.Utils.settlementSummaryStr.attached
-    {
-        // attached = "Attached:  " + _settlement.getActiveAttachedLocations().len() + "/" + _settlement.getAttachedLocations().len() + "/" + _settlement.getAttachedLocationsMax() + " ";
-        mode = "pattern"
-        en = "Attached:  <_settlement.getActiveAttachedLocations().len()>/<_settlement.getAttachedLocations().len()>/<_settlement.getAttachedLocationsMax()> "
-        ru = ""
-    }
+    // en = "Attached:  <_settlement.getActiveAttachedLocations().len()>/<_settlement.getAttachedLocations().len()>/<_settlement.getAttachedLocationsMax()> "  // отладочный лог
     // context: ::Const.LegendMod.Debug.Utils.settlementSummaryStr.houses
-    {
-        // houses = "Houses: " + _settlement.m.HousesTiles.len() + "/" + _settlement.getHousesMax() + " ";
-        mode = "pattern"
-        en = "Houses: <_settlement.m.HousesTiles.len()>/<_settlement.getHousesMax()> "
-        ru = ""
-    }
+    // en = "Houses: <_settlement.m.HousesTiles.len()>/<_settlement.getHousesMax()> "  // отладочный лог
     // context: ::Const.LegendMod.Debug.Utils.settlementSummaryStr
-    {
-        // return fort + cityState + "{" + _settlement.getName() + "} (Tier " + _settlement.getSize() + " " + _settlement.ClassName + extra + ")";
-        mode = "pattern"
-        en = "<fort + cityState>{<_settlement.getName()>} (Tier <_settlement.getSize()> <_settlement.ClassName + extra>)"
-        ru = ""
-    }
+    // en = "<fort + cityState>{<_settlement.getName()>} (Tier <_settlement.getSize()> <_settlement.ClassName + extra>)"  // отладочный лог
     // FILE: mod_legends\system\static_functions.nut
     // context: ::Legends.S.setSounds.array(_count).map().format()
     {
@@ -71946,17 +70819,9 @@ local pairs = [
         ru = ""
     }
     // context: ::Legends.S.getChangingWord
-    {
-        // return (_value >= 0 ? "increase" : "decrease");
-        en = "increase"
-        ru = ""
-    }
+    // en = "increase"  // внутренняя строка (v19)
     // context: ::Legends.S.getChangingWord
-    {
-        // return (_value >= 0 ? "increase" : "decrease");
-        en = "decrease"
-        ru = ""
-    }
+    // en = "decrease"  // внутренняя строка (v19)
     // FILE: mod_legends\system\text.nut
     // context: ::Legends.Text.colorize
     {
@@ -72014,473 +70879,177 @@ local pairs = [
     }
     // FILE: scripts\!mods_preload\!config\tnf_debugMode_lib.nut
     // context: gt.tnf_debug.getRandomActor.faction
-    {
-        en = "random"
-        ru = ""
-    }
+    // en = "random"  // отладочный лог
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "athletic"
-        ru = ""
-    }
+    // en = "athletic"  // отладочный лог
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "bloodthirsty"
-        ru = ""
-    }
+    // en = "bloodthirsty"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "brave"
-        ru = ""
-    }
+    // en = "brave"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "bright"
-        ru = ""
-    }
+    // en = "bright"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "deathwish"
-        ru = ""
-    }
+    // en = "deathwish"  // отладочный лог
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "determined"
-        ru = ""
-    }
+    // en = "determined"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "dexterous"
-        ru = ""
-    }
+    // en = "dexterous"  // отладочный лог
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "drunkard"
-        ru = ""
-    }
+    // en = "drunkard"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "fearless"
-        ru = ""
-    }
+    // en = "fearless"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "huge"
-        ru = ""
-    }
+    // en = "huge"  // отладочный лог
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "impatient"
-        ru = ""
-    }
+    // en = "impatient"  // отладочный лог
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "loyal"
-        ru = ""
-    }
+    // en = "loyal"  // отладочный лог
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "lucky"
-        ru = ""
-    }
+    // en = "lucky"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "optimist"
-        ru = ""
-    }
+    // en = "optimist"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "paranoid"
-        ru = ""
-    }
+    // en = "paranoid"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "quick"
-        ru = ""
-    }
+    // en = "quick"  // отладочный лог
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "survivor"
-        ru = ""
-    }
+    // en = "survivor"  // отладочный лог
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "swift"
-        ru = ""
-    }
+    // en = "swift"  // отладочный лог
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "teamplayer"
-        ru = ""
-    }
+    // en = "teamplayer"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.positiveTraits
-    {
-        en = "tough"
-        ru = ""
-    }
+    // en = "tough"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "acid"
-        ru = ""
-    }
+    // en = "acid"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "bleeding"
-        ru = ""
-    }
+    // en = "bleeding"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "charmed"
-        ru = ""
-    }
+    // en = "charmed"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "chilled"
-        ru = ""
-    }
+    // en = "chilled"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "disarmed"
-        ru = ""
-    }
+    // en = "disarmed"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "horrified"
-        ru = ""
-    }
+    // en = "horrified"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "net"
-        ru = ""
-    }
+    // en = "net"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "overwhelmed"
-        ru = ""
-    }
+    // en = "overwhelmed"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "rooted"
-        ru = ""
-    }
+    // en = "rooted"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "sleeping"
-        ru = ""
-    }
+    // en = "sleeping"  // отладочный лог
     // context: gt.tnf_debug.negativeStatusEffects
-    {
-        en = "web"
-        ru = ""
-    }
+    // en = "web"  // отладочный лог
     // context: gt.tnf_debug.factions
-    {
-        en = "Bandits"
-        ru = ""
-    }
+    // en = "Bandits"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.factions
-    {
-        en = "Beasts"
-        ru = ""
-    }
+    // en = "Beasts"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.factions
-    {
-        en = "Civilian"
-        ru = ""
-    }
+    // en = "Civilian"  // отладочный лог
     // context: gt.tnf_debug.actors.Bandits
-    {
-        en = "Wardog"
-        ru = ""
-    }
+    // en = "Wardog"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.Barbarians
-    {
-        en = "Warhound"
-        ru = ""
-    }
+    // en = "Warhound"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.Beasts
-    {
-        en = "DirewolfHIGH"
-        ru = ""
-    }
+    // en = "DirewolfHIGH"  // отладочный лог
     // context: gt.tnf_debug.actors.Beasts
-    {
-        en = "GhoulLOW"
-        ru = ""
-    }
+    // en = "GhoulLOW"  // отладочный лог
     // context: gt.tnf_debug.actors.Beasts
-    {
-        en = "GhoulHIGH"
-        ru = ""
-    }
+    // en = "GhoulHIGH"  // отладочный лог
     // context: gt.tnf_debug.actors.Beasts
-    {
-        en = "Spider"
-        ru = ""
-    }
+    // en = "Spider"  // отладочный лог
     // context: gt.tnf_debug.actors.Beasts
-    {
-        en = "Alp"
-        ru = ""
-    }
+    // en = "Alp"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.Beasts
-    {
-        en = "Hexe"
-        ru = ""
-    }
+    // en = "Hexe"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.Beasts
-    {
-        en = "Schrat"
-        ru = ""
-    }
+    // en = "Schrat"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.Settlement
-    {
-        en = "Peasant"
-        ru = ""
-    }
+    // en = "Peasant"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.Settlement
-    {
-        en = "Mercenary"
-        ru = ""
-    }
+    // en = "Mercenary"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.Settlement
-    {
-        en = "MercenaryLOW"
-        ru = ""
-    }
+    // en = "MercenaryLOW"  // отладочный лог
     // context: gt.tnf_debug.actors.NobleHouse
-    {
-        en = "Footman"
-        ru = ""
-    }
+    // en = "Footman"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.NobleHouse
-    {
-        en = "Greatsword"
-        ru = ""
-    }
+    // en = "Greatsword"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.NobleHouse
-    {
-        en = "Billman"
-        ru = ""
-    }
+    // en = "Billman"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.NobleHouse
-    {
-        en = "Arbalester"
-        ru = ""
-    }
+    // en = "Arbalester"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.NobleHouse
-    {
-        en = "Sergeant"
-        ru = ""
-    }
+    // en = "Sergeant"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.NobleHouse
-    {
-        en = "Knight"
-        ru = ""
-    }
+    // en = "Knight"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.actors.Undead
-    {
-        en = "VampireLOW"
-        ru = ""
-    }
+    // en = "VampireLOW"  // отладочный лог
     // context: gt.tnf_debug.actors.Zombies
-    {
-        en = "Ghost"
-        ru = ""
-    }
+    // en = "Ghost"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.attributeAbbr.Hitpoints
-    {
-        en = "HP"
-        ru = ""
-    }
+    // en = "HP"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.attributeAbbr.Bravery
-    {
-        en = "RES"
-        ru = ""
-    }
+    // en = "RES"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.attributeAbbr.Fatigue
-    {
-        en = "FAT"
-        ru = ""
-    }
+    // en = "FAT"  // отладочный режим (tnf_debug)
     // context: gt.tnf_debug.attributeAbbr.Initiative
-    {
-        en = "INI"
-        ru = ""
-    }
+    // en = "INI"  // отладочный лог
     // context: gt.tnf_debug.attributeAbbr.MeleeSkill
-    {
-        en = "MSK"
-        ru = ""
-    }
+    // en = "MSK"  // отладочный лог
     // context: gt.tnf_debug.attributeAbbr.RangedSkill
-    {
-        en = "RSK"
-        ru = ""
-    }
+    // en = "RSK"  // отладочный лог
     // context: gt.tnf_debug.attributeAbbr.MeleeDefense
-    {
-        en = "MDF"
-        ru = ""
-    }
+    // en = "MDF"  // отладочный лог
     // context: gt.tnf_debug.attributeAbbr.RangedDefense
-    {
-        en = "RDF"
-        ru = ""
-    }
+    // en = "RDF"  // отладочный лог
     // context: gt.tnf_debug.itemTypes
-    {
-        en = "armors"
-        ru = ""
-    }
+    // en = "armors"  // отладочный лог
     // context: gt.tnf_debug.itemTypes
-    {
-        en = "helmets"
-        ru = ""
-    }
+    // en = "helmets"  // отладочный лог
     // context: gt.tnf_debug.itemTypes
-    {
-        en = "weapons"
-        ru = ""
-    }
+    // en = "weapons"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility.logDebug()
-    {
-        en = "tnf_debugMode | Roster [min-max] attributes values up to veteran level:"
-        ru = ""
-    }
+    // en = "tnf_debugMode | Roster [min-max] attributes values up to veteran level:"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // weaponsLog += " durability (x" + bonus + "),";
-        mode = "pattern"
-        en = " durability (x<bonus>),"
-        ru = ""
-    }
+    // en = " durability (x<bonus>),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // weaponsLog += " damage (x" + bonus + "),";
-        mode = "pattern"
-        en = " damage (x<bonus>),"
-        ru = ""
-    }
+    // en = " damage (x<bonus>),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // weaponsLog += " damage ignoring armor (+" + bonus + "%),";
-        mode = "pattern"
-        en = " damage ignoring armor (+<bonus>%),"
-        ru = ""
-    }
+    // en = " damage ignoring armor (+<bonus>%),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // weaponsLog += " armor damage (+" + bonus + "%),";
-        mode = "pattern"
-        en = " armor damage (+<bonus>%),"
-        ru = ""
-    }
+    // en = " armor damage (+<bonus>%),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // weaponsLog += " shield damage (x" + bonus + "),";
-        mode = "pattern"
-        en = " shield damage (x<bonus>),"
-        ru = ""
-    }
+    // en = " shield damage (x<bonus>),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // weaponsLog += " critical hit chance (+" + bonus + "%),";
-        mode = "pattern"
-        en = " critical hit chance (+<bonus>%),"
-        ru = ""
-    }
+    // en = " critical hit chance (+<bonus>%),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // weaponsLog += " Fatigue (x" + bonus + "),";
-        mode = "pattern"
-        en = " Fatigue (x<bonus>),"
-        ru = ""
-    }
+    // en = " Fatigue (x<bonus>),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // weaponsLog += " skill cost (" + item.m.FatigueOnSkillUse + "),";
-        mode = "pattern"
-        en = " skill cost (<item.m.FatigueOnSkillUse>),"
-        ru = ""
-    }
+    // en = " skill cost (<item.m.FatigueOnSkillUse>),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // weaponsLog += " hit chance (+" + item.m.AdditionalAccuracy + "%),";
-        mode = "pattern"
-        en = " hit chance (+<item.m.AdditionalAccuracy>%),"
-        ru = ""
-    }
+    // en = " hit chance (+<item.m.AdditionalAccuracy>%),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // weaponsLog += " ammo (+" + item.m.AmmoMax + "),";
-        mode = "pattern"
-        en = " ammo (+<item.m.AmmoMax>),"
-        ru = ""
-    }
+    // en = " ammo (+<item.m.AmmoMax>),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // armorsLog += item.m.ConditionMax + " Durability (x" + bonus + "), ";
-        mode = "pattern"
-        en = "<item.m.ConditionMax> Durability (x<bonus>), "
-        ru = ""
-    }
+    // en = "<item.m.ConditionMax> Durability (x<bonus>), "  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // armorsLog += item.m.StaminaModifier + " Fatigue (+" + bonus + ")";
-        mode = "pattern"
-        en = "<item.m.StaminaModifier> Fatigue (+<bonus>)"
-        ru = ""
-    }
+    // en = "<item.m.StaminaModifier> Fatigue (+<bonus>)"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // shieldsLog += " " + item.m.MeleeDefense + " melee defense (x" + bonus + "),";
-        mode = "pattern"
-        en = " <item.m.MeleeDefense> melee defense (x<bonus>),"
-        ru = ""
-    }
+    // en = " <item.m.MeleeDefense> melee defense (x<bonus>),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility
-    {
-        // shieldsLog += " " + item.m.RangedDefense + " ranged defense (x" + bonus + "),";
-        mode = "pattern"
-        en = " <item.m.RangedDefense> ranged defense (x<bonus>),"
-        ru = ""
-    }
+    // en = " <item.m.RangedDefense> ranged defense (x<bonus>),"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility.logDebug()
-    {
-        // this.logDebug("tnf_debugMode | Found (" + itemsNum + ") named items!");
-        mode = "pattern"
-        en = "tnf_debugMode | Found (<itemsNum>) named items!"
-        ru = ""
-    }
+    // en = "tnf_debugMode | Found (<itemsNum>) named items!"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility.logDebug()
-    {
-        // this.logDebug("Weapons (" + weaponsNum + "):");
-        mode = "pattern"
-        en = "Weapons (<weaponsNum>):"
-        ru = ""
-    }
+    // en = "Weapons (<weaponsNum>):"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility.logDebug()
-    {
-        // this.logDebug("Armors (" + armorsNum + "):");
-        mode = "pattern"
-        en = "Armors (<armorsNum>):"
-        ru = ""
-    }
+    // en = "Armors (<armorsNum>):"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility.logDebug()
-    {
-        // this.logDebug("Helmets (" + helmetsNum + "):");
-        mode = "pattern"
-        en = "Helmets (<helmetsNum>):"
-        ru = ""
-    }
+    // en = "Helmets (<helmetsNum>):"  // отладочный лог
     // context: gt.tnf_debug.logSeedFertility.logDebug()
-    {
-        // this.logDebug("Shields (" + shieldsNum + "):");
-        mode = "pattern"
-        en = "Shields (<shieldsNum>):"
-        ru = ""
-    }
+    // en = "Shields (<shieldsNum>):"  // отладочный лог
     // FILE: scripts\!mods_preload\register_legends.nut
     // context: ::Legends.Name
     {
@@ -72493,38 +71062,16 @@ local pairs = [
         ru = ""
     }
     // context: ::mods_registerMod()
-    {
-        // ::mods_registerMod(::Legends.ID + "_load_order_fix", ::Legends.Version, ::Legends.Name + " - Load order fix");
-        mode = "pattern"
-        en = "<::Legends.Name> - Load order fix"
-        ru = ""
-    }
+    // en = "<::Legends.Name> - Load order fix"  // отладочный лог
     // context: ::mods_registerMod()
-    {
-        // ::mods_registerMod(::Legends.ID + "_compat_check", ::Legends.Version, ::Legends.Name + " - Compat");
-        mode = "pattern"
-        en = "<::Legends.Name> - Compat"
-        ru = ""
-    }
+    // en = "<::Legends.Name> - Compat"  // отладочный лог
     // FILE: scripts\!mods_preload\~legends_finalize.nut
     // context: ::Legends.Popup.connect.m.JSHandle.::UI.connect()
-    {
-        en = "MSUPopup"
-        ru = ""
-    }
+    // en = "MSUPopup"  // внутренний ключ
     // context: 
-    {
-        // text += "ERROR: Legends Requires Modding Standards & Utilities (MSU) to function.<br><a style=\"color: lightblue; text-decoration: underline;\"onclick=\"openURL('https://www.nexusmods.com/battlebrothers/mods/479')\">Get MSU from Nexusmods</a>";
-        en = "ERROR: Legends Requires Modding Standards & Utilities (MSU) to function.<br><a style=\"color: lightblue; text-decoration: underline;\"onclick=\"openURL('https://www.nexusmods.com/battlebrothers/mods/479')\">Get MSU from Nexusmods</a>"
-        ru = ""
-    }
+    // en = "ERROR: Legends Requires Modding Standards & Utilities (MSU) to function.<br><a style=\"color: lightblue; text-decoration: underline;\"onclick=\"openURL('https://www.nexusmods.com/battlebrothers/mods/479')\">Get MSU from Nexusmods</a>"  // внутренняя строка (v19)
     // context: 
-    {
-        // text += "ERROR: Modding Standards & Utilities v" + ::MSU.Version + " (MSU) Requires Modern Hooks to function.<br><a style=\"color: lightblue; text-decoration: underline;\"onclick=\"openURL('https://www.nexusmods.com/battlebrothers/mods/685')\">Get Modern Hooks from Nexusmods</a>";
-        mode = "pattern"
-        en = "ERROR: Modding Standards & Utilities v<::MSU.Version> (MSU) Requires Modern Hooks to function.<br><a style=\"color: lightblue; text-decoration: underline;\"onclick=\"openURL('https://www.nexusmods.com/battlebrothers/mods/685')\">Get Modern Hooks from Nexusmods</a>"
-        ru = ""
-    }
+    // en = "ERROR: Modding Standards & Utilities v<::MSU.Version> (MSU) Requires Modern Hooks to function.<br><a style=\"color: lightblue; text-decoration: underline;\"onclick=\"openURL('https://www.nexusmods.com/battlebrothers/mods/685')\">Get Modern Hooks from Nexusmods</a>"  // внутренняя строка (v19)
     // FILE: scripts\ambitions\ambitions\legend_allied_city_states_ambition.nut
     // context: legend_allied_city_states_ambition.create.m.ButtonText
     {
@@ -72805,20 +71352,14 @@ local pairs = [
         ru = ""
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().ID
-    {
-        en = "Offer"
-        ru = ""
-    }
+    // en = "Offer"  // внутренний идентификатор
     // context: legend_bandit_army_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Investigate this supposed 'army' of brigands"
         ru = ""
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().ID
-    {
-        en = "Running"
-        ru = ""
-    }
+    // en = "Running"  // внутренний идентификатор
     // context: legend_bandit_army_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         // "Gather rumors at " + this.Contract.m.Location1.getName()
@@ -72827,10 +71368,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "Shortcut"
-        ru = ""
-    }
+    // en = "Shortcut"  // идентификатор экрана
     // context: legend_bandit_army_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         // "We need more clues from " + this.Contract.m.Location2.getName()
@@ -72846,15 +71384,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "ISEEYOU"
-        ru = ""
-    }
+    // en = "ISEEYOU"  // идентификатор экрана
     // context: legend_bandit_army_contract.createStates.m.States.push().ID
-    {
-        en = "TOBATTLE"
-        ru = ""
-    }
+    // en = "TOBATTLE"  // внутренний ключ
     // context: legend_bandit_army_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         // "Defeat outlaw army at " + this.Contract.m.Destination.getName()
@@ -72863,10 +71395,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_bandit_army_contract.createStates.m.States.push().onDestinationAttacked.Contract.setScreen()
-    {
-        en = "Bribe"
-        ru = ""
-    }
+    // en = "Bribe"  // идентификатор экрана
     // context: legend_bandit_army_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         // "Return to " + this.Contract.m.Home.getName()
@@ -73079,20 +71608,14 @@ local pairs = [
         ru = ""
     }
     // context: legend_bandit_army_contract.onPrepareVariables._vars.push()
-    {
-        en = "Home"
-        ru = ""
-    }
+    // en = "Home"  // ключ шаблона/цвета
     // context: legend_bandit_army_contract.onPrepareVariables._vars.push()
     {
         en = "location1"
         ru = ""
     }
     // context: legend_bandit_army_contract.onPrepareVariables._vars.push()
-    {
-        en = "location2"
-        ru = ""
-    }
+    // en = "location2"  // ключ шаблона/цвета
     // context: legend_bandit_army_contract.onPrepareVariables._vars.push()
     {
         en = "shouter"
@@ -73267,10 +71790,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().start.Options.push().getResult
-    {
-        en = "Hired"
-        ru = ""
-    }
+    // en = "Hired"  // внутренний ключ
     // context: legend_barbarian_prisoner_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_139.png[/img]An outstanding capacity for violence is well-suited to a mercenary band. You agree to take the freed prisoner on."
@@ -73365,15 +71885,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "Arrival"
-        ru = ""
-    }
+    // en = "Arrival"  // идентификатор экрана
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createStates.m.States.push().ID
-    {
-        en = "Defending"
-        ru = ""
-    }
+    // en = "Defending"  // внутренний ключ
     // context: legend_camp_legion_defend_cemetery_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Wait for messenger to contact you."
@@ -73617,10 +72131,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_camp_legion_hunt_nobles_contract.spawnEnemies.::logDebug()
-    {
-        en = "Legion hunt nobles contract: spawn enemies starts"
-        ru = ""
-    }
+    // en = "Legion hunt nobles contract: spawn enemies starts"  // отладочный лог
     // context: legend_camp_legion_hunt_nobles_contract.spawnEnemies.party.faction.spawnEntity()
     {
         en = "Scouting Party"
@@ -73632,20 +72143,14 @@ local pairs = [
         ru = ""
     }
     // context: legend_camp_legion_hunt_nobles_contract.spawnRevengeEnemies.::logDebug()
-    {
-        en = "Legion hunt nobles contract: spawn enemies finishes"
-        ru = ""
-    }
+    // en = "Legion hunt nobles contract: spawn enemies finishes"  // отладочный лог
     // context: legend_camp_legion_hunt_nobles_contract.spawnRevengeEnemies.party.faction.spawnEntity()
     {
         en = "Patrol"
         ru = ""
     }
     // context: legend_camp_legion_hunt_nobles_contract.spawnRevengeEnemies.::logDebug()
-    {
-        en = "Legion hunt nobles contract: spawn revenge enemies finishes"
-        ru = ""
-    }
+    // en = "Legion hunt nobles contract: spawn revenge enemies finishes"  // отладочный лог
     // FILE: scripts\contracts\contracts\legend_camp_legion_siege_contract.nut
     // context: legend_camp_legion_siege_contract.::inherit().create.m.Name
     {
@@ -73695,10 +72200,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "Surrender"
-        ru = ""
-    }
+    // en = "Surrender"  // идентификатор экрана
     // context: legend_camp_legion_siege_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Partake in the assault on %objective%"
@@ -74018,20 +72520,11 @@ local pairs = [
         ru = ""
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "Failure3"
-        ru = ""
-    }
+    // en = "Failure3"  // идентификатор экрана
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createStates.m.States.push().onTargetAttacked.Contract.setScreen()
-    {
-        en = "Bribe1"
-        ru = ""
-    }
+    // en = "Bribe1"  // идентификатор экрана
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createStates.m.States.push().onTargetAttacked.Contract.setScreen()
-    {
-        en = "Mortar"
-        ru = ""
-    }
+    // en = "Mortar"  // идентификатор экрана
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Wait for your 'allies' to contact you."
@@ -74260,10 +72753,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_camp_smuggle_contract.::inherit().createStates.m.States.push().ID
-    {
-        en = "Delivery"
-        ru = ""
-    }
+    // en = "Delivery"  // внутренний ключ
     // context: legend_camp_smuggle_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Deliver requested item to bandit camp"
@@ -74389,10 +72879,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_camp_smuggle_contract.::inherit().onPrepareVariables._vars.push()
-    {
-        en = "Town"
-        ru = ""
-    }
+    // en = "Town"  // внутренний ключ
     // FILE: scripts\contracts\contracts\legend_camp_unhold_bondage_contract.nut
     // context: legend_camp_unhold_bondage_contract.create.m.Name
     {
@@ -74541,15 +73028,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_deliver_money_contract.createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "Mercenaries1"
-        ru = ""
-    }
+    // en = "Mercenaries1"  // идентификатор экрана
     // context: legend_deliver_money_contract.createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "Thieves1"
-        ru = ""
-    }
+    // en = "Thieves1"  // идентификатор экрана
     // context: legend_deliver_money_contract.createStates.m.States.push().onRetreatedFromCombat.::World.FactionManager.getFaction(this.Contract.m.Destination.getFactions()[0]).addPlayerRelation()
     {
         en = "Failed to deliver cargo"
@@ -74561,10 +73042,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_deliver_money_contract.createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "Thieves2"
-        ru = ""
-    }
+    // en = "Thieves2"  // идентификатор экрана
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%employer% shoves a sizeable chest into your hands before he or you even says a word.%SPEECH_ON%This is the pay for a nearby merchant, I need to you deliver these crowns!%SPEECH_OFF%He looks at you seriously.%SPEECH_ON%I need that taken to %objective% where a man by the name of %recipient% is waiting for it. It may look small, but that chest is the pay for a whole company of merchants. You interested? Or is it a little too heavy for your arms?%SPEECH_OFF% | You find %employer% closing a small chest of coins. He quickly glances up, as though you might have been thieves.%SPEECH_ON%Sellsword! Thank you for coming.%SPEECH_OFF%He locks the chest quickly. Then he pats the chest a few times, even caresses it a little.%SPEECH_ON%This here cargo has to be delivered safely to %objective%. A man by the name of %recipient% is waiting for it. I do not believe the task will be easy, as the chest contains an investment in a new enterprise. There are people who'd go to great lengths to acquire this kind of coin, which is why I'm turning to a man of your... experiences. Are you interested in doing this for me?%SPEECH_OFF% | As you enter %employer%'s room one of his servants is fiddling with the lock on a small chest of coins.%SPEECH_ON%Good seeing you, sellsword. One moment, please. No, idiot, it's the other key!%SPEECH_OFF%His servant bumbles at a ring of keys, trying each one until finally finding the right one. Finished, he wipes the sweat off his brow and looks to you.%SPEECH_ON%I need this here chest delivered to %objective% about %days% %direction% by road. It's going to %recipient%, you know. Him. Alright, maybe you don't know him. What I do know is that this may not ordinarily be your line of work, but I'm willing to pay some serious crowns for you to see it through. That's your real business, right? Earning some crowns?%SPEECH_OFF% | %employer% folds his hands together when he sees you.%SPEECH_ON%This might be a strange question, but how interested are you in making a delivery for me?%SPEECH_OFF%You explain that, for the right price, such a journey would be a welcome departure from the usual killing and dying that goes on around you. The man claps his hands together.%SPEECH_ON%Excellent! Unfortunately, I don't expect it to be quite like that. It's of enough import to garner unsavory attention, which is why I'm looking to hire sellswords in the first place. It's going to %objective%, %days% or so %direction% of here by road, where a man by the name of %recipient% is waiting for it to fall into his hands. So, you see, this won't be the 'departure' you speak of, but it can be a fine payday if you're interested.%SPEECH_OFF% | %employer%'s men are standing around a chest of gold. Their employer shoos them away when he sees you.%SPEECH_ON%Welcome, welcome. Good seeing you. I'm in need of armed guards to have this here package delivered to a man by the name of %recipient% in %objective%. I reckon it's about %days% of travel for a company as your. How interested would you be in doing that for me?%SPEECH_OFF% | %employer%'s got his feet up on his table when you enter. He puts his hands behind his head, looking a little too relaxed for your tastes.%SPEECH_ON%Good tidings, captain. What say you take a leave from all that killing and dying.%SPEECH_OFF%He raises an eyebrow at your response, which is precisely none at all.%SPEECH_ON%Huh, I figured you'd jump on that opportunity. No matter, it was a lie: I need you to take a certain package to %recipient%, a fellow residing in %objective%. This cargo has undoubtedly garnered some ill-intentioned eyes which is why I need your men watching it for me. If you're interested, which you should be, let's talk numbers.%SPEECH_OFF% | %employer% welcomes you, waving you in.%SPEECH_ON%Very well, now that you're here, would you please shut the door behind you?%SPEECH_OFF%One of the man's guards pokes his head around the corner. You smile as you slowly shut him out. Turning around, you find %employer% walking toward a window. He stares out as he talks.%SPEECH_ON%I need something... it's a, uh, well you don't need to know what it is. I need this 'something' delivered to a fellow called %recipient%. He's waiting for it in %objective%. It's important that it actually gets there, important enough for an armed escort for %days% of travel, which is why I'm turning to you and your company. What say you, mercenary?%SPEECH_OFF% | Dim candles barely light the room enough for you to see, it's %employer% sitting behind his desk while his shadows dance on the walls by the tune of flickering lights.%SPEECH_ON%Would you lend your swords to me if I paid you good coin? I need {a small chest | an important investment | business starting funds} delivered safely to %recipient% in %objective%, about %days% of travel %direction% of here. Men have killed each other over this much coin, so you must be ready to defend it with your life.%SPEECH_OFF%He takes a pause, measuring your response.%SPEECH_ON%I will write a sealed letter with instructions to pay you as you deliver the item to my contact in %objective%. What say you?%SPEECH_OFF% | A servant bids you to wait for %employer%, who, he says, will be right with you. And so you wait, and wait, and wait. And finally, as you are about to leave for the second time, %employer% throws open the doors and rushes towards you.%SPEECH_ON%Who's this, again? The mercenary?%SPEECH_OFF%His assistant nods and %employer% sets on a smile.%SPEECH_ON%Oh most fortuitous to have you in %townname%, good captain!\n\nIt is imperative that some coin of mine reach %objective% as safely and quickly as possible. You are precisely who I need, for no common brigand would dare attack you and your men.\n\nYes, I'd like to hire you for escort. Make sure the crowns are delivered to %recipient%, no detours of course. Can we come to an understanding?%SPEECH_OFF%}"
@@ -74606,10 +73084,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Options.getResult
-    {
-        en = "Mercenaries2"
-        ru = ""
-    }
+    // en = "Mercenaries2"  // идентификатор экрана
     // context: legend_deliver_money_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_07.png[/img]{Not wanting a fight, you hand the chest over. They laugh as they take it off your hands.%SPEECH_ON%Good choice, mercenary. Maybe someday you'll be the one doing the threatening.%SPEECH_OFF% | The cargo, whatever it is, isn't worth the lives of your men. You hand the crate over and the mercenaries take it. They laugh at you as you leave.%SPEECH_ON%Like charming a whore!%SPEECH_OFF% | This does not seem like the time or place to be sacrificing your men in the name of %employer%'s delivery service. You hand the cargo over. The mercenaries take it then make their leave, their lieutenant flipping you a crown that spins its way into the mud.%SPEECH_ON%Get yerself a shinebox, kid, this work ain't cut out for you.%SPEECH_OFF% | The mercenaries are well armed and you don't know if you could sleep at night knowing you spent the lives of your men just for some silly crate carrying the old gods know what. With a nod, you hand the chest over. The mercenary band gladly takes it from you, their lieutenant pausing to nod back with respect.%SPEECH_ON%A wise choice. Don't think I didn't make many like it when I was coming up.%SPEECH_OFF%}"
@@ -74905,10 +73380,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_hunting_coven_leader_contract.createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "Curse"
-        ru = ""
-    }
+    // en = "Curse"  // идентификатор экрана
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]{You enter the keep of %employer% and are ushered down corridors and into a darkened bedroom lit by candles. The whole room appears to be arranged as some kind of lover's nest, centered around a huge canopied bed, the largest you have ever seen. The side tables are arrayed with wine bottles and the floor sprinkled with rose petals. You begin to imagine what must have happened in this space, but your thoughts are cut off by a gruff voice from a large man in rich robes. %SPEECH_ON%Disgusting isn't it? A den of debauchery and heresy, in my own house! Performed by my own blood no less. I tried to raise my kin right, gave them all the opportunity in the world. How do they repay me? With hedonous acts that tarnish our good name! Can you believe the youth of today?%SPEECH_OFF% You shift in place, thinking of the best way to reply, but he continues. %SPEECH_ON%It's a disgrace. The sex and alcohol is not the worst of it though, the boy has terrible taste in prostitutes and fell in with witches.  Now they are saying he agreed to give up the town in exchange for some debaucherous act with the leader of the coven. Well I am not giving up the town my ancestors built up from dirt. You are to accompany him out to meet the leader, and 'negotiate' a new 'deal'.%SPEECH_OFF%   | Unusually your employer %protectee% meets you outside of town in a grove of trees.%SPEECH_ON%Thank the gods you came, I was worried my dad %employer% would see you first.  You see I have gotten in some trouble, and I would prefer to resolve it before he does, perhaps win back some respect. %SPEECH_OFF% You ask what kind of trouble. %SPEECH_ON%One night while out carousing, I met a group of women, the most beautiful i have ever seen. They looked at me from across the crowded inn, and we drunk and danced the night away, winding up in my room at the keep. There were five of them, and we were joking around playing games, the kind where you end up with fewer clothes and more alcohol. It sounds foolish now, but they were so suple and inviting. They offered to let me have my way with all of them, if I would offer them the keys to the town. I was so drunk and my manhood was so enraged, that I would offer anything for a chance to sleep with five gorgeous women at once. They danced and massaged, they did such unspeakable things to me, and to each other. It grew to a fever pitch, until at the very height of the moment as I climaxed, it all started to go wrong. The one who was atop me seemed to lose weight in an instant, her bosom shriveled and her skin fell in wrinkles, spotted and crusted. It was foul. Before I knew it, I was completely surrounded by the fetid stench of five disgusting old women. They cackled, with maddening glee. Then they held up the contract I had signed. %SPEECH_OFF%  The man looks deflated, and looks up at you pleadingly %SPEECH_ON%   I have to make this right. I am sure I can negotiate a better deal, perhaps plead with them for mercy. Will you accompany me out to see the coven? %SPEECH_OFF% }"
@@ -75593,12 +74065,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().start.List.push().text
-    {
-        // text = this.Contract.m.Dude.getName() + " suffers " + injury1.getNameOnly() + " and " + injury2.getNameOnly()
-        mode = "pattern"
-        en = "<this.Contract.m.Dude.getName()> suffers <injury1.getNameOnly()> and <injury2.getNameOnly()>"
-        ru = ""
-    }
+    // en = "<this.Contract.m.Dude.getName()> suffers <injury1.getNameOnly()> and <injury2.getNameOnly()>"  // ключ шаблона/цвета
     // context: legend_hunting_rock_unholds_contract.createScreens.m.Screens.push().start.Contract.m.Dude.worsenMood()
     {
         en = "Failed to drive off unholds all by himself"
@@ -75813,10 +74280,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.getResult.p.CombatID
-    {
-        en = "Stollwurms"
-        ru = ""
-    }
+    // en = "Stollwurms"  // внутренний ключ
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_41.png[/img]{You spot a merchant and his wagon trundling up the road. The rear of the wagon lifts upward and the caravan hand on the back is launched like a ragdoll. A streak of green slips behind the caravan and another goes to the side. The merchant turns and jumps into the wagon as stollwurms start their assault. These are no doubt the creatures you've been looking for. At your command, the %companyname% can rush forward before the caravan is destroyed.}"
@@ -76072,15 +74536,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_preemptive_beasts_contract.createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "Poachers1"
-        ru = ""
-    }
+    // en = "Poachers1"  // идентификатор экрана
     // context: legend_preemptive_beasts_contract.createStates.m.States.push().onTargetAttacked.Contract.setScreen()
-    {
-        en = "Humans"
-        ru = ""
-    }
+    // en = "Humans"  // идентификатор экрана
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{%employer% greets you with a worried expression on %their_employer% face.%SPEECH_ON%I'm glad you're here, sellsword. We've been receiving reports of dangerous beasts appearing around the outskirts of our town. A hunter followed their tracks back to their den.%SPEECH_OFF%You look around you, noticing the townsfolk going about their business completely oblivious to the precarious situation their lives are in.%SPEECH_ON%Thankfully, nothing terrible has happened... yet. With your help, we can make sure that it stays that way.%SPEECH_OFF% | %SPEECH_ON%Oi, sellsword! Come, quickly!%SPEECH_OFF%%employer% beckons to you, %their_employer% voice in hushed and hurried tones. You note the urgency in %their_employer% tone as you follow %them_employer% around an isolated corner. %They_employer% looks around agitatedly, as if to ensure you are alone. Preparing for the worst, you reach for your weapon - a move which immediately alarms %them_employer%.%SPEECH_ON%Stop! What are you doing?%SPEECH_OFF%You reply that you'd ask the same of them.%SPEECH_ON%I needed to speak with you in private. Now put that thing away before one of us gets hurt!%SPEECH_OFF%You raise an eyebrow as you rest your hand on the hilt of your weapon, wondering almost out loud just who exactly would be hurt. %employer% barely notices.%SPEECH_ON%Dangerous beasts have been spotted outside of town, and they have made a den nearby. Most folks in this town are blissfully unaware of it so far, and I would like to keep it that way. I want you to raid that den before they cause any trouble.%SPEECH_OFF% | You are greeted by %employer%, who cuts to the chase.%SPEECH_ON%A few days ago, some children claimed they heard strange sounds while they were playing near the edge of town. I had my guards investigate, and they came back saying they found monstrous tracks leading to a den outside town.%SPEECH_OFF%You turn to look at the guards. One of them is lazily leaning into a makeshift polearm in a manner that makes you fear for the safety of their right eye. Another is staring in awe at %randombrother%, dreamily confessing their desire to become a hero like %them_randombrother% someday. You refocus your attention on %employer%.%SPEECH_ON%Frankly, I wouldn't trust even my dog's life to any of my guards. I want you to head out to that den and kill these beasts before they cause any trouble for us, you hear?%SPEECH_OFF%Before %they_employer% could finish %their_employer% sentence, the guard who was resting against their polearm fell asleep standing, tipping over and stabbing the other guard who was fawning over %randombrother% in their left buttock. The %companyname% will never be left wanting for work in this town, it seems.}"
@@ -76211,10 +74669,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.getResult
-    {
-        en = "Poachers2"
-        ru = ""
-    }
+    // en = "Poachers2"  // внутренний ключ
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Leave it to the professionals."
@@ -76226,10 +74681,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start.Options.push().getResult
-    {
-        en = "Peddler1"
-        ru = ""
-    }
+    // en = "Peddler1"  // внутренний ключ
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]{The poachers grin as you hand over the crowns. They join your party}"
@@ -76270,15 +74722,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.getResult
-    {
-        en = "Peddler2"
-        ru = ""
-    }
+    // en = "Peddler2"  // внутренний ключ
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().Options.getResult
-    {
-        en = "Peddler3"
-        ru = ""
-    }
+    // en = "Peddler3"  // внутренний ключ
     // context: legend_preemptive_beasts_contract.createScreens.m.Screens.push().start
     {
         en = "{Say what you want about %peddler%, but %they_peddler% somehow managed to pull it off. You quickly pick the coins off the outstretched palms of the very confused-looking poachers before they change their minds. | As the befuddled-looking poachers hand over their precious crowns, you wonder why %peddler% even needed to turn to a life of mercenary work. | To the astonishment of everyone except %peddler%, the poachers hand over a bag of crowns and eagerly fall in line with the %companyname%.}"
@@ -76398,10 +74844,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_preemptive_beasts_contract.onPrepareVariables._vars.push()
-    {
-        en = "cut"
-        ru = ""
-    }
+    // en = "cut"  // внутренний ключ
     // context: legend_preemptive_beasts_contract.onPrepareVariables._vars.push()
     {
         en = "peddler"
@@ -76413,10 +74856,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_preemptive_beasts_contract.onPrepareVariables._vars.push()
-    {
-        en = "experthunter"
-        ru = ""
-    }
+    // en = "experthunter"  // внутренний ключ
     // context: legend_preemptive_beasts_contract.onPrepareVariables._vars.push()
     {
         en = "beasts"
@@ -76466,20 +74906,14 @@ local pairs = [
         ru = ""
     }
     // context: legend_spider_abductions_contract.createStates.m.States.push().update.Contract.setScreen()
-    {
-        en = "Nest1"
-        ru = ""
-    }
+    // en = "Nest1"  // идентификатор экрана
     // context: legend_spider_abductions_contract.createStates.m.States.push().onDestinationAttacked.onPlayerDeployment.villager.setName()
     {
         en = "Abducted Villager"
         ru = ""
     }
     // context: legend_spider_abductions_contract.createStates.m.States.push().onDestinationAttacked.onPlayerDeployment.entityTypes
-    {
-        en = "Egg"
-        ru = ""
-    }
+    // en = "Egg"  // внутренний ключ
     // context: legend_spider_abductions_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         // "Return with the rescued townsfolk to " + this.Contract.m.Home.getName()
@@ -76518,10 +74952,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.getResult
-    {
-        en = "Nest2"
-        ru = ""
-    }
+    // en = "Nest2"  // внутренний ключ
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{We'll come back later.}"
@@ -76538,10 +74969,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().ID
-    {
-        en = "Retreat"
-        ru = ""
-    }
+    // en = "Retreat"  // внутренний идентификатор
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().Text
     {
         en = "{%companyname% abandons the townsfolk to their doom.}"
@@ -76590,12 +75018,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start.List.push().text.format()
-    {
-        // text = format("You rescued %s out of %s Abducted Townsfolk", ::Const.UI.getColorized(survivorCount, survivorCount == 0 ? ::Const.UI.Color.NegativeEventValue : ::Const.UI.Color.PositiveEventValue), ::Const.UI.getColorized(this.Flags.get("NumAbductees"), ::Const.UI.Color.PositiveEventValue))
-        mode = "pattern"
-        en = "You rescued <::Const.UI.getColorized(survivorCount, ::Const.UI.Color.PositiveEventValue)> out of <::Const.UI.getColorized(this.Flags.get(NumAbductees), ::Const.UI.Color.PositiveEventValue)> Abducted Townsfolk"
-        ru = ""
-    }
+    // en = "You rescued <::Const.UI.getColorized(survivorCount, ::Const.UI.Color.PositiveEventValue)> out of <::Const.UI.getColorized(this.Flags.get(NumAbductees), ::Const.UI.Color.PositiveEventValue)> Abducted Townsfolk"  // ключ шаблона/цвета
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start
     {
         en = "{\n\nAs you leave the employer's chambers, the townsfolk you rescued gather around.%SPEECH_ON%They saved all of us! We thought we were all done for, but they kept us safe.\"\n\n\"And not a single one of us was left behind either!\"\n\n\"All shall hear of the %companyname%!\"\n\n\"Hear, hear!%SPEECH_OFF%}"
@@ -76622,12 +75045,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start.List.push().text.format()
-    {
-        // text = format("You rescued %s out of %s Abducted Townsfolk", ::Const.UI.getColorized(0, ::Const.UI.Color.NegativeEventValue), ::Const.UI.getColorized(this.Flags.get("NumAbductees"), ::Const.UI.Color.PositiveEventValue))
-        mode = "pattern"
-        en = "You rescued <::Const.UI.getColorized(0, ::Const.UI.Color.NegativeEventValue)> out of <::Const.UI.getColorized(this.Flags.get(NumAbductees), ::Const.UI.Color.PositiveEventValue)> Abducted Townsfolk"
-        ru = ""
-    }
+    // en = "You rescued <::Const.UI.getColorized(0, ::Const.UI.Color.NegativeEventValue)> out of <::Const.UI.getColorized(this.Flags.get(NumAbductees), ::Const.UI.Color.PositiveEventValue)> Abducted Townsfolk"  // ключ шаблона/цвета
     // context: legend_spider_abductions_contract.createScreens.m.Screens.push().start.List.push().text
     {
         // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]" + ::Math.round(this.Contract.m.Payment.getOnCompletion() * this.Contract.m.PaymentModifier) + "[/color] Crowns"
@@ -76742,10 +75160,7 @@ local pairs = [
     }
     // FILE: scripts\encounters\camp\legend_belly_dancer_dances_encounter.nut
     // context: legend_belly_dancer_dances_encounter.createScreens.m.Screens.push().ID
-    {
-        en = "Start"
-        ru = ""
-    }
+    // en = "Start"  // внутренний идентификатор
     // context: legend_belly_dancer_dances_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_39.png[/img]Sitting around the campfire with the rest of the company, your thoughts almost melt with the licking flames as you stare into the heap of glowing logs and bramble. Much of the company is equally transfixed as a quiet contemplation enthralls them to the flame and the thoughts of recent days. Suddenly, a shadow sucks you out of your trance and you look up to see %belly_dancer%, the company belly dancer circling the flame, foot sweeping the ground between the company and the object of their focus. By design perhaps, most of the company has turned their focus to the southern woman, who with delicate yet deliberate movements is clearing a circle around the fire, kicking loose stones and outstretched legs to form a clear patch of earth. Sufficiently intrigued, the company obliges, pulling back and making space for the mysterious singer-dancer.\n\nHer stage now cleared and a suitably receptive audience acquired, the belly dancer begins her show, leading with a low chant and a slow, rhythmic dance. She methodically circles the flame, casting shadows that creep onto and past each member of the company as her chant becomes a gentle song you can't understand, although it stirs a sense of loss and longing within you. After a few moments of this, you think the belly dancer is almost done, but a sudden explosion in energy dispels such thoughts: her gentle circling of the flame has erupted into movements you can only describe as leaps as she repeatedly clears the flame in single, graceful movements. The awe of the company is clear- equal part impressed by her musical cadence and concerned that one wrong step would plunge her into the flames. As though playing into the fears of her crowd, %belly_dancer% edges closer to the flame, twirling and spinning in such elegant twists that she appeared as one with the flame itself, bursting forth from it to plaster shadows across the company, now thoroughly rapt by her dangerous and haunting performance. \n\nJust as you thought the dancer had in fact become the very flames she courted, a sudden wave of dust cakes the flame and tempers the raging storm within. A single movement signalled both the end of her dance and the flame's dominant presence before the company. With a simple bow and smile, the resplendent dancer thanks you for the company, and wishes everyone a good night. The crackling of the now subdued flame captures the mood well, with much of the company slack-jawed at the touching performance they just witnessed. Some take it as a good cue to leave for sleep, others remain by the fire, stunned into a new contemplation. Beside them, embers crack, and the fire begins to whisper back to life."
@@ -76865,10 +75280,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_bros_cure_traumatized_encounter.onPrepareVariables._vars.push()
-    {
-        en = "traumatized"
-        ru = ""
-    }
+    // en = "traumatized"  // внутренний ключ
     // FILE: scripts\encounters\camp\legend_ironmonger_offends_blacksmith_encounter.nut
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Text
     {
@@ -76953,15 +75365,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.onPrepareVariables._vars.push()
-    {
-        en = "blacksmith"
-        ru = ""
-    }
+    // en = "blacksmith"  // внутренний ключ
     // context: legend_ironmonger_offends_blacksmith_encounter.onPrepareVariables._vars.push()
-    {
-        en = "ironmonger"
-        ru = ""
-    }
+    // en = "ironmonger"  // внутренний ключ
     // FILE: scripts\encounters\camp\legend_killer_scares_noble_encounter.nut
     // context: legend_killer_scares_noble_encounter.::inherit().createScreens.m.Screens.push().Text
     {
@@ -77040,10 +75446,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_nomad_remembers_past_encounter.::inherit().onPrepareVariables._vars.push()
-    {
-        en = "nomad"
-        ru = ""
-    }
+    // en = "nomad"  // внутренний ключ
     // FILE: scripts\encounters\camp\legend_recruitment_druid_camp_encounter.nut
     // context: legend_recruitment_druid_camp_encounter.createScreens.m.Screens.push().Title
     {
@@ -77109,10 +75512,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_vala_crafts_staff_encounter.onPrepareVariables._vars.push()
-    {
-        en = "vala"
-        ru = ""
-    }
+    // en = "vala"  // внутренний ключ
     // FILE: scripts\encounters\encounter.nut
     // context: encounter.buildText.vars
     {
@@ -77432,11 +75832,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Options.getResult
-    {
-        // getResult = @(_event) ::Math.rand(0, 3) != 0 ? "Succeeded": "Failed"
-        en = "Failed"
-        ru = ""
-    }
+    // en = "Failed"  // идентификатор экрана
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "No, I want everyone on their best behavior tonight."
@@ -77905,10 +76301,7 @@ local pairs = [
     }
     // FILE: scripts\entity\tactical\enemies\legend_demon_alp.nut
     // context: legend_demon_alp.create.m.Flags.add()
-    {
-        en = "demon"
-        ru = ""
-    }
+    // en = "demon"  // внутренняя строка (v19)
     // context: legend_demon_alp.generateCorpse.corpse.CorpseName
     {
         // corpse.CorpseName = "A " + this.getName();
@@ -77918,12 +76311,7 @@ local pairs = [
     }
     // FILE: scripts\entity\tactical\enemies\legend_demon_hound.nut
     // context: legend_demon_hound.teleport.::logDebug()
-    {
-        // ::logDebug("legend_demon_hound: " + this.getName() + " was still being moved after 20 retries (involuntary: " + (this.m.CurrentMovementType == ::Const.Tactical.MovementType.Involuntary) + ", travelling: " + ::Tactical.getNavigator().isTravelling(this) + "), teleporting anyway");
-        mode = "pattern"
-        en = "legend_demon_hound: <this.getName()> was still being moved after 20 retries (involuntary: <this.m.CurrentMovementType==::Const.Tactical.MovementType.Involuntary>, travelling: <::Tactical.getNavigator().isTravelling(this)>), teleporting anyway"
-        ru = ""
-    }
+    // en = "legend_demon_hound: <this.getName()> was still being moved after 20 retries (involuntary: <this.m.CurrentMovementType==::Const.Tactical.MovementType.Involuntary>, travelling: <::Tactical.getNavigator().isTravelling(this)>), teleporting anyway"  // отладочный лог
     // FILE: scripts\entity\tactical\enemies\legend_goblin_direwolf_rider.nut
     // context: legend_goblin_direwolf_rider.spawnDeadWolf.corpse.CorpseName
     {
@@ -78146,10 +76534,7 @@ local pairs = [
     }
     // FILE: scripts\entity\world\camp\buildings\barber_building.nut
     // context: barber_building.create.m.Slot
-    {
-        en = "barber"
-        ru = ""
-    }
+    // en = "barber"  // внутренний ключ
     // context: barber_building.create.m.Description
     {
         en = "Customize the appearance of the mercenaries in the company."
@@ -78167,10 +76552,7 @@ local pairs = [
         ru = ""
     }
     // context: commander_building.getLevel
-    {
-        en = "full"
-        ru = ""
-    }
+    // en = "full"  // внутренняя строка (v19)
     // context: commander_building.getDescription
     {
         en = "Take care of your company needs while campaigning. Assign brothers to work in tents. Every tent action requires time and is only performed while camping unless stated otherwise. Tents can be upgraded in the retinue screen."
@@ -78178,10 +76560,7 @@ local pairs = [
     }
     // FILE: scripts\entity\world\camp\buildings\crafting_building.nut
     // context: crafting_building.create.m.Slot
-    {
-        en = "craft"
-        ru = ""
-    }
+    // en = "craft"  // внутренний ключ
     // context: crafting_building.create.m.Description
     {
         en = "Craft items"
@@ -78204,10 +76583,7 @@ local pairs = [
         ru = ""
     }
     // context: enchanter_building.create.m.Slot
-    {
-        en = "enchant"
-        ru = ""
-    }
+    // en = "enchant"  // внутренний ключ
     // context: enchanter_building.create.m.Description
     {
         en = "Oooo.. Pretty glowing things..."
@@ -78220,10 +76596,7 @@ local pairs = [
     }
     // FILE: scripts\entity\world\camp\buildings\fletcher_building.nut
     // context: fletcher_building.create.m.Slot
-    {
-        en = "fletch"
-        ru = ""
-    }
+    // en = "fletch"  // внутренний ключ
     // context: fletcher_building.create.m.Description
     {
         en = "Make some ammo"
@@ -78314,10 +76687,7 @@ local pairs = [
     }
     // FILE: scripts\entity\world\camp\buildings\gatherer_building.nut
     // context: gatherer_building.create.m.Slot
-    {
-        en = "gather"
-        ru = ""
-    }
+    // en = "gather"  // внутренний ключ
     // context: gatherer_building.create.m.Name
     {
         en = "Supply Tent"
@@ -78429,10 +76799,7 @@ local pairs = [
     }
     // FILE: scripts\entity\world\camp\buildings\healer_building.nut
     // context: healer_building.create.m.Slot
-    {
-        en = "heal"
-        ru = ""
-    }
+    // en = "heal"  // внутренний ключ
     // context: healer_building.create.m.Description
     {
         en = "Place brothers in reserves in order to heal from wounds."
@@ -78573,10 +76940,7 @@ local pairs = [
     }
     // FILE: scripts\entity\world\camp\buildings\painter_building.nut
     // context: painter_building.create.m.Slot
-    {
-        en = "painter"
-        ru = ""
-    }
+    // en = "painter"  // внутренний ключ
     // context: painter_building.create.m.Name
     {
         en = "Painting Tent"
@@ -78604,10 +76968,7 @@ local pairs = [
     }
     // FILE: scripts\entity\world\camp\buildings\repair_building.nut
     // context: repair_building.create.m.Slot
-    {
-        en = "repair"
-        ru = ""
-    }
+    // en = "repair"  // внутренний ключ
     // context: repair_building.create.m.Name
     {
         en = "Repair Tent"
@@ -78684,10 +77045,7 @@ local pairs = [
     }
     // FILE: scripts\entity\world\camp\buildings\rest_building.nut
     // context: rest_building.create.m.Slot
-    {
-        en = "rest"
-        ru = ""
-    }
+    // en = "rest"  // внутренний ключ
     // context: rest_building.create.m.Name
     {
         en = "Rest"
@@ -78878,10 +77236,7 @@ local pairs = [
     }
     // FILE: scripts\entity\world\camp\buildings\scout_building.nut
     // context: scout_building.create.m.Slot
-    {
-        en = "scout"
-        ru = ""
-    }
+    // en = "scout"  // внутренний ключ
     // context: scout_building.create.m.Name
     {
         en = "Patrol Station"
@@ -79075,10 +77430,7 @@ local pairs = [
         ru = ""
     }
     // context: training_building.create.m.Slot
-    {
-        en = "train"
-        ru = ""
-    }
+    // en = "train"  // внутренний ключ
     // context: training_building.create.m.Name
     {
         en = "Training Grounds"
@@ -79222,10 +77574,7 @@ local pairs = [
         ru = ""
     }
     // context: training_building.getBonus.::logDebug()
-    {
-        en = "Intensive training attribute selection bug, please report it."
-        ru = ""
-    }
+    // en = "Intensive training attribute selection bug, please report it."  // отладочный лог
     // context: training_building.getBonus.m.Results.push().Text
     {
         // Text = bro.getName() + " completed the training course and gained [color=%positiveEvent%]1[/color] " + text + ", Perk Point and " + ::Legends.Text.colorizeAndPluralize(::Legends.Traits.get(bro, traitConst).getName(), "positiveEvent")
@@ -85849,10 +84198,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_ardent_admirer_event.onPrepareVariables._vars.push()
-    {
-        en = "gunner"
-        ru = ""
-    }
+    // en = "gunner"  // внутренний ключ
     // FILE: scripts\events\events\legends\legend_ars_moriendi_event.nut
     // context: legend_ars_moriendi_event.create.m.Screens.push().Text
     {
@@ -86096,12 +84442,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_barbarian_vs_shieldmaiden.create.m.Screens.push().start.entry.::Legends.EventList.changeMood()
-    {
-        // local entry = ::Legends.EventList.changeMood(_event.m.Barbarian, -0.5, "Overpowered by " + _event.m.Barbarian.getName());
-        mode = "pattern"
-        en = "Overpowered by <_event.m.Barbarian.getName()>"
-        ru = ""
-    }
+    // en = "Overpowered by <_event.m.Barbarian.getName()>"  // ключ шаблона/цвета
     // context: legend_barbarian_vs_shieldmaiden.onPrepareVariables._vars.push()
     {
         en = "barbarian"
@@ -86332,10 +84673,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_butcher_vs_donkey.onPrepareVariables._vars.push()
-    {
-        en = "donkey"
-        ru = ""
-    }
+    // en = "donkey"  // внутренний ключ
     // context: legend_butcher_vs_donkey.onPrepareVariables._vars.push()
     {
         en = "butcher"
@@ -86370,10 +84708,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_cannibal_corrupts_butcher.onPrepareVariables._vars.push()
-    {
-        en = "cannibal"
-        ru = ""
-    }
+    // en = "cannibal"  // внутренний ключ
     // FILE: scripts\events\events\legends\legend_cannibal_eats_part_of_brother.nut
     // context: legend_cannibal_eats_part_of_brother.create.m.Title
     {
@@ -86410,10 +84745,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_cannibal_eats_part_of_brother.onPrepareVariables._vars.push()
-    {
-        en = "dinner"
-        ru = ""
-    }
+    // en = "dinner"  // внутренний ключ
     // FILE: scripts\events\events\legends\legend_cannibal_recruitment.nut
     // context: legend_cannibal_recruitment.create.m.Title
     {
@@ -86664,15 +84996,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_falconflies_event.onPrepareVariables._vars.push()
-    {
-        en = "falconhandler"
-        ru = ""
-    }
+    // en = "falconhandler"  // внутренний ключ
     // context: legend_falconflies_event.onPrepareVariables._vars.push()
-    {
-        en = "falcon"
-        ru = ""
-    }
+    // en = "falcon"  // внутренний ключ
     // FILE: scripts\events\events\legends\legend_fear_nobles_event.nut
     // context: legend_fear_nobles_event.create.m.Screens.push().Text
     {
@@ -87036,10 +85362,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_inventor_prosthetic_ear.onPrepareVariables._vars.push()
-    {
-        en = "nofoot"
-        ru = ""
-    }
+    // en = "nofoot"  // внутренний ключ
     // FILE: scripts\events\events\legends\legend_inventor_prosthetic_eye.nut
     // context: legend_inventor_prosthetic_eye.create.m.Screens.push().Text
     {
@@ -87072,12 +85395,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_inventor_prosthetic_eye.create.m.Screens.push().start.trait.::Legends.Traits.grant().List.push().text
-    {
-        // text = _event.m.Noeye.m.Name + " receives a " + _trait.m.Name
-        mode = "pattern"
-        en = "<_event.m.Noeye.m.Name> receives a <_trait.m.Name>"
-        ru = ""
-    }
+    // en = "<_event.m.Noeye.m.Name> receives a <_trait.m.Name>"  // ключ шаблона/цвета
     // context: legend_inventor_prosthetic_eye.create.m.Screens.push().start.List.push().text
     {
         // text = _event.m.Noeye.m.Name + " no longer has a " + missing_eye_bye.m.Name
@@ -87086,12 +85404,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_inventor_prosthetic_eye.create.m.Screens.push().start._event.m.Inventor.improveMood()
-    {
-        // _event.m.Inventor.improveMood(2.0, "Created a " + trait.m.Name + " for " + _event.m.Noeye.m.Name);
-        mode = "pattern"
-        en = "Created a <trait.m.Name> for <_event.m.Noeye.m.Name>"
-        ru = ""
-    }
+    // en = "Created a <trait.m.Name> for <_event.m.Noeye.m.Name>"  // ключ шаблона/цвета
     // context: legend_inventor_prosthetic_eye.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_inventor_general.png[/img]%inventor% runs off and starts working on.. whatever it is, so you lean back and let the resting begin. An hour or so passes by before %inventor% comes back, dragging %noeye% behind him.%SPEECH_ON%It's completed, captain. Watch.%SPEECH_OFF%The enthusiastic inventor faces %noeye%, tells him to lift his head up and then proceeds to stick something into his eye.%SPEECH_ON%Look at him! It fits perfectly. This new eye of his will sure--%SPEECH_OFF%He gets interrupted by %noeye% who screams out in pain as he falls to the ground, bleeding heavily from his eye.%SPEECH_ON%Oh.. I.. seem to have miscalculated. No worries, I'm sure he'll be fine!%SPEECH_OFF%The inventor slinks away out of sight as %noeye% goes silent, drifting into unconsciousness."
@@ -87127,10 +85440,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_inventor_prosthetic_eye.onPrepareVariables._vars.push()
-    {
-        en = "noeye"
-        ru = ""
-    }
+    // en = "noeye"  // внутренний ключ
     // FILE: scripts\events\events\legends\legend_inventor_prosthetic_finger.nut
     // context: legend_inventor_prosthetic_finger.create.m.Screens.push().Text
     {
@@ -87250,12 +85560,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_inventor_prosthetic_hand.create.m.Screens.push().start.trait.::Legends.Traits.grant().List.push().text
-    {
-        // text = _event.m.Nohand.m.Name + " receives a " + _trait.m.Name
-        mode = "pattern"
-        en = "<_event.m.Nohand.m.Name> receives a <_trait.m.Name>"
-        ru = ""
-    }
+    // en = "<_event.m.Nohand.m.Name> receives a <_trait.m.Name>"  // ключ шаблона/цвета
     // context: legend_inventor_prosthetic_hand.create.m.Screens.push().start.List.push().text
     {
         // text = _event.m.Nohand.m.Name + " no longer has a " + missing_hand_bye.m.Name
@@ -87264,12 +85569,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_inventor_prosthetic_hand.create.m.Screens.push().start._event.m.Inventor.improveMood()
-    {
-        // _event.m.Inventor.improveMood(2.0, "Created a " + trait.m.Name + " for " + _event.m.Nohand.m.Name);
-        mode = "pattern"
-        en = "Created a <trait.m.Name> for <_event.m.Nohand.m.Name>"
-        ru = ""
-    }
+    // en = "Created a <trait.m.Name> for <_event.m.Nohand.m.Name>"  // ключ шаблона/цвета
     // context: legend_inventor_prosthetic_hand.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_inventor_general.png[/img]You tell %inventor% that the %companyname% has no resources to spare for such things at this time. The inventor lowers his head and lets out a sigh.%SPEECH_ON%I understand. Perhaps later, then. I'll be around.%SPEECH_OFF%"
@@ -87281,10 +85581,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_inventor_prosthetic_hand.onPrepareVariables._vars.push()
-    {
-        en = "nohand"
-        ru = ""
-    }
+    // en = "nohand"  // внутренний ключ
     // FILE: scripts\events\events\legends\legend_inventor_prosthetic_leg.nut
     // context: legend_inventor_prosthetic_leg.create.m.Screens.push().Text
     {
@@ -87475,10 +85772,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_muladi_trials1_event.onPrepareVariables._vars.push()
-    {
-        en = "muladi"
-        ru = ""
-    }
+    // en = "muladi"  // внутренний ключ
     // FILE: scripts\events\events\legends\legend_muladi_trials2_event.nut
     // context: legend_muladi_trials2_event.create.m.Title
     {
@@ -87736,17 +86030,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_northmen_forest_ambush_event.create.m.Screens.push().Options.getResult
-    {
-        // getResult = @(_event) ::Math.rand(1, 100) <= 65 ? "Lightpatrol" : "Heavypatrol"
-        en = "Lightpatrol"
-        ru = ""
-    }
+    // en = "Lightpatrol"  // идентификатор экрана
     // context: legend_northmen_forest_ambush_event.create.m.Screens.push().Options.getResult
-    {
-        // getResult = @(_event) ::Math.rand(1, 100) <= 65 ? "Lightpatrol" : "Heavypatrol"
-        en = "Heavypatrol"
-        ru = ""
-    }
+    // en = "Heavypatrol"  // идентификатор экрана
     // context: legend_northmen_forest_ambush_event.create.m.Screens.push().start.Options.push().Text
     {
         en = "{Our barbarian, %barbarian% wants to talk to them.}"
@@ -87843,10 +86129,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_northmen_forest_ambush_event.onPrepareVariables._vars.push()
-    {
-        en = "masterarcher"
-        ru = ""
-    }
+    // en = "masterarcher"  // внутренний ключ
     // context: legend_northmen_forest_ambush_event.onPrepareVariables._vars.push()
     {
         en = "assassin"
@@ -88061,15 +86344,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_rat_bite_event.onPrepareVariables._vars.push()
-    {
-        en = "ratman"
-        ru = ""
-    }
+    // en = "ratman"  // внутренний ключ
     // context: legend_rat_bite_event.onPrepareVariables._vars.push()
-    {
-        en = "bitten"
-        ru = ""
-    }
+    // en = "bitten"  // внутренний ключ
     // FILE: scripts\events\events\legends\legend_sighthoundtracks_event.nut
     // context: legend_sighthoundtracks_event.create.m.Screens.push().Text
     {
@@ -88177,10 +86454,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_swordmaster_fav_enemy_event.create.m.Screens.push().start.Options.push().getResult
-    {
-        en = "N"
-        ru = ""
-    }
+    // en = "N"  // идентификатор экрана
     // context: legend_swordmaster_fav_enemy_event.create.m.Screens.push().start.Options.push().Text
     {
         en = "Leave %them_enemy% alone. Slaughtering a %child_enemy% wont bring us any fame."
@@ -88507,15 +86781,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_warrior_vs_footsoldier_event.onPrepareVariables._vars.push()
-    {
-        en = "noble1h"
-        ru = ""
-    }
+    // en = "noble1h"  // внутренний ключ
     // context: legend_warrior_vs_footsoldier_event.onPrepareVariables._vars.push()
-    {
-        en = "noble2h"
-        ru = ""
-    }
+    // en = "noble2h"  // внутренний ключ
     // FILE: scripts\events\events\legends\legend_wolfhunts_event.nut
     // context: legend_wolfhunts_event.create.m.Screens.push().Text
     {
@@ -88729,10 +86997,7 @@ local pairs = [
         ru = ""
     }
     // context: legends_minstrel_and_troubador_event.onPrepareVariables._vars.push()
-    {
-        en = "troubador"
-        ru = ""
-    }
+    // en = "troubador"  // внутренний ключ
     // FILE: scripts\events\events\legends\legends_nomads_convert_slave_event.nut
     // context: legends_nomads_convert_slave_event.create.m.Screens.push().Text
     {
@@ -88994,10 +87259,7 @@ local pairs = [
         ru = ""
     }
     // context: legends_troubadour_and_juggler_event.onPrepareVariables._vars.push()
-    {
-        en = "troubadour"
-        ru = ""
-    }
+    // en = "troubadour"  // внутренний ключ
     // FILE: scripts\events\events\legends\location\legend_mummy_enter_event.nut
     // context: legend_mummy_enter_event.create.m.Screens.push().Text
     {
@@ -89035,10 +87297,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Options.getResult.p.CombatID
-    {
-        en = "Mastaba"
-        ru = ""
-    }
+    // en = "Mastaba"  // внутренний ключ
     // context: legend_mummy_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_89.png[/img]{The ancient queen crumbles to ash before you, leaving nothing left in the chamber but sand.}"
@@ -89136,10 +87395,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult._event.registerToShowAfterCombat()
-    {
-        en = "null"
-        ru = ""
-    }
+    // en = "null"  // внутренняя строка (v19)
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Tell me of the Gauntlet instead"
@@ -89176,20 +87432,14 @@ local pairs = [
         ru = ""
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().ID
-    {
-        en = "F2"
-        ru = ""
-    }
+    // en = "F2"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{After the battle you are led to the warrior hall where you are congratulated by the other warriors. A tournament official congratulates you on a round well fought and offers you a choice to keep going with the Gauntlet or take your prize}"
         ru = ""
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
-    {
-        en = "G2"
-        ru = ""
-    }
+    // en = "G2"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{Having completed the Melee you are led as champions from the field. Artemisia personally brings you a chest full of your rewards and walks you out to the door. %SPEECH_ON%What an excellent performance, I do hope we see you again soon! Take your rest well weary warrior, you have earned your place in these halls.%SPEECH_OFF%}"
@@ -89213,10 +87463,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().ID
-    {
-        en = "G3"
-        ru = ""
-    }
+    // en = "G3"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{The attendant guides you to a tournament official who checks a large ledger of fight results.  %SPEECH_ON% Ah yes, here you are. The %companyname%, took part in a small Show Match. Here is your reward.%SPEECH_OFF% The official hands a pouch to you, and the attendant leads you back out through the main door of the tournament.}"
@@ -89278,20 +87525,14 @@ local pairs = [
         ru = ""
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
-    {
-        en = "J2"
-        ru = ""
-    }
+    // en = "J2"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Just choose for me."
         ru = ""
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult._event.registerToShowAfterCombat()
-    {
-        en = "J3"
-        ru = ""
-    }
+    // en = "J3"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "I'd prefer to return to Artemisia."
@@ -89313,10 +87554,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
-    {
-        en = "M"
-        ru = ""
-    }
+    // en = "M"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "I'd prefer to return to Artemisia"
@@ -89433,10 +87671,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
-    {
-        en = "O"
-        ru = ""
-    }
+    // en = "O"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Outlaws"
@@ -89493,10 +87728,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_tournament_enter_event.selectFight.p.CombatID
-    {
-        en = "Legend Tournament"
-        ru = ""
-    }
+    // en = "Legend Tournament"  // внутренний ключ
     // context: legend_tournament_enter_event.onPrepareVariables._vars.push()
     {
         en = "veteran"
@@ -89504,10 +87736,7 @@ local pairs = [
     }
     // FILE: scripts\events\events\legends\scenario\escaped_slaves\legend_destroyed_caravan_event.nut
     // context: legend_destroyed_caravan_event.create.m.Screens.push().ID
-    {
-        en = "South"
-        ru = ""
-    }
+    // en = "South"  // идентификатор экрана
     // context: legend_destroyed_caravan_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_159.png[/img]A caravan stands unmoving on the horizon ahead. As you approach, the reason for its stillness becomes clear - the wagon is a wreck. The pack beast has been gored and the corpses of several caravan hands lie strewn about. Heads, arms, and legs are missing in uneven measure, some seemingly taken by sword swings, others ripped off by the mouth or claws of some creature. The nearby body of a hyena points to the canines as possible culprits, but looking at the wounds you can't help but feel something more deadly caused this.\n\nWhatever the case, you can hardly afford to waste this opportunity. You order the company to gather everything of use from the wagon and pack it up."
@@ -89519,10 +87748,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_destroyed_caravan_event.create.m.Screens.push().ID
-    {
-        en = "Midland"
-        ru = ""
-    }
+    // en = "Midland"  // идентификатор экрана
     // context: legend_destroyed_caravan_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_56.png[/img]There are many dangers that await travelers on the road, but the caravan before you may well have encountered all of them at once. The pack beasts have been slaughtered, the wagons splintered into uselessness, and the guards' corpses litter the mud. Behind one of the carts lies a dead direwolf, suggesting a pack of the beasts attacked, but that doesn't explain the level of destruction before you.\n\nYou tell the company to gather what they can and move on. Whatever happened here, you don't want to wait for it to come back and find you, too."
@@ -89534,10 +87760,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_destroyed_caravan_event.create.m.Screens.push().ID
-    {
-        en = "North"
-        ru = ""
-    }
+    // en = "North"  // идентификатор экрана
     // context: legend_destroyed_caravan_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_113.png[/img]An unhold squats dead upon the path, a crude weapon's handle jutting out of its skull and half of a cart clenched in its fist. The other half of the cart lies shattered on the path, along with several bodies. You sift through the corpses and find that a couple belong to the northern barbarians. That explains who killed the unhold, but little else.\n\nNo sense trying to piece together a mystery only the dead can solve. You order the company to loot what they can and keep moving."
@@ -89926,15 +88149,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_pursuer_ambush_event.onPrepareVariables._vars.push()
-    {
-        en = "nemesiscityname"
-        ru = ""
-    }
+    // en = "nemesiscityname"  // ключ шаблона/цвета
     // context: legend_pursuer_ambush_event.onPrepareVariables._vars.push()
-    {
-        en = "nemesisviziername"
-        ru = ""
-    }
+    // en = "nemesisviziername"  // ключ шаблона/цвета
     // FILE: scripts\events\events\legends\scenario\escaped_slaves\legend_slave_finds_company_event.nut
     // context: legend_slave_finds_company_event.create.m.Screens.push().Text
     {
@@ -89998,10 +88215,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_slave_recovers_event.onPrepareVariables._vars.push()
-    {
-        en = "recovered"
-        ru = ""
-    }
+    // en = "recovered"  // внутренний ключ
     // FILE: scripts\events\events\legends\scenario\escaped_slaves\legend_slaves_vs_soldiers_event.nut
     // context: legend_slaves_vs_soldiers_event.create.m.Screens.push().Text
     {
@@ -90086,10 +88300,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_beggar_intro_event.onPrepareVariables._vars.push()
-    {
-        en = "enemynoble"
-        ru = ""
-    }
+    // en = "enemynoble"  // внутренний ключ
     // FILE: scripts\events\events\legends\scenario\legend_berserker_intro_event.nut
     // context: legend_berserker_intro_event.create.m.Screens.push().Text
     {
@@ -90170,15 +88381,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_escaped_slaves_intro_event.onPrepareVariables._vars.push()
-    {
-        en = "vizierfullname"
-        ru = ""
-    }
+    // en = "vizierfullname"  // внутренний ключ
     // context: legend_escaped_slaves_intro_event.onPrepareVariables._vars.push()
-    {
-        en = "viziershortname"
-        ru = ""
-    }
+    // en = "viziershortname"  // внутренний ключ
     // FILE: scripts\events\events\legends\scenario\legend_inquisition_intro_event.nut
     // context: legend_inquisition_intro_event.create.m.Screens.push().Text
     {
@@ -90231,25 +88436,13 @@ local pairs = [
         ru = ""
     }
     // context: legend_party_intro_event.onPrepareVariables._vars.push()
-    {
-        en = "bro3"
-        ru = ""
-    }
+    // en = "bro3"  // внутренний ключ
     // context: legend_party_intro_event.onPrepareVariables._vars.push()
-    {
-        en = "bro4"
-        ru = ""
-    }
+    // en = "bro4"  // внутренний ключ
     // context: legend_party_intro_event.onPrepareVariables._vars.push()
-    {
-        en = "bro5"
-        ru = ""
-    }
+    // en = "bro5"  // внутренний ключ
     // context: legend_party_intro_event.onPrepareVariables._vars.push()
-    {
-        en = "bro6"
-        ru = ""
-    }
+    // en = "bro6"  // внутренний ключ
     // FILE: scripts\events\events\legends\scenario\legend_random_3_intro_event.nut
     // context: legend_random_3_intro_event.create.m.Screens.push().Text
     {
@@ -91295,10 +89488,7 @@ local pairs = [
         ru = ""
     }
     // context: legends_retinue_brother_lost.onPrepareVariables._vars.push()
-    {
-        en = "a few"
-        ru = ""
-    }
+    // en = "a few"  // внутренний ключ
     // context: legends_retinue_brother_lost.onPrepareVariables
     {
         // followers += follower.getLinkedBro() == null ? "Unknown" : follower.getLinkedBro().getName();
@@ -91306,10 +89496,7 @@ local pairs = [
         ru = ""
     }
     // context: legends_retinue_brother_lost.onPrepareVariables._vars.push()
-    {
-        en = "bronames"
-        ru = ""
-    }
+    // en = "bronames"  // внутренний ключ
     // FILE: scripts\events\events\special\camp_completed_event.nut
     // context: camp_completed_event.create.m.Title
     {
@@ -91470,12 +89657,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_named_glove.onEquip.setName()
-    {
-        // this.setName(this.getArmor().getContainer().getActor().getName() + "\'s ");
-        mode = "pattern"
-        en = "<this.getArmor().getContainer().getActor().getName()>'s "
-        ru = ""
-    }
+    // en = "<this.getArmor().getContainer().getActor().getName()>'s "  // ключ шаблона/цвета
     // FILE: scripts\items\accessory\gloves\legend_spiked_gauntlets_item.nut
     // context: legend_spiked_gauntlets_item.create.m.Name
     {
@@ -93522,19 +91704,9 @@ local pairs = [
         ru = ""
     }
     // context: legend_armor.makeName.NAME
-    {
-        // NAME = this.getUpgrade(1).getName() + " on " + this.getName();
-        mode = "pattern"
-        en = "<this.getUpgrade(1).getName()> on <this.getName()>"
-        ru = ""
-    }
+    // en = "<this.getUpgrade(1).getName()> on <this.getName()>"  // ключ шаблона/цвета
     // context: legend_armor.makeName.NAME
-    {
-        // NAME = this.getUpgrade(1).getName() + " on " + this.getUpgrade(0).getName();
-        mode = "pattern"
-        en = "<this.getUpgrade(1).getName()> on <this.getUpgrade(0).getName()>"
-        ru = ""
-    }
+    // en = "<this.getUpgrade(1).getName()> on <this.getUpgrade(0).getName()>"  // ключ шаблона/цвета
     // context: legend_armor.makeName.NAME
     {
         // NAME = "[color=" + ::Const.UI.Color.RuneColor + "] (Runed)[/color]" + NAME;
@@ -93693,12 +91865,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_armor_upgrade.getArmorTooltip._result.push().text
-    {
-        // text = "Armor: " + this.getConditionMax()
-        mode = "pattern"
-        en = "Armor: <this.getConditionMax()>"
-        ru = ""
-    }
+    // en = "Armor: <this.getConditionMax()>"  // ключ шаблона/цвета
     // context: legend_armor_upgrade.getCompareTooltip.result.push().text.::Legends.Text.highlightForLightBackground()
     {
         // text = ::Legends.Text.highlightForLightBackground("Currently equipped:\n%_item%"),
@@ -93707,33 +91874,15 @@ local pairs = [
         ru = ""
     }
     // context: legend_armor_upgrade.updateAppearance.key
-    {
-        en = "Chain"
-        ru = ""
-    }
+    // en = "Chain"  // внутренний ключ
     // context: legend_armor_upgrade.updateAppearance.key
-    {
-        en = "Plate"
-        ru = ""
-    }
+    // en = "Plate"  // внутренний ключ
     // context: legend_armor_upgrade.updateAppearance.key
-    {
-        en = "Upgrade"
-        ru = ""
-    }
+    // en = "Upgrade"  // внутренний ключ
     // context: legend_armor_upgrade.updateAppearance.s
-    {
-        // local s = hasFrontSprite ? "Back" : "";
-        en = "Back"
-        ru = ""
-    }
+    // en = "Back"  // внутренний ключ
     // context: legend_armor_upgrade.updateAppearance
-    {
-        // _app[p + "Front"] = frontSprite;
-        mode = "pattern"
-        en = "<p>Front"
-        ru = ""
-    }
+    // en = "<p>Front"  // внутренний ключ
     // context: legend_armor_upgrade.updateAppearance
     {
         // _app["Corpse" + p + "Front"] = frontSpriteCorpse;
@@ -94299,27 +92448,13 @@ local pairs = [
         ru = ""
     }
     // context: legend_helmet_upgrade.updateAppearance.key
-    {
-        en = "Helm"
-        ru = ""
-    }
+    // en = "Helm"  // внутренний ключ
     // context: legend_helmet_upgrade.updateAppearance.key
-    {
-        en = "Top"
-        ru = ""
-    }
+    // en = "Top"  // внутренний ключ
     // context: legend_helmet_upgrade.updateAppearance.key
-    {
-        en = "Vanity2"
-        ru = ""
-    }
+    // en = "Vanity2"  // внутренний ключ
     // context: legend_helmet_upgrade.updateAppearance.lower
-    {
-        // local lower = "HelmetLayer" + key + "Lower";
-        mode = "pattern"
-        en = "HelmetLayer<key>Lower"
-        ru = ""
-    }
+    // en = "HelmetLayer<key>Lower"  // внутренняя строка (v19)
     // context: legend_helmet_upgrade.updateAppearance
     {
         // _app[normal + "Corpse"] = this.m.Lower ? "" : spriteCorpse;
@@ -94707,10 +92842,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_horse_caparison.create.m.Variants
-    {
-        en = "blue"
-        ru = ""
-    }
+    // en = "blue"  // внутренний ключ
     // FILE: scripts\items\legend_horse_helmets\legend_horse_bridle.nut
     // context: legend_horse_bridle.create.m.Name
     {
@@ -95924,10 +94056,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_skill_book.::inherit().onUse.::World.State.m.CharacterScreen.m.JSHandle.asyncCall().::Legends.tooltip()
-    {
-        en = "group"
-        ru = ""
-    }
+    // en = "group"  // внутренний ключ
     // FILE: scripts\items\misc\legend_skin_ghoul_skin_item.nut
     // context: legend_skin_ghoul_skin_item.create.m.Name
     {
@@ -98186,16 +96315,10 @@ local pairs = [
     }
     // FILE: scripts\scenarios\tactical\legend_scenario_basilisks.nut
     // context: legend_scenario_basilisks.generate.logDebug()
-    {
-        en = "ScenarioDefendTheHill::generate()"
-        ru = ""
-    }
+    // en = "ScenarioDefendTheHill::generate()"  // отладочный лог
     // FILE: scripts\scenarios\tactical\legend_scenario_wall_battle.nut
     // context: legend_scenario_wall_battle.generate.logDebug()
-    {
-        en = "ScenarioEarlyGame::generate()"
-        ru = ""
-    }
+    // en = "ScenarioEarlyGame::generate()"  // отладочный лог
     // FILE: scripts\scenarios\world\legends_assassin_scenario.nut
     // context: legends_assassin_scenario.create.m.Description
     {
@@ -98298,50 +96421,23 @@ local pairs = [
         ru = ""
     }
     // context: legends_debug_scenario.onSpawnAssets.weapons
-    {
-        en = "bardiche"
-        ru = ""
-    }
+    // en = "bardiche"  // отладочный лог
     // context: legends_debug_scenario.onSpawnAssets.weapons
-    {
-        en = "billhook"
-        ru = ""
-    }
+    // en = "billhook"  // отладочный лог
     // context: legends_debug_scenario.onSpawnAssets.weapons
-    {
-        en = "crossbow"
-        ru = ""
-    }
+    // en = "crossbow"  // отладочный лог
     // context: legends_debug_scenario.onSpawnAssets.weapons
-    {
-        en = "greataxe"
-        ru = ""
-    }
+    // en = "greataxe"  // отладочный лог
     // context: legends_debug_scenario.onSpawnAssets.weapons
-    {
-        en = "javelin"
-        ru = ""
-    }
+    // en = "javelin"  // отладочный лог
     // context: legends_debug_scenario.onSpawnAssets.weapons
-    {
-        en = "estoc"
-        ru = ""
-    }
+    // en = "estoc"  // отладочный лог
     // context: legends_debug_scenario.onSpawnAssets.weapons
-    {
-        en = "scimitar"
-        ru = ""
-    }
+    // en = "scimitar"  // отладочный лог
     // context: legends_debug_scenario.onSpawnAssets.weapons
-    {
-        en = "shamshir"
-        ru = ""
-    }
+    // en = "shamshir"  // отладочный лог
     // context: legends_debug_scenario.onSpawnAssets.weapons
-    {
-        en = "spetum"
-        ru = ""
-    }
+    // en = "spetum"  // отладочный лог
     // FILE: scripts\scenarios\world\legends_escaped_slaves_scenario.nut
     // context: legends_escaped_slaves_scenario.create.m.Description
     {
@@ -98900,25 +96996,13 @@ local pairs = [
     }
     // FILE: scripts\skills\actives\legend_alp_nightmare_manifestation_skill.nut
     // context: legend_alp_nightmare_manifestation_skill.onUse.type.::Legends.Array.rand()
-    {
-        en = "direwolf"
-        ru = ""
-    }
+    // en = "direwolf"  // внутренний ключ
     // context: legend_alp_nightmare_manifestation_skill.onUse.type.::Legends.Array.rand()
-    {
-        en = "human"
-        ru = ""
-    }
+    // en = "human"  // внутренний ключ
     // context: legend_alp_nightmare_manifestation_skill.onUse.type.::Legends.Array.rand()
-    {
-        en = "serpent"
-        ru = ""
-    }
+    // en = "serpent"  // внутренний ключ
     // context: legend_alp_nightmare_manifestation_skill.onUse.type.::Legends.Array.rand()
-    {
-        en = "tentacle"
-        ru = ""
-    }
+    // en = "tentacle"  // внутренний ключ
     // context: legend_alp_nightmare_manifestation_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_targetTile.getEntity()) + "\'s nightmare becomes real!");
@@ -99715,12 +97799,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_enraged_hyena_bite_skill.formatTile
-    {
-        // return "(x=" + _t.X + " y=" + _t.Y + ")";
-        mode = "pattern"
-        en = "(x=<_t.X> y=<_t.Y>)"
-        ru = ""
-    }
+    // en = "(x=<_t.X> y=<_t.Y>)"  // отладочный лог
     // context: legend_enraged_hyena_bite_skill.onUse.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_actor) + " leaps towards " + ::Const.UI.getColorizedEntityName(target));
@@ -104021,12 +102100,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_gravedigging_effect.getTooltip.text
-    {
-        // text = "[color=%positive%]+" + bonus + "[/color] Initiative"
-        mode = "pattern"
-        en = "[color=%positive%]+<bonus>[/color] Initiative"
-        ru = ""
-    }
+    // en = "[color=%positive%]+<bonus>[/color] Initiative"  // ключ шаблона/цвета
     // context: legend_gravedigging_effect.getTooltip.text
     {
         // text = "[color=%positive%]+" + bonus + "[/color] Damage"
@@ -104035,12 +102109,7 @@ local pairs = [
         ru = ""
     }
     // context: legend_gravedigging_effect.getTooltip.text
-    {
-        // text = "[color=%positive%]+" + bonus + "[/color] Resolve"
-        mode = "pattern"
-        en = "[color=%positive%]+<bonus>[/color] Resolve"
-        ru = ""
-    }
+    // en = "[color=%positive%]+<bonus>[/color] Resolve"  // ключ шаблона/цвета
     // context: legend_gravedigging_effect.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
         // return "[color=%positive%]+" + this.m.Stacks + "[/color] " + ::Legends.Text.inlineIcons(["regular_damage", "initiative", "bravery"]);
@@ -106306,12 +104375,7 @@ local pairs = [
     }
     // FILE: scripts\skills\perks\perk_legend_tumble.nut
     // context: perk_legend_tumble.teleport.::logDebug()
-    {
-        // ::logDebug("perk_legend_tumble: " + _user.getName() + " was still being moved after 20 retries (involuntary: " + (_user.m.CurrentMovementType == ::Const.Tactical.MovementType.Involuntary) + ", travelling: " + ::Tactical.getNavigator().isTravelling(_user) + ")");
-        mode = "pattern"
-        en = "perk_legend_tumble: <_user.getName()> was still being moved after 20 retries (involuntary: <_user.m.CurrentMovementType==::Const.Tactical.MovementType.Involuntary>, travelling: <::Tactical.getNavigator().isTravelling(_user)>)"
-        ru = ""
-    }
+    // en = "perk_legend_tumble: <_user.getName()> was still being moved after 20 retries (involuntary: <_user.m.CurrentMovementType==::Const.Tactical.MovementType.Involuntary>, travelling: <::Tactical.getNavigator().isTravelling(_user)>)"  // отладочный лог
     // context: perk_legend_tumble.onTeleportDone.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_entity) + " is repelled!");
@@ -106477,12 +104541,7 @@ local pairs = [
     }
     // FILE: scripts\skills\perks\perk_legend_wide_swings.nut
     // context: perk_legend_wide_swings.onTargetKilled.executeFollowup.::logDebug()
-    {
-        // ::logDebug("perk_legend_wide_swings: " + entity.getName() + " was still being moved after 20 retries (involuntary: " + (entity.m.CurrentMovementType == ::Const.Tactical.MovementType.Involuntary) + ", travelling: " + ::Tactical.getNavigator().isTravelling(entity) + ")");
-        mode = "pattern"
-        en = "perk_legend_wide_swings: <entity.getName()> was still being moved after 20 retries (involuntary: <entity.m.CurrentMovementType==::Const.Tactical.MovementType.Involuntary>, travelling: <::Tactical.getNavigator().isTravelling(entity)>)"
-        ru = ""
-    }
+    // en = "perk_legend_wide_swings: <entity.getName()> was still being moved after 20 retries (involuntary: <entity.m.CurrentMovementType==::Const.Tactical.MovementType.Involuntary>, travelling: <::Tactical.getNavigator().isTravelling(entity)>)"  // отладочный лог
     // FILE: scripts\skills\professions\profession_legend_alchemy.nut
     // context: profession_legend_alchemy.getDynamicTooltip.ret.text
     {
@@ -108518,12 +106577,7 @@ local pairs = [
         ru = ""
     }
     // context: camp_manager.setPresetName.::Legends.Mod.Debug.printError().format()
-    {
-        // ::Legends.Mod.Debug.printError(format("Index %i greater than length of m.PresetNames", _index));
-        mode = "pattern"
-        en = "Index <_index> greater than length of m.PresetNames"
-        ru = ""
-    }
+    // en = "Index <_index> greater than length of m.PresetNames"  // отладочный лог
     // context: camp_manager.getUIInformation.result.Title
     {
         // Title = ::World.Assets.getName() + " Camp",
