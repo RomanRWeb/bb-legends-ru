@@ -11946,161 +11946,149 @@ local pairs = [
     // context: ::Const.Contracts.Negotiation.setNegotiationText
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%They_employer% nods.%SPEECH_ON%Yes. Good. I was thinking about payment for your task earlier. | %They_employer% smiles.%SPEECH_ON%This will make you rich, my friend. | %They_employer% takes a deep breath.%SPEECH_ON%Very well, this is what I'm prepared to offer you. | %They_employer% puts %their_employer% hand on your shoulder, smiling reaffirmingly.%SPEECH_ON%I think I know an adequate compensation for your services. | %They_employer% gesticulates with %their_employer% hands, pointing at %their_employer% fingers as if counting something, but it means nothing to you.%SPEECH_ON%Judging from experience, this is good payment for the task. | %They_employer% nods. %SPEECH_ON%You look able, so I am willing to pay quite a bit. | %They_employer% jingles with a bag of coins.%SPEECH_ON%This will be yours if you help me out on this. | %They_employer% opens the palm of %their_employer% hands.%SPEECH_ON%I'm tight on crowns, so before you ask, this is all I have right now. | %SPEECH_ON%Rest assured that what I'm offering you now is a fine prize for your work.} "
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Кивает.%SPEECH_ON%Да. Хорошо. Я как раз думал об оплате вашей задачи. | Улыбается.%SPEECH_ON%Это сделает вас богачом, мой друг. | Глубоко вздыхает.%SPEECH_ON%Что ж, вот что я готов вам предложить. | Кладёт руку вам на плечо и ободряюще улыбается.%SPEECH_ON%Думаю, я знаю достойную компенсацию за ваши услуги. | Жестикулирует руками, указывая на пальцы, словно что-то подсчитывает, но для вас это ничего не значит.%SPEECH_ON%Судя по опыту, это хорошая плата за такую задачу. | Кивает. %SPEECH_ON%Вы выглядите способным, так что я готов заплатить немало. | Позвякивает мешочком с монетами.%SPEECH_ON%Это будет вашим, если поможете мне в этом деле. | Раскрывает ладони.%SPEECH_ON%У меня туго с кронами, так что, прежде чем спрашивать, — это всё, что у меня есть сейчас. | %SPEECH_ON%Будьте уверены: то, что я предлагаю сейчас, — достойная награда за вашу работу.} "
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationText
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%SPEECH_START%This is it then?  | %They_employer% takes a deep breath.%SPEECH_ON% | %They_employer% sighs.%SPEECH_ON% | %SPEECH_START%Fair enough.  | %SPEECH_START%Fine, fine.  | %SPEECH_START%If it must be.  | %SPEECH_START%Fine. How about this?  | %SPEECH_START%Sure, sure, I understand.  | %SPEECH_START%Reasonable.  | %SPEECH_START%Interesting. I think this would be more appropiate then.  | %SPEECH_START%Would you take this instead?  | %SPEECH_START%Let me make the following offer.  | %SPEECH_ON%Fair. Would you accept this instead?  | %SPEECH_START%Very well. Given your demands I offer you this.  | %SPEECH_START%Let's get this over with quickly. Here is my new offer.  | %SPEECH_START%We're all friends here, aren't we? Let's see... }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{%SPEECH_START%Так, значит, вот как?  | Глубоко вздыхает.%SPEECH_ON% | Вздыхает.%SPEECH_ON% | %SPEECH_START%Справедливо.  | %SPEECH_START%Ладно, ладно.  | %SPEECH_START%Если уж иначе нельзя.  | %SPEECH_START%Хорошо. Как насчёт такого?  | %SPEECH_START%Да, да, понимаю.  | %SPEECH_START%Разумно.  | %SPEECH_START%Любопытно. Пожалуй, тогда это будет более уместно.  | %SPEECH_START%Возьмёте вместо этого вот это?  | %SPEECH_START%Позвольте сделать следующее предложение.  | %SPEECH_ON%Справедливо. Примете вместо этого вот это?  | %SPEECH_START%Хорошо. Учитывая ваши требования, предлагаю вам вот это.  | %SPEECH_START%Давайте побыстрее с этим закончим. Вот моё новое предложение.  | %SPEECH_START%Все мы здесь друзья, не так ли? Посмотрим... }"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         en = "{You'll get | You are to receive | You'll be paid | It's} %reward_completion% crowns when the contract is done.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят | Это} %reward_completion% крон, когда контракт будет выполнен.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         en = "{You'll get | You are to receive | You'll be paid} all %reward_advance% crowns in advance.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят} все %reward_advance% крон авансом.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         // return "{You\'ll get | You are to receive | You\'ll be paid | It\'s} %reward_count% crowns per head you " + (_return ? "bring back" : "arrive with") + ", {for up to %maxcount% heads | and I\'ll pay for up to %maxcount% heads | %maxcount% heads at most}.%SPEECH_OFF%";
         en = "{You'll get | You are to receive | You'll be paid | It's} %reward_count% crowns per head you bring back, {for up to %maxcount% heads | and I'll pay for up to %maxcount% heads | %maxcount% heads at most}.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят | Это} %reward_count% крон за каждую голову, которую принесёте, {не более чем за %maxcount% голов | и я заплачу не более чем за %maxcount% голов | максимум за %maxcount% голов}.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         // return "{You\'ll get | You are to receive | You\'ll be paid | It\'s} %reward_count% crowns per head you " + (_return ? "bring back" : "arrive with") + ", {for up to %maxcount% heads | and I\'ll pay for up to %maxcount% heads | %maxcount% heads at most}.%SPEECH_OFF%";
         en = "{You'll get | You are to receive | You'll be paid | It's} %reward_count% crowns per head you arrive with, {for up to %maxcount% heads | and I'll pay for up to %maxcount% heads | %maxcount% heads at most}.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят | Это} %reward_count% крон за каждую голову, с которой придёте, {не более чем за %maxcount% голов | и я заплачу не более чем за %maxcount% голов | максимум за %maxcount% голов}.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         en = "{You'll get | You are to receive | You'll be paid | It's} %reward_advance% crowns in advance, and another %reward_completion% when the job is done.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят | Это} %reward_advance% крон авансом, и ещё %reward_completion%, когда работа будет выполнена.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         // return "{You\'ll get | You are to receive | You\'ll be paid | It\'s} %reward_advance% crowns in advance, and another %reward_count% crowns per head you " + (_return ? "bring back" : "arrive with") + ", {for up to %maxcount% heads | and I\'ll pay for up to %maxcount% heads | %maxcount% heads at most}.%SPEECH_OFF%";
         en = "{You'll get | You are to receive | You'll be paid | It's} %reward_advance% crowns in advance, and another %reward_count% crowns per head you bring back, {for up to %maxcount% heads | and I'll pay for up to %maxcount% heads | %maxcount% heads at most}.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят | Это} %reward_advance% крон авансом, и ещё %reward_count% крон за каждую голову, которую принесёте, {не более чем за %maxcount% голов | и я заплачу не более чем за %maxcount% голов | максимум за %maxcount% голов}.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         // return "{You\'ll get | You are to receive | You\'ll be paid | It\'s} %reward_advance% crowns in advance, and another %reward_count% crowns per head you " + (_return ? "bring back" : "arrive with") + ", {for up to %maxcount% heads | and I\'ll pay for up to %maxcount% heads | %maxcount% heads at most}.%SPEECH_OFF%";
         en = "{You'll get | You are to receive | You'll be paid | It's} %reward_advance% crowns in advance, and another %reward_count% crowns per head you arrive with, {for up to %maxcount% heads | and I'll pay for up to %maxcount% heads | %maxcount% heads at most}.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят | Это} %reward_advance% крон авансом, и ещё %reward_count% крон за каждую голову, с которой придёте, {не более чем за %maxcount% голов | и я заплачу не более чем за %maxcount% голов | максимум за %maxcount% голов}.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         // return "{You\'ll get | You are to receive | You\'ll be paid | It\'s} %reward_count% crowns per head you " + (_return ? "return" : "arrive") + " with, {for up to %maxcount% heads | and I\'ll pay for up to %maxcount% heads | %maxcount% heads at most}, and another %reward_completion% when the job is done.%SPEECH_OFF%";
         en = "{You'll get | You are to receive | You'll be paid | It's} %reward_count% crowns per head you return with, {for up to %maxcount% heads | and I'll pay for up to %maxcount% heads | %maxcount% heads at most}, and another %reward_completion% when the job is done.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят | Это} %reward_count% крон за каждую голову, которую вернёте, {не более чем за %maxcount% голов | и я заплачу не более чем за %maxcount% голов | максимум за %maxcount% голов}, и ещё %reward_completion%, когда работа будет выполнена.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         // return "{You\'ll get | You are to receive | You\'ll be paid | It\'s} %reward_count% crowns per head you " + (_return ? "return" : "arrive") + " with, {for up to %maxcount% heads | and I\'ll pay for up to %maxcount% heads | %maxcount% heads at most}, and another %reward_completion% when the job is done.%SPEECH_OFF%";
         en = "{You'll get | You are to receive | You'll be paid | It's} %reward_count% crowns per head you arrive with, {for up to %maxcount% heads | and I'll pay for up to %maxcount% heads | %maxcount% heads at most}, and another %reward_completion% when the job is done.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят | Это} %reward_count% крон за каждую голову, с которой придёте, {не более чем за %maxcount% голов | и я заплачу не более чем за %maxcount% голов | максимум за %maxcount% голов}, и ещё %reward_completion%, когда работа будет выполнена.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         // return "{You\'ll get | You are to receive | You\'ll be paid | It\'s} %reward_advance% crowns in advance, %reward_count% crowns per head you " + (_return ? "bring" : "arrive with") + ", {for up to %maxcount% heads | and I\'ll pay for up to %maxcount% heads | %maxcount% heads at most}, and another %reward_completion% when the job is done.%SPEECH_OFF%";
         en = "{You'll get | You are to receive | You'll be paid | It's} %reward_advance% crowns in advance, %reward_count% crowns per head you bring, {for up to %maxcount% heads | and I'll pay for up to %maxcount% heads | %maxcount% heads at most}, and another %reward_completion% when the job is done.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят | Это} %reward_advance% крон авансом, %reward_count% крон за каждую голову, которую принесёте, {не более чем за %maxcount% голов | и я заплачу не более чем за %maxcount% голов | максимум за %maxcount% голов}, и ещё %reward_completion%, когда работа будет выполнена.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         // return "{You\'ll get | You are to receive | You\'ll be paid | It\'s} %reward_advance% crowns in advance, %reward_count% crowns per head you " + (_return ? "bring" : "arrive with") + ", {for up to %maxcount% heads | and I\'ll pay for up to %maxcount% heads | %maxcount% heads at most}, and another %reward_completion% when the job is done.%SPEECH_OFF%";
         en = "{You'll get | You are to receive | You'll be paid | It's} %reward_advance% crowns in advance, %reward_count% crowns per head you arrive with, {for up to %maxcount% heads | and I'll pay for up to %maxcount% heads | %maxcount% heads at most}, and another %reward_completion% when the job is done.%SPEECH_OFF%"
-        ru = ""
+        ru = "{Вы получите | Вы должны получить | Вам заплатят | Это} %reward_advance% крон авансом, %reward_count% крон за каждую голову, с которой придёте, {не более чем за %maxcount% голов | и я заплачу не более чем за %maxcount% голов | максимум за %maxcount% голов}, и ещё %reward_completion%, когда работа будет выполнена.%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationPayoutText
     {
         en = "You'll be paid nothing. Is that what you want?%SPEECH_OFF%"
-        ru = ""
+        ru = "Вам не заплатят ничего. Вы этого хотите?%SPEECH_OFF%"
     }
     // context: ::Const.Contracts.Negotiation.setNegotiationFailureText
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{%SPEECH_START%You act as if you were the only ones to hold a sword for coin. I think I'll look elsewhere for the men I need. Good day.%SPEECH_OFF% | %SPEECH_START%My patience has limits, too, and I think I'm wasting my time here.%SPEECH_OFF% | %SPEECH_START%I've had enough of this! I'm sure I'll find someone else to do the job!%SPEECH_OFF% | %SPEECH_START%Do not insult my intelligence! Forget about this contract. We're done.%SPEECH_OFF% | %Their_employer% face turns red with anger.%SPEECH_ON%Get out of here, I'm not in the habit of making deals with greedy devils!%SPEECH_OFF% | %They_employer% sighs. %SPEECH_ON%Just... forget it. I shouldn't have trusted you in the first place. Leave me so I can look for other, more sensible men.%SPEECH_OFF% | %SPEECH_START%I really thought we had a good relationship here. But know that I can only be pushed so far. I don't think this is working out. I'll take my leave.%SPEECH_OFF% | %SPEECH_START%This has been an utter waste of time for me. Don't bother coming back until you learned some reason.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{%SPEECH_START%Вы ведёте себя так, будто только вы умеете держать меч за деньги. Полагаю, поищу людей для своего дела в другом месте. Всего доброго.%SPEECH_OFF% | %SPEECH_START%У меня тоже есть предел терпения, и, кажется, я здесь только теряю время.%SPEECH_OFF% | %SPEECH_START%С меня довольно! Я уверен, что найду кого-то другого для этой работы!%SPEECH_OFF% | %SPEECH_START%Не оскорбляйте мой ум! Забудьте об этом контракте. Мы закончили.%SPEECH_OFF% | Лицо нанимателя краснеет от гнева.%SPEECH_ON%Убирайтесь отсюда, я не привык заключать сделки с жадными дьяволами!%SPEECH_OFF% | Наниматель вздыхает. %SPEECH_ON%Просто... забудьте об этом. Не следовало мне вам доверять с самого начала. Оставьте меня, чтобы я мог поискать других, более разумных людей.%SPEECH_OFF% | %SPEECH_START%Я действительно думал, что у нас хорошие отношения. Но знайте: меня можно вывести из себя лишь до определённого предела. Не думаю, что у нас что-то получится. Я откланиваюсь.%SPEECH_OFF% | %SPEECH_START%Это была совершенно пустая трата времени. Не возвращайтесь, пока не научитесь хоть немного разуму.%SPEECH_OFF%}"
     }
     // context: ::Const.Contracts.Negotiation.createBulletPoints._contract.m.BulletpointsPayment.push()
     {
-        // _contract.m.BulletpointsPayment.push("Get " + _contract.m.Payment.getInAdvance() + " crowns in advance");
         mode = "pattern"
-        en = "Get <_contract.m.Payment.getInAdvance()> crowns in advance"
-        ru = ""
+        en = "Get <amount:int> crowns in advance"
+        ru = "Получить <amount> крон авансом"
     }
     // context: ::Const.Contracts.Negotiation.createBulletPoints._contract.m.BulletpointsPayment.push()
     {
-        // _contract.m.BulletpointsPayment.push("Get " + _contract.m.Payment.getPerCount() + " crowns per head you arrive with, up to " + _contract.m.Payment.MaxCount + " total");
         mode = "pattern"
-        en = "Get <_contract.m.Payment.getPerCount()> crowns per head you arrive with, up to <_contract.m.Payment.MaxCount> total"
-        ru = ""
+        en = "Get <perHead:int> crowns per head you arrive with, up to <maxCount:int> total"
+        ru = "Получить <perHead> крон за каждую голову, с которой придёте, всего не более <maxCount>"
     }
     // context: ::Const.Contracts.Negotiation.createBulletPoints._contract.m.BulletpointsPayment.push()
     {
-        // _contract.m.BulletpointsPayment.push("Get " + _contract.m.Payment.getOnCompletion() + " crowns on completion");
         mode = "pattern"
-        en = "Get <_contract.m.Payment.getOnCompletion()> crowns on completion"
-        ru = ""
+        en = "Get <amount:int> crowns on completion"
+        ru = "Получить <amount> крон по завершении"
     }
     // context: ::Const.Contracts.Overview[0].start.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%SPEECH_START%I refuse to pay any more for this.%SPEECH_OFF%  | %SPEECH_START%Be reasonable.%SPEECH_OFF%  | %SPEECH_START%No, no and no.%SPEECH_OFF%  | %SPEECH_START%Who do you think you are? I tell you how much you're getting paid!%SPEECH_OFF%  | %They_employer% looks at you sternly and shakes %their_employer% head. | %SPEECH_START%No, you are already getting more than you're worth.%SPEECH_OFF%  | %SPEECH_START%No. Don't not push me too far!%SPEECH_OFF% | %SPEECH_START%This isn't worth that much to me.%SPEECH_OFF% | %SPEECH_START%I don't think you quite understand how this works. We need to come to terms if you want to be paid for this. My offer still stands.%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{%SPEECH_START%Я отказываюсь платить за это больше.%SPEECH_OFF%   | %SPEECH_START%Будьте благоразумны.%SPEECH_OFF%   | %SPEECH_START%Нет, нет и нет.%SPEECH_OFF%   | %SPEECH_START%Кем вы себя возомнили? Это я решаю, сколько вам заплатят!%SPEECH_OFF%   | Наниматель строго смотрит на вас и качает головой. | %SPEECH_START%Нет, вы уже получаете больше, чем стоите.%SPEECH_OFF%   | %SPEECH_START%Нет. Не выводите меня из себя!%SPEECH_OFF% | %SPEECH_START%Для меня это столько не стоит.%SPEECH_OFF% | %SPEECH_START%Кажется, вы не совсем понимаете, как это работает. Нам нужно договориться, если хотите получить плату за работу. Моё предложение всё ещё в силе.%SPEECH_OFF% }"
     }
     // context: ::Const.Contracts.NegotiationDefault[0].start.Options.push().Text
     {
         en = "We need to be paid more for this."
-        ru = ""
+        ru = "Нам нужно получать за это больше."
     }
     // context: ::Const.Contracts.NegotiationDefault[0].start.Options.push().Text
     {
         en = "Forget it, this isn't worth it."
-        ru = ""
+        ru = "Забудьте, это того не стоит."
     }
     // context: ::Const.Contracts.NegotiationPerHead[0].start.Options.push().Text
     {
         // Text = (this.Contract.m.Payment.Count == 0 ? "We need to be paid per head we return with." : "We need to be paid more per head we return with."),
         en = "We need to be paid per head we return with."
-        ru = ""
+        ru = "Нам нужно получать плату за каждую голову, которую вернём."
     }
     // context: ::Const.Contracts.NegotiationPerHead[0].start.Options.push().Text
     {
         // Text = (this.Contract.m.Payment.Count == 0 ? "We need to be paid per head we return with." : "We need to be paid more per head we return with."),
         en = "We need to be paid more per head we return with."
-        ru = ""
+        ru = "Нам нужно получать больше за каждую голову, которую вернём."
     }
     // context: ::Const.Contracts.NegotiationPerHeadAtDestination[0].start.Options.push().Text
     {
         // Text = (this.Contract.m.Payment.Count == 0 ? "We need to be paid per head we arrive with." : "We need to be paid more per head we arrive with."),
         en = "We need to be paid per head we arrive with."
-        ru = ""
+        ru = "Нам нужно получать плату за каждую голову, с которой придём."
     }
     // context: ::Const.Contracts.NegotiationPerHeadAtDestination[0].start.Options.push().Text
     {
         // Text = (this.Contract.m.Payment.Count == 0 ? "We need to be paid per head we arrive with." : "We need to be paid more per head we arrive with."),
         en = "We need to be paid more per head we arrive with."
-        ru = ""
+        ru = "Нам нужно получать больше за каждую голову, с которой придём."
     }
     // context: ::Const.Contracts.Negotiation.askForHeadPayment.::Const.Contracts.Negotiation.switchPaymentType()
-    {
-        en = "Count"
-        ru = ""
-    }
+    // en = "Count"  // ключ типа оплаты (используется в коде, не отображается)
     // context: ::Const.Contracts.Negotiation.askForAdvanceHeadPayment.::Const.Contracts.Negotiation.switchPaymentType()
-    {
-        en = "Advance"
-        ru = ""
-    }
+    // en = "Advance"  // ключ типа оплаты (используется в коде, не отображается)
     // context: ::Const.Contracts.Negotiation.askForCompletionHeadPayment.::Const.Contracts.Negotiation.switchPaymentType()
-    {
-        en = "Completion"
-        ru = ""
-    }
+    // en = "Completion"  // ключ типа оплаты (используется в коде, не отображается)
     // FILE: mod_legends\afterHooks\perk_to_perk_groups_mapping.nut
     // context: ::Legends.Perks.PerkGroupCategoriesOrder
     {
@@ -43862,89 +43850,86 @@ local pairs = [
     // FILE: mod_legends\hooks\contracts\contracts\big_game_hunt_contract.nut
     // context: big_game_hunt_contract.o.create.m.DescriptionTemplates
     {
-        // "Foul beasts, ghouls and other monstrosities are roaming the land with impunity. %s needs someone of your caliber to slay them all.",
         mode = "pattern"
-        en = "Foul beasts, ghouls and other monstrosities are roaming the land with impunity. %s needs someone of your caliber to slay them all."
-        ru = ""
+        en = "Foul beasts, ghouls and other monstrosities are roaming the land with impunity. <place:str_tag> needs someone of your caliber to slay them all."
+        ru = "Мерзкие твари, упыри и прочие чудовища безнаказанно бродят по земле. В <place> ищут кого-то вашего калибра, чтобы перебить их всех."
     }
     // context: big_game_hunt_contract.o.create.m.DescriptionTemplates
     {
         en = "Seeking fearless hunters! A monster hunt contract of great reward beckons!"
-        ru = ""
+        ru = "Ищут бесстрашных охотников! Вас ждёт контракт на охоту на монстров с огромной наградой!"
     }
     // context: big_game_hunt_contract.o.create.m.DescriptionTemplates
     {
-        // "%s is calling all skilled hunters to join an open monster hunt contract for honor and coin.",
         mode = "pattern"
-        en = "%s is calling all skilled hunters to join an open monster hunt contract for honor and coin."
-        ru = ""
+        en = "<place:str_tag> is calling all skilled hunters to join an open monster hunt contract for honor and coin."
+        ru = "В <place> созывают всех умелых охотников присоединиться к открытому контракту на охоту на монстров ради чести и монеты."
     }
     // context: big_game_hunt_contract.o.create.m.DescriptionTemplates
     {
-        // "Daring souls wanted! Take up arms for %s and kill monsters for great rewards.",
         mode = "pattern"
-        en = "Daring souls wanted! Take up arms for %s and kill monsters for great rewards."
-        ru = ""
+        en = "Daring souls wanted! Take up arms for <place:str_tag> and kill monsters for great rewards."
+        ru = "Требуются смельчаки! Возьмитесь за оружие по заказу <place> и убивайте монстров за щедрую награду."
     }
     // context: big_game_hunt_contract.o.create.m.DescriptionTemplates
     {
         en = "Fields lay barren, and homes abandoned, as monster attacks ravage a once thriving region."
-        ru = ""
+        ru = "Поля опустели, дома покинуты — нападения монстров разоряют некогда процветающий край."
     }
     // context: big_game_hunt_contract.o.create.m.DescriptionTemplates
     {
         en = "Life in the region has become a struggle, overshadowed by the constant threat of monster attacks."
-        ru = ""
+        ru = "Жизнь в крае стала борьбой, омрачённой постоянной угрозой нападений монстров."
     }
     // context: big_game_hunt_contract.o.createStates.s.start.Contract.m.BulletpointsObjectives.push()
     {
         en = "Hunt for Direwolves, Webknechts, Nachzehrers, Hyenas and Serpents"
-        ru = ""
+        ru = "Охота на лютоволков, сетеплётов, нахцереров, гиен и змей"
     }
     // context: big_game_hunt_contract.o.createStates.s.start.Contract.m.BulletpointsObjectives.push()
     {
         en = "Hunt for Alps, Unholds and Hexen"
-        ru = ""
+        ru = "Охота на демонов-альпов, троллей и ведьм"
     }
     // context: big_game_hunt_contract.o.createStates.s.start.Contract.m.BulletpointsObjectives.push()
     {
         en = "Hunt for Schrats and Lindwurms"
-        ru = ""
+        ru = "Охота на леших и линдвурмов"
     }
     // context: big_game_hunt_contract.o.createStates.s.start.Contract.m.BulletpointsObjectives.push()
     {
         en = "Hunt around the %regiontype% region of %worldmapregion% %distance% to the %direction% and other regions"
-        ru = ""
+        ru = "Охота в области %regiontype% региона %worldmapregion% в %distance% к %direction% и в других регионах"
     }
     // context: big_game_hunt_contract.o.createStates.s.start.Contract.m.BulletpointsObjectives.push()
     {
         en = "Return to %townname% at any time to get paid"
-        ru = ""
+        ru = "Вернуться в %townname% в любое время, чтобы получить плату"
     }
     // context: big_game_hunt_contract.o.createStates.s.start.Contract.m.BulletpointsObjectives.push()
     {
         en = "Hunt for Direwolves, Webknechts, Nachzehrers, Hyenas and Serpents around the %regiontype% region of %worldmapregion% (%killcount%/%maxcount%)"
-        ru = ""
+        ru = "Охота на лютоволков, сетеплётов, нахцереров, гиен и змей в области %regiontype% региона %worldmapregion% (%killcount%/%maxcount%)"
     }
     // context: big_game_hunt_contract.o.createStates.s.start.Contract.m.BulletpointsObjectives.push()
     {
         en = "Hunt for Alps, Unholds and Hexen around the %regiontype% region of %worldmapregion% (%killcount%/%maxcount%)"
-        ru = ""
+        ru = "Охота на демонов-альпов, троллей и ведьм в области %regiontype% региона %worldmapregion% (%killcount%/%maxcount%)"
     }
     // context: big_game_hunt_contract.o.createStates.s.start.Contract.m.BulletpointsObjectives.push()
     {
         en = "Hunt for Schrats and Lindwurms around the %regiontype% region of %worldmapregion% (%killcount%/%maxcount%)"
-        ru = ""
+        ru = "Охота на леших и линдвурмов в области %regiontype% региона %worldmapregion% (%killcount%/%maxcount%)"
     }
     // context: big_game_hunt_contract.o.createScreens.s.Title
     {
         en = "Big Game Hunt"
-        ru = ""
+        ru = "Охота на крупную дичь"
     }
     // context: big_game_hunt_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{You come back and dump the beastly heads onto %employer%'s floor. He looks up from his desk.%SPEECH_ON%Well that was unwarranted. Fetch the man his money, and fetch a servant to clean this mess.%SPEECH_OFF% | %employer% welcomes your return, though he keeps his distance. He's staring at your cargo.%SPEECH_ON%A fitting return, sellsword. I'll have one of my men count the heads and pay you according to our agreement.%SPEECH_OFF% | The slayings are produced for %employer%'s approval. He nods and waves you away.%SPEECH_ON%Appreciated, but I need not look at those ghastly things a moment longer. %randomname%, come hither and pay this sellsword his money.%SPEECH_OFF% | %employer% welcomes you back and looks over your wares.%SPEECH_ON%Absolutely disgusting. Splendid! Here is your pay, as agreed upon.%SPEECH_OFF% | You show the heads to %employer% who counts them with a wiggling finger and his lips whispering numbers. Finally, he straightens up.%SPEECH_ON%I don't have time for this shite. %randomname%, yes you servant, get over here and count these heads and pay the sellsword the agreed amount for each.%SPEECH_OFF% | %employer% is eating an apple as he walks over to see what you've returned with. He stares into the satchel of ghastly beast heads. He takes a huge bite of the apple.%SPEECH_ON%Ehpressive rehsalts, sehswahrd.%SPEECH_OFF%He quickly chews and swallows in a big gulp.%SPEECH_ON%See my servant standing idly yonder with the purse. He'll pay out what you are owed.%SPEECH_OFF%The nobleman tosses the half-eaten apple and fetches himself another. | %employer% has a child with him when you enter his room. The kiddo rushes to see what you've brought, then retreats in a screaming fit. The nobleman nods.%SPEECH_ON%Suppose that means you got what I paid you for. My servant %randomname% will count the heads and pay what you are owed.%SPEECH_OFF% | You lug the heads into %employer%'s room. He raises an eyebrow.%SPEECH_ON%Did you have to drag those all the way in here? Look, you've left a stain! Why didn't you just fetch a servant, that's what they're there for. By the old gods the smell is worse than the stains!%SPEECH_OFF%The nobleman snaps his fingers at a man standing with a purse.%SPEECH_ON%%randomname%, count the heads and see to it that the sellsword gets his pay.%SPEECH_OFF% | You unfurl the sack of heads and let them pile onto %employer%'s floor. He stands up.%SPEECH_ON%That's not on the rug, is it?%SPEECH_OFF%A servant runs over and kicks the heads apart. He quickly shakes his head no. The nobleman nods and slowly sits down.%SPEECH_ON%Good. You there, %randomname%, get to counting and then pay this mess making sellsword his dues. And by the way, mercenary, take it easy on the presentation next time, alright?%SPEECH_OFF% | You lug a satchel of beast scalps and heads into %employer%'s room. Popping the lid, you start to tip it forward. A servant's eyes go wide and he rushes forward, slamming into the satchel and tilting it back over. The lid clatters closed over his fingers and he chokes down a yelp.%SPEECH_ON%Thank you, mercenary, but the noble sir would prefer we count these without spilling them all over the floor. I will add up the totals and pay you once I am finished.%SPEECH_OFF% | %employer% reviews your handiwork.%SPEECH_ON%Impressive. Disgusting. Not you, the beasts. I mean you're a filthy sort, sellsword, but these foul beasts are the antithesis of hygiene.%SPEECH_OFF%You don't know what that word means, or the other one for that matter. You simply ask that he count the heads and give you what you're owed. | %employer% counts the heads and then leans backs. He shrugs.%SPEECH_ON%I thought they'd be scarier.%SPEECH_OFF%You mention that they've but a slightly different affect on one's courage when still attached to the beastly torsos. The nobleman shrugs again.%SPEECH_ON%I suppose so, but my mother lost her head to an executioner's blade and she looked all the scarier settin' in that basket staring up at the world.%SPEECH_OFF%You don't know what to say to that. You ask the man to pay you what you're owed. | %employer% eyes the beastly heads you've deposited upon his floor. A servant with a broom counts them one by one, subtracting from one pile to add to another. When he's finished the accounting he reports his numbers and the nobleman nods.%SPEECH_ON%Good work, sellsword. The servant will fetch your pay.%SPEECH_OFF%The lowborn sighs and puts the broom away. | %employer% opens the satchel of beastly scalps and skulls. He purses his lips, sniffs, and claps it back closed. The nobleman instructs one of his servants to count out the remains and pay you according to the agreement.%SPEECH_ON%A good job, sellsword. The townsfolk are grateful that I paid you to take care of this.%SPEECH_OFF% | %employer% whistles as he stares at your collection of skulls and scalps.%SPEECH_ON%That's a hell of a sigh if there ever was one. For work of this nasty nature I should consider paying you extra, which I won't, but the thought crossed my mind and that's what really counts.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Вы возвращаетесь и сваливаете звериные головы на пол в комнате %employer%. Он поднимает взгляд от стола.%SPEECH_ON%Ну, это было ни к чему. Принесите ему деньги и позовите слугу убрать этот бардак.%SPEECH_OFF% | %employer% приветствует ваше возвращение, хотя и держится на расстоянии. Он не сводит глаз с вашего груза.%SPEECH_ON%Достойное возвращение, наёмник. Я велю одному из своих людей пересчитать головы и заплатить вам согласно договору.%SPEECH_OFF% | Вы предъявляете убитых на суд %employer%. Он кивает и машет рукой, отпуская вас.%SPEECH_ON%Благодарю, но мне незачем больше смотреть на эти жуткие твари. %randomname%, подойди сюда и заплати этому наёмнику его деньги.%SPEECH_OFF% | %employer% приветствует вас и осматривает ваш товар.%SPEECH_ON%Совершенно отвратительно. Великолепно! Вот ваша плата, как и договаривались.%SPEECH_OFF% | Вы показываете головы %employer%, который пересчитывает их, шевеля пальцем и беззвучно шепча числа губами. Наконец он выпрямляется.%SPEECH_ON%У меня нет времени на эту дрянь. %randomname%, да, ты, слуга, иди сюда, пересчитай эти головы и заплати наёмнику оговорённую сумму за каждую.%SPEECH_OFF% | %employer% жуёт яблоко, подходя посмотреть, с чем вы вернулись. Он заглядывает в мешок со жуткими звериными головами и откусывает огромный кусок яблока.%SPEECH_ON%Впечатляющие результаты, наёмник.%SPEECH_OFF%Он быстро жуёт и сглатывает большим глотком.%SPEECH_ON%Видите моего слугу, праздно стоящего вон там с кошелем? Он выплатит то, что вам причитается.%SPEECH_OFF%Дворянин отбрасывает надкусанное яблоко и берёт себе другое. | %employer% встречает вас в комнате вместе с ребёнком. Малыш бросается посмотреть, что вы принесли, а затем с визгом отступает. Дворянин кивает.%SPEECH_ON%Полагаю, это значит, что вы сделали то, за что я платил. Мой слуга %randomname% пересчитает головы и заплатит вам причитающееся.%SPEECH_OFF% | Вы втаскиваете головы в комнату %employer%. Он поднимает бровь.%SPEECH_ON%Обязательно было тащить их сюда? Смотрите, вы оставили пятно! Почему не позвали слугу — для этого они и нужны. Старые боги, вонь хуже пятен!%SPEECH_OFF%Дворянин щёлкает пальцами, подзывая человека с кошелем.%SPEECH_ON%%randomname%, пересчитай головы и проследи, чтобы наёмник получил свою плату.%SPEECH_OFF% | Вы разворачиваете мешок с головами и высыпаете их на пол в комнате %employer%. Он встаёт.%SPEECH_ON%Они ведь не на ковре, верно?%SPEECH_OFF%Слуга подбегает и раскидывает головы в стороны, поспешно мотая головой: нет. Дворянин кивает и медленно садится.%SPEECH_ON%Хорошо. Эй, %randomname%, пересчитай их, а потом заплати этому наёмнику, устроившему бардак, что причитается. И кстати, наёмник, в следующий раз попроще с подачей, ладно?%SPEECH_OFF% | Вы вносите мешок со звериными скальпами и головами в комнату %employer%. Срывая крышку, вы начинаете накренять мешок. Глаза слуги расширяются, он бросается вперёд, налетает на мешок и опрокидывает его обратно. Крышка с лязгом захлопывается у него на пальцах, и он с трудом сдерживает вскрик.%SPEECH_ON%Благодарю, наёмник, но знатный господин предпочёл бы, чтобы мы пересчитали их, не разбрасывая по всему полу. Я подсчитаю всё и заплачу вам, как только закончу.%SPEECH_OFF% | %employer% осматривает вашу работу.%SPEECH_ON%Впечатляюще. Отвратительно. Это не о вас, а о тварях. Хотя вы, наёмник, тоже тот ещё грязнуля, но эти мерзкие звери — полная противоположность гигиене.%SPEECH_OFF%Вы не знаете, что значит это слово, как и второе, впрочем. Вы просто просите пересчитать головы и отдать причитающееся. | %employer% пересчитывает головы и откидывается назад. Он пожимает плечами.%SPEECH_ON%Я думал, они будут пострашнее.%SPEECH_OFF%Вы замечаете, что они производят совсем иное впечатление на храбрость, когда всё ещё приделаны к звериным тушам. Дворянин снова пожимает плечами.%SPEECH_ON%Наверное, но моя мать лишилась головы от топора палача, и в той корзине она выглядела куда страшнее, глядя на мир снизу вверх.%SPEECH_OFF%Вы не знаете, что на это сказать. Вы просите заплатить вам причитающееся. | %employer% разглядывает звериные головы, сложенные вами на полу. Слуга с метлой пересчитывает их одну за другой, убавляя из одной кучи и прибавляя к другой. Закончив подсчёт, он называет числа, и дворянин кивает.%SPEECH_ON%Хорошая работа, наёмник. Слуга принесёт вашу плату.%SPEECH_OFF%Простолюдин вздыхает и убирает метлу. | %employer% открывает мешок со звериными скальпами и черепами. Он поджимает губы, принюхивается и захлопывает его. Дворянин велит одному из слуг пересчитать останки и заплатить вам согласно договору.%SPEECH_ON%Хорошая работа, наёмник. Горожане благодарны, что я заплатил вам за то, что вы с этим разобрались.%SPEECH_OFF% | %employer% присвистывает, разглядывая вашу коллекцию черепов и скальпов.%SPEECH_ON%Вот это зрелище, ничего не скажешь. За такую мерзкую работу мне следовало бы подумать о доплате — я не буду, но мысль такая мелькнула, а это уже кое-что.%SPEECH_OFF%}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\break_greenskin_siege_contract.nut
     // context: break_greenskin_siege_contract.o.create.m.DescriptionTemplates
@@ -44292,48 +44277,47 @@ local pairs = [
     // context: defend_holy_site_southern_contract.o.create.m.DescriptionTemplates
     {
         en = "Northern soldiers are seeking to conquer a place sacred in the Eye of the Gilder. Such heresy cannot be allowed."
-        ru = ""
+        ru = "Северные солдаты пытаются захватить место, священное в очах Златоликого. Нельзя допустить такого святотатства."
     }
     // context: defend_holy_site_southern_contract.o.create.m.DescriptionTemplates
     {
         en = "Northern rats are coming to defile a sacred place with their presence. The South will pay well to defend it."
-        ru = ""
+        ru = "Северные крысы идут осквернить священное место своим присутствием. Юг хорошо заплатит за его защиту."
     }
     // context: defend_holy_site_southern_contract.o.create.m.DescriptionTemplates
     {
         en = "The Gilder faithful are edging to mass hysteria at the blasphemy of possibly yielding a revered holy site to the North. This should pay well."
-        ru = ""
+        ru = "Верные Златоликого на грани массовой истерии из-за кощунственной возможности уступить почитаемое святое место Северу. Это должно хорошо оплачиваться."
     }
     // context: defend_holy_site_southern_contract.o.create.m.DescriptionTemplates
     {
         en = "Southern faith demands the defence of all holy places, even if that means hiring heathen crownlings to do so."
-        ru = ""
+        ru = "Южная вера требует защищать все святые места, даже если для этого придётся нанять язычников-кроновцев."
     }
     // context: defend_holy_site_southern_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Preparation3"  // идентификатор экрана
     // context: defend_holy_site_southern_contract.o.createScreens.::Legends.Screens.hook()._screen.start.List.push().text
     {
-        // text = "You gain [color=%positiveEvent%]+" + amount + "[/color] Tools and Supplies."
         mode = "pattern"
-        en = "You gain [color=%positiveEvent%]+<amount>[/color] Tools and Supplies."
-        ru = ""
+        en = "You gain [color=%positiveEvent%]+<amount:int>[/color] Tools and Supplies."
+        ru = "Вы получаете [color=%positiveEvent%]+<amount>[/color] инструментов и припасов."
     }
     // context: defend_holy_site_southern_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_90.png[/img]{You finish off the last of the soldiers, the look of surprise still grimly shaped across their faces.%SPEECH_ON%Captain, got the rest coming.%SPEECH_OFF%%randombrother% says, returning from a quick gaze of the horizon. Nodding, you order the men to get ready. This time, the northerners are making an approach in good formation, though it briefly waivers at the sight of you and the dead littered about your feet. Their banner rises into the sky and the northerners are revivified, charging forth with anger and energy. You look down at %randombrother% and brush a piece of organ off %their_randombrother% shoulder. When %they_randombrother% looks back you simply smile.%SPEECH_ON%The fun's here, you should look nice for it.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_90.png[/img]{Вы добиваете последних солдат, а на их лицах всё ещё застыло мрачное удивление.%SPEECH_ON%Капитан, остальные идут.%SPEECH_OFF% — говорит %randombrother%, возвращаясь после быстрого взгляда на горизонт. Кивнув, вы приказываете людям готовиться. На этот раз северяне наступают слаженным строем, хотя он на миг и колеблется при виде вас и трупов у ваших ног. Их знамя взмывает в небо, и северяне воспрянули духом, бросаясь вперёд с яростью и энергией. Вы смотрите на %randombrother% и смахиваете кусок внутренностей с его плеча. Когда он смотрит в ответ, вы просто улыбаетесь.%SPEECH_ON%Веселье уже здесь — выглядеть нужно под стать.%SPEECH_OFF%}"
     }
     // context: defend_holy_site_southern_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/%illustration%.png[/img]{You figure it's best to man the defenses. It might let an opportunity slip, but it is in part the safest of all available options.%SPEECH_ON%Shoulda went out. We missed something there on that one, captain.%SPEECH_OFF%Looking over you find %randombrother% shrugging. You tell %them_randombrother% to mind %their_randombrother% tongue, or %they_randombrother%'ll be missing something %themselves_randombrother%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/%illustration%.png[/img]{Вы решаете, что лучше укрепить оборону. Это может упустить возможность, но отчасти является самым безопасным из всех доступных вариантов.%SPEECH_ON%Надо было выйти наружу. Мы там кое-что упустили, капитан.%SPEECH_OFF%Обернувшись, вы видите, как %randombrother% пожимает плечами. Вы говорите ему следить за языком, иначе он сам может кое-чего лишиться.}"
     }
     // context: defend_holy_site_southern_contract.o.createScreens.::Legends.Screens.hook()
     // en = "Success"  // идентификатор экрана
     // context: defend_holy_site_southern_contract.o.createScreens.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{%employer% is found in a small priory far from %their_employer% palace. It is an unusual place to find %them_employer%, and there's but a small crowd of impoverished followers at %their_employer% feet, listening as %they_employer% speaks. The Vizier glances at you, and then, mid-talk, nods at someone else. A moment later, a bearded man with two swords approaches. He looks you up and down, then moves aside to reveal two servants carrying a chest.%SPEECH_ON%The Vizier wishes to thank you Crownling. And may you forever travel the Gilded path.%SPEECH_OFF%Of course, you're ushered right back out the moment the money is transferred. Not so much as a nod or wave comes from the Vizier as the doors close behind you. | You are led down a long hall and are brought to an empty room. For a moment, you wonder if you are meant to be betrayed here. Betrayals rarely come in places where a mess would be unwanted. While you stare at the clean stone flooring, %employer% enters from the opposite side. %They_employer% stands many feet away and the room echoes %their_employer% voice.%SPEECH_ON%It is said that you fought well, and that the northerners proved themselves shrill dogs in battle. I imagine this latter statement is an untruth meant to induce my personal happiness. But I am a thinker and a realist. I imagine you found the enemy's determination to be quite formidable, just as they would ours. You will be rewarded our agreed price, Crownling.%SPEECH_OFF%A group of men suddenly file into the room behind the Vizier and, again, you wonder if they are meant there for another purpose entirely. Much to your relief, they carry with them purses of coin. When you look back toward the door, %employer% is gone and a moment later %their_employer% servants are gone as well. | %employer% welcomes you into a room with %themselves_employer% and a few select religious figures. Each of these modest priors comes and briefly bows before you. The Vizier does not partake, but %they_employer% does snap %their_employer% fingers and %their_employer% servants lug over a large chest of crowns. Finally, the religious men now turn to the Vizier and in a similar procession bow before %them_employer%. They also kiss %their_employer% feet and a ring, things not on the docket for yourself. %employer% speaks.%SPEECH_ON%My path has been ever gilded, Crownling. For the Gilder to bestow upon me such knowledge that you, a modest sellsword many would overlook, should be the one I hire to spare %holysite%. I am blessed. Truly.%SPEECH_OFF%You take the gold and go, and the last thing you see are the frocked men going back around for seconds.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{%employer% находится в маленьком монастыре вдали от своего дворца. Странное место для встречи с ним, и у его ног лишь небольшая толпа нищих последователей, слушающих его речь. Визирь бросает на вас взгляд, а затем посреди разговора кивает кому-то ещё. Мгновение спустя подходит бородатый мужчина с двумя мечами. Он оглядывает вас с ног до головы, затем отступает в сторону, открывая двух слуг с сундуком.%SPEECH_ON%Визирь желает поблагодарить вас, Кроновец. И пусть путь ваш всегда будет золочёным.%SPEECH_OFF%Разумеется, вас сразу же выводят обратно, как только деньги переданы. Визирь не удостаивает вас даже кивком или взмахом руки, когда двери закрываются за вашей спиной. | Вас ведут по длинному залу и приводят в пустую комнату. На миг вы задумываетесь, не готовят ли здесь предательство. Предательства редко случаются там, где не нужен беспорядок. Пока вы разглядываете чистое каменное покрытие, с противоположной стороны входит %employer%. Он стоит в нескольких шагах, и голос его эхом разносится по комнате.%SPEECH_ON%Говорят, вы хорошо сражались, а северяне в бою оказались визгливыми псами. Полагаю, последнее — ложь, призванная доставить мне личное удовольствие. Но я мыслитель и реалист. Полагаю, вы нашли решимость врага весьма грозной, как и они нашу. Вы получите оговорённую плату, Кроновец.%SPEECH_OFF%Внезапно за спиной Визиря в комнату входит группа людей, и вы снова думаете, не для другой ли цели они здесь. К вашему облегчению, они несут кошели с монетами. Когда вы оборачиваетесь к двери, %employer% уже нет, а мгновение спустя исчезают и его слуги. | %employer% встречает вас в комнате вместе с несколькими избранными религиозными деятелями. Каждый из этих скромных приоров подходит и ненадолго кланяется вам. Визирь не участвует, но он щёлкает пальцами, и его слуги вносят большой сундук с кронами. Наконец религиозные мужи обращаются к Визирю и в подобной же процессии кланяются ему. Они также целуют его ноги и перстень — вещи, которых для вас не предусмотрено. %employer% говорит.%SPEECH_ON%Мой путь всегда был золочёным, Кроновец. Златоликий даровал мне знание, что именно вы, скромный наёмник, которого многие не заметили бы, должны стать тем, кого я найму, чтобы сберечь %holysite%. Я благословлён. Поистине.%SPEECH_OFF%Вы забираете золото и уходите, и последнее, что вы видите, — как облачённые в рясы мужи возвращаются за добавкой.}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\defend_settlement_bandits_contract.nut
     // context: defend_settlement_bandits_contract.o.create.m.DescriptionTemplates
@@ -45055,152 +45039,152 @@ local pairs = [
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Among the desert caravans, fortunes rise and fall just like the shifting sands."
-        ru = ""
+        ru = "Среди пустынных караванов судьбы взлетают и падают, словно зыбучие пески."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Among the desert caravans, diversity thrives as cultures blend along the trade routes."
-        ru = ""
+        ru = "Среди пустынных караванов процветает разнообразие: культуры смешиваются на торговых путях."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Quicksand pits lie hidden beneath the sands, swallowing whole caravans with no hope of escape."
-        ru = ""
+        ru = "Под песками скрыты ямы зыбучих песков, поглощающие целые караваны без надежды на спасение."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Scorching heat drains the strength of travelers, leaving them vulnerable to attacks from desert beasts."
-        ru = ""
+        ru = "Палящая жара истощает силы путников, оставляя их уязвимыми для нападений пустынных тварей."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Savage tribes of desert nomads like to raid passing caravans, taking both goods and lives."
-        ru = ""
+        ru = "Дикие племена пустынных кочевников любят грабить проходящие караваны, забирая и товары, и жизни."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Sandstorms can engulf the desert, sometimes swallowing caravans whole and leaving no trace behind."
-        ru = ""
+        ru = "Песчаные бури могут поглотить пустыню, иногда проглатывая караваны целиком и не оставляя следов."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Mirages deceive travelers, leading them astray and into the clutches of desert predators."
-        ru = ""
+        ru = "Миражы обманывают путников, заводя их в сторону и в лапы пустынных хищников."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "They say dark magic seeps from ancient tombs buried in the desert, making the roads unsafe."
-        ru = ""
+        ru = "Говорят, из древних гробниц, погребённых в пустыне, сочится тёмная магия, делая дороги небезопасными."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Ancient ruins dot the desert landscape, ideal ambush locations for unwary caravans."
-        ru = ""
+        ru = "Древние руины усеивают пустынный пейзаж — идеальные места для засад на неосторожные караваны."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Life among the desert merchants is a dance of trade and negotiation, where every stop is a chance for profit and danger."
-        ru = ""
+        ru = "Жизнь среди пустынных купцов — это танец торговли и переговоров, где каждая остановка даёт шанс на прибыль и опасность."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Accompanied by a formidable escort, this wealthy merchant's travels will be safeguarded."
-        ru = ""
+        ru = "Сопровождаемый внушительной охраной, этот богатый купец сможет безопасно путешествовать."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "The roads these days are dangerous. Merchants are willing to pay good coin for sellsword protection."
-        ru = ""
+        ru = "Дороги в наши дни опасны. Купцы готовы платить хорошие деньги за защиту наёмных мечников."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Ensure the safe passage of the caravan, profit from your service."
-        ru = ""
+        ru = "Обеспечьте безопасный проход каравана и получите прибыль за свои услуги."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Amidst the merchant caravan, camaraderie is forged over shared travels and shared burdens."
-        ru = ""
+        ru = "В торговом караване товарищество крепнет в совместных дорогах и общих тяготах."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "In the merchant caravan, goods are traded and stories exchanged under the open sky."
-        ru = ""
+        ru = "В торговом караване под открытым небом торгуют товарами и обмениваются историями."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Fat merchants are willing to pay good coin to ensure their safety on the roads."
-        ru = ""
+        ru = "Толстосумы-купцы готовы платить хорошие деньги, чтобы обеспечить свою безопасность на дорогах."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "In these fell times, guarding a caravan is a constant watch for danger."
-        ru = ""
+        ru = "В эти смутные времена охрана каравана требует постоянной бдительности."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "The roads are infested with monstrous beasts and men, making travel perilous."
-        ru = ""
+        ru = "Дороги кишат чудовищными зверями и людьми, что делает путешествие опасным."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Mysterious disappearances plague the roads, leaving many a merchant to fear for their lives."
-        ru = ""
+        ru = "Таинственные исчезновения терзают дороги, заставляя многих купцов бояться за свою жизнь."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Corrupt officials often extort merchants, demanding tolls or else facing dire consequences."
-        ru = ""
+        ru = "Коррумпированные чиновники часто вымогают у купцов пошлины под угрозой суровых последствий."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Dark forests border the roads, where malicious creatures often ambush passing caravans."
-        ru = ""
+        ru = "Тёмные леса обрамляют дороги, где злобные твари часто нападают из засад на проходящие караваны."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Wildmen sightings have made the roads perilous, with merchants falling victim to their savage ambushes."
-        ru = ""
+        ru = "Случаи появления дикарей сделали дороги опасными: купцы становятся жертвами их свирепых засад."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Giant spiders sometimes spin their webs across the roads, trapping unwary caravans in their deadly snares."
-        ru = ""
+        ru = "Гигантские пауки иногда растягивают паутину поперёк дорог, ловя неосторожные караваны в смертельные сети."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Wolves, dire bears and other beasts prowl the forests, preying on travelers."
-        ru = ""
+        ru = "Волки, лютые медведи и другие звери рыщут по лесам, охотясь на путников."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Guarding a caravan means standing firm against bandits and beasts, as well as knowing when to abandon your employer to save yourself."
-        ru = ""
+        ru = "Охранять караван — значит твёрдо стоять против разбойников и зверей, а также знать, когда бросить нанимателя ради собственного спасения."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Our well-armed escort will protect this weasel-faced merchant as he travels perilous roads."
-        ru = ""
+        ru = "Наша хорошо вооружённая охрана защитит этого хорьколицего купца в опасной дороге."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "With stout defenders by her side, this rotund merchant can venture forth unscathed."
-        ru = ""
+        ru = "С такими крепкими защитниками эта дородная купчиха может смело путешествовать невредимой."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Ensure the safety of this portly merchant and his wares on the road for a tiny cut of his profits."
-        ru = ""
+        ru = "Обеспечьте безопасность этого полного купца и его товаров в дороге за крошечную долю его прибыли."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Surrounded by vigilant guards, this plump merchant will be able to move more confidently along the road."
-        ru = ""
+        ru = "Окружённый бдительной стражей, этот пухлый купец сможет увереннее двигаться по дороге."
     }
     // context: escort_caravan_contract.o.onHomeSet.m.DescriptionTemplates
     {
         en = "Our dedicated warriors will shield this rotund merchant from any threats on the way. In theory anyway."
-        ru = ""
+        ru = "Наши преданные воины защитят этого дородного купца от любых угроз в пути. По крайней мере, в теории."
     }
     // context: escort_caravan_contract.o.createStates.s.update.Contract.setScreen()
     // en = "Vampires1"  // идентификатор экрана
@@ -45209,56 +45193,54 @@ local pairs = [
     // context: escort_caravan_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_98.png[/img]{Nested in towers and aviaries, bells and birds alike echo in the air like the rattled voluntaries of a caged city. Beneath the noise, in the dull marbled halls of a palace, you find %employer% ordering the death of a servant. The offense is unknown to you, not that it bothers the Vizier in the slightest as he approaches you with a smile and clean hands.%SPEECH_ON%A number of councilmen are sending goods to %objective%, a good %days% to the %direction%. These goods must arrive in a shape that is passable to the awaiting merchants. I believe a Crownling such as yourself can see to this task, yes?%SPEECH_OFF% | You find a few of the councilmen and aldermen of %employer%, the resident Vizier. They approach you with a document stamped with his emblem.%SPEECH_ON%We shall soon be off to %objective% with a caravan of goods. The city guard refuse to aide us in defending our wares, however we are still bright beneath the Gilder's eye, and our pockets full of shine. We'll pay you, Crownling, to help us to our destination for the next %days%.%SPEECH_OFF% | A servant boy carries a leash of slaves in one hand and a note in the other. He presents the latter which carries written instruction to meet with a set of merchants. They announce that they are traveling to %objective%, around %days% to the %direction%, under orders of the Gilder and Vizier alike, and need protection. For this, your services are needed and will be paid for quite handsomely. | The town's merchant square is rife with business and, apparently, you are wanted to be a part of it. A few of the Vizier's 'finest' peddlers are wanting to take a caravan of goods to %objective%, a good %days% of travel. One explains tersely.%SPEECH_ON%If the Gilder might look the other way, I pray the so-called 'soldiers' of this town find the world of shade. You, Crownling, I suspect you'd be willing to help us where others are not? For coin, of course.%SPEECH_OFF% | You watch as slaves bundle goods and load them into a series of wagons. The caravan's owners spot you and seek you out, pushing their workforce out of the way or smacking them for apparently no reason at all other than it brings some unknown pleasure to do so. One beams with delight as he greets you. He puts one hand out, but you do not shake it.%SPEECH_ON%Ah, Crownling, it is true that this hand has profaned itself with the flesh of an indebted, but you shouldn't be so shy. We are all bright beneath the Gilder's eye, are we not? We've a task for you, one of some import given the governance of our suzerain %employer%. The caravan is heading to %objective%, a good %days%'s travel, and requires a fair bit of guard so that it may arrive in good health. Is this task amenable to your coin-seeking interests?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_98.png[/img]{Среди башен и вольеров колокола и птицы вторили друг другу в воздухе, словно встревоженные звуки органа в клетке города. Сквозь этот шум, в тусклых мраморных залах дворца, вы находите %employer%, отдающего приказ убить слугу. Провинность вам неизвестна, но визиря это ничуть не смущает: он подходит к вам с улыбкой и чистыми руками.%SPEECH_ON%Несколько членов совета отправляют товары в %objective%, в добрых %days% к %direction%. Эти товары должны прибыть в виде, пригодном для ожидающих купцов. Полагаю, такой кроновец, как вы, справится с этой задачей, верно?%SPEECH_OFF% | Вы находите нескольких советников и старейшин местного визиря %employer%. Они подходят к вам с документом, заверенным его гербом.%SPEECH_ON%Вскоре мы отправимся в %objective% с караваном товаров. Городская стража отказывается помогать нам защищать товар, но мы всё ещё светлы в очах Златоликого, а карманы наши полны блеска. Мы заплатим вам, Кроновец, чтобы вы помогли нам добраться до места назначения за ближайшие %days%.%SPEECH_OFF% | Мальчик-слуга держит в одной руке поводок с рабами, а в другой — записку. Он протягивает её вам: в ней написано, что нужно встретиться с группой купцов. Они объявляют, что направляются в %objective%, примерно в %days% к %direction%, по приказу и Златоликого, и визиря, и им нужна защита. Для этого нужны ваши услуги, и за них щедро заплатят. | Городская торговая площадь кипит делами, и, по-видимому, вы тоже должны принять в них участие. Несколько 'лучших' торговцев визиря хотят отправить караван товаров в %objective%, в добрых %days% пути. Один из них отрывисто поясняет.%SPEECH_ON%Если Златоликий отвернётся, уповаю, так называемые 'солдаты' этого города познают мир теней. А вы, Кроновец, подозреваю, готовы помочь нам там, где другие не стали бы? Разумеется, за монету.%SPEECH_OFF% | Вы смотрите, как рабы увязывают товары и грузят их в вереницу повозок. Хозяева каравана замечают вас и подходят, отталкивая своих работников или отвешивая им оплеухи, по-видимому, без всякой причины, кроме того, что это доставляет им некое неведомое удовольствие. Один из них сияет от радости, приветствуя вас. Он протягивает руку, но вы не пожимаете её.%SPEECH_ON%Ах, Кроновец, верно, эта рука осквернила себя плотью должника, но вам не стоит так смущаться. Все мы светлы в очах Златоликого, не так ли? У нас есть для вас дело, довольно важное, учитывая правление нашего сюзерена %employer%. Караван направляется в %objective%, в добрых %days% пути, и ему нужна изрядная охрана, чтобы прибыть в добром здравии. Приемлемо ли это дело для ваших корыстных интересов?%SPEECH_OFF%}"
     }
     // context: escort_caravan_contract.o.createScreens.option.Text
     {
         en = "Those should be worth a pretty crown. (Decrease Moral Reputation)"
-        ru = ""
+        ru = "Это должно принести немало крон. (Снижает репутацию)"
     }
     // context: escort_caravan_contract.o.createScreens.option.Text
     {
         en = "I see my pocket filled with crowns already! (Decrease Moral Reputation)"
-        ru = ""
+        ru = "Я уже вижу, как мой карман наполняется кронами! (Снижает репутацию)"
     }
     // context: escort_caravan_contract.o.createScreens.s.start.List.push().text
     {
-        // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]" + money + "[/color] Crowns and [color=" + ::Const.UI.Color.PositiveEventValue + "]" + xpGained + "[/color] Experience"
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]<money>[/color] Crowns and [color=<::Const.UI.Color.PositiveEventValue>]<xpGained>[/color] Experience"
-        ru = ""
+        en = "You gain [color=<c1:word>]<money:val>[/color] Crowns and [color=<c2:word>]<xp:val>[/color] Experience"
+        ru = "Вы получаете [color=<c1>]<money>[/color] крон и [color=<c2>]<xp>[/color] опыта"
     }
     // context: escort_caravan_contract.o.createScreens.option.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Protected a caravan as promised"
-        ru = ""
+        ru = "Защитил караван, как обещал"
     }
     // context: escort_caravan_contract.o.createScreens.option.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Protected a caravan of stolen goods"
-        ru = ""
+        ru = "Защитил караван краденого товара"
     }
     // context: escort_caravan_contract.o.createScreens.option.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Protected a caravan, albeit poorly"
-        ru = ""
+        ru = "Защитил караван, хотя и скверно"
     }
     // context: escort_caravan_contract.o.createScreens.option.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Protected a caravan of stolen goods, albeit poorly"
-        ru = ""
+        ru = "Защитил караван краденого товара, хотя и скверно"
     }
     // context: escort_caravan_contract.o.spawnCaravan.party.faction.spawnEntity()
     {
         en = "Trading Caravan"
-        ru = ""
+        ru = "Торговый караван"
     }
     // context: escort_caravan_contract.o.spawnCaravan.party.setDescription()
     {
-        // party.setDescription("A trading caravan from " + this.m.Home.getName() + " that is transporting all manner of goods between settlements.");
         mode = "pattern"
-        en = "A trading caravan from <this.m.Home.getName()> that is transporting all manner of goods between settlements."
-        ru = ""
+        en = "A trading caravan from <home:str> that is transporting all manner of goods between settlements."
+        ru = "Торговый караван из <home>, перевозящий всевозможные товары между поселениями."
     }
     // FILE: mod_legends\hooks\contracts\contracts\escort_envoy_contract.nut
     // context: escort_envoy_contract.o.create.m.Name
@@ -45590,37 +45572,37 @@ local pairs = [
     // context: hunting_sand_golems_contract.o.create.m.DescriptionTemplates
     {
         en = "Shimmering spirits of air have been sighted in the desert, an ill-omen for the locals."
-        ru = ""
+        ru = "В пустыне заметили мерцающих духов воздуха — дурное предзнаменование для местных жителей."
     }
     // context: hunting_sand_golems_contract.o.create.m.DescriptionTemplates
     {
         en = "Beware the desert's silent guardians: the sand golems, whose massive forms emerge from the sands to block the path of any travelers who dare to cross their domain."
-        ru = ""
+        ru = "Остерегайтесь безмолвных стражей пустыни — песчаных големов: их огромные фигуры выходят из песков, преграждая путь любому путнику, осмелившемуся пересечь их владения."
     }
     // context: hunting_sand_golems_contract.o.create.m.DescriptionTemplates
     {
         en = "The desert holds more than just heat and sun - the sand golems lurk beneath the dunes, their massive fists ready to smash any who stray too close."
-        ru = ""
+        ru = "В пустыне есть не только зной и солнце — под дюнами таятся песчаные големы, готовые сокрушить огромными кулаками всякого, кто подойдёт слишком близко."
     }
     // context: hunting_sand_golems_contract.o.create.m.DescriptionTemplates
     {
         en = "The desert sands hold more than just heat and thirst - they are the domain of the air spirits, whose capricious whims can turn a pile of dusty rocks into a towering sand golem."
-        ru = ""
+        ru = "Пески пустыни таят не только зной и жажду — это владения духов воздуха, чьи капризы могут превратить груду пыльных камней в возвышающегося песчаного голема."
     }
     // context: hunting_sand_golems_contract.o.create.m.DescriptionTemplates
     {
         en = "Travelers in the desert face a relentless foe: the air spirits, whose tempestuous fury can reduce even the hardiest of caravans to naught but dust and memories."
-        ru = ""
+        ru = "Путников в пустыне подстерегает беспощадный враг — духи воздуха, чья буйная ярость может обратить даже самый стойкий караван в прах и воспоминания."
     }
     // context: hunting_sand_golems_contract.o.create.m.DescriptionTemplates
     {
         en = "Beware the desert's haunted wastelands, for the spirits of the ancients are said to linger there, twisted by centuries of anger and resentment."
-        ru = ""
+        ru = "Остерегайтесь населённых призраками пустошей пустыни: говорят, там блуждают духи древних, искажённые веками гнева и злобы."
     }
     // context: hunting_sand_golems_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_162.png[/img]{You try and enter %employer%'s room, but a guard stops you. With a bit of a brow raiser, you tell the man that the Vizier is expecting you. The guard stares down at you.%SPEECH_ON%He expects you, he does not wish to see you. Those are two different things, Crownling. The scouts have confirmed your doings in the deserts. Here is your pay, as agreed upon. Now depart. I said depart!%SPEECH_OFF%The guard stamps his foot and all the guards posted down the hall stamp their feet and face you. Now, you are no genius, but you get the feeling that it is probably time to go. | %employer% stares down at you from a throne of pillows and women. Slave women, judging by their chains, though perhaps that is just their thing. The sad faces say otherwise. The Vizier speaks, but it is almost as if it is a show for all those listening and you're just playing a part.%SPEECH_ON%Crownling, my little hawks have told me of your doings. The Ifrits have been put to rest and their sorcery shall be a threat no more! Such is the power of my gold. It is work which we have agreed to, and for that %reward% crowns is your reward.%SPEECH_OFF%As a servant hands you a purse of coins, the Vizier flitters his fingers dismissively toward you.%SPEECH_ON%Begone.%SPEECH_OFF% | You find %employer% turning an hourglass one way and back again. The sands are equally pitted to the halved bulbs. There are servants all along the wall with their heads bowed. At the adjacent wall are a line of cushions upon which sit gaudy women whose hair is tended to by women in chains. The Vizier slams the hourglass down. He crouches behind it, his eyes visile to either side of the glass, the pupils staring inward. You finally notice that the sands within are not shifting as they should, but instead twirling angrily.%SPEECH_ON%The Ifrits have been dealt with, this my hawks have told me so. Crownling, you have done your job as you were summoned to do, and for that you are to be given %reward% crowns. I hope your time in the deserts rewarded you not only with experience of combat and war, but also graced you with the notion of contemplation.%SPEECH_OFF%You're not sure what this man means. He yanks the hourglass up and starts to tilt it side to side again. The sands thrash as they bounce from side to side. A servant hands you a purse of coins and you could not depart the room faster. | You return to %employer% to find the Vizier facedown on a couch. A number of old men are knuckling his back or rubbing his feet. Across the room, a woman fans herself. She is entirely naked and her eyes never leave the Vizier's, nor his hers. The man talks almost as if you are not even in the room at all.%SPEECH_ON%Servants, hand this Crownling the purple purse with black thread. Crownling, you have done well in handling the spirits of the sands, these so-called Ifrits. It was my gold which ushered you into those deserts, and my gold which rewarded you, so let the scribes know that it is my gold which has settled this issue truly, and that the tool, this Crownling, was paid fairly.%SPEECH_OFF%A servant stabs a purple sack into your arms. The Vizier groans as an old man plants an elbow right into his ass crack.%SPEECH_ON%Need I tell you to depart, Crownling?%SPEECH_OFF% | An old man with no eyebrows greets you, stopping you just outside %employer%'s door. He pushes a sack into your arms.%SPEECH_ON%There are %reward% crowns in there, as the Vizier agreed.%SPEECH_OFF%The man looks around for listeners and seems to nod when seeing you are the only one within earshot.%SPEECH_ON%The Ifrits are not just demons, they are wronged spirits, and you have set them free. But they will likely return, because men such as %employer% have nothing to offer this world but a waterfall of gold, and they forget that beneath that waterfall many are crushed or drowned.%SPEECH_OFF%You're not sure what he means, but an approaching guard ends the conversation and the old man slaps you across the face.%SPEECH_ON%Begone, Crownling! Take your pay and leave my sight!%SPEECH_OFF% | Of all things, a troop of cats welcome you enter %employer%'s room. You can just barely see the Vizier on the other side of a mesh with a crowd of equally amused onlookers.\n\n You look down and see the cats are carting around a piece of wood with a purse atop it. You look back up. The silhouettes are holding their breath. Sighing, you bend down and pick up the purse. One voyeur erupts and claps but is met by stern hushing. Their task complete, the cats fall down and spread out on the tile, dozing or grooming themselves or pawing at the shadows which flitter in the sunbeams. You're pretty sure %reward% crowns are in the sack, but not wanting to spend another second in the room you step outside to count.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_162.png[/img]{Вы пытаетесь войти в комнату %employer%, но стражник останавливает вас. Приподняв бровь, вы говорите мужчине, что визирь ждёт вас. Стражник смотрит на вас сверху вниз.%SPEECH_ON%Он ждёт вас, но не желает вас видеть. Это две разные вещи, Кроновец. Разведчики подтвердили ваши дела в пустыне. Вот ваша плата, как и договаривались. А теперь уходите. Я сказал — уходите!%SPEECH_OFF%Стражник топает ногой, и все стражники в коридоре тоже топают и поворачиваются к вам. Вы, конечно, не гений, но чувствуете, что, вероятно, пора уходить. | %employer% смотрит на вас сверху вниз с трона из подушек и женщин. Судя по цепям, рабынь, хотя, возможно, это просто их особенность. Печальные лица говорят об обратном. Визирь говорит, но кажется, будто это представление для всех слушающих, а вы просто играете роль.%SPEECH_ON%Кроновец, мои маленькие ястребы рассказали мне о ваших делах. Ифриты упокоены, и их колдовство больше не будет угрозой! Такова сила моего золота. Это работа, о которой мы договорились, и за неё ваша награда — %reward% крон.%SPEECH_OFF%Когда слуга протягивает вам кошель с монетами, визирь нетерпеливо машет на вас пальцами.%SPEECH_ON%Уйдите.%SPEECH_OFF% | Вы застаёте %employer%, который переворачивает песочные часы туда и обратно. Песок заполняет обе половинки колб поровну. Вдоль стены стоят слуги с опущенными головами. У соседней стены — ряд подушек, на которых сидят разряженные женщины, чьи волосы поправляют женщины в цепях. Визирь со стуком ставит часы. Он пригибается за ними, его глаза видны по обе стороны стекла, а зрачки устремлены внутрь. Наконец вы замечаете, что песок внутри движется не так, как должен, а яростно кружится.%SPEECH_ON%С ифритами покончено, мои ястребы донесли мне это. Кроновец, вы выполнили работу, как и было приказано, и за это получите %reward% крон. Надеюсь, время, проведённое в пустыне, наградило вас не только боевым опытом, но и даровало вам понятие созерцания.%SPEECH_OFF%Вы не уверены, что этот человек имеет в виду. Он рывком поднимает часы и снова начинает наклонять их из стороны в сторону. Песок мечется, пересыпаясь туда-сюда. Слуга протягивает вам кошель с монетами, и вы покидаете комнату как можно быстрее. | Вы возвращаетесь к %employer% и застаёте визиря лежащим ничком на диване. Несколько стариков разминают ему спину костяшками или растирают ноги. В другом конце комнаты женщина обмахивается веером. Она совершенно голая, и её взгляд не отрывается от взгляда визиря, а его — от её. Мужчина говорит так, будто вас вообще нет в комнате.%SPEECH_ON%Слуги, вручите этому Кроновцу фиолетовый кошель с чёрной ниткой. Кроновец, вы хорошо справились с духами песков, этими так называемыми ифритами. Это моё золото направило вас в пустыню, и моё золото наградило вас, так что пусть писцы знают: именно моё золото по-настоящему уладило это дело, а орудие — сей Кроновец — получил справедливую плату.%SPEECH_OFF%Слуга всовывает вам в руки фиолетовый мешок. Визирь стонет, когда старик упирается локтем прямо ему между ягодиц.%SPEECH_ON%Мне нужно говорить вам, чтобы вы ушли, Кроновец?%SPEECH_OFF% | Старик без бровей приветствует вас, останавливая прямо у дверей %employer%. Он всовывает вам в руки мешок.%SPEECH_ON%Там %reward% крон, как договорился визирь.%SPEECH_OFF%Мужчина оглядывается, ища слушателей, и, похоже, кивает, убедившись, что рядом никого нет.%SPEECH_ON%Ифриты — не просто демоны, это обиженные духи, и вы освободили их. Но они, вероятно, вернутся, ведь таким людям, как %employer%, нечего предложить миру, кроме водопада золота, а они забывают, что под этим водопадом многих раздавило или утопило.%SPEECH_OFF%Вы не уверены, что он имеет в виду, но подошедший стражник прерывает разговор, а старик даёт вам пощёчину.%SPEECH_ON%Уходите, Кроновец! Забирайте плату и прочь с моих глаз!%SPEECH_OFF% | Как ни странно, стая кошек приветствует вас, когда вы входите в комнату %employer%. Сквозь сетку вы едва видите визиря и толпу столь же развеселившихся зевак.\n\n Вы опускаете взгляд и видите, что кошки тащат кусок дерева с кошелем сверху. Вы снова поднимаете глаза. Силуэты затаили дыхание. Вздохнув, вы наклоняетесь и берёте кошель. Один зевака разражается аплодисментами, но его встречают строгим шиканьем. Выполнив задачу, кошки разваливаются на плитке, дремлют, вылизываются или играют с тенями, мелькающими в солнечных лучах. Вы почти уверены, что в мешке %reward% крон, но, не желая провести в комнате ещё секунду, выходите наружу, чтобы пересчитать.}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\hunting_schrats_contract.nut
     // context: hunting_schrats_contract.o.create.m.DescriptionTemplates
@@ -46741,68 +46723,65 @@ local pairs = [
     // context: patrol_contract.o.create.m.Name
     {
         en = "Patrol Duty"
-        ru = ""
+        ru = "Патрульная служба"
     }
     // context: patrol_contract.o.create.m.DescriptionTemplates
     {
-        // "Hiring mercenaries to protect the roads is a costly business, but it appears %s has been left with little choice.",
         mode = "pattern"
-        en = "Hiring mercenaries to protect the roads is a costly business, but it appears %s has been left with little choice."
-        ru = ""
+        en = "Hiring mercenaries to protect the roads is a costly business, but it appears <place:str_tag> has been left with little choice."
+        ru = "Нанять наёмников для защиты дорог — дело дорогое, но, похоже, у <place> не осталось выбора."
     }
     // context: patrol_contract.o.create.m.DescriptionTemplates
     {
         en = "While the presence of sellswords may deter banditry and ensure safe passage along the roads, such services come at a premium."
-        ru = ""
+        ru = "Хотя присутствие наёмных мечников может отпугнуть разбойников и обеспечить безопасный проход по дорогам, такие услуги стоят недешево."
     }
     // context: patrol_contract.o.create.m.DescriptionTemplates
     {
         en = "Banditry and highway robbery in their lands makes the nobility look weak, thus making fighting patrols a reliable repeat contract."
-        ru = ""
+        ru = "Разбой и грабежи на дорогах в их землях выставляют знать слабой, а потому боевые патрули — надёжный повторяющийся контракт."
     }
     // context: patrol_contract.o.create.m.DescriptionTemplates
     {
-        // "As rumors of bandit gangs plundering the trade routes to %s spread, the need for vigilant patrols becomes paramount.",
         mode = "pattern"
-        en = "As rumors of bandit gangs plundering the trade routes to %s spread, the need for vigilant patrols becomes paramount."
-        ru = ""
+        en = "As rumors of bandit gangs plundering the trade routes to <place:str_tag> spread, the need for vigilant patrols becomes paramount."
+        ru = "По мере распространения слухов о шайках разбойников, грабящих торговые пути в <place>, необходимость в бдительных патрулях становится первостепенной."
     }
     // context: patrol_contract.o.create.m.DescriptionTemplates
     {
-        // "With merchants hesitant to travel to %s due to the growing threat of banditry, the nobility needs to be seen doing something to restore confidence.",
         mode = "pattern"
-        en = "With merchants hesitant to travel to %s due to the growing threat of banditry, the nobility needs to be seen doing something to restore confidence."
-        ru = ""
+        en = "With merchants hesitant to travel to <place:str_tag> due to the growing threat of banditry, the nobility needs to be seen doing something to restore confidence."
+        ru = "Поскольку купцы с опаской едут в <place> из-за растущей угрозы разбоя, знати нужно показать, что она что-то делает для восстановления доверия."
     }
     // context: patrol_contract.o.create.m.DescriptionTemplates
     {
         en = "Amidst escalating reports of bandit attacks and caravan ambushes, the imperative to patrol the roads becomes undeniable."
-        ru = ""
+        ru = "На фоне учащающихся сообщений о нападениях разбойников и засадах на караваны необходимость патрулировать дороги становится неоспоримой."
     }
     // context: patrol_contract.o.create.m.DescriptionTemplates
     {
         en = "Whilst neither glamorous or especially exciting work, it feels undeniably good to be paid for just plodding about."
-        ru = ""
+        ru = "Пусть это и не блестящая и не особенно увлекательная работа, но получать плату просто за размеренную ходьбу — бесспорно приятно."
     }
     // context: patrol_contract.o.create.m.DescriptionTemplates
     {
         en = "Getting paid to walk the lads about for a few days might just be the best deal of the year."
-        ru = ""
+        ru = "Получать деньги за то, что несколько дней водишь парней по округе, — пожалуй, лучшая сделка года."
     }
     // context: patrol_contract.o.createScreens.option.Text
     {
         en = "Rest in peace. (Increase Moral Reputation)"
-        ru = ""
+        ru = "Покойся с миром. (Повышает репутацию)"
     }
     // context: patrol_contract.o.createScreens.s.start.bro.worsenMood()
     {
         en = "You let a crucified man die a slow death"
-        ru = ""
+        ru = "Вы позволили распятому человеку умереть медленной смертью"
     }
     // context: patrol_contract.o.createScreens.s.Text
     {
         en = "[img]gfx/ui/events/event_45.png[/img]{Your return to %employer% is met with curiosity. He's counting crowns but, before giving you any, asks you how many 'heads' you collected in your journey. After reporting %killcount% kills, he purses his lips and nods.%SPEECH_ON%Good enough.%SPEECH_OFF%The man spills some crowns into a satchel and hands it over. | Returning to %employer%, you find the man sitting deeply into an enormous chair, as if he needed all that space to support his nobility, opulence, and pride.\n\nYou talk about the patrol, how you killed %killcount% while on the road. Your emphasis is on the kills, as that is what you're being paid for. %employer% nods and has one of his men throw crowns into a satchel and hand it over. | %employer% stands by a window, drinking wine and seeming to ogle a few women gardening below. Without turning to face you, he asks how many you killed on your journey.%SPEECH_ON%%killcount%.%SPEECH_OFF%The nobleman chuckles.%SPEECH_ON%You make it seem so easy.%SPEECH_OFF%Again without looking, he snaps his fingers. A man appears from the side with a satchel in hand. You take it, then take your leave. | %employer% is reading scrolls of papers as he welcomes you in. He's curious as to how many kills you racked up on patrol. You report %killcount%, to which he hums and makes a small note on one of the papers. Nodding his head, he kicks open a chest next to him and starts scooping crowns into a satchel. He hands it over and then, without even looking up, tells you to get out. | There's a party going on at %employer%'s abode. You weave through the crowd and drunken opulence to get to the man. He shouts over the music and noise, asking how many you cut down on your patrol. It's odd, but shouting that you killed %killcount% seems to have no effect on the partygoers. Shrugging, %employer% turns and leaves, slipping into the crowd of attendees. You try to chase, but a man cuts you off, slamming a satchel into your chest.%SPEECH_ON%Your payment, mercenary. Now, please, see to the door. People are beginning to notice you and they did not come here to feel uncomfortable.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_45.png[/img]{Ваше возвращение к %employer% встречают с любопытством. Он пересчитывает кроны, но, прежде чем дать вам что-либо, спрашивает, сколько 'голов' вы собрали в пути. Услышав о %killcount% убитых, он поджимает губы и кивает.%SPEECH_ON%Достаточно.%SPEECH_OFF%Мужчина ссыпает немного крон в мешок и протягивает его вам. | Вернувшись к %employer%, вы застаёте его глубоко сидящим в огромном кресле, словно вся эта ширь нужна ему, чтобы вместить его знатность, роскошь и гордыню.\n\n Вы рассказываете о патруле, о том, как убили %killcount% в пути. Вы делаете упор на убийствах, ведь именно за них вам платят. %employer% кивает и велит одному из своих людей бросить кроны в мешок и передать его вам. | %employer% стоит у окна, потягивая вино и, похоже, разглядывая нескольких женщин, работающих в саду внизу. Не поворачиваясь к вам, он спрашивает, сколько вы убили в пути.%SPEECH_ON%%killcount%.%SPEECH_OFF%Дворянин усмехается.%SPEECH_ON%У вас это выглядит так легко.%SPEECH_OFF%Снова не глядя, он щёлкает пальцами. Сбоку появляется человек с мешком в руке. Вы берёте его и уходите. | %employer% читает свитки бумаг, приветствуя вас. Ему любопытно, сколько убийств вы накопили за патруль. Вы докладываете о %killcount%, он мычит и делает маленькую пометку на одной из бумаг. Кивнув, он пинает сундук рядом с собой и начинает зачерпывать кроны в мешок. Он протягивает его вам, а затем, даже не поднимая глаз, велит убираться. | В жилище %employer% идёт пир. Вы пробираетесь сквозь толпу и пьяную роскошь к хозяину. Он перекрикивает музыку и шум, спрашивая, сколько вы положили в патруле. Странно, но крик о том, что вы убили %killcount%, похоже, не производит на гостей никакого впечатления. Пожав плечами, %employer% разворачивается и уходит, растворяясь в толпе. Вы пытаетесь догнать его, но путь вам преграждает человек, врезая вам в грудь мешок.%SPEECH_ON%Ваша плата, наёмник. А теперь, будьте добры, к выходу. Люди начинают обращать на вас внимание, а пришли они сюда не для того, чтобы чувствовать себя неловко.%SPEECH_OFF%}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\privateering_contract.nut
     // context: privateering_contract.o.create.m.DescriptionTemplates
@@ -72354,66 +72333,65 @@ local pairs = [
     // context: legend_camp_smuggle_contract.::inherit().create.m.Name
     {
         en = "Smuggle item"
-        ru = ""
+        ru = "Провезти товар"
     }
     // context: legend_camp_smuggle_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "Bandits want to procure an item, but as outlaws they cannot enter town."
-        ru = ""
+        ru = "Разбойники хотят раздобыть один предмет, но как изгои не могут войти в город."
     }
     // context: legend_camp_smuggle_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "Local criminal is in dire need of new equipment. You can help them smuggle goods."
-        ru = ""
+        ru = "Местному преступнику срочно нужно новое снаряжение. Вы можете помочь провезти товар."
     }
     // context: legend_camp_smuggle_contract.::inherit().create.m.DescriptionTemplates
     {
         en = "Mysterious cargo, back alley handovers - honest pay for dishonest work."
-        ru = ""
+        ru = "Таинственный груз, передача в тёмных переулках — честная плата за нечестную работу."
     }
     // context: legend_camp_smuggle_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
-        // "Pick up requested item from " + this.Contract.m.Town.getName()
         mode = "pattern"
-        en = "Pick up requested item from <this.Contract.m.Town.getName()>"
-        ru = ""
+        en = "Pick up requested item from <town:str>"
+        ru = "Забрать заказанный предмет в <town>"
     }
     // context: legend_camp_smuggle_contract.::inherit().createStates.m.States.push().ID
     // en = "Delivery"  // внутренний ключ
     // context: legend_camp_smuggle_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Deliver requested item to bandit camp"
-        ru = ""
+        ru = "Доставить заказанный предмет в лагерь разбойников"
     }
     // context: legend_camp_smuggle_contract.::inherit().createStates.m.States.push().update.Contract.setState()
     {
         en = "Revenge"
-        ru = ""
+        ru = "Месть"
     }
     // context: legend_camp_smuggle_contract.::inherit().createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Wait for your employer to contact you"
-        ru = ""
+        ru = "Ждите, пока с вами свяжется наниматель"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{With a cocky grin, %employer% strolls into your tent like %they_employer% owns the place. %SPEECH_ON%I need a favor. %Town%'s got something of mine, but I'm not welcome here. Could you, uh, go shopping for me?%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_hunt.png[/img]{С наглой ухмылкой %employer% входит в ваш шатёр, словно это его дом. %SPEECH_ON%Мне нужна услуга. У %Town% есть кое-что моё, но меня здесь не жалуют. Не могли бы вы, э-э, сходить за покупками для меня?%SPEECH_OFF% }"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{The %companyname% can help for the right price. | Let's talk crowns.}"
-        ru = ""
+        ru = "{Компания %companyname% может помочь за подходящую цену. | Давайте поговорим о кронах.}"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{This doesn't sound like our kind of work. | This won't be worth the risk.}"
-        ru = ""
+        ru = "{Это не похоже на нашу работу. | Это не стоит риска.}"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Title
     {
         en = "Inside town"
-        ru = ""
+        ru = "В городе"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Text.::format()
     {
@@ -72422,17 +72400,17 @@ local pairs = [
         //  "A nervous clerk meets you by the well, handing off a small chest. %SPEECH_ON%Here! Just take it and go. I never saw you, understood?%SPEECH_OFF%",
         //  "As you near the market, a passing drunk addresses you with a slurred greeting, then produces a small box from under their ragged cloak. %SPEECH_ON%Took you long enough, take it and be quick, the boss is waiting.%SPEECH_OFF%He pushes the box into your chest and slink past, quickly resuming their act with a hiccup and some surprisingly good singing."
         en = "[img]gfx/ui/events/event_112.png[/img]{A smuggler meets you behind the tavern, tossing a chest into your hands. %SPEECH_ON%Road's clear - for now. And if it starts squeaking, you didn't get it from me.%SPEECH_OFF% | A nervous clerk meets you by the well, handing off a small chest. %SPEECH_ON%Here! Just take it and go. I never saw you, understood?%SPEECH_OFF% | As you near the market, a passing drunk addresses you with a slurred greeting, then produces a small box from under their ragged cloak. %SPEECH_ON%Took you long enough, take it and be quick, the boss is waiting.%SPEECH_OFF%He pushes the box into your chest and slink past, quickly resuming their act with a hiccup and some surprisingly good singing.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_112.png[/img]{За таверной вас встречает контрабандист и бросает вам в руки сундук. %SPEECH_ON%Дорога свободна — пока что. А если начнёт пищать, вы получили это не от меня.%SPEECH_OFF% | У колодца вас встречает нервный писарь и передаёт небольшой сундук. %SPEECH_ON%Вот! Просто заберите и уходите. Я вас никогда не видел, понятно?%SPEECH_OFF% | Когда вы приближаетесь к рынку, проходящий пьяница невнятно приветствует вас, а затем достаёт из-под рваного плаща небольшую коробку. %SPEECH_ON%Долго же вы, забирайте и поторапливайтесь, босс ждёт.%SPEECH_OFF%Он всовывает коробку вам в грудь и проскальзывает мимо, быстро возвращаясь к своей роли с икотой и на удивление хорошим пением.}"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{Pick the package and head out.}"
-        ru = ""
+        ru = "{Забрать посылку и отправиться в путь.}"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Title
     {
         en = "At bandit camp..."
-        ru = ""
+        ru = "В лагере разбойников..."
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Text.::format()
     {
@@ -72440,12 +72418,12 @@ local pairs = [
         //  "You arrive at the camp, package in hand — but you're not alone. Steel flashes from the treeline as enemies pour in. %SPEECH_ON%You bastards, lay down your arms and surrender the contraband!%SPEECH_OFF%",
         //  "As you hand the package to %employer%'s hands, a rustling sounds come from nearby bushes. %SPEECH_ON%Thought you could smuggle goods into outlaw hands under our noses and get away with it? Get them all!%SPEECH_OFF%"
         en = "[img]gfx/ui/events/event_05.png[/img]{You arrive at the camp, package in hand — but you're not alone. Steel flashes from the treeline as enemies pour in. %SPEECH_ON%You bastards, lay down your arms and surrender the contraband!%SPEECH_OFF% | As you hand the package to %employer%'s hands, a rustling sounds come from nearby bushes. %SPEECH_ON%Thought you could smuggle goods into outlaw hands under our noses and get away with it? Get them all!%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Вы приходите в лагерь с посылкой в руках — но вы не одни. Из-за деревьев сверкает сталь, и появляются враги. %SPEECH_ON%Ублюдки, бросайте оружие и выдавайте контрабанду!%SPEECH_OFF% | Когда вы передаёте посылку в руки %employer%, в ближайших кустах раздаётся шорох. %SPEECH_ON%Думали, сможете под нашим носом провезти товар изгоям и уйти безнаказанными? Хватайте всех!%SPEECH_OFF%}"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{Oh shit.}"
-        ru = ""
+        ru = "{Вот чёрт.}"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Text.::format()
     {
@@ -72453,56 +72431,54 @@ local pairs = [
         //  "You hand over the package over to the %employer%.%SPEECH_ON%Give me that and scram.%SPEECH_OFF%You leave the camp, wondering if you really did the right thing.",
         //  "As you near the camp, several figures approach with steel at the ready. %randombrother% reaches for %their_randombrother% weapon, but stops as one of the bandits speak. %SPEECH_ON%You have it?%SPEECH_OFF% A nod and gesture to the package in your arms disarms any tension. %They_employer% produces a purse, tossing it your way. You catch it as you set the package on the floor. %SPEECH_ON%As agreed, it's %reward_completion% crowns. Now, if you don\'t mind.%SPEECH_OFF% %They_employer% looks away from the camp, then back to you. %SPEECH_ON%Piss off.%SPEECH_OFF%"
         en = "[img]gfx/ui/events/event_05.png[/img]{You hand over the package over to the %employer%.%SPEECH_ON%Give me that and scram.%SPEECH_OFF%You leave the camp, wondering if you really did the right thing. | As you near the camp, several figures approach with steel at the ready. %randombrother% reaches for %their_randombrother% weapon, but stops as one of the bandits speak. %SPEECH_ON%You have it?%SPEECH_OFF% A nod and gesture to the package in your arms disarms any tension. %They_employer% produces a purse, tossing it your way. You catch it as you set the package on the floor. %SPEECH_ON%As agreed, it's %reward_completion% crowns. Now, if you don't mind.%SPEECH_OFF% %They_employer% looks away from the camp, then back to you. %SPEECH_ON%Piss off.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Вы передаёте посылку %employer%.%SPEECH_ON%Давай сюда и проваливай.%SPEECH_OFF%Вы уходите из лагеря, размышляя, правильно ли поступили. | Когда вы приближаетесь к лагерю, несколько фигур подходят с оружием наготове. %randombrother% тянется за своим оружием, но останавливается, когда один из разбойников заговаривает. %SPEECH_ON%Оно у вас?%SPEECH_OFF% Кивок и жест в сторону посылки в ваших руках снимают напряжение. Вам швыряют кошель. Вы ловите его, ставя посылку на землю. %SPEECH_ON%Как договаривались, %reward_completion% крон. А теперь, если не возражаете.%SPEECH_OFF% Незнакомец отводит взгляд от лагеря, затем снова смотрит на вас. %SPEECH_ON%Убирайтесь.%SPEECH_OFF%}"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{Perhaps, such is life.}"
-        ru = ""
+        ru = "{Быть может, такова жизнь.}"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]{Defeated, you run from the battlefield. Package is lost.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Потерпев поражение, вы бежите с поля боя. Посылка потеряна.}"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{This is not worth losing the company over...}"
-        ru = ""
+        ru = "{Из-за этого не стоит терять компанию...}"
     }
     // context: legend_camp_smuggle_contract.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]{Defeated, you run from the battlefield. Package is lost, your employer at mercy of local authorities. Let's hope there will be no further consequences.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Потерпев поражение, вы бежите с поля боя. Посылка потеряна, а ваш наниматель в руках местных властей. Будем надеяться, дальнейших последствий не будет.}"
     }
     // context: legend_camp_smuggle_contract.::inherit().spawnPursuitParty.party.::World.FactionManager.getFactionOfType(::Const.FactionType.FreeCompany).spawnEntity()
     {
-        // .spawnEntity(tile, this.m.Town.getName() + " Militia", false, ::Const.World.Spawn.Militia, 80 * this.getDifficultyMult() * this.getScaledDifficultyMult(), this.getMinibossModifier());
         mode = "pattern"
-        en = "<this.m.Town.getName()> Militia"
-        ru = ""
+        en = "<town:str> Militia"
+        ru = "Ополчение: <town>"
     }
     // context: legend_camp_smuggle_contract.::inherit().spawnPursuitParty.party.setDescription()
     {
         en = "Brave men defending their homes with their lives. Farmers, craftsmen, artisans - but not one real soldier."
-        ru = ""
+        ru = "Храбрые люди, защищающие свои дома ценой жизни. Фермеры, ремесленники, мастера — но ни одного настоящего солдата."
     }
     // context: legend_camp_smuggle_contract.::inherit().spawnPursuitParty.party.setDescription()
     {
-        // party.setDescription(party.getDescription() + " Small mercenary contingent attached.");
         mode = "pattern"
-        en = "<party.getDescription()> Small mercenary contingent attached."
-        ru = ""
+        en = "<desc:str> Small mercenary contingent attached."
+        ru = "<desc> Придан небольшой отряд наёмников."
     }
     // context: legend_camp_smuggle_contract.::inherit().spawnRevengeParty.party.::World.FactionManager.getFactionOfType(::Const.FactionType.Bandits).spawnEntity()
     {
         en = "Your employer"
-        ru = ""
+        ru = "Ваш наниматель"
     }
     // context: legend_camp_smuggle_contract.::inherit().spawnRevengeParty.party.setDescription()
     {
         en = "Bandit army of your employer."
-        ru = ""
+        ru = "Разбойничья армия вашего нанимателя."
     }
     // context: legend_camp_smuggle_contract.::inherit().onPrepareVariables._vars.push()
     // en = "Town"  // внутренний ключ
@@ -73741,69 +73717,68 @@ local pairs = [
     // context: legend_hunting_skin_ghouls_contract.create.m.Name
     {
         en = "Hunger Pangs (Legendary)"
-        ru = ""
+        ru = "Приступы голода (Легендарный)"
     }
     // context: legend_hunting_skin_ghouls_contract.create.m.DescriptionTemplates
     {
         en = "Corpse-eaters... always wretched, malevolent, yet predictable. However there is an intelligence being hinted in these disturbing reports that gives you pause."
-        ru = ""
+        ru = "Пожиратели трупов... всегда жалкие, злобные, но предсказуемые. Однако в этих тревожных сообщениях сквозит проблеск разума, который заставляет вас призадуматься."
     }
     // context: legend_hunting_skin_ghouls_contract.create.m.DescriptionTemplates
     {
         en = "Skin ghouls are abominations of nature, their pallid forms and insatiable hunger for flesh making them a terror to encounter."
-        ru = ""
+        ru = "Бледные упыри — мерзость природы; их бледные тела и ненасытный голод до плоти делают встречу с ними ужасной."
     }
     // context: legend_hunting_skin_ghouls_contract.create.m.DescriptionTemplates
     {
         en = "Skin ghouls are cursed beings, their rotting flesh and ravenous appetites make them a gruesome sight to behold."
-        ru = ""
+        ru = "Бледные упыри — проклятые создания; их гниющая плоть и волчий аппетит представляют собой жуткое зрелище."
     }
     // context: legend_hunting_skin_ghouls_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
-        // "Hunt down skin ghouls around " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Hunt down skin ghouls around <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Hunt down skin ghouls around <home:str>"
+        ru = "Выследить бледных упырей в окрестностях <home>"
     }
     // context: legend_hunting_skin_ghouls_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_skin_ghoul.png[/img]{The exterior of %employer%'s grand manse near the centre of town looks as though it's seen better days, crusty old paint flaking off some of the walls and ancient sunbleached ivy having long since reclaimed some others. Approaching the front entrance, one of his household guard stops you to give you the once over, grinning toothlessly. %SPEECH_ON%Ohhh, yer %employer%'s latest meat for the thresher I take it, by the looks of ya. Eh? Heheh. Get ye on in, then. Might be ye'll have more luck than the last lot. Hyeheh.%SPEECH_OFF% He carries on chuckling to himself annoyingly as you head inside. On entering, it strikes you that the exterior of the huge house was likely left to rot intentionally – probably to distract from the immense wealth collected indoors, with everything from paintings to door handles gilded and polished, and every wall adorned with fine oak paneling and expensive ornaments. A bit garish for your taste. The housemaster orders a nervous little servant boy to take you to %employer%. You accompany the boy up three overly large flights of carpeted stairs to an engraved wooden door where he knocks once, tepidly, to no response. He knocks again, a little harder this time, and you hear %employer%'s muffled voice furiously bellow through the door, %SPEECH_ON%WHAT?%SPEECH_OFF% The door bursts open and %employer%, a corpulent red-faced man clothed in very fine linens of the extra-large variety, storms through the door and roars at the flinching servant boy. %SPEECH_ON%Boy, I am NOT to be interrupted at my work. IF I am to be interrupted, which I am NOT, the signal that the knock is of importance is to knock THRICE. Do you know what THRICE means? It means THREE. THREE knocks if the knock is one of importance. Do you understand?%SPEECH_OFF% The boy, looking on the verge of tears, mumbles %SPEECH_ON%Yessir, yes, yes sir, sorry sir,%SPEECH_OFF% and quickly scurries off. %employer% regards you with an ugly frown, sizing you up. His face softens a little when he notices the knock was, in fact, of importance. %SPEECH_ON%Ah ... the mercenaries I ordered. Mm. Very good.%SPEECH_OFF% He thumbs over his shoulder, gesturing you enter the room, a large and well-lit study filled with trophies and clutter. Every shelf and surface is covered in papers, notes, coins, quills and inks. %SPEECH_ON%There is … an issue. With employees of mine.%SPEECH_OFF% He clears his throat. %SPEECH_ON%Ex-employees, I should perhaps say, since they've been torn to a thousand ribbons and eaten, by what I am told is the most numerous and fearsome lot of devouring beasts these parts have seen in memory.%SPEECH_OFF% He opens his bureau and pulls out a roll of parchment. He unfurls it and presents it to you. It's a rather scary-looking sketch of a huge horned Nachzehrer, its maw open to bare its enormous jagged fangs. %SPEECH_ON%Know you this sight?%SPEECH_OFF% he asks, the parchment beginning to shake with anger in his fat fingers. You tell him you know it, more or less. %SPEECH_ON%Well, this monster and its foul friends are costing my … operation. Costing my operation very dearly. It cannot continue and must be dealt with. With extreme expedition. It is not a small matter and I am prepared to compensate extremely well the one who accepts this opportunity from me. Will it be you?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_skin_ghoul.png[/img]{Внешний вид большого особняка %employer% в центре города говорит о том, что он знавал лучшие дни: старая краска осыпается со стен, а древний выцветший плющ давно захватил другие. У переднего входа вас останавливает один из домашних стражников, чтобы оглядеть с ног до головы, беззубо ухмыляясь. %SPEECH_ON%О-о-о, судя по виду, ты — очередное мясо для молотилки %employer%, так я понимаю? А? Хе-хе. Заходи тогда. Может, тебе повезёт больше, чем прошлой партии. Хе-хе-хе.%SPEECH_OFF% Он продолжает раздражающе хихикать себе под нос, пока вы входите внутрь. Войдя, вы понимаете, что внешний вид огромного дома, вероятно, оставили гнить намеренно — чтобы отвлечь внимание от неисчислимых богатств внутри: всё, от картин до дверных ручек, позолочено и отполировано, а каждая стена украшена добротными дубовыми панелями и дорогими безделушками. На ваш вкус, несколько безвкусно. Дворецкий велит нервному мальчику-слуге проводить вас к %employer%. Вы поднимаетесь с мальчиком по трём непомерно широким лестничным пролётам с коврами к резной деревянной двери; он робко стучит один раз, но ответа нет. Он стучит снова, чуть сильнее, и из-за двери доносится приглушённый яростный рёв %employer%: %SPEECH_ON%ЧЕГО?%SPEECH_OFF% Дверь распахивается, и %employer% — тучный краснолицый мужчина в очень тонком белье особо крупного размера — врывается в дверной проём и орёт на съёжившегося мальчика-слугу. %SPEECH_ON%Мальчик, мне НЕЛЬЗЯ мешать в моей работе. ЕСЛИ мне мешают, а мне НЕ мешают, то знаком, что стук важный, должны быть ТРИ удара. Ты знаешь, что значит ТРИ? Это значит ТРИ. ТРИ удара, если стук важный. Ты понял?%SPEECH_OFF% Мальчик, готовый вот-вот расплакаться, бормочет: %SPEECH_ON%Да, сэр, да, да, сэр, простите, сэр,%SPEECH_OFF% — и быстро убегает. %employer% смотрит на вас некрасивой гримасой, оценивая. Его лицо немного смягчается, когда он понимает, что стук всё-таки был важным. %SPEECH_ON%А... наёмники, которых я заказывал. Мм. Очень хорошо.%SPEECH_OFF% Он указывает большим пальцем через плечо, приглашая вас войти в комнату — большой, хорошо освещённый кабинет, заваленный трофеями и хламом. Каждая полка и поверхность покрыты бумагами, заметками, монетами, перьями и чернилами. %SPEECH_ON%Есть... одна проблема. С моими работниками.%SPEECH_OFF% Он прочищает горло. %SPEECH_ON%Бывшими работниками, пожалуй, следует сказать, поскольку их разорвали на тысячу лент и съели, как мне сообщили, самые многочисленные и свирепые из пожирающих тварей, каких эти края видели на памяти.%SPEECH_OFF% Он открывает бюро и достаёт свиток пергамента. Разворачивает его и показывает вам. На нём довольно жуткий набросок огромного рогатого нахцерера с раскрытой пастью и торчащими исполинскими зазубренными клыками. %SPEECH_ON%Знакомо ли вам это?%SPEECH_OFF% — спрашивает он, и пергамент начинает дрожать от гнева в его толстых пальцах. Вы говорите, что более-менее знакомы. %SPEECH_ON%Что ж, эта тварь и её мерзкие друзья обходятся моей... деятельности. Обходятся очень дорого. Это не может продолжаться, и с этим нужно разобраться. Причём крайне поспешно. Это не мелочь, и я готов щедро вознаградить того, кто примет это предложение. Будете ли это вы?%SPEECH_OFF%}"
     }
     // context: legend_hunting_skin_ghouls_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Accepting your 'opportunity' could cost my company dearly as well. What will you pay? | It appears you can afford it. Let's talk money. | About that 'compensation'...}"
-        ru = ""
+        ru = "{Принятие вашей 'возможности' может дорого обойтись и моей компании. Сколько вы заплатите? | Похоже, вы можете себе это позволить. Давайте поговорим о деньгах. | Насчёт той 'компенсации'...}"
     }
     // context: legend_hunting_skin_ghouls_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]{You stumble across a dead farmer with its flesh ripped to pieces. %randombrother% crouches and runs and inspects the corpse. %SPEECH_ON%This is clearly the work of a skin ghoul. They're close...%SPEECH_OFF% | %randombrother% spits and nods.%SPEECH_ON%Alright. We're close. Rather, they're close. %SPEECH_OFF%Well that's good. Time for the men to find these monsters. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]{Вы натыкаетесь на мёртвого фермера, плоть которого разорвана на куски. %randombrother% приседает и осматривает труп. %SPEECH_ON%Это явно дело рук бледного упыря. Они близко...%SPEECH_OFF% | %randombrother% сплёвывает и кивает.%SPEECH_ON%Ладно. Мы близко. То есть они близко. %SPEECH_OFF%Что ж, это хорошо. Пора людям найти этих чудовищ. }"
     }
     // context: legend_hunting_skin_ghouls_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_skin_ghoul.png[/img]{The horde of skin ghouls suddenly turn as one. They let out a screech unlike anything you've ever heard before. Claws raised before them, the began to swarm towards the company.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_skin_ghoul.png[/img]{Орда бледных упырей внезапно разворачивается как один. Они издают визг, какого вы никогда прежде не слышали. Подняв когти, они начинают роем двигаться к компании.}"
     }
     // context: legend_hunting_skin_ghouls_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_skin_ghoul_dead.png[/img]{The last of the skin ghouls is dealt with. You nod at the company's good work then order the men to gather weapons and tend to the wounded, glad these beasts have been vanquished. }"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_skin_ghoul_dead.png[/img]{С последним бледным упырём покончено. Вы одобрительно киваете компании за хорошую работу, затем велите собрать оружие и заняться ранеными, довольный тем, что эти твари побеждены. }"
     }
     // context: legend_hunting_skin_ghouls_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_85.png[/img]{%employer% meets you at the town entrance and there's a crowd of folks beside him. He welcomes you warmly, stating he had a scout following you who saw the whole battle unfold. After he hands you your reward, the townsfolk come forward one by one, many of which are reluctant to stare a sellsword in the eyes, but they offer a few gifts as thanks for relieving them of the skin ghoul horrors. | You have to track down %employer%, ultimately finding the man in a stable livery with a peasant girl. He bolts upward from the hay, startling the horses which whinny and stamp their hooves. Half-dressed, the man states he already has your pay and forks it over. Eyeing you eyeing the girl, he then starts to grab whatever's in reach, including from the saddlebags of stabled mounts, and hands them over.%SPEECH_ON%The, uh, townsfolk also sought to pitch in. You know, as thanks.%SPEECH_OFF%Right. For further 'thanks' you ask if he'll give you whatever's in a nearby satchel. | %employer% welcomes you back with a great clap and rub of his hands, as though you'd just brought in a turkey and not the horrifying evidence of your victory. After paying you the agreed reward, you hear some surprising news. The mayor states that the estate of a lost townsman could not be properly divvied up and, as further thanks, you're free to take what's left of it.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_85.png[/img]{%employer% встречает вас у городских ворот, а рядом с ним — толпа горожан. Он тепло приветствует вас, говоря, что за вами следовал его разведчик, который видел всю битву. После того как он вручает вам награду, горожане подходят по одному; многие не решаются смотреть наёмнику в глаза, но предлагают несколько подарков в благодарность за избавление от ужасов бледных упырей. | Вам приходится разыскивать %employer% и в конце концов находить его в конюшне с крестьянской девушкой. Он вскакивает с сена, пугая лошадей, которые ржут и бьют копытами. Полуодетый, он заявляет, что плата у него уже готова, и отсчитывает её. Заметив, что вы смотрите на девушку, он начинает хватать всё, что попадётся под руку, в том числе из седельных сумок стоящих в стойлах лошадей, и протягивает вам.%SPEECH_ON%Горожане, э-э, тоже захотели внести вклад. Ну, знаете, в знак благодарности.%SPEECH_OFF%Ясно. В качестве дальнейшей 'благодарности' вы просите отдать вам всё, что лежит в ближайшей сумке. | %employer% встречает вас, хлопая в ладоши и потирая руки, словно вы принесли ему индейку, а не ужасающие доказательства своей победы. После выплаты оговорённой награды вас ждёт неожиданная новость. Мэр сообщает, что имущество пропавшего горожанина не удалось как следует разделить, и в качестве дополнительной благодарности вы можете забрать то, что от него осталось.}"
     }
     // context: legend_hunting_skin_ghouls_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of skin ghouls"
-        ru = ""
+        ru = "Избавил город от бледных упырей"
     }
     // context: legend_hunting_skin_ghouls_contract.spawnEnemies.party.setDescription()
     {
         en = "A horde of terrorizing skin ghouls."
-        ru = ""
+        ru = "Орда терроризирующих бледных упырей."
     }
     // FILE: scripts\contracts\contracts\legend_hunting_stollwurms_contract.nut
     // context: legend_hunting_stollwurms_contract.create.m.Name
