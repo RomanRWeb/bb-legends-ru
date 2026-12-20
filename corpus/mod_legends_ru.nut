@@ -72933,190 +72933,184 @@ local pairs = [
     // context: legend_hunting_coven_leader_contract.create.m.Name
     {
         en = "A Cavort with the Coven (Legendary)"
-        ru = ""
+        ru = "Кутеж с ковеном (Легендарный)"
     }
     // context: legend_hunting_coven_leader_contract.create.m.DescriptionTemplates
     {
         en = "Dark rituals, flawless beauty, a nobleman's ardor. Twisted and maniacal, you must face the coven of witches."
-        ru = ""
+        ru = "Тёмные ритуалы, безупречная красота, пыл знатного вельможи. Искажённые и одержимые, вы должны встретиться лицом к лицу с ковеном ведьм."
     }
     // context: legend_hunting_coven_leader_contract.create.m.DescriptionTemplates
     {
         en = "The Coven is a cabal of dark souls and twisted minds, their sinister powers spreads their malevolent influence far and wide."
-        ru = ""
+        ru = "Ковен — это сборище тёмных душ и искажённых умов, чьи зловещие силы распространяют их злое влияние далеко и широко."
     }
     // context: legend_hunting_coven_leader_contract.create.m.DescriptionTemplates
     {
         en = "A Coven is a cesspit of dark magic and corruption. Burn them all, and quickly! Lest they claim your soul."
-        ru = ""
+        ru = "Ковен — это выгребная яма тёмной магии и порчи. Сожгите их всех, и поскорее! Иначе они заберут вашу душу."
     }
     // context: legend_hunting_coven_leader_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         en = "Stay around %townname% and protect %employer%'s playboy son"
-        ru = ""
+        ru = "Оставаться в окрестностях %townname% и защищать сына-ловеласа %employer%"
     }
     // context: legend_hunting_coven_leader_contract.createStates.m.States.push().update.Contract.setScreen()
     // en = "Curse"  // идентификатор экрана
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]{You enter the keep of %employer% and are ushered down corridors and into a darkened bedroom lit by candles. The whole room appears to be arranged as some kind of lover's nest, centered around a huge canopied bed, the largest you have ever seen. The side tables are arrayed with wine bottles and the floor sprinkled with rose petals. You begin to imagine what must have happened in this space, but your thoughts are cut off by a gruff voice from a large man in rich robes. %SPEECH_ON%Disgusting isn't it? A den of debauchery and heresy, in my own house! Performed by my own blood no less. I tried to raise my kin right, gave them all the opportunity in the world. How do they repay me? With hedonous acts that tarnish our good name! Can you believe the youth of today?%SPEECH_OFF% You shift in place, thinking of the best way to reply, but he continues. %SPEECH_ON%It's a disgrace. The sex and alcohol is not the worst of it though, the boy has terrible taste in prostitutes and fell in with witches.  Now they are saying he agreed to give up the town in exchange for some debaucherous act with the leader of the coven. Well I am not giving up the town my ancestors built up from dirt. You are to accompany him out to meet the leader, and 'negotiate' a new 'deal'.%SPEECH_OFF%   | Unusually your employer %protectee% meets you outside of town in a grove of trees.%SPEECH_ON%Thank the gods you came, I was worried my dad %employer% would see you first.  You see I have gotten in some trouble, and I would prefer to resolve it before he does, perhaps win back some respect. %SPEECH_OFF% You ask what kind of trouble. %SPEECH_ON%One night while out carousing, I met a group of women, the most beautiful i have ever seen. They looked at me from across the crowded inn, and we drunk and danced the night away, winding up in my room at the keep. There were five of them, and we were joking around playing games, the kind where you end up with fewer clothes and more alcohol. It sounds foolish now, but they were so suple and inviting. They offered to let me have my way with all of them, if I would offer them the keys to the town. I was so drunk and my manhood was so enraged, that I would offer anything for a chance to sleep with five gorgeous women at once. They danced and massaged, they did such unspeakable things to me, and to each other. It grew to a fever pitch, until at the very height of the moment as I climaxed, it all started to go wrong. The one who was atop me seemed to lose weight in an instant, her bosom shriveled and her skin fell in wrinkles, spotted and crusted. It was foul. Before I knew it, I was completely surrounded by the fetid stench of five disgusting old women. They cackled, with maddening glee. Then they held up the contract I had signed. %SPEECH_OFF%  The man looks deflated, and looks up at you pleadingly %SPEECH_ON%   I have to make this right. I am sure I can negotiate a better deal, perhaps plead with them for mercy. Will you accompany me out to see the coven? %SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_79.png[/img]{Вы входите в крепость %employer% и идёте по коридорам в затемнённую спальню, освещённую свечами. Вся комната, кажется, устроена как любовное гнёздышко с огромной кроватью под балдахином в центре — самой большой из всех, что вы когда-либо видели. Прикроватные столики уставлены бутылками вина, а пол усыпан лепестками роз. Вы начинаете представлять, что здесь происходило, но ваши мысли прерывает грубый голос крупного мужчины в богатых одеждах. %SPEECH_ON%Мерзость, правда? Притон разврата и ереси в моём собственном доме! И устроил это не кто иной, как моя собственная кровь. Я старался как следует воспитать родню, дал им все возможности в мире. Как они мне за это платят? Гедонистическими выходками, которые пятнают наше доброе имя! Вы можете поверить в нынешнюю молодёжь?%SPEECH_OFF% Вы переступаете с ноги на ногу, подыскивая лучший ответ, но он продолжает. %SPEECH_ON%Это позор. И секс с алкоголем — ещё не худшее. У мальчишки ужасный вкус в выборе проституток, и он связался с ведьмами. Теперь они говорят, что он согласился отдать город в обмен на некие развратные утехи с главой ковена. Что ж, я не отдам город, который мои предки построили из грязи. Вы должны сопроводить его на встречу с главой и 'обсудить' новую 'сделку'.%SPEECH_OFF% | Как ни странно, ваш наниматель %protectee% встречает вас за городом в роще.%SPEECH_ON%Слава богам, что вы пришли; я боялся, что мой отец %employer% увидит вас первым. Видите ли, я попал в неприятности и предпочёл бы уладить их до того, как он вмешается, — может, вернуть немного уважения.%SPEECH_OFF%Вы спрашиваете, что за неприятности.%SPEECH_ON%Однажды ночью, когда я кутил, я встретил группу женщин, самых прекрасных из всех, кого я когда-либо видел. Они смотрели на меня из другого конца переполненной таверны, и мы пили и танцевали всю ночь, а закончили в моей комнате в крепости. Их было пятеро, и мы шутили и играли в игры, в которых остаёшься с меньшим количеством одежды и большим количеством алкоголя. Сейчас это звучит глупо, но они были такими гибкими и манящими. Они предложили мне развлечься со всеми ними, если я отдам им ключи от города. Я был так пьян, и мужское начало во мне так бушевало, что я согласился бы на что угодно ради шанса переспать с пятью великолепными женщинами разом. Они танцевали и делали массаж, они вытворяли со мной и друг с другом такие невообразимые вещи. Всё накалялось до исступления, пока в самый пик, когда я достиг разрядки, всё не начало идти не так. Та, что была сверху, казалось, вмиг потеряла в весе, её грудь сморщилась, а кожа обвисла складками, покрылась пятнами и коркой. Это было отвратительно. Не успел я опомниться, как меня полностью окружил зловонный запах пяти омерзительных старух. Они зашлись визгливым, безумным хохотом. Затем подняли контракт, который я подписал.%SPEECH_OFF%  Мужчина выглядит поникшим и с мольбой смотрит на вас.%SPEECH_ON%   Я должен всё исправить. Уверен, я смогу договориться о сделке получше, быть может, вымолить у них пощаду. Вы сопроводите меня на встречу с ковеном?%SPEECH_OFF% }"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{You'll have to pay us very well in order to take on this enemy. | Convince me this is worth it with a full pouch of crowns. | I expect to be paid very well to fight an enemy as this.}"
-        ru = ""
+        ru = "{Вам придётся очень хорошо нам заплатить, чтобы мы взялись за такого врага. | Убедите меня, что оно того стоит, полным кошелем крон. | Я рассчитываю на очень хорошую плату, чтобы сражаться с таким врагом.}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Sounds to me like you should honor your pact. | This won't be worth the risk. | I'd rather not get the company involved with an enemy like this.}"
-        ru = ""
+        ru = "{Похоже, вам стоит сдержать свой уговор. | Это не стоит риска. | Я бы предпочёл не ввязывать компанию в дело с таким врагом.}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]{%randombrother% comes up to you. %They're_randombrother% auguring %their_randombrother% ear with a pinky.%SPEECH_ON%Hey there captain. You seen any of them saucy broads yet?%SPEECH_OFF%Hearing this, %randombrother2% comes over. %They_randombrother2% leans in.%SPEECH_ON%Hey, the way I hear it them hexes ARE quite the lookers, but that's how they get ya. They fool ya with their charms and then eat yer very soul.%SPEECH_OFF%Laughing, %randombrother% wipes the wax on %randombrother2%'s garb.%SPEECH_ON%They'll have to go to %randomtown% to get my soul, then, cause another woman done beat them to the punch.%SPEECH_OFF% | You're inspecting inventory when %randombrother% comes up. You'd sent %them_randombrother% to scout the lands and %they're_randombrother% readied a report.%SPEECH_ON%Sir, nothing sighted as of yet, but I got talking to some of the locals. The way they have it, the witches make pacts with regular folk and then trade on the investment years later, usually with great interest. They said they can fool you into seeing them as licentious minxes. They can bed you right into the grave! I said that sounded like cicada cockamamie to me.%SPEECH_OFF%Nodding, you ask the man what the hell a cicada is. %They_randombrother% laughs.%SPEECH_ON%Seriously? It's a kind of nut, sir.%SPEECH_OFF% | The brothers are idling the time away, bantering about women and witches alike and if there's any real significant difference at all. %randombrother% holds %their_randombrother% hand out.%SPEECH_ON%Now in all seriousness, I've heard tales of these wenches. They can put a hex on you to make you see things. They'll make you sign bloodpacts and if you don't pay they'll cut your kneecaps out and use them for divination. Hell, when I was a child, my neighbor made a deal with one and then he disappeared. I later saw a mysterious woman walking around with a fresh skull being used for a lantern!%SPEECH_OFF%%randombrother2% nods attentively.%SPEECH_ON%That's incredible, but does anybody know what a witch does?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_79.png[/img]{%randombrother% подходит к вам. Он ковыряет в ухе мизинцем.%SPEECH_ON%Привет, капитан. Не видел ещё ни одной из этих бойких девиц?%SPEECH_OFF%Услышав это, подходит %randombrother2%. Он наклоняется ближе.%SPEECH_ON%Слышал я, эти ведьмы и впрямь те ещё красотки, но именно так они тебя и ловят. Морочат чарами, а потом сжирают твою душу.%SPEECH_OFF%Смеясь, %randombrother% вытирает воск об одежду %randombrother2%.%SPEECH_ON%Тогда им придётся отправиться за моей душой в %randomtown%, потому что другая женщина уже меня опередила.%SPEECH_OFF% | Вы осматриваете припасы, когда подходит %randombrother%. Вы отправляли его разведать земли, и он готов был доложить.%SPEECH_ON%Сэр, пока ничего не заметил, но я поговорил с местными. По их словам, ведьмы заключают договоры с обычными людьми, а потом через годы требуют плату по вложению, обычно с большими процентами. Говорят, они могут обмануть вас, заставив видеть в них распутных красоток. Они могут уложить вас прямиком в могилу! Я сказал, что это звучит как какая-то цикадианская чушь.%SPEECH_OFF%Кивнув, вы спрашиваете, что, чёрт возьми, такое цикада. Он смеётся.%SPEECH_ON%Серьёзно? Это вроде ореха, сэр.%SPEECH_OFF% | Братья убивают время, болтая о женщинах и ведьмах и о том, есть ли между ними вообще какая-то существенная разница. %randombrother% протягивает руку.%SPEECH_ON%А если серьёзно, я слышал истории об этих девицах. Они могут наложить на тебя чары, чтобы ты видел всякое. Они заставят тебя подписать кровавые договоры, а если не заплатишь, вырежут коленные чашечки и станут гадать по ним. Чёрт, когда я был ребёнком, мой сосед заключил сделку с одной из них, а потом исчез. Позже я видел таинственную женщину, которая расхаживала со свежим черепом вместо фонаря!%SPEECH_OFF%%randombrother2% внимательно кивает.%SPEECH_ON%Невероятно, но кто-нибудь вообще знает, что ведьма делает?%SPEECH_OFF%}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Stay focused, lads."
-        ru = ""
+        ru = "Не отвлекайтесь, парни."
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_106.png[/img]{A lone woman crosses your path and approaches between a gap of trees. She saunters with her thighs slipping in and out of a silk dress. Her skin is spotless and emerald eyes stare between locks of red with licentiousness you haven't seen since you were just a lad. You know this woman is a witch for such perfection cannot stand in this world and in these parts it is like putting on makeup to go to the grave. Which is what she has done. You draw your sword and tell her to face her doom with honor. The witch's skin wrinkles to true, ghastly form, and she cackles with delight.%SPEECH_ON%Ah, for a moment I had you, but the cock slackens, and the pride returns. You've such delightful scents, sellsword. I'll make sure they save you just for me.%SPEECH_OFF%Before you can ask what she means, the two trees she stand between blossom with the stretching of spider legs. Great black bulbs emerge from the thicket and scuttle to the terra below, the webknechts clacking their mandibles with imago hunger. The witch's hands go up and her fingers dance like a puppeteer in command of the clouds above.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_106.png[/img]{Одинокая женщина пересекает вам путь и приближается из просвета между деревьями. Она идёт неторопливо, и её бёдра то и дело показываются из-под шёлкового платья. Её кожа безупречна, а изумрудные глаза смотрят из-под рыжих локонов с такой похотливостью, какой вы не видели с тех пор, как были юнцом. Вы знаете, что эта женщина — ведьма, ибо такое совершенство не может существовать в этом мире, а в здешних краях это всё равно что накраситься перед тем, как отправиться в могилу. Что она и сделала. Вы обнажаете меч и велите ей встретить свой конец с честью. Кожа ведьмы морщится, принимая свой истинный, жуткий облик, и она с восторгом хихикает.%SPEECH_ON%Ах, на миг я тебя поймала, но мужская плоть слабеет, и гордость возвращается. От тебя так дивно пахнет, наёмник. Я позабочусь, чтобы тебя оставили мне.%SPEECH_OFF%Прежде чем вы успеваете спросить, что она имеет в виду, два дерева, между которыми она стоит, расцветают, вытягивая паучьи лапы. Из чащи появляются огромные чёрные клубки и перебегают на землю, а сетеплёты щёлкают жвалами с голодом имаго. Руки ведьмы взмывают вверх, и её пальцы танцуют, словно пальцы кукловода, повелевающего облаками над головой.}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_106.png[/img]{%randombrother% whistles and tips %their_randombrother% cap at the beautiful ladies which have arrived seemingly out of nowhere to swoon before the company. You hold the sellsword back and step forward, but before you can speak one of the women holds her hands up and strides to meet you.%SPEECH_ON%Let me show you my true self, sellsword.%SPEECH_OFF%Her arms go to her sides and there turn grey and shrivel like wet almond skin. Once bright and silken hair falls out in long wispy strands until her grotesque skull is bared, the last roots there holding clumped assemblage of gnats and lice like final congregates upon a dying world. She bows, her face up toward you with a yellow grin shorn across it.%SPEECH_ON%We've great power, sellsword, of this you surely see. I offer you a deal.%SPEECH_OFF%She produces a tiny vial in each hand, one carrying a drop of green liquid, the other blue. She smiles and spins them in her fingers as she talks.%SPEECH_ON%A drink for the body, or for the spirit. Men would kill for either. I offer you one in exchange for the firstborn's life. What worth is the offspring of a stranger? You've slaughtered your fair share, have you not? Stand aside, sellsword, and let us have this one. Or confront us, risk your men's lives, and your own, all for some runt who won't remember your face in due time. It's your choice.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_106.png[/img]{%randombrother% свистит и приподнимает шляпу перед прекрасными дамами, которые, кажется, явились из ниоткуда, чтобы растаять перед компанией. Вы удерживаете наёмника и выходите вперёд, но прежде чем успеваете заговорить, одна из женщин поднимает руки и шагает вам навстречу.%SPEECH_ON%Позвольте показать вам свою истинную сущность, наёмник.%SPEECH_OFF%Её руки опускаются, сереют и сморщиваются, словно размокшая миндальная кожура. Когда-то яркие шёлковые волосы выпадают длинными жидкими прядями, пока не обнажается отвратительный череп, а последние корни там удерживают свалявшиеся скопления мошек и вшей, словно последние прихожане на умирающем мире. Она кланяется, поднимая к вам лицо с жёлтой ухмылкой поперёк него.%SPEECH_ON%У нас есть великая сила, наёмник, это вы, несомненно, видите. Я предлагаю вам сделку.%SPEECH_OFF%В каждой руке она достаёт крошечный флакон: в одном капля зелёной жидкости, в другом — синей. Она улыбается и крутит их в пальцах, пока говорит.%SPEECH_ON%Напиток для тела или для духа. Мужчины убивали бы за любой из них. Я предлагаю вам один в обмен на жизнь первенца. Какова цена потомства чужого человека? Вы ведь уже пролили немало крови, не так ли? Отойдите в сторону, наёмник, и позвольте нам взять этого. Или встаньте против нас, рискуя жизнями своих людей и своей собственной, ради какого-то сопляка, который через несколько лет и лица вашего не вспомнит. Выбирайте.%SPEECH_OFF%}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "I will never yield that boy to you hags. To arms!"
-        ru = ""
+        ru = "Я никогда не отдам вам, карги, этого мальчишку. К оружию!"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "I desire a drink for the body."
-        ru = ""
+        ru = "Я хочу напиток для тела."
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "I desire a drink for the spirit."
-        ru = ""
+        ru = "Я хочу напиток для духа."
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_106.png[/img]{The witch smiles.%SPEECH_ON%A man is nothing without an able body to maneuver him through the world. Here you are, sellsword. Please, do not waste it.%SPEECH_OFF%She tosses you the vial. Twisting through the air, it winks viridian spectra across the earth, each dip of its faint light springing forth a tiny flower out of unseeded mud. You catch the glass. It vibrates in your hand, and the ache of your bones slowly depart, as though your fist had been asleep all this time and you just didn't know it. When you look up for an explanation the witches are already gone. A lone cry is all that's left, piping up in the great distance yet with no way to ascertain just how far off it is. No doubt it is the demise of %employer%'s son.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_106.png[/img]{Ведьма улыбается.%SPEECH_ON%Мужчина — ничто без крепкого тела, чтобы двигаться по миру. Вот, наёмник. Прошу, не потрать его зря.%SPEECH_OFF%Она бросает вам флакон. Кружась в воздухе, он рассыпает изумрудные блики по земле, и от каждого отблеска его слабого света из несеяной грязи пробивается крошечный цветок. Вы ловите склянку. Она вибрирует в руке, и боль в костях медленно уходит, словно ваш кулак всё это время спал, а вы просто не знали. Когда вы поднимаете взгляд в поисках объяснений, ведьм уже нет. Остался лишь одинокий крик, взлетающий в великую даль, но невозможно понять, насколько далеко он звучит. Вне всяких сомнений, это гибель сына %employer%.}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         // ::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(::Const.World.Assets.RelationCivilianContractFail * 2, "Betrayed " + this.Contract.getEmployer().getName() + " and struck a deal with witches");
         mode = "pattern"
-        en = "Betrayed <this.Contract.getEmployer().getName()> and struck a deal with witches"
-        ru = ""
+        en = "Betrayed <employer:str> and struck a deal with witches"
+        ru = "Предал <employer> и заключил сделку с ведьмами"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_106.png[/img]{With a flip of her hand and a bump of her wrist the witch shunts the green vial down her sleeve. The remaining blue vial she holds out to you.%SPEECH_ON%A smart man you are, sellsword.%SPEECH_OFF%She snorts harshly, her fat nose shriveling into a maggot's girth before flopping back down.%SPEECH_ON%I do sense sharp minded men in your blood, sellsword. I'd almost want to have the blood for myself.%SPEECH_OFF%Her eyes stare at you like a cat upon a delimbed cricket, a cricket which still dares to move. But then her smile returns, more gum than teeth, more black than pink.%SPEECH_ON%Ah, well, a deal is a deal. Here you are.%SPEECH_OFF%She throws the vial through the air and by the time you catch it and look back the witches are gone. You hear the faint cry of horrific torture, its distance seemingly both near and far, and you've little doubt that it is the demise of %employer%'s son.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_106.png[/img]{Взмахом руки и движением запястья ведьма сбрасывает зелёный флакон в рукав. Оставшийся синий флакон она протягивает вам.%SPEECH_ON%Умный вы человек, наёмник.%SPEECH_OFF%Она резко фыркает, её толстый нос сморщивается до размеров личинки, а затем снова обвисает.%SPEECH_ON%Я и впрямь чую в вашей крови острый ум, наёмник. Я почти захотела заполучить эту кровь себе.%SPEECH_OFF%Её глаза смотрят на вас, как кошка на лишённого лап сверчка — сверчка, который всё ещё смеет шевелиться. Но затем возвращается улыбка, больше дёсен, чем зубов, больше чёрного, чем розового.%SPEECH_ON%Ах, что ж, сделка есть сделка. Вот, держите.%SPEECH_OFF%Она бросает флакон в воздух, и к тому времени, как вы ловите его и поднимаете взгляд, ведьм уже нет. Вы слышите слабый крик чудовищной пытки, звучащий одновременно и близко, и далеко, и у вас мало сомнений, что это гибель сына %employer%.}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_106.png[/img]{%randombrother% whistles and yells out.%SPEECH_ON%We've company. Nice... beautiful company...%SPEECH_OFF%A licentious looking woman is approaching the band. She sashays over the ground with ease, one finger playing with her ear, the other pinching a stone hanging over her bulging bosom. You clap the sellsword on the shoulder.%SPEECH_ON%That's no ordinary lady.%SPEECH_OFF%Just as the words leave your lips, the woman's ample and youthful features shrivel into a patterned grey and her luxurious hair withers from her pate and what you're left with is a hag, grinning with nothing but evil intentions. To arms! Keep %protectee% safe! | You spot a woman approaching the party. She's wearing bright red and a necklace sways over and between her ample bosom. It's quite the sight, but she is flawless and such a thing does not exist in this world.\n\nYou draw your sword. The lady sees the steel and then looks at you with a wily grin. Plots of hair fall from her head and what's left shrivels into grey wisps. Her skin shrinks into pale valleys and her fingernails grow so long they curl. She points a finger at you and screams that nobody will prevent the conclusion of the pact she's made. You yell out to the company to make sure %protectee% is kept out of harm's way. | A woman is spotted approaching the company. The sellswords are ensorcelled by her beauty, but you know better. You draw your sword and clang it loud enough to draw the ire of this supposed lady. She sneers and her lips snap back with a grin that goes from nearly ear to ear. Her skin tightens until it creases and turns a pale grey. She laughs and laughs as her hair falls out. The witch points a finger at you.%SPEECH_ON%Ah, I smell your ancestry, sellsword, but it matters not where you come from. The pact must be paid by the firstborn's blood and anyone who stands in our way will bleed in kind!%SPEECH_OFF%The company falls into formation and you tell %protectee% to keep his head down.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_106.png[/img]{%randombrother% свистит и кричит.%SPEECH_ON%У нас гости. Приятные... прекрасные гости...%SPEECH_OFF%К отряду приближается похотливая на вид женщина. Она непринуждённо покачивает бёдрами, идя по земле: одним пальцем играет с ухом, другим теребит камень, свисающий над её пышной грудью. Вы хлопаете наёмника по плечу.%SPEECH_ON%Это не обычная леди.%SPEECH_OFF%Едва слова слетают с ваших губ, как пышные и юные черты женщины сморщиваются, сереют и покрываются узором, а роскошные волосы увядают на голове, и остаётся лишь карга, ухмыляющаяся с одними злыми намерениями. К оружию! Защищайте %protectee%! | Вы замечаете женщину, приближающуюся к отряду. На ней ярко-красное платье, а ожерелье покачивается на её пышной груди и между ней. Зрелище что надо, но она безупречна, а такого в этом мире не бывает.\n\nВы обнажаете меч. Леди видит сталь и одаривает вас хитроватой ухмылкой. Пряди волос падают с её головы, а остатки сморщиваются в седые космы. Кожа стягивается в бледные впадины, а ногти отрастают так длинно, что закручиваются. Она указывает на вас пальцем и кричит, что никто не помешает завершению заключённой ею сделки. Вы кричите компании, чтобы %protectee% держали подальше от опасности. | Замечена женщина, приближающаяся к компании. Наёмники околдованы её красотой, но вы знаете лучше. Вы обнажаете меч и лязгаете им достаточно громко, чтобы вызвать гнев этой мнимой леди. Она кривится, и её губы оттягиваются в ухмылке почти от уха до уха. Кожа натягивается, покрывается складками и становится бледно-серой. Она смеётся и смеётся, пока волосы выпадают. Ведьма указывает на вас пальцем.%SPEECH_ON%Ах, я чую твоё происхождение, наёмник, но неважно, откуда ты родом. Договор должен быть оплачен кровью первенца, и всякий, кто встанет на нашем пути, истечёт кровью точно так же!%SPEECH_OFF%Компания строится, и вы велите %protectee% не поднимать головы.}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/event_124.png[/img]{As you start your return trip to %employer%, you find %superstitious% staring down at a witch. You can see the damned woman\'s lips are still moving and you rush over. She\'s speaking in curses which you shutup with the heel of your boot. Teeth flutter from rent gums as she laughs. You draw your sword and stab it between her eyes, putting her to rest once and for all. %superstitious% is just about shaking.%SPEECH_ON%She knew all about me! She knew everything, captain! She knew everything! She knew when I\'d die and how!%SPEECH_OFF%You tell the man to ignore every word the witch told him. Nodding, he rejoins the company, but his face grimaces with fortunes that can\'t go unheard.}",
         mode = "pattern"
         en = "[img]gfx/ui/events/event_124.png[/img]{As you start your return trip to %employer%, you find %superstitious% staring down at a witch. You can see the damned woman's lips are still moving and you rush over. She's speaking in curses which you shutup with the heel of your boot. Teeth flutter from rent gums as she laughs. You draw your sword and stab it between her eyes, putting her to rest once and for all. %superstitious% is just about shaking.%SPEECH_ON%She knew all about me! She knew everything, captain! She knew everything! She knew when I'd die and how!%SPEECH_OFF%You tell the man to ignore every word the witch told him. Nodding, he rejoins the company, but his face grimaces with fortunes that can't go unheard.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_124.png[/img]{Когда вы отправляетесь в обратный путь к %employer%, вы находите %superstitious% склонившимся над ведьмой. Вы видите, что губы проклятой женщины всё ещё шевелятся, и бросаетесь туда. Она произносит проклятия, которые вы обрываете каблуком сапога. Зубы разлетаются из разорванных дёсен, пока она смеётся. Вы обнажаете меч и вонзаете его ей между глаз, упокаивая её раз и навсегда. %superstitious% прямо-таки трясётся.%SPEECH_ON%Она знала обо мне всё! Она знала всё, капитан! Она знала всё! Она знала, когда и как я умру!%SPEECH_OFF%Вы велите человеку не обращать внимания ни на одно слово ведьмы. Кивнув, он возвращается к компании, но его лицо кривится от предсказаний, которые невозможно не услышать.}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Don't think about it."
-        ru = ""
+        ru = "Не думай об этом."
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().start.::Legends.Effects.grant().List.push().text
     {
         // text = this.Contract.m.Dude.getName() + " is afraid"
         mode = "pattern"
-        en = "<this.Contract.m.Dude.getName()> is afraid"
-        ru = ""
+        en = "<dude:str> is afraid"
+        ru = "<dude> напуган"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().start.Contract.m.Dude.worsenMood()
     {
         en = "Was cursed by a witch"
-        ru = ""
+        ru = "Был проклят ведьмой"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_124.png[/img]{As the men recover from battle, a young peasant runs across the field hollering and whooping. You turn to see him fall before a witch and hold her ghastly, leathery body up, clutching it between his arms and rocking back and forth. Seeing you, he spits curses.%SPEECH_ON%Why'd you do it, huh? Goddam bastards the lot of ya! She was wed to me a fortnight ago and now I must bury her. Well I say take me with her! Do your worst, you savages! This world will bury us both, my love!%SPEECH_OFF%You raise an eyebrow. The man must have been bewitched sometime before your arrival, probably a lackey for the witches. Whatever you think, a few of the men are a bit disturbed by the sight of the grieving boy. However, one hardier sellsword with a slick grin and his hand on his weapon asks if he should grant the kid his request. You shake your head no and order the men back into formation.} "
-        ru = ""
+        ru = "[img]gfx/ui/events/event_124.png[/img]{Когда люди оправляются после боя, молодой крестьянин бежит через поле, крича и улюлюкая. Вы оборачиваетесь и видите, как он падает перед ведьмой и поднимает её жуткое, кожистое тело, сжимая его в объятиях и раскачиваясь взад-вперёд. Завидев вас, он сплёвывает проклятия.%SPEECH_ON%Зачем вы это сделали, а? Чёртовы ублюдки, все до одного! Она была обвенчана со мной две недели назад, а теперь я должен её хоронить. Так вот, говорю вам: забирайте и меня вместе с ней! Делайте что хотите, дикари! Этот мир похоронит нас обоих, любовь моя!%SPEECH_OFF%Вы поднимаете бровь. Этого человека, должно быть, околдовали ещё до вашего прибытия; вероятно, он был прислужником ведьм. Как бы там ни было, некоторые из людей несколько встревожены видом скорбящего парня. Однако один более закалённый наёмник с ухмылкой и рукой на оружии спрашивает, не исполнить ли просьбу парня. Вы качаете головой и приказываете людям строиться.}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Poor fool."
-        ru = ""
+        ru = "Бедный дурак."
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_124.png[/img]{The battle over, %randombrother% comes to your side. %They_randombrother% says %protectee% died during the fight. Says his eyeballs are gone as is his tongue, that his face looks like two wet rags folding in on each other. No point in going back to %employer% now. | You look down at %protectee%'s corpse. The eyeballs have been yanked and hang down his cheeks like wet craw. His face is stretched into a smile, though whatever put it that way couldn't have been the least bit funny. %randombrother% asks if the company should return to %employer% and you shake your head no. | You find %employer%'s firstborn crumpled on the ground. Every joint has been scooped or carved out, though when or how this happened is beyond you. %randombrother% tries to move the body, but it twists and clatters like a stringless puppet. The sellsword grimaces and throws the corpse back to the ground where it rimples into a basket of its own ribcage, the head egglike in the nest. There's no point in returning to %employer% now.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_124.png[/img]{Бой окончен, %randombrother% подходит к вам. Он говорит, что %protectee% погиб во время сражения. Говорит, глазные яблоки вырваны, как и язык, а лицо выглядит так, словно две мокрые тряпки сложились друг в друга. Возвращаться к %employer% теперь нет смысла. | Вы смотрите на труп %protectee%. Глазные яблоки вырваны и висят на щеках, словно мокрые потроха. Лицо растянуто в улыбке, хотя то, что с ним это сделало, вряд ли могло быть хоть сколько-нибудь смешным. %randombrother% спрашивает, стоит ли компании вернуться к %employer%, и вы качаете головой. | Вы находите первенца %employer% распростёртым на земле. Каждый сустав вынут или вырезан, хотя когда и как это случилось — выше вашего понимания. %randombrother% пытается сдвинуть тело, но оно выкручивается и гремит, словно марионетка без нитей. Наёмник морщится и швыряет труп обратно на землю, где тот складывается в корзину из собственной грудной клетки, а голова лежит в этом гнезде, словно яйцо. Возвращаться к %employer% теперь нет смысла.}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Shite, shite, shite!"
-        ru = ""
+        ru = "Дерьмо, дерьмо, дерьмо!"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         // ::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(::Const.World.Assets.RelationCivilianContractFail, "Failed to protect " + this.Contract.getEmployer().getName() + "\'s firstborn son");
         mode = "pattern"
-        en = "Failed to protect <this.Contract.getEmployer().getName()>'s firstborn son"
-        ru = ""
+        en = "Failed to protect <employer:str>'s firstborn son"
+        ru = "Не удалось защитить первенца-сына <employer>"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_16.png[/img]{%employer% was paying you to protect %protectee%. The firstborn is hard to protect when you leave %townname% and abandon him to the witches. Don't bother going back for your pay. | You had been tasked to keep %protectee% safe in %townname%, or did you forget? Don't bother going back, the firstborn is no doubt already dead or, worse, taken by the witches for some nefarious purpose.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_16.png[/img]{%employer% платил вам за защиту %protectee%. Трудно защитить первенца, если вы покидаете %townname% и бросаете его ведьмам. Не утруждайте себя возвращением за платой. | Вам поручили беречь %protectee% в %townname%, или вы забыли? Не утруждайте себя возвращением: первенец, без сомнения, уже мёртв или, что хуже, забран ведьмами ради каких-то мерзких целей.}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Oh, damn."
-        ru = ""
+        ru = "Ох, проклятье."
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]{%employer% embraces %protectee%, holding the firstborn tight. He looks at you.%SPEECH_ON%So it's done then, all the witches are dead?%SPEECH_OFF%You nod. The townsman nods back.%SPEECH_ON%Thank you! Thank you, mercenary!%SPEECH_OFF%He points you to a chest in the corner of the room. It's full of your payment. | You return %protectee% to %employer%. The townsman and firstborn embrace like the telling of two separate dreams of identical circumstance, slowly coming together despite the appeals of reality. Finally, they hug and clench one another and pause to stare at one another to be sure it's all real. You tell %employer% that every witch is dead, but that he should keep the tale to himself. He nods.%SPEECH_ON%Spirits feed on hubris, I know that much, and I shall take this story to the grave. I thank you for what you've done today, sellsword. I thank you to such lengths you could not possibly know. I've but one way to express my appreciation.%SPEECH_OFF%He brings you a satchel of gold. The sight of the bag bulging with coin brings a warm smile to your face. | %protectee% runs from your side and into the arms of %employer%. The townsman looks over his firstborn's shoulders.%SPEECH_ON%So it's done then, we are free of the curse?%SPEECH_OFF%You shrug and respond.%SPEECH_ON%You're free of the witches.%SPEECH_OFF%The townsman purses his lips and nods.%SPEECH_ON%Well, that's good enough. Your payment is over there in the satchel, as much as promised.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_79.png[/img]{%employer% обнимает %protectee%, крепко прижимая первенца. Он смотрит на вас.%SPEECH_ON%Значит, всё кончено, и все ведьмы мертвы?%SPEECH_OFF%Вы киваете. Горожанин кивает в ответ.%SPEECH_ON%Спасибо! Спасибо, наёмник!%SPEECH_OFF%Он указывает на сундук в углу комнаты. Он полон вашей платы. | Вы возвращаете %protectee% к %employer%. Горожанин и первенец обнимаются, словно два отдельных сна об одинаковых обстоятельствах, медленно сливающихся воедино вопреки доводам реальности. Наконец они обнимаются, сжимают друг друга и замирают, глядя друг на друга, чтобы убедиться, что всё это наяву. Вы говорите %employer%, что все ведьмы мертвы, но ему следует держать эту историю при себе. Он кивает.%SPEECH_ON%Духи питаются гордыней, это я знаю, и унесу эту историю в могилу. Благодарю вас за то, что вы сделали сегодня, наёмник. Благодарю так, что вы и представить не можете. У меня есть лишь один способ выразить признательность.%SPEECH_OFF%Он приносит вам кошель с золотом. Вид туго набитого монетами мешка вызывает у вас тёплую улыбку. | %protectee% бежит от вас в объятия %employer%. Горожанин смотрит поверх плеча первенца.%SPEECH_ON%Значит, всё кончено, и мы свободны от проклятия?%SPEECH_OFF%Вы пожимаете плечами и отвечаете.%SPEECH_ON%Вы свободны от ведьм.%SPEECH_OFF%Горожанин поджимает губы и кивает.%SPEECH_ON%Что ж, этого достаточно. Ваша плата вон в том кошеле, ровно столько, сколько обещано.%SPEECH_OFF%}"
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "All worked out in the end."
-        ru = ""
+        ru = "Всё в итоге уладилось."
     }
     // context: legend_hunting_coven_leader_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         // ::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(::Const.World.Assets.RelationCivilianContractSuccess, "Protected " + this.Contract.getEmployer().getName() + "\'s the town");
         mode = "pattern"
-        en = "Protected <this.Contract.getEmployer().getName()>'s the town"
-        ru = ""
+        en = "Protected <employer:str>'s the town"
+        ru = "Защитил город <employer>"
     }
     // context: legend_hunting_coven_leader_contract.onPrepareVariables._vars.push()
-    {
-        en = "superstitious"
-        ru = ""
-    }
+    // en = "superstitious"  // имя переменной шаблона
     // context: legend_hunting_coven_leader_contract.onPrepareVariables._vars.push()
-    {
-        en = "protectee"
-        ru = ""
-    }
+    // en = "protectee"  // имя переменной шаблона
     // FILE: scripts\contracts\contracts\legend_hunting_demon_alps_contract.nut
     // context: legend_hunting_demon_alps_contract.create.m.Name
     {
@@ -73751,178 +73745,178 @@ local pairs = [
     // context: legend_hunting_stollwurms_contract.create.m.Name
     {
         en = "Hunting Stollwurms (Legendary)"
-        ru = ""
+        ru = "Охота на штолльвурмов (Легендарный)"
     }
     // context: legend_hunting_stollwurms_contract.create.m.DescriptionTemplates
     {
         en = "You have to be either brave or foolish to fight a Lindwurm, the old saying goes. Looking at these especially monstrous specimens through your spyglass, you decide to add 'insane or desperate' to that list."
-        ru = ""
+        ru = "Говорят, чтобы сразиться с линдвурмом, нужно быть либо храбрецом, либо глупцом. Разглядывая в подзорную трубу этих особенно чудовищных особей, вы решаете добавить в этот список 'безумцев или отчаявшихся'."
     }
     // context: legend_hunting_stollwurms_contract.create.m.DescriptionTemplates
     {
         en = "Stollwurms scales are as hard as iron. Some tribes worship these apex predators as gods."
-        ru = ""
+        ru = "Чешуя штолльвурмов твёрда, как железо. Некоторые племена поклоняются этим верховным хищникам как богам."
     }
     // context: legend_hunting_stollwurms_contract.create.m.DescriptionTemplates
     {
         en = "Blessed are the maker stollwurms, whose passage cleanses the world. You don't believe that farkin' nonsense of course."
-        ru = ""
+        ru = "Благословенны штолльвурмы Творца, чьё шествие очищает мир. Вы, разумеется, не верите в эту чёртову чушь."
     }
     // context: legend_hunting_stollwurms_contract.createStates.m.States.push().start.Contract.m.BulletpointsObjectives
     {
         // "Hunt down the Stollwurms around " + this.Contract.m.Home.getName()
         mode = "pattern"
-        en = "Hunt down the Stollwurms around <this.Contract.m.Home.getName()>"
-        ru = ""
+        en = "Hunt down the Stollwurms around <home:str>"
+        ru = "Выследить штолльвурмов в окрестностях <home>"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{You enter the keep and are shown down to the cellar. While the room clearly once held food stores, they are reduced to rubbish now, smashed around the room. A huge hole has been smashed in one wall, and %employer% has his head pointed down the tunnel peering into the gloom. You see torchlight further down the tunnel, but a voice from the hole yells out. %SPEECH_ON%It's no use sire, the tunnel ends in a collapse.%SPEECH_OFF% %employer% turns back to the room and sees you waiting. %SPEECH_ON%Good, good. Glad to see you tracker. They tell me you have experience hunting wurms and as you can see, I have a wurm problem. A Stollwurm has been terrorising the area, raiding our supplies and taking cattle before disapearing as fast as it arrived. We have tried chasing it down the holes, laying traps and every other trick we can think of. This is no ordinary wurm, it is as quick as lightning and just as deadly. It has killed several of my men, and will require expert tracking to find. Are you up for the challenge?%SPEECH_OFF% }"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{Вы входите в крепость, и вас ведут в подвал. Хотя помещение явно когда-то служило кладовой, теперь от запасов остался мусор, разбросанный по всей комнате. В одной стене пробита огромная дыра, и %employer%, наклонив голову, вглядывается в туннель. Глубже в туннеле виден свет факелов, но из дыры раздаётся голос.%SPEECH_ON%Бесполезно, сир, туннель заканчивается обвалом.%SPEECH_OFF% %employer% оборачивается и видит, что вы ждёте.%SPEECH_ON%Хорошо, хорошо. Рад видеть вас, следопыт. Говорят, у вас есть опыт охоты на вурмов, и, как видите, у меня проблема с вурмами. Штолльвурм терроризирует округу, разоряет наши припасы и утаскивает скот, а потом исчезает так же быстро, как появляется. Мы пытались преследовать его по норам, ставили ловушки и перепробовали все остальные уловки, какие смогли придумать. Это не обычный вурм: он быстр, как молния, и столь же смертоносен. Он убил нескольких моих людей, и чтобы найти его, потребуется искусный следопыт. Возьмётесь за это испытание?%SPEECH_OFF% }"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{That's a mighty big task you're asking of us. | I expect to be well compensated to fight an enemy such as this. | I expect you to make me a rich man for this.}"
-        ru = ""
+        ru = "{Это весьма непростая задача, которую вы нам предлагаете. | Я рассчитываю на достойную плату за бой с таким врагом. | Я рассчитываю, что вы сделаете меня богачом за это.}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "{Sounds more like what you need are heroes and fools. | It's not worth the risk. | I don't think so.}"
-        ru = ""
+        ru = "{Судя по всему, вам нужны герои и глупцы. | Это не стоит риска. | Не думаю.}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_stollwurm_hole.png[/img]{%randombrother% points out a large burrow, big enough for three cows to walk abreast. The tunnel smells like fresh death and excrement, the stollwurm is no doubt close. | %randombrother% is poking at the edge of a hole. He turns to you with a grim look. %SPEECH_ON%Stollwurm took my great uncle. He was walking across a field and the ground opened up beneath him. The beast appeared directly below him, gobbled him up and left. I've had nightmares about them ever since. I do not like the size of these holes.%SPEECH_OFF% An offputting tale, when even the ground is not an ally. You direct the company to hold firm, those stollwurms cannot be far. | The tracks have the grass flattened in a snaking pattern with holes set to the sides. %randombrother% crouches beside the patterns.%SPEECH_ON%Either a plough with no dig or this be the critters we're lookin' for.%SPEECH_OFF%You nod. The stollwurm cannot be far.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_stollwurm_hole.png[/img]{%randombrother% указывает на большую нору, достаточно широкую, чтобы в ней бок о бок прошли три коровы. Туннель пахнет свежей смертью и испражнениями; штолльвурм, несомненно, близко. | %randombrother% ковыряет край норы. Он оборачивается к вам с мрачным видом. %SPEECH_ON%Штолльвурм забрал моего двоюродного деда. Он шёл через поле, и земля разверзлась под ним. Зверь появился прямо под ним, проглотил его и ушёл. С тех пор мне снятся о них кошмары. Мне не нравится размер этих нор.%SPEECH_OFF%Тревожная история, когда даже земля тебе не союзник. Вы приказываете компании держаться наготове: эти штолльвурмы не могут быть далеко. | Следы приминают траву извилистым узором, а по бокам зияют норы. %randombrother% приседает рядом со следами.%SPEECH_ON%Либо плуг без лемеха, либо это те самые твари, которых мы ищем.%SPEECH_OFF%Вы киваете. Штолльвурм не может быть далеко.}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Be on the lookout!"
-        ru = ""
+        ru = "Смотрите в оба!"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_stollwurm_hole_full.png[/img]{You are checking the map when %randombrother% calls out. Looking up, you see the stollwurms emerging from a hole in the ground, great sheets of dust streaming off their sides. Their bodies sway low to the ground as they whip their way toward the %companyname%. You draw out your sword and order the men into formation. | The company comes upon a cave lined with boulders at its front. But as you draw near, the rocks uncoil and flip mid-air and legs shoot out their bellies to plant the landings of what are clearly stollwurms. You step back as the beasts wriggle the dust off their backs and snap their maws with guttural croaking. They turn to you, eyes blinking, and begin to lazily come forward as though your mercenaries were but a minor inconvenience to dispatch. You order the company into formation. The monsters, perhaps sensing you are more of a threat, suddenly surge forward, powerfully hissing as their bodies sidewinder over the ground with surprising speed. | The %companyname% step toward a hill with bones crunching under every step. %randombrother% shushes the company and points to the hilltop. Stollwurms are curved about its crest as though to embroider the very earth. Seemingly sensing your stare, the beasts unfurl and come down the slope, some half twisting like children rolling down a hill. Their maws clap and snap, tongues licking the dust out of their eyes, altogether looking like sleepwalking critters more than murderous monsters. But the second their feet step upon the flat earth they seize up and bolt forward, their snaky shapes streaking across the boneyard, powdered bonemeal rooster tailing up in their wake. Drawing your sword, you urgently order the men to formation.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_stollwurm_hole_full.png[/img]{Вы сверяетесь с картой, когда кричит %randombrother%. Подняв взгляд, вы видите, как штолльвурмы выбираются из норы в земле, и с их боков потоками струится пыль. Их тела стелются низко над землёй, пока они стремительно мчатся к %companyname%. Вы обнажаете меч и приказываете людям строиться. | Компания натыкается на пещеру, вход в которую завален валунами. Но когда вы приближаетесь, камни разворачиваются и переворачиваются в воздухе, а из-под них выстреливают лапы, вставая на землю — это явно штолльвурмы. Вы отступаете, пока звери стряхивают пыль со спин и щёлкают пастями с утробным кваканьем. Они поворачиваются к вам, моргая глазами, и лениво движутся вперёд, словно ваши наёмники — лишь мелкая помеха, которую надо устранить. Вы приказываете компании строиться. Чудовища, возможно почуяв, что вы представляете большую угрозу, внезапно устремляются вперёд, мощно шипя, и их тела скользят по земле с удивительной скоростью. | %companyname% приближается к холму, и под каждым шагом хрустят кости. %randombrother% шикает на компанию и указывает на вершину. Штолльвурмы изогнулись вокруг гребня, словно вышивка на самой земле. Похоже, почуяв ваш взгляд, звери разворачиваются и спускаются по склону — некоторые наполовину кувыркаются, словно дети, катящиеся с горы. Их пасти хлопают и щёлкают, языки слизывают пыль с глаз, и все они больше похожи на сомнамбул, чем на убийственных чудовищ. Но едва их лапы ступают на ровную землю, они напрягаются и бросаются вперёд; их змеиные тела проносятся по костям, а за ними встаёт пыльный хвост из костяной муки. Обнажив меч, вы срочно приказываете людям строиться.}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_17.png[/img]{You find the stollwurms slithering about a dugout in the ground, but before you can go to battle a man interrupts you with a humanly hiss. He looks like he has not shaved in days, has a fat satchel yoked over both shoulders and a bandana bunches up his hair like potted sagebrush. Aside from his haggard looks there is not a weapon on him. You ask what he wants. He speaks hurriedly and in a hushed tone.%SPEECH_ON%You here to kill the stollwurms?%SPEECH_OFF%The nasty snakelike monsters are wriggling around in the distance, seemingly playing with one another like puppies or kittens would. You nod and tell him they're killers and you've been paid to slay them all. The man purses his lips.%SPEECH_ON% See that gleam in their coat? That's unique to them, and they are the last of their kind. These are rarified stollwurms, sir, and it'd be a horrid ruin upon the world itself for them to be made wholly nonexistent. How about I give you %bribe% crowns and, uh, you was paid by someone, right? So you take this, too.%SPEECH_OFF%He pulls a great, scratchy stollwurm skinsuit out of his satchel and offers to hand it over.%SPEECH_ON%Tell your employer you'd found and killed the stollwurms and show them this. They won't know the difference. And if you think about doublecrossing me here let me say this, I look a hint of crazy but I'm actually a barrel of it. And a crazy fark like myself wouldn't survive following these giant, wonderful, and beautiful stollwurms around if he didn't know a thing or two, got it?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_17.png[/img]{Вы находите штолльвурмов, ползающих вокруг земляной ямы, но прежде чем вы успеваете начать бой, вас прерывает человек с человеческим шипением. Он выглядит так, словно не брился несколько дней; через оба плеча у него перекинута туго набитая сумка, а бандана собирает волосы, словно горшок с полынью. Несмотря на измождённый вид, оружия при нём нет. Вы спрашиваете, чего он хочет. Он говорит торопливо и приглушённо.%SPEECH_ON%Вы здесь, чтобы убить штолльвурмов?%SPEECH_OFF%Мерзкие змееподобные чудовища извиваются вдали, словно играют друг с другом, как щенки или котята. Вы киваете и говорите, что они убийцы и вам заплатили, чтобы перебить их всех. Мужчина поджимает губы.%SPEECH_ON%Видите этот отблеск на их шкуре? Он присущ только им, и они последние в своём роде. Это редчайшие штолльвурмы, сэр, и если они исчезнут совсем, это будет ужасным уроном для самого мира. Как насчёт того, чтобы я дал вам %bribe% крон и, э-э, ведь вам кто-то платил, верно? Так что возьмите и это.%SPEECH_OFF%Он вытаскивает из сумки огромный шершавый костюм из шкуры штолльвурма и предлагает его отдать.%SPEECH_ON%Скажите нанимателю, что нашли и убили штолльвурмов, и покажите ему это. Они не заметят разницы. А если вы думаете обмануть меня здесь, позвольте сказать: я выгляжу лишь слегка безумным, но на самом деле я целая бочка безумия. И безумец вроде меня не выжил бы, преследуя этих огромных, чудесных и прекрасных штолльвурмов, если бы не знал пару хитростей, поняли?%SPEECH_OFF%}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Out of the way, fool. We have a beast to slay."
-        ru = ""
+        ru = "Прочь с дороги, дурак. Нам нужно убить чудовище."
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Very well. I accept your offer."
-        ru = ""
+        ru = "Что ж, я принимаю ваше предложение."
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_17.png[/img]{The way you see it the stollwurms here are not truly your problem, you were just paid to take care of them. And you could potentially get paid twice if the crazy stollwurm protector's skinsuit fools %employer%.\n\nYou take the deal. The fool thanks you and hugs you unexpectedly. He smells awful and his hair has become so matted and thick that tiny little bugs have bored out caves there and can be seen staring at you. A tiny skink scuttles between the stinky stalks and snatches one of the bugs. You throw the man back and wish him luck in whatever the hell he's doing. He puts out his thumb and pinky finger and wags the hand.%SPEECH_ON%You, sir, are righteous.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_17.png[/img]{Вы рассуждаете так: здешние штолльвурмы — не ваша забота, вам просто заплатили, чтобы с ними разобраться. И вы можете получить плату дважды, если костюм из шкуры от сумасшедшего защитника штолльвурмов обманет %employer%.\n\nВы принимаете сделку. Дурак благодарит вас и неожиданно обнимает. От него отвратительно пахнет, а волосы так свалялись и загустели, что в них крошечные букашки прогрызли пещеры, и видно, как они таращатся на вас. Крошечный сцинк снуёт между вонючими космами и хватает одного из жучков. Вы отталкиваете мужчину и желаете ему удачи в том, чем, чёрт возьми, он занимается. Он выставляет большой палец и мизинец и машет рукой.%SPEECH_ON%Вы, сэр, праведник.%SPEECH_OFF%}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Righteous. Right."
-        ru = ""
+        ru = "Праведник. Ага."
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().start.List.push().text
     {
         // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]" + bribe + "[/color] Crowns"
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]<bribe>[/color] Crowns"
-        ru = ""
+        en = "You gain [color=<color:word>]<bribe:val>[/color] Crowns"
+        ru = "Вы получаете [color=<color>]<bribe>[/color] крон"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_stollwurm.png[/img]{Dust clouds belch from a distant cave entrance. As you draw near, you can hear the hiss of the stollwurms and intermittent growling of something else entirely.%SPEECH_ON%Look, sir!%SPEECH_OFF%%randombrother% points to the rim of the cave dugout. There's a group of orcs tackling a stollwurm, one being slung around as it holds onto the tail, another is hand fighting its maw to not get bit. \n\nShaking your head, you draw out your sword and order the men into formation. Looks like this is going to be a proper barnstormer if there ever was one.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_stollwurm.png[/img]{Из далёкого входа в пещеру клубами валит пыль. Приближаясь, вы слышите шипение штолльвурмов и перемежающееся рычание чего-то совсем иного.%SPEECH_ON%Смотрите, сэр!%SPEECH_OFF%%randombrother% указывает на край пещерной ямы. Там группа орков напала на штолльвурма: один болтается, вцепившись ему в хвост, другой врукопашную борется с его пастью, чтобы не быть укушенным.\n\nПокачав головой, вы обнажаете меч и приказываете людям строиться. Похоже, это будет настоящее побоище, каких мало.}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "I don't know if this is good or bad."
-        ru = ""
+        ru = "Не знаю, хорошо это или плохо."
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.getResult.p.CombatID
     // en = "Stollwurms"  // внутренний ключ
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_41.png[/img]{You spot a merchant and his wagon trundling up the road. The rear of the wagon lifts upward and the caravan hand on the back is launched like a ragdoll. A streak of green slips behind the caravan and another goes to the side. The merchant turns and jumps into the wagon as stollwurms start their assault. These are no doubt the creatures you've been looking for. At your command, the %companyname% can rush forward before the caravan is destroyed.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_41.png[/img]{Вы замечаете торговца с повозкой, катящей по дороге. Зад повозки взлетает вверх, и погонщик на запятках летит, словно тряпичная кукла. Зелёная полоса проскальзывает за повозкой, другая — сбоку. Торговец оборачивается и запрыгивает в повозку, когда штолльвурмы начинают нападение. Это, несомненно, те самые твари, которых вы искали. По вашему приказу %companyname% может броситься вперёд, пока повозку не уничтожили.}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Attack!"
-        ru = ""
+        ru = "Атакуем!"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_41.png[/img]{The battle is over. You have the men skin a few of the stollwurms while you go and talk to the merchant. He bows in thanks and kisses your ringless finger.%SPEECH_ON%Thank you, sir, thank you! Ohhh, my wagon! My goods!%SPEECH_OFF%His eyes twist away to the remains of his caravan. He collapses, his knees in the debris, and shakes his head.%SPEECH_ON%I wish I had anything to pay you with, stranger, but it's all gone.%SPEECH_OFF%But then he holds a finger up. He jumps back to his feet and asks if you have a map. You show what you got, and he takes out a quill pen.%SPEECH_ON%Here, I know of a spot that is said to hold great treasure. I don't know if that's true or not, but the rumor's as good as gold if it is!%SPEECH_OFF%Yeah, if. You thank the merchant for his generosity anyway and wish him better luck on his journey ahead. As for the %companyname%, it needs to return to %employer% to get paid.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_41.png[/img]{Бой окончен. Вы велите людям освежевать нескольких штолльвурмов, пока сами идёте поговорить с торговцем. Он кланяется в знак благодарности и целует ваш палец без кольца.%SPEECH_ON%Спасибо, сэр, спасибо! Ох-х, моя повозка! Мой товар!%SPEECH_OFF%Его взгляд уходит к останкам каравана. Он падает на колени среди обломков и качает головой.%SPEECH_ON%Хотел бы я иметь хоть что-то, чем вам заплатить, чужеземец, но всё пропало.%SPEECH_OFF%Но тут он поднимает палец. Вскакивает на ноги и спрашивает, есть ли у вас карта. Вы показываете свою, и он достаёт гусиное перо.%SPEECH_ON%Вот, я знаю одно место, где, говорят, хранятся великие сокровища. Не знаю, правда ли это, но слух чего-то да стоит, если правда!%SPEECH_OFF%Ага, если. Вы всё равно благодарите торговца за щедрость и желаете ему удачи в дальнейшем пути. А %companyname% пора возвращаться к %employer% за платой.}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "We should pay a visit to that place one day."
-        ru = ""
+        ru = "Когда-нибудь стоит наведаться в то место."
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_60.png[/img]{The battle is over. You have half your men go about skinning the stollwurms to show %employer% when you get back. The other half sift through the remains of the merchant's caravan. There is nothing of note to find, not even gold. Anything of value has been smashed to pieces in the fighting. The merchant himself has been torn in half and the legs sit a way away with their pockets turned out and empty, %randombrother% squatting beside the remains. He nods.%SPEECH_ON%Well, that's a sorry way to go. Broke and even more broke.%SPEECH_OFF%You nod back and then holler at the men to pack their things. It is time to return to your employer and collect your pay.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_60.png[/img]{Бой окончен. Вы велите половине людей освежевать штолльвурмов, чтобы показать %employer% по возвращении. Вторая половина роется в останках торгового каравана. Ничего примечательного найти не удаётся, даже золота. Всё ценное разбито в щепки в бою. Самого торговца разорвало пополам, а его ноги лежат поодаль с вывернутыми и пустыми карманами; %randombrother% присел рядом с останками. Он кивает.%SPEECH_ON%Что ж, паршивый способ уйти. Разорён и ещё больше разорён.%SPEECH_OFF%Вы киваете в ответ и кричите людям собирать вещи. Пора возвращаться к нанимателю и получать плату.}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "At least we put an end to those beasts."
-        ru = ""
+        ru = "По крайней мере, мы положили конец этим тварям."
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_130.png[/img]{Fighting the stollwurms was like taking a butterknife and jabbing it into a basket of vipers. They fought like something from another world, hissing and spewing and biting, but they were no match for the %companyname%'s resolve and skill. You have the men scalp and skin the creatures and ready them for a return to %employer% for a well earned payday. | The stollwurms lay in well earned ruin. Your company goes about poking the corpses at a distance, making sure the bastards are truly dead. A few gargle and flip over, but that's about the last of their living issuances. You order the overgrown lizards scalped and skinned. %employer% will be expecting proof, after all. | You crouch beside a stollwurm and take your hand over its skin. The way you figure, the scales are long and sharp enough to cut your fingers off if jammed in between the wedges. You then stand akimbo over the head and stare into its maw, getting a measure of its teeth with your hands and its gullet with the steel of your sword. %randombrother% comes to your side and asks what they're to do next. You unsheathe your sword from the stollwurm's throat, wipe it clean, and sheathe it proper. You order the men to skin a few of the beasts and ready a return to %employer%. | The battle over, you have the stollwurms skinned and dressed for anything of value. It is not long before the field stinks of the skinks, the overly large lizards being shorn of the scales that once protected them. Their sickly, glistening musculature bared for all to see, a nakedness and vulnerability is wrought upon the once and always monsters. %randombrother% snorts and runs a sleeve beneath his nose. He nods at his handiwork.%SPEECH_ON%Nothing more than a common creature, just a shade larger than it ought to be.%SPEECH_OFF%Damn right. You order the men to collect what they've got and ready a return to %employer%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_130.png[/img]{Бой со штолльвурмами был всё равно что тыкать масляным ножом в корзину с гадюками. Они сражались, как существа из другого мира: шипели, плевались и кусались, но не могли сравниться с решимостью и мастерством %companyname%. Вы велите людям снять с тварей скальпы и шкуры и готовиться к возвращению к %employer% за заслуженной платой. | Штолльвурмы лежат в заслуженном ими разгроме. Ваша компания ходит вокруг и тычет в трупы на расстоянии, убеждаясь, что ублюдки действительно мертвы. Несколько ещё булькают и переворачиваются, но на этом их жизненные проявления, похоже, заканчиваются. Вы приказываете снять скальпы и шкуры с этих переросших ящериц. %employer% ведь будет ждать доказательств. | Вы приседаете рядом со штолльвурмом и проводите рукой по его коже. Судя по всему, чешуйки длинные и острые настолько, что могут отрезать пальцы, если засунуть их между пластинами. Затем вы встаёте над головой, уперев руки в бока, и смотрите в его пасть, оценивая зубы руками, а глотку — сталью меча. %randombrother% подходит к вам и спрашивает, что делать дальше. Вы вынимаете меч из горла штолльвурма, вытираете его начисто и как следует вкладываете в ножны. Вы велите людям освежевать нескольких тварей и готовиться к возвращению к %employer%. | Бой окончен, вы велите освежевать штолльвурмов и разделать всё ценное. Вскоре поле начинает вонять ящерицами: огромных ящериц лишили чешуи, которая когда-то их защищала. Их болезненная, блестящая мускулатура выставлена на всеобщее обозрение — нагое и уязвимое состояние постигло тех, кто был и остаётся чудовищами. %randombrother% фыркает и проводит рукавом под носом. Он кивает плодам своего труда.%SPEECH_ON%Всего лишь обычная тварь, просто чуть крупнее, чем ей положено.%SPEECH_OFF%Вот именно. Вы велите людям собрать всё, что у них есть, и готовиться к возвращению к %employer%.}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "We did it."
-        ru = ""
+        ru = "Мы сделали это."
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_77.png[/img]{You enter %employer%'s room dragging in some stollwurm flesh. He looks up from his desk, eyes the scales and long sleeve of reptilian skin, glances at you, then glances at his paymaster and gives a steady nod. The paymaster takes a satchel of crowns and hands them over. %employer% returns to his work, addressing you as he writes with a quill.%SPEECH_ON%Good work, sellsword. Reports of the bastards has died off in total, so I wager our money here has been put to good use. Leave the skin. I've a man who can fix up some mean boots with it.%SPEECH_OFF%Did the %companyname% just work to get this fool new boots? You shake your head and make your leave. | %employer% welcomes you and your booty, a long, scratchy, scaly, scraping piece of stollwurm skin. You heave it across the floor where it skitters like a stiff leather jacket. The mayor nods.%SPEECH_ON%Very, very well done, good sir! Most excellent. Your pay, as promised.%SPEECH_OFF%The man hands you a satchel heavy with well earned crowns. | %employer% is found warming himself beside a fire. He turns around in the seat to see the stollwurm flesh you have brought in with you. The mayor nods.%SPEECH_ON%Quite alright work, sellsword. I'm curious, do the lizard bastards grow their limbs back? I've heard tales of the reptilian sort carrying such tricks.%SPEECH_OFF%You shrug and state each creature was slain with as much scientific curiosity a good sword can muster. %employer% purses his lips.%SPEECH_ON%Ah. Right. Well your pay is in the corner there, as much as agreed upon.%SPEECH_OFF%He returns to the fire, cozying himself up in a blanket and sipping at the lip of a steamy mug. | %employer% found outside and surrounded by raucous peasants. You yell over the crowd and display the stollwurm skin which you've brought. The crowd quiets for a moment, whispers amongst its numbers, then returns to shouting. You purse your lips and elbow your way into the mob and demand the pay which you are owed. %employer% yells at the peons to spread out and let him breathe. While two guards stand close, he hands you a leather satchel.%SPEECH_ON%Good work, sellsword. If it ain't all there feel free to come back and kill me. I won't mind, not on this damned day.%SPEECH_OFF%As you take the satchel and leave, a peasant jabs his finger at the mayor.%SPEECH_ON%Tellin' ya, that damned bastard, my supposed 'neighborly neighbor', stole my birds and if he don't return them I'mma burn his whole farm to the farkin' ground!%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_77.png[/img]{Вы входите в комнату %employer%, волоча за собой кусок плоти штолльвурма. Он поднимает взгляд от стола, рассматривает чешую и длинный рукав из рептильной кожи, бросает взгляд на вас, затем на казначея и уверенно кивает. Казначей берёт кошель с кронами и передаёт вам. %employer% возвращается к работе, обращаясь к вам, пока пишет пером.%SPEECH_ON%Хорошая работа, наёмник. Сообщения об этих ублюдках полностью прекратились, так что, полагаю, наши деньги потрачены с пользой. Оставьте шкуру. У меня есть человек, который соорудит из неё отличные сапоги.%SPEECH_OFF%Что, %companyname% работала только ради того, чтобы этот дурак получил новые сапоги? Вы качаете головой и уходите. | %employer% приветствует вас и вашу добычу — длинный, шершавый, чешуйчатый, царапающий кусок шкуры штолльвурма. Вы швыряете его на пол, где он скользит, словно жёсткая кожаная куртка. Мэр кивает.%SPEECH_ON%Очень, очень хорошо сделано, добрый сэр! Превосходно. Ваша плата, как и обещано.%SPEECH_OFF%Он протягивает вам кошель, тяжёлый от честно заработанных крон. | Вы застаёте %employer% греющимся у огня. Он оборачивается на стуле и видит плоть штолльвурма, которую вы принесли. Мэр кивает.%SPEECH_ON%Довольно неплохая работа, наёмник. Мне любопытно: эти ящерицы отращивают конечности обратно? Я слышал истории о рептилиях, владеющих такими трюками.%SPEECH_OFF%Вы пожимаете плечами и заявляете, что каждая тварь была убита с таким научным любопытством, какое только может проявить добрый меч. %employer% поджимает губы.%SPEECH_ON%А. Ясно. Что ж, ваша плата вон в том углу, ровно столько, сколько договаривались.%SPEECH_OFF%Он возвращается к огню, кутаясь в одеяло и отхлёбывая из края дымящейся кружки. | Вы находите %employer% снаружи в окружении шумных крестьян. Вы кричите поверх толпы и показываете шкуру штолльвурма, которую принесли. Толпа на миг стихает, шепчется, а затем снова начинает кричать. Вы поджимаете губы, локтями пробираетесь сквозь толпу и требуете причитающуюся вам плату. %employer% кричит на своих людишек, чтобы расступились и дали ему вздохнуть. Пока два стражника стоят рядом, он протягивает вам кожаный кошель.%SPEECH_ON%Хорошая работа, наёмник. Если там не всё, можете вернуться и убить меня. Я не обижусь, только не в этот проклятый день.%SPEECH_OFF%Пока вы забираете кошель и уходите, один крестьянин тычет пальцем в мэра.%SPEECH_ON%Говорю вам, этот проклятый ублюдок, мой так называемый 'добрый сосед', украл моих птиц, и если не вернёт их, я сожгу всю его ферму к чёртовой матери!%SPEECH_OFF%}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Rid the town of stollwurms"
-        ru = ""
+        ru = "Избавил город от штолльвурмов"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Hero of the land"
-        ru = ""
+        ru = "Герой земли"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{You find %employer% in his room and it is full of guards. Not sure what is going on, you display the stollwurm's flesh to the mayor and demand your pay. His fingers clap together before fanning forward like a lumber saw.%SPEECH_ON%I don't think that will be happening, sellsword. I don't know where you got that goddam skinsuit you're carrying, and trust me I can tell it's old as shite and not some new flay, but I'm still getting reports of lizards tearing the hinterlands a new arshole so if you don't mind, please kindly leave this town before I sic a whole different predator upon ya.%SPEECH_OFF%Taking a deep breath, you eye the guards. There's too many to fight off. %employer% sighs.%SPEECH_ON%If it's your honor you're thinking to protect, don't. I already talked these folks down from ambushing your arse the second you were to walk through that door. I did that out of little respect I have left. Don't waste it, hm?%SPEECH_OFF%Fair enough. It is what it is and you've no one else to blame but yourself anyhow. You close the door and take your leave.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{Вы находите %employer% в его комнате, полной стражников. Не понимая, что происходит, вы показываете мэру плоть штолльвурма и требуете плату. Его пальцы смыкаются, а затем разводятся вперёд, словно полотно лесопильной пилы.%SPEECH_ON%Не думаю, что это произойдёт, наёмник. Не знаю, где вы взяли этот чёртов костюм из шкуры, который несёте, и поверьте, я вижу, что он старый, как дерьмо, а не свежесодранный, но мне всё ещё поступают сообщения о ящерицах, рвущих задницы в окрестностях. Так что, если не возражаете, будьте добры покинуть этот город, пока я не натравил на вас совсем другого хищника.%SPEECH_OFF%Глубоко вздохнув, вы коситесь на стражников. Их слишком много, чтобы перебить. %employer% вздыхает.%SPEECH_ON%Если вы думаете защитить свою честь, не стоит. Я уже уговорил этих людей не устраивать засаду на вашу задницу, как только вы войдёте в эту дверь. Я сделал это из того немногого уважения, что у меня осталось. Не тратьте его зря, а?%SPEECH_OFF%Справедливо. Что есть, то есть, и винить вам некого, кроме себя. Вы закрываете дверь и уходите.}"
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.Text
     {
         en = "Not entirely surprising."
-        ru = ""
+        ru = "Не слишком удивительно."
     }
     // context: legend_hunting_stollwurms_contract.createScreens.m.Screens.push().Options.getResult.::World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation()
     {
         en = "Tried to swindle the town out of money"
-        ru = ""
+        ru = "Пытался надуть город на деньги"
     }
     // context: legend_hunting_stollwurms_contract.spawnEnemies.party.setDescription()
     {
         en = "A Stollwurm - a burrowing bipedal dragon resembling a giant snake."
-        ru = ""
+        ru = "Штолльвурм — роющий двулапый дракон, похожий на гигантскую змею."
     }
     // FILE: scripts\contracts\contracts\legend_hunting_white_direwolf_contract.nut
     // context: legend_hunting_white_direwolf_contract.create.m.Name
