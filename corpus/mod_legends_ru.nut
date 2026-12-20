@@ -12765,987 +12765,987 @@ local pairs = [
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.Level"]
     {
         en = "Level"
-        ru = ""
+        ru = "Уровень"
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.Level"]
     {
         en = "The level the character was upon meeting their fate."
-        ru = ""
+        ru = "Уровень, который был у персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.Traits"]
     {
         en = "The background and traits the character had upon meeting their fate."
-        ru = ""
+        ru = "Предыстория и черты персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.PermInjuries"]
     {
         en = "Permanent Injuries"
-        ru = ""
+        ru = "Постоянные травмы"
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.PermInjuries"]
     {
         en = "The permanent injuries the character had upon meeting their fate."
-        ru = ""
+        ru = "Постоянные травмы персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.Perks"]
     {
         en = "Perks"
-        ru = ""
+        ru = "Навыки"
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.Perks"]
     {
         en = "The perks the character had upon meeting their fate."
-        ru = ""
+        ru = "Навыки персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.Professions"]
     {
         en = "Professions"
-        ru = ""
+        ru = "Профессии"
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.Professions"]
     {
         en = "The professions the character had upon meeting their fate."
-        ru = ""
+        ru = "Профессии персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.HP"]
     {
         en = "The base hitpoints the character had upon meeting their fate."
-        ru = ""
+        ru = "Базовые ОЗ персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.FT"]
     {
         en = "Fatigue"
-        ru = ""
+        ru = "Выносливость"
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.FT"]
     {
         en = "The base fatigue the character had upon meeting their fate."
-        ru = ""
+        ru = "Базовая выносливость персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.BR"]
     {
         en = "The base resolve the character had upon meeting their fate."
-        ru = ""
+        ru = "Базовая решимость персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.IT"]
     {
         en = "The base initiative the character had upon meeting their fate."
-        ru = ""
+        ru = "Базовая инициатива персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.MA"]
     {
         en = "The base melee skill the character had upon meeting their fate."
-        ru = ""
+        ru = "Базовый навык ближнего боя персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.RA"]
     {
         en = "The base ranged skill the character had upon meeting their fate."
-        ru = ""
+        ru = "Базовый навык дальнего боя персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.MD"]
     {
         en = "The base melee defense the character had upon meeting their fate."
-        ru = ""
+        ru = "Базовая защита в ближнем бою персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.RD"]
     {
         en = "The base ranged defense the character had upon meeting their fate."
-        ru = ""
+        ru = "Базовая защита в дальнем бою персонажа на момент гибели."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.obituaryskills"]
     {
         en = "Switch Displayed Skill Type"
-        ru = ""
+        ru = "Переключить отображаемый тип навыков"
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.obituaryskills"]
     {
         en = "Change the skills shown next to a brother entry."
-        ru = ""
+        ru = "Изменить навыки, отображаемые рядом с записью брата."
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.swapstats"]
     {
         en = "Swap Stat Order"
-        ru = ""
+        ru = "Поменять порядок характеристик"
     }
     // context: ::Legends.Obituary.Tooltip["world-screen.obituary.swapstats"]
     {
         en = "Swaps the position of first 4 stats (hp, resolve, fatigue, initiative) with the last 4 (attack / defense)."
-        ru = ""
+        ru = "Меняет местами первые 4 характеристики (ОЗ, решимость, выносливость, инициатива) с последними 4 (атака/защита)."
     }
     // context: ::Legends.Obituary.Tooltip["AddToObituary"]
     {
         en = "Record their fate in the ledger"
-        ru = ""
+        ru = "Записать его судьбу в книгу"
     }
     // context: ::Legends.Obituary.Tooltip["AddToObituary"]
     {
         en = "This bro will be added to the obituary, the same as any deceased bro or those who left due to certain events.\n\nThe reason shown for their departure may vary, and the tone of the message depends on whether you paid them compensation when dismissing them."
-        ru = ""
+        ru = "Этот брат будет добавлен в некролог, как и любой погибший брат или те, кто ушёл из-за определённых событий.\n\nПричина ухода может отличаться, а тон сообщения зависит от того, выплатили ли вы компенсацию при увольнении."
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Dismissed from company"
-        ru = ""
+        ru = "Уволен из роты"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Retired gracefully"
-        ru = ""
+        ru = "Ушёл на покой с достоинством"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Left on good terms"
-        ru = ""
+        ru = "Ушёл по-хорошему"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Parted amicably"
-        ru = ""
+        ru = "Расстались полюбовно"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Honorable discharge"
-        ru = ""
+        ru = "Почётная отставка"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Finished service with distinction"
-        ru = ""
+        ru = "Завершил службу с отличием"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Dismissed honorably"
-        ru = ""
+        ru = "Уволен с почётом"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Peaceful separation"
-        ru = ""
+        ru = "Мирное расставание"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Returned home to recover"
-        ru = ""
+        ru = "Вернулся домой на поправку"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Left with dignity"
-        ru = ""
+        ru = "Ушёл с достоинством"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "A sorrowful parting"
-        ru = ""
+        ru = "Печальное расставание"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Agreed it was time to part ways"
-        ru = ""
+        ru = "Согласился, что пора расходиться"
     }
     // context: ::Legends.Obituary.FateText.PositiveMessages
     {
         en = "Decided to leave"
-        ru = ""
+        ru = "Решил уйти"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Kicked from company"
-        ru = ""
+        ru = "Вышвырнут из роты"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Booted from the company"
-        ru = ""
+        ru = "Выгнан из роты пинком"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Cast out for a terrible crime"
-        ru = ""
+        ru = "Изгнан за ужасное преступление"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Fired unceremoniously"
-        ru = ""
+        ru = "Уволен без церемоний"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Thrown out for mutiny"
-        ru = ""
+        ru = "Выброшен за мятеж"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Forced to leave"
-        ru = ""
+        ru = "Вынужден уйти"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Dismissed dishonorably"
-        ru = ""
+        ru = "Уволен с позором"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Shamed the company. Sent packing"
-        ru = ""
+        ru = "Опозорил роту. Выдворен"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Told to leave or die"
-        ru = ""
+        ru = "Сказано: уходи или умри"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Abandoned in the wilds"
-        ru = ""
+        ru = "Брошен в глуши"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Got left in a swamp"
-        ru = ""
+        ru = "Оставлен в болоте"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Got lost in a desert"
-        ru = ""
+        ru = "Заблудился в пустыне"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Vanished whilst on patrol"
-        ru = ""
+        ru = "Исчез во время патруля"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Voted out by company majority"
-        ru = ""
+        ru = "Изгнан большинством голосов роты"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "A bitter parting"
-        ru = ""
+        ru = "Горькое расставание"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Left in a terrible rage"
-        ru = ""
+        ru = "Ушёл в страшной ярости"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Banished for a transgression"
-        ru = ""
+        ru = "Изгнан за проступок"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Left snoring in a tavern, useless sod"
-        ru = ""
+        ru = "Оставлен храпеть в таверне, бесполезный пентюх"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Disliked immensely by all"
-        ru = ""
+        ru = "Все его страшно невзлюбили"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Left naked at a crossroads"
-        ru = ""
+        ru = "Оставлен голым на перекрёстке"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Cruelly injured and left behind"
-        ru = ""
+        ru = "Жестоко ранен и брошен"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Dropped for being dead weight"
-        ru = ""
+        ru = "Брошен как обуза"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Left to fend for themselves"
-        ru = ""
+        ru = "Оставлен выживать самостоятельно"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Stormed off after an argument"
-        ru = ""
+        ru = "Ушёл, хлопнув дверью после ссоры"
     }
     // context: ::Legends.Obituary.FateText.NegativeMessages
     {
         en = "Left us for a pretty face."
-        ru = ""
+        ru = "Променял нас на хорошенькое личико."
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.AdventurousNoble)].pos
     {
         en = "Set off on a new adventure"
-        ru = ""
+        ru = "Отправился навстречу новым приключениям"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Anatomist)].pos
     {
         en = "Resumed their forbidden studies"
-        ru = ""
+        ru = "Возобновил свои запретные исследования"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Apprentice)].pos
     {
         en = "Sought a new master"
-        ru = ""
+        ru = "Искал нового хозяина"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Assassin)].pos
     {
         en = "Returned to the underworld"
-        ru = ""
+        ru = "Вернулся в преисподнюю"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Barbarian)].pos
     {
         en = "Ventured back to the frozen north"
-        ru = ""
+        ru = "Снова подался в ледяной север"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Bastard)].pos
     {
         en = "Moved on without name or claim"
-        ru = ""
+        ru = "Ушёл дальше без имени и притязаний"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.BeastSlayer)].pos
     {
         en = "Took up the hunt for monsters once more"
-        ru = ""
+        ru = "Снова взялся за охоту на чудовищ"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Beggar)].pos
     {
         en = "Worked the streets for more coin"
-        ru = ""
+        ru = "Пошёл работать на улицы ради лишней монеты"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Beggar)].neg
     {
         en = "Returned to the gutter"
-        ru = ""
+        ru = "Вернулся в сточную канаву"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.BellyDancer)].pos
     {
         en = "Took their performance to new crowds"
-        ru = ""
+        ru = "Понёс своё искусство новым зрителям"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Bowyer)].pos
     {
         en = "Resumed work with wood and sinew"
-        ru = ""
+        ru = "Снова взялся за дерево и жилы"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Brawler)].pos
     {
         en = "Sought a new fight"
-        ru = ""
+        ru = "Искал новую драку"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Butcher)].pos
     {
         en = "Went back to the chopping block"
-        ru = ""
+        ru = "Вернулся к плахе"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.CaravanHand)].pos
     {
         en = "Followed trade routes for their next job"
-        ru = ""
+        ru = "Отправился по торговым путям в поисках новой работы"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Companion)].pos
     {
         en = "Parted ways and went their own path"
-        ru = ""
+        ru = "Расстался и пошёл своей дорогой"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.ConvertedCultist)].pos
     {
         en = "Clung to their newly found beliefs"
-        ru = ""
+        ru = "Держался за обретённые убеждения"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Cripple)].pos
     {
         en = "Struggled on, earning coin where they could"
-        ru = ""
+        ru = "Кое-как перебивался, зарабатывая где придётся"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Cripple)].neg
     {
         en = "Left to die in the gutter"
-        ru = ""
+        ru = "Брошен умирать в канаве"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Crucified)].pos
     {
         en = "Bore their scars while seeking new work"
-        ru = ""
+        ru = "Носил свои шрамы, ища новую работу"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Crusader)].pos
     {
         en = "Continued their righteous war"
-        ru = ""
+        ru = "Продолжил свою праведную войну"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Crusader)].neg
     {
         en = "Took their unceasing zealotry elsewhere"
-        ru = ""
+        ru = "Понёс свой неуёмный фанатизм в другие края"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Cultist)].pos
     {
         en = "Slunk back to dark worship"
-        ru = ""
+        ru = "Вернулся к тёмному поклонению"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Daytaler)].pos
     {
         en = "Earned their daily coin and moved on"
-        ru = ""
+        ru = "Заработал свой дневной грош и пошёл дальше"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Deserter)].pos
     {
         en = "Kept hiding from banners and drums"
-        ru = ""
+        ru = "Продолжил скрываться от знамён и барабанов"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.DisownedNoble)].pos
     {
         en = "Continued their exile in comfort"
-        ru = ""
+        ru = "Продолжил изгнание в достатке"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.DisownedNoble)].neg
     {
         en = "Left in a rage, swearing revenge"
-        ru = ""
+        ru = "Ушёл в ярости, поклявшись отомстить"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Eunuch)].pos
     {
         en = "Found quiet employment where needed"
-        ru = ""
+        ru = "Нашёл тихую работу там, где требовался"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Farmhand)].pos
     {
         en = "Returned to the plow"
-        ru = ""
+        ru = "Вернулся к плугу"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Fisherman)].pos
     {
         en = "Headed for familiar waters"
-        ru = ""
+        ru = "Направился в знакомые воды"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Flagellant)].pos
     {
         en = "Continued their path of painful penance"
-        ru = ""
+        ru = "Продолжил путь мучительного покаяния"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Gambler)].pos
     {
         en = "Chased fortune at dice and cards"
-        ru = ""
+        ru = "Гнался за удачей в костях и картах"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Gambler)].neg
     {
         en = "Chased fortune and lost it all, again"
-        ru = ""
+        ru = "Гнался за удачей и снова всё потерял"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Gladiator)].pos
     {
         en = "Returned to blood-soaked arenas"
-        ru = ""
+        ru = "Вернулся на залитые кровью арены"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Gravedigger)].pos
     {
         en = "Resumed digging graves for profit"
-        ru = ""
+        ru = "Снова стал копать могилы ради наживы"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Graverobber)].pos
     {
         en = "Resumed robbing the recently deceased"
-        ru = ""
+        ru = "Снова стал обирать недавно усопших"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.HedgeKnight)].pos
     {
         en = "Took to wandering battlefields again"
-        ru = ""
+        ru = "Снова пустился бродить по полям сражений"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Historian)].pos
     {
         en = "Lost themselves in dusty tomes"
-        ru = ""
+        ru = "Утонул в пыльных фолиантах"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Historian)].neg
     {
         en = "Their fate is lost to time"
-        ru = ""
+        ru = "Его судьба сокрыта временем"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Houndmaster)].pos
     {
         en = "Returned to beasts and leashes"
-        ru = ""
+        ru = "Вернулся к зверям и поводкам"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Hunter)].pos
     {
         en = "Disappeared into the deep woods"
-        ru = ""
+        ru = "Исчез в глубоких лесах"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Juggler)].pos
     {
         en = "Continued to entertain crowds"
-        ru = ""
+        ru = "Продолжил развлекать публику"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.KillerOnTheRun)].pos
     {
         en = "Kept running from the law"
-        ru = ""
+        ru = "Продолжил скрываться от закона"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.KillerOnTheRun)].neg
     {
         en = "Captured and hung within days of leaving"
-        ru = ""
+        ru = "Пойман и повешен через несколько дней после ухода"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.KingsGuard)].pos
     {
         en = "Resumed sworn royal service"
-        ru = ""
+        ru = "Вернулся к присяжной королевской службе"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LindwurmSlayer)].pos
     {
         en = "Sought out legendary beasts once more"
-        ru = ""
+        ru = "Снова отправился искать легендарных зверей"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Lumberjack)].pos
     {
         en = "Returned to felling trees"
-        ru = ""
+        ru = "Вернулся к валке леса"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Manhunter)].pos
     {
         en = "Continued the pursuit of men"
-        ru = ""
+        ru = "Продолжил охоту на людей"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Mason)].pos
     {
         en = "Resumed work with stone and mortar"
-        ru = ""
+        ru = "Снова взялся за камень и раствор"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Messenger)].pos
     {
         en = "Carried words and warnings afar"
-        ru = ""
+        ru = "Разнёс слова и предостережения далеко вокруг"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Militia)].pos
     {
         en = "Went back to guarding their home"
-        ru = ""
+        ru = "Вернулся охранять родной дом"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Miner)].pos
     {
         en = "Returned to the depths below"
-        ru = ""
+        ru = "Вернулся в глубины под землёй"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Miller)].pos
     {
         en = "Decided to grind grain for coin once more"
-        ru = ""
+        ru = "Решил снова молоть зерно за монету"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Minstrel)].pos
     {
         en = "Set off to delight audiences anew"
-        ru = ""
+        ru = "Отправился вновь радовать публику"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Monk)].pos
     {
         en = "Returned to quiet contemplation"
-        ru = ""
+        ru = "Вернулся к тихому созерцанию"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.MonkTurnedFlagellant)].pos
     {
         en = "Embraced suffering as faith"
-        ru = ""
+        ru = "Принял страдание как веру"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Nomad)].pos
     {
         en = "Drifted back to the shifting sands"
-        ru = ""
+        ru = "Снова подался к зыбучим пескам"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.OrcSlayer)].pos
     {
         en = "Hunted greenskins wherever hired"
-        ru = ""
+        ru = "Охотился на зеленокожих, где бы ни наняли"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.PacifiedFlagellant)].pos
     {
         en = "Sought peace after years of pain"
-        ru = ""
+        ru = "Искал покоя после долгих лет боли"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Paladin)].pos
     {
         en = "Continued their holy duty"
-        ru = ""
+        ru = "Продолжил свой священный долг"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Peddler)].pos
     {
         en = "Went back to trade and barter"
-        ru = ""
+        ru = "Вернулся к торговле и обмену"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Pimp)].pos
     {
         en = "Returned to the gutter trade"
-        ru = ""
+        ru = "Вернулся к уличному промыслу"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Pimp)].neg
     {
         en = "Destined to be a bitter nobody"
-        ru = ""
+        ru = "Ему на роду написано стать горьким ничтожеством"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Poacher)].pos
     {
         en = "Slipped back into illicit hunts"
-        ru = ""
+        ru = "Снова скатился к запретной охоте"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Poacher)].neg
     {
         en = "Lost in the woods, never seen again"
-        ru = ""
+        ru = "Пропал в лесу, и больше его не видели"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Raider)].pos
     {
         en = "Returned to pillage and bloodshed"
-        ru = ""
+        ru = "Вернулся к грабежам и кровопролитию"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Raider)].neg
     {
         en = "Got arrested for murder"
-        ru = ""
+        ru = "Арестован за убийство"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Ratcatcher)].pos
     {
         en = "Returned to filth and vermin"
-        ru = ""
+        ru = "Вернулся к грязи и паразитам"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Ratcatcher)].neg
     {
         en = "Allegedly devoured by vermin"
-        ru = ""
+        ru = "Якобы сожран паразитами"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Refugee)].pos
     {
         en = "Finally found a place to call home"
-        ru = ""
+        ru = "Наконец нашёл место, которое может назвать домом"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Refugee)].neg
     {
         en = "Captured by slavers"
-        ru = ""
+        ru = "Захвачен работорговцами"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.RegentInAbsentia)].pos
     {
         en = "Ruled from afar once more"
-        ru = ""
+        ru = "Снова правил издалека"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.RetiredSoldier)].pos
     {
         en = "Laid down their arms for good"
-        ru = ""
+        ru = "Навсегда сложил оружие"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Sellsword)].pos
     {
         en = "Fought for coin elsewhere"
-        ru = ""
+        ru = "Дрался за монету в других краях"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Servant)].pos
     {
         en = "Found a new master"
-        ru = ""
+        ru = "Нашёл нового хозяина"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Shepherd)].pos
     {
         en = "Returned to their flock"
-        ru = ""
+        ru = "Вернулся к своей пастве"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Slave)].pos
     {
         en = "Began a new life as a free man"
-        ru = ""
+        ru = "Начал новую жизнь свободного человека"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Slave)].neg
     {
         en = "Indebted once more"
-        ru = ""
+        ru = "Снова в долгах"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Squire)].pos
     {
         en = "Sought a true knight to squire for"
-        ru = ""
+        ru = "Искал настоящего рыцаря, чтобы стать его оруженосцем"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Swordmaster)].pos
     {
         en = "Devoted themselves to the blade"
-        ru = ""
+        ru = "Посвятил себя клинку"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Tailor)].pos
     {
         en = "Returned to sewing clothes for coin"
-        ru = ""
+        ru = "Вернулся к шитью одежды за монету"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Thief)].pos
     {
         en = "Stole a girl's heart, settled down"
-        ru = ""
+        ru = "Покорил девичье сердце и осел"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Thief)].neg
     {
         en = "Stole from a brother, dismissed"
-        ru = ""
+        ru = "Обокрал брата и был уволен"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Vagabond)].pos
     {
         en = "Drifted along the open road"
-        ru = ""
+        ru = "Пустился бродяжничать по большой дороге"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Wildman)].pos
     {
         en = "Wandered the wilds once more"
-        ru = ""
+        ru = "Снова побрёл по диким землям"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Witchhunter)].pos
     {
         en = "Reported back to the guild"
-        ru = ""
+        ru = "Вернулся с докладом в гильдию"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.Witchhunter)].neg
     {
         en = "Believed killed by a hexen"
-        ru = ""
+        ru = "Считается убитым ведьмой"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendAlchemist)].pos
     {
         en = "Pursued the Philosopher's Stone"
-        ru = ""
+        ru = "Отправился на поиски философского камня"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendBattleSister)].pos
     {
         en = "Fought evil wherever she found it"
-        ru = ""
+        ru = "Сражалась со злом, где бы его ни встретила"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendBattleSister)].neg
     {
         en = "Went back to the kitchen"
-        ru = ""
+        ru = "Вернулся на кухню"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendBerserker)].pos
     {
         en = "Left to lead a pack of crazed warriors"
-        ru = ""
+        ru = "Ушёл, чтобы возглавить свору безумных воинов"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendBlacksmith)].pos
     {
         en = "Returned to the heat of the forge"
-        ru = ""
+        ru = "Вернулся к жару кузнечного горна"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendBladedancer)].pos
     {
         en = "Returned to the searing desert sands"
-        ru = ""
+        ru = "Вернулся к палящим пескам пустыни"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendBountyHunter)].pos
     {
         en = "Tracked down a high-value target"
-        ru = ""
+        ru = "Выследил ценную цель"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendCommanderAssassin)].pos
     {
         en = "Founded a deadly martial arts school"
-        ru = ""
+        ru = "Основал смертоносную школу боевых искусств"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendCommanderCrusader)].pos
     {
         en = "Marched toward a new holy site"
-        ru = ""
+        ru = "Отправился маршем к новой святыне"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendCommanderCrusader)].neg
     {
         en = "Headed deep into the desert, alone"
-        ru = ""
+        ru = "Ушёл один вглубь пустыни"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendCommanderRanger)].pos
     {
         en = "Disappeared into the wild frontiers"
-        ru = ""
+        ru = "Исчез на диких пограничных землях"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendCompanionMelee)].pos
     {
         en = "Retired to become an innkeeper"
-        ru = ""
+        ru = "Вышел на покой и стал трактирщиком"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendCompanionMelee)].neg
     {
         en = "Never forgave your betrayal"
-        ru = ""
+        ru = "Так и не простил твоего предательства"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendConscript)].pos
     {
         en = "Found a new regiment to serve"
-        ru = ""
+        ru = "Нашёл новый полк, чтобы служить"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendDervish)].pos
     {
         en = "Returned to serve their faith"
-        ru = ""
+        ru = "Вернулся служить своей вере"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendDervish)].neg
     {
         en = "Left to seek penance"
-        ru = ""
+        ru = "Ушёл искать покаяния"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendDonkey)].pos
     {
         en = "Left for greener pastures"
-        ru = ""
+        ru = "Ушёл искать лучшей доли"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendDonkey)].neg
     {
         en = "Was sold to the butcher"
-        ru = ""
+        ru = "Продан мяснику"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendDruid)].pos
     {
         en = "Returned to the sacred groves"
-        ru = ""
+        ru = "Вернулся в священные рощи"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendGuildMaster)].pos
     {
         en = "Returned to manage the guild"
-        ru = ""
+        ru = "Вернулся управлять гильдией"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendHerbalist)].pos
     {
         en = "Founded a potions shop"
-        ru = ""
+        ru = "Открыл лавку зелий"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendIllusionist)].pos
     {
         en = "Vanished in a puff of smoke"
-        ru = ""
+        ru = "Исчез в клубе дыма"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendInventor)].pos
     {
         en = "Setup a prosthesis shop"
-        ru = ""
+        ru = "Открыл мастерскую протезов"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendLeechPeddler)].pos
     {
         en = "Headed into the swamps for new stock"
-        ru = ""
+        ru = "Отправился в болота за новым товаром"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendLegionAuxiliary)].pos
     {
         en = "Found a noble company to serve"
-        ru = ""
+        ru = "Нашёл знатную компанию, чтобы служить в ней"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendLegionCenturion)].pos
     {
         en = "Hired to a nobleman's retinue"
-        ru = ""
+        ru = "Нанят в свиту знатного господина"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendLoneWolf)].pos
     {
         en = "Returned to the solitary path"
-        ru = ""
+        ru = "Вернулся на одинокую тропу"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendMagister)].pos
     {
         en = "Returned to the archive arcana"
-        ru = ""
+        ru = "Вернулся в тайный архив"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendManAtArms)].pos
     {
         en = "Found a new lord to serve"
-        ru = ""
+        ru = "Нашёл нового господина"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendMasterArcher)].pos
     {
         en = "Hired by a noble family as a tutor"
-        ru = ""
+        ru = "Нанят знатной семьёй в наставники"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendNecromancer)].pos
     {
         en = "Sought unimaginable power"
-        ru = ""
+        ru = "Искал невообразимую силу"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendNecrosavant)].pos
     {
         en = "Left for a forbidden place"
-        ru = ""
+        ru = "Ушёл в запретное место"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendPilgrim)].pos
     {
         en = "Reached their sacred destination"
-        ru = ""
+        ru = "Достиг своей священной цели"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendPreserver)].pos
     {
         en = "Found a new calling selling fruit preserves"
-        ru = ""
+        ru = "Нашёл новое призвание — торговлю фруктовыми вареньями"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendPuppet)].pos
     {
         en = "Death was only the beginning"
-        ru = ""
+        ru = "Смерть была лишь началом"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendPuppetMaster)].pos
     {
         en = "Found new toys to play with"
-        ru = ""
+        ru = "Нашёл новые игрушки для забав"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendSeer)].pos
     {
         en = "Established a new coven of misery"
-        ru = ""
+        ru = "Основал новый ковен страданий"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendSeer)].neg
     {
         en = "Killed by a hexenjager, some say the Wight"
-        ru = ""
+        ru = "Убит охотником на ведьм, некоторые говорят — Уайтом"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendShieldmaiden)].pos
     {
         en = "Left to join a group of famed companions"
-        ru = ""
+        ru = "Ушёл в отряд прославленных соратников"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendSurgeon)].pos
     {
         en = "Saved lives elsewhere"
-        ru = ""
+        ru = "Спасал жизни в других краях"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendTaxidermist)].pos
     {
         en = "Pursuing their dream of a stuffed lindwurm"
-        ru = ""
+        ru = "Отправился за мечтой — чучелом линдвурма"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendTaxidermist)].neg
     {
         en = "Arrested for erotic taxidermy"
-        ru = ""
+        ru = "Арестован за эротическую таксидермию"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendVala)].pos
     {
         en = "Continued healing the world"
-        ru = ""
+        ru = "Продолжил лечить мир"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendYoungblood)].pos
     {
         en = "Found a new cause to fight for"
-        ru = ""
+        ru = "Нашёл новое дело, за которое стоит сражаться"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendHorse)].pos
     {
         en = "Began a new life roaming the steppes"
-        ru = ""
+        ru = "Начал новую жизнь, скитаясь по степям"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendHorse)].neg
     {
         en = "Eaten by the men"
-        ru = ""
+        ru = "Съеден своими же людьми"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendHorserider)].pos
     {
         en = "Found employment in noble stables"
-        ru = ""
+        ru = "Нашёл работу в дворянских конюшнях"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendHorseCourser)].pos
     {
         en = "Joined a jousting company"
-        ru = ""
+        ru = "Примкнул к турнирной дружине"
     }
     // context: ::Legends.Obituary.FateText.BackgroundMessages.[::Legends.Backgrounds.getID(::Legends.Background.LegendHorseDestrier)].pos
     {
         en = "Rode off into the sunset"
-        ru = ""
+        ru = "Ускакал в закат"
     }
     // FILE: mod_legends\config\runes.nut
     // context: ::Legends.Runes.getTooltip.ret.extend()
