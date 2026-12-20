@@ -89714,158 +89714,158 @@ local pairs = [
     // context: legend_armor_piercing_arrows.create.m.Name
     {
         en = "Armor Piercing Arrows"
-        ru = ""
+        ru = "Бронебойные стрелы"
     }
     // context: legend_armor_piercing_arrows.create.m.Description
     {
         en = "A quiver of arrows with piercing tips, designed for punching through thick armor. Is automatically refilled after each battle if you have enough ammunition. Grants 30% more armor piercing, but 10% less damage while wielding a bow."
-        ru = ""
+        ru = "Колчан стрел с пробивными наконечниками, рассчитанных на пробивание толстой брони. Автоматически пополняется после каждого боя, если у вас достаточно боеприпасов. Даёт на 30% больше пробивания брони, но на 10% меньше урона при использовании лука."
     }
     // context: legend_armor_piercing_arrows.getTooltip.result.push().text
     {
         // text = "Contains [color=%positive%]" + this.m.Ammo + "[/color] arrows"
         mode = "pattern"
-        en = "Contains [color=%positive%]<this.m.Ammo>[/color] arrows"
-        ru = ""
+        en = "Contains [color=%positive%]<ammo:int>[/color] arrows"
+        ru = "Содержит [color=%positive%]<ammo>[/color] стрел"
     }
     // context: legend_armor_piercing_arrows.getTooltip.result.push().text
     {
         en = "[color=%negative%]Is empty and useless[/color]"
-        ru = ""
+        ru = "[color=%negative%]Пуст и бесполезен[/color]"
     }
     // FILE: scripts\items\ammo\legend_armor_piercing_bolts.nut
     // context: legend_armor_piercing_bolts.create.m.Name
     {
         en = "Armor Piercing Bolts"
-        ru = ""
+        ru = "Бронебойные болты"
     }
     // context: legend_armor_piercing_bolts.create.m.Description
     {
         en = "A large quiver of bolts with thin piercing tips, designed for piercing armor, but doing less damage to flesh. Is automatically refilled after each battle if you have enough global ammunition. Grants 20% more armor piercing damage, but 10% less damage, while wielding a crossbow."
-        ru = ""
+        ru = "Крупный колчан болтов с тонкими пробивными наконечниками, предназначенных для пробивания брони, но наносящих меньше урона плоти. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 20% больше бронебойного урона, но на 10% меньше урона при использовании арбалета."
     }
     // context: legend_armor_piercing_bolts.getTooltip.result.push().text
     {
         en = "Contains [color=%positive%]%_ammo%[/color] bolts"
-        ru = ""
+        ru = "Содержит [color=%positive%]%_ammo%[/color] болтов"
     }
     // FILE: scripts\items\ammo\legend_broad_head_arrows.nut
     // context: legend_broad_head_arrows.create.m.Name
     {
         en = "Broad Head Arrows"
-        ru = ""
+        ru = "Широконаконечные стрелы"
     }
     // context: legend_broad_head_arrows.create.m.Description
     {
         en = "A quiver of arrows with broad tips, designed for tearing flesh, but easily stopped by armor. Is automatically refilled after each battle if you have enough global ammunition. Grants 10% more damage, but 10% less armor piercing damage while wielding a bow."
-        ru = ""
+        ru = "Колчан стрел с широкими наконечниками, созданных, чтобы рвать плоть, но броня легко их останавливает. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 10% больше урона, но на 10% меньше бронебойного урона при использовании лука."
     }
     // FILE: scripts\items\ammo\legend_broad_head_bolts.nut
     // context: legend_broad_head_bolts.create.m.Name
     {
         en = "Broad Head Bolts"
-        ru = ""
+        ru = "Широконаконечные болты"
     }
     // context: legend_broad_head_bolts.create.m.Description
     {
         en = "A quiver of bolts with broad tips, designed for tearing flesh, but easily stopped by armor. Is automatically refilled after each battle if you have enough global ammunition. Grants 10% more damage, but 10% less armor piercing damage while wielding a crossbow."
-        ru = ""
+        ru = "Колчан болтов с широкими наконечниками, созданных, чтобы рвать плоть, но броня легко их останавливает. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 10% больше урона, но на 10% меньше бронебойного урона при использовании арбалета."
     }
     // context: legend_broad_head_bolts.getTooltip.result.push().text
     {
         // text = "Contains [color=%positive%]" + this.m.Ammo + "[/color] bolts"
         mode = "pattern"
-        en = "Contains [color=%positive%]<this.m.Ammo>[/color] bolts"
-        ru = ""
+        en = "Contains [color=%positive%]<ammo:int>[/color] bolts"
+        ru = "Содержит [color=%positive%]<ammo>[/color] болтов"
     }
     // FILE: scripts\items\ammo\legend_darts.nut
     // context: legend_darts.create.m.Name
     {
         en = "Bag of Darts"
-        ru = ""
+        ru = "Мешок дротиков"
     }
     // context: legend_darts.create.m.Description
     {
         en = "A bag of darts, required to use blow guns of all kinds. Is automatically refilled after each battle if you have enough ammunition."
-        ru = ""
+        ru = "Мешок дротиков, необходимых для использования духовых трубок любого вида. Автоматически пополняется после каждого боя, если у вас достаточно боеприпасов."
     }
     // context: legend_darts.getTooltip.result.push().text
     {
         // text = "Contains [color=%positive%]" + this.m.Ammo + "[/color] darts"
         mode = "pattern"
-        en = "Contains [color=%positive%]<this.m.Ammo>[/color] darts"
-        ru = ""
+        en = "Contains [color=%positive%]<ammo:int>[/color] darts"
+        ru = "Содержит [color=%positive%]<ammo>[/color] дротиков"
     }
     // FILE: scripts\items\ammo\legend_huge_quiver_of_arrows.nut
     // context: legend_huge_quiver_of_arrows.create.m.Name
     {
         en = "Huge Quiver of Arrows"
-        ru = ""
+        ru = "Огромный колчан со стрелами"
     }
     // context: legend_huge_quiver_of_arrows.create.m.Description
     {
         en = "A huge quiver of arrows, required to use bows of all kinds. Is automatically refilled after each battle if you have enough ammunition."
-        ru = ""
+        ru = "Огромный колчан со стрелами, необходимый для использования луков любого вида. Автоматически пополняется после каждого боя, если у вас достаточно боеприпасов."
     }
     // FILE: scripts\items\ammo\legend_huge_quiver_of_bolts.nut
     // context: legend_huge_quiver_of_bolts.create.m.Name
     {
         en = "Huge Quiver of Bolts"
-        ru = ""
+        ru = "Огромный колчан с болтами"
     }
     // context: legend_huge_quiver_of_bolts.create.m.Description
     {
         en = "A huge quiver of bolts, required to use crossbows. Is automatically refilled after each battle if you have enough ammunition."
-        ru = ""
+        ru = "Огромный колчан с болтами, необходимый для использования арбалетов. Автоматически пополняется после каждого боя, если у вас достаточно боеприпасов."
     }
     // FILE: scripts\items\ammo\legend_large_armor_piercing_arrows.nut
     // context: legend_large_armor_piercing_arrows.create.m.Name
     {
         en = "Large Quiver of Armor Piercing Arrows"
-        ru = ""
+        ru = "Крупный колчан бронебойных стрел"
     }
     // context: legend_large_armor_piercing_arrows.create.m.Description
     {
         en = "A large quiver of arrows with piercing tips, designed for punching through thick armor. Is automatically refilled after each battle if you have enough ammunition. Grants 30% more armor piercing, but 10% less damage while wielding a bow."
-        ru = ""
+        ru = "Крупный колчан стрел с пробивными наконечниками, рассчитанных на пробивание толстой брони. Автоматически пополняется после каждого боя, если у вас достаточно боеприпасов. Даёт на 30% больше пробивания брони, но на 10% меньше урона при использовании лука."
     }
     // FILE: scripts\items\ammo\legend_large_armor_piercing_bolts.nut
     // context: legend_large_armor_piercing_bolts.create.m.Name
     {
         en = "Large Quiver of Armor Piercing Bolts"
-        ru = ""
+        ru = "Крупный колчан бронебойных болтов"
     }
     // context: legend_large_armor_piercing_bolts.create.m.Description
     {
         en = "A large quiver of bolts with thin piercing tips, designed for piercing armor, but doing less damage to flesh. Is automatically refilled after each battle if you have enough global ammunition. Grants 20% more armor piercing damage, but 10% less damage"
-        ru = ""
+        ru = "Крупный колчан болтов с тонкими пробивными наконечниками, предназначенных для пробивания брони, но наносящих меньше урона плоти. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 20% больше бронебойного урона, но на 10% меньше урона"
     }
     // context: legend_large_armor_piercing_bolts.getTooltip.result.push().text
     {
         en = "[color=%negative%]%_stamina%[/color] fatigue"
-        ru = ""
+        ru = "[color=%negative%]%_stamina%[/color] выносливости"
     }
     // FILE: scripts\items\ammo\legend_large_broad_head_arrows.nut
     // context: legend_large_broad_head_arrows.create.m.Name
     {
         en = "Large Quiver of Broad Head Arrows"
-        ru = ""
+        ru = "Крупный колчан широконаконечных стрел"
     }
     // context: legend_large_broad_head_arrows.create.m.Description
     {
         en = "A large quiver of arrows with broad tips, designed for tearing flesh, but easily stopped by armor. Is automatically refilled after each battle if you have enough global ammunition. Grants 10% more damage, but 10% less armor piercing damage while wielding a bow."
-        ru = ""
+        ru = "Крупный колчан стрел с широкими наконечниками, созданных, чтобы рвать плоть, но броня легко их останавливает. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 10% больше урона, но на 10% меньше бронебойного урона при использовании лука."
     }
     // FILE: scripts\items\ammo\legend_large_broad_head_bolts.nut
     // context: legend_large_broad_head_bolts.create.m.Name
     {
         en = "Large Quiver of Broad Head Bolts"
-        ru = ""
+        ru = "Крупный колчан широконаконечных болтов"
     }
     // context: legend_large_broad_head_bolts.create.m.Description
     {
         en = "A large quiver of bolts with broad tips, designed for tearing flesh, but easily stopped by armor. Is automatically refilled after each battle if you have enough global ammunition. Grants 10% more damage, but 10% less armor piercing damage while wielding a crossbow."
-        ru = ""
+        ru = "Крупный колчан болтов с широкими наконечниками, созданных, чтобы рвать плоть, но броня легко их останавливает. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 10% больше урона, но на 10% меньше бронебойного урона при использовании арбалета."
     }
     // FILE: scripts\items\armor\ancient\legend_mummy_bandages.nut
     // context: legend_mummy_bandages.create.m.Name
@@ -92346,1202 +92346,1202 @@ local pairs = [
     // context: legend_basilisk_talon_item.create.m.Name
     {
         en = "Basilisk Talon"
-        ru = ""
+        ru = "Коготь василиска"
     }
     // context: legend_basilisk_talon_item.create.m.Description
     {
         en = "A great, curved claw used to pin down or disembowel prey. Many would pay well for such a curiosity."
-        ru = ""
+        ru = "Огромный изогнутый коготь, которым можно пригвоздить или выпотрошить добычу. Многие хорошо заплатили бы за такую диковину."
     }
     // FILE: scripts\items\loot\legend_bear_fur_item.nut
     // context: legend_bear_fur_item.create.m.Name
     {
         en = "Bear Fur"
-        ru = ""
+        ru = "Медвежья шкура"
     }
     // context: legend_bear_fur_item.create.m.Description
     {
         en = "The intact skin and fur of a huge bear.  A very sought-after commodity, especially in larger settlements."
-        ru = ""
+        ru = "Целая шкура с мехом огромного медведя. Очень востребованный товар, особенно в крупных поселениях."
     }
     // FILE: scripts\items\misc\anatomist\legend_basilisk_drone_potion_item.nut
     // context: legend_basilisk_drone_potion_item.create.m.Name
     {
         en = "Elixir of Obsession"
-        ru = ""
+        ru = "Эликсир одержимости"
     }
     // context: legend_basilisk_drone_potion_item.create.m.Description
     {
         en = "Why hack away at thick chest armor when one well-placed crack to the skull ends the argument immediately? Imbibe this draught and perfect the way of solving problems with a good smack to the head!"
-        ru = ""
+        ru = "Зачем прорубать толстую броню на груди, когда один точный удар по черепу моментально завершает спор? Выпейте этот настой и освойте способ решать проблемы хорошим ударом по голове!"
     }
     // context: legend_basilisk_drone_potion_item.getTooltip.result.push().text
     {
         en = "Grants [color=%positive%]+5%[/color] chance to hit the head"
-        ru = ""
+        ru = "Даёт [color=%positive%]+5%[/color] к шансу попасть в голову"
     }
     // context: legend_basilisk_drone_potion_item.getTooltip.result.push().text
     {
         en = "Grants [color=%positive%]+10%[/color] Damage when hitting the head with any weapon"
-        ru = ""
+        ru = "Даёт [color=%positive%]+10%[/color] к урону при попадании в голову любым оружием"
     }
     // context: legend_basilisk_drone_potion_item.getTooltip.result.push().text
     {
         en = "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process."
-        ru = ""
+        ru = "Щёлкните правой кнопкой мыши или перетащите на выбранного персонажа, чтобы выпить. Предмет будет израсходован."
     }
     // context: legend_basilisk_drone_potion_item.getTooltip.result.push().text
     {
         en = "Mutates the body, causing sickness"
-        ru = ""
+        ru = "Мутирует тело, вызывая болезнь"
     }
     // FILE: scripts\items\misc\anatomist\legend_basilisk_sentry_potion_item.nut
     // context: legend_basilisk_sentry_potion_item.create.m.Description
     {
         en = "Any half-decent poisoner learns early on to sample their own supply in small doses. Drink this bitter concoction of basilisk blood to purge your bloodflow of weakness!"
-        ru = ""
+        ru = "Любой мало-мальски толковый отравитель рано учится пробовать собственное зелье малыми дозами. Выпейте этот горький отвар из крови василиска, чтобы очистить свой кровоток от слабости!"
     }
     // context: legend_basilisk_sentry_potion_item.getTooltip.result.push().text
     {
         // text = "Any negative status effect with a finite duration (e.g., [color=%status%]Bleeding[/color], [color=%status%]Charmed[/color]) has its duration reduced by five turns."
         mode = "pattern"
         en = "Any negative status effect with a finite duration (e.g., [color=%status%]Bleeding[/color], [color=%status%]Charmed[/color]) has its duration reduced by five turns."
-        ru = ""
+        ru = "Любой негативный эффект состояния с ограниченной длительностью (например, [color=%status%]Кровотечение[/color], [color=%status%]Очарован[/color]) действует на пять ходов меньше."
     }
     // FILE: scripts\items\misc\anatomist\legend_conqueror_potion_item.nut
     // context: legend_conqueror_potion_item.create.m.Name
     {
         en = "Elixir of Greed"
-        ru = ""
+        ru = "Эликсир жадности"
     }
     // context: legend_conqueror_potion_item.create.m.Description
     {
         en = "A true sovereign bleeds his subjects dry in taxes in levies, never the other way around. Imbibing of this gilded draught ensures your veins remain firmly sealed against peasant steel, though you may develop an urge to demand tribute from your own paymaster!"
-        ru = ""
+        ru = "Истинный государь обирает подданных до нитки налогами и податями, а не наоборот. Если выпить этот позолоченный настой, ваши вены останутся надёжно закрыты для крестьянской стали, хотя у вас может возникнуть желание потребовать дань с собственного казначея!"
     }
     // context: legend_conqueror_potion_item.getTooltip.result.push().text
     {
         en = "Grants immunity to Bleeding"
-        ru = ""
+        ru = "Даёт иммунитет к кровотечению"
     }
     // FILE: scripts\items\misc\anatomist\legend_demon_alp_potion_item.nut
     // context: legend_demon_alp_potion_item.create.m.Name
     {
         en = "Draft of Paranoia"
-        ru = ""
+        ru = "Настой паранойи"
     }
     // context: legend_demon_alp_potion_item.create.m.Description
     {
         en = "A turned back deserves a knife, unless you are the danger in the dark. Swallowing this ichor makes you aware of the enemies behind your back even if they aren't really there!"
-        ru = ""
+        ru = "Повернуться спиной — значит заслужить нож, если только опасность в темноте не вы сами. Проглотив этот ихор, вы начнёте чувствовать врагов за спиной, даже если их там на самом деле нет!"
     }
     // context: legend_demon_alp_potion_item.getTooltip.result.push().text
     {
         en = "Grants immunity to Surrounding"
-        ru = ""
+        ru = "Даёт иммунитет к окружению"
     }
     // FILE: scripts\items\misc\anatomist\legend_demon_hound_potion_item.nut
     // context: legend_demon_hound_potion_item.create.m.Name
     {
         en = "Elixir of Vitality"
-        ru = ""
+        ru = "Эликсир жизненной силы"
     }
     // context: legend_demon_hound_potion_item.create.m.Description
     {
         en = "Unlike the weak living flesh, that tires after a brink sprint, the demon hound brims with unnatural vitality. Take a swig of this potion and you can delay resting until you're dead!"
-        ru = ""
+        ru = "В отличие от слабой живой плоти, устающей после короткого бега, демонический пёс переполнен неестественной живучестью. Отхлебните это зелье, и вы сможете откладывать отдых до самой смерти!"
     }
     // context: legend_demon_hound_potion_item.getTooltip.result.push().text
     {
         en = "Grants [color=%positive%]+3[/color] Fatigue Recovery per turn"
-        ru = ""
+        ru = "Даёт [color=%positive%]+3[/color] к восстановлению выносливости за ход"
     }
     // FILE: scripts\items\misc\anatomist\legend_fallen_betrayer_potion_item.nut
     // context: legend_fallen_betrayer_potion_item.create.m.Name
     {
         en = "Elixir of Guilt"
-        ru = ""
+        ru = "Эликсир вины"
     }
     // context: legend_fallen_betrayer_potion_item.create.m.Description
     {
         en = "Guilt is a heavy burden to carry and it helps to share the weight with others. Imbibe this tincture to imbue your strikes with a lifetime of bad decisions!"
-        ru = ""
+        ru = "Вина — тяжёлая ноша, и её легче нести, разделив с другими. Выпейте эту настойку, чтобы наполнить свои удары грузом всей жизни ошибочных решений!"
     }
     // context: legend_fallen_betrayer_potion_item.getTooltip.result.push().text
     {
         en = "Fatigue inflicted from successful hits is increased by [color=%positive%]50%[/color]"
-        ru = ""
+        ru = "Успешные удары отнимают на [color=%positive%]50%[/color] больше выносливости"
     }
     // FILE: scripts\items\misc\anatomist\legend_greenwood_schrat_potion_item.nut
     // context: legend_greenwood_schrat_potion_item.create.m.Name
     {
         en = "Draught of Tenacity"
-        ru = ""
+        ru = "Напиток стойкости"
     }
     // context: legend_greenwood_schrat_potion_item.create.m.Description
     {
         en = "An oak doesn't whine or ask for a bandage when an axe sinks into its bark - it simply stands there and endures. Swallow this potion made of sap to develop a healthy dose of ignorance to make sure worries can wait after the action is over!"
-        ru = ""
+        ru = "Дуб не хнычет и не просит повязку, когда топор вгрызается в его кору, — он просто стоит и терпит. Проглотите это зелье из древесного сока, чтобы обрести здоровую долю безразличия и быть уверенным: заботы подождут до конца боя!"
     }
     // context: legend_greenwood_schrat_potion_item.getTooltip.result.push().text
     {
         en = "Grants immunity to the effects of fresh Injuries"
-        ru = ""
+        ru = "Даёт иммунитет к эффектам свежих травм"
     }
     // FILE: scripts\items\misc\anatomist\legend_hexe_leader_potion_item.nut
     // context: legend_hexe_leader_potion_item.create.m.Name
     {
         en = "Ichor of Patience"
-        ru = ""
+        ru = "Ихор терпения"
     }
     // context: legend_hexe_leader_potion_item.create.m.Description
     {
         en = "Youth rushes into panic, while age knows that a little more time can always bring a turn to a sour situation. Sip of this tonic while chewing green leaves to contemplate your very own second chance!"
-        ru = ""
+        ru = "Юность впадает в панику, а зрелость знает: чуть больше времени всегда может изменить исход неприятной ситуации. Отхлебните этот тоник, жуя зелёные листья, и поразмыслите о собственном втором шансе!"
     }
     // context: legend_hexe_leader_potion_item.getTooltip.result.push().text
     {
         en = "Re-roll every failed morale check for a second chance"
-        ru = ""
+        ru = "Позволяет заново бросить каждую проваленную проверку боевого духа, давая второй шанс"
     }
     // FILE: scripts\items\misc\anatomist\legend_necrosavant_lord_potion_item.nut
     // context: legend_necrosavant_lord_potion_item.create.m.Name
     {
         en = "Potion of Elusiveness"
-        ru = ""
+        ru = "Зелье неуловимости"
     }
     // context: legend_necrosavant_lord_potion_item.create.m.Description
     {
         en = "Those who stand their ground with pride do not end up living their days out and definitely do not become ancient bloodsucking vampires. Swallow this tonic to forget your pride in a jiffy!"
-        ru = ""
+        ru = "Те, кто с гордостью стоит на своём, редко доживают до старости и уж точно не становятся древними кровососущими вампирами. Проглотите этот тоник, чтобы вмиг забыть о своей гордости!"
     }
     // context: legend_necrosavant_lord_potion_item.getTooltip.result.push().text
     {
         en = "Ignore Zone of Control(ZOC) if hitpoints are below [color=%negative%]50%[/color]"
-        ru = ""
+        ru = "Игнорирует зону контроля (ЗК), если ОЗ ниже [color=%negative%]50%[/color]"
     }
     // FILE: scripts\items\misc\anatomist\legend_orc_behemoth_potion_item.nut
     // context: legend_orc_behemoth_potion_item.create.m.Name
     {
         en = "Potion of Bloodflow"
-        ru = ""
+        ru = "Зелье кровотока"
     }
     // context: legend_orc_behemoth_potion_item.create.m.Description
     {
         en = "Pumping blood through a frame the size of a barn requires an obscenely strong heart. Drink deep of this blood-based potion to feel the rush of youth again!"
-        ru = ""
+        ru = "Чтобы гнать кровь по туше размером с амбар, нужно чудовищно сильное сердце. Глубоко хлебните это зелье на крови, чтобы снова ощутить прилив молодости!"
     }
     // context: legend_orc_behemoth_potion_item.getTooltip.result.push().text
     {
         en = "The Fatigue cost of the Adrenaline skill is reduced by [color=%positive%]60%[/color]"
-        ru = ""
+        ru = "Стоимость выносливости умения 'Адреналин' снижается на [color=%positive%]60%[/color]"
     }
     // FILE: scripts\items\misc\anatomist\legend_orc_elite_potion_item.nut
     // context: legend_orc_elite_potion_item.create.m.Name
     {
         en = "Juggernaut's Elixir"
-        ru = ""
+        ru = "Эликсир джаггернаута"
     }
     // context: legend_orc_elite_potion_item.create.m.Description
     {
         en = "Strapping half a blacksmith's forge to the chest usually slows a man to a crawl, but an Orc Dreadnought is no man. Swallow this potent tincture to turn a lumbering tin can into a swift-striking juggernaut!"
-        ru = ""
+        ru = "Привязать к груди половину кузницы обычно значит замедлить человека до черепашьего шага, но орк-дредноут — не человек. Проглотите эту крепкую настойку, чтобы превратить неповоротливую жестянку в стремительного джаггернаута!"
     }
     // context: legend_orc_elite_potion_item.getTooltip.result.push().text
     {
         en = "The penalty to Maximum Fatigue and Initiative from equipped items in your head, body, mainhand and offhand slots is reduced by [color=%positive%]20%[/color]"
-        ru = ""
+        ru = "Штраф к выносливости и инициативе от надетых предметов в слотах головы, тела, основной и второй руки снижается на [color=%positive%]20%[/color]"
     }
     // FILE: scripts\items\misc\anatomist\legend_raging_hyena_potion_item.nut
     // context: legend_raging_hyena_potion_item.create.m.Name
     {
         en = "Elixir of Agility"
-        ru = ""
+        ru = "Эликсир ловкости"
     }
     // context: legend_raging_hyena_potion_item.create.m.Description
     {
         en = "There aren't many animals able to move with such effortlessness and agility as hyenas. Drinking this musky elixir will make you at least two-thirds as swift as them. No refunds!"
-        ru = ""
+        ru = "Немногие животные двигаются так легко и ловко, как гиены. Выпив этот мускусный эликсир, вы станете по крайней мере на две трети столь же быстрыми, как они. Деньги не возвращаются!"
     }
     // context: legend_raging_hyena_potion_item.getTooltip.result.push().text
     {
         en = "Tabards, cloaks and helmet vanity layers weigh nothing. This impacts [color=%perk%]Nimble[/color] and [color=%perk%]Lithe[/color]."
-        ru = ""
+        ru = "Табарды, плащи и декоративные слои шлемов ничего не весят. Это влияет на [color=%perk%]Ловкач[/color] и [color=%perk%]Гибкий[/color]."
     }
     // FILE: scripts\items\misc\anatomist\legend_redback_potion_item.nut
     // context: legend_redback_potion_item.create.m.Name
     {
         en = "Widow's Venom"
-        ru = ""
+        ru = "Яд вдовы"
     }
     // context: legend_redback_potion_item.create.m.Description
     {
         en = "First you can run, but you cannot hide. One bite and you cannot run anymore neither. Drink deep of this acrid tonic and have your prey wait for you as well!"
-        ru = ""
+        ru = "Сначала вы можете бежать, но скрыться не удастся. Один укус — и вы уже не можете бежать. Глубоко хлебните этот едкий тоник, и ваша добыча сама будет ждать вас!"
     }
     // context: legend_redback_potion_item.getTooltip.result.push().text
     {
         en = "Attacks always apply redback poison, dealing 10 damage a turn for 3 turns and leaving the target Baffled, then Dazed, then Stunned"
-        ru = ""
+        ru = "Атаки всегда применяют яд красного паука, наносящий 10 урона за ход в течение 3 ходов и накладывающий на цель состояния 'Озадачен', затем 'Выбит дух', затем 'Оглушён'"
     }
     // FILE: scripts\items\misc\anatomist\legend_rock_unhold_potion_item.nut
     // context: legend_rock_unhold_potion_item.create.m.Name
     {
         en = "Potion of Imperviousness"
-        ru = ""
+        ru = "Зелье неуязвимости"
     }
     // context: legend_rock_unhold_potion_item.create.m.Description
     {
         en = "Mountains stand there through wind, rain and those greedy enough to take them on. Imbibing this dense concoction makes you hard as a rock!"
-        ru = ""
+        ru = "Горы стоят под ветром, дождём и теми, кто достаточно жаден, чтобы бросить им вызов. Выпейте этот густой отвар, и вы станете твёрдым, как камень!"
     }
     // context: legend_rock_unhold_potion_item.getTooltip.result.push().text
     {
         en = "Grants [color=%positive%]+15%[/color] total Body armor"
-        ru = ""
+        ru = "Даёт [color=%positive%]+15%[/color] к общей броне тела"
     }
     // context: legend_rock_unhold_potion_item.getTooltip.result.push().text
     {
         en = "Grants [color=%positive%]+15%[/color] total Head armor"
-        ru = ""
+        ru = "Даёт [color=%positive%]+15%[/color] к общей броне шлема"
     }
     // FILE: scripts\items\misc\anatomist\legend_skin_ghoul_potion_item.nut
     // context: legend_skin_ghoul_potion_item.create.m.Name
     {
         en = "Elixir of Steel Dome"
-        ru = ""
+        ru = "Эликсир стального купола"
     }
     // context: legend_skin_ghoul_potion_item.create.m.Description
     {
         en = "Why stab at a problem when you can rip, tear and sever at it? This potion will grant you the unmatched ferocity of a ravenous beast!"
-        ru = ""
+        ru = "Зачем колоть проблему, если её можно рвать, терзать и разрубать? Это зелье дарует вам несравненную ярость хищного зверя!"
     }
     // context: legend_skin_ghoul_potion_item.getTooltip.result.push().text
     {
         en = "Lowers the threshold to inflict injuries to enemies by [color=%negative%]40%[/color] for both melee and ranged attacks"
-        ru = ""
+        ru = "Снижает на [color=%negative%]40%[/color] порог получения травм врагами как в ближнем, так и в дальнем бою"
     }
     // FILE: scripts\items\misc\anatomist\legend_stollwurm_potion_item.nut
     // context: legend_stollwurm_potion_item.create.m.Description
     {
         en = "Headbutting through solid rock can turn anyone's brow to steel. Drink this earthy elixir to make yourself as pigheaded as the best of them!"
-        ru = ""
+        ru = "Пробивание головой сплошной скалы кому угодно закалит лоб в сталь. Выпейте этот землистый эликсир, чтобы стать таким же твердолобым, как лучшие из них!"
     }
     // context: legend_stollwurm_potion_item.getTooltip.result.push().text
     {
         en = "Grants immunity to Stun"
-        ru = ""
+        ru = "Даёт иммунитет к оглушению"
     }
     // FILE: scripts\items\misc\anatomist\legend_white_direwolf_potion_item.nut
     // context: legend_white_direwolf_potion_item.create.m.Name
     {
         en = "Draught of Grace"
-        ru = ""
+        ru = "Напиток благодати"
     }
     // context: legend_white_direwolf_potion_item.create.m.Description
     {
         en = "Watch a White Direwolf hunt in deep snow and you'll witness a lethal grace that makes seasoned swordsmen look like drunken oafs. Swallow this chilly draught and be possessed of the same icy composure!"
-        ru = ""
+        ru = "Понаблюдайте за охотой белого лютоволка в глубоком снегу, и увидите смертоносную грацию, рядом с которой бывалые мечники кажутся пьяными увальнями. Проглотите этот студёный напиток и обретите такое же ледяное самообладание!"
     }
     // context: legend_white_direwolf_potion_item.getTooltip.result.push().text
     {
         en = "Immune to Overwhelm"
-        ru = ""
+        ru = "Иммунитет к подавлению"
     }
     // FILE: scripts\items\misc\legend_ancient_green_wood_item.nut
     // context: legend_ancient_green_wood_item.create.m.Name
     {
         en = "Ancient Green Wood"
-        ru = ""
+        ru = "Древняя зелёная древесина"
     }
     // context: legend_ancient_green_wood_item.create.m.Description
     {
         en = "Ancient pieces of green wood carved from the remains of a living tree."
-        ru = ""
+        ru = "Древние куски зелёной древесины, вырезанные из остатков живого дерева."
     }
     // FILE: scripts\items\misc\legend_ancient_scroll_item.nut
     // context: legend_ancient_scroll_item.::inherit().m.BookName
     {
         en = "Ancient Scroll:"
-        ru = ""
+        ru = "Древний свиток:"
     }
     // context: legend_ancient_scroll_item.::inherit().create.m.Name
     {
         en = "Ancient Scroll"
-        ru = ""
+        ru = "Древний свиток"
     }
     // context: legend_ancient_scroll_item.::inherit().create.m.Description
     {
         en = "A torn-up scroll with knowledge unseen for centuries. It can be translated by a character with the interpretation perk in the crafting tent. Highly valuable to some historians, although it is useless to many. They can, however, be studied with effort and a high chance of headache. Every brother may use up to 1 scroll. Being bright increases this to 2 scrolls, and being dumb decreases this to 0 scrolls."
-        ru = ""
+        ru = "Потрёпанный свиток со знаниями, которых не видели веками. Его может перевести персонаж с навыком 'Толкование' в ремесленной палатке. Очень ценен для некоторых историков, хотя для многих бесполезен. Тем не менее его можно изучать, приложив усилия, и с высокой вероятностью заработать головную боль. Каждый брат может использовать до 1 свитка. Смышлёность повышает этот предел до 2 свитков, а глупость снижает его до 0."
     }
     // context: legend_ancient_scroll_item.::inherit().isAbleToUseScroll
     {
         // return _actor.getName() + "has had enough of such scrolls for a lifetime.";
         mode = "pattern"
-        en = "<_actor.getName()>has had enough of such scrolls for a lifetime."
-        ru = ""
+        en = "<actor:str>has had enough of such scrolls for a lifetime."
+        ru = "<actor> уже сыт такими свитками по горло."
     }
     // context: legend_ancient_scroll_item.::inherit().isAbleToUseScroll
     {
         // return _actor.getName() + " is too [color=%negative%]Dumb[/color] to understand this.";
         mode = "pattern"
-        en = "<_actor.getName()> is too [color=%negative%]Dumb[/color] to understand this."
-        ru = ""
+        en = "<actor:str> is too [color=%negative%]Dumb[/color] to understand this."
+        ru = "<actor> слишком [color=%negative%]туп[/color], чтобы это понять."
     }
     // context: legend_ancient_scroll_item.::inherit().isAbleToUseScroll
     {
         // return _actor.getName() + " looks at you sideways. Reading comes hard to the [color=%negative%]Brain Damaged[/color].";
         mode = "pattern"
-        en = "<_actor.getName()> looks at you sideways. Reading comes hard to the [color=%negative%]Brain Damaged[/color]."
-        ru = ""
+        en = "<actor:str> looks at you sideways. Reading comes hard to the [color=%negative%]Brain Damaged[/color]."
+        ru = "<actor> смотрит на вас искоса. [color=%negative%]Повреждение мозга[/color] мешает ему читать."
     }
     // context: legend_ancient_scroll_item.::inherit().isAbleToUseScroll
     {
         en = "Trying to make an animal read? Madness."
-        ru = ""
+        ru = "Пытаетесь заставить животное читать? Безумие."
     }
     // context: legend_ancient_scroll_item.::inherit().isAbleToUseScroll
     {
         // return _actor.getName() + "'s head still hurts after the previous time. ([color=%negative%]" + injury.m.HealingTimeMin + "-" + injury.m.HealingTimeMax +"[/color] days because of [color=%status%]" + injury.getName() + "[/color]).";
         mode = "pattern"
-        en = "<_actor.getName()>'s head still hurts after the previous time. ([color=%negative%]<injury.m.HealingTimeMin>-<injury.m.HealingTimeMax>[/color] days because of [color=%status%]<injury.getName()>[/color])."
-        ru = ""
+        en = "<actor:str>'s head still hurts after the previous time. ([color=%negative%]<min:int>-<max:int>[/color] days because of [color=%status%]<injury:str>[/color])."
+        ru = "<actor>: голова всё ещё болит после прошлого раза. ([color=%negative%]<min>-<max>[/color] дней, причина — [color=%status%]<injury>[/color])."
     }
     // context: legend_ancient_scroll_item.::inherit().isAbleToUseScroll
     {
         // return _actor.getName() + " knocks your hand away, clearly irritated. ([color=%negative%]" + effect.m.HealingTime + "[/color] days because of [color=%status%]" + effect.getName() + "[/color]).";
         mode = "pattern"
-        en = "<_actor.getName()> knocks your hand away, clearly irritated. ([color=%negative%]<effect.m.HealingTime>[/color] days because of [color=%status%]<effect.getName()>[/color])."
-        ru = ""
+        en = "<actor:str> knocks your hand away, clearly irritated. ([color=%negative%]<days:int>[/color] days because of [color=%status%]<effect:str>[/color])."
+        ru = "<actor> явно раздражён и отталкивает вашу руку. ([color=%negative%]<days>[/color] дней, причина — [color=%status%]<effect>[/color])."
     }
     // FILE: scripts\items\misc\legend_armor_skill_book_item.nut
     // context: legend_armor_skill_book_item.::inherit().m.BookName
     {
         en = "A Treatise on Armor:"
-        ru = ""
+        ru = "Трактат о броне:"
     }
     // context: legend_armor_skill_book_item.::inherit().create.m.Name
     {
         en = "Wearing it well"
-        ru = ""
+        ru = "Носит с шиком"
     }
     // context: legend_armor_skill_book_item.::inherit().create.m.Description
     {
         en = "A collection of notes of soldiers, craftsmen and armorers, that will explain everything about wearing armor.  Will teach the relevant [color=%negative%]Armor[/color] perk group to the character that uses it."
-        ru = ""
+        ru = "Сборник заметок солдат, ремесленников и бронников, который объяснит всё о ношении брони. Научит персонажа, использующего книгу, соответствующей группе навыков [color=%negative%]Броня[/color]."
     }
     // FILE: scripts\items\misc\legend_balanced_rucksack_item.nut
     // context: legend_balanced_rucksack_item.create.m.Name
     {
         en = "Balanced Rucksack"
-        ru = ""
+        ru = "Сбалансированный рюкзак"
     }
     // context: legend_balanced_rucksack_item.create.m.Description
     {
         en = "A backpack worn by journeying sellswords, which allows easily reachable weapons and tools should their travels demand it."
-        ru = ""
+        ru = "Рюкзак, который носят странствующие наёмники: он позволяет держать оружие и инструменты под рукой, если путешествие того потребует."
     }
     // context: legend_balanced_rucksack_item.getTooltip.result.push().text
     {
         en = "Consume to grant the user [color=%positive%]+2[/color] bag slots"
-        ru = ""
+        ru = "Используйте, чтобы дать владельцу [color=%positive%]+2[/color] ячейки сумки"
     }
     // context: legend_balanced_rucksack_item.getTooltip.result.push().text
     {
         en = "It doesn't fit on an animal"
-        ru = ""
+        ru = "Не помещается на животное"
     }
     // context: legend_balanced_rucksack_item.getTooltip.result.push().text
     {
         // text = actor.getName() + " can use this item"
         mode = "pattern"
-        en = "<actor.getName()> can use this item"
-        ru = ""
+        en = "<actor:str> can use this item"
+        ru = "<actor> может использовать этот предмет"
     }
     // context: legend_balanced_rucksack_item.getTooltip.result.push().text
     {
         // text = "Cannot be used as " + actor.getName() + " already has a rucksack"
         mode = "pattern"
-        en = "Cannot be used as <actor.getName()> already has a rucksack"
-        ru = ""
+        en = "Cannot be used as <actor:str> already has a rucksack"
+        ru = "Нельзя использовать: у <actor> уже есть рюкзак"
     }
     // context: legend_balanced_rucksack_item.onUse.::World.State.m.CharacterScreen.m.JSHandle.asyncCall().::Legends.tooltip()
     {
         en = "Are you trying to put a rucksack on an animal?"
-        ru = ""
+        ru = "Вы пытаетесь надеть рюкзак на животное?"
     }
     // context: legend_balanced_rucksack_item.onUse.::World.State.m.CharacterScreen.m.JSHandle.asyncCall().::Legends.tooltip()
     {
         en = "Failed to use this item as the user already has a rucksack."
-        ru = ""
+        ru = "Не удалось использовать предмет: у владельца уже есть рюкзак."
     }
     // FILE: scripts\items\misc\legend_banshee_essence_item.nut
     // context: legend_banshee_essence_item.create.m.Name
     {
         en = "Banshee Essence"
-        ru = ""
+        ru = "Эссенция банши"
     }
     // context: legend_banshee_essence_item.create.m.Description
     {
         en = "The remaining residue of a dissipated Winselmutter. if you listen closely you can still hear her sobbing from the jar."
-        ru = ""
+        ru = "Остаток рассеявшегося Винзельмуттера. Если прислушаться, из банки всё ещё слышно её всхлипывания."
     }
     // FILE: scripts\items\misc\legend_basilisk_eye_item.nut
     // context: legend_basilisk_eye_item.create.m.Description
     {
         en = "The unfaltering, cruel gaze of a Basilisk. Even now it's giving you goosebumps."
-        ru = ""
+        ru = "Непреклонный жестокий взгляд василиска. Даже сейчас от него мурашки по коже."
     }
     // FILE: scripts\items\misc\legend_basilisk_feathers_item.nut
     // context: legend_basilisk_feathers_item.create.m.Name
     {
         en = "Basilisk Feathers"
-        ru = ""
+        ru = "Перья василиска"
     }
     // context: legend_basilisk_feathers_item.create.m.Description
     {
         en = "Feather-like scales of varying length and thickness. Closer to lamellar than downs."
-        ru = ""
+        ru = "Чешуйки, похожие на перья, разной длины и толщины. Скорее напоминают ламеллярный доспех, чем пух."
     }
     // FILE: scripts\items\misc\legend_class_skill_book_item.nut
     // context: legend_class_skill_book_item.::inherit().m.BookName
     {
         en = "Tools of the Trade:"
-        ru = ""
+        ru = "Орудия ремесла:"
     }
     // context: legend_class_skill_book_item.::inherit().create.m.Name
     {
         en = "Art of War"
-        ru = ""
+        ru = "Искусство войны"
     }
     // context: legend_class_skill_book_item.::inherit().create.m.Description
     {
         en = "Tool usage training manual, written by a master craftsman. Will teach the relevant [color=%negative%]Class[/color] perk group to the character that uses it."
-        ru = ""
+        ru = "Учебное пособие по работе с инструментами, написанное мастером-ремесленником. Научит персонажа, использующего книгу, соответствующей группе навыков [color=%negative%]Класс[/color]."
     }
     // FILE: scripts\items\misc\legend_demon_alp_skin_item.nut
     // context: legend_demon_alp_skin_item.create.m.Name
     {
         en = "Demon Alp Skin"
-        ru = ""
+        ru = "Кожа демона-альпа"
     }
     // context: legend_demon_alp_skin_item.create.m.Description
     {
         en = "This skin taken from an Demon Alp is leathery and seems to ooze ichor."
-        ru = ""
+        ru = "Эта кожа, снятая с демона-альпа, жестковата и, кажется, сочится ихором."
     }
     // FILE: scripts\items\misc\legend_demon_hound_bones_item.nut
     // context: legend_demon_hound_bones_item.create.m.Name
     {
         en = "Demon Hound Bones"
-        ru = ""
+        ru = "Кости демонического пса"
     }
     // context: legend_demon_hound_bones_item.create.m.Description
     {
         en = "A few bones from a Höllenhund; they still have a faint, eerie glow about them."
-        ru = ""
+        ru = "Несколько костей Хёлленхунда; они всё ещё слабо и жутко светятся."
     }
     // FILE: scripts\items\misc\legend_demon_third_eye_item.nut
     // context: legend_demon_third_eye_item.create.m.Name
     {
         en = "Third Demon Eye"
-        ru = ""
+        ru = "Третий демонический глаз"
     }
     // context: legend_demon_third_eye_item.create.m.Description
     {
         en = "Demon alps have no eyes, yet this eye-like organ can be retreived from inside their skulls."
-        ru = ""
+        ru = "У демонов-альпов нет глаз, но этот похожий на глаз орган можно извлечь изнутри их черепов."
     }
     // FILE: scripts\items\misc\legend_location_check_item.nut
     // context: legend_location_check_item.create.m.Name
     {
         en = "Legendary location check"
-        ru = ""
+        ru = "Проверка легендарных мест"
     }
     // context: legend_location_check_item.create.m.Description
     {
         en = "Generates an event, that checks if all legendary locations spawned. Right click to start."
-        ru = ""
+        ru = "Создаёт событие, которое проверяет, появились ли все легендарные места. Щёлкните правой кнопкой, чтобы начать."
     }
     // FILE: scripts\items\misc\legend_map_legendary_item.nut
     // context: legend_map_legendary_item.create.m.Name
     {
         en = "Legendary location map"
-        ru = ""
+        ru = "Карта легендарных мест"
     }
     // context: legend_map_legendary_item.create.m.Description
     {
         en = "This map seems to have marked location and a lot of annotations. Right click to study it."
-        ru = ""
+        ru = "Похоже, на этой карте отмечено одно место и множество пометок. Щёлкните правой кнопкой, чтобы изучить её."
     }
     // context: legend_map_legendary_item.setLocation.m.Name
     {
         en = "Old map"
-        ru = ""
+        ru = "Старая карта"
     }
     // context: legend_map_legendary_item.setLocation.m.Description
     {
         en = "This map unfortunately is unreadable, though you may be able to find someone to pay hefty sum for it."
-        ru = ""
+        ru = "К сожалению, эта карта нечитаема, но, возможно, найдётся кто-то, готовый заплатить за неё немалую сумму."
     }
     // context: legend_map_legendary_item.setLocation.m.Description
     {
         // this.m.Description = "This map seems to have marked location and a lot of annotations. After studying it for a moment, you conclude that it might be [color=" + ::Const.UI.Color.PositiveEventValue + "]" + _name + "[/color]";
         mode = "pattern"
-        en = "This map seems to have marked location and a lot of annotations. After studying it for a moment, you conclude that it might be [color=<::Const.UI.Color.PositiveEventValue>]<_name>[/color]"
-        ru = ""
+        en = "This map seems to have marked location and a lot of annotations. After studying it for a moment, you conclude that it might be [color=<color:word>]<location:str>[/color]"
+        ru = "Похоже, на этой карте отмечено место и множество пометок. Изучив её немного, вы приходите к выводу, что это может быть [color=<color>]<location>[/color]"
     }
     // FILE: scripts\items\misc\legend_map_named_item.nut
     // context: legend_map_named_item.create.m.Name
     {
         en = "Scout report"
-        ru = ""
+        ru = "Донесение разведки"
     }
     // context: legend_map_named_item.create.m.Description
     {
         en = "This map points to a location with valuable loot."
-        ru = ""
+        ru = "На этой карте указано место с ценными трофеями."
     }
     // context: legend_map_named_item.setLocation.m.Description
     {
         // this.m.Description = "This map points to a location with valuable loot. [color=" + ::Const.UI.Color.PositiveEventValue + "]" + this.m.LocationName + "[/color]";
         mode = "pattern"
-        en = "This map points to a location with valuable loot. [color=<::Const.UI.Color.PositiveEventValue>]<this.m.LocationName>[/color]"
-        ru = ""
+        en = "This map points to a location with valuable loot. [color=<color:word>]<location:str>[/color]"
+        ru = "Эта карта указывает на место с ценной добычей. [color=<color>]<location>[/color]"
     }
     // FILE: scripts\items\misc\legend_masterwork_fabric.nut
     // context: legend_masterwork_fabric.create.m.Name
     {
         en = "Masterwork Fabric"
-        ru = ""
+        ru = "Ткань высшего качества"
     }
     // context: legend_masterwork_fabric.create.m.Description
     {
         en = "A bolt of double-quilted fabric with a mysterious, stamped mark. The material is light, thick and still flexible enough to be combined with other rare materials to make something stronger."
-        ru = ""
+        ru = "Рулон двойной стёганой ткани с таинственным штампом. Материал лёгкий, плотный и при этом достаточно гибкий, чтобы сочетать его с другими редкими материалами и создать нечто более прочное."
     }
     // FILE: scripts\items\misc\legend_masterwork_metal.nut
     // context: legend_masterwork_metal.create.m.Name
     {
         en = "Masterwork Metal"
-        ru = ""
+        ru = "Металл высшего качества"
     }
     // context: legend_masterwork_metal.create.m.Description
     {
         en = "Several ingots of unknown origin bearing the same mark. This metal dark yet surprisingly light in the hand. While not very useful alone, these could be used to create something with similar, rare materials."
-        ru = ""
+        ru = "Несколько слитков неизвестного происхождения с одной и той же меткой. Этот металл тёмный, но на удивление лёгкий в руке. Хотя сами по себе они не очень полезны, их можно использовать, чтобы создать что-то вместе с другими подобными редкими материалами."
     }
     // FILE: scripts\items\misc\legend_masterwork_tools.nut
     // context: legend_masterwork_tools.create.m.Name
     {
         en = "Masterwork Tools"
-        ru = ""
+        ru = "Инструменты высшего качества"
     }
     // context: legend_masterwork_tools.create.m.Description
     {
         en = "An assortment of tools in varying size, shape and function. Each tool bears a unique mark that lingers in the back of your mind. These tools are specially made and could be used to create something with rare materials."
-        ru = ""
+        ru = "Набор инструментов разного размера, формы и назначения. На каждом — уникальная метка, которая застревает где-то в глубине памяти. Эти инструменты изготовлены особым образом и могут пригодиться, чтобы создать что-то из редких материалов."
     }
     // FILE: scripts\items\misc\legend_mistletoe_item.nut
     // context: legend_mistletoe_item.create.m.Name
     {
         en = "Mistletoe"
-        ru = ""
+        ru = "Омела"
     }
     // context: legend_mistletoe_item.create.m.Description
     {
         en = "This parasitic plant attaches itself to a host tree. It is known associated with fertility, and used in mystical ceremonies"
-        ru = ""
+        ru = "Это растение-паразит прикрепляется к дереву-хозяину. Известно, что его связывают с плодородием и используют в мистических обрядах."
     }
     // FILE: scripts\items\misc\legend_paint_black_item.nut
     // context: legend_paint_black_item.create.m.Name
     {
         en = "Black Paint"
-        ru = ""
+        ru = "Чёрная краска"
     }
     // context: legend_paint_black_item.create.m.Description
     {
         en = "A bucket of black paint. Highly sought after by artisans. It's dull appearance is a base for any fresco or artwork but alone is not interesting enough to be much much coin."
-        ru = ""
+        ru = "Ведро чёрной краски. Очень ценится мастерами. Её тусклый цвет служит основой для любой фрески или произведения искусства, но сама по себе она не настолько интересна, чтобы стоить больших денег."
     }
     // FILE: scripts\items\misc\legend_paint_orange_red_item.nut
     // context: legend_paint_orange_red_item.create.m.Name
     {
         en = "Orange and Red Paint"
-        ru = ""
+        ru = "Оранжевая и красная краска"
     }
     // context: legend_paint_orange_red_item.create.m.Description
     {
         en = "Buckets of orange and red paint. Both colours in high demand for artists and painters. These paints will fetch good coin."
-        ru = ""
+        ru = "Вёдра оранжевой и красной краски. Оба цвета очень востребованы у художников и живописцев. За такую краску хорошо заплатят."
     }
     // FILE: scripts\items\misc\legend_paint_red_item.nut
     // context: legend_paint_red_item.create.m.Name
     {
         en = "Red Paint"
-        ru = ""
+        ru = "Красная краска"
     }
     // context: legend_paint_red_item.create.m.Description
     {
         en = "A bucket of red paint. This is a common but much needed colour that is used from shields to the finest artwork. It is colourful but easy to make."
-        ru = ""
+        ru = "Ведро красной краски. Это распространённый, но очень нужный цвет: его используют от щитов до тончайших произведений искусства. Она яркая, но её легко изготовить."
     }
     // FILE: scripts\items\misc\legend_paint_remover_item.nut
     // context: legend_paint_remover_item.create.m.Name
     {
         en = "Paint Remover"
-        ru = ""
+        ru = "Смывка для краски"
     }
     // context: legend_paint_remover_item.create.m.Description
     {
         en = "A bucket of paint remover. Everyone makes mistakes, and this is a good way for those with shaky hands to cover them up without looking like a charlatan."
-        ru = ""
+        ru = "Ведро смывки для краски. Все ошибаются, и это хороший способ для тех, у кого дрожат руки, скрыть промахи, не выглядя шарлатанами."
     }
     // FILE: scripts\items\misc\legend_paint_set_item.nut
     // context: legend_paint_set_item.create.m.Name
     {
         en = "Paint Set"
-        ru = ""
+        ru = "Набор красок"
     }
     // context: legend_paint_set_item.create.m.Description
     {
         en = "A palette of several vibrant colors and a set of brushes. An ideal gift for any aspiring painter to use before completely losing interest halfway through."
-        ru = ""
+        ru = "Палитра из нескольких ярких красок и набор кистей. Идеальный подарок для любого начинающего художника — успеть бы воспользоваться им, прежде чем он окончательно потеряет интерес на полпути."
     }
     // FILE: scripts\items\misc\legend_paint_white_blue_item.nut
     // context: legend_paint_white_blue_item.create.m.Name
     {
         en = "White and Blue Paint"
-        ru = ""
+        ru = "Белая и синяя краска"
     }
     // context: legend_paint_white_blue_item.create.m.Description
     {
         en = "Buckets of white and blue paint. Both highly sought after colours due to their rarity."
-        ru = ""
+        ru = "Вёдра белой и синей краски. Оба цвета очень ценятся из-за своей редкости."
     }
     // FILE: scripts\items\misc\legend_paint_white_green_yellow_item.nut
     // context: legend_paint_white_green_yellow_item.create.m.Name
     {
         en = "White, Green and Yellow Paint"
-        ru = ""
+        ru = "Белая, зелёная и жёлтая краска"
     }
     // context: legend_paint_white_green_yellow_item.create.m.Description
     {
         en = "Buckets of white, green and yellow paint. This collection of paint can be used on just about anything and aside from red form the basis of most art."
-        ru = ""
+        ru = "Вёдра белой, зелёной и жёлтой краски. Этот набор красок подойдёт почти для чего угодно и, наряду с красной, составляет основу большинства произведений искусства."
     }
     // FILE: scripts\items\misc\legend_profession_skill_book_item.nut
     // context: legend_profession_skill_book_item.::inherit().m.BookName
     {
         en = "Guilds and Craftsmanship:"
-        ru = ""
+        ru = "Гильдии и ремёсла:"
     }
     // context: legend_profession_skill_book_item.::inherit().create.m.Name
     {
         en = "Skills for Dummies"
-        ru = ""
+        ru = "Навыки для чайников"
     }
     // context: legend_profession_skill_book_item.::inherit().create.m.Description
     {
         en = "Profession training manual, written by an artisan.  Will teach the relevant [color=%negative%]Class[/color] perk group to the character that uses it."
-        ru = ""
+        ru = "Учебное пособие по профессии, написанное ремесленником. Обучит персонажа, который его использует, соответствующей группе навыков [color=%negative%]Класс[/color]."
     }
     // FILE: scripts\items\misc\legend_prosthetic_ear_item.nut
     // context: legend_prosthetic_ear_item.create.m.Name
     {
         en = "Prosthetic Ear"
-        ru = ""
+        ru = "Протез уха"
     }
     // context: legend_prosthetic_ear_item.create.m.Description
     {
         en = "A wax ear, carefully crafted to resemble a real one. Hardly a proper replacement, but some hearing may be returned."
-        ru = ""
+        ru = "Восковое ухо, аккуратно сделанное так, чтобы походить на настоящее. Вряд ли это полноценная замена, но слух может частично вернуться."
     }
     // context: legend_prosthetic_ear_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Missing Ear to [color=%negative%]-5%[/color] Initiative"
-        ru = ""
+        ru = "Снижает штраф от отсутствия уха до [color=%negative%]-5%[/color] к инициативе"
     }
     // context: legend_prosthetic_ear_item.getTooltip.result.extend().text
     {
         en = "Right-click or drag onto the currently selected character in order to apply it. This item will be consumed in the process."
-        ru = ""
+        ru = "Нажмите правой кнопкой мыши или перетащите предмет на выбранного персонажа, чтобы применить его. В процессе предмет будет израсходован."
     }
     // context: legend_prosthetic_ear_item.getTooltip.result.extend().text
     {
         en = "Can only be used if this character has a missing ear"
-        ru = ""
+        ru = "Можно использовать, только если у этого персонажа отсутствует ухо"
     }
     // FILE: scripts\items\misc\legend_prosthetic_eye_item.nut
     // context: legend_prosthetic_eye_item.create.m.Name
     {
         en = "Prosthetic Eye"
-        ru = ""
+        ru = "Протез глаза"
     }
     // context: legend_prosthetic_eye_item.create.m.Description
     {
         en = "A very carefully crafted, lacquered wooden eye. It won't restore any vision, but might make the wearer feel better about their appearance."
-        ru = ""
+        ru = "Тщательно изготовленный лакированный деревянный глаз. Он не вернёт зрение, но носитель может почувствовать себя увереннее насчёт своей внешности."
     }
     // context: legend_prosthetic_eye_item.getTooltip.result.extend().text
     {
         en = "[color=%positive%]+7[/color] Resolve"
-        ru = ""
+        ru = "[color=%positive%]+7[/color] к решимости"
     }
     // context: legend_prosthetic_eye_item.getTooltip.result.extend().text
     {
         en = "Can only be used if this character has a missing eye"
-        ru = ""
+        ru = "Можно использовать, только если у этого персонажа отсутствует глаз"
     }
     // FILE: scripts\items\misc\legend_prosthetic_finger_item.nut
     // context: legend_prosthetic_finger_item.create.m.Name
     {
         en = "Prosthetic Finger"
-        ru = ""
+        ru = "Протез пальца"
     }
     // context: legend_prosthetic_finger_item.create.m.Description
     {
         en = "A wooden finger with a joint for the user to force it into whatever position they need. Perfect for pointing fingers at people, but not too much else."
-        ru = ""
+        ru = "Деревянный палец с шарниром, который можно согнуть в нужное положение. Идеально подходит, чтобы указывать пальцем на людей, а в остальном — не слишком."
     }
     // context: legend_prosthetic_finger_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Missing Finger to [color=%negative%]-2%[/color] Melee Skill"
-        ru = ""
+        ru = "Снижает штраф от отсутствия пальца до [color=%negative%]-2%[/color] к навыку ближнего боя"
     }
     // context: legend_prosthetic_finger_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Missing Finger to [color=%negative%]-2%[/color] Ranged Skill"
-        ru = ""
+        ru = "Снижает штраф от отсутствия пальца до [color=%negative%]-2%[/color] к навыку дальнего боя"
     }
     // context: legend_prosthetic_finger_item.getTooltip.result.extend().text
     {
         en = "Can only be used if this character has a missing finger"
-        ru = ""
+        ru = "Можно использовать, только если у этого персонажа отсутствует палец"
     }
     // FILE: scripts\items\misc\legend_prosthetic_foot_item.nut
     // context: legend_prosthetic_foot_item.create.m.Name
     {
         en = "Prosthetic Foot"
-        ru = ""
+        ru = "Протез ступни"
     }
     // context: legend_prosthetic_foot_item.create.m.Description
     {
         en = "It's more than a prosthetic foot, it's a foundation! Or so it's creator says, but this contraption looks like hell to walk with. Crafted out of wood, metal and various leather straps, it manages to mimic foot movement well enough and will allow the wearer to at least recover a part of their dexterity."
-        ru = ""
+        ru = "Это больше, чем протез ступни, — это фундамент! Так по крайней мере говорит его создатель, но ходить на этой штуковине — сущий ад. Сделанная из дерева, металла и кожаных ремней, она достаточно хорошо имитирует движение ступни и позволит носителю хотя бы частично вернуть себе ловкость."
     }
     // context: legend_prosthetic_foot_item.getTooltip.result.extend().text
     {
         en = "Removes the [color=%negative%]1[/color] Additional Action Point per tile moved penalty from Maimed Foot Injury"
-        ru = ""
+        ru = "Снимает штраф травмы 'Искалеченная ступня' в [color=%negative%]1[/color] дополнительное очко действия за каждую пройденную клетку"
     }
     // context: legend_prosthetic_foot_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Missing Foot to [color=%negative%]-10%[/color] Initiative"
-        ru = ""
+        ru = "Снижает штраф от отсутствия ступни до [color=%negative%]-10%[/color] к инициативе"
     }
     // context: legend_prosthetic_foot_item.getTooltip.result.extend().text
     {
         en = "Builds up [color=%negative%]3[/color] more fatigue for each tile travelled"
-        ru = ""
+        ru = "Накапливает на [color=%negative%]3[/color] больше усталости за каждую пройденную клетку"
     }
     // context: legend_prosthetic_foot_item.getTooltip.result.extend().text
     {
         en = "Can only be used if this character has a maimed foot"
-        ru = ""
+        ru = "Можно использовать, только если у этого персонажа искалечена ступня"
     }
     // FILE: scripts\items\misc\legend_prosthetic_forearm_item.nut
     // context: legend_prosthetic_forearm_item.create.m.Name
     {
         en = "Prosthetic Forearm"
-        ru = ""
+        ru = "Протез предплечья"
     }
     // context: legend_prosthetic_forearm_item.create.m.Description
     {
         en = "According to the inventor, this contraption is almost like the real thing. If the real thing had no feeling and control in their forearm, of course. It can hold a weapon, even if the fingers need to be adjusted with the other hand. Mercenaries particularly enjoy setting their new hand to give the one finger salute."
-        ru = ""
+        ru = "По словам изобретателя, эта штуковина почти как настоящая. Разумеется, если бы у настоящей не было чувствительности и контроля в предплечье. Ею можно держать оружие, даже если пальцы приходится поправлять другой рукой. Наёмникам особенно нравится устанавливать эту новую руку так, чтобы показывать средний палец."
     }
     // context: legend_prosthetic_forearm_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Broken Elbow Joint to [color=%negative%]-10%[/color] Melee Skill"
-        ru = ""
+        ru = "Снижает штраф от сломанного локтевого сустава до [color=%negative%]-10%[/color] к навыку ближнего боя"
     }
     // context: legend_prosthetic_forearm_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Broken Elbow Joint to [color=%negative%]-10%[/color] Ranged Skill"
-        ru = ""
+        ru = "Снижает штраф от сломанного локтевого сустава до [color=%negative%]-10%[/color] к навыку дальнего боя"
     }
     // context: legend_prosthetic_forearm_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Broken Elbow Joint to [color=%negative%]-15%[/color] Melee Defense"
-        ru = ""
+        ru = "Снижает штраф от сломанного локтевого сустава до [color=%negative%]-15%[/color] к защите в ближнем бою"
     }
     // context: legend_prosthetic_forearm_item.getTooltip.result.extend().text
     {
         en = "Can only be used if this character has a broken elbow joint"
-        ru = ""
+        ru = "Можно использовать, только если у этого персонажа сломан локтевой сустав"
     }
     // FILE: scripts\items\misc\legend_prosthetic_hand_item.nut
     // context: legend_prosthetic_hand_item.create.m.Name
     {
         en = "Prosthetic Hand"
-        ru = ""
+        ru = "Протез кисти"
     }
     // context: legend_prosthetic_hand_item.create.m.Description
     {
         en = "An exceptional creation, this prosthetic hand has articulated joints which can be manipulated to hold objects and even give the finger in a pinch."
-        ru = ""
+        ru = "Исключительное творение: эта протезная кисть имеет шарнирные суставы, которые можно сгибать, чтобы удерживать предметы и даже, при необходимости, показать средний палец."
     }
     // context: legend_prosthetic_hand_item.getTooltip.result.extend().text
     {
         en = "User will no longer be blocked from using shields, two-handed weapons, throwing nets and from double gripping one-handed weapons"
-        ru = ""
+        ru = "Персонажу больше не будет запрещено использовать щиты, двуручное оружие и метательные сети, а также держать одноручное оружие двумя руками"
     }
     // context: legend_prosthetic_hand_item.getTooltip.result.extend().text
     {
         en = "[color=%negative%]-10%[/color] Melee Defense when using a shield"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] к защите в ближнем бою при использовании щита"
     }
     // context: legend_prosthetic_hand_item.getTooltip.result.extend().text
     {
         en = "[color=%negative%]-10%[/color] Ranged Defense when using a shield"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] к защите в дальнем бою при использовании щита"
     }
     // context: legend_prosthetic_hand_item.getTooltip.result.extend().text
     {
         en = "[color=%negative%]-10%[/color] Melee Skill when NOT using a shield"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] к навыку ближнего боя, если щит НЕ используется"
     }
     // context: legend_prosthetic_hand_item.getTooltip.result.extend().text
     {
         en = "[color=%negative%]-10%[/color] Ranged Skill when NOT using a shield"
-        ru = ""
+        ru = "[color=%negative%]-10%[/color] к навыку дальнего боя, если щит НЕ используется"
     }
     // context: legend_prosthetic_hand_item.getTooltip.result.extend().text
     {
         en = "Can only be used if this character has a missing hand"
-        ru = ""
+        ru = "Можно использовать, только если у этого персонажа отсутствует кисть"
     }
     // FILE: scripts\items\misc\legend_prosthetic_leg_item.nut
     // context: legend_prosthetic_leg_item.create.m.Name
     {
         en = "Prosthetic Leg"
-        ru = ""
+        ru = "Протез ноги"
     }
     // context: legend_prosthetic_leg_item.create.m.Description
     {
         en = "This peg leg is pretty heavy and would be difficult to walk in. But it does allow a mercenary to walk with a certain agility retained. Holding it you feel like singing in a shanty for some reason."
-        ru = ""
+        ru = "Эта деревянная нога довольно тяжёлая, и ходить на ней было бы трудно. Но она всё же позволяет наёмнику передвигаться, сохраняя некоторую ловкость. Держа её в руках, почему-то хочется запеть матросскую песню."
     }
     // context: legend_prosthetic_leg_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Broken Knee to [color=%negative%]-15%[/color] Melee Skill"
-        ru = ""
+        ru = "Снижает штраф от сломанного колена до [color=%negative%]-15%[/color] к навыку ближнего боя"
     }
     // context: legend_prosthetic_leg_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Broken Knee to [color=%negative%]-15%[/color] Ranged Skill"
-        ru = ""
+        ru = "Снижает штраф от сломанного колена до [color=%negative%]-15%[/color] к навыку дальнего боя"
     }
     // context: legend_prosthetic_leg_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Broken Knee to [color=%negative%]-20%[/color] Initiative"
-        ru = ""
+        ru = "Снижает штраф от сломанного колена до [color=%negative%]-20%[/color] к инициативе"
     }
     // context: legend_prosthetic_leg_item.getTooltip.result.extend().text
     {
         en = "Can only be used if this character has a broken knee"
-        ru = ""
+        ru = "Можно использовать, только если у этого персонажа сломано колено"
     }
     // FILE: scripts\items\misc\legend_prosthetic_nose_item.nut
     // context: legend_prosthetic_nose_item.create.m.Name
     {
         en = "Prosthetic Nose"
-        ru = ""
+        ru = "Протез носа"
     }
     // context: legend_prosthetic_nose_item.create.m.Description
     {
         en = "Nobody gaveth a damn who I was until I putteth on the mask. A faux nose attached to a strap, it allows the wearer to breath with less difficulty."
-        ru = ""
+        ru = "Никому не было дела, кто я, пока я не надел маску. Фальшивый нос на ремешке позволяет носителю дышать с меньшим трудом."
     }
     // context: legend_prosthetic_nose_item.getTooltip.result.extend().text
     {
         en = "Reduces the penalty of Missing Nose to [color=%negative%]-5%[/color] Max Fatigue"
-        ru = ""
+        ru = "Снижает штраф от отсутствия носа до [color=%negative%]-5%[/color] выносливости"
     }
     // context: legend_prosthetic_nose_item.getTooltip.result.extend().text
     {
         en = "Can only be used if this character has a missing nose"
-        ru = ""
+        ru = "Можно использовать, только если у этого персонажа отсутствует нос"
     }
     // FILE: scripts\items\misc\legend_redback_poison_gland_item.nut
     // context: legend_redback_poison_gland_item.create.m.Name
     {
         en = "Redback Poison Gland"
-        ru = ""
+        ru = "Ядовитая железа красного паука"
     }
     // context: legend_redback_poison_gland_item.create.m.Description
     {
         en = "The poison gland of a Redback. Should not be carried close to any food or drink."
-        ru = ""
+        ru = "Ядовитая железа красного паука. Не храните рядом с едой и напитками."
     }
     // FILE: scripts\items\misc\legend_rock_unhold_bones_item.nut
     // context: legend_rock_unhold_bones_item.create.m.Name
     {
         en = "Rock Unhold Bones"
-        ru = ""
+        ru = "Кости каменного тролля"
     }
     // context: legend_rock_unhold_bones_item.create.m.Description
     {
         en = "These large bones taken from a Rock Unhold are incredibly strong and valuable"
-        ru = ""
+        ru = "Эти крупные кости, взятые у каменного тролля, невероятно прочны и ценны."
     }
     // FILE: scripts\items\misc\legend_rock_unhold_hide_item.nut
     // context: legend_rock_unhold_hide_item.create.m.Name
     {
         en = "Rock Unhold Hide"
-        ru = ""
+        ru = "Шкура каменного тролля"
     }
     // context: legend_rock_unhold_hide_item.create.m.Description
     {
         en = "The thick hide of an unhold mixes the best properties of hide and rock, pliable but nearly industructible"
-        ru = ""
+        ru = "Толстая шкура тролля сочетает лучшие свойства кожи и камня: гибкая, но почти неразрушимая."
     }
     // FILE: scripts\items\misc\legend_scroll_item.nut
     // context: legend_scroll_item.::inherit().create.m.Name
     {
         en = "Scroll"
-        ru = ""
+        ru = "Свиток"
     }
     // context: legend_scroll_item.::inherit().create.m.Description
     {
         en = "A freshly minted scroll. Could be a masterpiece used to train your mercenaries or gibberish that will be of interest to local scribes."
-        ru = ""
+        ru = "Свеженаписанный свиток. Это может быть шедевр, по которому можно обучать ваших наёмников, или бессмыслица, которая заинтересует местных писцов."
     }
     // context: legend_scroll_item.::inherit().getTooltip.result.text
     {
         // text = "Right-click to use on a character. Studying will lead to [color=%status%]Irritability[/color]. What mercenary wants to study?"
         mode = "pattern"
         en = "Right-click to use on a character. Studying will lead to [color=%status%]Irritability[/color]. What mercenary wants to study?"
-        ru = ""
+        ru = "Нажмите правой кнопкой мыши, чтобы использовать на персонаже. Учёба приведёт к [color=%status%]Раздражительности[/color]. Какой наёмник хочет учиться?"
     }
     // context: legend_scroll_item.::inherit().getTooltip.result.text
     {
         // text = "Will apply a [color=%negative%]" + this.getCooldown() + "[/color] day cooldown until you can read again."
         mode = "pattern"
-        en = "Will apply a [color=%negative%]<this.getCooldown()>[/color] day cooldown until you can read again."
-        ru = ""
+        en = "Will apply a [color=%negative%]<days:int>[/color] day cooldown until you can read again."
+        ru = "Наложит перезарядку на [color=%negative%]<days>[/color] дн., прежде чем вы сможете снова читать."
     }
     // context: legend_scroll_item.::inherit().getTooltip.result.push().text
     {
         // text = "Cannot be used for next [color=%negative%]" + injury.m.HealingTimeMin + "-" + injury.m.HealingTimeMax + "[/color] days because of [color=%status%]" + injury.getName() + "[/color] status"
         mode = "pattern"
-        en = "Cannot be used for next [color=%negative%]<injury.m.HealingTimeMin>-<injury.m.HealingTimeMax>[/color] days because of [color=%status%]<injury.getName()>[/color] status"
-        ru = ""
+        en = "Cannot be used for next [color=%negative%]<min:int>-<max:int>[/color] days because of [color=%status%]<status:str>[/color] status"
+        ru = "Нельзя использовать следующие [color=%negative%]<min>-<max>[/color] дн. из-за статуса [color=%status%]<status>[/color]"
     }
     // context: legend_scroll_item.::inherit().getTooltip.result.push().text
     {
         // text = "Cannot be used for next [color=%negative%]" + effect.m.HealingTime + "[/color] days because of [color=%status%]" + effect.getName() + "[/color] status"
         mode = "pattern"
-        en = "Cannot be used for next [color=%negative%]<effect.m.HealingTime>[/color] days because of [color=%status%]<effect.getName()>[/color] status"
-        ru = ""
+        en = "Cannot be used for next [color=%negative%]<days:int>[/color] days because of [color=%status%]<status:str>[/color] status"
+        ru = "Нельзя использовать следующие [color=%negative%]<days>[/color] дн. из-за статуса [color=%status%]<status>[/color]"
     }
     // context: legend_scroll_item.::inherit().applyScrollEffect
     {
         en = "Nothing happens."
-        ru = ""
+        ru = "Ничего не происходит."
     }
     // context: legend_scroll_item.::inherit().isAbleToUseScroll
     {
         // return "Failed to use this item as the user will be recovering from the last reading for another [color=%negative%]" + injury.m.HealingTimeMin + "-" + injury.m.HealingTimeMax +"[/color] days.";
         mode = "pattern"
-        en = "Failed to use this item as the user will be recovering from the last reading for another [color=%negative%]<injury.m.HealingTimeMin>-<injury.m.HealingTimeMax>[/color] days."
-        ru = ""
+        en = "Failed to use this item as the user will be recovering from the last reading for another [color=%negative%]<min:int>-<max:int>[/color] days."
+        ru = "Не удалось использовать предмет: персонаж ещё восстанавливается после прошлого чтения, осталось [color=%negative%]<min>-<max>[/color] дн."
     }
     // context: legend_scroll_item.::inherit().isAbleToUseScroll
     {
         // return "Failed to use this item as the user will be recovering from the last reading for another [color=%negative%]" + effect.m.HealingTime + "[/color] days.";
         mode = "pattern"
-        en = "Failed to use this item as the user will be recovering from the last reading for another [color=%negative%]<effect.m.HealingTime>[/color] days."
-        ru = ""
+        en = "Failed to use this item as the user will be recovering from the last reading for another [color=%negative%]<days:int>[/color] days."
+        ru = "Не удалось использовать предмет: персонаж ещё восстанавливается после прошлого чтения, осталось [color=%negative%]<days>[/color] дн."
     }
     // context: legend_scroll_item.::inherit().isAbleToUseScroll
     {
         en = "Are you trying to make an animal read?"
-        ru = ""
+        ru = "Вы пытаетесь заставить животное читать?"
     }
     // context: legend_scroll_item.::inherit().isAbleToUseScroll
     {
         en = "Max training achieved so this scroll is not useful on this mercenary."
-        ru = ""
+        ru = "Достигнута максимальная тренировка, поэтому этот свиток бесполезен для этого наёмника."
     }
     // context: legend_scroll_item.::inherit().gainTrainingPoint.format()
     {
         // return format("You gain free [color=%s]1[/color] towards [color=%s]Intensive Training[/color].", ::Const.UI.Color.PositiveValue, ::Const.UI.Color.Status);
         mode = "pattern"
-        en = "You gain free [color=<::Const.UI.Color.PositiveValue>]1[/color] towards [color=<::Const.UI.Color.Status>]Intensive Training[/color]."
-        ru = ""
+        en = "You gain free [color=<color:word>]1[/color] towards [color=<c2:word>]Intensive Training[/color]."
+        ru = "Вы бесплатно получаете [color=<color>]1[/color] очко прогресса [color=<c2>]Интенсивных тренировок[/color]."
     }
     // context: legend_scroll_item.::inherit().gainGiftedEffect.format()
     {
         // return format("You gain free [color=%s]Gifted[/color] perk worth amount of level-up stats.", ::Const.UI.Color.NegativeValue);
         mode = "pattern"
-        en = "You gain free [color=<::Const.UI.Color.NegativeValue>]Gifted[/color] perk worth amount of level-up stats."
-        ru = ""
+        en = "You gain free [color=<color:word>]Gifted[/color] perk worth amount of level-up stats."
+        ru = "Вы бесплатно получаете навык [color=<color>]Одарённый[/color], дающий прибавку характеристик за повышение уровня."
     }
     // context: legend_scroll_item.::inherit().gainTrainingEffect.trained.m.Description.format()
     {
         // trained.m.Description = format("Trained effect: +50% XP for %i battles", trained.m.Duration);
         mode = "pattern"
-        en = "Trained effect: +50% XP for <trained.m.Duration> battles"
-        ru = ""
+        en = "Trained effect: +50% XP for <battles:int> battles"
+        ru = "Эффект обучения: +50% опыта за каждую из <battles> битв"
     }
     // context: legend_scroll_item.::inherit().gainTrainingEffect.trained.m.Description
     {
         en = "Trained effect: +50% exp for 3 battles"
-        ru = ""
+        ru = "Эффект обучения: +50% опыта за 3 битвы"
     }
     // context: legend_scroll_item.::inherit().gainTrainingEffect.format()
     {
         // return format("You gain [color=%s]%s[/color] effect that lasts for at least 3 battles.", ::Const.UI.Color.NegativeValue, trained.getName());
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.NegativeValue>]<trained.getName()>[/color] effect that lasts for at least 3 battles."
-        ru = ""
+        en = "You gain [color=<color:word>]<effect:str>[/color] effect that lasts for at least 3 battles."
+        ru = "Вы получаете эффект [color=<color>]<effect>[/color], который длится как минимум 3 битвы."
     }
     // context: legend_scroll_item.::inherit().getName
     {
         en = "Scroll of .Nut'in"
-        ru = ""
+        ru = "Свиток 'Ни о чём'"
     }
     // context: legend_scroll_item.::inherit().getName
     {
         en = "Scroll of Natural Talent"
-        ru = ""
+        ru = "Свиток природного таланта"
     }
     // context: legend_scroll_item.::inherit().getName
     {
         en = "Battle Scroll"
-        ru = ""
+        ru = "Боевой свиток"
     }
     // context: legend_scroll_item.::inherit().getName
     {
         en = "Scroll of Experience"
-        ru = ""
+        ru = "Свиток опыта"
     }
     // context: legend_scroll_item.::inherit().getName
     {
         en = "Scroll of Training"
-        ru = ""
+        ru = "Свиток обучения"
     }
     // context: legend_scroll_item.::inherit().getDescription
     {
         en = "After a bit of labor the scroll seems to just be gibberish and there's nothing meaningful written on it. Can be sold to gullible scholars for a tidy sum."
-        ru = ""
+        ru = "После некоторых усилий выясняется, что свиток — просто бессмыслица, и ничего значимого в нём не написано. Его можно продать доверчивым учёным за кругленькую сумму."
     }
     // context: legend_scroll_item.::inherit().getDescription
     {
         en = "Use the scroll to grant a character a max-stat roll similar to gifted."
-        ru = ""
+        ru = "Используйте свиток, чтобы дать персонажу максимальные прибавки к характеристикам, как при навыке 'Одарённый'."
     }
     // context: legend_scroll_item.::inherit().getDescription
     {
         en = "Use the scroll on a character to increase experience gains by +50% for at least the next 3 battles. This will override any other current trained effects."
-        ru = ""
+        ru = "Используйте свиток на персонаже, чтобы повысить получаемый опыт на +50% как минимум на следующие 3 битвы. Это перезапишет любые другие текущие эффекты обучения."
     }
     // context: legend_scroll_item.::inherit().getDescription
     {
         en = "Use the scroll on a character to gain 100-150 XP."
-        ru = ""
+        ru = "Используйте свиток на персонаже, чтобы получить 100-150 опыта."
     }
     // context: legend_scroll_item.::inherit().getDescription
     {
         en = "Use the scroll on a character to gain 1 point in extensive training."
-        ru = ""
+        ru = "Используйте свиток на персонаже, чтобы получить 1 очко интенсивных тренировок."
     }
     // FILE: scripts\items\misc\legend_skill_book.nut
     // context: legend_skill_book.::inherit().getTooltip.result.text
     {
         // text = "Will apply a " + this.m.Cooldown + " day cooldown until you can read again."
         mode = "pattern"
-        en = "Will apply a <this.m.Cooldown> day cooldown until you can read again."
-        ru = ""
+        en = "Will apply a <days:int> day cooldown until you can read again."
+        ru = "Наложит перезарядку на <days> дн., прежде чем вы сможете снова читать."
     }
     // context: legend_skill_book.::inherit().getTooltip.result.push().text
     {
         en = "Every character can only read one skill book, so choose wisely"
-        ru = ""
+        ru = "Каждый персонаж может прочитать только одну книгу навыков, так что выбирайте с умом."
     }
     // context: legend_skill_book.::inherit().getTooltip.result.push().text
     {
         // text = "Reading this will allow the user to learn [color=%negative%]" + selection + "[/color] perk group. Following perks will be added if not already in the tree:"
         mode = "pattern"
-        en = "Reading this will allow the user to learn [color=%negative%]<selection>[/color] perk group. Following perks will be added if not already in the tree:"
-        ru = ""
+        en = "Reading this will allow the user to learn [color=%negative%]<group:str>[/color] perk group. Following perks will be added if not already in the tree:"
+        ru = "Чтение позволит владельцу изучить группу навыков [color=%negative%]<group>[/color]. Следующие навыки будут добавлены, если их ещё нет в дереве:"
     }
     // context: legend_skill_book.::inherit().getTooltip.result.push().text
     {
         en = "Reading this will allow the user to learn a perk group, but the company does not know anyone who can Interpret which one exactly"
-        ru = ""
+        ru = "Чтение позволит владельцу изучить группу навыков, но в отряде нет никого, кто смог бы определить, какую именно."
     }
     // context: legend_skill_book.::inherit().getTooltip.result.push().text
     {
         // text = "Cannot be used as " + actor.getName() + " has had enough of such scrolls"
         mode = "pattern"
-        en = "Cannot be used as <actor.getName()> has had enough of such scrolls"
-        ru = ""
+        en = "Cannot be used as <actor:str> has had enough of such scrolls"
+        ru = "Нельзя использовать: <actor> уже начитался таких свитков"
     }
     // context: legend_skill_book.::inherit().getTooltip.result.push().text
     {
         // text = "Cannot be used as " + actor.getName() + " has already read a skill book"
         mode = "pattern"
-        en = "Cannot be used as <actor.getName()> has already read a skill book"
-        ru = ""
+        en = "Cannot be used as <actor:str> has already read a skill book"
+        ru = "Нельзя использовать: <actor> уже прочитал книгу навыков"
     }
     // context: legend_skill_book.::inherit().getTooltip.result.push().text
     {
         // text = actor.getName() + " has a headache and won't read for now. ([color=%negative%]" + injury.m.HealingTimeMin + "-" + injury.m.HealingTimeMax + "[/color] days because of a [color=%status%]" + injury.getName() + "[/color])"
         mode = "pattern"
-        en = "<actor.getName()> has a headache and won't read for now. ([color=%negative%]<injury.m.HealingTimeMin>-<injury.m.HealingTimeMax>[/color] days because of a [color=%status%]<injury.getName()>[/color])"
-        ru = ""
+        en = "<actor:str> has a headache and won't read for now. ([color=%negative%]<min:int>-<max:int>[/color] days because of a [color=%status%]<status:str>[/color])"
+        ru = "<actor> страдает от головной боли и пока не будет читать. ([color=%negative%]<min>-<max>[/color] дн. из-за статуса [color=%status%]<status>[/color])"
     }
     // context: legend_skill_book.::inherit().getTooltip.result.push().text
     {
         // text = actor.getName() + " is irritable and won't read for now. ([color=%negative%]" + effect.m.HealingTime + "[/color] days because of [color=%status%]" + effect.getName() + "[/color])"
         mode = "pattern"
-        en = "<actor.getName()> is irritable and won't read for now. ([color=%negative%]<effect.m.HealingTime>[/color] days because of [color=%status%]<effect.getName()>[/color])"
-        ru = ""
+        en = "<actor:str> is irritable and won't read for now. ([color=%negative%]<days:int>[/color] days because of [color=%status%]<status:str>[/color])"
+        ru = "<actor> раздражён и пока не будет читать. ([color=%negative%]<days>[/color] дн. из-за статуса [color=%status%]<status>[/color])"
     }
     // context: legend_skill_book.::inherit().getTooltip.result.push().text
     {
         // text = actor.getName() + " already knows this perk tree"
         mode = "pattern"
-        en = "<actor.getName()> already knows this perk tree"
-        ru = ""
+        en = "<actor:str> already knows this perk tree"
+        ru = "<actor> уже знает это дерево навыков"
     }
     // context: legend_skill_book.::inherit().getName
     {
         // return this.m.BookName + " " + "Unidentified";
         mode = "pattern"
-        en = "<this.m.BookName> Unidentified"
-        ru = ""
+        en = "<book:str> Unidentified"
+        ru = "<book> Неопознано"
     }
     // context: legend_skill_book.::inherit().isAbleToUseScroll
     {
         // return _actor.getName() + " has had enough books for a lifetime.";
         mode = "pattern"
-        en = "<_actor.getName()> has had enough books for a lifetime."
-        ru = ""
+        en = "<actor:str> has had enough books for a lifetime."
+        ru = "<actor> уже начитался книг на всю жизнь."
     }
     // context: legend_skill_book.::inherit().onUse.::World.State.m.CharacterScreen.m.JSHandle.asyncCall().::Legends.tooltip()
     {
         en = "[color=%negativeEvent%]This character already knows this tree.[/color]"
-        ru = ""
+        ru = "[color=%negativeEvent%]Этот персонаж уже знает это дерево.[/color]"
     }
     // context: legend_skill_book.::inherit().onUse.::World.State.m.CharacterScreen.m.JSHandle.asyncCall().::Legends.tooltip()
     {
         en = "The [color=%positiveEvent%]%group%[/color] perk group has been added to this character."
-        ru = ""
+        ru = "Персонажу добавлена группа навыков [color=%positiveEvent%]%group%[/color]."
     }
     // context: legend_skill_book.::inherit().onUse.::World.State.m.CharacterScreen.m.JSHandle.asyncCall().::Legends.tooltip()
     // en = "group"  // внутренний ключ
@@ -93549,116 +93549,116 @@ local pairs = [
     // context: legend_skin_ghoul_skin_item.create.m.Name
     {
         en = "Ghoul Skin"
-        ru = ""
+        ru = "Кожа бледного упыря"
     }
     // context: legend_skin_ghoul_skin_item.create.m.Description
     {
         en = "This skin taken from a skin ghoul looks as if from a human, but covered in tears and stretch marks."
-        ru = ""
+        ru = "Эта кожа, снятая с бледного упыря, выглядит человеческой, но покрыта разрывами и растяжками."
     }
     // FILE: scripts\items\misc\legend_smuggle_box_item.nut
     // context: legend_smuggle_box_item.::inherit().create.m.Name
     {
         en = "Smuggled items"
-        ru = ""
+        ru = "Контрабандные товары"
     }
     // context: legend_smuggle_box_item.::inherit().create.m.Description
     {
         en = "This chest contains smuggled items. You can open it, but your employer might be not pleased about it."
-        ru = ""
+        ru = "В этом сундуке контрабандные товары. Вы можете открыть его, но вашему нанимателю это может не понравиться."
     }
     // FILE: scripts\items\misc\legend_stollwurm_blood_item.nut
     // context: legend_stollwurm_blood_item.create.m.Name
     {
         en = "Stollwurm Blood"
-        ru = ""
+        ru = "Кровь штолльвурма"
     }
     // context: legend_stollwurm_blood_item.create.m.Description
     {
         en = "The corroding blood of a Stollwurm that eats away at metal in no time. Luckily it can be safely transported in glass vials."
-        ru = ""
+        ru = "Разъедающая кровь штолльвурма, вмиг проедающая металл. К счастью, её можно безопасно перевозить в стеклянных флаконах."
     }
     // FILE: scripts\items\misc\legend_stollwurm_scales_item.nut
     // context: legend_stollwurm_scales_item.create.m.Description
     {
         en = "The shimmering green scales of a stollwurm are among the most reputable trophies a beast hunter can bring home from his adventures."
-        ru = ""
+        ru = "Переливающаяся зелёная чешуя штолльвурма — один из самых почётных трофеев, которые охотник на зверей может принести домой из своих странствий."
     }
     // FILE: scripts\items\misc\legend_trait_skill_book_item.nut
     // context: legend_trait_skill_book_item.::inherit().m.BookName
     {
         en = "Astrology and Tarot Readings:"
-        ru = ""
+        ru = "Астрология и гадания на Таро:"
     }
     // context: legend_trait_skill_book_item.::inherit().create.m.Name
     {
         en = "Traits for the gullible"
-        ru = ""
+        ru = "Черты для доверчивых"
     }
     // context: legend_trait_skill_book_item.::inherit().create.m.Description
     {
         en = "A gathering of absolutely correct occult readings that give insight into developing new traits. Will teach the relevant [color=%negative%]Trait[/color] perk group to the character that uses it. Can only read one skill book per brother so choose wisely. You can still read Ancient Scrolls if permitted."
-        ru = ""
+        ru = "Собрание абсолютно достоверных оккультных текстов, дающих понимание того, как развить новые черты. Обучит персонажа, который его использует, соответствующей группе навыков [color=%negative%]Черта[/color]. Каждый брат может прочитать только одну книгу навыков, так что выбирайте с умом. По-прежнему можно читать древние свитки, если это дозволено."
     }
     // FILE: scripts\items\misc\legend_weapon_skill_book_item.nut
     // context: legend_weapon_skill_book_item.::inherit().m.BookName
     {
         en = "Fencing Treatise:"
-        ru = ""
+        ru = "Трактат о фехтовании:"
     }
     // context: legend_weapon_skill_book_item.::inherit().create.m.Name
     {
         en = "De Re Military"
-        ru = ""
+        ru = "О военном деле"
     }
     // context: legend_weapon_skill_book_item.::inherit().create.m.Description
     {
         en = "A training manual written by a fencing master. Will teach the relevant [color=%negative%]Weapon[/color] perk group to the character that uses it."
-        ru = ""
+        ru = "Учебное пособие, написанное мастером фехтования. Обучит персонажа, который его использует, соответствующей группе навыков [color=%negative%]Оружие[/color]."
     }
     // FILE: scripts\items\misc\legend_werehand_item.nut
     // context: legend_werehand_item.create.m.Name
     {
         en = "Severed clawed hand"
-        ru = ""
+        ru = "Отрубленная когтистая лапа"
     }
     // context: legend_werehand_item.create.m.Description
     {
         en = "This hand was taken from a being that was half man and half beast."
-        ru = ""
+        ru = "Эта лапа была отрублена у существа, наполовину человека, наполовину зверя."
     }
     // FILE: scripts\items\misc\legend_white_wolf_pelt_item.nut
     // context: legend_white_wolf_pelt_item.create.m.Name
     {
         en = "White Wolf Pelt"
-        ru = ""
+        ru = "Шкура белого волка"
     }
     // context: legend_white_wolf_pelt_item.create.m.Description
     {
         en = "A valuable pelt from the rare white wolf"
-        ru = ""
+        ru = "Ценная шкура редкого белого волка."
     }
     // FILE: scripts\items\misc\legend_witch_leader_hair_item.nut
     // context: legend_witch_leader_hair_item.create.m.Name
     {
         en = "Witch Leader Hair"
-        ru = ""
+        ru = "Волосы главы ковена"
     }
     // context: legend_witch_leader_hair_item.create.m.Description
     {
         en = "Long and brittle strands of glowing hair taken from a Hexe Leader. Their hair is said to have powerful properties in creating potions and elixirs. But then again, it's also said that Hexen keep the genitals of their victims as pets, so information attained from the peasantry might not be especially reliable."
-        ru = ""
+        ru = "Длинные и ломкие пряди светящихся волос, взятые у предводительницы ведьм. Говорят, их волосы обладают мощными свойствами при создании зелий и эликсиров. Но, с другой стороны, говорят также, что ведьмы держат половые органы своих жертв в качестве питомцев, так что сведения, полученные от крестьян, может быть, не слишком надёжны."
     }
     // FILE: scripts\items\misc\legend_wolfsbane_item.nut
     // context: legend_wolfsbane_item.create.m.Name
     {
         en = "Wolfsbane"
-        ru = ""
+        ru = "Аконит"
     }
     // context: legend_wolfsbane_item.create.m.Description
     {
         en = "This perenial species of poisonous flower typically grows in mountain meadows. Can be used to craft things with great effect on were creatures."
-        ru = ""
+        ru = "Этот многолетний вид ядовитых цветов обычно растёт на горных лугах. Используется для изготовления вещей, особенно действенных против оборотней."
     }
     // FILE: scripts\items\rune_sigils\legend_vala_inscription_token.nut
     // context: legend_vala_inscription_token.getTooltip.result.push().text
@@ -93788,1765 +93788,1765 @@ local pairs = [
     // context: legend_cart_large_item.create.m.Name
     {
         en = "Large Cart"
-        ru = ""
+        ru = "Большая телега"
     }
     // context: legend_cart_large_item.create.m.Description
     {
         en = "A large cart and donkey, excellent for carrying many things, but must be protected in battle."
-        ru = ""
+        ru = "Большая телега с ослом — отлично подходит для перевозки множества вещей, но в бою её нужно защищать."
     }
     // FILE: scripts\items\spawns\legend_cart_small_item.nut
     // context: legend_cart_small_item.create.m.Name
     {
         en = "Small cart"
-        ru = ""
+        ru = "Малая телега"
     }
     // context: legend_cart_small_item.create.m.Description
     {
         en = "A small cart and donkey, excellent for carrying more things, but must be protected in battle."
-        ru = ""
+        ru = "Малая телега с ослом — хорошо помогает унести больше вещей, но в бою её нужно защищать."
     }
     // FILE: scripts\items\spawns\legend_donkey_item.nut
     // context: legend_donkey_item.create.m.Name
     {
         en = "Donkey"
-        ru = ""
+        ru = "Осёл"
     }
     // context: legend_donkey_item.create.m.Description
     {
         en = "A donkey. Smelly, stubborn, drooling and eating your shirt right now."
-        ru = ""
+        ru = "Осёл. Вонючий, упрямый, пускающий слюни и прямо сейчас жующий вашу рубаху."
     }
     // FILE: scripts\items\spawns\legend_skeleton_item.nut
     // context: legend_skeleton_item.create.m.Name
     {
         en = "Human Bones"
-        ru = ""
+        ru = "Человеческие кости"
     }
     // context: legend_skeleton_item.create.m.Description
     {
         en = "A pile of human bones picked perfectly clean. They creak and shudder at your presence, somehow conscious that you hold the power to rouse them once again. Requires diligent maintenance as brittle bones make poor means for your ends."
-        ru = ""
+        ru = "Куча человеческих костей, очищенных дочиста. Они скрипят и дрожат в вашем присутствии, словно чуя, что вы властны поднять их вновь. Требуют тщательного ухода: хрупкие кости — плохое средство для ваших целей."
     }
     // FILE: scripts\items\spawns\legend_spawn_item.nut
     // context: legend_spawn_item.getTooltip.desc
     {
         // local desc = this.getDescription() + " Requires [color=%negative%]" + this.getMedicinePerDay() + "[/color] units of medicine per day to maintain.";
         mode = "pattern"
-        en = "<this.getDescription()> Requires [color=%negative%]<this.getMedicinePerDay()>[/color] units of medicine per day to maintain."
-        ru = ""
+        en = "<desc:str> Requires [color=%negative%]<meds:int>[/color] units of medicine per day to maintain."
+        ru = "<desc> Требует [color=%negative%]<meds>[/color] ед. медицины в день для поддержания."
     }
     // context: legend_spawn_item.getTooltip.result.push().text
     {
         en = "Usable in Combat"
-        ru = ""
+        ru = "Можно использовать в бою"
     }
     // context: legend_spawn_item.getTooltip.result.push().text
     {
         // text = "Decayed [color=%negative%]" + (100 - this.m.Condition * 100) + "%[/color] due to lack of medical parts"
         mode = "pattern"
-        en = "Decayed [color=%negative%]<100-this.m.Condition*100>%[/color] due to lack of medical parts"
-        ru = ""
+        en = "Decayed [color=%negative%]<decay:str>%[/color] due to lack of medical parts"
+        ru = "Испорчено на [color=%negative%]<decay>%[/color] из-за нехватки медицинских припасов"
     }
     // FILE: scripts\items\spawns\legend_zombie_item.nut
     // context: legend_zombie_item.create.m.Name
     {
         en = "Human Carrion"
-        ru = ""
+        ru = "Человеческая падаль"
     }
     // context: legend_zombie_item.create.m.Description
     {
         en = "A heap of human offal; limbs, skin, and gore, all salvaged from your fellow man, the perfect medium for your grim work. Requires constant preservation as the encroaching rot threatens to stall your efforts."
-        ru = ""
+        ru = "Груда человеческих потрохов: конечности, кожа и кровь, собранные с ваших собратьев — идеальный материал для вашей мрачной работы. Требует постоянного ухода, поскольку надвигающаяся гниль грозит остановить ваши труды."
     }
     // FILE: scripts\items\supplies\legend_ammo_small_item.nut
     // context: legend_ammo_small_item.create.m.Name
     {
         en = "Small Ammunition"
-        ru = ""
+        ru = "Малый запас боеприпасов"
     }
     // context: legend_ammo_small_item.getTooltip.result.text
     {
         // text = "A good [color=%positive%]" + this.m.Amount + "[/color] units of assorted ammunition - arrows, bolts and javelins. Used to automatically refill your quivers after battle. Will be added to your global stock once you\'re back on the worldmap."
         mode = "pattern"
-        en = "A good [color=%positive%]<this.m.Amount>[/color] units of assorted ammunition - arrows, bolts and javelins. Used to automatically refill your quivers after battle. Will be added to your global stock once you're back on the worldmap."
-        ru = ""
+        en = "A good [color=%positive%]<amount:int>[/color] units of assorted ammunition - arrows, bolts and javelins. Used to automatically refill your quivers after battle. Will be added to your global stock once you're back on the worldmap."
+        ru = "Хороший запас: [color=%positive%]<amount>[/color] ед. разнообразных боеприпасов — стрел, болтов и метательных копий. Используется для автоматического пополнения колчанов после боя. Будет добавлен в ваш общий запас, как только вы вернётесь на карту мира."
     }
     // FILE: scripts\items\supplies\legend_armor_parts_small_item.nut
     // context: legend_armor_parts_small_item.create.m.Name
     {
         en = "Small Tools and Supplies"
-        ru = ""
+        ru = "Малый запас инструментов и припасов"
     }
     // context: legend_armor_parts_small_item.getTooltip.result.text
     {
         // text = "A good [color=%positive%]" + this.m.Amount + "[/color] assorted tools and supplies to repair weapons, armor, helmets and shields with after battle. Will be added to your global stock once you\'re back on the worldmap."
         mode = "pattern"
-        en = "A good [color=%positive%]<this.m.Amount>[/color] assorted tools and supplies to repair weapons, armor, helmets and shields with after battle. Will be added to your global stock once you're back on the worldmap."
-        ru = ""
+        en = "A good [color=%positive%]<amount:int>[/color] assorted tools and supplies to repair weapons, armor, helmets and shields with after battle. Will be added to your global stock once you're back on the worldmap."
+        ru = "Хороший запас: [color=%positive%]<amount>[/color] разнообразных инструментов и припасов для ремонта оружия, брони, шлемов и щитов после боя. Будет добавлен в ваш общий запас, как только вы вернётесь на карту мира."
     }
     // FILE: scripts\items\supplies\legend_bear_meat_item.nut
     // context: legend_bear_meat_item.create.m.Name
     {
         en = "Bear Meat"
-        ru = ""
+        ru = "Медвежатина"
     }
     // context: legend_bear_meat_item.create.m.Description
     {
         en = "Provisions. Large chunks of foul smelling meat from a ferocious bear."
-        ru = ""
+        ru = "Провиант. Крупные куски дурно пахнущего мяса свирепого медведя."
     }
     // FILE: scripts\items\supplies\legend_beef_item.nut
     // context: legend_beef_item.create.m.Name
     {
         en = "Beef"
-        ru = ""
+        ru = "Говядина"
     }
     // context: legend_beef_item.create.m.Description
     {
         en = "Provisions. Luxurious slab of meat from an ox or cow."
-        ru = ""
+        ru = "Провиант. Роскошный кусок мяса вола или коровы."
     }
     // FILE: scripts\items\supplies\legend_boar_meat_item.nut
     // context: legend_boar_meat_item.create.m.Name
     {
         en = "Boar Meat"
-        ru = ""
+        ru = "Кабанина"
     }
     // context: legend_boar_meat_item.create.m.Description
     {
         en = "Provisions. The rewards of a good hunt, savory meat from a wild boar."
-        ru = ""
+        ru = "Провиант. Награда за хорошую охоту — ароматное мясо дикого кабана."
     }
     // FILE: scripts\items\supplies\legend_bug_meat_item.nut
     // context: legend_bug_meat_item.create.m.Name
     {
         en = "Bug Meat"
-        ru = ""
+        ru = "Мясо насекомых"
     }
     // context: legend_bug_meat_item.create.m.Description
     {
         en = "Provisions. Disgusting fat writhing bugs... A pitiful meal sure to make anyone weep."
-        ru = ""
+        ru = "Провиант. Омерзительные жирные копошащиеся насекомые... Жалкое угощение, от которого любой расплачется."
     }
     // FILE: scripts\items\supplies\legend_clams_item.nut
     // context: legend_clams_item.create.m.Description
     {
         en = "Provisions. Shelled fish, a bit slimy but a filling meal favored by fishmongers."
-        ru = ""
+        ru = "Провиант. Моллюски в раковинах — слегка склизкие, но сытные, их жалуют торговцы рыбой."
     }
     // FILE: scripts\items\supplies\legend_crab_meat_item.nut
     // context: legend_crab_meat_item.create.m.Description
     {
         en = "Provisions. Strange shelled fish with eight legs and a pair of claws. Tough but tasty once cooked."
-        ru = ""
+        ru = "Провиант. Странная рыба в панцире, с восемью ногами и парой клешней. Жёсткая, но вкусная, если её приготовить."
     }
     // FILE: scripts\items\supplies\legend_cured_rations_item.nut
     // context: legend_cured_rations_item.create.m.Name
     {
         en = "Poorly Cured Rations"
-        ru = ""
+        ru = "Плохо заготовленные припасы"
     }
     // context: legend_cured_rations_item.create.m.Description
     {
         en = "These rations have been hastily made for the purpose of survival, not taste. They will serve the same purpose but are unlikely to get much of a price at a market."
-        ru = ""
+        ru = "Эти припасы наспех заготовлены ради выживания, а не ради вкуса. Своё дело они сослужат, но на рынке за них вряд ли выручишь много."
     }
     // FILE: scripts\items\supplies\legend_curry_item.nut
     // context: legend_curry_item.create.m.Name
     {
         en = "Curry"
-        ru = ""
+        ru = "Карри"
     }
     // context: legend_curry_item.create.m.Description
     {
         en = "Provisions. A delicious meal."
-        ru = ""
+        ru = "Провиант. Вкусное блюдо."
     }
     // FILE: scripts\items\supplies\legend_dog_meat_item.nut
     // context: legend_dog_meat_item.create.m.Name
     {
         en = "Dog Meat"
-        ru = ""
+        ru = "Собачатина"
     }
     // context: legend_dog_meat_item.create.m.Description
     {
         en = "Provisions. The meat of the desperate and poor... Or sick and depraved."
-        ru = ""
+        ru = "Провиант. Мясо отчаявшихся и бедных... Или больных и падших."
     }
     // FILE: scripts\items\supplies\legend_edible_moss_item.nut
     // context: legend_edible_moss_item.create.m.Name
     {
         en = "Edible Moss"
-        ru = ""
+        ru = "Съедобный мох"
     }
     // context: legend_edible_moss_item.create.m.Description
     {
         en = "Provisions. Dried herbs, slightly tasteless, but nourishing. Will be gradually used as provisions if left in the company stash."
-        ru = ""
+        ru = "Провиант. Сушёные травы — слегка безвкусные, но питательные. Если оставить их в обозе отряда, они постепенно будут расходоваться как провиант."
     }
     // FILE: scripts\items\supplies\legend_fresh_dates_item.nut
     // context: legend_fresh_dates_item.create.m.Name
     {
         en = "Fresh Dates"
-        ru = ""
+        ru = "Свежие финики"
     }
     // context: legend_fresh_dates_item.create.m.Description
     {
         en = "Provisions. Sweet and delicious, dates are common in the South. Will not last long unless preserved."
-        ru = ""
+        ru = "Провиант. Сладкие и вкусные, финики распространены на юге. Долго не пролежат, если их не заготовить впрок."
     }
     // FILE: scripts\items\supplies\legend_fresh_fish_item.nut
     // context: legend_fresh_fish_item.create.m.Name
     {
         en = "Fresh Fish"
-        ru = ""
+        ru = "Свежая рыба"
     }
     // context: legend_fresh_fish_item.create.m.Description
     {
         en = "Provisions. Freshly caught and butchered, this fish tastes good but will not last long without curing."
-        ru = ""
+        ru = "Провиант. Свежевыловленная и разделанная рыба вкусна, но без засолки долго не пролежит."
     }
     // FILE: scripts\items\supplies\legend_fresh_fruit_item.nut
     // context: legend_fresh_fruit_item.create.m.Name
     {
         en = "Fresh Fruit"
-        ru = ""
+        ru = "Свежие фрукты"
     }
     // context: legend_fresh_fruit_item.create.m.Description
     {
         en = "Provisions. Freshly picked, this fruit tastes great but will not last long."
-        ru = ""
+        ru = "Провиант. Только что собранные фрукты великолепны на вкус, но долго не хранятся."
     }
     // FILE: scripts\items\supplies\legend_fresh_meat_item.nut
     // context: legend_fresh_meat_item.create.m.Name
     {
         en = "Fresh Meat"
-        ru = ""
+        ru = "Свежее мясо"
     }
     // context: legend_fresh_meat_item.create.m.Description
     {
         en = "Provisions. Freshly caught and butchered, this meat tastes good but will not last long without curing."
-        ru = ""
+        ru = "Провиант. Свежее, только что раздобытое и разделанное мясо вкусное, но без заготовки впрок долго не пролежит."
     }
     // FILE: scripts\items\supplies\legend_fresh_milk_item.nut
     // context: legend_fresh_milk_item.create.m.Name
     {
         en = "Fresh Milk"
-        ru = ""
+        ru = "Свежее молоко"
     }
     // context: legend_fresh_milk_item.create.m.Description
     {
         en = "Provisions. Freshly milked, it tastes good but will not last long without being turned into cheese."
-        ru = ""
+        ru = "Провиант. Только что надоенное молоко вкусное, но долго не пролежит, если не превратить его в сыр."
     }
     // FILE: scripts\items\supplies\legend_fresh_mushrooms_item.nut
     // context: legend_fresh_mushrooms_item.create.m.Name
     {
         en = "Fresh Mushrooms"
-        ru = ""
+        ru = "Свежие грибы"
     }
     // context: legend_fresh_mushrooms_item.create.m.Description
     {
         en = "Provisions. Mushrooms are aplenty in swampy regions. They will last much longer if preserved."
-        ru = ""
+        ru = "Провиант. В болотистых краях грибов в изобилии. Если их заготовить, они хранятся гораздо дольше."
     }
     // FILE: scripts\items\supplies\legend_fresh_poultry_item.nut
     // context: legend_fresh_poultry_item.create.m.Name
     {
         en = "Fresh Poultry"
-        ru = ""
+        ru = "Свежая птица"
     }
     // context: legend_fresh_poultry_item.create.m.Description
     {
         en = "Provisions. Game hens, pheasants and ducks. All make for a delightful meal or soup stock."
-        ru = ""
+        ru = "Провиант. Дикие куры, фазаны и утки. Из любой получится чудесное блюдо или наваристый бульон."
     }
     // FILE: scripts\items\supplies\legend_fresh_roots_and_berries_item.nut
     // context: legend_fresh_roots_and_berries_item.create.m.Name
     {
         en = "Fresh Roots and Berries"
-        ru = ""
+        ru = "Свежие коренья и ягоды"
     }
     // context: legend_fresh_roots_and_berries_item.create.m.Description
     {
         en = "Provisions. Fresh roots and berries are easy to find and fairly common, but require preservation to last longer."
-        ru = ""
+        ru = "Провиант. Свежие коренья и ягоды легко найти, и они довольно распространены, но, чтобы они хранились дольше, их нужно заготовить."
     }
     // FILE: scripts\items\supplies\legend_human_parts.nut
     // context: legend_human_parts.create.m.Name
     {
         en = "Human Parts"
-        ru = ""
+        ru = "Части тел людей"
     }
     // context: legend_human_parts.create.m.Description
     {
         en = "Provisions. Ehh.. you're not sure you should be eating this."
-        ru = ""
+        ru = "Провиант. Э-э-э... вы не уверены, что стоит это есть."
     }
     // FILE: scripts\items\supplies\legend_liquor_item.nut
     // context: legend_liquor_item.create.m.Name
     {
         en = "Liquor"
-        ru = ""
+        ru = "Крепкий алкоголь"
     }
     // context: legend_liquor_item.create.m.Description
     {
         en = "Provisions. Can be consumed in battle to grant +12 resolve, melee and ranged skill. At the expense of -24 initiative and -12% melee defense and ranged defense, the effect lasts for two turns. Will be used as provisions while travelling if left in the company inventory."
-        ru = ""
+        ru = "Провиант. Можно выпить в бою, чтобы получить +12 к решимости, навыку ближнего боя и навыку дальнего боя. Ценой -24 к инициативе и -12% к защите в ближнем и дальнем бою; эффект длится два хода. Будет использоваться как провиант в пути, если оставить его в обозе отряда."
     }
     // FILE: scripts\items\supplies\legend_medicine_small_item.nut
     // context: legend_medicine_small_item.create.m.Name
     {
         en = "Small Medical Supplies"
-        ru = ""
+        ru = "Малый запас медицины"
     }
     // context: legend_medicine_small_item.getTooltip.result.text
     {
         // text = "A good [color=%positive%]" + this.m.Amount + "[/color] units of herbs, salves, bandages and the like to help your mercenaries recover from injuries sustained in battle. Will be added to your global stock once you\'re back on the worldmap."
         mode = "pattern"
-        en = "A good [color=%positive%]<this.m.Amount>[/color] units of herbs, salves, bandages and the like to help your mercenaries recover from injuries sustained in battle. Will be added to your global stock once you're back on the worldmap."
-        ru = ""
+        en = "A good [color=%positive%]<amount:int>[/color] units of herbs, salves, bandages and the like to help your mercenaries recover from injuries sustained in battle. Will be added to your global stock once you're back on the worldmap."
+        ru = "Порядочный запас — [color=%positive%]<amount>[/color] единиц трав, мазей, бинтов и прочего — поможет вашим наёмникам оправиться от ран, полученных в бою. Он пополнит ваши общие запасы, как только вы вернётесь на карту мира."
     }
     // FILE: scripts\items\supplies\legend_mutton_item.nut
     // context: legend_mutton_item.create.m.Name
     {
         en = "Mutton"
-        ru = ""
+        ru = "Баранина"
     }
     // context: legend_mutton_item.create.m.Description
     {
         en = "Provisions. Tender meat from a goat or lamb, succulent and flavorful."
-        ru = ""
+        ru = "Провиант. Нежное мясо козы или ягнёнка — сочное и ароматное."
     }
     // FILE: scripts\items\supplies\legend_nuts_and_seeds_item.nut
     // context: legend_nuts_and_seeds_item.create.m.Description
     {
         en = "Provisions. Feast for a squirrel, well kept snack for any wayward traveler."
-        ru = ""
+        ru = "Провиант. Настоящий пир для белки и хорошо сохраняющийся перекус для любого путника."
     }
     // FILE: scripts\items\supplies\legend_pie_item.nut
     // context: legend_pie_item.create.m.Name
     {
         en = "Pie"
-        ru = ""
+        ru = "Пирог"
     }
     // context: legend_pie_item.create.m.Description
     {
         en = "A large pie made from freshly sourced ingredients."
-        ru = ""
+        ru = "Большой пирог из свежих продуктов."
     }
     // FILE: scripts\items\supplies\legend_porridge_item.nut
     // context: legend_porridge_item.create.m.Name
     {
         en = "Porridge"
-        ru = ""
+        ru = "Каша"
     }
     // context: legend_porridge_item.create.m.Description
     {
         en = "Provisions. A staple meal that can be made from whatever ingredients are to hand."
-        ru = ""
+        ru = "Провиант. Повседневное блюдо, которое можно сварить из любых подручных продуктов."
     }
     // FILE: scripts\items\supplies\legend_pudding_item.nut
     // context: legend_pudding_item.create.m.Name
     {
         en = "Pudding"
-        ru = ""
+        ru = "Пудинг"
     }
     // context: legend_pudding_item.create.m.Description
     {
         en = "Provisions. A huge pudding made from fresh ingredients."
-        ru = ""
+        ru = "Провиант. Огромный пудинг из свежих продуктов."
     }
     // FILE: scripts\items\supplies\legend_rabbit_meat_item.nut
     // context: legend_rabbit_meat_item.create.m.Name
     {
         en = "Rabbit Meat"
-        ru = ""
+        ru = "Крольчатина"
     }
     // context: legend_rabbit_meat_item.create.m.Description
     {
         en = "Provisions. Common game meat, the perfect meal for peasant and poacher alike."
-        ru = ""
+        ru = "Провиант. Обычное мясо дичи — идеальная еда и для крестьянина, и для браконьера."
     }
     // FILE: scripts\items\supplies\legend_snake_meat_item.nut
     // context: legend_snake_meat_item.create.m.Name
     {
         en = "Snake Meat"
-        ru = ""
+        ru = "Змеиное мясо"
     }
     // context: legend_snake_meat_item.create.m.Description
     {
         en = "Provisions. Odd textured meat from a snake. Tastes like chicken?"
-        ru = ""
+        ru = "Провиант. Мясо змеи со странной текстурой. На вкус как курица?"
     }
     // FILE: scripts\items\supplies\legend_squirrel_meat_item.nut
     // context: legend_squirrel_meat_item.create.m.Name
     {
         en = "Squirrel Meat"
-        ru = ""
+        ru = "Бельчатина"
     }
     // context: legend_squirrel_meat_item.create.m.Description
     {
         en = "Provisions. Tasty morsels of squirrel, once fattened on acorns make a decent meal."
-        ru = ""
+        ru = "Провиант. Вкусные кусочки белки, откормившейся на жёлудях, — вполне сносная еда."
     }
     // FILE: scripts\items\supplies\legend_wolf_meat_item.nut
     // context: legend_wolf_meat_item.create.m.Name
     {
         en = "Wolf Meat"
-        ru = ""
+        ru = "Волчатина"
     }
     // context: legend_wolf_meat_item.create.m.Description
     {
         en = "Provisions. Foul smelling meat from the howling bane of shepherds."
-        ru = ""
+        ru = "Провиант. Зловонное мясо воющего бича пастухов."
     }
     // FILE: scripts\items\supplies\legend_yummy_sausages.nut
     // context: legend_yummy_sausages.create.m.Name
     {
         en = "Sausages"
-        ru = ""
+        ru = "Колбасы"
     }
     // context: legend_yummy_sausages.create.m.Description
     {
         en = "Provisions. A suspiciously lumpy sausage made from dubious ingredients. The taste is deeply unsettling."
-        ru = ""
+        ru = "Провиант. Подозрительно бугристая колбаса из сомнительных ингредиентов. От её вкуса становится очень не по себе."
     }
     // FILE: scripts\items\tools\legend_broken_throwing_net.nut
     // context: legend_broken_throwing_net.create.m.Description
     {
         en = "A broken net that may be repaired if you have the knowledge, or sold for scrap"
-        ru = ""
+        ru = "Порванная сеть, которую можно починить, если у вас есть нужные знания, или продать как хлам."
     }
     // context: legend_broken_throwing_net.getTooltip.result.push().text
     {
         en = "Cannot be equipped until fixed"
-        ru = ""
+        ru = "Нельзя экипировать, пока не починена"
     }
     // FILE: scripts\items\tools\legend_unhold_throwing_net.nut
     // context: legend_unhold_throwing_net.create.m.Name
     {
         en = "Unhold bindings"
-        ru = ""
+        ru = "Путы тролля"
     }
     // context: legend_unhold_throwing_net.create.m.Description
     {
         en = "A net provided by barbarian tribe infused with a special poison, used to bind unholds."
-        ru = ""
+        ru = "Сеть, полученная от варварского племени, пропитанная особым ядом и предназначенная для связывания троллей."
     }
     // context: legend_unhold_throwing_net.getTooltip.result.push().text
     {
         en = "Will root a [color=%effect%]Dazed[/color], [color=%effect%]Baffled[/color] or damaged below 25% Healthpoints Unhold in place and make it docile"
-        ru = ""
+        ru = "Обездвижит на месте тролля в состоянии [color=%effect%]Выбит дух[/color] или [color=%effect%]Озадачен[/color], либо с менее чем 25% ОЗ, и сделает его смирным."
     }
     // context: legend_unhold_throwing_net.getTooltip.result.push().text
     {
         en = "Is destroyed on use"
-        ru = ""
+        ru = "Уничтожается при использовании"
     }
     // FILE: scripts\items\trade\legend_bronze_ingots_item.nut
     // context: legend_bronze_ingots_item.create.m.Name
     {
         en = "Bronze Ingots"
-        ru = ""
+        ru = "Бронзовые слитки"
     }
     // context: legend_bronze_ingots_item.create.m.Description
     {
         en = "Copper and Tin smelted together and cast into ingots of hardened bronze. Traders will pay good coin for this."
-        ru = ""
+        ru = "Медь и олово, переплавленные вместе и отлитые в слитки твёрдой бронзы. Торговцы хорошо заплатят за это."
     }
     // FILE: scripts\items\trade\legend_coal_item.nut
     // context: legend_coal_item.create.m.Description
     {
         en = "A dense lump of black carbon, valued for its forge fire fueling ability."
-        ru = ""
+        ru = "Плотный комок чёрного углерода, который ценят за то, что он поддерживает огонь в кузнечном горне."
     }
     // FILE: scripts\items\trade\legend_cooking_spices_trade_item.nut
     // context: legend_cooking_spices_trade_item.create.m.Name
     {
         en = "Cooking Spices"
-        ru = ""
+        ru = "Пряности для готовки"
     }
     // context: legend_cooking_spices_trade_item.create.m.Description
     {
         en = "Combining salts, dried herbs and roots. Can be combined with other food in the crafting tent to cook recipes"
-        ru = ""
+        ru = "Смесь солей, сушёных трав и кореньев. Можно сочетать с другой едой в ремесленном шатре, чтобы готовить по рецептам."
     }
     // context: legend_cooking_spices_trade_item.getTooltip.result.push().text
     {
         en = "Can be used in recipes 8 times"
-        ru = ""
+        ru = "Можно использовать в рецептах 8 раз"
     }
     // context: legend_cooking_spices_trade_item.getTooltip.result.push().text
     {
         // text = "Uses remaining: " + this.m.Uses + "/8"
         mode = "pattern"
-        en = "Uses remaining: <this.m.Uses>/8"
-        ru = ""
+        en = "Uses remaining: <uses:int>/8"
+        ru = "Осталось использований: <uses>/8"
     }
     // FILE: scripts\items\trade\legend_copper_ore_item.nut
     // context: legend_copper_ore_item.create.m.Description
     {
         en = "A coarse lump of unrefined brassy ore, waiting to be smelted."
-        ru = ""
+        ru = "Грубый кусок необработанной руды с латунным блеском, ждущий переплавки."
     }
     // FILE: scripts\items\trade\legend_firewood_item.nut
     // context: legend_firewood_item.create.m.Description
     {
         en = "Mostly dry kindling. Fit to feed any fire."
-        ru = ""
+        ru = "В основном сухая растопка. Крепкий огонь разожжёт в любом очаге."
     }
     // FILE: scripts\items\trade\legend_gem_shards_item.nut
     // context: legend_gem_shards_item.create.m.Name
     {
         en = "Gem Shards"
-        ru = ""
+        ru = "Осколки самоцветов"
     }
     // context: legend_gem_shards_item.create.m.Description
     {
         en = "Rough gemstones too broken to be cut and polished. "
-        ru = ""
+        ru = "Грубые драгоценные камни, слишком разбитые, чтобы их можно было огранить и отполировать."
     }
     // FILE: scripts\items\trade\legend_gold_dust_item.nut
     // context: legend_gold_dust_item.create.m.Name
     {
         en = "Gold Dust"
-        ru = ""
+        ru = "Золотая пыль"
     }
     // context: legend_gold_dust_item.create.m.Description
     {
         en = "A small pile of gold dust used for decoration or smelting, worth something to the right buyer"
-        ru = ""
+        ru = "Небольшая горка золотой пыли, используемой для украшения или плавки; для подходящего покупателя она кое-что стоит."
     }
     // FILE: scripts\items\trade\legend_gold_ingots_item.nut
     // context: legend_gold_ingots_item.create.m.Name
     {
         en = "Gold Ingots"
-        ru = ""
+        ru = "Золотые слитки"
     }
     // context: legend_gold_ingots_item.create.m.Description
     {
         en = "Gold smolten and cast into ingots for easy transportation. Traders will pay good coin for this."
-        ru = ""
+        ru = "Золото, переплавленное и отлитое в слитки для удобной перевозки. Торговцы хорошо заплатят за это."
     }
     // FILE: scripts\items\trade\legend_gold_ore_item.nut
     // context: legend_gold_ore_item.create.m.Description
     {
         en = "A sizeable nugget of gold, traders will pay good coin for this."
-        ru = ""
+        ru = "Довольно крупный самородок золота; торговцы хорошо заплатят за него."
     }
     // FILE: scripts\items\trade\legend_hardwood_item.nut
     // context: legend_hardwood_item.create.m.Description
     {
         en = "High quality raw product used all over the known world."
-        ru = ""
+        ru = "Высококачественное сырьё, используемое по всему известному миру."
     }
     // FILE: scripts\items\trade\legend_iron_ingots_item.nut
     // context: legend_iron_ingots_item.create.m.Name
     {
         en = "Iron Ingots"
-        ru = ""
+        ru = "Железные слитки"
     }
     // context: legend_iron_ingots_item.create.m.Description
     {
         en = "Iron smolten and cast into ingots for easy transportation. Traders will pay good coin for this."
-        ru = ""
+        ru = "Железо, переплавленное и отлитое в слитки для удобной перевозки. Торговцы хорошо заплатят за это."
     }
     // FILE: scripts\items\trade\legend_iron_ore_item.nut
     // context: legend_iron_ore_item.create.m.Description
     {
         en = "A chunk of iron ore, unshaped and unguided."
-        ru = ""
+        ru = "Кусок железной руды, бесформенный и необработанный."
     }
     // FILE: scripts\items\trade\legend_petrified_wood_item.nut
     // context: legend_petrified_wood_item.create.m.Description
     {
         en = "An ancient chunk of wood that has turned to stone in its entirety. Traders will pay good coin for this."
-        ru = ""
+        ru = "Древний кусок дерева, целиком превратившийся в камень. Торговцы хорошо заплатят за это."
     }
     // FILE: scripts\items\trade\legend_raw_wood_item.nut
     // context: legend_raw_wood_item.create.m.Description
     {
         en = "Freshly cut unfinished wood"
-        ru = ""
+        ru = "Свежесрубленное необработанное дерево"
     }
     // FILE: scripts\items\trade\legend_resin_item.nut
     // context: legend_resin_item.create.m.Name
     {
         en = "Resin"
-        ru = ""
+        ru = "Смола"
     }
     // context: legend_resin_item.create.m.Description
     {
         en = "High quality resin used in coatings and adhesives. Traders will pay good coin for this."
-        ru = ""
+        ru = "Высококачественная смола, используемая в покрытиях и клеях. Торговцы хорошо заплатят за это."
     }
     // FILE: scripts\items\trade\legend_seashells_item.nut
     // context: legend_seashells_item.create.m.Name
     {
         en = "Sea shells"
-        ru = ""
+        ru = "Морские раковины"
     }
     // context: legend_seashells_item.create.m.Description
     {
         en = "Pretty sea shells used in cheap necklaces and rings, often collected while looking for amber on beaches. Folks inland will pay for these."
-        ru = ""
+        ru = "Красивые морские раковины для дешёвых ожерелий и колец; их часто собирают на пляжах в поисках янтаря. Жители вдали от моря заплатят за них."
     }
     // FILE: scripts\items\trade\legend_silver_ingots_item.nut
     // context: legend_silver_ingots_item.create.m.Name
     {
         en = "Silver Ingots"
-        ru = ""
+        ru = "Серебряные слитки"
     }
     // context: legend_silver_ingots_item.create.m.Description
     {
         en = "Smelted silver cast into neat ingots for easy transportation. Traders will pay good coin for this."
-        ru = ""
+        ru = "Выплавленное серебро, отлитое в аккуратные слитки для удобной перевозки. Торговцы хорошо заплатят за это."
     }
     // FILE: scripts\items\trade\legend_silver_ore_item.nut
     // context: legend_silver_ore_item.create.m.Description
     {
         en = "This rock shines brightly with fine silver. Traders will pay good coin for this."
-        ru = ""
+        ru = "Этот камень ярко блестит от чистого серебра. Торговцы хорошо заплатят за это."
     }
     // FILE: scripts\items\trade\legend_small_furs_item.nut
     // context: legend_small_furs_item.create.m.Name
     {
         en = "Fur Scraps"
-        ru = ""
+        ru = "Обрезки меха"
     }
     // context: legend_small_furs_item.create.m.Description
     {
         en = "Furs from small wild animals, and offcuts from larger skins"
-        ru = ""
+        ru = "Шкурки мелких диких зверей и обрезки от шкур покрупнее."
     }
     // FILE: scripts\items\trade\legend_stone_item.nut
     // context: legend_stone_item.create.m.Description
     {
         en = "Heavy blocks of stone, often used as a building material."
-        ru = ""
+        ru = "Тяжёлые каменные блоки, часто используемые как строительный материал."
     }
     // FILE: scripts\items\trade\legend_tin_ingots_item.nut
     // context: legend_tin_ingots_item.create.m.Name
     {
         en = "Tin Ingot"
-        ru = ""
+        ru = "Оловянный слиток"
     }
     // context: legend_tin_ingots_item.create.m.Description
     {
         en = "Tin smolten and cast into an ingot for easy transportation. Used together with Copper to make Bronze."
-        ru = ""
+        ru = "Олово, переплавленное и отлитое в слиток для удобной перевозки. Используется вместе с медью для получения бронзы."
     }
     // FILE: scripts\items\trade\legend_wax_item.nut
     // context: legend_wax_item.create.m.Name
     {
         en = "Wax"
-        ru = ""
+        ru = "Воск"
     }
     // context: legend_wax_item.create.m.Description
     {
         en = "Beeswax has a variety of uses in food preservation and candle making. Traders will pay good coin for this."
-        ru = ""
+        ru = "Пчелиный воск по-разному используют для сохранения продуктов и изготовления свечей. Торговцы хорошо заплатят за это."
     }
     // FILE: scripts\items\weapons\ancient\legend_broad_warscythe.nut
     // context: legend_broad_warscythe.create.m.Name
     {
         en = "Ancient Broad Warscythe"
-        ru = ""
+        ru = "Древняя широкая боевая коса"
     }
     // context: legend_broad_warscythe.create.m.Description
     {
         en = "A broad and heavy warscythe, characterised by a much longer blade. This weapon demands much room to use and is difficult to wield, but the havoc it can cause against attackers on both two legs or four is unparalleled."
-        ru = ""
+        ru = "Широкая тяжёлая боевая коса, отличающаяся куда более длинным лезвием. Для размаха этим оружием нужно много места, и владеть им непросто, но опустошение, которое оно сеет среди нападающих — двуногих или четвероногих, — не знает равных."
     }
     // FILE: scripts\items\weapons\ancient\legend_broadhead_spear.nut
     // context: legend_broadhead_spear.create.m.Name
     {
         en = "Ancient Broadhead Spear"
-        ru = ""
+        ru = "Древнее широконаконечное копьё"
     }
     // context: legend_broadhead_spear.create.m.Description
     {
         en = "A larger, broader ancient spear with a leaf-shaped head. It is much heavier than it's counterparts, but leaves a significantly larger wound at the cost of penetrating power."
-        ru = ""
+        ru = "Более крупное и широкое древнее копьё с листовидным наконечником. Оно гораздо тяжелее своих собратьев, но оставляет значительно более широкие раны ценой пробивной силы."
     }
     // FILE: scripts\items\weapons\ancient\legend_broken_decorated_sword.nut
     // context: legend_broken_decorated_sword.create.m.Name
     {
         en = "Broken Ancient Decorated Sword"
-        ru = ""
+        ru = "Сломанный древний украшенный меч"
     }
     // context: legend_broken_decorated_sword.create.m.Description
     {
         en = "A broken ceremonial sword with few sharp edges outside of the breakpoint. It is, however, still more than a lethal weapon in the hands of a cunning fighter."
-        ru = ""
+        ru = "Сломанный церемониальный меч, у которого почти нет острых краёв, кроме места излома. И всё же в руках хитрого бойца он остаётся более чем смертоносным оружием."
     }
     // FILE: scripts\items\weapons\ancient\legend_broken_spatha.nut
     // context: legend_broken_spatha.create.m.Name
     {
         en = "Broken Ancient Royal Sword"
-        ru = ""
+        ru = "Сломанный древний королевский меч"
     }
     // context: legend_broken_spatha.create.m.Description
     {
         en = "A broken and heavy sword that has snapped despite it's durability. The damage of this blade has only converted it into a killing tool of a different form."
-        ru = ""
+        ru = "Тяжёлый сломанный меч, который переломился, несмотря на свою прочность. Этот изъян лишь превратил клинок в орудие убийства иного рода."
     }
     // FILE: scripts\items\weapons\ancient\legend_decorated_crypt_cleaver.nut
     // context: legend_decorated_crypt_cleaver.create.m.Name
     {
         en = "Decorated Crypt Cleaver"
-        ru = ""
+        ru = "Украшенный тесак склепа"
     }
     // context: legend_decorated_crypt_cleaver.create.m.Description
     {
         en = "A light, ceremonial version of a two-handed cleaver with a curved end, adorned with gold inlay and odd motifs."
-        ru = ""
+        ru = "Лёгкая церемониальная версия двуручного тесака с загнутым концом, украшенная золотой насечкой и причудливыми узорами."
     }
     // FILE: scripts\items\weapons\ancient\legend_decorated_rhomphaia.nut
     // context: legend_decorated_rhomphaia.create.m.Name
     {
         en = "Decorated Rhomphaia"
-        ru = ""
+        ru = "Украшенная ромфея"
     }
     // context: legend_decorated_rhomphaia.create.m.Description
     {
         en = "A long curved blade adorned with gold inlays depicting a variety of subjects from harvests to battles. It is a much lighter weapon than expected and clearly served a ceremonial purpose."
-        ru = ""
+        ru = "Длинный изогнутый клинок, украшенный золотыми инкрустациями со сценами от жатвы до битв. Оружие куда легче, чем можно ожидать, и явно служило церемониальным целям."
     }
     // FILE: scripts\items\weapons\ancient\legend_decorated_sword.nut
     // context: legend_decorated_sword.create.m.Name
     {
         en = "Ancient Decorated Sword"
-        ru = ""
+        ru = "Древний украшенный меч"
     }
     // context: legend_decorated_sword.create.m.Description
     {
         en = "A straight blade of ancient origin. The grip and pommel are decorated and more effort has been made to hone the blade's balance, despite it's clearly ceremonial purposes."
-        ru = ""
+        ru = "Прямой клинок древнего происхождения. Рукоять и навершие украшены, а балансу клинка уделено больше внимания, несмотря на явно церемониальное назначение."
     }
     // FILE: scripts\items\weapons\ancient\legend_fan_axe.nut
     // context: legend_fan_axe.create.m.Name
     {
         en = "Ancient Fan Axe"
-        ru = ""
+        ru = "Древний веерный топор"
     }
     // context: legend_fan_axe.create.m.Description
     {
         en = "A long, two-handed axe that doubles as a very heavy fan"
-        ru = ""
+        ru = "Длинный двуручный топор, который заодно сойдёт за очень тяжёлый веер"
     }
     // FILE: scripts\items\weapons\ancient\legend_gladius.nut
     // context: legend_gladius.create.m.Name
     {
         en = "Ancient Gladius"
-        ru = ""
+        ru = "Древний гладиус"
     }
     // context: legend_gladius.create.m.Description
     {
         en = "A straight blade of ancient origin. The grip and pommel are very plain, from a simpler time."
-        ru = ""
+        ru = "Прямой клинок древнего происхождения. Рукоять и навершие совсем простые, словно из более простых времён."
     }
     // FILE: scripts\items\weapons\ancient\legend_great_khopesh.nut
     // context: legend_great_khopesh.create.m.Name
     {
         en = "Great Khopesh"
-        ru = ""
+        ru = "Большой хопеш"
     }
     // context: legend_great_khopesh.create.m.Description
     {
         en = "With the weight and size like the leg of a large animal this mysterious weapon is both large as it is intimidating. Its outside curved edge bares a sharpness that makes it whistle through the air when swung."
-        ru = ""
+        ru = "Весом и размером с ногу крупного зверя, это загадочное оружие столь же велико, сколь и устрашающе. Его внешняя изогнутая кромка так остра, что клинок свистит в воздухе при взмахе."
     }
     // FILE: scripts\items\weapons\ancient\legend_honed_warscythe.nut
     // context: legend_honed_warscythe.create.m.Name
     {
         en = "Ancient Honed Warscythe"
-        ru = ""
+        ru = "Древняя отточенная боевая коса"
     }
     // context: legend_honed_warscythe.create.m.Description
     {
         en = "A warscythe with a leaner, more curved blade that is ideal against single targets. What it lacks in stopping power it makes up for in weight and accuracy."
-        ru = ""
+        ru = "Боевая коса с более тонким и изогнутым лезвием, идеальным против одиночных целей. Недостаток останавливающей силы она восполняет весом и точностью."
     }
     // FILE: scripts\items\weapons\ancient\legend_kopis.nut
     // context: legend_kopis.create.m.Name
     {
         en = "Kopis"
-        ru = ""
+        ru = "Копис"
     }
     // context: legend_kopis.create.m.Description
     {
         en = "A lightweight, curved sword good at piercing armor and delivering wicked strikes."
-        ru = ""
+        ru = "Лёгкий изогнутый меч, хорошо пробивающий броню и наносящий жестокие удары."
     }
     // FILE: scripts\items\weapons\ancient\legend_military_crypt_cleaver.nut
     // context: legend_military_crypt_cleaver.create.m.Name
     {
         en = "Military Crypt Cleaver"
-        ru = ""
+        ru = "Военный тесак склепа"
     }
     // context: legend_military_crypt_cleaver.create.m.Description
     {
         en = "A significantly hefty two-handed cleaver with a recurved end. Despite being worn and blunted, the titanic weight of this weapon makes up for it's age."
-        ru = ""
+        ru = "Довольно увесистый двуручный тесак с загнутым концом. Несмотря на износ и затупленность, титанический вес этого оружия с лихвой возмещает его возраст."
     }
     // FILE: scripts\items\weapons\ancient\legend_military_rhomphaia.nut
     // context: legend_military_rhomphaia.create.m.Description
     {
         en = "A straighter, heavier than usual Rhomphaia that appears to be specially constructed and refined for dueling. This weapon lacks a reaping edge but is significantly easier to handle, despite it's weight."
-        ru = ""
+        ru = "Более прямая и тяжёлая, чем обычно, ромфея, явно созданная и усовершенствованная для поединков. У этого оружия отсутствует жнущая кромка, но, несмотря на вес, им значительно легче орудовать."
     }
     // FILE: scripts\items\weapons\ancient\legend_oxtongue_spear.nut
     // context: legend_oxtongue_spear.create.m.Name
     {
         en = "Ancient Ox Tongue Spear"
-        ru = ""
+        ru = "Древнее копьё 'воловый язык'"
     }
     // context: legend_oxtongue_spear.create.m.Description
     {
         en = "A double edged spear with a sleek yet wide profile compared to other spears, it excels at penetrating armour whilst remaining light enough for skirmishing."
-        ru = ""
+        ru = "Копьё с двусторонним лезвием, изящное, но широкое по сравнению с другими копьями: оно отлично пробивает броню и при этом достаточно легко для стычек."
     }
     // FILE: scripts\items\weapons\ancient\legend_royal_lance.nut
     // context: legend_royal_lance.create.m.Name
     {
         en = "Royal Lance"
-        ru = ""
+        ru = "Королевское кавалерийское копьё"
     }
     // context: legend_royal_lance.create.m.Description
     {
         en = "Well crafted and withstanding age this spear manages to impress craftsmen even today. Used for thrusting over some distance and keeping the enemy at bay."
-        ru = ""
+        ru = "Это копьё, искусно изготовленное и не поддавшееся времени, поражает мастеров даже сегодня. Им наносят колющие удары на некотором расстоянии и держат врага на почтительном удалении."
     }
     // FILE: scripts\items\weapons\ancient\legend_sica.nut
     // context: legend_sica.create.m.Name
     {
         en = "Ancient Sica"
-        ru = ""
+        ru = "Древняя сика"
     }
     // context: legend_sica.create.m.Description
     {
         en = "An ancient weapon resembling a mix between a short sword and a large dagger. It's original purpose has been lost to time, but it's intended purpose still has staying power."
-        ru = ""
+        ru = "Древнее оружие, похожее на нечто среднее между коротким мечом и большим кинжалом. Его изначальное назначение утрачено во тьме времён, но предназначение, для которого оно создано, всё ещё не утратило силы."
     }
     // FILE: scripts\items\weapons\ancient\legend_spatha.nut
     // context: legend_spatha.create.m.Name
     {
         en = "Ancient Royal Sword"
-        ru = ""
+        ru = "Древний королевский меч"
     }
     // context: legend_spatha.create.m.Description
     {
         en = "A simple yet deadly straight sword held by Centurions for the purpose of cutting through several attackers in a single day. It's durability lies in the weight whilst lacking armour piercing advantages."
-        ru = ""
+        ru = "Простой, но смертоносный прямой меч, который центурионы носили, чтобы прорубаться сквозь нескольких нападавших за один день. Его прочность кроется в весе, а вот преимуществ для пробивания брони у него нет."
     }
     // FILE: scripts\items\weapons\barbarians\legend_barbarian_sling.nut
     // context: legend_barbarian_sling.create.m.Name
     {
         en = "Wild Sling"
-        ru = ""
+        ru = "Дикая праща"
     }
     // context: legend_barbarian_sling.create.m.Description
     {
         en = "A crude and heavy sling, for hurling rocks at your rivals. With stones abundant everywhere, it will never run out of ammunition."
-        ru = ""
+        ru = "Грубая и тяжёлая праща, чтобы швырять камни в противников. Камней вокруг вдоволь, так что боеприпасы у неё никогда не кончатся."
     }
     // FILE: scripts\items\weapons\greenskins\legend_bone_carver.nut
     // context: legend_bone_carver.create.m.Name
     {
         en = "Bone Carver"
-        ru = ""
+        ru = "Костерез"
     }
     // context: legend_bone_carver.create.m.Description
     {
         en = "A sharpened stone head secured to a large bone. Not well suited for human hands."
-        ru = ""
+        ru = "Острый каменный наконечник, закреплённый на большой кости. Не слишком подходит для человеческих рук."
     }
     // FILE: scripts\items\weapons\greenskins\legend_bough.nut
     // context: legend_bough.create.m.Name
     {
         en = "Bough"
-        ru = ""
+        ru = "Сук"
     }
     // context: legend_bough.create.m.Description
     {
         en = "Almost a whole tree uprooted, haphazardly reinforced with protruding iron rivets. Too heavy to be used effectively by the average human."
-        ru = ""
+        ru = "Почти целое вырванное с корнем дерево, кое-как укреплённое торчащими железными заклёпками. Слишком тяжёлое, чтобы обычный человек мог эффективно им пользоваться."
     }
     // FILE: scripts\items\weapons\greenskins\legend_goblin_infantry_axe.nut
     // context: legend_goblin_infantry_axe.create.m.Name
     {
         en = "Goblin Harrier Axe"
-        ru = ""
+        ru = "Топор гоблина-налётчика"
     }
     // context: legend_goblin_infantry_axe.create.m.Description
     {
         en = "A relatively small blade on a very long shaft used to deliver quick devastating attacks."
-        ru = ""
+        ru = "Сравнительно небольшое лезвие на очень длинном древке для стремительных сокрушительных атак."
     }
     // context: legend_goblin_infantry_axe.create.m.Categories
     {
         en = "Axe, Two-Handed"
-        ru = ""
+        ru = "Топор, двуручный"
     }
     // FILE: scripts\items\weapons\greenskins\legend_limb_lopper.nut
     // context: legend_limb_lopper.create.m.Name
     {
         en = "Limb Lopper"
-        ru = ""
+        ru = "Отсекатель конечностей"
     }
     // context: legend_limb_lopper.create.m.Description
     {
         en = "A colossal cleaving weapon made of several overlapping crude blades wedged into a tree limb. Too heavy to be used effectively by the average human."
-        ru = ""
+        ru = "Колоссальное рубящее оружие из нескольких наложенных друг на друга грубых лезвий, вбитых в древесный сук. Слишком тяжёлое, чтобы обычный человек мог эффективно им пользоваться."
     }
     // FILE: scripts\items\weapons\greenskins\legend_man_mangler.nut
     // context: legend_man_mangler.create.m.Name
     {
         en = "Man Mangler"
-        ru = ""
+        ru = "Крушитель людей"
     }
     // context: legend_man_mangler.create.m.Description
     {
         en = "A massive, crudely sharpened shard of metal that makes up for its stunted length through sheer weight. So heavy no average human can use it effectively."
-        ru = ""
+        ru = "Огромный, грубо заточенный обломок металла, который наверстывает недостаток длины одним лишь весом. Настолько тяжёлый, что обычный человек не сможет им толком воспользоваться."
     }
     // FILE: scripts\items\weapons\greenskins\legend_meat_hacker.nut
     // context: legend_meat_hacker.create.m.Name
     {
         en = "Meat Hacker"
-        ru = ""
+        ru = "Кромсатель мяса"
     }
     // context: legend_meat_hacker.create.m.Description
     {
         en = "A long shard of sharpened rock firmly wedged into a massive bone. Not well suited for human hands. "
-        ru = ""
+        ru = "Длинный обломок заострённого камня, намертво вбитый в огромную кость. Не слишком подходит для человеческих рук."
     }
     // FILE: scripts\items\weapons\greenskins\legend_orc_throwing_spear.nut
     // context: legend_orc_throwing_spear.create.m.Name
     {
         en = "Crude Throwing Spear"
-        ru = ""
+        ru = "Грубое метательное копьё"
     }
     // context: legend_orc_throwing_spear.create.m.Description
     {
         en = "Crudely made light throwing spear, this weapon is intended to be thrown over short distances. The tip will bend on impact, potentially rendering shields unusable. Can be used against unshielded opponents as well for great effect."
-        ru = ""
+        ru = "Лёгкое метательное копьё грубой работы, рассчитанное на бросок с короткой дистанции. При попадании наконечник гнётся, грозя сделать щиты бесполезными. Столь же эффективно и против противников без щита."
     }
     // FILE: scripts\items\weapons\greenskins\legend_skin_flayer.nut
     // context: legend_skin_flayer.create.m.Name
     {
         en = "Skin Flayer"
-        ru = ""
+        ru = "Свежеватель кожи"
     }
     // context: legend_skin_flayer.create.m.Description
     {
         en = "A razor sharp length of crude metal with a wrapped grip. Not well suited for human hands."
-        ru = ""
+        ru = "Отрез грубого металла, острый как бритва, с обмотанной рукоятью. Не слишком подходит для человеческих рук."
     }
     // FILE: scripts\items\weapons\greenskins\legend_skullbreaker.nut
     // context: legend_skullbreaker.create.m.Name
     {
         en = "Skull Breaker"
-        ru = ""
+        ru = "Сокрушитель черепов"
     }
     // context: legend_skullbreaker.create.m.Description
     {
         en = "A massive crude hammer with a head fashioned from a chunk of solid iron. Too heavy to be used effectively by the average human."
-        ru = ""
+        ru = "Массивный грубый молот с головой из куска цельного железа. Слишком тяжёлый, чтобы обычный человек мог эффективно им пользоваться."
     }
     // FILE: scripts\items\weapons\greenskins\legend_skullsmasher.nut
     // context: legend_skullsmasher.create.m.Name
     {
         en = "Skull Smasher"
-        ru = ""
+        ru = "Дробитель черепов"
     }
     // context: legend_skullsmasher.create.m.Description
     {
         en = "A massive crude hammer with a head fashioned from a chunk of solid iron. Not well suited for human hands."
-        ru = ""
+        ru = "Массивный грубый молот с головкой, выкованной из цельного куска железа. Не слишком удобен для человеческих рук."
     }
     // FILE: scripts\items\weapons\legend_barbdiche.nut
     // context: legend_barbdiche.create.m.Name
     {
         en = "Heavy Rusty Battleaxe"
-        ru = ""
+        ru = "Тяжёлый ржавый боевой топор"
     }
     // context: legend_barbdiche.create.m.Description
     {
         en = "A slab of sharpened metal placed on a long haft that can be brought down for devastating effect."
-        ru = ""
+        ru = "Заточенная металлическая пластина на длинном древке, обрушиваемая вниз с сокрушительной силой."
     }
     // FILE: scripts\items\weapons\legend_battle_glaive.nut
     // context: legend_battle_glaive.create.m.Name
     {
         en = "Battle Glaive"
-        ru = ""
+        ru = "Боевая глефа"
     }
     // context: legend_battle_glaive.create.m.Description
     {
         en = "A long and sturdy glaive built for heavy combat, used to thrust, deal sweeping strikes over some distance and slashes in close range."
-        ru = ""
+        ru = "Длинная и прочная глефа, созданная для тяжёлого боя: ею колют, наносят широкие размашистые удары на некотором расстоянии и рубят в ближнем бою."
     }
     // FILE: scripts\items\weapons\legend_cat_o_nine_tails.nut
     // context: legend_cat_o_nine_tails.create.m.Name
     {
         en = "Cat o nine tails"
-        ru = ""
+        ru = "Плеть-девятихвостка"
     }
     // context: legend_cat_o_nine_tails.create.m.Description
     {
         en = "A short leather whip with multiple heads, used for punishment not fighting"
-        ru = ""
+        ru = "Короткая кожаная плеть с несколькими хвостами, предназначенная для наказания, а не для боя."
     }
     // FILE: scripts\items\weapons\legend_chain.nut
     // context: legend_chain.create.m.Description
     {
         en = "A length of intertwined metal links. As a weapon it's ungainly and rather unpredictable but useful to spin, strike around shield cover and pull in enemies."
-        ru = ""
+        ru = "Отрезок переплетённых металлических звеньев. Как оружие он неуклюж и довольно непредсказуем, но удобен тем, что им можно вращать, бить в обход щита и подтягивать врагов."
     }
     // FILE: scripts\items\weapons\legend_crusader_sword.nut
     // context: legend_crusader_sword.create.m.Name
     {
         en = "Crusader Sword"
-        ru = ""
+        ru = "Меч крестоносца"
     }
     // context: legend_crusader_sword.create.m.Description
     {
         en = "A two-handed holy sword. Almost perfectly balanced and honed, it has no equal as it hunts the heads of the wicked."
-        ru = ""
+        ru = "Двуручный священный меч. Почти идеально сбалансированный и отточенный, он не имеет равных, когда охотится за головами нечестивцев."
     }
     // FILE: scripts\items\weapons\legend_dilapidated_sling.nut
     // context: legend_dilapidated_sling.create.m.Name
     {
         en = "Dilapidated Sling"
-        ru = ""
+        ru = "Ветхая праща"
     }
     // context: legend_dilapidated_sling.create.m.Description
     {
         en = "A very simple sling, for hurling rocks at your rivals. Time and use have taken it's toll on this item and you're surprised it doesn't fall apart. With stones abundant everywhere, it will never run out of ammunition."
-        ru = ""
+        ru = "Совсем простая праща, чтобы швырять камни в соперников. Время и использование потрепали её, и вы удивляетесь, что она ещё не развалилась. Камней вокруг вдоволь, так что она никогда не останется без боеприпасов."
     }
     // FILE: scripts\items\weapons\legend_drum.nut
     // context: legend_drum.create.m.Name
     {
         en = "Drum"
-        ru = ""
+        ru = "Барабан"
     }
     // context: legend_drum.create.m.Description
     {
         en = "A musical instrument, can produce inspiring rythms, if you have the skill. The drum sticks make weak maces in a pinch."
-        ru = ""
+        ru = "Музыкальный инструмент, способный задавать вдохновляющий ритм, если умеете играть. В крайности барабанные палочки сойдут за слабые булавы."
     }
     // FILE: scripts\items\weapons\legend_grisly_scythe.nut
     // context: legend_grisly_scythe.create.m.Name
     {
         en = "Grisly Scythe"
-        ru = ""
+        ru = "Жуткая коса"
     }
     // context: legend_grisly_scythe.create.m.Description
     {
         en = "While looking like a regular agricultural tool from a distance, this scythe has an otherworldy aura that draws you in. Resurrects humans it kills, if they aren't too damaged."
-        ru = ""
+        ru = "Издалека эта коса похожа на обычное сельскохозяйственное орудие, но от неё исходит потусторонняя аура, притягивающая вас. Воскрешает убитых ею людей, если те не слишком изувечены."
     }
     // FILE: scripts\items\weapons\legend_halberd.nut
     // context: legend_halberd.create.m.Name
     {
         en = "Halberd"
-        ru = ""
+        ru = "Алебарда"
     }
     // context: legend_halberd.create.m.Description
     {
         en = "A pike-like weapon with a spike for stabbing over some distance and an axe blade for delivering devastating strikes."
-        ru = ""
+        ru = "Оружие, похожее на пику: с остриём для уколов на некоторой дистанции и топорным лезвием для сокрушительных ударов."
     }
     // FILE: scripts\items\weapons\legend_hammer.nut
     // context: legend_hammer.create.m.Name
     {
         en = "Blacksmith's hammer"
-        ru = ""
+        ru = "Молот кузнеца"
     }
     // context: legend_hammer.create.m.Description
     {
         en = "A simple hammer, now everything looks like a nail"
-        ru = ""
+        ru = "Простой молот — теперь всё кажется гвоздём."
     }
     // FILE: scripts\items\weapons\legend_hand_crossbow.nut
     // context: legend_hand_crossbow.create.m.Name
     {
         en = "Hand Crossbow"
-        ru = ""
+        ru = "Ручной арбалет"
     }
     // context: legend_hand_crossbow.create.m.Description
     {
         en = "A miniature pull-lever crossbow that can propel bolts over medium distances attached to the wrist. The small size reduces power, but doesn't impede the hands. Requires almost a full turn to reload."
-        ru = ""
+        ru = "Миниатюрный арбалет с рычагом-натяжителем, крепящийся на запястье и способный метать болты на средние дистанции. Небольшой размер снижает силу, но не сковывает руки. Для перезарядки требуется почти целый ход."
     }
     // FILE: scripts\items\weapons\legend_hoe.nut
     // context: legend_hoe.create.m.Name
     {
         en = "Hoe"
-        ru = ""
+        ru = "Мотыга"
     }
     // context: legend_hoe.create.m.Description
     {
         en = "An agricultural tool with a thin, flat blade attached to a long handle used to till soil and harvest root crops. The blade has been sharpened as to fashion it into a crude and oddly shaped chopping weapon."
-        ru = ""
+        ru = "Сельскохозяйственное орудие с тонким плоским лезвием на длинном черенке, которым рыхлят землю и выкапывают корнеплоды. Лезвие заточили, превратив орудие в грубое рубящее оружие странной формы."
     }
     // FILE: scripts\items\weapons\legend_infantry_axe.nut
     // context: legend_infantry_axe.create.m.Name
     {
         en = "Infantry Axe"
-        ru = ""
+        ru = "Пехотный топор"
     }
     // context: legend_infantry_axe.create.m.Description
     {
         en = "A long, two-handed axe used by footmen in the noble wars."
-        ru = ""
+        ru = "Длинный двуручный топор, которым пехотинцы сражались в войнах знати."
     }
     // FILE: scripts\items\weapons\legend_katar.nut
     // context: legend_katar.create.m.Name
     {
         en = "Katar"
-        ru = ""
+        ru = "Катар"
     }
     // context: legend_katar.create.m.Description
     {
         en = "An H-shaped horizontal blade sitting above the knuckles. Has a thickened tip that is particularily effective at piercing armor but its construction prevents it from being gripped with two hands."
-        ru = ""
+        ru = "Н-образное горизонтальное лезвие над костяшками пальцев. Утолщённый кончик особенно хорошо пробивает броню, но из-за конструкции оружие нельзя держать двумя руками."
     }
     // FILE: scripts\items\weapons\legend_military_goedendag.nut
     // context: legend_military_goedendag.create.m.Name
     {
         en = "Military Goedendag"
-        ru = ""
+        ru = "Военный годендаг"
     }
     // context: legend_military_goedendag.create.m.Description
     {
         en = "A military grade metal-reinforced club with a spike at the top. Can be used to thrust at the enemy, or pummel them into submission."
-        ru = ""
+        ru = "Укреплённая металлом дубина военного образца с шипом на верхушке. Ею можно колоть врага или забивать его до покорности."
     }
     // FILE: scripts\items\weapons\legend_military_warscythe.nut
     // context: legend_military_warscythe.create.m.Name
     {
         en = "Warscythe"
-        ru = ""
+        ru = "Боевая коса"
     }
     // context: legend_military_warscythe.create.m.Description
     {
         en = "A sharp curved blade attached to a long pole, used to deliver deep sweeping strikes over some distance. Mass produced for militias and noble armies, the sturdy design still betrays its farming origin."
-        ru = ""
+        ru = "Острое изогнутое лезвие на длинном древке, предназначенное для глубоких размашистых ударов на некоторой дистанции. Её массово производили для ополчений и армий знати, но прочная конструкция всё ещё выдаёт сельское происхождение."
     }
     // FILE: scripts\items\weapons\legend_militia_glaive.nut
     // context: legend_militia_glaive.create.m.Name
     {
         en = "Militia Glaive"
-        ru = ""
+        ru = "Глефа ополченца"
     }
     // context: legend_militia_glaive.create.m.Description
     {
         en = "A simple glaive improvised from a scramasax."
-        ru = ""
+        ru = "Простая глефа, переделанная из скрамасакса."
     }
     // FILE: scripts\items\weapons\legend_mystic_staff.nut
     // context: legend_mystic_staff.create.m.Name
     {
         en = "Mystic staff"
-        ru = ""
+        ru = "Мистический посох"
     }
     // context: legend_mystic_staff.create.m.Description
     {
         en = "A sturdy staff with a crystal ball on its tip, it catches the light in mysterious ways"
-        ru = ""
+        ru = "Прочный посох с хрустальным шаром на верхушке, который таинственно ловит свет."
     }
     // FILE: scripts\items\weapons\legend_northern_sling.nut
     // context: legend_northern_sling.create.m.Name
     {
         en = "Northern Sling"
-        ru = ""
+        ru = "Северная праща"
     }
     // context: legend_northern_sling.create.m.Description
     {
         en = "A sling adapted by the nothern houses for warfare. It features a bigger pouch for heavier rocks, but trades off precision for damage and range. With rocks abundant everywhere it will never run out of ammunition."
-        ru = ""
+        ru = "Праща, приспособленная северными домами для войны. У неё более крупное гнездо для тяжёлых камней, но в жертву точности принесены урон и дальность. Камней вокруг вдоволь, так что она никогда не останется без боеприпасов."
     }
     // FILE: scripts\items\weapons\legend_ranged_flail.nut
     // context: legend_ranged_flail.create.m.Name
     {
         en = "Pole Flail"
-        ru = ""
+        ru = "Древковый цеп"
     }
     // context: legend_ranged_flail.create.m.Description
     {
         en = "A separate striking head attached to a pole by a chain. A rather unpredictable weapon, but useful to strike over or around shield cover."
-        ru = ""
+        ru = "Отдельная ударная часть, прикреплённая к древку цепью. Оружие довольно непредсказуемое, но им удобно бить поверх щита или в обход него."
     }
     // FILE: scripts\items\weapons\legend_ranged_wooden_flail.nut
     // context: legend_ranged_wooden_flail.create.m.Name
     {
         en = "Peasant Flail"
-        ru = ""
+        ru = "Крестьянский цеп"
     }
     // context: legend_ranged_wooden_flail.create.m.Description
     {
         en = "A large stick attached with a short chain to a long pole, the Peasant Flail is an agricultural tool used to strike piles of grain to loosen the husks. As an improvised weapon it's rather unpredictable but useful to strike over or around shield cover."
-        ru = ""
+        ru = "Большая палка, прикреплённая короткой цепью к длинному древку: крестьянский цеп — сельскохозяйственное орудие, которым бьют по ворохам зерна, чтобы отделить шелуху. Как самодельное оружие он довольно непредсказуем, но им удобно бить поверх щита или в обход него."
     }
     // FILE: scripts\items\weapons\legend_redback_dagger.nut
     // context: legend_redback_dagger.create.m.Name
     {
         en = "Redback Dagger"
-        ru = ""
+        ru = "Кинжал красного паука"
     }
     // context: legend_redback_dagger.create.m.Description
     {
         en = "A dagger made from the fang and poison gland of a redback spider, it can inject redback poison into a target"
-        ru = ""
+        ru = "Кинжал, сделанный из клыка и ядовитой железы красного паука; способен впрыскивать в цель яд красного паука."
     }
     // context: legend_redback_dagger.getTooltip.result.push().text
     {
         en = "Applies redback poison to the target on any successful attack, dealing [color=%damage%]10[/color] damage a turn for [color=%damage%]3[/color] turns. The poison leaves the target Baffled on the first turn, Dazed on the second and Stunned on the third."
-        ru = ""
+        ru = "При любой успешной атаке накладывает на цель яд красного паука, нанося [color=%damage%]10[/color] урона за ход в течение [color=%damage%]3[/color] ходов. Яд накладывает на цель 'Озадачен' в первый ход, 'Выбит дух' — во второй и 'Оглушён' — в третий."
     }
     // context: legend_redback_dagger.getTooltip.result.push().text
     {
         en = "Puncture damage is increased by [color=%positive%]33%[/color] vs Rooted targets"
-        ru = ""
+        ru = "Урон 'Прокола' повышен на [color=%positive%]33%[/color] против целей, опутанных корнями."
     }
     // context: legend_redback_dagger.onDamageDealt.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_target) + " is poisoned");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_target)> is poisoned"
-        ru = ""
+        en = "<entity:str> is poisoned"
+        ru = "<entity> отравлен"
     }
     // FILE: scripts\items\weapons\legend_reinforced_flail.nut
     // context: legend_reinforced_flail.create.m.Name
     {
         en = "Reinforced Improvised Warflail"
-        ru = ""
+        ru = "Усиленный самодельный боевой цеп"
     }
     // context: legend_reinforced_flail.create.m.Description
     {
         en = "A farmer's flail that has been bolstered with thicker sections of wood and bound with iron. Sharp spikes protrude from its frame, as if to mockingly imitate it's military counterpart."
-        ru = ""
+        ru = "Крестьянский цеп, усиленный более толстыми деревянными частями и окованный железом. Из его остова торчат острые шипы, словно в насмешку подражая военному собрату."
     }
     // FILE: scripts\items\weapons\legend_saw.nut
     // context: legend_saw.create.m.Name
     {
         en = "Handsaw"
-        ru = ""
+        ru = "Ножовка"
     }
     // context: legend_saw.create.m.Description
     {
         en = "A toothed blade attached to a wooden grip used to saw through timber. While it is difficult to cut through flesh, the teeth leave a nasty gash."
-        ru = ""
+        ru = "Зубчатое полотно с деревянной рукоятью для распиловки древесины. Резать по плоти им трудно, зато зубья оставляют мерзкие рваные раны."
     }
     // FILE: scripts\items\weapons\legend_scythe.nut
     // context: legend_scythe.create.m.Description
     {
         en = "An agricultural tool originally used for mowing grass or reaping crops that can be used as an improvised two handed weapon. The edge has been sharpened and will easily rip through unarmored individuals."
-        ru = ""
+        ru = "Сельскохозяйственное орудие, изначально служившее для скашивания травы и жатвы, а теперь пригодное как самодельное двуручное оружие. Кромка заточена и легко располосует всякого, кто не носит брони."
     }
     // FILE: scripts\items\weapons\legend_shiv.nut
     // context: legend_shiv.create.m.Name
     {
         en = "Shank"
-        ru = ""
+        ru = "Заточка"
     }
     // context: legend_shiv.create.m.Description
     {
         en = "A makeshift weapon fashioned from a rusty metal scrap wrapped in cloth. Fit only for the desperate or deranged."
-        ru = ""
+        ru = "Самодельное оружие из ржавого металлического обломка, обмотанного тканью. Подходит лишь отчаявшимся или безумцам."
     }
     // FILE: scripts\items\weapons\legend_shovel.nut
     // context: legend_shovel.create.m.Name
     {
         en = "Shovel"
-        ru = ""
+        ru = "Лопата"
     }
     // context: legend_shovel.create.m.Description
     {
         en = "A tool meant for digging holes, not maiming men. A shovel's wide blade lends accuracy when aiming for the head, but almost anything else would be better."
-        ru = ""
+        ru = "Инструмент, созданный рыть ямы, а не калечить людей. Широкое лезвие лопаты придаёт точность при ударе в голову, но почти любое другое оружие было бы лучше."
     }
     // FILE: scripts\items\weapons\legend_sickle.nut
     // context: legend_sickle.create.m.Name
     {
         en = "Sickle"
-        ru = ""
+        ru = "Серп"
     }
     // context: legend_sickle.create.m.Description
     {
         en = "A tool for gathering plants, can also gather ears"
-        ru = ""
+        ru = "Орудие для сбора растений, а при случае — и чужих ушей."
     }
     // FILE: scripts\items\weapons\legend_slingshot.nut
     // context: legend_slingshot.create.m.Name
     {
         en = "Slingshot"
-        ru = ""
+        ru = "Рогатка"
     }
     // context: legend_slingshot.create.m.Description
     {
         en = "A primitive yet effective weapon for troublesome children and grown killers alike. With stones abundant everywhere, it will never run out of ammunition. Can target the head to daze enemies."
-        ru = ""
+        ru = "Примитивное, но действенное оружие — и для озорных детей, и для взрослых убийц. Камней вокруг вдоволь, так что она никогда не останется без боеприпасов. Можно целиться в голову, чтобы выбить дух у врагов."
     }
     // FILE: scripts\items\weapons\legend_staff.nut
     // context: legend_staff.create.m.Name
     {
         en = "Staff"
-        ru = ""
+        ru = "Посох"
     }
     // context: legend_staff.create.m.Description
     {
         en = "A sturdy staff, good for walking and whacking"
-        ru = ""
+        ru = "Прочный посох, хорош и для ходьбы, и для огревания."
     }
     // FILE: scripts\items\weapons\legend_staff_vala.nut
     // context: legend_staff_vala.create.m.Name
     {
         en = "Vala Staff"
-        ru = ""
+        ru = "Посох вёльвы"
     }
     // context: legend_staff_vala.create.m.Description
     {
         en = "A beautiful staff with the distinctive twisted design of a vala."
-        ru = ""
+        ru = "Красивый посох с характерным витым плетением вёльвы."
     }
     // FILE: scripts\items\weapons\legend_sturdy_sling.nut
     // context: legend_sturdy_sling.create.m.Name
     {
         en = "Sturdy Sling"
-        ru = ""
+        ru = "Крепкая праща"
     }
     // context: legend_sturdy_sling.create.m.Description
     {
         en = "Well crafted and reinforced sling, for hurling rocks at your rivals. With stones abundant everywhere, it will never run out of ammunition."
-        ru = ""
+        ru = "Добротно сделанная и усиленная праща, чтобы швырять камни в соперников. Камней вокруг вдоволь, так что она никогда не останется без боеприпасов."
     }
     // FILE: scripts\items\weapons\legend_swordstaff.nut
     // context: legend_swordstaff.create.m.Name
     {
         en = "Swordstaff"
-        ru = ""
+        ru = "Меч-посох"
     }
     // context: legend_swordstaff.create.m.Description
     {
         en = "A cross between a spear and a sword, making for a good dueling weapon. Used for attacking at range and closing the gap."
-        ru = ""
+        ru = "Помесь копья и меча — отличное оружие для поединка. Им атакуют на расстоянии и сокращают дистанцию."
     }
     // FILE: scripts\items\weapons\legend_tipstaff.nut
     // context: legend_tipstaff.create.m.Name
     {
         en = "Tipstaff"
-        ru = ""
+        ru = "Жезл"
     }
     // context: legend_tipstaff.create.m.Description
     {
         en = "A sturdy staff with metal tips, good for walking and whacking"
-        ru = ""
+        ru = "Прочный посох с металлическими наконечниками, хорош и для ходьбы, и для огревания."
     }
     // FILE: scripts\items\weapons\legend_two_handed_club.nut
     // context: legend_two_handed_club.create.m.Name
     {
         en = "Two-Handed Club"
-        ru = ""
+        ru = "Двуручная дубина"
     }
     // context: legend_two_handed_club.create.m.Description
     {
         en = "A massive wooden club with a spiked head. Receiving a blow from this weapon will leave anyone dazed and gasping for air."
-        ru = ""
+        ru = "Огромная деревянная дубина с шипастой головой. Удар этим оружием выбьет дух у кого угодно и заставит судорожно хватать воздух."
     }
     // FILE: scripts\items\weapons\legend_wooden_pitchfork.nut
     // context: legend_wooden_pitchfork.create.m.Name
     {
         en = "Wooden pitchfork"
-        ru = ""
+        ru = "Деревянные вилы"
     }
     // context: legend_wooden_pitchfork.create.m.Description
     {
         en = "An irregular pitchfork carved from a single tree branch. As an improvised weapon it can be used to keep an opponent at bay, but it won't inflict the deadliest of injuries and will perform poorly against armor. Liable to snap at any moment."
-        ru = ""
+        ru = "Кривоватые вилы, вырезанные из одной древесной ветви. Как самодельное оружие они помогают держать противника на расстоянии, но смертельных ран не нанесут и плохо себя показывают против брони. Могут сломаться в любой момент."
     }
     // FILE: scripts\items\weapons\legend_wooden_spear.nut
     // context: legend_wooden_spear.create.m.Name
     {
         en = "Wooden Spear"
-        ru = ""
+        ru = "Деревянное копьё"
     }
     // context: legend_wooden_spear.create.m.Description
     {
         en = "A large branch whittled to a fine point. It's so unbalanced and irregular you need to use two hands just to keep it steady. Liable to snap at any moment. Deals additional damage to vampires"
-        ru = ""
+        ru = "Большая ветвь, обструганная до острого наконечника. Она настолько несбалансированна и неровна, что держать её ровно приходится двумя руками. Может сломаться в любой момент. Наносит дополнительный урон вампирам."
     }
     // FILE: scripts\items\weapons\legend_wooden_stake.nut
     // context: legend_wooden_stake.create.m.Name
     {
         en = "Wooden Stake"
-        ru = ""
+        ru = "Деревянный кол"
     }
     // context: legend_wooden_stake.create.m.Description
     {
         en = "A roughly sharpened wooden shaft, usually used for tents and carpentry. Can be applied to other more visceral tasks. Very effective against vampires."
-        ru = ""
+        ru = "Грубо заострённый деревянный колышек, обычно используемый для палаток и плотницких работ. Пригодится и для других, куда более кровавых дел. Очень эффективен против вампиров."
     }
     // FILE: scripts\items\weapons\legend_zweihander.nut
     // context: legend_zweihander.create.m.Name
     {
         en = "Zweihander"
-        ru = ""
+        ru = "Цвайхендер"
     }
     // context: legend_zweihander.create.m.Description
     {
         en = "A massive two-handed blade as good for carving swathes through the enemy as for battering them into submission."
-        ru = ""
+        ru = "Огромный двуручный клинок, одинаково годный и для того, чтобы прорубать широкие просеки в стане врага, и для того, чтобы забивать врагов до покорности."
     }
     // context: legend_zweihander.create.m.Categories
     {
         en = "Sword, Two-Handed"
-        ru = ""
+        ru = "Меч, двуручный"
     }
     // FILE: scripts\items\weapons\legendary\legend_blooddrinker.nut
     // context: legend_blooddrinker.create.m.Name
     {
         en = "Blooddrinker"
-        ru = ""
+        ru = "Кровопийца"
     }
     // context: legend_blooddrinker.create.m.Description
     {
         en = "A very large double edged executioner's song with a flared blade at the top. You don't understand what kind of craftsmanship could've crafted such a blade, as despite the unwieldy length and weight it handles well. The blade sings a bitter song of mountains of beheaded corpses."
-        ru = ""
+        ru = "Очень большой двулезвийный меч палача с расширяющимся кверху клинком. Вы не понимаете, какое ремесло могло выковать такой клинок: несмотря на непомерную длину и вес, он отлично лежит в руке. Клинок поёт горькую песнь о горах обезглавленных тел."
     }
     // context: legend_blooddrinker.getTooltip.result.push().text
     {
         en = "On killing blow recovers [color=%positive%]10%[/color] of your maximum Hitpoints"
-        ru = ""
+        ru = "При смертельном ударе восстанавливает [color=%positive%]10%[/color] от вашего максимума ОЗ."
     }
     // FILE: scripts\items\weapons\legendary\legend_mage_swordstaff.nut
     // context: legend_mage_swordstaff.create.m.Name
     {
         en = "Bladed Magestaff"
-        ru = ""
+        ru = "Клинковый магический посох"
     }
     // context: legend_mage_swordstaff.create.m.Description
     {
         en = "While its origins remain shrouded in mystery, this unique swordstaff is permeated with magic. The blade hums as it slices through flesh and armor alike."
-        ru = ""
+        ru = "Хотя его происхождение по-прежнему окутано тайной, этот уникальный меч-посох пропитан магией. Клинок гудит, разрезая и плоть, и броню."
     }
     // FILE: scripts\items\weapons\legendary\legend_ram_hammer.nut
     // context: legend_ram_hammer.create.m.Name
     {
         en = "The Ram's Head"
-        ru = ""
+        ru = "Голова барана"
     }
     // context: legend_ram_hammer.create.m.Description
     {
         en = "A massive ancient hammer with two ram heads making up both faces of the weapon. It is deceptively heavy and somehow increases in weight between each swing."
-        ru = ""
+        ru = "Огромный древний молот, обе стороны которого венчают бараньи головы. Он обманчиво тяжёл и каким-то образом становится тяжелее с каждым замахом."
     }
     // FILE: scripts\items\weapons\named\legend_named_barbdiche.nut
     // context: legend_named_barbdiche.create.m.Description
     {
         en = "This ornamented battleaxe betrays a certain care for the weapon that is uncharacteristic to the northern tribes."
-        ru = ""
+        ru = "Эта украшенная боевая секира выдаёт нехарактерную для северных племён заботу об оружии."
     }
     // FILE: scripts\items\weapons\named\legend_named_flamberge.nut
     // context: legend_named_flamberge.m.EffectTooltip.Text.(_item)()
     {
         // Text = @(_item) (_item.m.PossibleEffectIdx == 0 ? ("[color=%positive%]+" + _item.m.EffectChanceOrBonus + "[/color] Block" + ::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)) : ("[color=%positive%]+" + _item.m.EffectChanceOrBonus + "%[/color] to apply Bleeding to the Target on Hit " + ::Legends.Items.Named.getRangeOfSpecialEffect(_item))),
         mode = "pattern"
-        en = "[color=%positive%]+<_item.m.EffectChanceOrBonus>[/color] Block<::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)>"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>[/color] Block<range:str>"
+        ru = "[color=%positive%]+<bonus>[/color] Блок<range>"
     }
     // context: legend_named_flamberge.m.EffectTooltip.Text.(_item)()
     {
         // Text = @(_item) (_item.m.PossibleEffectIdx == 0 ? ("[color=%positive%]+" + _item.m.EffectChanceOrBonus + "[/color] Block" + ::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)) : ("[color=%positive%]+" + _item.m.EffectChanceOrBonus + "%[/color] to apply Bleeding to the Target on Hit " + ::Legends.Items.Named.getRangeOfSpecialEffect(_item))),
         mode = "pattern"
-        en = "[color=%positive%]+<_item.m.EffectChanceOrBonus>%[/color] to apply Bleeding to the Target on Hit <::Legends.Items.Named.getRangeOfSpecialEffect(_item)>"
-        ru = ""
+        en = "[color=%positive%]+<bonus:int>%[/color] to apply Bleeding to the Target on Hit <range:str>"
+        ru = "[color=%positive%]+<bonus>%[/color] к шансу наложить Кровотечение на цель при попадании <range>"
     }
     // context: legend_named_flamberge.create.m.Description
     {
         en = "The flamberge is of similar length and weight as other zweihanders, but what makes it special is its jagged edge, capable of leaving nasty gashes in the body of the unwise victim."
-        ru = ""
+        ru = "Фламберг схож по длине и весу с другими цвайхендерами, но его особенность — зубчатое лезвие, способное оставлять мерзкие рваные раны на теле неразумной жертвы."
     }
     // FILE: scripts\items\weapons\named\legend_named_gladius.nut
     // context: legend_named_gladius.create.m.Description
     {
         en = "A straight blade of ancient origin. The grip and pommel are ornate and most likely from a nobleman."
-        ru = ""
+        ru = "Прямой клинок древнего происхождения. Рукоять и навершие изящно украшены и, вероятнее всего, принадлежали какому-то дворянину."
     }
     // FILE: scripts\items\weapons\named\legend_named_glaive.nut
     // context: legend_named_glaive.create.m.Description
     {
         en = "A masterfully crafted glaive that feels surprisingly light, yet sturdy."
-        ru = ""
+        ru = "Искусно сработанная глефа, которая на удивление легка, но прочна."
     }
     // FILE: scripts\items\weapons\named\legend_named_goblin_axe_2h.nut
     // context: legend_named_goblin_axe_2h.create.m.Name
     {
         en = "Manfeller"
-        ru = ""
+        ru = "Людобой"
     }
     // context: legend_named_goblin_axe_2h.create.m.Description
     {
         en = "As some of the goblins grew to nearly human size, they took the time to recreate their greenskin cousin's huge axe, but with a well crafted slim edge. Suited for human hands, it can easily cut a man in two ."
-        ru = ""
+        ru = "Когда некоторые гоблины вымахали почти до человеческого роста, они не поленились воссоздать огромную секиру своих зеленокожих собратьев, но с искусно выполненным тонким лезвием. Подходящая для человеческих рук, она легко разрубает человека пополам."
     }
     // FILE: scripts\items\weapons\named\legend_named_goblin_crossbow.nut
     // context: legend_named_goblin_crossbow.create.m.Description
     {
         en = "A large and heavy crossbow with menacing spikes in front. It's a mystery how goblins could improve upon a miniature ballista, but here we are. It shoots stakes with enough force to knock back a target hit. Very effective against vampires."
-        ru = ""
+        ru = "Большой и тяжёлый арбалет с угрожающими шипами впереди. Как гоблинам удалось усовершенствовать миниатюрную баллисту — загадка, но вот он перед нами. Он стреляет кольями с силой, достаточной, чтобы отбросить поражённую цель. Очень эффективен против вампиров."
     }
     // context: legend_named_goblin_crossbow.create.m.Categories
     {
         en = "Crossbow, Two-Handed"
-        ru = ""
+        ru = "Арбалет, двуручный"
     }
     // FILE: scripts\items\weapons\named\legend_named_goblin_gruesome_falchion.nut
     // context: legend_named_goblin_gruesome_falchion.create.m.Description
     {
         en = "Fashioned from sharpened black rock, this wavy blade and can cause gruesome injuries. Even if it's crafted by goblins, the crafstmanship is amazing."
-        ru = ""
+        ru = "Из отточенного чёрного камня — это волнистое лезвие способно наносить жуткие ранения. Пусть его и сделали гоблины, мастерство поражает."
     }
     // context: legend_named_goblin_gruesome_falchion.create.m.Categories
     {
         en = "Sword, One-Handed"
-        ru = ""
+        ru = "Меч, одноручный"
     }
     // FILE: scripts\items\weapons\named\legend_named_goblin_notched_blade.nut
     // context: legend_named_goblin_notched_blade.create.m.Description
     {
         en = "The goblins crafted this curved sax into a wavy pattern, making the blade particularly good for slitting throats and puncturing weak spots."
-        ru = ""
+        ru = "Гоблины придали этому изогнутому саксу волнистый узор, благодаря чему клинок особенно хорош для перерезания глоток и прокалывания уязвимых мест."
     }
     // FILE: scripts\items\weapons\named\legend_named_goblin_staff.nut
     // context: legend_named_goblin_staff.create.m.Description
     {
         en = "A gnarly staff carved from old and hard wood, decorated with a menacing skull, feathers and small bones. The runes on the head are intricate and tell a story that only it's carver can read."
-        ru = ""
+        ru = "Корявый посох из старого твёрдого дерева, украшенный зловещим черепом, перьями и мелкими костями. Руны на навершии замысловаты и рассказывают историю, которую сможет прочесть лишь тот, кто его вырезал."
     }
     // FILE: scripts\items\weapons\named\legend_named_great_khopesh.nut
     // context: legend_named_great_khopesh.create.m.Description
     {
         en = "A massive cleaver that can cut through flesh and armor alike. This piece is in good condition despite its old age."
-        ru = ""
+        ru = "Массивный тесак, одинаково легко рассекающий и плоть, и броню. Несмотря на древний возраст, этот экземпляр в хорошем состоянии."
     }
     // FILE: scripts\items\weapons\named\legend_named_heavy_javelin.nut
     // context: legend_named_heavy_javelin.create.m.Description
     {
         en = "A jagged harpoon, that flies true despite it's weight and size. Harder to throw and hit with, but more impactful."
-        ru = ""
+        ru = "Зазубренный гарпун, который летит точно, несмотря на свой вес и размеры. Его труднее бросить и попасть, зато удар ощутимее."
     }
     // context: legend_named_heavy_javelin.onPutIntoBag.setName()
     {
         // this.setName(this.getContainer().getActor().getName() + "\'s " + this.m.NameList[::Math.rand(0, this.m.NameList.len() - 1)]);
         mode = "pattern"
-        en = "<this.getContainer().getActor().getName()>'s <this.m.NameList[::Math.rand(0, this.m.NameList.len()-1)]>"
-        ru = ""
+        en = "<owner:str>'s <item:str>"
+        ru = "<item:t> (<owner>)"
     }
     // FILE: scripts\items\weapons\named\legend_named_heavy_southern_mace.nut
     // context: legend_named_heavy_southern_mace.create.m.Description
     {
         en = "A heavy winged mace from the south. The smith who forged this weapon certainly knew what he was doing."
-        ru = ""
+        ru = "Тяжёлая крылатая булава с юга. Кузнец, выковавший это оружие, определённо знал своё дело."
     }
     // FILE: scripts\items\weapons\named\legend_named_heavy_throwing_axe.nut
     // context: legend_named_heavy_throwing_axe.create.m.Description
     {
         en = "While you wouldn't use these for juggling, the craftsmanship is astounding for heavy barbarian axes. Difficult to throw and hit with, but deadly."
-        ru = ""
+        ru = "Хотя жонглировать ими вы бы не стали, для тяжёлых варварских топоров работа поразительно хороша. Трудно метнуть и попасть, но смертоносно."
     }
     // FILE: scripts\items\weapons\named\legend_named_horn_decorated_mace.nut
     // context: legend_named_horn_decorated_mace.create.m.Description
     {
         en = "A huge club decorated with skulls and horns, woven in patterns that betray strange meaning. For the average mercenary you just need to know that a blow will leave a person reeling and struggling for breath."
-        ru = ""
+        ru = "Огромная дубина, украшенная черепами и рогами, переплетёнными в узоры, таящие странный смысл. Среднему наёмнику довольно знать, что от её удара человек шатается и с трудом переводит дух."
     }
     // context: legend_named_horn_decorated_mace.create.m.Categories
     {
         en = "Mace, Two-Handed"
-        ru = ""
+        ru = "Булава, двуручная"
     }
     // FILE: scripts\items\weapons\named\legend_named_infantry_axe.nut
     // context: legend_named_infantry_axe.create.m.Description
     {
         en = "A long, exceptionally well crafted two-handed axe used by footmen in the noble wars."
-        ru = ""
+        ru = "Длинный, исключительно хорошо сработанный двуручный топор, которым пехотинцы сражались в войнах знати."
     }
     // FILE: scripts\items\weapons\named\legend_named_longsword.nut
     // context: legend_named_longsword.create.m.Description
     {
         en = "This longsword is a marvel to look at. The long blade is rigid and sturdy, but trades nothing in balance. Lends itself well to a diverse array of fighting moves."
-        ru = ""
+        ru = "Этот длинный меч — настоящее чудо для глаз. Его длинный клинок жёсток и прочен, но ничуть не теряет в балансе. Он отлично подходит для самых разных боевых приёмов."
     }
     // FILE: scripts\items\weapons\named\legend_named_lute.nut
     // context: legend_named_lute.m.EffectTooltip.Text.(_item)()
     {
         // Text = @(_item) ("[color=%skill%]" + (_item.m.PossibleEffectIdx == 0 ? "Song of Life" : "War Chant") + "[/color] recovers [color=%positive%]+" + _item.m.EffectChanceOrBonus + "[/color] " + (_item.m.PossibleEffectIdx == 0 ? "Hitpoints" : "Fatigue") + ::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)),
         mode = "pattern"
-        en = "[color=%skill%]Song of Life[/color] recovers [color=%positive%]+<_item.m.EffectChanceOrBonus>[/color] Hitpoints<::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)>"
-        ru = ""
+        en = "[color=%skill%]Song of Life[/color] recovers [color=%positive%]+<bonus:int>[/color] Hitpoints<range:str>"
+        ru = "[color=%skill%]Песнь жизни[/color] восстанавливает [color=%positive%]+<bonus>[/color] ОЗ<range>"
     }
     // context: legend_named_lute.m.EffectTooltip.Text.(_item)()
     {
         // Text = @(_item) ("[color=%skill%]" + (_item.m.PossibleEffectIdx == 0 ? "Song of Life" : "War Chant") + "[/color] recovers [color=%positive%]+" + _item.m.EffectChanceOrBonus + "[/color] " + (_item.m.PossibleEffectIdx == 0 ? "Hitpoints" : "Fatigue") + ::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)),
         mode = "pattern"
-        en = "[color=%skill%]Song of Life[/color] recovers [color=%positive%]+<_item.m.EffectChanceOrBonus>[/color] Fatigue<::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)>"
-        ru = ""
+        en = "[color=%skill%]Song of Life[/color] recovers [color=%positive%]+<bonus:int>[/color] Fatigue<range:str>"
+        ru = "[color=%skill%]Песнь жизни[/color] восстанавливает [color=%positive%]+<bonus>[/color] выносливости<range>"
     }
     // context: legend_named_lute.m.EffectTooltip.Text.(_item)()
     {
         // Text = @(_item) ("[color=%skill%]" + (_item.m.PossibleEffectIdx == 0 ? "Song of Life" : "War Chant") + "[/color] recovers [color=%positive%]+" + _item.m.EffectChanceOrBonus + "[/color] " + (_item.m.PossibleEffectIdx == 0 ? "Hitpoints" : "Fatigue") + ::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)),
         mode = "pattern"
-        en = "[color=%skill%]War Chant[/color] recovers [color=%positive%]+<_item.m.EffectChanceOrBonus>[/color] Hitpoints<::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)>"
-        ru = ""
+        en = "[color=%skill%]War Chant[/color] recovers [color=%positive%]+<bonus:int>[/color] Hitpoints<range:str>"
+        ru = "[color=%skill%]Боевая песнь[/color] восстанавливает [color=%positive%]+<bonus>[/color] ОЗ<range>"
     }
     // context: legend_named_lute.m.EffectTooltip.Text.(_item)()
     {
         // Text = @(_item) ("[color=%skill%]" + (_item.m.PossibleEffectIdx == 0 ? "Song of Life" : "War Chant") + "[/color] recovers [color=%positive%]+" + _item.m.EffectChanceOrBonus + "[/color] " + (_item.m.PossibleEffectIdx == 0 ? "Hitpoints" : "Fatigue") + ::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)),
         mode = "pattern"
-        en = "[color=%skill%]War Chant[/color] recovers [color=%positive%]+<_item.m.EffectChanceOrBonus>[/color] Fatigue<::Legends.Items.Named.getRangeOfSpecialEffect(_item, false)>"
-        ru = ""
+        en = "[color=%skill%]War Chant[/color] recovers [color=%positive%]+<bonus:int>[/color] Fatigue<range:str>"
+        ru = "[color=%skill%]Боевая песнь[/color] восстанавливает [color=%positive%]+<bonus>[/color] выносливости<range>"
     }
     // context: legend_named_lute.create.m.Description
     {
         en = "A beautiful lute with a ornate body and strong neck. The artisan who made this instrument certainly knew what they were doing."
-        ru = ""
+        ru = "Красивая лютня с богато украшенным корпусом и крепким грифом. Ремесленник, создавший этот инструмент, определённо знал своё дело."
     }
     // FILE: scripts\items\weapons\named\legend_named_military_goedendag.nut
     // context: legend_named_military_goedendag.create.m.Description
     {
         en = "An ornate military grade metal-reinforced club with a spike at the top. Can be used to thrust at the enemy, or pummel them into submission."
-        ru = ""
+        ru = "Украшенная дубина военного образца, укреплённая металлом, с шипом на верхушке. Ею можно колоть врага или забивать его до покорности."
     }
     // FILE: scripts\items\weapons\named\legend_named_military_warscythe.nut
     // context: legend_named_military_warscythe.create.m.Description
     {
         en = "A heavy cleaver blade on top of a long shaft, used to deliver deep sweeping strikes over some distance. It might be confused for a simple and crude from weapon a layman, but the artisan who crafted this knew how to balance it perfectly."
-        ru = ""
+        ru = "Тяжёлое тесаковое лезвие на длинном древке, предназначенное для глубоких размашистых ударов на некоторой дистанции. Профан может принять её за простое и грубое оружие, но ремесленник, выковавший её, знал, как добиться совершенного баланса."
     }
     // FILE: scripts\items\weapons\named\legend_named_nomad_sling.nut
     // context: legend_named_nomad_sling.create.m.Description
     {
         en = "A reinforced sling on a metal staff of the highest craftsmanship. It features a bigger pouch for heavier rocks, but trades off precision for damage and range. With rocks being everywhere it will never run out of ammunition."
-        ru = ""
+        ru = "Усиленная праща на металлическом древке наилучшей работы. У неё более крупное гнездо для тяжёлых камней, но в жертву точности принесены урон и дальность. Камней вокруг вдоволь, так что она никогда не останется без боеприпасов."
     }
     // FILE: scripts\items\weapons\named\legend_named_northern_sling.nut
     // context: legend_named_northern_sling.create.m.Description
     {
         en = "An exquisite slingstaff for true marksmen. It features a bigger pouch for heavier rocks, but trades off precision for damage and range. With rocks being everywhere it will never run out of ammunition."
-        ru = ""
+        ru = "Изысканная праща-посох для настоящих стрелков. У неё более крупное гнездо для тяжёлых камней, но в жертву точности принесены урон и дальность. Камней вокруг вдоволь, так что она никогда не останется без боеприпасов."
     }
     // FILE: scripts\items\weapons\named\legend_named_orc_axe_2h.nut
     // context: legend_named_orc_axe_2h.create.m.Name
     {
         en = "Unhold Splitter"
-        ru = ""
+        ru = "Троллерез"
     }
     // context: legend_named_orc_axe_2h.create.m.Description
     {
         en = "A huge and sturdy double headed battleaxe too heavy to be used effectively by the average human."
-        ru = ""
+        ru = "Огромная и прочная двусторонняя боевая секира, слишком тяжёлая, чтобы средний человек мог эффективно ею пользоваться."
     }
     // FILE: scripts\items\weapons\named\legend_named_orc_flail_2h.nut
     // context: legend_named_orc_flail_2h.create.m.Name
     {
         en = "Brutal Chain"
-        ru = ""
+        ru = "Жестокая цепь"
     }
     // context: legend_named_orc_flail_2h.create.m.Description
     {
         en = "A massive iron chain with a heavy piece at the end. Too heavy to be used effectively by the average human."
-        ru = ""
+        ru = "Массивная железная цепь с тяжёлым грузом на конце. Слишком тяжёлая, чтобы средний человек мог эффективно ею пользоваться."
     }
     // FILE: scripts\items\weapons\named\legend_named_ranged_flail.nut
     // context: legend_named_ranged_flail.create.m.Description
     {
         en = "A metal weight attached with a short chain to a long pole, the War Flail is a brutal weapon. Deadly enough to fell most men with a good hit to the head, and useful to strike over or around shield cover."
-        ru = ""
+        ru = "Металлический груз, прикреплённый короткой цепью к длинному древку: боевой цеп — жестокое оружие. Достаточно смертоносен, чтобы свалить большинство людей метким ударом по голове, и удобен, чтобы бить поверх щита или в обход него."
     }
     // FILE: scripts\items\weapons\named\legend_named_royal_lance.nut
     // context: legend_named_royal_lance.create.m.Description
     {
         en = "This Spear is especially well-crafted, withstanding the tests of time, and its blade would be worthy of even a noble. Used for thrusting over some distance and keeping the enemy at bay."
-        ru = ""
+        ru = "Это копьё особенно хорошо сработано и выдержало проверку временем, а его наконечник был бы достоин даже знатного человека. Им колют на некотором расстоянии и сдерживают врага."
     }
     // context: legend_named_royal_lance.createRandomName
     {
         // return this.getRandomCharacterName(::Const.Strings.SouthernNamesLast) + "\'s " + this.m.NameList[::Math.rand(0, this.m.NameList.len() - 1)];
         mode = "pattern"
-        en = "<this.getRandomCharacterName(::Const.Strings.SouthernNamesLast)>'s <this.m.NameList[::Math.rand(0, this.m.NameList.len()-1)]>"
-        ru = ""
+        en = "<southerner:str>'s <item:str>"
+        ru = "<item:t> (<southerner>)"
     }
     // context: legend_named_royal_lance.createRandomName
     {
         // return this.getRandomCharacterName(::Const.Strings.NomadChampionStandalone) + "\'s " + this.m.NameList[::Math.rand(0, this.m.NameList.len() - 1)];
         mode = "pattern"
-        en = "<this.getRandomCharacterName(::Const.Strings.NomadChampionStandalone)>'s <this.m.NameList[::Math.rand(0, this.m.NameList.len()-1)]>"
-        ru = ""
+        en = "<nomad:str>'s <item:str>"
+        ru = "<item:t> (<nomad>)"
     }
     // FILE: scripts\items\weapons\named\legend_named_rusty_greatsword.nut
     // context: legend_named_rusty_greatsword.create.m.Description
     {
         en = "This massive and exceptionally well-crafted warblade is built like a cleaver, but has a surprisingly light blade that allows wielding it like a sword."
-        ru = ""
+        ru = "Этот огромный и исключительно хорошо сработанный боевой клинок по форме напоминает тесак, но его лезвие на удивление легко, что позволяет орудовать им как мечом."
     }
     // FILE: scripts\items\weapons\named\legend_named_rusty_serrated_axe.nut
     // context: legend_named_rusty_serrated_axe.create.m.Description
     {
         en = "The rust on this axe could fool you that the blade is dull, but just checking its edge almost cost you your thumb. The serrated teeth can cause horrific wounds, while the axe itself is uniquely suited to decapitations."
-        ru = ""
+        ru = "Ржавчина на этом топоре могла бы обмануть вас, будто лезвие затупилось, но одна лишь проверка кромки едва не стоила вам большого пальца. Зубцы могут наносить ужасные раны, а сам топор как нельзя лучше подходит для обезглавливания."
     }
     // context: legend_named_rusty_serrated_axe.getTooltip.result.push().text
     {
         en = "Has a [color=%negative%]33%[/color] lower threshold to inflict injuries"
-        ru = ""
+        ru = "Имеет на [color=%negative%]33%[/color] более низкий порог для нанесения ранений."
     }
     // FILE: scripts\items\weapons\named\legend_named_rusty_warcleaver.nut
     // context: legend_named_rusty_warcleaver.create.m.Description
     {
         en = "An uncommonly curved blade shape for the warriors of the north, this savage warcleaver is heavy and sturdy. The strange material can decapitate, as well as it can destroy shields."
-        ru = ""
+        ru = "Необычно изогнутый для северных воинов клинок: этот дикарский боевой тесак тяжёл и прочен. Из странного материала им можно как обезглавливать, так и разрушать щиты."
     }
     // FILE: scripts\items\weapons\named\legend_named_sling.nut
     // context: legend_named_sling.create.m.Description
     {
         en = "This sling is reinforced and features a high quality leather pouch. Used to pelt your enemies with rocks. With stones abundant everywhere, it will never run out of ammunition."
-        ru = ""
+        ru = "Эта праща усилена и оснащена кожаным гнездом высокого качества. Ею осыпают врагов камнями. Камней вокруг вдоволь, так что она никогда не останется без боеприпасов."
     }
     // FILE: scripts\items\weapons\named\legend_named_staff_vala.nut
     // context: legend_named_staff_vala.create.m.Description
     {
         en = "A gnarled staff no more, the twisted roots reformed into a beautiful pattern that only the Vala can create."
-        ru = ""
+        ru = "Больше не корявый посох: переплетённые корни сложились в прекрасный узор, который способна создать только вёльва."
     }
     // context: legend_named_staff_vala.getTooltip.result.push().text
     {
         en = "[color=%positive%]+15[/color] Block"
-        ru = ""
+        ru = "[color=%positive%]+15[/color] Блок"
     }
     // FILE: scripts\items\weapons\named\legend_named_swordstaff.nut
     // context: legend_named_swordstaff.create.m.Description
     {
         en = "This Swordstaff is especially well-crafted, and its blade would be worthy of even a noble"
-        ru = ""
+        ru = "Этот меч-посох особенно хорошо сработан, а его клинок был бы достоин даже знатного человека."
     }
     // FILE: scripts\items\weapons\named\legend_named_warhammer.nut
     // context: legend_named_warhammer.create.m.Description
     {
         en = "An ornate iron mastercrafted warhammer that easily destroys armor and breaks bones. "
-        ru = ""
+        ru = "Искусно украшенный железный боевой молот работы мастера, легко разрушающий броню и ломающий кости."
     }
     // FILE: scripts\items\weapons\named\legend_named_zweihander.nut
     // context: legend_named_zweihander.create.m.Description
     {
         en = "This zweihander is a true masterpiece, with a blade that is both flexible and easy to swing, but also delivers devastating blows to whoever is unlucky enough to get in range."
-        ru = ""
+        ru = "Этот цвайхендер — настоящее произведение искусства: его клинок гибок и лёгок во взмахе, но при этом наносит сокрушительные удары всякому, кому не повезло оказаться в пределах досягаемости."
     }
     // FILE: scripts\preload.nut
     // context: priorityScriptFiles
