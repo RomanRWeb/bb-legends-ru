@@ -7582,1762 +7582,1762 @@ local pairs = [
     // context: ::Const.Strings.StaffNames
     {
         en = "Sybil's Walking Stick"
-        ru = ""
+        ru = "Трость Сибиллы"
     }
     // context: ::Const.Strings.StaffNames
     {
         en = "Seeress Staff"
-        ru = ""
+        ru = "Посох провидицы"
     }
     // context: ::Const.Strings.StaffNames
     {
         en = "Rod of Prophets"
-        ru = ""
+        ru = "Жезл пророков"
     }
     // context: ::Const.Strings.StaffNames
     {
         en = "Adorned Staff"
-        ru = ""
+        ru = "Украшенный посох"
     }
     // context: ::Const.Strings.StaffNames
     {
         en = "Cane of the Clairvoyant"
-        ru = ""
+        ru = "Трость ясновидца"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Estoc"
-        ru = ""
+        ru = "Эсток"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Blade"
-        ru = ""
+        ru = "Клинок"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Longblade"
-        ru = ""
+        ru = "Длинный клинок"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Slayer"
-        ru = ""
+        ru = "Убийца"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Vanquisher"
-        ru = ""
+        ru = "Сокрушитель"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Poker"
-        ru = ""
+        ru = "Кочерга"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Defender"
-        ru = ""
+        ru = "Защитник"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Orcslayer"
-        ru = ""
+        ru = "Оркоубийца"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Honor"
-        ru = ""
+        ru = "Честь"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Raiders's Bane"
-        ru = ""
+        ru = "Погибель налётчиков"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Long Reach"
-        ru = ""
+        ru = "Длинный выпад"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Stabber"
-        ru = ""
+        ru = "Кол"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Splinter"
-        ru = ""
+        ru = "Заноза"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Thorn"
-        ru = ""
+        ru = "Шип"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Sting"
-        ru = ""
+        ru = "Жало"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Snickersnee"
-        ru = ""
+        ru = "Тесак"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Bloodletter"
-        ru = ""
+        ru = "Кровопуск"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Oathbreaker"
-        ru = ""
+        ru = "Клятвопреступник"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Venom"
-        ru = ""
+        ru = "Яд"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Cunning"
-        ru = ""
+        ru = "Коварство"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Avenger"
-        ru = ""
+        ru = "Мститель"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Backstabber"
-        ru = ""
+        ru = "Спинорез"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Heartseeker"
-        ru = ""
+        ru = "Сердцеед"
     }
     // context: ::Const.Strings.EstocNames
     {
         en = "Needle"
-        ru = ""
+        ru = "Игла"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Basher"
-        ru = ""
+        ru = "Колотушка"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Smasher"
-        ru = ""
+        ru = "Громила"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Gittern"
-        ru = ""
+        ru = "Гитерн"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Vielle"
-        ru = ""
+        ru = "Виела"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Grater"
-        ru = ""
+        ru = "Тёрка"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Banger"
-        ru = ""
+        ru = "Грохотун"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Paddle"
-        ru = ""
+        ru = "Лопата"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Flat Top"
-        ru = ""
+        ru = "Плоская дека"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Twiddle"
-        ru = ""
+        ru = "Бренчалка"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Plank"
-        ru = ""
+        ru = "Доска"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Oud"
-        ru = ""
+        ru = "Уд"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Pipa"
-        ru = ""
+        ru = "Пипа"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Citole"
-        ru = ""
+        ru = "Цитоль"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Mandore"
-        ru = ""
+        ru = "Мандорра"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Gambus"
-        ru = ""
+        ru = "Гамбус"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Mandoline"
-        ru = ""
+        ru = "Мандолина"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Bouzuki"
-        ru = ""
+        ru = "Бузуки"
     }
     // context: ::Const.Strings.LuteNames
     {
         en = "Pandura"
-        ru = ""
+        ru = "Пандура"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Rockwhisper"
-        ru = ""
+        ru = "Шёпот камня"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Wolfbane"
-        ru = ""
+        ru = "Волчья погибель"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Flockguard"
-        ru = ""
+        ru = "Страж стада"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Crowstrike"
-        ru = ""
+        ru = "Вороний удар"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Northwind"
-        ru = ""
+        ru = "Северный ветер"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Fieldfling"
-        ru = ""
+        ru = "Полевой залп"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Thornwhip"
-        ru = ""
+        ru = "Терновый хлыст"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Hedgeknocker"
-        ru = ""
+        ru = "Изгоробой"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Pebblepelt"
-        ru = ""
+        ru = "Град гальки"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Frostbite Flinger"
-        ru = ""
+        ru = "Метатель стужи"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Shepards Revenge"
-        ru = ""
+        ru = "Месть пастуха"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Whispering Wind"
-        ru = ""
+        ru = "Шепчущий ветер"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Thunderstrike"
-        ru = ""
+        ru = "Громовой удар"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Dragon's Breath"
-        ru = ""
+        ru = "Дыхание дракона"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Ironwind"
-        ru = ""
+        ru = "Железный ветер"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Furyfling"
-        ru = ""
+        ru = "Яростный швырок"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Ragnarock"
-        ru = ""
+        ru = "Рагнарок"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Icevein"
-        ru = ""
+        ru = "Ледяная жила"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Rocketeer"
-        ru = ""
+        ru = "Камнемёт"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Haymaker"
-        ru = ""
+        ru = "Сенокос"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Rustic Rattler"
-        ru = ""
+        ru = "Сельская трещотка"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Peacemaker"
-        ru = ""
+        ru = "Миротворец"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Heavy Rain"
-        ru = ""
+        ru = "Ливень"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Rogues End"
-        ru = ""
+        ru = "Погибель плутов"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Knightbane"
-        ru = ""
+        ru = "Погибель рыцарей"
     }
     // context: ::Const.Strings.SlingNames
     {
         en = "Grimguard"
-        ru = ""
+        ru = "Мрачный страж"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Spinning Death"
-        ru = ""
+        ru = "Кружащая смерть"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Splitters"
-        ru = ""
+        ru = "Дробители"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Whirlwind"
-        ru = ""
+        ru = "Вихрь"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Skullbiter"
-        ru = ""
+        ru = "Черепокус"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Grim Orbit"
-        ru = ""
+        ru = "Мрачная орбита"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Hatchetfall"
-        ru = ""
+        ru = "Топоропад"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Reaper's Reach"
-        ru = ""
+        ru = "Длань Жнеца"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Shatterfang"
-        ru = ""
+        ru = "Клыколом"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Carver's Joy"
-        ru = ""
+        ru = "Радость резчика"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Flying Vengeance"
-        ru = ""
+        ru = "Летящая месть"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Cleaverang"
-        ru = ""
+        ru = "Круготесак"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Fleshpeelers"
-        ru = ""
+        ru = "Свежеватели"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Bloodsails"
-        ru = ""
+        ru = "Кровавые паруса"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Skyfangs"
-        ru = ""
+        ru = "Небесные клыки"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Widow's Kiss"
-        ru = ""
+        ru = "Поцелуй вдовы"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Vulture's Cry"
-        ru = ""
+        ru = "Крик стервятника"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Razor Orbit"
-        ru = ""
+        ru = "Бритвенная орбита"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Hatchetsong"
-        ru = ""
+        ru = "Песнь топора"
     }
     // context: ::Const.Strings.ThrowingAxeNames
     {
         en = "Flysplitters"
-        ru = ""
+        ru = "Мухоруб"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Kiska"
-        ru = ""
+        ru = "Киска"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Malishka"
-        ru = ""
+        ru = "Малышка"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Zaika"
-        ru = ""
+        ru = "Зайка"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Zaya"
-        ru = ""
+        ru = "Зая"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Kroshka"
-        ru = ""
+        ru = "Крошка"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Printsessa"
-        ru = ""
+        ru = "Принцесса"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Dorogaya"
-        ru = ""
+        ru = "Дорогая"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Liybimaya"
-        ru = ""
+        ru = "Любимая"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Krasotka"
-        ru = ""
+        ru = "Красотка"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Solnishko"
-        ru = ""
+        ru = "Солнышко"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Angel"
-        ru = ""
+        ru = "Ангел"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Pchelka"
-        ru = ""
+        ru = "Пчёлка"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Zolotse"
-        ru = ""
+        ru = "Золотце"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Lisichka"
-        ru = ""
+        ru = "Лисичка"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Kukolka"
-        ru = ""
+        ru = "Куколка"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Rodnaya"
-        ru = ""
+        ru = "Родная"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Malenkaya"
-        ru = ""
+        ru = "Маленькая"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Sladkaya"
-        ru = ""
+        ru = "Сладкая"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Misha"
-        ru = ""
+        ru = "Миша"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Mishka"
-        ru = ""
+        ru = "Мишка"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Alexei"
-        ru = ""
+        ru = "Алексей"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Boris"
-        ru = ""
+        ru = "Борис"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Dmitry"
-        ru = ""
+        ru = "Дмитрий"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Ruslan"
-        ru = ""
+        ru = "Руслан"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Makar"
-        ru = ""
+        ru = "Макар"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Pavel"
-        ru = ""
+        ru = "Павел"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Fyodor"
-        ru = ""
+        ru = "Фёдор"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Alina"
-        ru = ""
+        ru = "Алина"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Aliona"
-        ru = ""
+        ru = "Алёна"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Anya"
-        ru = ""
+        ru = "Аня"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Darya"
-        ru = ""
+        ru = "Дарья"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Irina"
-        ru = ""
+        ru = "Ирина"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Faina"
-        ru = ""
+        ru = "Фаина"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Lubov"
-        ru = ""
+        ru = "Любовь"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Masha"
-        ru = ""
+        ru = "Маша"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Olga"
-        ru = ""
+        ru = "Ольга"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Svetlana"
-        ru = ""
+        ru = "Светлана"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Valeriya"
-        ru = ""
+        ru = "Валерия"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Kissel"
-        ru = ""
+        ru = "Кисель"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Sushki"
-        ru = ""
+        ru = "Сушки"
     }
     // context: ::Const.Strings.WarbearNames
     {
         en = "Zefir"
-        ru = ""
+        ru = "Зефир"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Allegra"
-        ru = ""
+        ru = "Аллегра"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Aphrodite"
-        ru = ""
+        ru = "Афродита"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Aries"
-        ru = ""
+        ru = "Ариес"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Athena"
-        ru = ""
+        ru = "Афина"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Avalon"
-        ru = ""
+        ru = "Авалон"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Bellatrix"
-        ru = ""
+        ru = "Беллатриса"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Cato"
-        ru = ""
+        ru = "Катон"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Cleopatra"
-        ru = ""
+        ru = "Клеопатра"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Delphi"
-        ru = ""
+        ru = "Дельфи"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Felix"
-        ru = ""
+        ru = "Феликс"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Gideon"
-        ru = ""
+        ru = "Гедеон"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Hermes"
-        ru = ""
+        ru = "Гермес"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Isidore"
-        ru = ""
+        ru = "Исидор"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Midas"
-        ru = ""
+        ru = "Мидас"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Nikita"
-        ru = ""
+        ru = "Никита"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Niko"
-        ru = ""
+        ru = "Нико"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Xenia"
-        ru = ""
+        ru = "Ксения"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Bragi"
-        ru = ""
+        ru = "Браги"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Freyja"
-        ru = ""
+        ru = "Фрейя"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Freyr"
-        ru = ""
+        ru = "Фрейр"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Aelia"
-        ru = ""
+        ru = "Элия"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Albina"
-        ru = ""
+        ru = "Альбина"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Aquila"
-        ru = ""
+        ru = "Аквила"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Augusta"
-        ru = ""
+        ru = "Августа"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Aurelia"
-        ru = ""
+        ru = "Аврелия"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Balbina"
-        ru = ""
+        ru = "Бальбина"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Caecilia"
-        ru = ""
+        ru = "Цецилия"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Camilla"
-        ru = ""
+        ru = "Камилла"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Cassia"
-        ru = ""
+        ru = "Кассия"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Claudia"
-        ru = ""
+        ru = "Клавдия"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Cornelia"
-        ru = ""
+        ru = "Корнелия"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Decima"
-        ru = ""
+        ru = "Децима"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Domitia"
-        ru = ""
+        ru = "Домиция"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Fabia"
-        ru = ""
+        ru = "Фабия"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Fausta"
-        ru = ""
+        ru = "Фауста"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Herminia"
-        ru = ""
+        ru = "Герминия"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Horatia"
-        ru = ""
+        ru = "Горация"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Livianna"
-        ru = ""
+        ru = "Ливианна"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Marcella"
-        ru = ""
+        ru = "Марцелла"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Martina"
-        ru = ""
+        ru = "Мартина"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Porcius"
-        ru = ""
+        ru = "Порций"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Sabinus"
-        ru = ""
+        ru = "Сабин"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Seneca"
-        ru = ""
+        ru = "Сенека"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Aelius"
-        ru = ""
+        ru = "Элий"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Albanus"
-        ru = ""
+        ru = "Альбан"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Gyb"
-        ru = ""
+        ru = "Гиб"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Tibers"
-        ru = ""
+        ru = "Тиберс"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Mite"
-        ru = ""
+        ru = "Майт"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Belaud"
-        ru = ""
+        ru = "Бело"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Meone"
-        ru = ""
+        ru = "Меоне"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Cruibne"
-        ru = ""
+        ru = "Круибне"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Breone"
-        ru = ""
+        ru = "Бреоне"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Glas"
-        ru = ""
+        ru = "Глас"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Proserpina"
-        ru = ""
+        ru = "Прозерпина"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Vesta"
-        ru = ""
+        ru = "Веста"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Adelasia"
-        ru = ""
+        ru = "Аделазия"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Serena"
-        ru = ""
+        ru = "Серена"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Serafina"
-        ru = ""
+        ru = "Серафина"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Leonora"
-        ru = ""
+        ru = "Леонора"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Volante"
-        ru = ""
+        ru = "Воланте"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Ratcatcher"
-        ru = ""
+        ru = "Крысолов"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Ysabel"
-        ru = ""
+        ru = "Изабель"
     }
     // context: ::Const.Strings.LegendCatNames
     {
         en = "Tomboy"
-        ru = ""
+        ru = "Сорванец"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Beast"
-        ru = ""
+        ru = "Зверь"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Berserker"
-        ru = ""
+        ru = "Берсерк"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Wolf"
-        ru = ""
+        ru = "Волк"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Predator"
-        ru = ""
+        ru = "Хищник"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Hag's Bane"
-        ru = ""
+        ru = "Ведьмина погибель"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Witch's Doom"
-        ru = ""
+        ru = "Погибель ведьмы"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Hag's End"
-        ru = ""
+        ru = "Конец ведьмы"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Curse Lifter"
-        ru = ""
+        ru = "Снимающий проклятие"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Ornament"
-        ru = ""
+        ru = "Украшение"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Ribbon"
-        ru = ""
+        ru = "Лента"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Blazing Dome"
-        ru = ""
+        ru = "Пылающий купол"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Owl"
-        ru = ""
+        ru = "Сова"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Ward"
-        ru = ""
+        ru = "Оберег"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Protector"
-        ru = ""
+        ru = "Защитник"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Sea Raider"
-        ru = ""
+        ru = "Морской налётчик"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Chieftain"
-        ru = ""
+        ru = "Вождь"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Engraving"
-        ru = ""
+        ru = "Гравировка"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Horn"
-        ru = ""
+        ru = "Рог"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Steel Countenance"
-        ru = ""
+        ru = "Стальной лик"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Lizard"
-        ru = ""
+        ru = "Ящерица"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Dragon's Dome"
-        ru = ""
+        ru = "Купол дракона"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Faith"
-        ru = ""
+        ru = "Вера"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Redemption"
-        ru = ""
+        ru = "Искупление"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Penance"
-        ru = ""
+        ru = "Покаяние"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Rapture"
-        ru = ""
+        ru = "Восторг"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Guardian"
-        ru = ""
+        ru = "Хранитель"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Hope"
-        ru = ""
+        ru = "Надежда"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Bulwark"
-        ru = ""
+        ru = "Оплот"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Bastion"
-        ru = ""
+        ru = "Бастион"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Breakers End"
-        ru = ""
+        ru = "Погибель крушителя"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Summit"
-        ru = ""
+        ru = "Вершина"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Wall"
-        ru = ""
+        ru = "Стена"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Halo"
-        ru = ""
+        ru = "Ореол"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Bufo Bufo"
-        ru = ""
+        ru = "Серая жаба"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Treefrog"
-        ru = ""
+        ru = "Древесная лягушка"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Spadefoot"
-        ru = ""
+        ru = "Чесночница"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Newt"
-        ru = ""
+        ru = "Тритон"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Triturus"
-        ru = ""
+        ru = "Тритон"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Ranid"
-        ru = ""
+        ru = "Лягушка"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Play"
-        ru = ""
+        ru = "Игра"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Folly's Friend"
-        ru = ""
+        ru = "Друг глупости"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Fool's Crown"
-        ru = ""
+        ru = "Корона глупца"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Jolly Folly"
-        ru = ""
+        ru = "Весёлая глупость"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Knighthood"
-        ru = ""
+        ru = "Рыцарство"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Golden Crest"
-        ru = ""
+        ru = "Золотой гребень"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Vizier's Pride"
-        ru = ""
+        ru = "Гордость визиря"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Sun Veil"
-        ru = ""
+        ru = "Солнечная вуаль"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Gilder's Pride"
-        ru = ""
+        ru = "Гордость Златоликого"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Silent Shroud"
-        ru = ""
+        ru = "Тихий саван"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Reaper's Mirth"
-        ru = ""
+        ru = "Веселье жнеца"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Dawning Hope"
-        ru = ""
+        ru = "Заря надежды"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Shattered Mirage"
-        ru = ""
+        ru = "Разбитый мираж"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Maker's Mark"
-        ru = ""
+        ru = "Клеймо мастера"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Glutton"
-        ru = ""
+        ru = "Обжора"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "King's Bane"
-        ru = ""
+        ru = "Погибель короля"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Purifier"
-        ru = ""
+        ru = "Очиститель"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Long Grasp"
-        ru = ""
+        ru = "Долгая хватка"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Settlement"
-        ru = ""
+        ru = "Поселение"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Quickening"
-        ru = ""
+        ru = "Ускорение"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Mother's Loss"
-        ru = ""
+        ru = "Утрата матери"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Noble's Demise"
-        ru = ""
+        ru = "Кончина дворянина"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Kingslayer"
-        ru = ""
+        ru = "Цареубийца"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Deathmark"
-        ru = ""
+        ru = "Метка смерти"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Fearblocker"
-        ru = ""
+        ru = "Преграда страху"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Deathgrip"
-        ru = ""
+        ru = "Мёртвая хватка"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Fecundity"
-        ru = ""
+        ru = "Плодовитость"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Sanctity"
-        ru = ""
+        ru = "Святость"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Witch Hammer"
-        ru = ""
+        ru = "Ведьмин молот"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Magnitude"
-        ru = ""
+        ru = "Величие"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Rise"
-        ru = ""
+        ru = "Подъём"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Trinity"
-        ru = ""
+        ru = "Троица"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Diabolica"
-        ru = ""
+        ru = "Дьяволика"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Warthirst"
-        ru = ""
+        ru = "Жажда войны"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Marshall's Cry"
-        ru = ""
+        ru = "Клич маршала"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Hopelessness"
-        ru = ""
+        ru = "Безнадёжность"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Struggle"
-        ru = ""
+        ru = "Борьба"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Umbra"
-        ru = ""
+        ru = "Умбра"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Optimist's Demise"
-        ru = ""
+        ru = "Кончина оптимиста"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Death's Clutch"
-        ru = ""
+        ru = "Хватка смерти"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Purity"
-        ru = ""
+        ru = "Чистота"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Hardpoint"
-        ru = ""
+        ru = "Твёрдый наконечник"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Shattering"
-        ru = ""
+        ru = "Сокрушение"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Alms"
-        ru = ""
+        ru = "Милостыня"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Monolith"
-        ru = ""
+        ru = "Монолит"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Noble's Burden"
-        ru = ""
+        ru = "Бремя дворянина"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Dark Veil"
-        ru = ""
+        ru = "Тёмная вуаль"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Insurmountability"
-        ru = ""
+        ru = "Непреодолимость"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Affliction"
-        ru = ""
+        ru = "Недуг"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Lucem"
-        ru = ""
+        ru = "Люцем"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Martyr's Call"
-        ru = ""
+        ru = "Зов мученика"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Reign"
-        ru = ""
+        ru = "Правление"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Gambler's Pride"
-        ru = ""
+        ru = "Гордость игрока"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Shield"
-        ru = ""
+        ru = "Щит"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "God's Bane"
-        ru = ""
+        ru = "Погибель богов"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Madman's Unitatis"
-        ru = ""
+        ru = "Единство безумца"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Stalwartness"
-        ru = ""
+        ru = "Стойкость"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Mistwalk"
-        ru = ""
+        ru = "Тропа тумана"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Stalk"
-        ru = ""
+        ru = "Стебель"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Mithering Doom"
-        ru = ""
+        ru = "Ворчливая гибель"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Stonewall"
-        ru = ""
+        ru = "Каменная стена"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Setting"
-        ru = ""
+        ru = "Оправа"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Crypt Keeper"
-        ru = ""
+        ru = "Смотритель склепа"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Last Gasp"
-        ru = ""
+        ru = "Последний вздох"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Candor"
-        ru = ""
+        ru = "Откровенность"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Putrefaction"
-        ru = ""
+        ru = "Гниение"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Doloris Capere"
-        ru = ""
+        ru = "Долорис Капере"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Falling"
-        ru = ""
+        ru = "Падение"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Solemn Vow"
-        ru = ""
+        ru = "Торжественный обет"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Deacon's Lament"
-        ru = ""
+        ru = "Плач диакона"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Agilty"
-        ru = ""
+        ru = "Ловкость"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Curse Bringer"
-        ru = ""
+        ru = "Несущий проклятие"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Plague Bringer"
-        ru = ""
+        ru = "Разносчик чумы"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Calm"
-        ru = ""
+        ru = "Спокойствие"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Chalice"
-        ru = ""
+        ru = "Чаша"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Slaying"
-        ru = ""
+        ru = "Убиение"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Deathmarch"
-        ru = ""
+        ru = "Марш смерти"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Bounty"
-        ru = ""
+        ru = "Награда"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Mindfire"
-        ru = ""
+        ru = "Огонь разума"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Swatter"
-        ru = ""
+        ru = "Хлопушка"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Antiquity"
-        ru = ""
+        ru = "Древность"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Wanderlust"
-        ru = ""
+        ru = "Страсть к странствиям"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Riposte"
-        ru = ""
+        ru = "Рипост"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Profit"
-        ru = ""
+        ru = "Прибыль"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Bane"
-        ru = ""
+        ru = "Погибель"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Stone Keep"
-        ru = ""
+        ru = "Каменный донжон"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Fragmentation"
-        ru = ""
+        ru = "Фрагментация"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Dishonour"
-        ru = ""
+        ru = "Бесчестие"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Prowess"
-        ru = ""
+        ru = "Доблесть"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Cataclysm"
-        ru = ""
+        ru = "Катаклизм"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Mind's Cloister"
-        ru = ""
+        ru = "Обитель разума"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Bloat"
-        ru = ""
+        ru = "Вздутие"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Beacon"
-        ru = ""
+        ru = "Маяк"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Temple"
-        ru = ""
+        ru = "Храм"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Chant"
-        ru = ""
+        ru = "Песнь"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Pessimist's Blight"
-        ru = ""
+        ru = "Напасть пессимиста"
     }
     // context: ::Const.Strings.LegendArmorLayers
     {
         en = "Crusader's Redoubt"
-        ru = ""
+        ru = "Оплот крестоносца"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Stechhelm"
-        ru = ""
+        ru = "Штехгельм"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Jinx Helm"
-        ru = ""
+        ru = "Шлем сглаза"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Hunter's Mask"
-        ru = ""
+        ru = "Маска охотника"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Nomad's Crown"
-        ru = ""
+        ru = "Корона кочевника"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Clan Helmet"
-        ru = ""
+        ru = "Шлем клана"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Highland Helm"
-        ru = ""
+        ru = "Нагорный шлем"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Faceguard"
-        ru = ""
+        ru = "Забрало"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Headguard"
-        ru = ""
+        ru = "Головной доспех"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Face of the North"
-        ru = ""
+        ru = "Лик Севера"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Metal Skull"
-        ru = ""
+        ru = "Металлический череп"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Tribal Visage"
-        ru = ""
+        ru = "Племенной лик"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Pillager Gaze"
-        ru = ""
+        ru = "Взгляд мародёра"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Dead Man's Head"
-        ru = ""
+        ru = "Голова мертвеца"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Seance's Skull"
-        ru = ""
+        ru = "Череп медиума"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Gilder's Visage"
-        ru = ""
+        ru = "Лик Златоликого"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Grotesque Masque"
-        ru = ""
+        ru = "Гротескная личина"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Harlequin's Visage"
-        ru = ""
+        ru = "Лик арлекина"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Proctor's Gaze"
-        ru = ""
+        ru = "Взгляд надзирателя"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "All Seeing"
-        ru = ""
+        ru = "Всевидящий"
     }
     // context: ::Const.Strings.LegendHelmetLayers.extend()
     {
         en = "Watchful"
-        ru = ""
+        ru = "Неусыпный"
     }
     // FILE: mod_legends\!!config\legend_alignment.nut
     // context: ::Const.LegendMod.AlignmentNames
@@ -32498,42 +32498,42 @@ local pairs = [
     // context: ::Const.Strings.SouthernSuffix.extend()
     {
         en = "of Splendour"
-        ru = ""
+        ru = "Сияния"
     }
     // context: ::Const.Strings.SouthernSuffix.extend()
     {
         en = "of the Serpent"
-        ru = ""
+        ru = "Змея"
     }
     // context: ::Const.Strings.SouthernSuffix.extend()
     {
         en = "of the Lion"
-        ru = ""
+        ru = "Льва"
     }
     // context: ::Const.Strings.SouthernSuffix.extend()
     {
         en = "of the Bear"
-        ru = ""
+        ru = "Медведя"
     }
     // context: ::Const.Strings.SouthernSuffix.extend()
     {
         en = "of the Eagle"
-        ru = ""
+        ru = "Орла"
     }
     // context: ::Const.Strings.WardogNames.extend()
     {
         en = "Fido"
-        ru = ""
+        ru = "Фидо"
     }
     // context: ::Const.Strings.GreatswordNames.extend()
     {
         en = "Freiheit"
-        ru = ""
+        ru = "Фрайхайт"
     }
     // context: ::Const.Strings.GreatswordNames.extend()
     {
         en = "Sieger"
-        ru = ""
+        ru = "Зигер"
     }
     // FILE: mod_legends\hooks\config\items.nut
     // context: ::Const.Items.addNewItemType()
