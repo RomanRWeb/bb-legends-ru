@@ -49580,28 +49580,23 @@ local pairs = [
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()._screen.start.item.m.Name
     {
         en = "Battle Brother"
-        ru = ""
+        ru = "Боевой брат"
     }
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()._screen.start.List.push().text
-    {
-        // text = "You gain " + item.getName()
-        mode = "pattern"
-        en = "You gain <item.getName()>"
-        ru = ""
-    }
+    // en = "You gain <item.getName()>"  // дубль общего правила 'You gain <item:str>'
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()
     // en = "F"  // идентификатор экрана
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_37.png[/img]A rugged dog such as he would make for a great mascot. The little mutt could definitely boost morale. You order %bro% to feed it some food in the hopes that it'll tag along. %They_bro% goes out with a scrap of leftovers and crouches down.%SPEECH_ON%Good dog.%SPEECH_OFF%The mongrel sniffs the food, then chomps down on it - and the mercenary's hand along with it. The brother jumps back, nestling %their_bro% arm into %their_bro% chest as though %they_bro% might lose it otherwise. The dog, on the other hand, swallows the scrap and then runs off."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_37.png[/img]Такой крепкий пёс стал бы отличным талисманом. Этот мелкий пёс-дворняга уж точно поднял бы боевой дух. Вы велите %bro% покормить его в надежде, что пёс увяжется следом. %bro% выходит с куском объедков и приседает.%SPEECH_ON%Хороший пёс.%SPEECH_OFF%Дворняга обнюхивает еду, а потом впивается в неё — и заодно в руку наёмника. Наёмник отскакивает назад, прижимая руку к груди так, словно иначе может её лишиться. Пёс же проглатывает объедок и убегает прочь."
     }
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()
     // en = "G"  // идентификатор экрана
     // context: adopt_wardog_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_27.png[/img]You ask %houndmaster% the houndmaster if %they_houndmaster% can try and 'woo' this dog. %They_houndmaster% nods and steps toward it. The wild mongrel's ears go from pinned to pointed. Crouched, the houndmaster slowly edges %their_houndmaster% way toward the beast. %They_houndmaster% keeps %their_houndmaster% hand out with a piece of meat in the palm. Hunger overcomes heedfulness and the dog sniffs its way ever closer to the houndmaster's hand. The dog tongues it out of %their_houndmaster% palm and chows down. The dog trainer feeds him another bite. %They_houndmaster% scruffs him up and finds the sweet spot behind his ears. Looking back, %houndmaster% nods.%SPEECH_ON%Aye, it's an agreeable beast and will be easily trained.%SPEECH_OFF%That's great. You ask if it can fight. The houndmaster purses %their_houndmaster% lips.%SPEECH_ON%A dog is akin to a man. If it can breathe, it can fight.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_27.png[/img]Вы спрашиваете %houndmaster%, псаря, не может ли он попробовать 'приручить' этого пса. Тот кивает и шагает к собаке. Уши дикого дворняги приподнимаются. Присев, псарь медленно подбирается к зверю, держа руку с куском мяса на ладони. Голод берёт верх над осторожностью, и пёс, обнюхивая, подходит всё ближе к руке псаря. Он слизывает мясо с ладони и с жадностью съедает. Дрессировщик даёт ему ещё кусок, хватает за шкирку и находит заветное местечко за ушами. Оглянувшись, %houndmaster% кивает.%SPEECH_ON%Ага, покладистый зверь, легко поддастся дрессировке.%SPEECH_OFF%Отлично. Вы спрашиваете, умеет ли он драться. Псарь поджимает губы.%SPEECH_ON%Пёс сродни человеку. Если он дышит, значит, может драться.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\aging_swordmaster_event.nut
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()
@@ -49611,26 +49606,26 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_17.png[/img]You find %swordmaster% struggling to set %themselves_swordmaster% down on a tree stump. As %they_swordmaster% gingerly lowers, you see %their_swordmaster% legs quaking as though they can barely bend at all. %They_swordmaster% lets out a long sigh after %they_swordmaster% takes %their_swordmaster% seat. %Their_swordmaster% sword is beside %them_swordmaster%. It is younger than the hands that own it, a replacement of a replacement of a replacement. %They_swordmaster% shows no fondness for it, but when %they_swordmaster% touches it you sense there is a reflection in the very idea of a sword, of how a %person_swordmaster% lengthens %themselves_swordmaster% with it, and how %they_swordmaster% shortens others by its very blade. You turn to leave, hoping to give the swordmaster time to %themselves_swordmaster%, but %they_swordmaster% notices your departure and calls out.%SPEECH_ON%Hey there, captain. Didn\'t mean for you to see that.%SPEECH_OFF%";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_17.png[/img]You find %swordmaster% struggling to set %themselves_swordmaster% down on a tree stump. As %they_swordmaster% gingerly lowers, you see %their_swordmaster% legs quaking as though they can barely bend at all. %They_swordmaster% lets out a long sigh after %they_swordmaster% takes %their_swordmaster% seat. %Their_swordmaster% sword is beside %them_swordmaster%. It is younger than the hands that own it, a replacement of a replacement of a replacement. %They_swordmaster% shows no fondness for it, but when %they_swordmaster% touches it you sense there is a reflection in the very idea of a sword, of how a %person_swordmaster% lengthens %themselves_swordmaster% with it, and how %they_swordmaster% shortens others by its very blade. You turn to leave, hoping to give the swordmaster time to %themselves_swordmaster%, but %they_swordmaster% notices your departure and calls out.%SPEECH_ON%Hey there, captain. Didn't mean for you to see that.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_17.png[/img]Вы застаёте %swordmaster% за тем, как он с трудом усаживается на пень. Пока он осторожно опускается, вы видите, как у него дрожат ноги, словно они почти не сгибаются. Он тяжело вздыхает, наконец усевшись. Рядом с ним лежит его меч. Он моложе рук, что им владеют, — замена замены замены. Он не выказывает к нему привязанности, но когда касается меча, вы чувствуете, что в самой идее клинка есть отражение того, как человек продлевает себя им и как этот же клинок укорачивает других. Вы поворачиваетесь, чтобы уйти, надеясь дать мастеру меча время побыть наедине с собой, но он замечает, что вы уходите, и окликает вас.%SPEECH_ON%Эй, капитан. Я не хотел, чтобы вы это видели.%SPEECH_OFF%"
     }
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()
     // en = "B"  // идентификатор экрана
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_17.png[/img]%They_swordmaster% leans back, rubbing one of %their_swordmaster% knees with a calloused hand. A bit of wind throws %their_swordmaster% tufts of greyed hair around.%SPEECH_ON%Old. That's how I'm doing. And I don't mean my age. By the years, I've been old for a while now. I mean I'm old in the bones. I suppose I get by on reputation a lot more than skills these days.%SPEECH_OFF%You immediately disagree, telling %them_swordmaster% that %they're_swordmaster% one of the deadliest %people_swordmaster% you've ever met.%SPEECH_ON%Save the niceties for the others, captain. My vision's going. You probably don't want to hear that, but it is. My lead foot doesn't step like it used to. The knee clicks, seizes up. One day that is going to cost me. My off-hand has no feeling.%SPEECH_OFF%The swordmaster clenches and unclenches his free-hand."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_17.png[/img]Он откидывается назад, потирая одно колено мозолистой рукой. Порыв ветра ворошит седые пряди у него на голове.%SPEECH_ON%Старость. Вот как у меня дела. И я говорю не о возрасте. По годам я давно уже старик. Я имею в виду, что стар до мозга костей. Полагаю, теперь я выезжаю на репутации куда больше, чем на умениях.%SPEECH_OFF%Вы тут же возражаете, говоря, что он один из самых смертоносных людей, которых вы когда-либо встречали.%SPEECH_ON%Оставьте любезности для других, капитан. Зрение меня подводит. Вам, наверное, неприятно это слышать, но это так. Моя передняя нога ступает уже не так, как раньше. Колено щёлкает, клинит. Однажды это мне дорого обойдётся. Свободная рука ничего не чувствует.%SPEECH_OFF%Мастер меча сжимает и разжимает свободную кисть."
     }
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()
     // en = "C"  // идентификатор экрана
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_17.png[/img]%SPEECH_ON%Nothing. I suppose the nerves are dying. And sometimes I forget things. I don't mean where I left my boots, either. I forget if there is someone standing behind me or not. My sense of my surroundings, my real blade, has been dulled. For all my speed and instinct it was time that has crept upon me, slow and steady, with no heat nor cold to give it away, it simply was and is and will be. I always thought I'd be bested by another swordsman. Someone of talent. But I suppose I was too good for that.%SPEECH_OFF%The swordmaster grins playfully. You ask if %they_swordmaster% fears a death with no honor.%SPEECH_ON%I realized a long time ago that, when you become someone of my reputation, any route to death is going to be a disappointing one. They'll write it in the books how someone below my stature slew the great swordmaster. It's hogwash. If you want the truth I'll tell ya. I fear what I know is coming. That my body will betray me in the last moments. With time at its side, my body is what is going to kill me. The knee will lock, the grip will loosen, the shoulder will weaken. I don't fear death. I was too good for death, so death'll have to wait. My body is going to kill me first, then death can have what's left, the sorry blackened sod. The writers and historians? Piss on 'em. If I wanted eternal glory I would've fought an army by myself.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_17.png[/img]%SPEECH_ON%Ничего. Полагаю, нервы отмирают. И иногда я забываю вещи. И я имею в виду не то, где оставил сапоги. Я забываю, стоит ли кто-нибудь у меня за спиной или нет. Моё чувство окружающего, мой настоящий клинок, притупилось. При всей моей скорости и чутье именно время подкралось ко мне — медленно и неумолимо, без жары и холода, которые могли бы его выдать; оно просто было, есть и будет. Я всегда думал, что меня одолеет другой мечник. Кто-то талантливый. Но, видимо, я был слишком хорош для этого.%SPEECH_OFF%Мастер меча озорно ухмыляется. Вы спрашиваете, страшит ли его смерть без чести.%SPEECH_ON%Я давно понял: когда достигаешь такой репутации, как моя, любой путь к смерти будет разочарованием. В книгах напишут, как кто-то не моего масштаба убил великого мастера меча. Чушь собачья. Если хочешь правду, скажу. Я боюсь того, что знаю наперёд. Того, что моё тело предаст меня в последний миг. Со временем на его стороне именно тело меня и убьёт. Колено заклинит, хватка ослабнет, плечо откажет. Я не смерти боюсь. Я был слишком хорош для смерти, так что ей придётся подождать. Сначала меня убьёт тело, а уж потом смерть получит то, что останется, — жалкий почерневший огрызок. Писаки и историки? Плевать на них. Если бы я хотел вечной славы, я бы в одиночку сразился с армией.%SPEECH_OFF%"
     }
     // context: aging_swordmaster_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_17.png[/img]You hear the old swordmaster sigh as you move away. Keeping up with the rest of the company, it seems, has become a battle in and of itself for %them_swordmaster%."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_17.png[/img]Вы слышите, как старый мастер меча вздыхает, когда вы отходите. Похоже, угнаться за остальной компанией стало для него битвой сам по себе."
     }
     // FILE: mod_legends\hooks\events\events\aging_swordmaster_paycut_event.nut
     // context: aging_swordmaster_paycut_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -49638,7 +49633,7 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_17.png[/img]%swordmaster% enters your tent. You wave %them_swordmaster% to the chair across your table. %They_swordmaster% sits so slowly and feebly that you fear %them_swordmaster% standing back up will take twice as long. The %person_swordmaster% clasps %their_swordmaster% hands together and elbows %their_swordmaster% arms onto the table, grunting and shifting, finding little comfort even in doing nothing at all. %Their_swordmaster% lips are dry, %their_swordmaster% face withered. Liver spots mottle %their_swordmaster% head and even the hairs about %their_swordmaster% nose and ears are grey.\n\n You always have time for %swordmaster% so you ask what it is %they_swordmaster% wishes to speak about.%SPEECH_ON%This might sound peculiar coming from a blade for hire, but I think it needs saying anyway, and it\'d make me sleep better at night. I\'ll be forward with you: I am not the %person_swordmaster% you hired so long ago. You know that. I know that. Some of the men know it, but they\'re respectful as good men are.%SPEECH_OFF%You agree, but don\'t nod. Instead, you ask what the %person_swordmaster% is getting at.%SPEECH_ON%I wish to lower my wage. Now don\'t be saying no, you don\'t have to bullshit me. I\'ll take a cut. Money\'s never been an issue anyhow. Those crowns could be used to help arm the men or even pay them better. God knows a young man could always use an extra crown or two.%SPEECH_OFF%Before you say another word, the %person_swordmaster% springs to %their_swordmaster% feet with surprising speed. %They_swordmaster% nods and grins playfully before yelling loudly.%SPEECH_ON%I agree with your decision, good sir. I could use a paycut!%SPEECH_OFF%You laugh as the %person_swordmaster% leaves your tent almost as soon as %they_swordmaster%\'d come in.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_17.png[/img]%swordmaster% enters your tent. You wave %them_swordmaster% to the chair across your table. %They_swordmaster% sits so slowly and feebly that you fear %them_swordmaster% standing back up will take twice as long. The %person_swordmaster% clasps %their_swordmaster% hands together and elbows %their_swordmaster% arms onto the table, grunting and shifting, finding little comfort even in doing nothing at all. %Their_swordmaster% lips are dry, %their_swordmaster% face withered. Liver spots mottle %their_swordmaster% head and even the hairs about %their_swordmaster% nose and ears are grey.\n\n You always have time for %swordmaster% so you ask what it is %they_swordmaster% wishes to speak about.%SPEECH_ON%This might sound peculiar coming from a blade for hire, but I think it needs saying anyway, and it'd make me sleep better at night. I'll be forward with you: I am not the %person_swordmaster% you hired so long ago. You know that. I know that. Some of the men know it, but they're respectful as good men are.%SPEECH_OFF%You agree, but don't nod. Instead, you ask what the %person_swordmaster% is getting at.%SPEECH_ON%I wish to lower my wage. Now don't be saying no, you don't have to bullshit me. I'll take a cut. Money's never been an issue anyhow. Those crowns could be used to help arm the men or even pay them better. God knows a young man could always use an extra crown or two.%SPEECH_OFF%Before you say another word, the %person_swordmaster% springs to %their_swordmaster% feet with surprising speed. %They_swordmaster% nods and grins playfully before yelling loudly.%SPEECH_ON%I agree with your decision, good sir. I could use a paycut!%SPEECH_OFF%You laugh as the %person_swordmaster% leaves your tent almost as soon as %they_swordmaster%'d come in."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_17.png[/img]%swordmaster% входит в вашу палатку. Вы указываете ему на стул по другую сторону стола. Он садится так медленно и немощно, что вы боитесь: чтобы снова встать, ему понадобится вдвое больше времени. Он сцепляет руки и ставит локти на стол, кряхтя и ёрзая, не находя удобства даже в том, чтобы просто ничего не делать. Губы у него сухие, лицо увядшее. Старческие пятна покрывают голову, и даже волоски в носу и ушах седые.\n\n У вас всегда найдётся время для %swordmaster%, поэтому вы спрашиваете, о чём он хочет поговорить.%SPEECH_ON%Может прозвучать странно из уст наёмного клинка, но я считаю, что это всё равно нужно сказать, и мне будет спокойнее спаться по ночам. Скажу прямо: я уже не тот, кого вы наняли так давно. Вы это знаете. Я это знаю. Некоторые из людей тоже знают, но они уважительны, как и подобает хорошим людям.%SPEECH_OFF%Вы соглашаетесь, но не киваете. Вместо этого спрашиваете, к чему он клонит.%SPEECH_ON%Я хочу снизить своё жалованье. Ну же, не отказывайте, меня не нужно обманывать. Я согласен на урезание. Деньги для меня никогда не были проблемой. Эти кроны можно пустить на оружие для людей или даже платить им больше. Бог свидетель, молодому человеку всегда пригодятся лишняя-другая крона.%SPEECH_OFF%Не успеваете вы сказать ещё слово, как он с удивительной прытью вскакивает на ноги. Он кивает и озорно ухмыляется, прежде чем заорать во весь голос.%SPEECH_ON%Согласен с вашим решением, добрый сударь! Мне не помешает урезать жалованье!%SPEECH_OFF%Вы смеётесь, пока он выходит из палатки едва ли не так же быстро, как вошёл."
     }
     // FILE: mod_legends\hooks\events\events\aging_swordmaster_preview_event.nut
     // context: aging_swordmaster_preview_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -49646,55 +49641,55 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_17.png[/img]You find %swordmaster% sitting on a stump. %They're_swordmaster% looking out at the land.%SPEECH_ON%You know, I\'ve realized something as an old %person_swordmaster% who has operated far too long in this business of killing. I\'m so much wiser these days. I\'ve come to know so much, so much that I now know what I don\'t know. And I look back and think, I was such a dummy back in my youth. Then I thought, what of all the men I\'ve slain, stopping their mortal coil when it was young and so ready to spring?%SPEECH_OFF%You take a seat and shrug. %They_swordmaster% continues.%SPEECH_ON%What I\'ve realized is that I\'m a killer of wisdom. That I took a lot of old men out of this world, and with them went so much learning and knowledge. There\'s so many worlds out there that I destroyed. Worlds where those men lived and went on living and did the great things they knew not was in them. Had the first man I fought slew me down, how many lives would he have saved? How much wisdom would have been spared? I\'m sorry, I don\'t mean to drone on.%SPEECH_OFF%The %person_swordmaster% stands, patting %their_swordmaster% wobbly legs. You grab %their_swordmaster% arm.%SPEECH_ON%Have you considered that you may have also saved worlds? That some of those men you\'ve slain could have lived on to be horrible monsters?%SPEECH_OFF%%They_swordmaster% smiles, but you know %they're_swordmaster% already thought that through and doesn\'t wish to disturb you with the answer. %They_swordmaster% simply nods before going off to join the rest of the company.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_17.png[/img]You find %swordmaster% sitting on a stump. %They're_swordmaster% looking out at the land.%SPEECH_ON%You know, I've realized something as an old %person_swordmaster% who has operated far too long in this business of killing. I'm so much wiser these days. I've come to know so much, so much that I now know what I don't know. And I look back and think, I was such a dummy back in my youth. Then I thought, what of all the men I've slain, stopping their mortal coil when it was young and so ready to spring?%SPEECH_OFF%You take a seat and shrug. %They_swordmaster% continues.%SPEECH_ON%What I've realized is that I'm a killer of wisdom. That I took a lot of old men out of this world, and with them went so much learning and knowledge. There's so many worlds out there that I destroyed. Worlds where those men lived and went on living and did the great things they knew not was in them. Had the first man I fought slew me down, how many lives would he have saved? How much wisdom would have been spared? I'm sorry, I don't mean to drone on.%SPEECH_OFF%The %person_swordmaster% stands, patting %their_swordmaster% wobbly legs. You grab %their_swordmaster% arm.%SPEECH_ON%Have you considered that you may have also saved worlds? That some of those men you've slain could have lived on to be horrible monsters?%SPEECH_OFF%%They_swordmaster% smiles, but you know %they're_swordmaster% already thought that through and doesn't wish to disturb you with the answer. %They_swordmaster% simply nods before going off to join the rest of the company."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_17.png[/img]Вы находите %swordmaster% сидящим на пне. Он созерцает окрестные земли.%SPEECH_ON%Знаете, я кое-что понял, будучи стариком, слишком долго промышлявшим этим ремеслом убийства. Теперь я куда мудрее. Я познал так много, так много, что теперь знаю, чего не знаю. И я оглядываюсь назад и думаю: каким же я был дураком в молодости. А потом подумал: что же со всеми теми мужчинами, которых я убил, оборвав их жизненный путь, когда они были ещё молоды и так готовы были расцвести?%SPEECH_OFF%Вы присаживаетесь и пожимаете плечами. Он продолжает.%SPEECH_ON%Я понял, что я — убийца мудрости. Я забрал из этого мира множество стариков, а вместе с ними ушли столько знаний и учёности. Сколько миров я разрушил! Миры, где эти люди жили, продолжали жить и совершали бы великие дела, о которых даже не подозревали. Если бы первый человек, с которым я сразился, убил меня, сколько жизней он спас бы? Сколько мудрости уцелело бы? Простите, я не хочу вас утомлять.%SPEECH_OFF%Старик встаёт, похлопывая себя по дрожащим ногам. Вы берёте его под руку.%SPEECH_ON%А вы не думали, что могли спасти миры? Что некоторые из убитых вами людей могли бы жить дальше и стать ужасными чудовищами?%SPEECH_OFF%Он улыбается, но вы знаете, что он уже давно всё обдумал и не хочет смущать вас ответом. Он просто кивает и уходит к остальной компании."
     }
     // FILE: mod_legends\hooks\events\events\all_naked_event.nut
     // context: all_naked_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_16.png[/img]Marching along, you spot a fellow traveler who leans forward and then back and then forward again, all the while his hand knowing not whether to shield the sun or peel away to let himself be blinded. He shakes his head and spits.%SPEECH_ON%I'd heard word of you folks. Buncha trouserless folk in a land of evil, like some devil's little joke sprung to life. The hell are you?%SPEECH_OFF%You shrug and tell the man that, so far, you've no issue with taking on your troubles sans leather or plate or cloth of loin. Again, the traveler shakes his head and spits.%SPEECH_ON%Farkin' hell. A warrior in battle with nothing on him is more naked than the day he'd done been born! I s'pose the irony is that if we - and I mean anybody-we - come find ya dead in the fields, then we'll probably dress ya better for the grave than you dress yourself now. Which shan't be hard, seeing as how you've dressed yourself none at all.%SPEECH_OFF%With a bit of a wave, you thank the traveler for his kind words before continuing your merry march."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_16.png[/img]Шагая по дороге, вы замечаете попутчика, который наклоняется вперёд, потом назад, потом снова вперёд, а его рука всё никак не решит — прикрыть глаза от солнца или опуститься и позволить ему ослепить себя. Он качает головой и сплёвывает.%SPEECH_ON%Слыхал я о вашей братии. Кучка людишек без порток в земле зла, вроде шуточки дьявола, ожившей наяву. Какого чёрта вы вообще такое?%SPEECH_OFF%Вы пожимаете плечами и говорите ему, что пока что не видите беды в том, чтобы справляться с трудностями без кожи, лат и набедренной повязки. Попутчик снова качает головой и сплёвывает.%SPEECH_ON%Чтоб мне провалиться. Воин в бою, на котором ничего нет, более голый, чем в тот день, когда он на свет родился! Вот ведь ирония: если мы — да любой, в общем-то, — найдём тебя мёртвым в поле, то, пожалуй, оденем тебя в могилу лучше, чем ты одеваешься сейчас. А это будет не так уж трудно, раз ты вообще не одет.%SPEECH_OFF%Вы слегка машете рукой, благодарите попутчика за добрые слова и продолжаете свой весёлый марш."
     }
     // FILE: mod_legends\hooks\events\events\apprentice_learns_event.nut
     // context: apprentice_learns_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]The apprentice %apprentice% has apparently become a ward to %teacher%. The swordmaster, while long in the tooth, seems quite eager to help the young one become a better fighter. The apprentice uses a real sword, the swordmaster but a wooden one. It is in this rather large difference of chosen weaponry that the swordmaster displays the usefulness of positioning, finding openings, and getting out of the way of danger.\n\nEven in old age the master twirls and whirls, becoming impossible for the apprentice to hit. In one particularly brilliant trick, the swordmaster senses an incoming strike, so closes distance with the apprentice and steps on their foot. When the apprentice tilts back to create space, the foot does not follow. The sudden imbalance brings the trainee tumbling to the ground, then looks up to find a wooden sword prodding the neck.\n\nYou find the apprentice patting the dirt off pretty often, at least the young one is always getting up for more. Let's just say the apprentice is improving one splinter at a time."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Похоже, ученик %apprentice% стал подопечным %teacher%. Мастер меча, хоть и в летах, явно горит желанием помочь юнцу стать лучшим бойцом. Ученик держит настоящий меч, а мастер — деревянный. И именно на этой довольно большой разнице в выбранном оружии мастер показывает пользу правильной стойки, поиска брешей и умения уходить от опасности.\n\nДаже в старости мастер крутится и вертится так, что ученик не может по нему попасть. В одном особенно блестящем трюке мастер чует приближающийся удар, сокращает дистанцию и наступает ученику на ногу. Когда тот отклоняется назад, чтобы выиграть пространство, нога не следует за ним. Внезапная потеря равновесия отправляет подопечного на землю, а подняв глаза, он видит деревянный меч, упирающийся ему в шею.\n\nВы часто застаёте ученика отряхивающим с себя грязь, но хотя бы молодой всегда встаёт за новой порцией. Скажем так: ученик совершенствуется по занозе за раз."
     }
     // context: apprentice_learns_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%teacher% the unretired soldier has taking a liking to %apprentice%. You find the two practicing their craft whenever possible. The old grunt believes in the value of the offensive, showing the apprentice how to turn a blade, axe, or mace in such a manner that it inflicts the most damage. Unfortunately, they are using the company dining equipment to set up little dolls to beat up. The young one has certainly made a mess of those pots and pans in continuous pursuit of being a better fighter."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%teacher%, вернувшийся на службу солдат, похоже, привязался к %apprentice%. Вы то и дело застаёте обоих за отработкой мастерства. Старый вояка верит в силу натиска и показывает ученику, как разворачивать клинок, топор или булаву так, чтобы нанести наибольший урон. К сожалению, вместо мишеней они используют походную утварь отряда, сооружая из неё маленьких чучелок. Юнец определённо превратил те кастрюли и сковородки в хлам в своём непрестанном стремлении стать лучшим бойцом."
     }
     // context: apprentice_learns_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]It appears as though %teacher% the ol' sellsword has a little bird following around: young %apprentice%. Now in the company of mercenaries, the apprentice must want to learn from those with plenty of experience on the road earning blood money. While they train, you notice that the sellsword puts most of the emphasis on exercising one's body. Being faster than your opponent and outlasting are just as important as putting a blade through the brainbox. The earnest apprentice seems increasingly sturdy, earning some sense of vigor you did not notice before."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Похоже, у старого наёмника %teacher% завелась пташка, которая повсюду за ним следует: юный %apprentice%. Теперь, в компании наёмников, ученик наверняка хочет перенять опыт у тех, кто много лет добывал кровавые деньги на дорогах. Пока они упражняются, вы замечаете, что наёмник делает упор прежде всего на тренировку тела. Быть быстрее противника и перетерпеть его так же важно, как и пронзить его черепушку клинком. Усердный ученик, кажется, становится всё крепче и обретает какую-то новую бодрость, которой вы раньше не замечали."
     }
     // context: apprentice_learns_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]A couple of times now you've caught %apprentice% watching %teacher% from a distance. The young apprentice seems rather enraptured by the hedge knight's brute violence. After a few days, the knight relents, asking the apprentice to come and have a chat. You know not what they say, but now you've noticed they have been training together. The hedge knight is not a kind trainer, either. Beats the young one frequently to toughen them up. At first, the apprentice flinches before every strike, but now you see a little more resolve in the face of such towering adversity. The hedge knight is also showing the how to kill fast and efficiently. Little mind is paid to defense in these talks you overhear, but who needs to defend themselves from a dead opponent?"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Пару раз вы уже заставали %apprentice% наблюдающим за %teacher% издалека. Юный ученик, кажется, прямо-таки заворожён грубой силой безземельного рыцаря. Через несколько дней рыцарь смягчается и просит ученика подойти поговорить. Вы не знаете, о чём они беседуют, но теперь замечаете, что они тренируются вместе. И рыцарь вовсе не ласковый наставник: он часто бьёт юнца, чтобы закалить его. Поначалу ученик вздрагивает перед каждым ударом, но теперь вы видите в нём больше стойкости перед лицом столь грозных трудностей. Безземельный рыцарь также показывает ему, как убивать быстро и эффективно. В этих разговорах, что вы подслушиваете, обороне уделяется мало внимания — но кому нужно защищаться от мёртвого противника?"
     }
     // FILE: mod_legends\hooks\events\events\archery_stunt_event.nut
     // context: archery_stunt_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]Something of a commotion draws you from your tent. The company are sitting on a few stumps or on the ground, eagerly watching something in the distance. With squinting eyes, you spot %clown% and %archer% doing something odd. An apple rests on one mercenary's head, while the other is walking away - a bow in hand.\n\nYou ask %otherguy% what is going on, who explains that the two are going to try some sort of stunt or trick that involves shooting a piece of fruit off a person's head. Shocked, you exclaim that's not safe at all, to which the mercenary grins and explains that is the point."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Какой-то переполох выманивает вас из палатки. Компания расселась на нескольких пнях и прямо на земле, с жадным любопытством глазея куда-то вдаль. Прищурившись, вы замечаете %clown% и %archer%, творящих что-то странное. На голове одного наёмника лежит яблоко, а другой отходит в сторону с луком в руке.\n\nВы спрашиваете %otherguy%, что происходит, и тот объясняет, что эти двое собираются исполнить трюк — сбить стрелой фрукт с головы человека. В ужасе вы восклицаете, что это вовсе не безопасно, на что наёмник ухмыляется и отвечает, что в этом-то и суть."
     }
     // context: archery_stunt_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]You mull the situation over. The company look to you, expecting a stoppage, but instead you take a seat amongst them. This spurs a brief cheer from the crowd which quickly quiets to hushed whispers as %clown% and %archer% get ready.%SPEECH_ON%Make sure to hit the apple!%SPEECH_OFF%One comrade shouts. Laughter ripples through the group.%SPEECH_ON%From that distance %clown_short%'s nose kinda looks like an apple to me.%SPEECH_OFF%More laughter, but it is ever nervous as the stunt is about to unfold."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]Вы обдумываете ситуацию. Компания смотрит на вас, ожидая, что вы это прекратите, но вместо этого вы усаживаетесь среди них. Это вызывает короткий одобрительный гул, который быстро стихает до приглушённого шёпота, пока %clown% и %archer% готовятся.%SPEECH_ON%Смотри не промахнись по яблоку!%SPEECH_OFF%Кричит кто-то из товарищей. По группе прокатывается смех.%SPEECH_ON%С такого расстояния нос %clown_short% мне прямо-таки яблоком кажется.%SPEECH_OFF%Снова смех, но всё более нервный, ведь трюк вот-вот начнётся."
     }
     // context: archery_stunt_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]%archer% angles shoulders to %clown% and draws the bow, the silhouette forming a crescent of wood, string, and arm. You can't see %clown%'s face, but you assume eyes are closed. The shot is released. It zips. It disappears. %clown% rocks backward, clutching at their face. This isn't looking good. The mercenary screams. The crowd oohs. %archer% slowly lowers the bow and looks at it as though it is at fault.\n\n Eventually, %clown% is carried past you, a shaft of an arrow sticking out of their head. Another comrade lingers behind, quietly eating an apple in the wake of the chaos."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]%archer% поворачивает плечи к %clown% и натягивает лук; его силуэт образует полумесяц из дерева, тетивы и руки. Лица %clown% не видно, но вы полагаете, что глаза закрыты. Выстрел. Свист. Стрела исчезает. %clown% откидывается назад, хватаясь за лицо. Дело плохо. Наёмник кричит. Толпа ахает. %archer% медленно опускает лук и смотрит на него так, словно тот виноват.\n\n В конце концов %clown% проносят мимо вас, а из головы торчит древко стрелы. Ещё один товарищ задерживается позади, молча жуя яблоко среди учинённого хаоса."
     }
     // context: archery_stunt_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]The company cheer as you give an affirming nod. You take a seat amongst them as %archer% and %clown% get ready, the former nocking an arrow while the latter balances an apple atop their head. When the fruit is good and steady, the archer draws back the bow, forming but a silhouette of arm, wood, and string, a crescent of determination while aiming downfield. The company are exchanging bets on whether or not the archer misses. You want to look away, but the spectacle truly is too much.\n\n A great gasp follows the arrow's release, as though some ominous event long foretold had finally happened. Mercenaries reel back in their seats, wincing and gritting their teeth. The apple is shot off %clown%'s head, fruit and arrow spinning away. After a brief silence, the company erupts in cheers. %clown% takes a bow, while %archer% slackens draw and looks a bit relieved."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]Компания ликует, когда вы одобрительно киваете. Вы усаживаетесь среди них, пока %archer% и %clown% готовятся: первый вкладывает стрелу, второй водружает яблоко себе на голову. Когда фрукт лежит надёжно и неподвижно, лучник отводит тетиву, превращаясь в силуэт из руки, дерева и струны — полумесяц решимости, целящийся вдаль. В компании заключают пари, промахнётся ли лучник. Вам хочется отвернуться, но зрелище поистине неодолимо.\n\n За спуском стрелы следует громкий вздох, словно наконец свершилось давно предсказанное зловещее событие. Наёмники откидываются на своих местах, морщась и стискивая зубы. Яблоко сбито с головы %clown%, фрукт и стрела кружатся в полёте. После короткой тишины компания взрывается криками восторга. %clown% раскланивается, а %archer% ослабляет тетиву с заметным облегчением."
     }
     // FILE: mod_legends\hooks\events\events\bad_curse_event.nut
     // context: bad_curse_event.o.create.s.Text
@@ -49702,35 +49697,35 @@ local pairs = [
         // s.Text = "[img]gfx/ui/events/event_05.png[/img]%superstitious% enters your tent with hat in hand. The rim of it turns round and round in their fingers as though plucking feathers from it. Even though you haven\'t said a word the %superstitious% \'s head nods furiously, with eyes darting around as if looking for the words to say.\n\nYou put your quill pen down and ask what the issue is. Licking lips, %superstitious%  nods again and begins to explain the predicament. The words come fast, but the general gist of it seems to be that a local witch has cursed %superstitious% to be incapable of some sexual exploit, as it were.\n\nYou shake your head and ask what it is the witch wants and %superstitious% says %payment% crowns, lest the curse be for life.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_05.png[/img]%superstitious% enters your tent with hat in hand. The rim of it turns round and round in their fingers as though plucking feathers from it. Even though you haven't said a word the %superstitious% 's head nods furiously, with eyes darting around as if looking for the words to say.\n\nYou put your quill pen down and ask what the issue is. Licking lips, %superstitious%  nods again and begins to explain the predicament. The words come fast, but the general gist of it seems to be that a local witch has cursed %superstitious% to be incapable of some sexual exploit, as it were.\n\nYou shake your head and ask what it is the witch wants and %superstitious% says %payment% crowns, lest the curse be for life."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%superstitious% входит в вашу палатку, вертя шляпу в руках. Поля шляпы крутятся между пальцами, словно из них выщипывают перья. Хотя вы не сказали ни слова, голова %superstitious% яростно кивает, а глаза бегают по сторонам, будто ищут нужные слова.\n\nВы откладываете перо и спрашиваете, в чём дело. Облизнув губы, %superstitious% снова кивает и начинает объяснять беду. Слова летят быстро, но суть, похоже, в том, что местная ведьма прокляла %superstitious%, лишив способности к неким плотским утехам, так сказать.\n\nВы качаете головой и спрашиваете, чего хочет ведьма, и %superstitious% говорит: %payment% крон, иначе проклятие останется на всю жизнь."
     }
     // context: bad_curse_event.o.create.s.Text
     {
         // s.Text = "[img]gfx/ui/events/event_05.png[/img]Thumb and finger pinching your eyes shut, you wonder if maybe this wasn\'t the life for you. Killing\'s easy, but this? Whatever. You throw your hands up and get out of your chair to retrieve a satchel of crowns. The superstitious mercenary totters up on toe tips.%SPEECH_ON%Please count it out! It mustn\'t be a crown short!%SPEECH_OFF%You begrudgingly set the satchel on the table and begin counting. Once the appropriate number is had, you shuffle it into a purse and toss it to %superstitious%, who bows, thanking you and your mercy. You wave the sellsword off to quickly get the whole incident out of your tent.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_05.png[/img]Thumb and finger pinching your eyes shut, you wonder if maybe this wasn't the life for you. Killing's easy, but this? Whatever. You throw your hands up and get out of your chair to retrieve a satchel of crowns. The superstitious mercenary totters up on toe tips.%SPEECH_ON%Please count it out! It mustn't be a crown short!%SPEECH_OFF%You begrudgingly set the satchel on the table and begin counting. Once the appropriate number is had, you shuffle it into a purse and toss it to %superstitious%, who bows, thanking you and your mercy. You wave the sellsword off to quickly get the whole incident out of your tent."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Большим и указательным пальцем прикрыв глаза, вы думаете: может, это не та жизнь, что вам нужна? Убивать легко, но вот это? Да ну его. Вы вскидываете руки и встаёте со стула, чтобы достать мешок с кронами. Суеверный наёмник приподнимается на цыпочках.%SPEECH_ON%Пересчитайте, пожалуйста! Чтобы ни одной кроны не недосчитаться!%SPEECH_OFF%Вы с неохотой ставите мешок на стол и начинаете считать. Отсчитав нужную сумму, вы ссыпаете её в кошель и бросаете %superstitious%. Вам кланяются и благодарят за милость. Вы отмахиваетесь, торопя наёмника поскорее убрать всю эту историю из вашей палатки."
     }
     // context: bad_curse_event.o.create.s.Text
     {
         // s.Text = "[img]gfx/ui/events/event_05.png[/img]You further muddy %superstitious%\'s poor countenance with some bad news: you\'re not paying any witch anything.%SPEECH_ON%A few farcical words from some strange woman in the woods is no basis for an exchange of business. What you\'ve heard is a tramp\'s attempt to get at you, mercenary. You cannot listen to such tripe, especially a tramp\'s tripe for a tramp\'s tripe is always in pursuit of one\'s coin.%SPEECH_OFF%None of these words help %superstitious% who quickly runs out of the tent, perhaps in pursuit of another mercenary who will give a loan.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_05.png[/img]You further muddy %superstitious%'s poor countenance with some bad news: you're not paying any witch anything.%SPEECH_ON%A few farcical words from some strange woman in the woods is no basis for an exchange of business. What you've heard is a tramp's attempt to get at you, mercenary. You cannot listen to such tripe, especially a tramp's tripe for a tramp's tripe is always in pursuit of one's coin.%SPEECH_OFF%None of these words help %superstitious% who quickly runs out of the tent, perhaps in pursuit of another mercenary who will give a loan."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Вы ещё больше омрачаете и без того жалкий вид %superstitious% дурной новостью: вы не собираетесь платить никакой ведьме.%SPEECH_ON%Несколько вздорных слов какой-то странной бабы в лесу — ещё не повод для деловой сделки. То, что вы слышали, — попытка бродяжки добраться до вашего кошелька, наёмник. Нельзя слушать подобную чушь, тем более бредни бродяжки, ибо бредни бродяжки всегда гонятся за вашей монетой.%SPEECH_OFF%Ни одно из этих слов не помогает: %superstitious% быстро выбегает из палатки — возможно, на поиски другого наёмника, готового дать взаймы."
     }
     // context: bad_curse_event.o.create.s.Text
     {
         // s.Text = "[img]gfx/ui/events/event_05.png[/img]Wondering if maybe %monk% could help, you go and fetch the holy figure.\n\n %monk% is happy to lend a hand, for the old gods are always at war with the evils of witchcraft and other sorcery. Before an incoming long monologue about this old god or that one, you dip away and send in %superstitious%. For a few minutes, there is peace and quiet in your tent. But you know it can\'t last, for you are like someone beneath a rockslide, awaiting the tumbling stone with their name on it.\n\n However, %superstitious% doesn\'t return. After a few minutes more you realize there still hasn\'t been a disruptive entrance. In fact, the absence altogether has you on edge, as though silence itself might be haranguing. You leave the tent to find the holy one and so-called cursed one deep in religious talks. Smiling, you return to your tent. If there\'s one thing the holy are best at, it\'s maintaining a sense of tranquility.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_05.png[/img]Wondering if maybe %monk% could help, you go and fetch the holy figure.\n\n %monk% is happy to lend a hand, for the old gods are always at war with the evils of witchcraft and other sorcery. Before an incoming long monologue about this old god or that one, you dip away and send in %superstitious%. For a few minutes, there is peace and quiet in your tent. But you know it can't last, for you are like someone beneath a rockslide, awaiting the tumbling stone with their name on it.\n\n However, %superstitious% doesn't return. After a few minutes more you realize there still hasn't been a disruptive entrance. In fact, the absence altogether has you on edge, as though silence itself might be haranguing. You leave the tent to find the holy one and so-called cursed one deep in religious talks. Smiling, you return to your tent. If there's one thing the holy are best at, it's maintaining a sense of tranquility."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Размышляя, не поможет ли %monk%, вы отправляетесь за святой особой.\n\n %monk% с радостью берётся помочь, ибо старые боги вечно воюют со злом колдовства и прочего чародейства. Не дожидаясь долгого монолога о том или ином древнем боге, вы ускользаете и запускаете в палатку %superstitious%. Несколько минут в палатке царит мир и покой. Но вы знаете, что так не может длиться вечно: вы словно стоите под осыпающимся склоном и ждёте камня, на котором высечено ваше имя.\n\n Однако %superstitious% не возвращается. Проходит ещё несколько минут, а шумного вторжения всё нет. Более того, это отсутствие вас тревожит, словно само молчание принялось читать вам нотации. Вы выходите из палатки и находите святую особу и так называемую жертву проклятия в глубокой религиозной беседе. Улыбнувшись, вы возвращаетесь в палатку. Если святые в чём и хороши, так это в умении сохранять спокойствие."
     }
     // context: bad_curse_event.o.create.s.Text
     {
         // s.Text = "[img]gfx/ui/events/event_05.png[/img]You snap your fingers, suddenly remembering %sorcerer%, the so-called sorceror. Wanting to not spend another minute being a part of this bizarre affair, you refer %superstitious% to the sorcerer who is quick to leave, but unfortunately returns a few minutes later, explaining that %sorcerer% has removed the curse.%SPEECH_ON%All I had to do was...%SPEECH_OFF%You hold your hand up, stopping the story right where it be. When asked if you want to hear the rest of it, you give a firm no.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_05.png[/img]You snap your fingers, suddenly remembering %sorcerer%, the so-called sorceror. Wanting to not spend another minute being a part of this bizarre affair, you refer %superstitious% to the sorcerer who is quick to leave, but unfortunately returns a few minutes later, explaining that %sorcerer% has removed the curse.%SPEECH_ON%All I had to do was...%SPEECH_OFF%You hold your hand up, stopping the story right where it be. When asked if you want to hear the rest of it, you give a firm no."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Вы щёлкаете пальцами, внезапно вспомнив про %sorcerer%, так называемого чародея. Не желая провести в этой бредовой истории ещё хоть минуту, вы направляете %superstitious% к чародею. %superstitious% поспешно уходит, но, к несчастью, через несколько минут возвращается и сообщает, что %sorcerer% снял проклятие.%SPEECH_ON%Мне всего лишь пришлось...%SPEECH_OFF%Вы поднимаете руку, обрывая рассказ на полуслове. На вопрос, хотите ли выслушать остальное, твёрдо отвечаете: нет."
     }
     // FILE: mod_legends\hooks\events\events\bad_omen_event.nut
     // context: bad_omen_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -49738,20 +49733,20 @@ local pairs = [
         // _screen.Text = "{[img]gfx/ui/events/event_12.png[/img]Cries whip through the party like the howls of the wind. There is not an enemy in sight so you\'ve no idea what is causing this. You walk the ranks to find %superstitious% practically sobbing on the ground. %They_superstitious% is clutching %their_superstitious% chest with one hand while the other points to the sky, the finger shaking in pointed fear. %otherguy% explains that the %person_superstitious% saw a great blaze of fire cross by the stars. Apparently this pathetic fool takes it for an omen and, of course, it isn\'t a good one. Whatever it is, it isn\'t going to get you where you need to be so you order the sellswords to march. | [img]gfx/ui/events/event_12.png[/img] Shadows begin to fold in and on themselves in strange ways. You turn around to see the sun darkening, a great rim of black moving over it. Soon there is no sun at all. %superstitious% cries out that the end times are coming, but before %their_superstitious% wailing can find a grip on the rest of your mercenaries, the great shade unveils the sun once more and there is light again as though nothing happened at all. You tell the pathetic fool to get to %their_superstitious% feet. You\'ve places to march and tears sure as hell won\'t get you there. | [img]gfx/ui/events/event_11.png[/img] %superstitious% is poking %their_superstitious% sword into a warren when %they_superstitious% suddenly cries out. %They_superstitious% leaps away from the rabbit hole and screams that there is a two headed bunny within. Apparently this is a bad omen of things to come. All you can think is that two heads just means more meat for the stew. | [img]gfx/ui/events/event_11.png[/img]You pass beneath a tree whose branches are occupied by both a black cat and an albino crow. %superstitious% cries at the sight of it, saying that this is surely a sign of the end times. Why yes, of course it is. These things are never a sign of good things, right? Yeesh. | [img]gfx/ui/events/event_11.png[/img] You come across a deer skull. At first it means nothing to you, but %superstitious% picks it up with earnest. Muted dust pours out of the cavity as %they_superstitious% turns it this way and that. Hands trembling, %they_superstitious% throws the head out of %their_superstitious% hands. It clatters hollow against the ground, tumbling over onto where the horns should be. The scared %person_superstitious% claims that a soothsayer once told %them_superstitious% that %they_superstitious% would come across a skull such as this.\n\nThere are many skulls out here, you argue, because things have a tendency to die. Your words do nothing for the %person_superstitious% as %they_superstitious% slowly, and nervously, shuffles back into the marching rank. | [img]gfx/ui/events/event_11.png[/img] Marching along, a few of the men take up a game of finding shapes in the clouds. They banter back and forth about dogs and fat women and even of home, but the fun takes a wild turn when %superstitious% sees one odd-shaped cloud that brings %them_superstitious% to %their_superstitious% knees. %They_superstitious% cries out that it is a bad omen, this cloud, and that doom will soon be upon the company. Thankfully, the fear does not grip the rest of the company who, instead of trembling, soon start bickering over whether or not the cloud is truly representative of %randombrother%\'s impressive endowment.}";
         mode = "pattern"
         en = "{[img]gfx/ui/events/event_12.png[/img]Cries whip through the party like the howls of the wind. There is not an enemy in sight so you've no idea what is causing this. You walk the ranks to find %superstitious% practically sobbing on the ground. %They_superstitious% is clutching %their_superstitious% chest with one hand while the other points to the sky, the finger shaking in pointed fear. %otherguy% explains that the %person_superstitious% saw a great blaze of fire cross by the stars. Apparently this pathetic fool takes it for an omen and, of course, it isn't a good one. Whatever it is, it isn't going to get you where you need to be so you order the sellswords to march. | [img]gfx/ui/events/event_12.png[/img] Shadows begin to fold in and on themselves in strange ways. You turn around to see the sun darkening, a great rim of black moving over it. Soon there is no sun at all. %superstitious% cries out that the end times are coming, but before %their_superstitious% wailing can find a grip on the rest of your mercenaries, the great shade unveils the sun once more and there is light again as though nothing happened at all. You tell the pathetic fool to get to %their_superstitious% feet. You've places to march and tears sure as hell won't get you there. | [img]gfx/ui/events/event_11.png[/img] %superstitious% is poking %their_superstitious% sword into a warren when %they_superstitious% suddenly cries out. %They_superstitious% leaps away from the rabbit hole and screams that there is a two headed bunny within. Apparently this is a bad omen of things to come. All you can think is that two heads just means more meat for the stew. | [img]gfx/ui/events/event_11.png[/img]You pass beneath a tree whose branches are occupied by both a black cat and an albino crow. %superstitious% cries at the sight of it, saying that this is surely a sign of the end times. Why yes, of course it is. These things are never a sign of good things, right? Yeesh. | [img]gfx/ui/events/event_11.png[/img] You come across a deer skull. At first it means nothing to you, but %superstitious% picks it up with earnest. Muted dust pours out of the cavity as %they_superstitious% turns it this way and that. Hands trembling, %they_superstitious% throws the head out of %their_superstitious% hands. It clatters hollow against the ground, tumbling over onto where the horns should be. The scared %person_superstitious% claims that a soothsayer once told %them_superstitious% that %they_superstitious% would come across a skull such as this.\n\nThere are many skulls out here, you argue, because things have a tendency to die. Your words do nothing for the %person_superstitious% as %they_superstitious% slowly, and nervously, shuffles back into the marching rank. | [img]gfx/ui/events/event_11.png[/img] Marching along, a few of the men take up a game of finding shapes in the clouds. They banter back and forth about dogs and fat women and even of home, but the fun takes a wild turn when %superstitious% sees one odd-shaped cloud that brings %them_superstitious% to %their_superstitious% knees. %They_superstitious% cries out that it is a bad omen, this cloud, and that doom will soon be upon the company. Thankfully, the fear does not grip the rest of the company who, instead of trembling, soon start bickering over whether or not the cloud is truly representative of %randombrother%'s impressive endowment.}"
-        ru = ""
+        ru = "{[img]gfx/ui/events/event_12.png[/img]Крики проносятся по отряду, словно завывания ветра. Врагов поблизости не видно, так что вы понятия не имеете, что к чему. Вы проходите по рядам и находите %superstitious% на земле — буквально в слезах. Одна рука прижата к груди, другая указывает на небо, и палец дрожит от страха. %otherguy% объясняет, что по звёздам пронёсся огромный сполох огня. По-видимому, этот жалкий дурак принимает его за знамение — и, разумеется, не за доброе. Как бы то ни было, это не доведёт вас куда нужно, поэтому вы велите наёмникам шагать дальше. | [img]gfx/ui/events/event_12.png[/img] Тени начинают изгибаться и заворачиваться на себя странным образом. Вы оборачиваетесь и видите, как солнце темнеет: по нему ползёт огромный чёрный обод. Вскоре солнца не остаётся вовсе. %superstitious% вопит, что наступает конец времён, но прежде чем причитания успевают заразить остальных ваших наёмников, огромная тень вновь открывает солнце, и свет возвращается, словно ничего не случилось. Вы велите жалкому дураку подняться на ноги. Вам нужно идти дальше, а слезы, чёрт побери, вас туда не доведут. | [img]gfx/ui/events/event_11.png[/img] %superstitious% тычет мечом в кроличью нору, как вдруг вскрикивает. %superstitious% отскакивает от норы и кричит, что внутри сидит двуглавый кролик. По-видимому, это дурное знамение грядущего. А вы думаете только о том, что две головы — это просто больше мяса для похлёбки. | [img]gfx/ui/events/event_11.png[/img]Вы проходите под деревом, на ветвях которого сидят разом чёрная кошка и ворон-альбинос. При виде этого %superstitious% вскрикивает, заявляя, что это уж точно знак конца времён. Да, конечно, разумеется. Такие вещи никогда не сулят ничего доброго, правда? Ужас. | [img]gfx/ui/events/event_11.png[/img] Вам попадается олений череп. Сначала вам нет до него дела, но %superstitious% поднимает его с серьёзным видом. Из полости высыпается сухая пыль, пока череп поворачивают так и этак. Руки дрожат, и %superstitious% отбрасывает голову прочь. Она пусто стучит о землю и катится туда, где должны быть рога. Перепугавшись, %superstitious% уверяет, что один прорицатель как-то предсказал встретить такой вот череп.\n\nЗдесь полно черепов, возражаете вы, потому что всё вокруг имеет обыкновение умирать. Слова ваши ничуть не помогают: %superstitious% медленно и нервно возвращается в марширующий строй. | [img]gfx/ui/events/event_11.png[/img] На марше несколько человек заводят игру: высматривают фигуры в облаках. Они перебрасываются шутками про собак, толстых баб и даже про дом, но веселье резко оборачивается, когда %superstitious% видит одно облако причудливой формы и падает на колени. Кричит, что это облако — дурное знамение и что беда скоро обрушится на компанию. К счастью, страх не охватывает остальных: вместо того чтобы дрожать, они вскоре начинают спорить, действительно ли это облако так уж точно изображает внушительное мужское достоинство %randombrother%.}"
     }
     // FILE: mod_legends\hooks\events\events\ball_on_roof_event.nut
     // context: ball_on_roof_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]You send %otherbrother% to try and retrieve the ball. Using %otherother% as a stepstool, %they_other% launches %themselves_other% onto the roof and gets the toy. The boy is ecstatic and the smile on his face warms even the most cynical of your mercenaries."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_97.png[/img]Вы посылаете %otherbrother% попытаться достать мяч. Используя %otherother% как подставку, %otherbrother% взбирается на крышу и достаёт игрушку. Мальчишка вне себя от счастья, и улыбка на его лице согревает даже самых циничных ваших наёмников."
     }
     // context: ball_on_roof_event.o.create.::Legends.Screens.hook()
     // en = "Bad"  // идентификатор экрана
     // context: ball_on_roof_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]You send %otherbrother% to try and retrieve the ball. %They_other% climbs the tree and jumps across a branch to land atop the roof. Mission complete, %they_other% tosses the ball to the kid. Unfortunately, the boy lets go of the tree branch to try and catch it. He slips off the branch and falls a good fifteen feet to the earth. The wallop of his landing has the whole company cringing. When you check on him he isn't moving and his back has taken a new shape. %otherother% yells at the idiot still standing in shock on the roof.%SPEECH_ON%What the hell were you thinking? Holy shit, %person_other%!%SPEECH_OFF%The mercenary climbs down off the roof. %They_other% looks at the kid and then nervously looks around.%SPEECH_ON%Well he, uh, he's got the ball. Let's get the hell out of here. Our... our work here is done.%SPEECH_OFF%What a goatfuck of a situation. You and the company quickly leave the scene before the parents get back."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_97.png[/img]Вы посылаете %otherbrother% попытаться достать мяч. Тот карабкается на дерево и прыгает с ветки на крышу. Миссия выполнена: %otherbrother% бросает мяч мальчишке. К несчастью, мальчик отпускает ветку, чтобы поймать его. Он соскальзывает с ветки и падает с добрых пяти метров на землю. От грохота приземления вся компания морщится. Когда вы подбегаете к нему, он не шевелится, а его спина приняла новую форму. %otherother% орёт на идиота, всё ещё стоящего в шоке на крыше.%SPEECH_ON%Ты какого чёрта задумал? Твою мать, придурок!%SPEECH_OFF%Наёмник спускается с крыши. Он смотрит на мальчишку, затем нервно озирается.%SPEECH_ON%Ну, он... у него зато мяч. Убираемся отсюда к чёртовой матери. Наша... наша работа здесь закончена.%SPEECH_OFF%Ну и дерьмовая ситуация. Вы с компанией поспешно покидаете место, пока не вернулись родители."
     }
     // context: ball_on_roof_event.o.create.::Legends.Screens.hook()
     // en = "Surefooted"  // идентификатор экрана
@@ -49760,69 +49755,69 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_97.png[/img]%surefooted% clears %their_surefooted% throat and steps forward.%SPEECH_ON%I\'ll be your hero, kid.%SPEECH_OFF%%They_surefooted% opens %their_surefooted% arms and the kid jumps down into them. The boy is set aside and the sellsword points a finger to the earth.%SPEECH_ON%Stay down here.%SPEECH_OFF%The surefooted mercenary easily clambers up the tree and jumps over to the roof. %They_surefooted% picks the ball up and spins it on a finger before %they_surefooted% pirouettes off the eave like a tornado, landing right on %their_surefooted% toes with catlike grace. The boy claps excitedly and takes the toy and even the most cynical of mercenaries in the company are warmed by his happiness.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_97.png[/img]%surefooted% clears %their_surefooted% throat and steps forward.%SPEECH_ON%I'll be your hero, kid.%SPEECH_OFF%%They_surefooted% opens %their_surefooted% arms and the kid jumps down into them. The boy is set aside and the sellsword points a finger to the earth.%SPEECH_ON%Stay down here.%SPEECH_OFF%The surefooted mercenary easily clambers up the tree and jumps over to the roof. %They_surefooted% picks the ball up and spins it on a finger before %they_surefooted% pirouettes off the eave like a tornado, landing right on %their_surefooted% toes with catlike grace. The boy claps excitedly and takes the toy and even the most cynical of mercenaries in the company are warmed by his happiness."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_97.png[/img]%surefooted% прочищает горло и выходит вперёд.%SPEECH_ON%Я буду твоим героем, малыш.%SPEECH_OFF%%surefooted% разводит руки, и мальчишка прыгает в них. %surefooted% ставит мальчика на землю и указывает пальцем вниз.%SPEECH_ON%Оставайся здесь внизу.%SPEECH_OFF%Этот ловкий наёмник без труда взбирается на дерево и перепрыгивает на крышу. %surefooted% подхватывает мяч, крутит его на пальце, а затем пируэтом слетает с карниза, словно смерч, и приземляется точно на носки с кошачьей грацией. Мальчишка восторженно хлопает в ладоши и забирает игрушку, и даже самые циничные наёмники компании теплеют от его радости."
     }
     // FILE: mod_legends\hooks\events\events\bastard_assassin_event.nut
     // context: bastard_assassin_event.o.create.s.Options.Text
     {
         en = "Take care you bastard."
-        ru = ""
+        ru = "Береги себя, ублюдок."
     }
     // context: bastard_assassin_event.o.create.s.Options.getResult.::Legends.addFallen()
     {
         en = "Left to claim their birthright"
-        ru = ""
+        ru = "Ушёл требовать наследство по праву рождения"
     }
     // context: bastard_assassin_event.o.create.s.start.::Legends.Traits.grant().List.push().text
     {
         // text = _event.m.Bastard.getName() + " is now loyal"
         mode = "pattern"
-        en = "<_event.m.Bastard.getName()> is now loyal"
-        ru = ""
+        en = "<bastard:str> is now loyal"
+        ru = "<bastard> теперь верен"
     }
     // context: bastard_assassin_event.o.create.s.start._event.m.Bastard.improveMood()
     {
         en = "You risked your life for him"
-        ru = ""
+        ru = "Вы рисковали жизнью ради него"
     }
     // context: bastard_assassin_event.o.create.s.start.bro.improveMood()
     {
         en = "You risked your life for the men"
-        ru = ""
+        ru = "Вы рисковали жизнью ради товарищей"
     }
     // FILE: mod_legends\hooks\events\events\beggar_begs_event.nut
     // context: beggar_begs_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]{As you take stock of the inventory, you can't help but notice %beggar% lingering in your peripheral. Sighing, you finally turn to the %formerbeggar% and ask what %they_beggar% wants. Like the poorest of the poor %they_beggar% holds a hand out, asking if maybe you could spare a few crowns. | With practiced theatrics, %beggar% approaches you and lets loose a long tale of troubles and squabbles and empty bottles. The %formerbeggar% is down on %their_beggar% luck, apparently, and just needs a few extra crowns to get by. | %otherguy% tells you that %beggar% is going around the camp asking for crowns. Apparently the %formerbeggar% just needs a little more, expressing a longwinded sob story to anyone who'll listen. Hearing this news, you go to see the %person_beggar% yourself but before you can even get a word out the %person_beggar% lets loose %their_beggar% long narrative. Finished, %they_beggar% looks you in the eye, trying to gauge whether or not you'll give %them_beggar% something. | Apparently %beggar% the former beggar needs some help. %They_beggar%'s come to you, begging for a few crowns to help %them_beggar% get by. The %person_beggar% looks like %they_beggar%'s in a poor state, but %they_beggar%'s had plenty of practice of actually being poor so it's hard to tell if %they_beggar%'s being honest or not.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Пересчитывая припасы, вы не можете не заметить, как %beggar% маячит на краю поля зрения. Вздохнув, вы наконец поворачиваетесь к %formerbeggar% и спрашиваете, что нужно. %beggar% протягивает руку, как последний бедняк, и спрашивает, не найдётся ли у вас пары крон. | С отработанной театральностью %beggar% подходит к вам и разражается долгой историей о бедах, ссорах и пустых бутылках. По-видимому, %formerbeggar% не везёт, и нужно лишь несколько лишних крон, чтобы свести концы с концами. | %otherguy% рассказывает, что %beggar% ходит по лагерю и просит крон. Судя по всему, %formerbeggar% нужно лишь немного больше, и жалостливая история льётся без конца для всякого, кто готов слушать. Услышав это, вы идёте повидать %beggar% лично, но не успеваете и слова сказать, как %beggar% пускается в долгий рассказ. Закончив, %beggar% смотрит вам в глаза, пытаясь понять, дадите ли вы что-нибудь. | По-видимому, %beggar%, из бывших нищих, нуждается в помощи. %beggar% приходит к вам, выпрашивая несколько крон, чтобы свести концы с концами. Выглядит %beggar% жалко, но за плечами %beggar% столько практики настоящей бедности, что трудно понять, говорит ли %beggar% правду.}"
     }
     // context: beggar_begs_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]{You tell the %justbeggar% you'll cross %their_beggar% hands with a sword if %they_beggar% doesn't get back to work. The %person_beggar% shrugs and pretty much does as told. That was easier than expected. | The %justbeggar%'s shoulders sag as you tell %them_beggar% to get back to work. You feel a little bad, but then remember that's how they get ya.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Вы говорите %justbeggar%, что мечом отучите протягивать руки, если работа не начнётся снова. В ответ — лишь пожатие плеч, и всё делается как велено. Оказалось проще, чем ожидалось. | Стоит вам велеть %justbeggar% вернуться к работе, как плечи сразу опускаются. Вам становится немного совестно, но затем вы вспоминаете, что именно так из вас и тянут деньги.}"
     }
     // context: beggar_begs_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]{The %justbeggar% takes the crowns and with a smile gets right back to work. | Tired of %their_beggar% games, you give the %justbeggar% a few crowns and tell %them_beggar% to get back to work. %They_beggar% bows and thanks you and, surprisingly, actually gets back to work.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Кроны достаются %justbeggar%, и с улыбкой работа сразу возобновляется. | Устав от этих игр, вы даёте %justbeggar% несколько крон и велите вернуться к работе. Вам кланяются, благодарят и, что удивительно, действительно возвращаются к работе.}"
     }
     // context: beggar_begs_event.o.onPrepareVariables.beggar
     {
         // local beggar = this.m.Beggar.getGender() == 0 ? "former beggar" : "widow";
         en = "former beggar"
-        ru = ""
+        ru = "бывшему нищему"
     }
     // context: beggar_begs_event.o.onPrepareVariables.beggar
     {
         // local beggar = this.m.Beggar.getGender() == 0 ? "former beggar" : "widow";
         en = "widow"
-        ru = ""
+        ru = "вдове"
     }
     // context: beggar_begs_event.o.onPrepareVariables.justBeggar
     {
         // local justBeggar = this.m.Beggar.getGender() == 0 ? "beggar" : "widow";
         en = "beggar"
-        ru = ""
+        ru = "нищему"
     }
     // context: beggar_begs_event.o.onPrepareVariables._vars.push()
     // en = "justbeggar"  // внутренний ключ
@@ -49832,12 +49827,12 @@ local pairs = [
     // context: bowyer_crafts_masterwork_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%bowyer% the bowyer comes to you with a bit of request: %they_bowyer% wishes to build a weapon for the ages. Apparently, the %person_bowyer% has been attempting to build a bow of legendary qualities for many years, but now that %they_bowyer% has been on the road %they_bowyer%'s picked up a few things to fill in the gaps of knowledge. Truly, %they_bowyer% believes %they_bowyer% can get it right this time. All %they_bowyer% needs is a few resources to help procure the elements needed to construct it. A sum of 500 crowns is what %they_bowyer% humbly requests, and the quality wood you carry."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%bowyer%, флетчер, приходит к вам с небольшой просьбой: хочется изготовить оружие на века. По-видимому, %bowyer% уже много лет пытается сделать лук легендарных качеств, но дорога позволила подхватить кое-какие знания и восполнить пробелы. Поистине, %bowyer% верит, что на этот раз всё получится. Всё, что нужно, — немного ресурсов, чтобы добыть материалы для изготовления. Смиренно запрошены 500 крон и хорошая древесина, которую вы несёте."
     }
     // context: bowyer_crafts_masterwork_event.o.create.s.Options[0].Text
     {
         en = "Build me a bow of legends!"
-        ru = ""
+        ru = "Сделай мне лук легенд!"
     }
     // context: bowyer_crafts_masterwork_event.o.create.s.Options[0].getResult
     // en = "BA"  // внутренний ключ
@@ -49845,77 +49840,77 @@ local pairs = [
     {
         // text = "You lose " + item.getName()
         mode = "pattern"
-        en = "You lose <item.getName()>"
-        ru = ""
+        en = "You lose <item:str>"
+        ru = "Вы теряете <item>"
     }
     // context: bowyer_crafts_masterwork_event.o.create.s.start.item.m.Name
     {
         // item.m.Name = _event.m.Bowyer.getNameOnly() + "\'s " + item.m.Name;
         mode = "pattern"
-        en = "<_event.m.Bowyer.getNameOnly()>'s <item.m.Name>"
-        ru = ""
+        en = "<bowyer:str>'s <name:str>"
+        ru = "<name> (<bowyer>)"
     }
     // context: bowyer_crafts_masterwork_event.o.create.s.start._event.m.Bowyer.improveMood()
     {
         en = "Created a masterwork"
-        ru = ""
+        ru = "Создал шедевр"
     }
     // context: bowyer_crafts_masterwork_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]Is this thing a wild experiment? The wood cricks and cracks when bent, the string frizzes and goes wiry every time you draw it back, and you swear you saw a termite poking its head out of the shaft. Every tested arrow goes haywire, skirting this way or that, anywhere but its supposed target.\n\nYou ease the bowyer's pain by blaming yourself for how inaccurate the weapon is, but %otherguy1% and %otherguy2% both give it a try and come to even worse results. The bowyer eventually shuffles off, cradling %their_bowyer% construction in %their_bowyer% arms before tossing it onto the stockpile of weapons where you'd wish it'd look just like any other bow, but its obscene ugliness makes it stick out like a hot coal on a haystack. Surely no man will be accidentally wielding that thing!"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Это вообще что, дикий эксперимент? Дерево скрипит и трескается при сгибе, тетива лохматится и становится как проволока при каждом натяжении, а вы готовы поклясться, что видели, как из древка высунул голову термит. Каждая опробованная стрела сходит с ума, виляя то в одну, то в другую сторону, куда угодно, только не в предполагаемую цель.\n\nВы смягчаете флетчеру горечь, виня себя в том, что оружие такое неточное, но %otherguy1% и %otherguy2% тоже пробуют его и добиваются ещё худших результатов. В конце концов флетчер уходит, шаркая ногами и баюкая своё творение в руках, а затем швыряет его в кучу оружия. Вы бы хотели, чтобы оно выглядело как любой другой лук, но его отвратительное уродство выделяет его, словно раскалённый уголь в стоге сена. Уж наверняка никто случайно не возьмёт в руки эту штуку!"
     }
     // context: bowyer_crafts_masterwork_event.o.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]{This isn't the bow you expected, but it is an amazing creation. Your bowyer and inventor collaborated to make a minaturised crossbow that is attached to the wrist. It is light and easy to carry along side your main weapon without impeding weapon usage, but it has less damage than a regular crossbow. A curious invention that may enable some interesting tactics, and if nothing else will net a fair price in the market. You congratulate the bowyer.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Это не тот лук, которого вы ждали, но творение вышло потрясающим. Ваш флетчер и изобретатель совместно изготовили уменьшенный арбалет, крепящийся на запястье. Он лёгкий и удобный, его можно носить вместе с основным оружием, не мешая им пользоваться, но урон у него меньше, чем у обычного арбалета. Любопытное изобретение, способное открыть интересные тактики, а уж в крайнем случае за него дадут честную цену на рынке. Вы поздравляете флетчера.}"
     }
     // context: bowyer_crafts_masterwork_event.o.create.m.Screens.push().Options.Text
     {
         en = "A masterwork!"
-        ru = ""
+        ru = "Шедевр!"
     }
     // FILE: mod_legends\hooks\events\events\brawler_teaches_event.nut
     // context: brawler_teaches_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]A shadow crosses over you from behind. When you look back, %brawler% is standing there with a rather distant look in %their_brawler% eyes. %They_brawler% cracks %their_brawler% knuckles in one long staccato before asking if %they_brawler% can train up %noncom%. You ask why. The brawler looks down at you.%SPEECH_ON%Because weakness must leave the body through pain.%SPEECH_OFF%Hmmm, good enough."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Сзади на вас падает чья-то тень. Обернувшись, вы видите стоящего %brawler% с довольно отстранённым взглядом. Он с хрустом разминает костяшки пальцев — долго, дробно — и спрашивает, можно ли ему подтянуть %noncom%. Вы спрашиваете зачем. Драчун смотрит на вас сверху вниз.%SPEECH_ON%Потому что слабость должна уходить из тела через боль.%SPEECH_OFF%Хм, сойдёт."
     }
     // context: brawler_teaches_event.o.create.s.Options[0].Text
     {
         en = "See how long you can keep it going."
-        ru = ""
+        ru = "Посмотрим, сколько ты протянешь."
     }
     // context: brawler_teaches_event.o.create.s.Options[1].Text
     {
         en = "Toughen em up, will you?"
-        ru = ""
+        ru = "Значит, возьмёшься закалять?"
     }
     // context: brawler_teaches_event.o.create.s.Options[2].Text
     {
         en = "Show em how to brawl."
-        ru = ""
+        ru = "Покажи им, как драться."
     }
     // context: brawler_teaches_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]%brawler% and %noncom% are found in a mudpit with their hands wrapped in cloth and leaves, padding for the knuckles and to keep them from cutting one another with every punch. The brawler has %their_brawler% trainee bouncing counter-clockwise along the ring of the fighting circle, punching the air as they go, and with the trainer hitting or kicking every time the student passes by. The mercenaries glisten with sweat as they work. When %noncom% begins to slow, %brawler% hits hard as though a jockey would a sluggish horse.\n\n After an hour of this, %brawler% steps back and invites %their_brawler% trainee to attack %them_brawler%. Predictably, the assault is aimless and pitiful. Long, looping punches are thrown with no energy behind them. The brawler ducks and weaves out of the way, punching every attempted strike with a counter-punch of %their_brawler% own.%SPEECH_ON%See what happens when you are tired? This is why we must train. Even the most able and deadly are worth nothing without air in their lungs and fresh legs beneath them.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]%brawler% и %noncom% сидят в яме с грязью, обмотав руки тканью и листьями — прокладка для костяшек, чтобы не порезать друг друга при каждом ударе. Драчун заставляет ученика прыгать против часовой стрелки по кругу боевого ринга, нанося удары в воздух на ходу, а тренер бьёт или пинает его всякий раз, когда тот проходит мимо. Наёмники блестят от пота. Когда %noncom% начинает замедляться, %brawler% бьёт сильно, словно жокей заленившуюся лошадь.\n\n После часа таких упражнений %brawler% отступает и приглашает ученика атаковать. Предсказуемо: нападение выходит бесцельным и жалким. Длинные замашистые удары летят без всякой силы. Драчун уклоняется и уворачивается, отвечая на каждый выпад встречным ударом.%SPEECH_ON%Видишь, что бывает, когда устаёшь? Вот поэтому мы и тренируемся. Даже самый умелый и смертоносный не стоит ничего без воздуха в лёгких и свежих ног.%SPEECH_OFF%"
     }
     // context: brawler_teaches_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]The brawler has %noncom% stand completely still. %They_brawler% circles about, cracking %their_brawler% knuckles as %they_brawler% sizes the trainee up. Finally, %they_brawler% lets %their_brawler% intentions be known.%SPEECH_ON%I am going to beat you until you break.%SPEECH_OFF%A moment is given to the trainee to acknowledge what is about to happen, who sucks in a great gulp of breath and then nods. %brawler% wastes no time wheeling a bola punch right into the chest. The trainee bowls over and is kicked in the shoulder repeatedly until managing to stand back up.\n\nThere the brawler continues to circle and deliver blows. Not every strike is thrown with conviction: most are meant to inflict pain, but not what could be called irreversible damage. The brawler, if %they_brawler% wanted to, could kill this mercenary with %their_brawler% bare fists, but that is not the purpose of this training. You realize that this mode of 'toughening up' probably happened to the brawler %themselves_brawler% at some point or another."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]Драчун велит %noncom% замереть на месте. Он кружит вокруг, хрустя костяшками пальцев и оценивая ученика. Наконец объявляет свои намерения.%SPEECH_ON%Я буду бить тебя, пока ты не сломаешься.%SPEECH_OFF%Ученику дают мгновение осознать, что сейчас произойдёт; тот делает глубокий вдох и кивает. %brawler% не теряет времени и наносит размашистый удар прямо в грудь. Ученик сгибается пополам, и его раз за разом пинают в плечо, пока он наконец не встаёт на ноги.\n\nДрачун продолжает кружить и наносить удары. Не каждый удар вкладывается с полной силой: большинство призваны причинить боль, но не то, что можно назвать непоправимым уроном. Драчун, если бы захотел, мог бы убить этого наёмника голыми кулаками, но цель тренировки не в этом. Вы понимаете, что подобная 'закалка' наверняка выпадала и самому драчуну когда-то."
     }
     // context: brawler_teaches_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]%brawler% the heavy-handed-rough-and-tumble brawler is found leaning over, %their_brawler% arms fenced out before %themselves_brawler% in a defensive posture, and %noncom% is standing adjacent, trying to mimic the stance. The brawler drops %their_brawler% body low and shoots in under %noncom%'s arms, there wrapping both hands around the waist and lifting up in the air before dumping the trainee hard, back smacking into the ground. %brawler% steps away, cracking %their_brawler% knuckles and telling %noncom% to get up.%SPEECH_ON%You need to be ready for two things: me coming in low, and me coming in high.%SPEECH_OFF%%noncom% dusts off then complains a little.%SPEECH_ON%How can I possibly do both?%SPEECH_OFF%The brawler ignores the question and simply asks the trainee to attack %them_brawler%. %noncom% obliges, coming in high with a hurled fist. %brawler% deflects the blow with a shoulder-roll before throwing a cross-counter that has %noncom% spinning on %their_student% feet. The fist-fighter cracks %their_brawler% knuckles again and spits.%SPEECH_ON%Practice. That's how. Now get back up and let's go again.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]%brawler% — грубый и неотёсанный драчун — стоит, наклонившись вперёд, выставив руки перед собой в защитной стойке, а рядом стоит %noncom% и пытается повторить её. Драчун низко приседает и ныряет под руки %noncom%, обхватывает его обеими руками за пояс, поднимает в воздух и со всей силы швыряет на землю; спина ученика с глухим стуком ударяется о землю. %brawler% отходит, хрустит костяшками и велит %noncom% встать.%SPEECH_ON%Тебе нужно быть готовым к двум вещам: к тому, что я приду снизу, и к тому, что приду сверху.%SPEECH_OFF%%noncom% отряхивается и немного ворчит.%SPEECH_ON%Как мне вообще делать и то и другое?%SPEECH_OFF%Драчун игнорирует вопрос и велит ученику атаковать его. %noncom% повинуется и идёт сверху с занесённым кулаком. %brawler% отбивает удар разворотом плеча, а затем наносит встречный боковой удар, от которого %noncom% крутится на месте. Кулачный боец снова хрустит костяшками и сплёвывает.%SPEECH_ON%Тренировка. Вот так. А теперь вставай, и давай ещё раз.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\bright_vs_dumb_event.nut
     // context: bright_vs_dumb_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_15.png[/img]%dumb% is perhaps one of the dumbest individuals you've ever met but, for a brief moment, it does appear that %bright% gets through and teaches %them_dumb% a thing or two about critical thinking and memorization. You watch as the two sit together and look over some scrolls. You're not sure where the smart %person_bright% got such papers, but the unlearning oaf is certainly paying a lot of attention to them.\n\nAs you watch, %dumb% is asking rather deep, profound questions. Questions about the land and its relationship to people, and the sky and its relationship to the birds. You slowly realize the idiot is merely glancing around and describing what %they're_dumb% seeing in the sort of 'inquisitive' language %bright% has taught %them_dumb% - namely by attaching a smarmily-intoned question to the end of every sentence. When the two finish up, %bright% comes to you with a grin.%SPEECH_ON%I think we're really getting somewhere with %them_dumb%. %They're_dumb% learning, you know? With students like that, all you gotta do is be patient and take your time.%SPEECH_OFF%A little ways away, %dumb% is pounding ants with a rock. You simply nod and let %bright% live out every teacher's biggest fantasy."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]%dumb% — пожалуй, один из самых глупых людей, каких вы встречали, но на краткий миг кажется, что %bright% действительно достучался и научил кое-чему насчёт критического мышления и запоминания. Вы наблюдаете, как они сидят вместе и рассматривают какие-то свитки. Не знаете, откуда умник %bright% раздобыл такие бумаги, но неотёсанный олух определённо слушает очень внимательно.\n\nПока вы смотрите, %dumb% задаёт довольно глубокие, мудрёные вопросы. Вопросы о земле и её связи с людьми, о небе и его связи с птицами. Постепенно вы понимаете, что болван просто озирается по сторонам и описывает увиденное на том 'пытливом' языке, которому его научил %bright%: а именно, прицепляя к концу каждой фразы елейно-вопросительную интонацию. Когда они заканчивают, %bright% подходит к вам с ухмылкой.%SPEECH_ON%Кажется, мы и вправду сдвинулись с мёртвой точки с нашим подопечным. Учится, понимаете? С такими учениками главное — набраться терпения и не торопиться.%SPEECH_OFF%Чуть поодаль %dumb% колотит муравьёв камнем. Вы просто киваете и позволяете %bright% осуществить самую заветную мечту любого учителя."
     }
     // FILE: mod_legends\hooks\events\events\broken_cart_event.nut
     // context: broken_cart_event.o.create.::Legends.Screens.hook()
@@ -49923,161 +49918,158 @@ local pairs = [
     // context: broken_cart_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_55.png[/img]You order the men to search the cart and take what they can. %randombrother% draws %their_randombrother% sword and looks ready to slay the donkey, the animal looking stupidly at its own mortality in the reflection of the blade. The merchant cries out and you hold your hand out, staying the execution.%SPEECH_ON%Leave the draught animal where it stands.%SPEECH_OFF%The trader offers meager thanks as a line of your men walk behind him, his very goods in their hands."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_55.png[/img]Вы велите людям обыскать повозку и взять всё, что смогут. %randombrother% обнажает меч и явно готов прикончить осла; животное тупо взирает на собственную смерть в отражении клинка. Торговец вскрикивает, и вы поднимаете руку, останавливая казнь.%SPEECH_ON%Оставь вьючное животное там, где оно стоит.%SPEECH_OFF%Торговец скупо благодарит, пока вереница ваших людей проходит у него за спиной с его же товарами в руках."
     }
     // FILE: mod_legends\hooks\events\events\broken_wagon_in_swamp_event.nut
     // context: broken_wagon_in_swamp_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_14.png[/img]%SPEECH_ON%Sir, wait.%SPEECH_OFF%The former meat seller, %butcher%, says. The mercenary moves on ahead and starts hacking at the corpse of a horse. %butcher% cuts out a series of chunks, wraps them in large leaves, dries them with a bit of dirt and salt, and hands them over.%SPEECH_ON%No reason in leaving behind what can be used.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_14.png[/img]%SPEECH_ON%Сэр, подождите.%SPEECH_OFF%Говорит бывший торговец мясом %butcher%. Наёмник идёт вперёд и начинает рубить тушу лошади. %butcher% вырезает несколько кусков, заворачивает их в большие листья, обсушивает их землёй с солью и протягивает вам.%SPEECH_ON%Незачем оставлять то, что может пригодиться.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\butcher_gives_pointers_event.nut
     // context: butcher_gives_pointers_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_38.png[/img]You find %butcher% the butcher tracing a finger along %flagellant%'s unclothed back. He finds a point between the sinews and scars and taps it.%SPEECH_ON%Here. If you strike yourself here, the largest amount of meat - I mean muscle, I will be hit.%SPEECH_OFF%The flagellant looks up.%SPEECH_ON%Will it be painful?%SPEECH_OFF%A grin crosses the butcher's face.%SPEECH_ON%Oh yes, very much so.%SPEECH_OFF%It appears the man is giving the flagellant pointers on how to mark himself up. Before you can step in, %flagellant% takes up a whip and hits himself right where %butcher% had directed him to. The tendrils of leather, glass, and sharpened bone snap against the man's back, dig in, and then upon retrieval tear his flesh asunder."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_38.png[/img]Вы застаёте %butcher%, мясника, который ведёт пальцем по обнажённой спине %flagellant%. Он находит точку между сухожилиями и шрамами и постукивает по ней.%SPEECH_ON%Вот здесь. Если ударить себя сюда, достанется больше всего мяса — то есть мышц.%SPEECH_OFF%Флагеллант поднимает голову.%SPEECH_ON%Это будет больно?%SPEECH_OFF%По лицу мясника расплывается ухмылка.%SPEECH_ON%О да, очень.%SPEECH_OFF%Похоже, этот человек даёт флагелланту советы, как оставлять на себе отметины. Прежде чем вы успеваете вмешаться, %flagellant% берёт хлыст и бьёт себя именно туда, куда указал %butcher%. Плети из кожи, стекла и заточенной кости хлещут по спине, впиваются в неё, а при отрыве разрывают плоть в клочья."
     }
     // FILE: mod_legends\hooks\events\events\butcher_vs_wardog_event.nut
     // context: butcher_vs_wardog_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_27.png[/img]You hear a yelp and quickly rush to the noise. When you get there, you're not sure whether it was human or dog that produced it. %butcher% the butcher is holding a cleaver up and a wardog is rearing beneath them, both sides ready to lunge. The mercenary sees you and quickly sheathes the weapon. The hound takes a squat and throws some puppy eyes your way. Raising an eyebrow, you try not to make sense of the scene.%SPEECH_ON%Play nice now.%SPEECH_OFF%The butcher scoffs.%SPEECH_ON%Oy', me and the bitch were just having a talk that's all.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_27.png[/img]Вы слышите визг и бросаетесь на звук. Прибежав, вы не уверены, кто его издал — человек или собака. %butcher%, мясник, держит занесённый тесак, а под ним привстаёт на дыбы боевой пёс; оба готовы броситься друг на друга. Наёмник видит вас и поспешно прячет оружие в ножны. Пёс присаживается и бросает на вас щенячьи глаза. Приподняв бровь, вы стараетесь не вникать в смысл этой сцены.%SPEECH_ON%А ну-ка, ведите себя хорошо.%SPEECH_OFF%Мясник фыркает.%SPEECH_ON%Да мы с этой сучкой просто разговаривали, вот и всё.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\butcher_wardogs_event.nut
     // context: butcher_wardogs_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_27.png[/img]You open a crate of food to find the last of your reserves. An apple rolls across the bottom, sounding not unlike the grumble of an empty stomach as it totters about. A few loaves of bread give it some company and there is a piece of meat wrapped in a thick leaf. That's it.\n\nWhen you close the lid and turn around, %butcher% the butcher is standing there.%SPEECH_ON%Hey there boss. I see we got a problem. So how about I... fix it?%SPEECH_OFF%Just then, a thumb goes over the shoulder, right in the direction of two war dogs chained up to a stake."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_27.png[/img]Вы открываете ящик с припасами и обнаруживаете последние запасы. По дну катается яблоко, звучащее почти как урчание пустого желудка. Компанию ему составляют несколько буханок хлеба и кусок мяса, завёрнутый в толстый лист. И это всё.\n\nЗакрыв крышку и обернувшись, вы видите стоящего рядом %butcher%, мясника.%SPEECH_ON%Здорово, босс. Вижу, у нас проблема. Может, мне... её уладить?%SPEECH_OFF%Тут большой палец указывает через плечо — прямо в сторону двух боевых псов, привязанных к колу."
     }
     // context: butcher_wardogs_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_14.png[/img]The dogs are sitting rather studiously, panting and looking pretty content, so durable is their sense of happiness. But you've mouths to feed and battles to fight. You give %butcher% the go ahead to do what is right for the company.\n\nThe butcher meanders toward the mutts, holding out one hand to pet them as the other clutches a hidden knife. You do not stick around to watch what happens next, but a short yelp quickly followed by another turns your already empty stomach."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_14.png[/img]Псы сидят довольно чинно, тяжело дышат и выглядят вполне довольными — так прочно их ощущение счастья. Но у вас есть рты, которые надо кормить, и бои, в которых надо сражаться. Вы даёте %butcher% добро на то, что пойдёт на пользу компании.\n\nМясник неспешно идёт к собакам, протягивая одну руку, чтобы погладить, а в другой сжимая спрятанный нож. Вы не остаётесь смотреть, что будет дальше, но короткий визг, а следом и второй, переворачивает ваш и без того пустой желудок."
     }
     // FILE: mod_legends\hooks\events\events\caravan_hand_cart_event.nut
     // context: caravan_hand_cart_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_55.png[/img]You come across the once-caravan hand, %caravanhand%, finicking with the company wagon. %They_caravanhand%'s nailing a slat of board to the bed and using pins to put it on a roller. The board can then drop down into the belly of the wagon with a little bit of a pull and switch. Rather ingenious. This will allow you to load more onto the wagon."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_55.png[/img]Вы застаёте бывшего караванщика %caravanhand% за вознёй с обозной повозкой компании. Он прибивает к кузову деревянную планку и с помощью штифтов крепит её на валик. Затем планку можно опустить в чрево повозки лёгким рывком и переключением. Весьма остроумно. Это позволит загрузить в повозку больше."
     }
     // FILE: mod_legends\hooks\events\events\cat_on_tree_event.nut
     // context: cat_on_tree_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]%archer% nocks an arrow and sticks their tongue out while aiming up the tree. The girl and boy don't seem fond of this idea and clap their hands over their eyes. The archer looses the shot and it cracks against the cat's branch, breaking it and sending the cat cartwheeling down the tree like a game of devil sticks. When it hits the ground, the boy and girl lunge on it. They pet it and thank you for your troubles. The girl squeezes the cat warmly.%SPEECH_ON%Finally, we got ourselves something to eat!%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_97.png[/img]%archer% вкладывает стрелу в тетиву и, высунув язык, целится вверх, в дерево. Девочке и мальчику эта затея явно не по душе, и они закрывают глаза ладонями. Лучник спускает тетиву, стрела с треском попадает в ветку, на которой сидит кот, ломает её и отправляет кота кувыркаться вниз по дереву, словно в игре с дьявольскими палочками. Когда кот падает на землю, дети бросаются к нему. Они гладят его и благодарят вас за хлопоты. Девочка крепко прижимает кота к себе.%SPEECH_ON%Наконец-то у нас есть что поесть!%SPEECH_OFF%"
     }
     // context: cat_on_tree_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]%archer% readies, nocking an arrow and taking aim. The cat purrs as it stares down the line of the shot, rather sublime in its suicidal stance. Closing one eye, the archer lets the arrow fly. There isn't much mewling to be had. The cat tumbles down the tree like a game of devil sticks and lands on the ground with an arrow shaft halfway out its head. The girl crouches down and stares at the slinky bit of brain wobbling off the arrowtip. She looks up at you, as though it were you who fired the shot.%SPEECH_ON%That was my friend.%SPEECH_OFF%You tell her you're sorry and that she'll find more friends. As for the boy, he pockets the bit of brain and slings the cat carcass over his shoulder. He bleakly states.%SPEECH_ON%At least we've somethin' to eat now.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_97.png[/img]%archer% готовится, накладывает стрелу и прицеливается. Кот урчит, глядя прямо вдоль линии выстрела, почти величественный в своей самоубийственной позе. Закрыв один глаз, лучник спускает стрелу. Мяуканья почти не слышно. Кот кувыркается вниз по дереву, словно в игре с дьявольскими палочками, и приземляется на землю с торчащим из головы древком стрелы. Девочка присаживается и смотрит на студенистый кусочек мозга, покачивающийся на наконечнике. Она поднимает глаза на вас, словно это вы выстрелили.%SPEECH_ON%Это был мой друг.%SPEECH_OFF%Вы говорите, что сожалеете, и что она найдёт себе других друзей. Что до мальчика, он прячет кусочек мозга в карман и вешает тушку кота на плечо. Он мрачно произносит.%SPEECH_ON%Зато теперь у нас есть что поесть.%SPEECH_OFF%"
     }
     // context: cat_on_tree_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]%ratcatcher% snaps their fingers.%SPEECH_ON%Oy, I'veuhplan! You little runts just wait a moment!%SPEECH_OFF%The rat catcher takes a rat out of a pocket you'd no idea they even had. Chirping through lips like a mewling cat, the ratcatcher holds the little rodent up. The cat takes notice, perking its ears.%SPEECH_ON%Yeah that's right you pussy, c'mon down, it's lunch time.%SPEECH_OFF%The rat catcher brings the rat to their lips and whispers.%SPEECH_ON%No it's not, heheh.%SPEECH_OFF%As the cat descends, %ratcatcher% holds the friend out a little more. It begins to scrape and scuttle against the mercenary's hands, perhaps not trusting its master to keep it. But the moment the cat lunges for the meal, the rat catcher pockets the rat and snags the cat all in one swift motion. The children clap and cheer as the cat is handed over. Even some of the company are impressed by the catcher's feline-like reflexes!"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_97.png[/img]%ratcatcher% щёлкает пальцами.%SPEECH_ON%Эй, у меня есть... план! Вы, мелюзга, подождите минутку!%SPEECH_OFF%Крысолов достаёт крысу из кармана, о существовании которого вы и не подозревали. Изображая губами кошачье мяуканье, он поднимает маленького грызуна повыше. Кот замечает добычу и настораживает уши.%SPEECH_ON%Да, именно так, киска, спускайся, пора обедать.%SPEECH_OFF%Крысолов подносит крысу к губам и шепчет.%SPEECH_ON%Нет уж, не пора, хе-хе.%SPEECH_OFF%Когда кот спускается, %ratcatcher% протягивает приятельницу чуть дальше. Крыса начинает скрести и метаться в руках наёмника, возможно, не веря, что хозяин её удержит. Но в тот самый миг, когда кот бросается к обеду, крысолов прячет крысу в карман и ловит кота одним стремительным движением. Дети хлопают и ликуют, когда им передают кота. Даже некоторые из компании впечатлены кошачьей реакцией крысолова!"
     }
     // FILE: mod_legends\hooks\events\events\childrens_crusade_event.nut
     // context: childrens_crusade_event.o.create.s.start.Options.push().Text
     {
         en = "%monk%, you speak for the old gods. What say you?"
-        ru = ""
+        ru = "%monk%, ты говоришь от имени старых богов. Что скажешь?"
     }
     // context: childrens_crusade_event.o.create.s.start.Options.push().Text
     {
         // Text = "%shieldmaiden%, why don\'t you show these runts what war really feels like.",
         mode = "pattern"
         en = "%shieldmaiden%, why don't you show these runts what war really feels like."
-        ru = ""
+        ru = "%shieldmaiden%, почему бы тебе не показать этим молокососам, что такое настоящая война?"
     }
     // context: childrens_crusade_event.o.create.s.start.Options.push().getResult
     // en = "Shieldmaiden"  // идентификатор экрана
     // context: childrens_crusade_event.o.create.s.start.Options.push().Text
     {
         en = "%doubter%, you've travelled up there. Say something."
-        ru = ""
+        ru = "%doubter%, ты бывал в тех краях. Скажи что-нибудь."
     }
     // context: childrens_crusade_event.o.create.s.start.Options.push().getResult
     // en = "Doubter"  // идентификатор экрана
     // context: childrens_crusade_event.o.create.s.start.Options.push().Text
     {
         en = "%walker%, you've travelled up there. Say something."
-        ru = ""
+        ru = "%walker%, ты бывал в тех краях. Скажи что-нибудь."
     }
     // context: childrens_crusade_event.o.create.s.start.Options.push().getResult
-    {
-        en = "Traveller"
-        ru = ""
-    }
+    // en = "Traveller"  // идентификатор экрана, не отображается
     // context: childrens_crusade_event.o.create.s.start.Options.push().Text
     {
         en = "I'll save you the long walk and rid you of any valuables right here."
-        ru = ""
+        ru = "Я избавлю вас от долгой дороги и заодно от всех ценностей — прямо здесь."
     }
     // context: childrens_crusade_event.o.create.s.start.Options.push().Text
     {
         en = "Good luck, I guess."
-        ru = ""
+        ru = "Ну, удачи, что ли."
     }
     // context: childrens_crusade_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]You tell the kids to go home to their parents. The leader laughs and the others follow suit, like little 'uns easily impressed by their big brother. He shakes his head.%SPEECH_ON%Why do you think we've come this far? Our parents know right where we are, and they know where we are is truthfully right. The old gods need to be known throughout the land! Now, make way!%SPEECH_OFF%The kids press forth. A little banner flaps past you and there is much clinking and clanking of their little weapons, mostly bottles and slingshots and tableware.\n\n No doubt they are marching toward certain doom. Raiders and vagabonds are sure to prey upon them, like hawks upon lemmings, and slaves don't mind making ostensibly orphaned children 'disappear'. Were they to get further than those threats, the northern wastes will provide for them a frozen coffin to die in."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_97.png[/img]Вы велите детям идти домой к родителям. Главарь смеётся, и остальные подхватывают, как малыши, заворожённые старшим братом. Он качает головой.%SPEECH_ON%А как вы думаете, почему мы зашли так далеко? Наши родители знают, где мы, и знают, что путь наш праведен. Старые боги должны быть известны по всей земле! А теперь расступитесь!%SPEECH_OFF%Дети напирают. Мимо вас трепещет маленькое знамя, и раздаётся громкий перезвон и бряцание их мелкого оружия — в основном бутылок, рогаток и столовой утвари.\n\n Несомненно, они шагают навстречу верной погибели. Разбойники и бродяги непременно поохотятся на них, как ястребы на леммингов, а работорговцы не побрезгуют заставить 'осиротевших' на вид детей исчезнуть. Справившись с этими угрозами, они получат от северных пустошей ледяной гроб, в котором суждено умереть."
     }
     // context: childrens_crusade_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]%monk% the holy steps forward and brings the children to a huddle. They instantly respect the religious figure, representing in part the very cause they wish to promote. %monk% bends a knee.%SPEECH_ON%Was it the old gods who told you to come out and do this?%SPEECH_OFF%The little leader nods.%SPEECH_ON%They spoke to me in my sleep.%SPEECH_OFF%The monk nods back, hand rubbing chin, mulling it over and then patting the boy on his head.%SPEECH_ON%The old gods speak to me and I for them. Interpreting their message requires years of study, let me tell you! Are you certain that it was you, little one, that was meant to carry this burden? Perhaps you were to be the messenger, no? See us, we're warriors. Fit, fighting folk who can kill those who despise and demark the old gods. You are not yet like us, but you have a strong voice and the command of a true leader yet. I believe the old gods wanted to use you for your charisma, not your muscles.%SPEECH_OFF%The monk gives the boy a playful push. He smiles, realizing the truth of what the friar has to say. The little leader tells his party that they are to return home as the monk is assuredly right. Some men are thankful that these kids were talked out of going to a certain doom."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_97.png[/img]%monk%, монах, выходит вперёд и собирает детей в кружок. Они тотчас проникаются уважением к религиозной фигуре, отчасти олицетворяющей то самое дело, которое они хотят продвигать. %monk% преклоняет колено.%SPEECH_ON%Это старые боги велели вам выйти и сделать это?%SPEECH_OFF%Маленький вожак кивает.%SPEECH_ON%Они говорили со мной во сне.%SPEECH_OFF%Монах кивает в ответ, потирает подбородок, обдумывая услышанное, а затем треплет мальчика по голове.%SPEECH_ON%Старые боги говорят со мной, а я — от их имени. Чтобы истолковать их послание, нужны годы учения, уж поверьте! Ты уверен, малыш, что именно тебе суждено нести эту ношу? Может, ты должен был стать лишь вестником, а? Посмотри на нас: мы воины. Крепкие, боевые люди, способные убить тех, кто презирает старых богов и отрекается от них. Ты пока не такой, как мы, но у тебя есть сильный голос и хватка истинного вождя. Я верю, что старые боги хотели использовать тебя за твою харизму, а не за твои мышцы.%SPEECH_OFF%Монах шутливо подталкивает мальчика. Тот улыбается, осознав правоту сказанного. Маленький вожак объявляет своему отряду, что они возвращаются домой, ибо монах, несомненно, прав. Некоторые люди благодарны, что детей отговорили идти на верную гибель."
     }
     // context: childrens_crusade_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]Taking off well worn boots, %walker%'s feet reveal battered soles to the children. They recoil, gagging and covering their mouths. A little girl lets out a long 'ewww' to really drive the point home. %walker% wags a foot around, showing off disgustingly calloused skin.%SPEECH_ON%I spent years on the road and most of them without a good shoe to step with. I know what it's like out there. I've seen the dangers. People stabbing one another in their sleep. Killing for a bite of a biscuit. Strangers befriend ya so they can betray ya. And all that is when it's going well! When it goes bad, it gets... well, it gets real bad. You kids got no business being out here. You'll be raped, murdered, enslaved, tortured, fed to dogs, eaten by boars, bears, wolves, all things that look at ya like it's lunchtime on two legs. Go home. The lot of you.%SPEECH_OFF%The band of children murmurs amongst themselves. One announces he's going back to his mom. A little girl states that she didn't even want to be out here anyway and never got the treats she was promised. Sensing a morale break, the little leader tries to corral the children, but it's no use. The group breaks apart and, thankfully, starts going home. Some of the mercenaries are relieved as they did not wish to see the little ones continue their doomed journey."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_97.png[/img]Сняв изношенные сапоги, %walker% показывает детям стёртые ступни. Те отшатываются, сдерживая рвотные позывы и закрывая рты ладонями. Одна девочка тянет долгое 'фууу', чтобы уж наверняка донести мысль. %walker% болтает ступнёй, демонстрируя отвратительно мозолистую кожу.%SPEECH_ON%Я годами скитаюсь по дорогам, и большую часть этого времени — без приличной обуви. Я знаю, каково там снаружи. Я видел опасности. Люди режут друг друга во сне. Убивают за кусок печенья. Незнакомцы становятся тебе друзьями, чтобы потом предать. И всё это когда дела идут хорошо! А когда плохо, становится... ну, совсем плохо. Вам, детям, здесь нечего делать. Вас изнасилуют, убьют, обратят в рабство, замучают, скормят собакам, съедят кабаны, медведи и волки — всё, что посмотрит на вас как на обед на двух ногах. Идите домой. Все до единого.%SPEECH_OFF%Ватага детей перешёптывается. Один объявляет, что возвращается к маме. Маленькая девочка заявляет, что ей вообще не хотелось сюда идти и что обещанных гостинцев она так и не получила. Почувствовав, как рушится боевой дух, маленький вожак пытается собрать детей, но всё тщетно. Отряд распадается и, к счастью, начинает расходиться по домам. Некоторые наёмники испытывают облегчение: им не хотелось видеть, как малыши продолжат свой обречённый поход."
     }
     // context: childrens_crusade_event.o.create.m.Screens.push().Text
     {
         // Text = "[img]gfx_ui/events/event_50.png[/img]%shieldmaiden% the shieldmaiden looks alarmingly eager as she steps up to the gaggle of little soldiers. She barks at them with such menace that you almost flinch, and it sends a few children physically reeling.%SPEECH_ON%Right then, \'crusaders\'. Let me see your technique, show me how you resist a real charge from a real enemy. Form up- into position!%SPEECH_OFF%She turns her back to the startled albeit enthusiastic horde of kids. She takes a few steps towards you, reveals a wicked smile, then spins on her heels. With a primal howl and mighty rap of her shield, she charges into the mass of flesh, sending a ripple through the meagre formation that sends some children crashing into the muck, with others immediately shattering and turning tail. A few shoves, hollers, and feinted strikes later, and the crusade had been thoroughly killed in its crib- children lay amongst the dirt groaning, others begin to snivel and loudly doubt their holy mission. %shieldmaiden% ends her assault almost as quick as she started it, planting her shield to the floor to offer a hand to the leader of the now broken army. Lifting him up, the ranks begin to reform around your now placated shieldmaiden, and she continues.%SPEECH_ON%See, my brave warriors. Such foes are not to be trifled with at such a tender age. Savages would not show mercy as I have, nor would they give such warning. Together, we can beat them, but for now you would all do better to go home and train, grow- become strong! In time, perhaps I will find you in my shieldwall, side to side as we bring the old gods to that godless land.%SPEECH_OFF%The leader, at first crestfallen from his troop\'s blistering destruction, is renewed with a vigour that could only be childlike naivety. He turns to his host and echoes the shieldmaiden, telling the children that they will serve the old gods in time, but for now they need to practice and prepare themselves. Like a horde of ants, the children begin to spill away in their singular purpose back down the road. %shieldmaiden% returns to you, visibly pleased with her instruction, although perhaps she just enjoyed the mock beatdown. A few of the company applaud her \'hands on\' lesson, others muse at how long such a rabble would have lasted had she not scared them off. Regardless, %shieldmaiden%\'s fierce assault has left her in a markedly better mood- after all, it\'s not everyday you can beat up kids and feel like the good guy.",
         mode = "pattern"
         en = "[img]gfx_ui/events/event_50.png[/img]%shieldmaiden% the shieldmaiden looks alarmingly eager as she steps up to the gaggle of little soldiers. She barks at them with such menace that you almost flinch, and it sends a few children physically reeling.%SPEECH_ON%Right then, 'crusaders'. Let me see your technique, show me how you resist a real charge from a real enemy. Form up- into position!%SPEECH_OFF%She turns her back to the startled albeit enthusiastic horde of kids. She takes a few steps towards you, reveals a wicked smile, then spins on her heels. With a primal howl and mighty rap of her shield, she charges into the mass of flesh, sending a ripple through the meagre formation that sends some children crashing into the muck, with others immediately shattering and turning tail. A few shoves, hollers, and feinted strikes later, and the crusade had been thoroughly killed in its crib- children lay amongst the dirt groaning, others begin to snivel and loudly doubt their holy mission. %shieldmaiden% ends her assault almost as quick as she started it, planting her shield to the floor to offer a hand to the leader of the now broken army. Lifting him up, the ranks begin to reform around your now placated shieldmaiden, and she continues.%SPEECH_ON%See, my brave warriors. Such foes are not to be trifled with at such a tender age. Savages would not show mercy as I have, nor would they give such warning. Together, we can beat them, but for now you would all do better to go home and train, grow- become strong! In time, perhaps I will find you in my shieldwall, side to side as we bring the old gods to that godless land.%SPEECH_OFF%The leader, at first crestfallen from his troop's blistering destruction, is renewed with a vigour that could only be childlike naivety. He turns to his host and echoes the shieldmaiden, telling the children that they will serve the old gods in time, but for now they need to practice and prepare themselves. Like a horde of ants, the children begin to spill away in their singular purpose back down the road. %shieldmaiden% returns to you, visibly pleased with her instruction, although perhaps she just enjoyed the mock beatdown. A few of the company applaud her 'hands on' lesson, others muse at how long such a rabble would have lasted had she not scared them off. Regardless, %shieldmaiden%'s fierce assault has left her in a markedly better mood- after all, it's not everyday you can beat up kids and feel like the good guy."
-        ru = ""
+        ru = "[img]gfx_ui/events/event_50.png[/img]%shieldmaiden%, дева щита, выступает вперёд с пугающе азартным видом и приближается к галдящей стайке маленьких вояк. Она рявкает на них с такой угрозой, что вы едва не вздрагиваете, а несколько детей и вовсе отшатываются.%SPEECH_ON%Так, 'крестоносцы'. Покажите-ка мне свою выучку, покажите, как вы встретите настоящую атаку настоящего врага. Строиться... в шеренгу!%SPEECH_OFF%Она поворачивается спиной к ошарашенной, но воодушевлённой ораве ребятишек. Делает несколько шагов к вам, обнажает злорадную улыбку, а затем резко разворачивается на каблуках. С первобытным воплем и мощным ударом щита она врезается в эту плоть, и по жиденькому строю проходит волна: одни дети кувырком летят в грязь, другие немедленно рассыпаются и бросаются наутёк. После нескольких толчков, криков и обманных выпадов крестовый поход окончательно задушен в колыбели: дети стонут на земле, а другие начинают хныкать и громко сомневаться в своей святой миссии. %shieldmaiden% прекращает натиск почти так же быстро, как начала, втыкает щит в землю и протягивает руку вожаку разбитого воинства. Поднимая его, она видит, как ряды вновь смыкаются вокруг вашей умиротворённой девы щита, и продолжает.%SPEECH_ON%Видите, мои храбрые воины. С такими врагами не шутят в столь нежном возрасте. Дикари не проявили бы милосердия, как я, и не дали бы такого предупреждения. Вместе мы можем их одолеть, но пока вам лучше всем вернуться домой, тренироваться, расти и набираться сил! Со временем, быть может, я найду вас в своей стене щитов плечом к плечу, когда мы понесём старых богов в ту безбожную землю.%SPEECH_OFF%Вожак, поначалу упавший духом от сокрушительного разгрома своего отряда, вновь оживает с пылом, который бывает лишь у детей в их наивности. Он оборачивается к своей рати и вторит деве щита: детей ждёт служение старым богам, но пока им нужно упражняться и готовиться. Словно муравьиная орда, дети расходятся в едином порыве обратно по дороге. %shieldmaiden% возвращается к вам, заметно довольная своим уроком, хотя, возможно, ей просто понравилась показная взбучка. Несколько человек из компании аплодируют её уроку 'на практике', другие размышляют, сколько продержалась бы эта шайка, если бы она их не разогнала. Как бы то ни было, яростная атака %shieldmaiden% заметно подняла ей настроение — не каждый день выпадает возможность отлупить детей и почувствовать себя хорошим парнем."
     }
     // context: childrens_crusade_event.o.create.m.Screens.push().Options.Text
     {
         en = "You've been waiting for a moment like that, haven't you?"
-        ru = ""
+        ru = "Ты ведь давно ждала такого момента, да?"
     }
     // context: childrens_crusade_event.o.create.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Roughhoused kids out of the suicidal crusade"
-        ru = ""
+        ru = "Разогнала детей из самоубийственного крестового похода"
     }
     // context: childrens_crusade_event.o.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]Looking grizzled and sad %doubter% approaches the kids, gets on a knee down at their level and speaks directly. He encourages them to march on, saying that the heartless fires of war needed their bodies as kindling. He speaks of the inevitability of death, the gruesome horrors of violence, the certainty of injury, a lifetimes of disability for the victors, and the endless entropy which tears at the bodies and souls of fragile humans.  The children stare mouths agape in horror, one cries and another runs. Their crusade is over."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Седой и печальный, %doubter% подходит к детям, опускается на одно колено, чтобы быть с ними на одном уровне, и говорит напрямик. Он призывает их идти дальше, говоря, что безжалостному пламени войны нужны их тела как растопка. Он рассказывает о неизбежности смерти, о жутких ужасах насилия, о неминуемых ранах, о пожизненной немощи для победителей и о бесконечной энтропии, которая терзает тела и души хрупких людей. Дети смотрят с отвисшими от ужаса челюстями: один плачет, другой убегает. Их крестовый поход окончен."
     }
     // context: childrens_crusade_event.o.create.m.Screens.push().Options.Text
     {
         en = "Always the life of the party."
-        ru = ""
+        ru = "Как всегда, душа компании."
     }
     // context: childrens_crusade_event.o.create.m.Screens.push().start._event.m.Doubter.improveMood()
     {
         en = "Saved some children from certain doom"
-        ru = ""
+        ru = "Спас детей от неминуемой гибели"
     }
     // context: childrens_crusade_event.o.create.m.Screens.push().start.bro.worsenMood()
     {
         // bro.worsenMood(1.0, "Remembers what " + _event.m.Doubter.getName() + " said about certain doom");
         mode = "pattern"
-        en = "Remembers what <_event.m.Doubter.getName()> said about certain doom"
-        ru = ""
+        en = "Remembers what <doubter:str> said about certain doom"
+        ru = "Помнит слова <doubter> о неминуемой гибели"
     }
     // context: childrens_crusade_event.o.create.m.Screens.push().start.bro.improveMood()
     {
         // bro.improveMood(0.5, "Glad that " + _event.m.Doubter.getName() + " saved children from certain doom");
         mode = "pattern"
-        en = "Glad that <_event.m.Doubter.getName()> saved children from certain doom"
-        ru = ""
+        en = "Glad that <doubter:str> saved children from certain doom"
+        ru = "Рад, что <doubter> спас детей от неминуемой гибели"
     }
     // context: childrens_crusade_event.o.onPrepareVariables._vars.push()
     // en = "doubter"  // внутренний ключ
@@ -50089,75 +50081,72 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_05.png[/img]As you roll up some maps and put them back in their panniers, a commotion draws you outside your tent. The men are dragging %cocky% across the ground. %Their_cocky% clothes are sopping wet and %their_cocky% face one shade short of death. The mercenaries give %them_cocky% some good slaps on the cheeks. Eventually, %they_cocky% wakes up, eyes wild, mouth gargling water like a broken fountain. %They_cocky% looks around and asks what you, too, wish to know.%SPEECH_ON%What happened?%SPEECH_OFF%%ironlungs% walks over, a similarly wet visage, but with a far more colorful complexion.%SPEECH_ON%The cocky cunt dared to see which of us could hold their breath the longest. %They_cocky% lost because they don\'t call these the iron lungs for nuttin\'.%SPEECH_OFF%The company have a laugh as %ironlungs% boastfully pounds %their_ironlungs% chest. %cocky%, still wobbly, gets to %their_cocky% feet. Mere moments after being completely unconscious, %they're_cocky% already back to %their_cocky% prideful ways.%SPEECH_ON%Yeah yeah, you bested me this day, but I shall be the best, just you wait!%SPEECH_OFF%Another sellsword whimsically points out that the cocksure %sibling_cocky% has a huge string of snot dangling from %their_cocky% nose. %They_cocky% confidently wipes it away despite the roaring laughter of the company.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_05.png[/img]As you roll up some maps and put them back in their panniers, a commotion draws you outside your tent. The men are dragging %cocky% across the ground. %Their_cocky% clothes are sopping wet and %their_cocky% face one shade short of death. The mercenaries give %them_cocky% some good slaps on the cheeks. Eventually, %they_cocky% wakes up, eyes wild, mouth gargling water like a broken fountain. %They_cocky% looks around and asks what you, too, wish to know.%SPEECH_ON%What happened?%SPEECH_OFF%%ironlungs% walks over, a similarly wet visage, but with a far more colorful complexion.%SPEECH_ON%The cocky cunt dared to see which of us could hold their breath the longest. %They_cocky% lost because they don't call these the iron lungs for nuttin'.%SPEECH_OFF%The company have a laugh as %ironlungs% boastfully pounds %their_ironlungs% chest. %cocky%, still wobbly, gets to %their_cocky% feet. Mere moments after being completely unconscious, %they're_cocky% already back to %their_cocky% prideful ways.%SPEECH_ON%Yeah yeah, you bested me this day, but I shall be the best, just you wait!%SPEECH_OFF%Another sellsword whimsically points out that the cocksure %sibling_cocky% has a huge string of snot dangling from %their_cocky% nose. %They_cocky% confidently wipes it away despite the roaring laughter of the company."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Пока вы сворачиваете карты и убираете их в перемётные сумы, какой-то шум выманивает вас из палатки. Люди волокут %cocky% по земле. Одежда на нём промокла насквозь, а лицо — в одном шаге от смертельной бледности. Наёмники отвешивают ему несколько хороших пощёчин. Наконец %cocky% приходит в себя: глаза безумные, изо рта булькает вода, словно из сломанного фонтана. Он озирается и спрашивает то же, что хочется узнать и вам.%SPEECH_ON%Что случилось?%SPEECH_OFF%%ironlungs% подходит — такой же мокрый, но с куда более цветущим лицом.%SPEECH_ON%Этот самоуверенный мудак вздумал проверить, кто из нас дольше продержится без воздуха. Он проиграл, потому что не просто так нас зовут железными лёгкими.%SPEECH_OFF%Компания смеётся, пока %ironlungs% хвастливо колотит себя кулаком в грудь. %cocky%, всё ещё шатаясь, поднимается на ноги. Спустя считаные мгновения после полной потери сознания он уже вернулся к своей обычной заносчивости.%SPEECH_ON%Да-да, сегодня ты меня одолел, но лучшим всё равно буду я, вот увидишь!%SPEECH_OFF%Ещё один наёмник, развеселившись, замечает, что у самодовольного %cocky% с носа свисает огромная сопля. Он уверенно утирает её под оглушительный хохот компании."
     }
     // FILE: mod_legends\hooks\events\events\combat_drill_event.nut
     // context: combat_drill_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]You step out of your tent to survey the company. A great many of them are freshly hired grunts, nervously buddying up with one another or trying their hand at some of the weapons. %oldguard% comes to your side.%SPEECH_ON%I know what yer thinking. Yer thinking you'd just hired a bunch of meat for a thresher. How about I whip these pups into shape so they don't eat an orcish blade their first go in the field?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Вы выходите из шатра, чтобы оглядеть отряд. Многие из них — недавно нанятые новобранцы: они нервно жмутся друг к другу или пробуют силы с тем или иным оружием. %oldguard% подходит к вам.%SPEECH_ON%Знаю, о чём ты думаешь. Думаешь, что нанял кучу мяса для молотилки. Может, я вышколю этих щенков, чтобы они не напоролись на орочий клинок при первом же выходе в поле?%SPEECH_OFF%"
     }
     // context: combat_drill_event.o.create.s.Options[0].Text
     {
         en = "Very well, see if you can teach them to fight one against one."
-        ru = ""
+        ru = "Ладно, посмотрим, сможешь ли ты научить их драться один на один."
     }
     // context: combat_drill_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%oldguard% tells the recruits to take up weapons. When every single one of them picks up a sword, the old guard yells at them, stating that not every foe hankering for you being graveyard dead is gonna be wielding the exact same blade. A few nod before hurriedly exchanging their swords for axes and spears. With the crew equipped, the training begins. Mostly, %oldguard% teaches basics like how a formation makes it easier to defend not only one another, but also yourself.%SPEECH_ON%Ye need not watch corner-to-corner if ya know a brother is by yer side. But if yer separated, if yer all out there by yer lonesome, then ye might be proper farked lest ye got a heretofore unknown way with a blade which I'll go ahead and assume ye don't.%SPEECH_OFF%The training moves to offense where %oldguard% shows a few tricks with various weapons.%SPEECH_ON%With swords ye can slash, cut, stab, and riposte. Proper-hard to miss with a sword, given every side of it is a killin' side. If I see any of you trying to cut down an arrow with a sword like the fairy tales told ya I'mma beat ya down myself. It ain't true, so stop fancying it!\n\nSpears are good for keeping distance. They won't do much to armor, but they'll keep ya safe. Just point this sharp-end away from ya. If an armored brute gets past this pointy end here then yer probably proper farked so don't let that happen.\n\nFinally, there's the axe. Just pretend the enemy is a tree and cleave it so. Now let's practice!%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%oldguard% велит новобранцам взять оружие. Когда каждый из них берёт меч, старый вояка рявкает на них, заявляя, что не каждый враг, жаждущий видеть тебя мёртвым на кладбище, будет орудовать точно таким же клинком. Несколько бойцов кивают и поспешно меняют мечи на топоры и копья. Когда отряд вооружён, начинается обучение. В основном %oldguard% объясняет основы: например, что строй помогает защищать не только соседа, но и себя.%SPEECH_ON%Не нужно озираться по углам, если знаешь, что брат прикрывает тебе спину. А если вы разделились, если каждый сам по себе, то вам может быть совсем худо, коли вы не владеете доселе невиданным искусством клинка — а я исхожу из того, что не владеете.%SPEECH_OFF%Затем обучение переходит к нападению, и %oldguard% показывает несколько приёмов с разным оружием.%SPEECH_ON%Мечом можно рубить, резать, колоть и парировать. Промахнуться мечом трудновато, раз уж каждая его сторона — смертоносная. Если я увижу, как кто-то из вас пытается сбить мечом стрелу, как в сказках, я сам его прибью. Это неправда, так что бросьте даже мечтать!\n\nКопья хороши, чтобы держать дистанцию. Против брони они мало чего стоят, зато уберегут вас. Просто направьте этот острый конец от себя. Если бронированный громила пройдёт этот вот острый конец, то вам, скорее всего, конец, так что не позволяйте этому случиться.\n\nНу и наконец топор. Просто представьте, что враг — это дерево, и рубите его как следует. А теперь за тренировку!%SPEECH_OFF%"
     }
     // context: combat_drill_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_50.png[/img]The training goes fairly well from there, though the mercenaries do come out the other side with a few bumps and bruises."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_50.png[/img]Дальше обучение идёт довольно неплохо, хотя наёмники выходят из него с парой синяков и ушибов."
     }
     // context: combat_drill_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]The mercenaries take practiced shots downrange, the arrows peppering all around their targets, a scant few lucky ones going where they should. %oldguard% spends the rest of the day exhaustingly having the mercenaries shoot and shoot and shoot until luck is squeezed out of the equation altogether."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]Наёмники отрабатывают стрельбу по мишеням: стрелы утыкивают всё вокруг целей, и лишь редкие счастливицы попадают куда надо. %oldguard% до изнеможения гоняет наёмников весь остаток дня — стрелять, стрелять и стрелять, пока удача окончательно не исчезнет из уравнения."
     }
     // context: combat_drill_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%oldguard% looses a sharp whistle, gathering the new recruits around. %oldguard% looks about, grinning, then nods.%SPEECH_ON%Alright ye limpwrist teatsucking noodlearm goatfarkers, we're going on a march!%SPEECH_OFF%The veteran spends the rest of the day ruthlessly running the recruits as far as possible until the last one drops from exhaustion.%SPEECH_ON%Breathe, little babe, breathe! Take it all in. There's plenty to go around for the rest of us, don't feel bad! Swallow it like yer mother should've swallowed you. Now, I've got stains that ran faster than the lot of ye, so I'll be seeing y'all again tomorrow on good, proper time. That'd be before the sun rises, shitsticks.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%oldguard% пронзительно свистит, собирая новобранцев вокруг себя. %oldguard% оглядывает их, ухмыляется и кивает.%SPEECH_ON%Так, вы, размякшие, сиськососущие, макароннорукие козоебы, идём в поход!%SPEECH_OFF%Ветеран до конца дня безжалостно гоняет новобранцев так далеко, как только может, пока последний не валится с ног от изнеможения.%SPEECH_ON%Дыши, сосунок, дыши! Хватай воздух полной грудью. На всех нас его с избытком хватит, не переживай! Глотай так, как мать твоя должна была тебя проглотить. А теперь: у меня даже пятна на штанах бегали быстрее, чем вы все, так что увидимся завтра в положенное время. То есть до восхода солнца, дерьмоеды.%SPEECH_OFF%"
     }
     // context: combat_drill_event.o.create.s.Text
     {
         en = "%oldguard% shows little mercy and has the mercenaries running again and again in the days to come. After all, %oldguard% says, it's for their own damn good."
-        ru = ""
+        ru = "%oldguard% не проявляет пощады и в следующие дни снова и снова гоняет наёмников бегом. В конце концов, как говорит %oldguard%, это ради их же чёртова блага."
     }
     // FILE: mod_legends\hooks\events\events\come_across_ritual_event.nut
     // context: come_across_ritual_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_140.png[/img]The footsteps meander through what seems to an an ancient path, long downtrodden and broken by the frequent use of this trail. In the distance a chant becomes steadily louder and bolder. You tell the company to rest while you sneak forward, eventually finding a large bonfire.\n\n Around the fire cloaked figures circle this way and that, as if they knew of your intrusion and had set their sights on searching for you. %randombrother% crawls up beside you and shakes their head.%SPEECH_ON%Just what is going on down there? What should we do?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_140.png[/img]Ваши шаги петляют по тому, что, похоже, и есть древняя тропа — давно истоптанная и изрытая частым хождением. Вдали всё громче и смелее звучит песнопение. Вы велите отряду отдохнуть, а сами крадётесь вперёд и вскоре находите большой костёр.\n\n Вокруг огня кружат фигуры в плащах: туда-сюда, словно они знали о вашем вторжении и уже высматривают вас. %randombrother% подползает к вам и качает головой.%SPEECH_ON%Что там вообще творится? И что нам делать?%SPEECH_OFF%"
     }
     // context: come_across_ritual_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_140.png[/img]You decide to wait it out and see what happens. Just as you say that, the cultists drag an old man before the fire. He bows his head before the flames, opens his arms, and then falls in.\n\n There are no screams.\n\n Another man is pulled forward. He whispers words to a cultist, they both nod, and so too this man puts himself to the flame. A third is pushed forth, but unlike the others he is shackled and wild-eyed. He screams at the captors.%SPEECH_ON%Fark your god, he means nothing! It's all a lie!%SPEECH_OFF%A face appears in the flames, its shape bulbous and churning in the smoke and fire. It is cruelty embodied, and could be no better painted by flames than by darkness itself. It turns and grins. One of the cultist shouts.%SPEECH_ON%Davkul awaits you!%SPEECH_OFF%But the prisoner kicks one of his imprisoners and tries to make a run for it."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_140.png[/img]Вы решаете переждать и посмотреть, что будет. Едва вы это говорите, культисты подтаскивают к костру старика. Он склоняет голову перед пламенем, раскрывает объятия и падает в огонь.\n\n Криков нет.\n\n Вперёд вытаскивают второго. Он что-то шепчет культисту, оба кивают, и этот человек тоже сам бросается в пламя. Третьего выталкивают вперёд, но, в отличие от остальных, он в кандалах и с безумным взглядом. Он кричит на похитителей.%SPEECH_ON%Да плевать на твоего бога, он ничего не значит! Всё это ложь!%SPEECH_OFF%В пламени появляется лицо — раздутое, клубящееся в дыму и огне. Это воплощённая жестокость, и никакое пламя не изобразило бы её лучше, чем сама тьма. Оно поворачивается и ухмыляется. Один из культистов кричит.%SPEECH_ON%Давкул ждёт тебя!%SPEECH_OFF%Но пленник пинает одного из державших его и пытается бежать."
     }
     // context: come_across_ritual_event.o.create.s.Options[0].getResult.properties.CombatID
-    {
-        en = "Event"
-        ru = ""
-    }
+    // en = "Event"  // внутренний ID боя
     // FILE: mod_legends\hooks\events\events\cow_tipping_event.nut
     // context: cow_tipping_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_72.png[/img]While on the march, you come across a lone cow standing in a field. Not much to it: it's just a cow.\n\n But then %randombrother% sidles up next to you. %They're_randombrother% gnawing on some broomstraw and twists it around as %they_randombrother% talks.%SPEECH_ON%So who do you think can do it?%SPEECH_OFF%You ask 'do what.' %they_randombrother% smiles.%SPEECH_ON%Aw, sorry cap'. Didn't realize you hadn't heard. We're gonna see if someone can knock that cow over! Say, seeing as how we can only knock it over once, how about you choose which of us has a go?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_72.png[/img]Во время марша вам попадается одинокая корова, стоящая на лугу. Ничего особенного: просто корова.\n\n Но тут рядом с вами оказывается %randombrother%. Он жуёт соломинку и вертит её в зубах, пока говорит.%SPEECH_ON%Ну, как думаешь, кто сможет это сделать?%SPEECH_OFF%Вы спрашиваете: 'сделать что?' Он улыбается.%SPEECH_ON%А, прости, капитан. Не знал, что ты не слышал. Мы хотим проверить, сможет ли кто-нибудь завалить эту корову! Слушай, раз завалить её можно только раз, может, ты выберешь, кто из нас попробует?%SPEECH_OFF%"
     }
     // context: cow_tipping_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_72.png[/img]You tell the men to sort it out themselves. They quickly choose %cowtipper% who, after some badgering, agrees to give it a go.\n\n The sellsword carefully steps across the field, trying %their_other% best to avoid the cow patties. The cow itself nonchalantly looks over. It moos once before returning its short bovine attention to the grass. Snickering, the men shoo %cowtipper% onward, mouthing 'do it!' and 'what are you waiting for?' Finally, standing a few feet from the cow, %cowtipper% charges.%SPEECH_ON%Yaaahh!%SPEECH_OFF%%They_other% storms into the cow's side and %they_other% might as well have run into a house: %their_other% feet slip out from beneath %them_other% and %they_other% goes skidding beneath the animal, a glide well-oiled by fresh shit. The company bursts out laughing.%SPEECH_ON%You can't tip a cow ya fool! They're too goddam heavy!%SPEECH_OFF% %cowtipper% no doubt has a new beef with these jokers, but %their_other% 'sacrifice' was worth the easy entertainment."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_72.png[/img]Вы велите бойцам разобраться самим. Они быстро выбирают %cowtipper%, который после недолгих уговоров соглашается попробовать.\n\n Наёмник осторожно шагает через поле, изо всех сил стараясь не наступить на коровьи лепёшки. Корова равнодушно смотрит в его сторону. Она мычит один раз и возвращает своё недолгое внимание к траве. Посмеиваясь, бойцы подгоняют %cowtipper% вперёд, беззвучно шепча 'давай!' и 'чего ты ждёшь?'. Наконец, в паре шагов от коровы, %cowtipper% бросается вперёд.%SPEECH_ON%Йааах!%SPEECH_OFF%%cowtipper% врезается в коровий бок — и мог бы с тем же успехом врезаться в дом: ноги выскальзывают из-под него, и он юзом проезжает под животным по земле, хорошо смазанной свежим дерьмом. Отряд взрывается хохотом.%SPEECH_ON%Корову не опрокинешь, дурак! Они ж тяжёлые, зараза!%SPEECH_OFF% %cowtipper% наверняка теперь имеет зуб на этих шутников, но его 'жертва' стоила того, чтобы повеселиться."
     }
     // context: cow_tipping_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_72.png[/img]You tell the men to sort it out themselves. They quickly choose %cowtipper%. The sellsword carefully steps across the field, trying %their_other% best to avoid the cow patties. The cow itself nonchalantly looks over and moos once before returning its attention to the grass. Snickering, the men shoo %cowtipper% onward, mouthing 'do it!' and 'hurry now!'. Finally, standing a few feet from the cow, %cowtipper% charges forward.%SPEECH_ON%Yaaahh!%SPEECH_OFF%The scream spooks the cow. She dips her withers and kicks, catching %cowtipper% with a bit of hooved heel. %They_other% violently spins on %their_other% feet and twists right into the grass. The men laugh for a moment, then realize it's serious. As the cow moos and trots away, the sellsword is 'rescued.' Though badly hurt, %they_other%'ll survive this near-bovine homicide."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_72.png[/img]Вы велите бойцам разобраться самим. Они быстро выбирают %cowtipper%. Наёмник осторожно шагает через поле, изо всех сил стараясь не наступить на коровьи лепёшки. Корова равнодушно смотрит в его сторону, мычит один раз и возвращает внимание к траве. Посмеиваясь, бойцы подгоняют %cowtipper% вперёд, беззвучно шепча 'давай!' и 'живее!'. Наконец, в паре шагов от коровы, %cowtipper% бросается вперёд.%SPEECH_ON%Йааах!%SPEECH_OFF%Крик пугает корову. Она опускает круп и лягается, задевая %cowtipper% копытом. Его резко разворачивает на месте, и он кубарем летит в траву. Бойцы смеются было, но затем понимают, что дело серьёзно. Пока корова мычит и уходит трусцой, наёмника 'спасают'. Он сильно ушиблен, но переживёт это едва не состоявшееся убийство коровой."
     }
     // context: cow_tipping_event.o.create.::Legends.Screens.hook()
     // en = "Strong"  // идентификатор экрана
@@ -50166,94 +50155,94 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_72.png[/img]You figure the strong and burly %strong% could give the cow a good tipping. Your awkward wording alone has the men laughing, but %strong% respectfully bows.%SPEECH_ON%I am honored, sir.%SPEECH_OFF%%They_strong% rolls up %their_strong% sleeves and strolls across the field, striding over cow patties like a merchant stepping over the homeless. The cow looks over, raising a curious eyebrow. %strong% nods.%SPEECH_ON%That\'s right, I\'m coming.%SPEECH_OFF%More phrasing issues abound. Despite the laughter of the company, %strong% charges the cow. At first, %they_strong% simply presses against its side, muscled and heaving with breath. The men laugh as %their_strong% efforts get %them_strong% nowhere, but they quickly quiet down when the cow slides across the mud and grass. With a mighty roar, %strong% surges forward and the cow goes falling sideways with a confused moo.\n\n %otherbrother% stands there, slackjawed.%SPEECH_ON%It was a joke... I didn\'t think it was actually possible...%SPEECH_OFF%The company erupts in cheers for the strong man\'s incredible feat!";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_72.png[/img]You figure the strong and burly %strong% could give the cow a good tipping. Your awkward wording alone has the men laughing, but %strong% respectfully bows.%SPEECH_ON%I am honored, sir.%SPEECH_OFF%%They_strong% rolls up %their_strong% sleeves and strolls across the field, striding over cow patties like a merchant stepping over the homeless. The cow looks over, raising a curious eyebrow. %strong% nods.%SPEECH_ON%That's right, I'm coming.%SPEECH_OFF%More phrasing issues abound. Despite the laughter of the company, %strong% charges the cow. At first, %they_strong% simply presses against its side, muscled and heaving with breath. The men laugh as %their_strong% efforts get %them_strong% nowhere, but they quickly quiet down when the cow slides across the mud and grass. With a mighty roar, %strong% surges forward and the cow goes falling sideways with a confused moo.\n\n %otherbrother% stands there, slackjawed.%SPEECH_ON%It was a joke... I didn't think it was actually possible...%SPEECH_OFF%The company erupts in cheers for the strong man's incredible feat!"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_72.png[/img]Вы решаете, что могучий и дюжий %strong% вполне может хорошенько завалить корову. Одной вашей неуклюжей формулировки хватает, чтобы бойцы засмеялись, но %strong% почтительно кланяется.%SPEECH_ON%Для меня честь, сэр.%SPEECH_OFF%Он закатывает рукава и идёт через поле, перешагивая коровьи лепёшки, словно купец — через бездомных. Корова смотрит в его сторону и удивлённо поднимает бровь. %strong% кивает.%SPEECH_ON%Всё верно, я иду.%SPEECH_OFF%Неуклюжих фраз вокруг становится всё больше. Несмотря на смех отряда, %strong% бросается на корову. Сначала он просто наваливается на её бок, напрягая мышцы и тяжело дыша. Бойцы смеются, глядя на его тщетные старания, но быстро замолкают, когда корова скользит по грязи и траве. С могучим рёвом %strong% напирает, и корова валится набок с растерянным мычанием.\n\n %otherbrother% стоит с открытым ртом.%SPEECH_ON%Это была шутка... Я не думал, что это и правда возможно...%SPEECH_OFF%Отряд взрывается приветственными криками в честь невероятного подвига силача!"
     }
     // context: cow_tipping_event.o.create.::Legends.Screens.hook()
     // en = "Cocky"  // идентификатор экрана
     // context: cow_tipping_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_72.png[/img]Before you can even finish your sentence, %cocky% beats %their_cocky% chest and steps forward.%SPEECH_ON%I will fell that petty cow!%SPEECH_OFF%You remind %them_cocky% that the company has no beef with the bovine creature and that this is all for fun and games. %They_cocky% stands there, arms tent-poled with %their_cocky% fists at %their_cocky% hips.%SPEECH_ON%Nonsense. The company laughs and thinks this an impossibility, but I'm here to show them all just how wrong they are!%SPEECH_OFF%The cocksure sellsword steps into the field and immediately cuts %their_cocky% boot across a cow patty. %They_cocky% sidewinders forward, arms flailing for balance, but it's all for naught as %they_cocky% slams to the ground. The men burst into laughter. The cow glances over before simply walking off. %cocky% cleans %themselves_cocky% up.%SPEECH_ON%A minor misstep. But look! The cowardly cattle wants no part of me!%SPEECH_OFF%%otherbrother% laughs and points at the sellsword's stained garb.%SPEECH_ON%Maybe, but it looks like you got a little part of her.%SPEECH_OFF%The cocky sellsword quickly swipes the shite off %their_cocky% shirt. Despite the failure, %they_cocky% is undeterred and the men are almost passing out they're laughing so hard."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_72.png[/img]Не успеваете вы договорить, как %cocky% бьёт себя в грудь и выходит вперёд.%SPEECH_ON%Я свалю эту жалкую корову!%SPEECH_OFF%Вы напоминаете, что у отряда нет никаких счётов с этим животным и всё это лишь ради забавы. %cocky% стоит, подбоченясь и уперев кулаки в бока.%SPEECH_ON%Чепуха. Отряд смеётся и считает это невозможным, но я здесь, чтобы показать всем, как они ошибаются!%SPEECH_OFF%Самоуверенный наёмник выходит на поле и тут же наступает сапогом на коровью лепёшку. Он идёт боком, размахивая руками для равновесия, но всё напрасно: он грохается на землю. Бойцы покатываются со смеху. Корова бросает на него взгляд и просто уходит прочь. %cocky% отряхивается.%SPEECH_ON%Маленькая оплошность. Но глядите! Трусливая скотина не желает иметь со мной дела!%SPEECH_OFF%%otherbrother% смеётся и указывает на испачканную одежду наёмника.%SPEECH_ON%Может быть, но, похоже, тебе от неё тоже кое-что перепало.%SPEECH_OFF%Самоуверенный наёмник поспешно смахивает дерьмо с рубахи. Несмотря на неудачу, он не унывает, а бойцы уже готовы упасть от смеха."
     }
     // FILE: mod_legends\hooks\events\events\creepy_guy_event.nut
     // context: creepy_guy_event.o.create.::Legends.Screens.hook()._screen.start.Options.insert().Text
     {
         en = "Our shieldmaiden seems interested, how about she takes the lead?"
-        ru = ""
+        ru = "Наша щитоносица, кажется, не прочь — как насчёт того, чтобы она взялась за дело?"
     }
     // context: creepy_guy_event.o.create.::Legends.Screens.hook()._screen.start.Options.insert().Text
     {
         en = "%militia% is eager to take action."
-        ru = ""
+        ru = "%militia% горит желанием действовать."
     }
     // context: creepy_guy_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]You muscle your way into the crowd, looking for fingers and toes or bloodied pockets. One man's got a good, lumpy sag in his pocket. You drive him into a corner and shake him down with a dagger to his throat.\n\n After him, you see a woman with a sickly grin on her face prancing along the cobbled stones. That's a scornful wench if you've ever seen one. Pulling her aside, you quickly find a finger and a toe in the linens of her frock. She lies and says they're just cooking ingredients. You tell her if that's the case then you'll report her to the guards for cannibalism. She gives them up.\n\n Returning the grossly extremities to the old man, you are promptly paid the five hundred crowns. He hardly even thanks you for your 'work' before rushing away. He never did explain what, exactly, such things were for. You don't care. Five hundred crowns is five hundred crowns."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]Вы проталкиваетесь сквозь толпу, высматривая пальцы рук и ног или окровавленные карманы. У одного мужчины в кармане подозрительно оттопыривается увесистый комок. Вы загоняете его в угол и трясёте с кинжалом у горла.\n\n После него вы замечаете женщину с болезненной ухмылкой на лице, пританцовывающую по булыжной мостовой. Это ещё та презрительная девица. Отведя её в сторону, вы быстро находите в складках её платья палец руки и палец ноги. Она лжёт, что это просто кулинарные ингредиенты. Вы говорите, что в таком случае донесёте на неё страже за каннибализм. Она отдаёт их.\n\n Возвращая мерзкие конечности старику, вы сразу же получаете свои пятьсот крон. Он едва успевает поблагодарить вас за 'работу', прежде чем убежать. Так и не объяснил, для чего именно нужны эти вещи. Вам всё равно. Пятьсот крон — это пятьсот крон."
     }
     // context: creepy_guy_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]%thief% laughs.%SPEECH_ON%Hell, this'll be easy.%SPEECH_OFF%%They_thief% goes off to the crowd and you lose sight of %them_thief% in an instant. The old man chews on his gums for awhile before raising his voice.%SPEECH_ON%This feller, %they_thief% is one to trust?%SPEECH_OFF%Before you can answer, %thief% emerges from behind the old man's shoulder and drops a bloody bandage into his palms. The creepy man unwraps the linens to discover freshly strewn extremities. The thief smugly smiles.%SPEECH_ON%Any thief worth %their_thief% salt learns to pickpocket before anything else. I usually go after keys instead of toes, but a job is a job. Also 'picked' some other things of interest here and there. Take a look.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]%thief% смеётся.%SPEECH_ON%Чёрт, да это будет легко.%SPEECH_OFF%Он уходит в толпу, и вы мгновенно теряете его из виду. Старик некоторое время жуёт дёснами, а затем повышает голос.%SPEECH_ON%Этому парню можно доверять?%SPEECH_OFF%Не успеваете вы ответить, как %thief% появляется из-за плеча старика и роняет ему на ладони окровавленный бинт. Жуткий старик разворачивает тряпицу и обнаруживает свежие, только что отрубленные конечности. Вор самодовольно улыбается.%SPEECH_ON%Любой вор, стоящий своей соли, сначала учится карманничать. Обычно я охочусь за ключами, а не за пальцами ног, но работа есть работа. Кстати, 'снял' кое-какие другие интересные вещицы там и сям. Взгляните.%SPEECH_OFF%"
     }
     // context: creepy_guy_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_92.png[/img]%minstrel% the minstrel grabs the old man by his shoulders.%SPEECH_ON%Say, what mighty muscles you seem to have, my burly friend. I shan't ask why you need the toes and fingers of that dead man...%SPEECH_OFF%The old man nods and says he'd never tell anyway. The minstrel continues.%SPEECH_ON%...but if you want a good, strong, and violent man, then am I not looking at it? It's you, old man! Take yer own fingers and toes and go with them to complete the task - ahem, whatever weird shite that might be, ahem - and you'll find the 'reward' you're after. You are the hero of this story, can't you see?%SPEECH_OFF%The old man spits and shakes his head.%SPEECH_ON%You take me for a fool, don't ya? Our business here is through! Get out of my way you sorry sellswords.%SPEECH_OFF%The old man leaves. You ask the minstrel what the hell %they're_minstrel% doing. %They_minstrel% shrugs and holds up a purse of crowns.%SPEECH_ON%Sleight of hand.%SPEECH_OFF%Nicely done. But you ask where your own purse is. %minstrel% raises another sack.%SPEECH_ON%Really, really good sleight of hand.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]%minstrel%-менестрель хватает старика за плечи.%SPEECH_ON%Скажите, какие могучие мышцы у вас, должно быть, мой дородный друг. Не стану спрашивать, зачем вам пальцы рук и ног того покойника...%SPEECH_OFF%Старик кивает и говорит, что всё равно никогда не признается. Менестрель продолжает.%SPEECH_ON%...но коль вам нужен добрый, сильный и свирепый человек, разве не его я вижу перед собой? Это же вы, старик! Возьмите собственные пальцы рук и ног, ступайте с ними и завершите дело — кхм, каким бы странным дерьмом оно ни было, кхм, — и получите 'награду', за которой пришли. Вы герой этой истории, разве не видите?%SPEECH_OFF%Старик сплёвывает и качает головой.%SPEECH_ON%Думаешь, я дурак? Наше дело кончено! Убирайтесь с дороги, жалкие наёмники.%SPEECH_OFF%Старик уходит. Вы спрашиваете менестреля, какого чёрта он творит. Тот пожимает плечами и поднимает кошель с кронами.%SPEECH_ON%Ловкость рук.%SPEECH_OFF%Отлично. Но вы спрашиваете, где ваш собственный кошель. %minstrel% поднимает ещё один мешочек.%SPEECH_ON%Очень, очень хорошая ловкость рук.%SPEECH_OFF%"
     }
     // context: creepy_guy_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_19.png[/img]%butcher% the butcher spits and says %they_butcher%'ll do it. You tell %them_butcher% that %they're_butcher% not exactly the thieving sort. %They_butcher% shakes %their_butcher% head.%SPEECH_ON%Naw. I mean I'll give him a finger. Just one, but it'll be a doozy and worth its weight in gold as far as this old fart's concerned. As far as you're concerned, captain, I want half the reward.%SPEECH_OFF%The creepy stranger nods as a smile crackles his dried, flaky skin.%SPEECH_ON%Yes... yes! A %person_butcher% who would do this would certainly fit the profile of the ingredients I need. Do it. Do it!%SPEECH_OFF%Before you can even agree to this, the butcher grabs a tong hanging off a nearby wall, leverages it atop an anvil, wedges a finger between the pincers, and presses %their_butcher% knee to the handle, promptly severing a finger all in one go. %They_butcher% wraps the hand before giving up the extremity to the stranger.%SPEECH_ON%There you have it: one especially cruel man's finger.%SPEECH_OFF%The stranger grabs it as though it were the key to the world. 'Marvelous!', you think he says, but it's hard to hear as he hurriedly gives you some crowns and runs off. It's actually more than you originally agreed to. The butcher has certainly 'earned' %their_butcher% half and you hand it over."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_19.png[/img]%butcher%-мясник сплёвывает и говорит, что сделает это. Вы говорите ему, что он не совсем из тех, кто промышляет воровством. Он качает головой.%SPEECH_ON%Не. Я имею в виду, что отдам ему палец. Всего один, но знатный — по мнению этого старого пердуна, он будет на вес золота. А что до тебя, капитан, я хочу половину награды.%SPEECH_OFF%Жуткий незнакомец кивает, и улыбка растрескивает его сухую, шелушащуюся кожу.%SPEECH_ON%Да... да! Тот, кто способен на такое, точно подойдёт под профиль нужных мне ингредиентов. Давай. Давай же!%SPEECH_OFF%Не успеваете вы согласиться, как мясник хватает висевшие на стене клещи, упирает их на наковальне, зажимает палец между губок и нажимает коленом на рукоять, одним разом отсекая палец. Он перевязывает руку и отдаёт конечность незнакомцу.%SPEECH_ON%Вот, держи: палец одного особенно жестокого человека.%SPEECH_OFF%Незнакомец хватает его так, будто это ключ ко всему миру. 'Изумительно!' — кажется, говорит он, но разобрать трудно: он наспех суёт вам несколько крон и убегает. На самом деле это больше, чем вы изначально договаривались. Мясник определённо 'заслужил' свою половину, и вы отдаёте её ему."
     }
     // context: creepy_guy_event.o.create.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/event_50.png[/img]As though waiting to be called forward, %shieldmaiden% steps before the old man and grimaces. She doesn\'t try to hide the blatant disgust she has for this connoisseur of loose limbs, but nevertheless invites him forward.%SPEECH_ON%You want the fingers of a violent, dangerous person? Take mine.%SPEECH_OFF%She offers her sword hand out to the creep who\'s almost as confused as you are by the offer. After sizing her up and perhaps satisfied to the malice of the hand offered to him, he produces a rust-mottled knife and reaches for the shieldmaiden\'s outstretched hand, eyes glazed over in a disturbing, hungry trance. In an instant, %shieldmaiden% pulls back and uses her shield to smash the outstretched arm of the old fool - a disgusting snap at the elbow and immediate wail of agony confirms your shieldmaiden struck true. Without relenting, the shield coils back for another strike, this time on the flapping jaw of the hollering creep, and one crunch later, his screams are notably muffled as he falls to the dirt. %shieldmaiden% stands proud over the crumpled mess of a man, notices his coin purse that now furnishes the floor, and soundly grabs it. She pockets some of it, then throws the rest back to you.%SPEECH_ON%Aww, tough luck old man. You\'ll have to be quicker than that.%SPEECH_OFF%Your shock at the swift and brutal violence is quickly dispelled as you see the digit-hungry crowd start to turn to investigate the commotion. Grabbing your shieldmaiden by the shoulder, you decide it\'s best if you get out of there.",
         mode = "pattern"
         en = "[img]gfx/ui/events/event_50.png[/img]As though waiting to be called forward, %shieldmaiden% steps before the old man and grimaces. She doesn't try to hide the blatant disgust she has for this connoisseur of loose limbs, but nevertheless invites him forward.%SPEECH_ON%You want the fingers of a violent, dangerous person? Take mine.%SPEECH_OFF%She offers her sword hand out to the creep who's almost as confused as you are by the offer. After sizing her up and perhaps satisfied to the malice of the hand offered to him, he produces a rust-mottled knife and reaches for the shieldmaiden's outstretched hand, eyes glazed over in a disturbing, hungry trance. In an instant, %shieldmaiden% pulls back and uses her shield to smash the outstretched arm of the old fool - a disgusting snap at the elbow and immediate wail of agony confirms your shieldmaiden struck true. Without relenting, the shield coils back for another strike, this time on the flapping jaw of the hollering creep, and one crunch later, his screams are notably muffled as he falls to the dirt. %shieldmaiden% stands proud over the crumpled mess of a man, notices his coin purse that now furnishes the floor, and soundly grabs it. She pockets some of it, then throws the rest back to you.%SPEECH_ON%Aww, tough luck old man. You'll have to be quicker than that.%SPEECH_OFF%Your shock at the swift and brutal violence is quickly dispelled as you see the digit-hungry crowd start to turn to investigate the commotion. Grabbing your shieldmaiden by the shoulder, you decide it's best if you get out of there."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_50.png[/img]Словно дожидаясь, когда её вызовут, %shieldmaiden% подходит к старику и кривится. Она не пытается скрыть явное отвращение к этому ценителю бренных конечностей, но всё же приглашает его подойти.%SPEECH_ON%Тебе нужны пальцы жестокого, опасного человека? Возьми мои.%SPEECH_OFF%Она протягивает свою руку с мечом жуткому типу, который растерян едва ли не так же, как и вы. Оценив её и, возможно, оставшись довольным злобой протянутой руки, он вынимает покрытый ржавыми пятнами нож и тянется к вытянутой руке щитоносицы; глаза его затянуты пеленой тревожного, голодного транса. В одно мгновение %shieldmaiden% отдёргивает руку и обрушивает щит на протянутую руку старого дурака — мерзкий хруст в локте и немедленный вопль боли подтверждают, что щитоносица попала в цель. Не давая передышки, она снова заносит щит для удара, на этот раз по болтающейся челюсти вопящего мерзавца, и после очередного хруста его крики заметно глохнут: он падает на землю. %shieldmaiden% гордо стоит над смятым мешком, бывшим человеком, замечает его кошель с монетами, теперь украшающий землю, и решительно его подхватывает. Часть она оставляет себе, а остальное бросает вам.%SPEECH_ON%Ох, не повезло, старик. Надо было быстрее.%SPEECH_OFF%Ваш шок от стремительного и жестокого насилия быстро рассеивается: вы видите, как падкая до пальцев толпа начинает оборачиваться на шум. Схватив щитоносицу за плечо, вы решаете, что лучше убраться отсюда."
     }
     // context: creepy_guy_event.o.create.m.Screens.push().Options.Text
     {
         en = "Well, can't say that's what I would have done"
-        ru = ""
+        ru = "Что ж, не скажу, что поступил бы так же."
     }
     // context: creepy_guy_event.o.create.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Enjoyed beating some old creep to the ground"
-        ru = ""
+        ru = "С удовольствием отлупил старого мерзавца"
     }
     // context: creepy_guy_event.o.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_65.png[/img]%militia% looks at the throng of peasants - all clamouring for their own macabre memento - and shakes %their_militia% head. You see %them_militia% pull a number of mismatched rags from %their_militia% jacket pocket and quickly tie one around %their_militia% arm before passing the rest to a few of the sturdier looking men from the company. %SPEECH_ON%With me. Follow my lead, and this should be over quick.%SPEECH_OFF%The deputised mercenaries are confused but agree nonetheless, perhaps eager to dispense lawful violence against such a lawless mob, or perhaps obliged by the unquestionable gravitas in %militia%'s order. One ties a floral patch around their arm, earning smirks from the rest of the company as they set off into the rabble. What follows resembles the sound of battle - as though the mob had suddenly become feral and decided to gorge themselves on your ad-hoc militia's flesh. Orders, roars, jeers, thuds, boos, and a few embarrassing yelps later, the crowd begins to calm, albeit with a few loud grumbles about them “ruining the fun”. The shouts of your impromptu militia turn to firm but measured commands to disperse and leave the dead alone, no matter how guilty they are. With the peasants returning to the less exciting doldrum of their insignificant realities, %militia% approaches with a self-assured smile.%SPEECH_ON%Well, captain. It can be a real ball-ache at times, but it's just like wrangling chickens: you find the cockerel and shut it up, and the rest don't feel as cocky all of a sudden.%SPEECH_OFF%%They_militia% turns and gestures to a battered peasant - the instigator perhaps - dazed and slipping in the churned earth of the mob as they slip away. You can't say you've ever been involved in chicken wrangling, but you feel you have a better idea of it now. The creep smiles a near toothless smile and slips a purse into your hands, looking through you to the now abandoned corpse. He licks his cracked lips as %militia% undoes their armband and pockets it as %they_militia% join the rest of the company.%SPEECH_ON%Wait, who was that?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_65.png[/img]%militia% смотрит на толпу крестьян, требующих каждый свой жуткий сувенир, и качает головой. На ваших глазах %militia% вытаскивает из кармана куртки несколько разноцветных тряпиц и быстро повязывает одну себе на руку, а остальные раздаёт нескольким наиболее крепким на вид бойцам отряда. %SPEECH_ON%За мной. Делайте, как я, и всё быстро закончится.%SPEECH_OFF%Назначенные в помощь наёмники сбиты с толку, но всё же соглашаются — возможно, им не терпится применить законное насилие к такой беззаконной толпе, а возможно, их обязывает непререкаемая внушительность приказа %militia%. Один повязывает на руку цветастую заплатку, чем вызывает ухмылки остальных бойцов, пока они выдвигаются в толпу. То, что следует дальше, напоминает звуки боя — словно толпа внезапно одичала и решила полакомиться плотью вашего импровизированного ополчения. Приказы, рёв, насмешки, глухие удары, улюлюканье и несколько конфузных визгов спустя толпа начинает утихать, хотя ещё слышны громкие ворчания о том, что ей 'испортили веселье'. Крики вашего самозваного ополчения сменяются твёрдыми, но размеренными требованиями разойтись и оставить покойников в покое — как бы виновны те ни были. Когда крестьяне возвращаются к унылой скуке своих ничтожных жизней, %militia% подходит с самоуверенной улыбкой.%SPEECH_ON%Что ж, капитан. Иногда это сущий геморрой, но с этим, как с курами: найдёшь петуха и закроешь ему клюв, а остальные разом перестают петушиться.%SPEECH_OFF%%militia% оборачивается и указывает на избитого крестьянина — возможно, зачинщика, — который, оглушённый, скользит по истоптанной толпой земле и уходит прочь. Не скажете, что вам когда-либо доводилось укрощать кур, но теперь вы, кажется, лучше понимаете, как это делается. Жуткий тип улыбается почти беззубой улыбкой и вкладывает вам в руку кошель, глядя сквозь вас на оставленный труп. Он облизывает потрескавшиеся губы, а %militia% снимает повязку с руки и прячет её в карман, присоединяясь к остальному отряду.%SPEECH_ON%Постой, кто это был?%SPEECH_OFF%"
     }
     // context: creepy_guy_event.o.create.m.Screens.push().Options.Text
     {
         en = "Don't worry about it, let's go."
-        ru = ""
+        ru = "Не бери в голову, пойдём."
     }
     // context: creepy_guy_event.o.create.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Happy to restore order to a town."
-        ru = ""
+        ru = "Рад, что восстановил порядок в городе."
     }
     // FILE: mod_legends\hooks\events\events\cripple_pep_talk_event.nut
     // context: cripple_pep_talk_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]%cripple% the cripple asks how %veteran% does it. The veteran raises an eyebrow.%SPEECH_ON%Do what?%SPEECH_OFF%The cripple bounces their head around as if figuratively beating around the bush.%SPEECH_ON%You know, it. Fight. Every time I get out there, I just think I'm not up to it, as though I were dragging you folk down.%SPEECH_OFF%%veteran% laughs.%SPEECH_ON%Aye, I get what you mean. A cripple ain't fit for sellswording. But is that who you are? Just a cripple? Or are ye a hero? You can choose to let your wobbles and ungainliness define who you are, or you can make your own path, as crooked and hobbled it may be.%SPEECH_OFF%Nodding, %cripple%'s face starts to glow.%SPEECH_ON%You're right. I'm not all that I could be and I got the body of a dying nun, but no one will put in more effort than I!%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]%cripple%-калека спрашивает, как у %veteran% это получается. Ветеран поднимает бровь.%SPEECH_ON%Что именно?%SPEECH_OFF%Калека мотает головой, словно подбираясь к делу издалека.%SPEECH_ON%Ну, это. Драться. Каждый раз, когда я выхожу в поле, я думаю, что не справлюсь, словно тяну вас всех на дно.%SPEECH_OFF%%veteran% смеётся.%SPEECH_ON%Ага, понимаю, о чём ты. Калека не годится в наёмники. Но разве это то, кто ты есть? Просто калека? Или ты герой? Ты можешь позволить своим шатким ногам и неуклюжести определять, кто ты, или проложить собственный путь — каким бы кривым и хромым он ни был.%SPEECH_OFF%Кивая, %cripple% начинает сиять лицом.%SPEECH_ON%Ты прав. Я не всё, чем мог бы быть, и тело у меня как у умирающей монахини, но никто не приложит больше усилий, чем я!%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\cripple_vs_injury_event.nut
     // context: cripple_vs_injury_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]The recent battle left %injured% with a horrific and permanent injury. As the mercenary sits glumly about the campfire, %cripple% the cripple takes a seat next to the injured.%SPEECH_ON%So here you sit, bummed out about something that don't matter. Look at me. Just look at me! Look at where I am! I've lost that which can't be returned, but did I dwell on it? No. I pressed on. I joined the %companyname%. Because that, that injury right there, that's gone and done. This up here...%SPEECH_OFF%The cripple taps the side of their head.%SPEECH_ON%Up here is what can be made anew. Up here is where you can think, yeah, that happened, but I'm still alive and I'm still in this. If the world wants me dead, it'll have to take all the pieces I got to give because I'm not giving up until the last of me is gone!%SPEECH_OFF%%injured% nods with a mood that seems infinitely improved."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img]Недавняя битва оставила %injured% с ужасной и неизлечимой травмой. Пока наёмник уныло сидит у костра, %cripple%-калека усаживается рядом с раненым.%SPEECH_ON%Вот ты сидишь и убиваешься из-за того, что не имеет значения. Посмотри на меня. Просто посмотри на меня! Посмотри, где я! Я потерял то, что не вернуть, но разве я зацикливался на этом? Нет. Я шёл дальше. Я вступил в %companyname%. Потому что та травма — дело прошлое. А вот это, наверху...%SPEECH_OFF%Калека стучит себя по голове.%SPEECH_ON%Здесь можно всё начать заново. Здесь ты можешь подумать: да, это случилось, но я всё ещё жив и всё ещё в строю. Если мир хочет меня убить, ему придётся забрать всё, что у меня есть, потому что я не сдамся, пока от меня ничего не останется!%SPEECH_OFF%%injured% кивает, и настроение его, кажется, несоизмеримо улучшилось."
     }
     // context: cripple_vs_injury_event.o.create.s.Options[0].Text
     {
         en = "Quite the spirit on that one."
-        ru = ""
+        ru = "Вот это сила духа!"
     }
     // FILE: mod_legends\hooks\events\events\crisis\civilwar_ambush_event.nut
     // context: civilwar_ambush_event.o.create.s.start._event.m.NobleHouse.addPlayerRelation()
@@ -50449,76 +50438,76 @@ local pairs = [
     // context: cultist_finale_event.o.create.s.start.::Legends.addFallen()
     {
         en = "Sacrificed to Davkul"
-        ru = ""
+        ru = "Принесён в жертву Давкулу"
     }
     // context: cultist_finale_event.o.create.s.start.List.push().text
     {
         // text = _event.m.Sacrifice.getName() + " has died"
         mode = "pattern"
-        en = "<_event.m.Sacrifice.getName()> has died"
-        ru = ""
+        en = "<name:str> has died"
+        ru = "<name> погиб"
     }
     // context: cultist_finale_event.o.create.s.start.item.m.Description
     {
         // item.m.Description = "A grisly aspect of Davkul, an ancient power not from this world, and the last remnants of " + _event.m.Sacrifice.getName() + " from whose body it has been fashioned. It shall never break, but instead keep regrowing its scarred skin on the spot.";
         mode = "pattern"
-        en = "A grisly aspect of Davkul, an ancient power not from this world, and the last remnants of <_event.m.Sacrifice.getName()> from whose body it has been fashioned. It shall never break, but instead keep regrowing its scarred skin on the spot."
-        ru = ""
+        en = "A grisly aspect of Davkul, an ancient power not from this world, and the last remnants of <name:str> from whose body it has been fashioned. It shall never break, but instead keep regrowing its scarred skin on the spot."
+        ru = "Жуткое воплощение Давкула, древней силы не из этого мира, и последние останки <name>, из тела которого оно сотворено. Оно никогда не сломается, но будет вновь отращивать свою израненную кожу прямо на месте."
     }
     // context: cultist_finale_event.o.create.s.start.List.push().text
     {
         // text = "You gain the " + item.getName()
         mode = "pattern"
-        en = "You gain the <item.getName()>"
-        ru = ""
+        en = "You gain the <item:str>"
+        ru = "Вы получаете <item>"
     }
     // context: cultist_finale_event.o.create.s.start.bro.improveMood()
     {
         en = "Appeased Davkul"
-        ru = ""
+        ru = "Умилостивил Давкула"
     }
     // context: cultist_finale_event.o.create.s.start.bro.worsenMood()
     {
         // bro.worsenMood(3.0, "Horrified by the death of " + _event.m.Sacrifice.getName());
         mode = "pattern"
-        en = "Horrified by the death of <_event.m.Sacrifice.getName()>"
-        ru = ""
+        en = "Horrified by the death of <name:str>"
+        ru = "В ужасе от гибели <name>"
     }
     // context: cultist_finale_event.o.create.s.start.bro.worsenMood()
     {
         en = "Was denied the chance to appease Davkul"
-        ru = ""
+        ru = "Был лишён возможности умилостивить Давкула"
     }
     // FILE: mod_legends\hooks\events\events\cultist_vs_old_gods_event.nut
     // context: cultist_vs_old_gods_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img] You step off to the side, letting the mercenaries hash out their differences as folk with great differences do. Fists for arguments, the follower of the old gods makes a case, battering the cultist again and again. But the sellsword with the scarred head only grins in return. Eyes puffing up, the lids purpled and puckering over eyes. Yet, still, the grin, and there is bloody laughter spewing out of a reddened mouth.%SPEECH_ON%Such darkness! Davkul is most pleased!%SPEECH_OFF%With an anxious look, %oldgods% steps off %cultist% and backs away. Rubbing his bloodied knuckles, realizing a few may have broken in the seemingly one-sided scuffle. But it's the cultist's words that hurt most of all.%SPEECH_ON%Man isn't tempted by the darkness, he is called to it! Lost without it! Gleeful in its return!%SPEECH_OFF%Almost afraid to look back, %oldgods% hurries away as the cultist remains behind, laughing and chuckling on the grass, nobody daring to get near."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img] Вы отступаете в сторону, позволяя наёмникам уладить разногласия так, как это делают люди с большими разногласиями. Сторонник старых богов подкрепляет доводы кулаками, раз за разом колотя культиста. Но наёмник со шрамом на голове лишь ухмыляется в ответ. Глаза его заплывают, веки наливаются багровым и опухают. И всё же ухмылка не сходит с лица, а из покрасневшего рта вырывается кровавый смех.%SPEECH_ON%Вот это тьма! Давкул весьма доволен!%SPEECH_OFF%С тревожным видом %oldgods% отходит от %cultist% и пятится назад. Он растирает окровавленные костяшки, понимая, что некоторые, возможно, сломаны в этой, казалось бы, односторонней потасовке. Но сильнее всего ранят именно слова культиста.%SPEECH_ON%Человека не искушает тьма — его зовут к ней! Без неё он потерян! И ликует, когда она возвращается!%SPEECH_OFF%Едва ли не боясь оглянуться, %oldgods% поспешно уходит, а культист остаётся позади, посмеиваясь и хихикая на траве, и никто не решается к нему подойти."
     }
     // context: cultist_vs_old_gods_event.o.create.s.Options[0].Text
     {
         en = "I didn't know %oldgods% could get so angry."
-        ru = ""
+        ru = "Не знал, что %oldgods% может так разозлиться."
     }
     // context: cultist_vs_old_gods_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_03.png[/img] The way things are going, you've hardly a mercenary to spare. Just as fists are about to start flying, you step in between the two and put an end to it. You tell %oldgods% they are better than this, and you tell %cultist% nothing, for the cultist is almost bowled over in fits of laughter. Pointing, grinning madly.%SPEECH_ON%The light steps in, but darkness is patient. Davkul awaits you all.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_03.png[/img] Судя по тому, как идут дела, у вас почти не осталось наёмников, которыми можно разбрасываться. Едва кулаки собираются замелькать, вы встаёте между ними и кладёте этому конец. Вы говорите %oldgods%, что он лучше этого, а %cultist% не говорите ничего: культист едва держится на ногах от приступов хохота. Он указывает пальцем и безумно ухмыляется.%SPEECH_ON%Свет вмешивается, но тьма терпелива. Давкул ждёт вас всех.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\cultist_vs_uneducated_event.nut
     // context: cultist_vs_uneducated_event.o.create.::Legends.Screens.hook()._screen.start
     {
         // _event.m.Uneducated.getBackground().m.RawDescription += " " + _event.m.Cultist.getName() + " helped " + _event.m.Uneducated.getName() + " see the darkness.";
         mode = "pattern"
-        en = " <_event.m.Cultist.getName()> helped <_event.m.Uneducated.getName()> see the darkness."
-        ru = ""
+        en = " <cultist:str> helped <uneducated:str> see the darkness."
+        ru = " <cultist> помог <uneducated> увидеть тьму."
     }
     // context: cultist_vs_uneducated_event.o.create.::Legends.Screens.hook()._screen.start.List.text
     {
         // text = _event.m.Uneducated.getName() + " has been converted to a Cultist"
         mode = "pattern"
-        en = "<_event.m.Uneducated.getName()> has been converted to a Cultist"
-        ru = ""
+        en = "<name:str> has been converted to a Cultist"
+        ru = "<name> обращён в культиста"
     }
     // FILE: mod_legends\hooks\events\events\dastard_loses_trait_event.nut
     // context: dastard_loses_trait_event.o.create.s.Text
@@ -50526,62 +50515,54 @@ local pairs = [
         // s.Text = "[img]gfx/ui/events/event_58.png[/img]You come across %braveman1% and %braveman2% sitting with %dastard%. The two mercenaries are pepping up the rather skittish %sibling_dastard%, letting %them_dastard% know that there is nothing to fear in battle. %dastard% explains that %they_dastard% is fearful of a painful death. %braveman1% says %they_braveman1% has seen many people die and by the sword, truly, is one of the fastest. %braveman2% raises %their_braveman2% hand.%SPEECH_ON%Unless it gets you in the stomach.%SPEECH_OFF%%braveman1% nods.%SPEECH_ON%Right. But other than that, you have nothing to fear!%SPEECH_OFF%";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_58.png[/img]You come across %braveman1% and %braveman2% sitting with %dastard%. The two mercenaries are pepping up the rather skittish %sibling_dastard%, letting %them_dastard% know that there is nothing to fear in battle. %dastard% explains that %they_dastard% is fearful of a painful death. %braveman1% says %they_braveman1% has seen many people die and by the sword, truly, is one of the fastest. %braveman2% raises %their_braveman2% hand.%SPEECH_ON%Unless it gets you in the stomach.%SPEECH_OFF%%braveman1% nods.%SPEECH_ON%Right. But other than that, you have nothing to fear!%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_58.png[/img]Вы застаёте %braveman1% и %braveman2% сидящими вместе с %dastard%. Двое наёмников подбадривают довольно пугливого бойца, втолковывая ему, что в бою нечего бояться. %dastard% объясняет, что боится мучительной смерти. %braveman1% говорит, что повидал немало смертей и что смерть от меча, право же, одна из самых быстрых. %braveman2% поднимает руку.%SPEECH_ON%Если только не в живот.%SPEECH_OFF%%braveman1% кивает.%SPEECH_ON%Верно. Но кроме этого, бояться нечего!%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\dead_lumberjack_event.nut
     // context: dead_lumberjack_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]The forest is home to many curiosities and dead bodies, really, aren't even the most curious of those. So when you stumble upon a litter of dead lumberjacks the only thing that piques your interest is the lump of a direwolf slain beside them. %randombrother% eyes the tracks going back and forth across a cutting field so abruptly interrupted that some axes were left hewn into tree trunks. %They_randombrother% spits and nods.%SPEECH_ON%Poor fellas. Looks like some direwolves bushwhacked them something fierce.%SPEECH_OFF%You have the men collect what's left to be recovered and make your leave."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]Лес хранит немало диковин, и мертвецы, право же, не самые странные из них. Поэтому, наткнувшись на груду тел мёртвых лесорубов, вы интересуетесь лишь тушей лютоволка, убитого рядом с ними. %randombrother% разглядывает следы, снующие взад-вперёд по вырубке, прерванной столь внезапно, что несколько топоров так и остались воткнутыми в стволы. %randombrother% сплёвывает и кивает.%SPEECH_ON%Бедняги. Похоже, какие-то лютоволки напали на них из засады, да ещё как лихо.%SPEECH_OFF%Вы велите бойцам собрать всё, что ещё можно унести, и уходите."
     }
     // FILE: mod_legends\hooks\events\events\deserter_in_forest_event.nut
     // context: deserter_in_forest_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]While trundling through the forest, birds suddenly scatter into the sky, shaking the trees and branches with the very frightful urgency of their leaving. Not a moment later does a figure come barreling through a bush, looking more flash flood than flesh and blood. The frightened human seizes up, this dirty earthen golem, and begs you for a place to hide.%SPEECH_ON%Look, I'll be perfectly honest. I'm a deserter. That's that. I didn't, I mean, alright I don't really have a defense. But look, what are you? Mercenaries? Great! Hide me and I'll fight for you to the end of time!%SPEECH_OFF%Halfway through the pleading spiel, you hear dogs barking in the distance. The deserter instinctively hides away into an arboreal cubby, quickly covering over with dirt. The dirt pile nods as if to say you've already come to an agreement.\n\n Bounty hunters come through the tree line, their dogs already sniffing around. Their lieutenant looks around.%SPEECH_ON%Don't even try to fool me, sellsword. I know that deserter came this way. Two hundred crowns for the head. Where is the wretch?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]Пока вы пробираетесь через лес, птицы внезапно взмывают в небо, сотрясая деревья и ветви перепуганной поспешностью своего бегства. Мгновением позже из кустов выныривает фигура, больше похожая на грязевой сель, чем на человека из плоти и крови. Перепуганный человек замирает — этот грязный земляной голем — и умоляет вас дать ему место, где спрятаться.%SPEECH_ON%Слушай, скажу начистоту. Я дезертир. Вот и всё. Я не... то есть, ладно, оправдания у меня нет. Но погоди, а вы кто? Наёмники? Отлично! Спрячьте меня, и я буду сражаться за вас до конца времён!%SPEECH_OFF%На середине этой мольбы вы слышите вдалеке собачий лай. Дезертир по инстинкту ныряет в какую-то лесную нору и торопливо засыпает себя землёй. Куча земли кивает, словно говоря, что вы уже обо всём договорились.\n\n Из-за деревьев выходят охотники за головами, их псы уже рыщут по сторонам. Их лейтенант оглядывается.%SPEECH_ON%Даже не пытайся меня одурачить, наёмник. Я знаю, что дезертир пошёл сюда. Двести крон за его голову. Где эта мразь?%SPEECH_OFF%"
     }
     // context: deserter_in_forest_event.o.create.s.Options[0].Text
     {
         en = "Right there."
-        ru = ""
+        ru = "Вон там."
     }
     // context: deserter_in_forest_event.o.create.s.start._event.m.Dude.::World.getTemporaryRoster().create()
-    {
-        // _event.m.Dude = ::World.getTemporaryRoster().create("scripts/entity/tactical/" + (::World.Assets.getOrigin().getID() == "scenario.legends_risen_legion" ? "legend_player_legion" : "player"));
-        en = "scripts/entity/tactical/legend_player_legion"
-        ru = ""
-    }
+    // en = "scripts/entity/tactical/legend_player_legion"  // технический путь к классу
     // context: deserter_in_forest_event.o.create.s.start._event.m.Dude.::World.getTemporaryRoster().create()
-    {
-        // _event.m.Dude = ::World.getTemporaryRoster().create("scripts/entity/tactical/" + (::World.Assets.getOrigin().getID() == "scenario.legends_risen_legion" ? "legend_player_legion" : "player"));
-        en = "scripts/entity/tactical/player"
-        ru = ""
-    }
+    // en = "scripts/entity/tactical/player"  // технический путь к классу
     // context: deserter_in_forest_event.o.create.s.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "You found %name% the deserter being chased through the forest. Though bounty hunters were hot on the trail, you elected to defend the fugitive and for that swore an oath to you."
-        ru = ""
+        ru = "Вы нашли дезертира по имени %name%, которого гнали через лес. Хотя охотники за головами шли по следу, вы решили защитить беглеца, и за это он присягнул вам на верность."
     }
     // context: deserter_in_forest_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]You nod to where the deserter is hiding, who must have kept one distrusting eye on you because the mess of dirt immediately jumps out of the hole and goes fleeing. The dogs run the deserter down with ease, glomming on with caninal ferocity and dragging the screaming ass to the ground. Before you can even so much as laugh, the bounty hunter puts a bag of crowns into your palm.%SPEECH_ON%That's half my cut, but without the happenstance of your being here, I'm not sure we would have caught that wily dastard.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]Вы киваете в сторону, где прячется дезертир. Тот, видимо, следил за вами одним недоверчивым глазом, потому что куча земли тут же выскакивает из ямы и бросается наутёк. Псы без труда догоняют дезертира, вцепляются в него с собачьей яростью и валят визжащего мерзавца на землю. Не успеваете вы даже посмеяться, как охотник за головами вкладывает вам в ладонь мешочек с кронами.%SPEECH_ON%Это половина моей доли, но без счастливой случайности, что ты оказался здесь, не уверен, что мы вообще поймали бы этого хитрого прохиндея.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\disowned_noble_reminisces_event.nut
     // context: disowned_noble_reminisces_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]You find %disowned% sitting by %themselves_disowned% outside the camp. As the jeers and cheers of the mercenaries around the campfire crackle behind you, you approach the %person_disowned% and ask what %they_disowned%'s sulking for. %They_disowned% shrugs.%SPEECH_ON%Not sulking, sir, just thinking. Though I suppose one could be easily mistaken for the other.%SPEECH_OFF%Chuckling, %they_disowned% offers a bit of %their_disowned% drink, which you take. Settling down beside %them_disowned%, you ask what it is %they_disowned% is 'thinking' about. The disowned noble%person_disowned% shrugs again.%SPEECH_ON%Ahh, nothing really. Just thinking about home. I'm a long ways away from it now, and the last I remember of it isn't exactly the best, yet I still find myself wishing to be there now and again. Homesick for a land that thinks me a sort of noble sickness, go figure.%SPEECH_OFF%You hand %them_disowned% back to %their_disowned% drink as %they_disowned% probably needs it more than you. While you're still clearheaded, you try and speak your mind..."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img]Вы находите %disowned% сидящим в одиночестве за лагерем. Пока позади вас трещат насмешки и крики наёмников у костра, вы подходите к этому опальному дворянину и спрашиваете, что он дуется. Он пожимает плечами.%SPEECH_ON%Не дуюсь, сэр, просто думаю. Хотя, полагаю, одно легко принять за другое.%SPEECH_OFF%Усмехнувшись, он протягивает вам немного своей выпивки, и вы принимаете. Устроившись рядом, вы спрашиваете, о чём же он 'думает'. Опальный дворянин снова пожимает плечами.%SPEECH_ON%Да так, ни о чём. Просто о доме. Сейчас я далеко от него, и последнее, что я о нём помню, не самое лучшее, но я всё равно то и дело ловлю себя на желании вернуться туда. Тоска по родине, которая считает меня каким-то дворянским недугом, — поди ж ты.%SPEECH_OFF%Вы возвращаете ему выпивку — она ему, вероятно, нужнее, чем вам. Пока голова у вас ещё ясная, вы пытаетесь высказать, что думаете..."
     }
     // context: disowned_noble_reminisces_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]You speak.%SPEECH_ON%Where you're from is a house, not a home. You yearn for a different place in a different time, when you're in this place, right here, right now. The %companyname% looks after you, and you it, and only together will we persevere.%SPEECH_OFF%The %person_disowned% stares into %their_disowned% drink for a time. %They_disowned% chuckles, sips, and wipes the froth away.%SPEECH_ON%Yeah, I suppose that's one way to look at it. Thank you, captain.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img]Вы говорите.%SPEECH_ON%То место, откуда ты родом, — это жилище, а не дом. Ты тоскуешь по другому месту в другое время, хотя находишься в этом самом месте, прямо здесь и сейчас. %companyname% заботится о тебе, а ты о ней, и только вместе мы выстоим.%SPEECH_OFF%Опальный дворянин некоторое время смотрит в свою кружку. Он усмехается, отпивает и утирает пену.%SPEECH_ON%Да, пожалуй, можно и так на это смотреть. Спасибо, капитан.%SPEECH_OFF%"
     }
     // context: disowned_noble_reminisces_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]You clap the %person_disowned% on %their_disowned% shoulder and speak.%SPEECH_ON%Hey, thinking of the old is good for the soul, even if it's through a thicket of shit and cruelty and evil and all else that makes any %person_disowned% stay up at night. But it's only good for a time. You look at the past, you acknowledge it, and then you move on. You have to be sure to only visit the past, not dwell in it. Everyone here has a past, %disowned%, and in that respect you will never be alone.%SPEECH_OFF%The disowned noble%person_disowned% stares at the ground for a time. %They_disowned% slowly starts to nod.%SPEECH_ON%Yeah, yeah, that's right. I guess a part of me was worried that I was genuinely wanting to return there. I was picturing it with the hearth alight, smoke out of the chimney, soft candlelight beyond the windows, and my family there awaiting me. I was ignoring the locked door, the guard dogs squatting outside, and those I love telling me to never come back lest it's in a box to bury far beneath the earth. I wasn't thinking of my past so much as dreaming of it, and I think you've helped me realize that, captain. Thank you. I know that, one day, I shan't have to dream about the %companyname%, but instead remember it clearly and fondly.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img]Вы хлопаете его по плечу и говорите.%SPEECH_ON%Эй, думать о былом полезно для души, даже если это дебри дерьма, жестокости, зла и всего прочего, что не даёт спать по ночам кому угодно. Но это полезно лишь до поры. Ты смотришь на прошлое, признаёшь его и идёшь дальше. Важно лишь навещать прошлое, а не жить в нём. У каждого здесь есть прошлое, %disowned%, и в этом смысле ты никогда не останешься один.%SPEECH_OFF%Опальный дворянин некоторое время смотрит в землю. Он медленно начинает кивать.%SPEECH_ON%Да, да, верно. Полагаю, часть меня боялась, что я и вправду хочу туда вернуться. Я представлял себе горящий очаг, дым из трубы, мягкий свет свечей за окнами и семью, ждущую меня. Я закрывал глаза на запертую дверь, сторожевых псов у входа и на то, что те, кого я люблю, велят мне не возвращаться, разве что в гробу, чтобы закопать поглубже в землю. Я не столько вспоминал своё прошлое, сколько мечтал о нём, и, кажется, ты помог мне это понять, капитан. Спасибо. Я знаю, что однажды мне не придётся мечтать о %companyname%, а я буду ясно и с теплотой вспоминать о ней.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\dlc2\addict_steals_potion_event.nut
     // context: addict_steals_potion_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -52469,121 +52450,121 @@ local pairs = [
     // context: dogfighting_event.o.create.s.Options.Text
     {
         en = "Alright, but I'm going with you."
-        ru = ""
+        ru = "Ладно, но я иду с тобой."
     }
     // context: dogfighting_event.o.create.s.Options.Text
     {
         en = "That's not going to happen."
-        ru = ""
+        ru = "Этому не бывать."
     }
     // context: dogfighting_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_20.png[/img]You throw your betting ticket into the dirt.%SPEECH_ON%Fark it.%SPEECH_OFF%With a quick leap you jump the fence and run into the arena. %doghandler% is right behind you. The two dogs are still at it, but a swift kick gets them separated. The houndmaster quickly grabs %wardog% and lifts him out of danger. The crowd boos and bottles and glasses start flying in. A man blows a whistle that silences them all. He steps into the arena.%SPEECH_ON%These people paid to see blood. If you are not going to give it to them, then you best find another way to pay. How about two hundred crowns? That or you just go ahead and put that dog back down.%SPEECH_OFF%The crowd is cracking their knuckles and drawing out knives, chains, and other crude weaponry."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_20.png[/img]Вы бросаете свой игорный билет в грязь.%SPEECH_ON%Да ну его к чёрту.%SPEECH_OFF%Быстрым прыжком вы перемахиваете через ограду и вбегаете на арену. %doghandler% прямо за вами. Две собаки всё ещё сцеплены, но меткий пинок разнимает их. Псарь мигом хватает %wardog% и уносит его в безопасное место. Толпа улюлюкает, в воздух летят бутылки и стаканы. Какой-то мужчина дует в свисток, и все умолкают. Он выходит на арену.%SPEECH_ON%Эти люди заплатили, чтобы увидеть кровь. Если вы не собираетесь им её показать, лучше найдите другой способ заплатить. Как насчёт двухсот крон? Или просто верните этого пса обратно на арену.%SPEECH_OFF%Толпа хрустит костяшками и достаёт ножи, цепи и прочее грубое оружие."
     }
     // FILE: mod_legends\hooks\events\events\drunkard_loses_stuff_event.nut
     // context: drunkard_loses_stuff_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]While taking inventory last night, %drunkard% had a little too much to drink and ended up losing %item%!\n\nYou've had the mercenary brought to you, and swaying while speaking, the drunkard still reeks of alcohol. %drunkard% hiccups while trying to explain what happened, but the best defense they can muster is collapsing to the ground in a drunken heap. %drunkard% laughs and laughs, but you see nothing funny about this. %otherguy% asks what you want to do with this mess."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Вчера вечером во время учёта имущества %drunkard% выпил лишнего и умудрился потерять %item%!\n\nВы велели привести наёмника к себе. Он шатается, когда говорит, и до сих пор разит спиртным. %drunkard% икает, пытаясь объяснить, что случилось, но лучшее, что он может выставить в свою защиту, — это рухнуть на землю пьяной грудой. %drunkard% смеётся и смеётся, но вам в этом не видно ничего смешного. %otherguy% спрашивает, что вы намерены делать с этим безобразием."
     }
     // context: drunkard_loses_stuff_event.o.create.s.Options[2].Text
     {
         en = "If %drunkard% won't put down the drink I'll do it. Get the whip."
-        ru = ""
+        ru = "Если %drunkard% не выпустит бутылку из рук, я ему помогу. Несите кнут."
     }
     // context: drunkard_loses_stuff_event.o.create.s.Options.push().Text
     {
         en = "Sober them up, we will talk it out"
-        ru = ""
+        ru = "Протрезвите его, а там поговорим."
     }
     // context: drunkard_loses_stuff_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]The drunkard falls on their back, staring aimlessly at the sky. You see tears in their eyes and %drunkard% covers their face, trying to hide the shame. There is something about their past that you do not know, perhaps something that led to the drink in the first place. You can't possibly punish someone for what they cannot control."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Пьяница падает на спину и бесцельно смотрит в небо. Вы видите слёзы в его глазах: %drunkard% закрывает лицо, пытаясь скрыть стыд. В его прошлом есть что-то вам неизвестное — возможно, именно это и привело его к выпивке. Нельзя же наказывать человека за то, что ему неподвластно."
     }
     // context: drunkard_loses_stuff_event.o.create.s.Options[0].Text
     {
         en = "Get this drunkard out of my sight."
-        ru = ""
+        ru = "Уведите этого пьяницу с моих глаз."
     }
     // context: drunkard_loses_stuff_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]You grab a shovel, a bucket, and a crusty bit of wool wrapped around a stick.%SPEECH_ON%Latrine duty. One month.%SPEECH_OFF%The drunkard looks at you and with wide eyes makes something of a plead.%SPEECH_ON%Sir, please. I -hic- don't... the company, sir, they -hic-...%SPEECH_OFF%You hold your hand up, stopping the protestations. The mercenary sways and tries to stand straight. Cracking your knuckles, you explain the other option.%SPEECH_ON%If you do not wish to have these duties, then we can expedite your punishment by the whip. Which would you prefer?%SPEECH_OFF%Amazingly, the drunkard actually spends a few moments thinking it over, eyebrows rising and falling and a grimace passing from side of their mouth to the other with a stream of realizations that there's no way out of it. Finally, %drunkard% submits to the smellier of the two options. Quite shocked to see the choice even took any time at all, you begin to wonder just how bad the company's diet has gotten."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Вы берёте лопату, ведро и заскорузлый клок шерсти, намотанный на палку.%SPEECH_ON%Уборка нужников. Месяц.%SPEECH_OFF%Пьяница смотрит на вас широко раскрытыми глазами и что-то вроде как умоляет.%SPEECH_ON%Сэр, пожалуйста. Я... ик... не... отряд, сэр, они... ик...%SPEECH_OFF%Вы поднимаете руку, обрывая его причитания. Наёмник качается и пытается выпрямиться. Хрустнув костяшками, вы объясняете второй вариант.%SPEECH_ON%Если не хотите заниматься этим, мы можем ускорить наказание кнутом. Что предпочитаете?%SPEECH_OFF%Удивительно, но пьяница и вправду несколько мгновений раздумывает: брови его то взлетают, то опускаются, а гримаса переползает с одного уголка рта на другой, пока он осознаёт, что выхода нет. Наконец %drunkard% соглашается на более вонючий из двух вариантов. Поражённый тем, что выбор вообще занял хоть какое-то время, вы начинаете гадать, до чего же скверно кормят в отряде."
     }
     // context: drunkard_loses_stuff_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_38.png[/img]The mercenary was driven to the drink, so you plan to drive it out of them. You order a flogging. A few battle brothers drag the drunk away, hiccupping and moaning, head bouncing aloll, seemingly unaware of what is going on. They string the drunkard up beneath a tree and shred the clothes off their back. After a few lashings, the drunkard wakes up to the punishment and begins crying out uncontrollably, beggin for mercy in a tongue blurred by drink and pain, like someone fighting for freedom from a nightmare. One thing is for certain: they'll never make this mistake again."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_38.png[/img]Наёмника довели до пьянства, и вы намерены выбить из него эту дурь. Вы приказываете высечь его. Несколько братьев по оружию тащат пьяницу прочь; он икает, стонет, голова его болтается, и, похоже, он не понимает, что происходит. Его привязывают под деревом и срывают с него одежду. После нескольких ударов пьяница приходит в себя от боли и начинает неудержимо вопить, моля о пощаде заплетающимся от хмеля и боли языком, словно кто-то борется за освобождение от кошмара. Одно ясно наверняка: больше он этой ошибки не совершит."
     }
     // context: drunkard_loses_stuff_event.o.create.s.Options[0].Text
     {
         en = "That'll teach 'em."
-        ru = ""
+        ru = "Будет ему наука."
     }
     // context: drunkard_loses_stuff_event.o.create.s.start.List.text
     {
         // text = _event.m.Drunkard.getName() + " receives an injury"
         mode = "pattern"
-        en = "<_event.m.Drunkard.getName()> receives an injury"
-        ru = ""
+        en = "<name:str> receives an injury"
+        ru = "<name> получает травму"
     }
     // context: drunkard_loses_stuff_event.o.create.s.start.List.push().text
     {
         // text = _event.m.Drunkard.getName() + " is no longer a drunkard"
         mode = "pattern"
-        en = "<_event.m.Drunkard.getName()> is no longer a drunkard"
-        ru = ""
+        en = "<name:str> is no longer a drunkard"
+        ru = "<name> больше не пьяница"
     }
     // context: drunkard_loses_stuff_event.o.create.s.start._event.m.Drunkard.worsenMood()
     {
         en = "Was flogged on your orders"
-        ru = ""
+        ru = "Высечен по вашему приказу"
     }
     // context: drunkard_loses_stuff_event.o.create.s.start.bro.worsenMood()
     {
         // bro.worsenMood(1.0, "Appalled by your order to have " + _event.m.Drunkard.getName() + " flogged");
         mode = "pattern"
-        en = "Appalled by your order to have <_event.m.Drunkard.getName()> flogged"
-        ru = ""
+        en = "Appalled by your order to have <name:str> flogged"
+        ru = "В ужасе от вашего приказа высечь <name>"
     }
     // context: drunkard_loses_stuff_event.o.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_23.png[/img]The mercenary's drinking must be a result of something. You set out to find out what the cause was. You give some water and food to the drunkard and have them exercise until they sober up. You {walk a short way | sit for a time | wander around the camp perimeter | sit in your tent | sit around the fire after others fall asleep | walk a long time through the surrounding lands | stare at the sky together | gaze into the fire} and talk on the {issues | memories | concerns | worries | fears} that {plague | haunt | hunt | pursue | govern | tarry | gnaw at | consume} them, %drunkard% tells you their story of {family abuse | lost love | tyrantical injustice | infidelity | brutal employment | childhood neglect | a wartorn hometown | natural disaster | family tradgedy | a witch curse | the cruelty of the gods | a lost child | a backstabbing business parter | abandonment | loss | tragedy | brutality}. You talk for a time about not letting the past {influence | govern | control | infect | overcome | outweigh | shade | color | undo | replace | undermine} the future. Something stirs deep inside them, and they swear they'll never make this mistake again."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_23.png[/img]Пьянство наёмника наверняка имеет какую-то причину. Вы решаете выяснить, в чём она. Вы даёте пьянице воду и еду и заставляете его упражняться, пока хмель не выветрится. Вы {прогуливаетесь недалеко | сидите немного | бродите по периметру лагеря | сидите в вашем шатре | сидите у костра, когда остальные уже уснули | долго бродите по окрестностям | вместе смотрите в небо | смотрите на огонь} и говорите о {проблемах | воспоминаниях | заботах | тревогах | страхах}, которые {мучают | терзают | преследуют | гонят | подчиняют себе | не отпускают | гложут | пожирают} его; %drunkard% рассказывает вам свою историю: {семейное насилие | потерянная любовь | тирания и несправедливость | супружеская измена | каторжный труд | пренебрежение в детстве | родной город, разорённый войной | стихийное бедствие | семейная трагедия | проклятие ведьмы | жестокость богов | потерянный ребёнок | предательство делового партнёра | отверженность | утрата | трагедия | жестокость}. Некоторое время вы говорите о том, как не позволить прошлому {формировать | определять | контролировать | отравлять | затмевать | перевешивать | заслонять | окрашивать | отменять | заменять | подрывать} будущее. Что-то шевелится в глубине его души, и он клянётся, что больше никогда не совершит этой ошибки."
     }
     // context: drunkard_loses_stuff_event.o.create.m.Screens.push().Options.Text
     {
         en = "We may have found the cause"
-        ru = ""
+        ru = "Похоже, мы нашли причину."
     }
     // context: drunkard_loses_stuff_event.o.create.m.Screens.push().start.List.push().text
     {
         // text = _event.m.Drunkard.getName() + " is hungover"
         mode = "pattern"
-        en = "<_event.m.Drunkard.getName()> is hungover"
-        ru = ""
+        en = "<name:str> is hungover"
+        ru = "<name> мучается с похмелья"
     }
     // context: drunkard_loses_stuff_event.o.create.m.Screens.push().start._event.m.Drunkard.worsenMood()
     {
         en = "Relived the past and realised the error of their ways"
-        ru = ""
+        ru = "Вспомнил прошлое и осознал свои заблуждения"
     }
     // context: drunkard_loses_stuff_event.o.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_23.png[/img]The mercenary's drinking must be a result of something. You set out to find out what the cause was. You give some water and food to the drunkard and have them excercise until they sober up. You {walk a short way | sit for a time | wander around the camp perimeter | sit in your tent | sit around the fire after others fall asleep | walk a long time through the surrounding lands | stare at the sky together | gaze into the fire} and talk on the {issues | memories | concerns | worries | fears} that {plague | haunt | hunt | pursue | govern | tarry | gnaw at | consume} them, %drunkard% tells you their story of {family abuse | lost love | tyrantical injustice | infidelity | brutal employment | childhood neglect | a wartorn hometown | natural disaster | family tradgedy | a witch curse | the cruelty of the gods | a lost child | a backstabbing business parter | abandonment | loss | tragedy | brutality | hopelessness | tyrany | injustice | unrequited love | unfulfilled ambition}. You talk for a time about not letting the past {influence | govern | control | infect | overcome | outweigh | shade | color | undo | replace | undermine} the future. Despite the in depth conversation, you fear the issue is not yet resolved."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_23.png[/img]Пьянство наёмника наверняка имеет какую-то причину. Вы решаете выяснить, в чём она. Вы даёте пьянице воду и еду и заставляете его упражняться, пока хмель не выветрится. Вы {прогуливаетесь недалеко | сидите немного | бродите по периметру лагеря | сидите в вашем шатре | сидите у костра, когда остальные уже уснули | долго бродите по окрестностям | вместе смотрите в небо | смотрите на огонь} и говорите о {проблемах | воспоминаниях | заботах | тревогах | страхах}, которые {мучают | терзают | преследуют | гонят | подчиняют себе | не отпускают | гложут | пожирают} его; %drunkard% рассказывает вам свою историю: {семейное насилие | потерянная любовь | тирания и несправедливость | супружеская измена | каторжный труд | пренебрежение в детстве | родной город, разорённый войной | стихийное бедствие | семейная трагедия | проклятие ведьмы | жестокость богов | потерянный ребёнок | предательство делового партнёра | отверженность | утрата | трагедия | жестокость | безнадёжность | тирания | несправедливость | безответная любовь | неосуществлённые амбиции}. Некоторое время вы говорите о том, как не позволить прошлому {формировать | определять | контролировать | отравлять | затмевать | перевешивать | заслонять | окрашивать | отменять | заменять | подрывать} будущее. Несмотря на глубокий разговор, вы опасаетесь, что проблема ещё не решена."
     }
     // context: drunkard_loses_stuff_event.o.create.m.Screens.push().Options.Text
     {
         en = "This is not over."
-        ru = ""
+        ru = "Это ещё не конец."
     }
     // context: drunkard_loses_stuff_event.o.create.m.Screens.push().start._event.m.Drunkard.worsenMood()
     {
         en = "Lost an item and relived the past"
-        ru = ""
+        ru = "Потерял вещь и заново пережил прошлое"
     }
     // FILE: mod_legends\hooks\events\events\education_event.nut
     // context: education_event.o.create.s.Text
@@ -52591,114 +52572,114 @@ local pairs = [
         // s.Text = "[img]gfx/ui/events/event_15.png[/img]During your travels, %scholar% has taken some interest in %dumbguy%\'s intellectual shortcomings. %scholar_short% says that, with some time, %they_scholar% could teach the %person_dumbguy% a thing or two. %dumbguy_short% can put one foot in front of the other - and sometimes quite confidently - but you think that\'s about where %their_dumbguy% aptitude for all things comes to an end. Not only that, but %scholar_short% has gotten easily frustrated in the past. Teaching the dumb %sibling_dumbguy% might just be an exercise in self-inflating %their_scholar% own ego.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_15.png[/img]During your travels, %scholar% has taken some interest in %dumbguy%'s intellectual shortcomings. %scholar_short% says that, with some time, %they_scholar% could teach the %person_dumbguy% a thing or two. %dumbguy_short% can put one foot in front of the other - and sometimes quite confidently - but you think that's about where %their_dumbguy% aptitude for all things comes to an end. Not only that, but %scholar_short% has gotten easily frustrated in the past. Teaching the dumb %sibling_dumbguy% might just be an exercise in self-inflating %their_scholar% own ego."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]Во время странствий %scholar% проявил некоторый интерес к умственным недостаткам %dumbguy%. %scholar_short% говорит, что, будь время, мог бы кое-чему научить %dumbguy_short%. %dumbguy_short% умеет переставлять одну ногу за другой — порой даже весьма уверенно, — но, по-вашему, на этом его способности ко всему прочему и заканчиваются. Мало того, %scholar_short% в прошлом легко выходил из себя. Учить такого болвана, как %dumbguy_short%, может оказаться для него лишь упражнением в раздувании собственного эго."
     }
     // context: education_event.o.create.s.Options[0].Text
     {
         en = "See what you can teach %them_dumbguy%."
-        ru = ""
+        ru = "Посмотрим, чему ты сможешь его научить."
     }
     // context: education_event.o.create.s.Text
     {
         // s.Text = "[img]gfx/ui/events/event_15.png[/img]{You come across %scholar% and %dumbguy% staring at a patch of dirt. Along the brown canvas you see that %scholar_short% has drawn geometric shapes, letters, numbers, and what looks like constellations. It appears that they\'ve been at this for hours now. \n\nA teaching stick in hand, %scholar% madly points at one of the star clusters and demands to know what it is. %dumbguy%, with a pained expression, guesses a sheep. %scholar% snaps the teaching stick in half and kicks dirt all over %their_scholar% drawings. It\'s a horse! A horse! %scholar% sighs heavily before marching off to the beat of endless profanity. Personally, you thought it was a crab. | You find %scholar% standing over %dumbguy%. Count the beetles, don\'t smash them, the learned %person_scholar% says with exasperation. %dumbguy% looks down at %their_dumbguy% beetle-juiced hands where {fragments of insect carapaces | carapaces of once-insects} dot %their_dumbguy% flesh. %They_dumbguy% nods, understandingly, and turns to pulling the beetles\' legs off instead. %scholar% lets out a string of swears you\'ve never heard in your life. | You find %scholar% and %dumbguy% yelling at one another. It appears they\'re at a very red-faced crossroads. %dumbguy_short% says %they_dumbguy% doesn\'t care if %they're_dumbguy% dumb, and the %scholar_short% argues that every man should be learned. Well it appears %dumbguy_short% would prefer to be left to %their_dumbguy% devices for %they_dumbguy% shows %scholar_short% %their_dumbguy% back as %they_dumbguy% walks away. Guess that\'s the end of the lesson for both of them. | You find %dumbguy% squatting beside a creek, staring at %themselves_dumbguy% in the shimmering reflection. %They_dumbguy% must have been at it for a while now for %they're_dumbguy% showing signs of sunburn. You ask if everything is alright, to which %they_dumbguy% explains that %they_dumbguy% is not \'getting it\' with %scholar%\'s teachings, and that %scholar% nearly went mad today before finally giving up on the venture. You explain that %dumbguy% doesn\'t have to be smart, %they_dumbguy% just needs to know how to swing a sword and shoot a bow. That\'s what you hired %them_dumbguy% for, after all. The %person_dumbguy% tries to hide a smile, but the running water betrays %them_dumbguy%. You take %them_dumbguy% back to camp where you then tell %scholar% to lay off for a while.}";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_15.png[/img]{You come across %scholar% and %dumbguy% staring at a patch of dirt. Along the brown canvas you see that %scholar_short% has drawn geometric shapes, letters, numbers, and what looks like constellations. It appears that they've been at this for hours now. \n\nA teaching stick in hand, %scholar% madly points at one of the star clusters and demands to know what it is. %dumbguy%, with a pained expression, guesses a sheep. %scholar% snaps the teaching stick in half and kicks dirt all over %their_scholar% drawings. It's a horse! A horse! %scholar% sighs heavily before marching off to the beat of endless profanity. Personally, you thought it was a crab. | You find %scholar% standing over %dumbguy%. Count the beetles, don't smash them, the learned %person_scholar% says with exasperation. %dumbguy% looks down at %their_dumbguy% beetle-juiced hands where {fragments of insect carapaces | carapaces of once-insects} dot %their_dumbguy% flesh. %They_dumbguy% nods, understandingly, and turns to pulling the beetles' legs off instead. %scholar% lets out a string of swears you've never heard in your life. | You find %scholar% and %dumbguy% yelling at one another. It appears they're at a very red-faced crossroads. %dumbguy_short% says %they_dumbguy% doesn't care if %they're_dumbguy% dumb, and the %scholar_short% argues that every man should be learned. Well it appears %dumbguy_short% would prefer to be left to %their_dumbguy% devices for %they_dumbguy% shows %scholar_short% %their_dumbguy% back as %they_dumbguy% walks away. Guess that's the end of the lesson for both of them. | You find %dumbguy% squatting beside a creek, staring at %themselves_dumbguy% in the shimmering reflection. %They_dumbguy% must have been at it for a while now for %they're_dumbguy% showing signs of sunburn. You ask if everything is alright, to which %they_dumbguy% explains that %they_dumbguy% is not 'getting it' with %scholar%'s teachings, and that %scholar% nearly went mad today before finally giving up on the venture. You explain that %dumbguy% doesn't have to be smart, %they_dumbguy% just needs to know how to swing a sword and shoot a bow. That's what you hired %them_dumbguy% for, after all. The %person_dumbguy% tries to hide a smile, but the running water betrays %them_dumbguy%. You take %them_dumbguy% back to camp where you then tell %scholar% to lay off for a while.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]{Вы застаёте %scholar% и %dumbguy% уставившимися на клочок земли. На бурой почве %scholar_short% начертил геометрические фигуры, буквы, цифры и что-то похожее на созвездия. Похоже, они сидят над этим уже несколько часов. \n\nС указкой в руке %scholar% яростно тычет в одно из звёздных скоплений и требует сказать, что это. %dumbguy% с мученическим видом предполагает, что это овца. %scholar% ломает указку пополам и пинает землю, разбрасывая рисунки. Это лошадь! Лошадь! %scholar% тяжело вздыхает и уходит прочь под бесконечный поток ругательств. Лично вы решили, что это был краб. | Вы застаёте %scholar% стоящим над %dumbguy%. 'Считай жуков, не дави их', — с раздражением говорит учёный. %dumbguy% смотрит на свои руки в жучином соке, где {обломки хитиновых панцирей | панцири бывших жуков} усеивают кожу. Он понимающе кивает и вместо этого начинает отрывать жукам лапки. %scholar% разражается таким потоком брани, какого вы в жизни не слышали. | Вы застаёте %scholar% и %dumbguy% кричащими друг на друга. Похоже, они дошли до ручки, и лица у обоих раскраснелись. %dumbguy_short% говорит, что ему плевать, тупой он или нет, а %scholar_short% доказывает, что каждый человек должен быть образованным. Что ж, похоже, %dumbguy_short% предпочёл бы, чтобы его оставили в покое: он поворачивается спиной к %scholar_short% и уходит. Пожалуй, на этом урок для обоих кончен. | Вы находите %dumbguy% сидящим на корточках у ручья и глядящим на своё отражение в дрожащей воде. Он, видимо, сидит так уже давно, потому что уже обгорел на солнце. Вы спрашиваете, всё ли в порядке, и он объясняет, что не 'усваивает' науку %scholar%, а %scholar% сегодня чуть с ума не сошёл, прежде чем наконец отказался от этой затеи. Вы объясняете, что %dumbguy% не обязан быть умным — достаточно уметь махать мечом и стрелять из лука. В конце концов, именно для этого вы его и наняли. Он пытается скрыть улыбку, но бегущая вода выдаёт его. Вы уводите его в лагерь и говорите %scholar% на время оставить его в покое.}"
     }
     // context: education_event.o.create.s.Text
     {
         // s.Text = "[img]gfx/ui/events/event_15.png[/img]{You come across %dumbguy% mulling over a set of coins on a table. You inquire as to what %they_dumbguy% is doing and %they_dumbguy% says %they're_dumbguy% trying to figure out how much to save for retirement. First off, you\'re surprised %they_dumbguy% even knows what the word retirement is. Second off, counting? Looks like you might owe %scholar% a pint. | You find %dumbguy% sitting on a stump as %they_dumbguy% writes across a scroll. When you ask what %they're_dumbguy% doing, %they_dumbguy% says %they're_dumbguy% writing a letter. When you ask to whom it is addressed, the %person_dumbguy% looks up with a sheepish grin and asks, does it matter? Just then, you spot %scholar% in the distance, arms crossed, a look of satisfaction on %their_scholar% face.}";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_15.png[/img]{You come across %dumbguy% mulling over a set of coins on a table. You inquire as to what %they_dumbguy% is doing and %they_dumbguy% says %they're_dumbguy% trying to figure out how much to save for retirement. First off, you're surprised %they_dumbguy% even knows what the word retirement is. Second off, counting? Looks like you might owe %scholar% a pint. | You find %dumbguy% sitting on a stump as %they_dumbguy% writes across a scroll. When you ask what %they're_dumbguy% doing, %they_dumbguy% says %they're_dumbguy% writing a letter. When you ask to whom it is addressed, the %person_dumbguy% looks up with a sheepish grin and asks, does it matter? Just then, you spot %scholar% in the distance, arms crossed, a look of satisfaction on %their_scholar% face.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]{Вы застаёте %dumbguy% размышляющим над горсткой монет на столе. Вы спрашиваете, чем он занят, и он отвечает, что пытается прикинуть, сколько нужно отложить на старость. Во-первых, вы удивлены, что он вообще знает слово 'старость'. Во-вторых, считает? Похоже, вы теперь должны %scholar% кружку пива. | Вы находите %dumbguy% сидящим на пне: он что-то пишет на свитке. Когда вы спрашиваете, чем он занят, он отвечает, что пишет письмо. Когда вы спрашиваете, кому оно адресовано, он поднимает взгляд с застенчивой улыбкой и спрашивает: а это важно? И тут вы замечаете вдалеке %scholar% — он стоит, скрестив руки, и вид у него удовлетворённый.}"
     }
     // FILE: mod_legends\hooks\events\events\enter_friendly_town_event.nut
     // context: enter_friendly_town_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_85.png[/img]{Your arrival in %townname% seems to be cause for some celebration. One of the town's councilman greets you, offering refreshments. | %townname% shows its appreciation for your business there by handing you and your company a tray of refreshments. %randombrother% slams a few mugs down as a dainty, girlish server looks on in awe. %They_randombrother% wipes his mouth.%SPEECH_ON%Appreciated. More, please.%SPEECH_OFF% | Business in %townname% has been good and the people there seem to appreciate you more and more: on today's arrival they gave you {plenty of useless thanks | a storm of gratitude | flowers upon flowers which you have no use for | trinkets and other things that you throw away when the peasants aren't looking | a tray of ale which your men quickly consume | a cask of ale which your men tactlessly criticize as 'tasting wooden' | a few marriage proposals which you gracefully turn down | a few marriage proposals which you can't turn down fast enough | one marriage proposal from the town ugly. She has a face that could stop a sundial. You decline the offer | a quick celebration wherein a few people shouted incoherently. Their tone seemed cheery, anyway | a few slaps on the back. You reminded them that such a doing might leave them handless on the next go around | an offering of orphans. You've no idea what gave them the notion that you'd accept such a gift, but you return the children to their sad home, also known as the streets}.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_85.png[/img]{Ваш приезд в %townname%, похоже, стал поводом для торжества. Один из городских советников приветствует вас и предлагает угощение. | %townname% выказывает признательность за ваши дела, вручая вам и вашему отряду поднос с угощением. %randombrother% залпом осушает несколько кружек, а хрупкая, девичья на вид служанка взирает на это с благоговением. Он утирает рот.%SPEECH_ON%Признателен. Ещё, пожалуйста.%SPEECH_OFF% | Дела в %townname% идут в гору, и местные, кажется, ценят вас всё больше: сегодня при вашем появлении вам преподнесли {кучу бесполезных благодарностей | бурю признательности | цветы, цветы и ещё раз цветы, которые вам совершенно ни к чему | безделушки и всякую мелочь, которую вы выбрасываете, когда крестьяне не смотрят | поднос эля, который ваши люди быстро приканчивают | бочонок эля, который ваши люди бестактно критикуют, говоря, что он 'отдаёт деревом' | несколько предложений руки и сердца, которые вы изящно отклоняете | несколько предложений руки и сердца, которые вы не успеваете отклонить достаточно быстро | предложение руки и сердца от самой страшной девицы в городе. У неё лицо, способное остановить солнечные часы. Вы отклоняете предложение | короткое торжество, на котором несколько человек невнятно что-то выкрикивали. Впрочем, тон у них был весёлый | несколько хлопков по спине. Вы напомнили, что в следующий раз такие выходки могут оставить их без рук | подарок из сирот. Вы понятия не имеете, что заставило их подумать, будто вы примете такой дар, но возвращаете детей в их печальный дом, также известный как улица}.}"
     }
     // FILE: mod_legends\hooks\events\events\farmer_old_tricks_event.nut
     // context: farmer_old_tricks_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_82.png[/img]You find %farmhand% sitting beside the company wagon. Rolling some boomstraw between their teeth, gritting it here and there and spitting out the flakes. You ask what they're thinking about. The farmer shrugs.%SPEECH_ON%What my pa told me about baling hay. He had this method of turning the wrist at the catch and again at the release. Never could get the second part right.%SPEECH_OFF%The mercenary takes the straw out and flicks it. You ask.%SPEECH_ON%But you could get the first part right? Where ya stab the hay and yank?%SPEECH_OFF% They nod. You tell the mercenary they only need the first part of that technique to properly gut a man. You watch as their face glows with realization.%SPEECH_ON%Yeah... yeah that's right! Why didn't I think of that before? Yer a genius, sir! I'll try it our next go out! It'll just be like baling hay!%SPEECH_OFF%With a lot more screaming and bleeding, but sure."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_82.png[/img]Вы находите %farmhand% сидящим у обоза отряда. Он перекатывает во рту соломинку, покусывает её то тут, то там и сплёвывает труху. Вы спрашиваете, о чём он думает. Батрак пожимает плечами.%SPEECH_ON%О том, что отец рассказывал мне про укладку сена. У него был такой приём: поворачиваешь запястье, когда подхватываешь, и ещё раз, когда отпускаешь. Только вторую часть у меня никак не получалось освоить.%SPEECH_OFF%Наёмник вынимает соломинку и щёлкает ею. Вы спрашиваете.%SPEECH_ON%А первую часть ты освоил? Где втыкаешь в сено и рвёшь на себя?%SPEECH_OFF%Он кивает. Вы говорите наёмнику, что для того, чтобы как следует выпустить кишки человеку, нужна только первая часть этого приёма. Вы видите, как лицо его озаряется пониманием.%SPEECH_ON%Ага... точно, так и есть! Почему я раньше не догадался? Вы гений, сэр! Испробую в следующий же выход! Всё будет как с укладкой сена!%SPEECH_OFF%Правда, с гораздо большим количеством криков и кровищи."
     }
     // FILE: mod_legends\hooks\events\events\fat_guy_gets_fit_event.nut
     // context: fat_guy_gets_fit_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_75.png[/img]%fatguy%, once a lumbering lump of belly fat on two legs, has lost a considerable amount of weight since enlisting with the company. No longer does the mere notion of a sparring fight leave them without breath. In fact, they've got more bounce in their step and is showing a sort of agility you've never seen from them before. Looks like all this walking about has done wonders."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_75.png[/img]%fatguy%, некогда неповоротливая гора жира на двух ногах, изрядно похудел с тех пор, как вступил в отряд. Теперь одна лишь мысль о тренировочном бое не сбивает его с дыхания. Более того, походка его стала пружинистее, и он выказывает такую ловкость, какой вы прежде за ним не замечали. Похоже, бесконечные переходы творят чудеса."
     }
     // context: fat_guy_gets_fit_event.o.create.s.Options[0].Text
     {
         en = "They might make a good sellsword yet."
-        ru = ""
+        ru = "Глядишь, из него ещё выйдет добрый наёмник."
     }
     // FILE: mod_legends\hooks\events\events\fell_down_well_event.nut
     // context: fell_down_well_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_91.png[/img]You decide it's worth your time and go and take a look. The old man was doing repairs on the wellhead, a wooden framework meant to cover its opening, when it broke apart and sent him plunging down. Staring into the well, you find the man staring back up. He gives a wave.%SPEECH_ON%Oy' there, fellas. I'm in a bit of a pickle. I'm actually being pickled, now that I think about it...%SPEECH_OFF%Eh, right. %otherbrother% throws down a rope and the old man ties it around himself. You and the sellsword pull the woman's grandfather up and back onto dry land. He shakes your hand and thanks you cordially.%SPEECH_ON%Farkin' hell, glad you came when you did, I was about to shit and piss like no other. Let me tell ya, this ain't my first time going down a well. Five years ago I'd done it while repairing the wellhead, because the wellhead breaks often, you see. And it's not really a wellhead, we just call it that cause we're lazy. Back in my day we called it a... well, heh well, I actually done forgot. I guess a 'wellhead' makes sense now, as I'm not well in the head! Ho! Still got it. I was quite the charmer in my days, you see, and it's not often I get to put the practice in. M'wife died ten years ago, and the one prior to her left me twenty winters ago! I say winters, because that's when she left me, in the winter. It was a brutal one and I had asked her to help chop the wood lest we all freeze. She said she wasn't doing that shit and taking care of the kids at the same time. I had kids with her as well as with the second wife. Five total. One died. Measles. Another disappeared, so he's probably dead. I try to be honest to myself about it, but you know, there's hope. If a random stranger can be found in the forest to save me in the nick of time, then maybe my son survived that battle with the greenskins. Ain't heard of him, though. I pray to the old gods and even that Davkul fella every now and again. Do you know of Davkul? I'm not sure what to make of it. One time this man came by with a scar on his forehead, said he'd show me the way of darkness. I said I see darkness everytime I nap. This scarred fella said one day I won't wake and I said good! Ha! So then this scarred bastard starts getting upset with me...%SPEECH_OFF%As he drones on, you look around for %otherbrother% only to find %them_other% stepping out of the woman's home, the lady herself carrying a bit of... obvious warmth on her face. You retrieve your sellsword and leave before the old man lops your head with the most longwinded and one-sided conversation ever."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_91.png[/img]Вы решаете, что оно того стоит, и идёте взглянуть. Старик чинил оголовок колодца — деревянный сруб, прикрывающий отверстие, — когда тот развалился и сбросил старика вниз. Заглянув в колодец, вы видите, как он смотрит на вас снизу и машет рукой.%SPEECH_ON%Эй, там, ребята! Я малость в передряге. Хотя, если подумать, я сейчас буквально в рассоле...%SPEECH_OFF%Э-э, точно. %otherbrother% бросает вниз верёвку, и старик обвязывается ею. Вместе с наёмником вы вытаскиваете деда той женщины обратно на твёрдую землю. Он пожимает вам руку и сердечно благодарит.%SPEECH_ON%Твою ж мать, хорошо хоть вы пришли вовремя, я уже собирался обосраться и обоссаться, как никто никогда. Слушай сюда, это не первый раз, когда я падаю в колодец. Пять лет назад я так же упал, чиня оголовок, потому что он, видишь ли, часто ломается. И это вовсе не оголовок, просто мы так называем, потому что ленимся. В моё время эту штуку называли... ну, хе-хе, да подзабыл я. Зато теперь 'оголовок' звучит в самый раз, потому что у меня с головой неладно! Хо! Ещё порох в пороховницах. В молодости я был хоть куда сердцеедом, знаешь ли, а тут нечасто доводится попрактиковаться. Моя жена померла десять лет назад, а та, что была до неё, бросила меня двадцать зим назад! Говорю 'зим', потому что она ушла от меня как раз зимой. Зима выдалась лютая, и я попросил её помочь наколоть дров, чтобы мы все не замёрзли. А она сказала, что не станет делать эту дрянь и одновременно нянчить детей. Дети у меня были и от неё, и от второй жены. Всего пятеро. Один умер. Корь. Другой пропал, так что, наверное, тоже мёртв. Стараюсь быть честным с собой на этот счёт, но знаешь, надежда есть. Если в лесу нашёлся случайный незнакомец, чтобы спасти меня в последний миг, то, может, и сын мой выжил в той битве с зеленокожими. Хотя вестей от него не было. Я молюсь старым богам, а иногда и этому малому по имени Давкул. Знаешь Давкула? Я не уверен, что о нём думать. Однажды заходил один человек со шрамом на лбу, сказал, что покажет мне путь тьмы. А я сказал, что вижу тьму всякий раз, когда вздремну. Шрамолицый говорит: однажды, мол, не проснусь. А я говорю: и славно! Ха! Тут этот шрамолицый ублюдок и начал на меня злиться...%SPEECH_OFF%Пока он тараторит, вы ищете глазами %otherbrother% и замечаете, как он выходит из дома той женщины, а на лице самой хозяйки... очевидный румянец. Вы забираете своего наёмника и уходите, пока старик не оттяпал вам голову самой длинной и односторонней беседой на свете."
     }
     // context: fell_down_well_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_91.png[/img]The old man was doing repairs atop the wooden wellhead when it broke apart. Unfortunately, if you're standing atop a wellhead when it goes bust there's only one place to go: down. Very, very far down. As you look over the edge of the well, you can see the old man floating in a matter that is most unlively. %otherbrother% sidles up next to you and whispers, using a hand to keep %their_other% words from being heard.%SPEECH_ON%Uh, he's not moving.%SPEECH_OFF%An expertly observation, truly. You inform the lady of the man's passing. She purses her lips and asks that you remove the body anyway, explaning her reasoning rather succinctly.%SPEECH_ON%We can't be drinking his filth after all.%SPEECH_OFF%Fair enough. %otherbrother% manages to hook a rope-loop around the corpse and pull it up, its limbs dangling loosely like white washrags. %They_other% asks if she needs you to bury it, too. The woman wipes a tear and shakes her head.%SPEECH_ON%Nah. I'll bury that feller myself, weep over his grave tomorrow, and then get on with living.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_91.png[/img]Старик чинил деревянный оголовок колодца, когда тот развалился. К несчастью, если стоишь на оголовке, когда он ломается, деваться некуда: только вниз. Очень, очень далеко вниз. Заглянув за край колодца, вы видите, как старик плавает там, и вид у него самый что ни на есть безжизненный. %otherbrother% подходит к вам и шепчет, прикрывая рот рукой, чтобы его не услышали.%SPEECH_ON%Э-э, он не шевелится.%SPEECH_OFF%Воистину тонкое наблюдение. Вы сообщаете женщине, что старик скончался. Она поджимает губы и всё равно просит достать тело, довольно сжато объяснив причину.%SPEECH_ON%Не станем же мы пить эту его пакость.%SPEECH_OFF%Справедливо. %otherbrother% ухитряется зацепить верёвочной петлёй труп и вытащить его; конечности болтаются, словно белые тряпки. Он спрашивает, не нужно ли его ещё и похоронить. Женщина утирает слезу и качает головой.%SPEECH_ON%Не. Я сама этого старика похороню, завтра над его могилой поплачу, а потом буду жить дальше.%SPEECH_OFF%"
     }
     // context: fell_down_well_event.o.create.s.Text
     {
         // s.Text = "[img]gfx/ui/events/event_91.png[/img]You decide it\'s worth your time and go and take a look. The wellhead, a wooden framework meant to cover its opening, has broken apart. Apparently, the old man was doing repairs atop it when this happened and so he plunged down into the well. He looks up at you.%SPEECH_ON%Oy\' there, fellas. I\'m in a bit of a pickle. I\'m actually being pickled now that I think about it...%SPEECH_OFF%Eh, right. %strongbrother% throws down a rope. The old man ties it around himself. You and the sellsword pull the woman\'s grandfather up and back onto dry land. He shakes your hand and thanks you cordially.%SPEECH_ON%Farkin\' hell, glad you came when you did, I was about to shit and piss like no other.%SPEECH_OFF%You talk with the old fella for a time, learning a lot about him. A while later, you realize %strongbrother% is nowhere in sight. Just as you think to start looking for %them_strong% %they_strong% steps out of the woman\'s home. She\'s glomming onto %their_strong% muscles and being rather touchy feely.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_91.png[/img]You decide it's worth your time and go and take a look. The wellhead, a wooden framework meant to cover its opening, has broken apart. Apparently, the old man was doing repairs atop it when this happened and so he plunged down into the well. He looks up at you.%SPEECH_ON%Oy' there, fellas. I'm in a bit of a pickle. I'm actually being pickled now that I think about it...%SPEECH_OFF%Eh, right. %strongbrother% throws down a rope. The old man ties it around himself. You and the sellsword pull the woman's grandfather up and back onto dry land. He shakes your hand and thanks you cordially.%SPEECH_ON%Farkin' hell, glad you came when you did, I was about to shit and piss like no other.%SPEECH_OFF%You talk with the old fella for a time, learning a lot about him. A while later, you realize %strongbrother% is nowhere in sight. Just as you think to start looking for %them_strong% %they_strong% steps out of the woman's home. She's glomming onto %their_strong% muscles and being rather touchy feely."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_91.png[/img]Вы решаете, что оно того стоит, и идёте взглянуть. Оголовок колодца — деревянный сруб, прикрывающий отверстие, — развалился. По-видимому, старик чинил его сверху, когда это случилось, и вот он рухнул в колодец. Он смотрит на вас снизу.%SPEECH_ON%Эй, там, ребята! Я малость в передряге. Хотя, если подумать, я сейчас буквально в рассоле...%SPEECH_OFF%Э-э, точно. %strongbrother% бросает вниз верёвку. Старик обвязывается ею. Вместе с наёмником вы вытаскиваете деда той женщины обратно на твёрдую землю. Он пожимает вам руку и сердечно благодарит.%SPEECH_ON%Твою ж мать, хорошо хоть вы пришли вовремя, я уже собирался обосраться и обоссаться, как никто никогда.%SPEECH_OFF%Вы болтаете со стариком некоторое время и узнаёте о нём много нового. Чуть погодя вы понимаете, что %strongbrother% нигде не видно. Только вы собираетесь его поискать, как он выходит из дома той женщины. Она виснет на его мышцах и ведёт себя весьма развязно."
     }
     // FILE: mod_legends\hooks\events\events\flagellant_vs_monk_event.nut
     // context: flagellant_vs_monk_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]The campfire shines bright, twisting the company's faces in flowing orange as though they themselves were of burning stock.\n\n It is here you find %monk% and %flagellant% talking to one another. Their discussion is, at first, an easy one. The holy figure pleads with the flagellant to set aside %their_flagellant% whip. While you don't necessarily wish to step in, you can't help but agree that destroying your own body on a glorified gore-schedule is not the best way to live. But then the flagellant retorts with something that gives you both pause. It is a phrase so well crafted that to think it might justify the %person_flagellant%'s personal habits has you pushing the notion out of your head as fast as possible. Disturbing, too, was the ease with which %they_flagellant% said it. That such a soothing voice could be so warmly bundled in that scarred husk of flesh. What could muster it?\n\n %monk% stammers for a moment, but then puts %their_monk% hands to the flagellant's shoulders, holding %them_flagellant% to keep their eyes on one another. %They_monk% whispers, words which tickle your ears, but don't pronounce themselves loud enough to have real meaning. You can only assume they are meant to, once again, persuade the flagellant to a better, less violent life.\n\n But, again, the flagellant begins to respond and so back and forth they continue to go."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Костёр ярко пылает, и его струящееся оранжевое пламя искажает лица наёмников, словно они сами выточены из горящего дерева.\n\n Именно здесь вы находите %monk% и %flagellant%, беседующих друг с другом. Поначалу их разговор течёт легко. Священнослужитель умоляет флагелланта отложить хлыст. Вы не то чтобы горите желанием вмешаться, но невольно соглашаетесь: калечить собственное тело по расписанию, возведённому в ранг священного обряда, — не лучший способ жить. Но тут флагеллант возражает нечто такое, от чего вы оба на миг замираете. Фраза настолько складна, что мысль, будто она оправдывает его личные привычки, вы гоните прочь как можно быстрее. Пугала и та лёгкость, с которой он это произнёс. Что такой успокаивающий голос мог так тепло таиться в этой изрубцованной оболочке из плоти. Что могло его породить?\n\n %monk% на миг запинается, но затем кладёт руки на плечи флагелланту, удерживая его, чтобы они смотрели друг другу в глаза. Он шепчет слова, щекочущие вам уши, но слишком тихие, чтобы в них был внятный смысл. Остаётся лишь предполагать, что они снова призваны убедить флагелланта выбрать жизнь лучше и спокойнее.\n\n Но флагеллант снова начинает отвечать, и они продолжают препираться туда и обратно."
     }
     // context: flagellant_vs_monk_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]Deciding to let them talk, you step away for a time. When you return, you find them sitting together. The two saw back and forth on a log, their hands clasped in prayer as whispers of heavenly words part their lips. You've no urge to get closer to hear what they are saying for it is a comforting sight in and of itself. While you have no dog in what way is best to appease the gods, you can't help but feel a little better seeing the flagellant put down his tools of self-torture."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Решив дать им наговориться, вы на время отходите. Когда вы возвращаетесь, то застаёте их сидящими вместе. Оба мерно раскачиваются на бревне, их руки сцеплены в молитве, а с губ слетает шёпот небесных слов. Вам не хочется подходить ближе и вслушиваться в то, что они говорят: зрелище и само по себе умиротворяет. Пусть вам и неважно, как лучше умилостивить богов, вы невольно чувствуете облегчение, видя, как флагеллант откладывает свои орудия самоистязания."
     }
     // context: flagellant_vs_monk_event.o.create.::Legends.Screens.hook()._screen.start.List.text
     {
         // text = _event.m.Flagellant.getName() + " is now a Pacified Flagellant"
         mode = "pattern"
-        en = "<_event.m.Flagellant.getName()> is now a Pacified Flagellant"
-        ru = ""
+        en = "<flagellant:str> is now a Pacified Flagellant"
+        ru = "<flagellant> теперь смирившийся флагеллант"
     }
     // context: flagellant_vs_monk_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]Deciding to let them talk, you step away for a time.\n\nWhen you come back, %monk% is naked and bent over with tears in %their_monk% eyes. %Their_monk% shape is craven, but %their_monk% face is gutting as though this is always what %they_monk% wanted. With a gulp of air %they_monk% straightens up and flicks %their_monk% wrist over %their_monk% shoulder. The flagellant's whip is in hand and you hear the leather slap against the flogged's back. %they_flagellant% pulls the tool away and the sound of glass and barbs tearing flesh causes a ringing in your ears. The flagellant %themselves_flagellant% says nothing. %they_flagellant% has set %themselves_flagellant% down by %their_flagellant% companion's side. %They_flagellant% stares out across the land, but there is hardly a shimmer of life in %their_flagellant% eyes, though you certainly see the blood of %their_flagellant% life leaving %their_flagellant% backside as %they_flagellant% treats %themselves_flagellant% to a beating.\n\nYou step away once more, but the grass beneath your feet doesn't have the same crunch to it and the air carries a copper scent. Little leather snickers follow you all the way back to your tent."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Решив дать им наговориться, вы на время отходите.\n\nКогда вы возвращаетесь, %monk% стоит нагой и согнутый, а в глазах у него слёзы. Вся его фигура раболепна, но лицо — словно его потрошат изнутри, и при этом кажется, будто он всегда этого и хотел. Сделав глубокий вдох, он выпрямляется и заносит кисть за плечо. В руке у него хлыст флагелланта, и вы слышите, как кожа с хлёстом опускается на спину истязуемого. Флагеллант вырывает орудие, и звук стекла и шипов, раздирающих плоть, порождает в ваших ушах звон. Сам флагеллант не говорит ни слова. Он опускается рядом со своим спутником. Он смотрит вдаль, но в глазах его едва теплится жизнь, хотя вы совершенно точно видите, как кровь жизни покидает его зад, пока он сам себя истязует.\n\nВы отходите ещё раз, но трава под ногами уже не так хрустит, и в воздухе пахнет медью. Тихое кожаное посмеивание преследует вас до самого шатра."
     }
     // context: flagellant_vs_monk_event.o.create.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = _event.m.Monk.getName() + " is now a Monk turned Flagellant"
         mode = "pattern"
-        en = "<_event.m.Monk.getName()> is now a Monk turned Flagellant"
-        ru = ""
+        en = "<monk:str> is now a Monk turned Flagellant"
+        ru = "<monk> теперь монах, ставший флагеллантом"
     }
     // FILE: mod_legends\hooks\events\events\flagellants_wounds_heal_event.nut
     // context: flagellants_wounds_heal_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_39.png[/img]%flagellant% the flagellant is found sitting cross-legged before a campfire. %They_flagellant%'s all alone save the millmoths fluttering dangerously close to the flames. Sensing your presence, %they_flagellant% calls you over. You take a seat beside %them_flagellant% and %they_flagellant% smiles at you.%SPEECH_ON%I've become a better %person_flagellant% since joining this company.%SPEECH_OFF%You nod as %they_flagellant% surely has. %They_flagellant% continues.%SPEECH_ON%I've bled for the gods a great deal, but my wounds... they are but scars now. I feel stronger than ever.%SPEECH_OFF%Again you nod, but then quickly ask if %they_flagellant% is going to stop hurting %themselves_flagellant%. The %person_flagellant%'s eyes stare into the red-brimming embers. %They_flagellant% shakes %their_flagellant% head no.%SPEECH_ON%I will bleed for the gods until they say no more.%SPEECH_OFF%Wondering aloud, you ask if the gods have spoken to %them_flagellant% at all. Without a pause the %person_flagellant% shakes %their_flagellant% head no again.%SPEECH_ON%They have not and so I shall bleed until their silence is broken or until I join them in the forever quiet.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_39.png[/img]%flagellant% — флагеллант — сидит, скрестив ноги, перед костром. Он совсем один, если не считать ночных молей, опасно порхающих у самого пламени. Заметив ваше присутствие, он подзывает вас. Вы садитесь рядом, и он улыбается вам.%SPEECH_ON%С тех пор как я вступил в этот отряд, я стал лучшим человеком.%SPEECH_OFF%Вы киваете — так оно, конечно, и есть. Он продолжает.%SPEECH_ON%Я пролил немало крови во имя богов, но мои раны... теперь лишь шрамы. Я чувствую себя сильнее, чем когда-либо.%SPEECH_OFF%Вы снова киваете, но тут же спрашиваете, собирается ли он перестать калечить себя. Его глаза устремлены на тлеющие багровые угли. Он качает головой.%SPEECH_ON%Я буду проливать кровь для богов, пока они не скажут 'хватит'.%SPEECH_OFF%Размышляя вслух, вы спрашиваете, говорили ли боги с ним хоть раз. Не колеблясь, он снова качает головой.%SPEECH_ON%Нет, и я буду истекать кровью, пока их молчание не будет нарушено или пока я не присоединюсь к ним в вечной тишине.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\flagellation_event.nut
     // context: flagellation_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%otherguy% approaches with a pained look on %their_otherguy% face. His helmet is in hand as he wipes %their_otherguy% brow.%SPEECH_ON%Sir, uh, you should come and see this.%SPEECH_OFF%You inquire as to what it is you are going to see.%SPEECH_ON%I don't have the words for it. You'd best come and see with your own eyes.%SPEECH_OFF%You look down at your work - plotting the march for the coming days - but, judging by the look on %their_otherguy% face, it can wait."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%otherguy% подходит к вам с болью на лице. В одной руке у него шлем, другой он утирает лоб.%SPEECH_ON%Сэр, э-э... вам стоит пойти взглянуть на кое-что.%SPEECH_OFF%Вы спрашиваете, на что именно вам стоит взглянуть.%SPEECH_ON%У меня нет слов. Лучше пойдите и взгляните своими глазами.%SPEECH_OFF%Вы опускаете взгляд на свою работу — прокладываете маршрут на ближайшие дни, — но, судя по его лицу, это может подождать."
     }
     // context: flagellation_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_38.png[/img]You get up and have %them_otherguy% lead you to whatever it is that's causing an issue. You come across a throng of brothers circled around something or someone. Breaking your way through the crowd, the company quiets as you come into the clearing to find %flagellant_short% the flagellant unconscious on the ground.\n\n%Their_flagellant% back is stripped raw and you think you can even see a rib or two. Thorns have broken off %their_flagellant% brutish whip, embedding themselves in %their_flagellant% flesh, and %their_flagellant% skin hangs in strands where it hangs at all. It is good %they_flagellant% has passed out. Not because %they_flagellant% would be horrible in pain, but because you think %they_flagellant% might not otherwise have stopped. You order the men to clean %them_flagellant% up, dress %their_flagellant% wounds, and hide %their_flagellant% tools of misery."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_38.png[/img]Вы встаёте и следуете за ним туда, где что-то стряслось. Вы натыкаетесь на толпу братьев, обступивших нечто или кого-то. Пробившись сквозь толпу, вы замечаете, что отряд стихает: на поляне лежит без сознания %flagellant_short% — флагеллант.\n\nСпина у него содрана до мяса, и вам кажется, что вы видите даже одно-два ребра. Шипы оторвались от его варварского хлыста и впились в плоть, а кожа висит клочьями там, где ещё держится. Хорошо, что он потерял сознание. Не потому, что ему было бы ужасно больно, а потому, что, по-вашему, иначе он мог бы и не остановиться. Вы приказываете людям привести его в порядок, перевязать раны и спрятать его орудия страдания."
     }
     // FILE: mod_legends\hooks\events\events\flagellation_horrifies_other_event.nut
     // context: flagellation_horrifies_other_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -52706,258 +52687,258 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_38.png[/img]Flesh torn asunder. Parts of %person_flagellant% rendered unfamiliar. A copper stench in the air. These are the things you find when beckoned by a %sibling_flagellant%\'s call.\n\n %flagellant% the flagellant stooped over on a stump, %their_flagellant% whole body unmoving save for %their_flagellant% arm which flicks a glass and thorn-peppered whip against %their_flagellant% own back. A gargling belch draws your eyes to %weakbro% who is bent over in the tall grass losing %their_otherguy% lunch. Sensing that %they_flagellant% is disturbing the others, %flagellant% cracks something of a smile that doesn\'t falter an inch to the horror %they're_flagellant% committing to %their_flagellant% own hide.%SPEECH_ON%Fear not the reaper, %weakbro%, I shall bleed even more in favor of saving your soul.%SPEECH_OFF%";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_38.png[/img]Flesh torn asunder. Parts of %person_flagellant% rendered unfamiliar. A copper stench in the air. These are the things you find when beckoned by a %sibling_flagellant%'s call.\n\n %flagellant% the flagellant stooped over on a stump, %their_flagellant% whole body unmoving save for %their_flagellant% arm which flicks a glass and thorn-peppered whip against %their_flagellant% own back. A gargling belch draws your eyes to %weakbro% who is bent over in the tall grass losing %their_otherguy% lunch. Sensing that %they_flagellant% is disturbing the others, %flagellant% cracks something of a smile that doesn't falter an inch to the horror %they're_flagellant% committing to %their_flagellant% own hide.%SPEECH_ON%Fear not the reaper, %weakbro%, I shall bleed even more in favor of saving your soul.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_38.png[/img]Плоть разодрана в клочья. Части тела человека обезображены до неузнаваемости. В воздухе пахнет медью. Вот что предстаёт вам, когда вас зовёт крик собрата.\n\n %flagellant% — флагеллант — сгорбился над пнём; всё его тело неподвижно, лишь рука заносит хлыст, усыпанный стеклом и шипами, над собственной спиной. Хриплый звук, похожий на отрыжку, заставляет вас обернуться на %weakbro%, который согнулся в высокой траве, исторгая свой обед. Заметив, что он мешает остальным, %flagellant% изображает некое подобие улыбки, которая не дрогнет ни на йоту перед ужасом, что он творит с собственной плотью.%SPEECH_ON%Не бойся жнеца, %weakbro%, я пролью ещё больше крови ради спасения твоей души.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\food_goes_bad_event.nut
     // context: food_goes_bad_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_52.png[/img]{While pulling inventory duty, %randombrother% alerts you to a bit of dire news: a good sum of food has gone bad. Simple and to the point, you nod and thank %them_randombrother% for telling you quickly. | %randombrother% comes to you rubbing %their_randombrother% jaw. %They_randombrother% says %they_randombrother% almost broke %their_randombrother% teeth on a bit of bread. Apparently %they_randombrother% found the piece at the bottom of a food crate and it appears to have been sitting there for some time. You take a sword to the loaf, chopping it in two as a few brothers cheer with sarcastic bravado. Taking up the halved bread, you show the men the insides: a dark core of black. That's what your stomach will look like if you eat this, you say before throwing the bread into the bushes where you can hear it tumbling like a heavy stone.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_52.png[/img]{Пока вы возитесь с припасами, %randombrother% сообщает вам скверную весть: изрядная часть еды испортилась. Вы просто киваете и благодарите за то, что сразу доложил. | %randombrother% подходит к вам, потирая челюсть. Он говорит, что чуть не сломал зубы о кусок хлеба. Похоже, он нашёл этот ломоть на дне ящика с едой, и тот, судя по всему, пролежал там немало времени. Вы берёте меч и разрубаете буханку надвое под саркастически-удалые крики нескольких братьев. Подняв половинку хлеба, вы показываете людям, что внутри: чёрная гниль. Вот так же будет выглядеть ваш желудок, если это съесть, говорите вы и швыряете хлеб в кусты, где он падает с глухим стуком, словно тяжёлый камень.}"
     }
     // context: food_goes_bad_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         // this.Text = "[img]gfx/ui/events/event_52.png[/img]{While pulling inventory duty, %randombrother% alerts you to a bit of dire news: a good sum of food has gone bad. Simple and to the point, you nod and thank %them_randombrother% for telling you quickly. | %randombrother% yelps and leaps up off the log %they_randombrother% was sitting on. You walk over to see %they're_randombrother% thrown a fish by the wayside and %they_randombrother% can\'t stop pointing at it. While %they_randombrother% warns you to not go near it, you decide to go near it. Apparently a water-spider had birthed a clutch of eggs inside the fish\'s abdomen. You now stare at the little spiderlings bubbling forth in a cloud of scuttling legs and bodies.\n\nThrowing the entire lot into a fire, you ask the %sibling_randombrother% to check the rest of the fish. Unfortunately, they are all in a similar state and nobody is willing to replace fish-food for spider-food.}";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_52.png[/img]{While pulling inventory duty, %randombrother% alerts you to a bit of dire news: a good sum of food has gone bad. Simple and to the point, you nod and thank %them_randombrother% for telling you quickly. | %randombrother% yelps and leaps up off the log %they_randombrother% was sitting on. You walk over to see %they're_randombrother% thrown a fish by the wayside and %they_randombrother% can't stop pointing at it. While %they_randombrother% warns you to not go near it, you decide to go near it. Apparently a water-spider had birthed a clutch of eggs inside the fish's abdomen. You now stare at the little spiderlings bubbling forth in a cloud of scuttling legs and bodies.\n\nThrowing the entire lot into a fire, you ask the %sibling_randombrother% to check the rest of the fish. Unfortunately, they are all in a similar state and nobody is willing to replace fish-food for spider-food.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_52.png[/img]{Пока вы возитесь с припасами, %randombrother% сообщает вам скверную весть: изрядная часть еды испортилась. Вы просто киваете и благодарите за то, что сразу доложил. | %randombrother% с визгом вскакивает с бревна, на котором сидел. Вы подходите и видите, что он отшвырнул рыбу в сторону и не может перестать на неё указывать. Он предупреждает вас не подходить к ней, но вы всё же подходите. Оказывается, внутри рыбьего брюха водяной паук отложил кладку яиц. Теперь вы смотрите, как из неё облаком высыпают маленькие паучки, кишащие лапками и тельцами.\n\nШвырнув весь улов в огонь, вы просите брата проверить остальную рыбу. Увы, вся она в таком же состоянии, и никто не согласен менять рыбную снедь на паучью.}"
     }
     // context: food_goes_bad_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_52.png[/img]{While pulling inventory duty, %randombrother% alerts you to a bit of dire news: a good sum of food has gone bad. Simple and to the point, you nod and thank %them_randombrother% for telling you quickly. | You sift through a few crates of foodstuffs to find an entire carton of apples covered in what looks like grey fur. %randombrother% has a word for it, but you've never heard it before. Regardless, none of it can be salvaged and you toss the rotten fruit away.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_52.png[/img]{Пока вы возитесь с припасами, %randombrother% сообщает вам скверную весть: изрядная часть еды испортилась. Вы просто киваете и благодарите за то, что сразу доложил. | Перебирая несколько ящиков со снедью, вы находите целый короб яблок, покрытых чем-то, похожим на серую шерсть. %randombrother% называет это каким-то словом, но вы такого прежде не слышали. Как бы то ни было, спасти уже ничего нельзя, и вы выбрасываете гнилые фрукты прочь.}"
     }
     // context: food_goes_bad_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_52.png[/img]{While pulling inventory duty, %randombrother% alerts you to a bit of dire news: a good sum of food has gone bad. Simple and to the point, you nod and thank %them_randombrother% for telling you quickly. | Maggots wriggle about a few chunks of meat. Your men stare at the food, some looking as though they're willing to risk a bit of illness to have a bite. You tell everyone off and get rid of the meat personally before someone does something stupid.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_52.png[/img]{Пока вы возитесь с припасами, %randombrother% сообщает вам скверную весть: изрядная часть еды испортилась. Вы просто киваете и благодарите за то, что сразу доложил. | В нескольких кусках мяса копошатся черви. Ваши люди смотрят на еду, и кое-кто, кажется, готов рискнуть заболеть, лишь бы откусить кусок. Вы всех разгоняете и сами избавляетесь от мяса, пока никто не успел сделать глупость.}"
     }
     // context: food_goes_bad_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "{[img]gfx/ui/events/event_52.png[/img]While pulling inventory duty, %randombrother% alerts you to a bit of dire news: a good sum of food has gone bad. Simple and to the point, you nod and thank %them_randombrother% for telling you quickly. | [img]gfx/ui/events/event_36.png[/img]Childish giggling wakes you from a nap. You rise up to see that some of the food is gone and the only evidence as to where it departed is a field of still moving tall grass. Thinking fast, you take up a sword and follow its trail. Unfortunately, it isn't long before you are lost in the midst of enormous stalks of green that pedal against your face with every rush of wind. The giggling doesn't stop, however, and you hear the pitter-patter of footsteps cross behind you and then in front. A voice speaks, sounding like a child deep in a well.%SPEECH_ON%Chase us! Over here! Chase us! Chase us... CHASE US. CHASE US NOW!%SPEECH_OFF%You suddenly feel no urge to retrieve the grain. You slowly put your sword back in its sheath and back out of the field. As you stare into the tall grass, it begins to part, slowly, like a piece of leather being torn at the seams. You hear horrible cries as each stem cracks in half.\n\n%randombrother% startles you when %they_randombrother% asks what it is you're doing. You turn to look at %them_randombrother%, then turn back to the field which sways gently to a breeze. Instead of answering, you just tell %them_randombrother% to get ready as you'll be marching again very soon. Thankfully, the mercenary does not inquire about the missing food.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_52.png[/img]{Пока вы возитесь с припасами, %randombrother% сообщает вам скверную весть: изрядная часть еды испортилась. Вы просто киваете и благодарите за то, что сразу доложил. | [img]gfx/ui/events/event_36.png[/img]Детский смех будит вас от дрёмы. Вы поднимаетесь и видите, что часть еды исчезла, а единственная улика, куда она подевалась, — поле высокой травы, которая всё ещё колышется. Сообразив, что к чему, вы хватаете меч и идёте по следу. К сожалению, вскоре вы теряетесь среди огромных зелёных стеблей, которые хлещут вас по лицу при каждом порыве ветра. Смех, впрочем, не смолкает, и вы слышите топот ножек то позади, то впереди. Голос заговаривает, и звучит он как детский — будто из глубины колодца.%SPEECH_ON%Догоняй нас! Сюда! Догоняй! Догоняй... ДОГОНЯЙ НАС. ДОГОНЯЙ НАС СЕЙЧАС ЖЕ!%SPEECH_OFF%Вам вдруг расхочется возвращать зерно. Вы медленно убираете меч в ножны и пятитесь прочь с поля. Вы смотрите на высокую траву, и она начинает медленно расступаться, словно кожа, трещащая по швам. Вы слышите ужасные вопли, когда каждый стебель переламывается пополам.\n\n%randombrother% окликает вас, спрашивая, что вы делаете. Вы оборачиваетесь к нему, потом снова к полю, которое тихо колышется на ветру. Вместо ответа вы велите всем собираться — скоро снова в путь. К счастью, наёмник не спрашивает о пропавшей еде.}"
     }
     // context: food_goes_bad_event.o.create.::Legends.Screens.hook()._screen.start.List.text
     {
         // text = "You lose " + food.getName()
         mode = "pattern"
-        en = "You lose <food.getName()>"
-        ru = ""
+        en = "You lose <food:str>"
+        ru = "Вы теряете <food>"
     }
     // FILE: mod_legends\hooks\events\events\forestlover_event.nut
     // context: forestlover_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img] {%forestlover% looks up at the forest canopy, a hand playfully strumming through the lightfalls. Looking up at you.%SPEECH_ON%I used to play through these forests as a kid.%SPEECH_OFF%You nod, then wonder aloud.%SPEECH_ON%I thought you were born outside %randomtown%?%SPEECH_OFF%%forestlover%'s hand falls and he stares at the ground.%SPEECH_ON%Oh yeah, that's right. Well, we should get moving then, right?%SPEECH_OFF%Before you can say anything more, the red-faced mercenary marches on. | You find that %forestlover% appears to be in better spirits lately. As it turns out, these forests are familiar to the forester and a return to their greenery has the mercenary beaming with warm nostalgia. | Even though you've marched through plenty of forests, this one's viridscapes has you impressed. No doubt %forestlover% is loving a return to the trees' thick domain. | Trees, fat trunks and strong-limbed, rise above you. %forestlover% seems to be mesmerized by their towering. You find the mercenary smiling all the time lately, as though a return to the forest is a return to better times.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img] {%forestlover% смотрит вверх на лесной полог, и рука его игриво перебирает солнечные лучи. Он переводит взгляд на вас.%SPEECH_ON%В детстве я частенько играл в этих лесах.%SPEECH_OFF%Вы киваете, а затем задумчиво спрашиваете.%SPEECH_ON%Я думал, ты родился в окрестностях %randomtown%?%SPEECH_OFF%Рука %forestlover% опускается, и он смотрит в землю.%SPEECH_ON%Ах да, верно. Ну что ж, тогда нам, пожалуй, пора в путь, так?%SPEECH_OFF%Не успеваете вы сказать ещё хоть слово, как раскрасневшийся наёмник шагает дальше. | Вы замечаете, что %forestlover% в последнее время словно бы повеселел. Оказывается, эти леса ему знакомы, и возвращение к их зелени заставляет наёмника сиять тёплой ностальгией. | Вы немало прошли по лесам, но здешние зелёные пейзажи впечатляют даже вас. Несомненно, %forestlover% в восторге от возвращения в густые владения деревьев. | Деревья с толстыми стволами и крепкими ветвями возвышаются над вами. %forestlover%, кажется, заворожен их высотой. Вы замечаете, что наёмник в последнее время всё время улыбается, словно возвращение в лес — это возвращение в лучшие времена.}"
     }
     // context: forestlover_event.o.create.s.Options[0].Text
     {
         en = "Good for you."
-        ru = ""
+        ru = "Рад за тебя."
     }
     // FILE: mod_legends\hooks\events\events\gambler_vs_other_event.nut
     // context: gambler_vs_other_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]{%gambler% and %nongambler% walk up to mottled with bruises. It appears they've been in a bit of a scuffle. Seeing as how neither one is dead, you don't really care what it was over, but they tell you anyway.\n\nApparently the gambler took some money in a bit of sly cardsmanship. You ask either one if the company's money was involved. They say no. You ask what the hell they want from you then. | A game of cards comes to a table-flipping end when %nongambler% jumps off a stool and launches a tirade at %gambler%. The professional gambler looks around with sheepish incredulity. How could such a person come into so much money over a game of cards, the gambler asks, but when raising hands to feign confusion a few 'extra' cards slip out of the gambler's sleeves. The ensuing battle is amusing, but you put a stop to it before anyone gets hurt.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]{%gambler% и %nongambler% подходят к вам все в синяках. Похоже, они малость подрались. Поскольку ни один не умер, вам, в общем-то, всё равно, из-за чего, но они всё равно рассказывают.\n\nПо-видимому, игрок выиграл немного денег довольно ловким карточным мошенничеством. Вы спрашиваете того и другого, замешаны ли тут деньги отряда. Они говорят, что нет. Тогда вы спрашиваете, какого чёрта им от вас вообще нужно. | Карточная игра заканчивается тем, что стол опрокинут: %nongambler% вскакивает с табурета и разражается тирадой в адрес %gambler%. Профессиональный игрок растерянно и виновато озирается. Как, спрашивает игрок, такой человек мог выиграть столько денег в карты, но когда он вскидывает руки, изображая недоумение, из его рукавов выскальзывают несколько 'лишних' карт. Завязавшаяся потасовка выходит забавной, но вы прекращаете её, пока никто не пострадал.}"
     }
     // FILE: mod_legends\hooks\events\events\giant_tree_in_forest_event.nut
     // context: giant_tree_in_forest_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]You pass through a wall of shrubs and find yourself stopped by quite a sight. To call it a tree would seem insulting. The trees about it are so low beneath their neighbor they appear to be bending at midtrunk, swearing fealty to that which is arboreally suzerain, a domain rippled with roots as thick as any man, and enough shade above to lose time between the days and night.\n\n You walk to the base of the enormity and run a hand along its bark, but then you stop, fearing that your flesh may have just trespassed upon holy ground like a child tumbling playfully into a church of one wholly quiet crowd. %monk% the monk comes to your side nodding and with %their_monk% hands firmly behind %their_monk% back.%SPEECH_ON%This is a godtree. The roots go through the earth and into the realm of the gods. It is said they once listened, but now... we are not so sure.%SPEECH_OFF%You stare at the %person_monk%, and %their_monk% particularly withheld posture, and ask if %they_monk% fears the tree. %They_monk% smiles at you and shakes %their_monk% head.%SPEECH_ON%I respect it like a man would the sea, for the waters of the oceans hold many things to fear and, yet, the sailor sails anyway. Were the ocean a docile beast, would man refer to it so lovingly?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]Вы проходите сквозь стену кустарника и застываете от представшего зрелища. Назвать это деревом — пожалуй, оскорбление. Окружающие деревья настолько ниже своего соседа, что, кажется, гнутся пополам, присягая на верность этому древесному владыке — владению, изрезанному корнями толщиной в человека, с такой тенью наверху, что под ней можно потерять счёт дням и ночам.\n\n Вы подходите к подножию этого исполина и проводите рукой по коре, но затем замираете, страшась, что ваша плоть только что ступила на святую землю, словно ребёнок, играючи ворвавшийся в церковь, где все до единого безмолвствуют. %monk% подходит к вам, кивая, и держит руки крепко за спиной.%SPEECH_ON%Это богодрево. Его корни проходят сквозь землю и достигают чертогов богов. Говорят, когда-то они внимали нам, но теперь... мы уже не так уверены.%SPEECH_OFF%Вы смотрите на монаха, на его особенно сдержанную позу, и спрашиваете, боится ли он этого дерева. Он улыбается вам и качает головой.%SPEECH_ON%Я уважаю его, как человек уважает море: в океанских водах таится много страшного, и всё же моряк выходит в плавание. Будь океан кротким зверем, разве говорил бы человек о нём с такой любовью?%SPEECH_OFF%"
     }
     // context: giant_tree_in_forest_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Monk.improveMood()
     {
         en = "Saw a godtree with their own eyes"
-        ru = ""
+        ru = "Увидел богодрево собственными глазами"
     }
     // FILE: mod_legends\hooks\events\events\glutton_eats_apple_event.nut
     // context: glutton_eats_apple_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_18.png[/img]{You come to a commotion between %glutton% the glutton and a bucket. %They_glutton%'s heaving into it so hard %their_glutton% back lurches like a cat and %their_glutton% hurls sound like an undead cow giving birth. When he lifts %their_glutton% head %their_glutton% face looks like a gourd, cheeks ballooned, %their_glutton% mouth still all agargle. %otherbrother% comes over.%SPEECH_ON%%They_glutton% ate the witch's apple.%SPEECH_OFF%Raising an eyebrow, you ask the glutton why he would do such a thing. Vomit strings wriggle from %their_glutton% wrist as he wipes %their_glutton% eyes.%SPEECH_ON%{Cause I'm always hungr-hurgh, uh, hungregghhh! | I don't rightfully know sir can't I just be in pain without having to validate my actiiiherrrghh! | Would I have to explain myself if I wasn't losing my gouerrrghhhh! | Cause you told me to eat healthy and it was an apperrrghghh!}%SPEECH_OFF%%They_glutton% pitches %their_glutton% head back into the bucket like a man who dropped a million crowns down a well. You tell the mercenaries to keep an eye on %them_glutton% until it's all out of %their_glutton% system, that is if it ever will be.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_18.png[/img]{Вы становитесь свидетелем переполоха между %glutton% по кличке Обжора и ведром. Его так сильно рвёт в ведро, что спина выгибается дугой, как у кошки, а звуки напоминают мычание нежити-коровы, которая вот-вот разродится. Когда он поднимает голову, лицо его похоже на тыкву: щёки раздуты, а изо рта всё ещё булькает. Подходит %otherbrother%.%SPEECH_ON%Он съел ведьмино яблоко.%SPEECH_OFF%Подняв бровь, вы спрашиваете обжору, зачем он это сделал. С запястья свисают тягучие нити рвоты, пока он вытирает глаза.%SPEECH_ON%{Потому что я вечно голод-ррргх, э-э, голодррргх! | Откуда мне знать, сэр? Нельзя мне просто страдать, не оправдывая каждый свой поступо-о-ок?! | А стал бы я отчитываться, если бы меня не выворачивало-ррргх?! | Потому что вы велели питаться здоровой пищей, а это было яблоко-ррргх!}%SPEECH_OFF%Он снова суёт голову в ведро, словно человек, уронивший миллион крон в колодец. Вы велите наёмникам присматривать за ним, пока всё не выйдет из него, — если оно вообще когда-нибудь выйдет.}"
     }
     // context: glutton_eats_apple_event.o.create.::Legends.Screens.hook()._screen.Options[0].Text
     {
         en = "Let this be a lesson for you."
-        ru = ""
+        ru = "Пусть это послужит тебе уроком."
     }
     // context: glutton_eats_apple_event.o.create.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = _event.m.Glutton.getName() + " is no longer a gluttonous"
         mode = "pattern"
-        en = "<_event.m.Glutton.getName()> is no longer a gluttonous"
-        ru = ""
+        en = "<glutton:str> is no longer a gluttonous"
+        ru = "<glutton> больше не обжора"
     }
     // FILE: mod_legends\hooks\events\events\glutton_gets_fat_event.nut
     // context: glutton_gets_fat_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_14.png[/img] You find %glutton% helping %themselves_glutton% to a third helping of food. That's far too much and so you demand that it be %their_glutton% last. Another mercenary joins in, mocking the %person_glutton% for %their_glutton% habits. The glutton, enraged, slams %their_glutton% food down and stands up. %Their_glutton% stomach however, sways at a different pace than the rest of %them_glutton% and the rather fattened %person_glutton% goes down in a heap of flailing limbs. While the rest of the company has a laugh, you can't help but wonder if the sellsword really has gotten too fat."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_14.png[/img] Вы застаёте %glutton%, накладывающего себе уже третью порцию еды. Это чересчур, и вы требуете, чтобы она была последней. К вам присоединяется ещё один наёмник и начинает высмеивать его привычки. Разъярённый обжора бросает еду и вскакивает. Однако его живот колышется в такт, отличный от остального тела, и порядком растолстевший бедняга валится на землю кучей дрыгающихся конечностей. Пока остальные смеются, вы невольно задумываетесь: неужели этот наёмник и вправду слишком растолстел?"
     }
     // FILE: mod_legends\hooks\events\events\graverobber_finds_item_event.nut
     // context: graverobber_finds_item_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]The weather is nice. A fine evening, if any, for the moon to be where it is: an orange rind of it slipping in and out of the clouds - clouds that pass by on the seemingly innocuous gesture that a light breeze can have. So bright is this rim of a moon you wonder if any flowers might bloom, mistaking the evening light for its brighter cousin. You wonder if the millmoths and flies and armor-backed beetles see the moon and dance toward it as they would any candle or torch. Do they have that quiet desperation? That inescapable cruelty of realizing that, when your stock is placed against the greater whole, you have and are nothing... and the hatred that realization can bring, and the jealousy...\n\nSuddenly, %graverobber% the graverobber appears by your side, %their_graverobber% smell skewering your thoughts with miasmic proficiency. %They_graverobber%'s hardly a %person_graverobber% at all, but a golem, mudslaked and grass-peppered with two white eyes peering out. Sighing, you ask what %they_graverobber% wants. %They_graverobber% thumbs over one shoulder, the other occupied by a shovel.%SPEECH_ON%Went digging through a grave or three. Found somethin' and I don't mean just what them graves are for. Wanna come take a look?%SPEECH_OFF%Of course you do..."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]Погода славная. Хороший вечер — если такие вообще бывают — для того, чтобы луна висела там, где она висит: оранжевая корка, то и дело ныряющая в облака и выныривающая из них, а облака проплывают мимо с той кажущейся безобидной лёгкостью, какую может придать лишь слабый ветерок. Так ярок этот серп луны, что вы гадаете, не распустятся ли какие цветы, приняв вечерний свет за свою более яркую родню. Вы думаете о том, видят ли луну ночные моли, мухи и жуки с бронированными спинами и танцуют ли к ней, как к любой свече или факелу. Есть ли у них то тихое отчаяние? Та неотвратимая жестокость осознания, что, когда твою долю положат на весы целого мира, ты не имеешь и не значишь ничего... и ненависть, которую способно породить это осознание, и зависть...\n\nВнезапно рядом с вами объявляется %graverobber%, грабитель могил, и его смрад пронзает ваши мысли с миазматической сноровкой. Это едва ли человек вовсе, а голем, облепленный грязью и приправленный травой, из которого глядят два белых глаза. Вздохнув, вы спрашиваете, чего он хочет. Он указывает большим пальцем через плечо — в другой руке у него лопата.%SPEECH_ON%Копался в могилах, в одной или трёх. Кой-чего нашёл, и не то, для чего эти могилы вообще нужны. Пойдёшь взглянуть?%SPEECH_OFF%Ещё бы вы не пошли..."
     }
     // context: graverobber_finds_item_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]%graverobber% brings you to a big hole in the ground. The top half of a skeleton is at the bottom, its arms loose over the earth as though it had bedded there for a night's rest. Empty eye sockets look up at you. The graverobber crouches and grabs something. %They_graverobber% wipes the mud and worms off it and hands it over.%SPEECH_ON%I think we can use that.%SPEECH_OFF%You nod, but tell the man to quickly fill the grave before anyone sees what %they_graverobber%'s done."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]%graverobber% приводит вас к большой яме в земле. На дне лежит верхняя половина скелета, его руки разбросаны по земле, словно он улёгся там на ночлег. Пустые глазницы смотрят на вас снизу. Грабитель могил приседает и что-то хватает. Он стирает с находки грязь и червей и протягивает её вам.%SPEECH_ON%Думаю, нам это сгодится.%SPEECH_OFF%Вы киваете, но велите поскорее засыпать могилу, пока никто не увидел, что он натворил."
     }
     // context: graverobber_finds_item_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]While looking down at the goods, %historian% the rather astute scholar and historian sidles up next to you. %They_historian%'s rubbing %their_historian% chin and a faint hum ruminates deeply within %them_historian%.%SPEECH_ON%Yes, yes...%SPEECH_OFF%You turn to %them_historian% to ask what %they_historian%'s going on about. %They_historian% snaps %their_historian% fingers and points down at what the graverobber had found. %They_historian% explains that this isn't just any chest plate or weapon, but indeed the gear of a famous fighter, nobleman, and womanizer, %noblename%."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]Пока вы рассматриваете добычу, рядом с вами подбирается %historian% — довольно сметливый учёный и летописец. Он трёт подбородок, и из груди его доносится тихое задумчивое мычание.%SPEECH_ON%Да, да...%SPEECH_OFF%Вы поворачиваетесь к нему и спрашиваете, о чём это он. Он щёлкает пальцами и указывает вниз, на находку грабителя могил. Он объясняет, что это не просто какой-нибудь нагрудник или оружие, а снаряжение знаменитого воина, дворянина и бабника — %noblename%."
     }
     // FILE: mod_legends\hooks\events\events\graverobber_heist_event.nut
     // context: graverobber_heist_event.o.create.s.start._event.m.Graverobber.improveMood()
     {
         en = "Found treasure while robbing a grave"
-        ru = ""
+        ru = "Нашёл клад, грабя могилу"
     }
     // FILE: mod_legends\hooks\events\events\greedy_demands_raise_event.nut
     // context: greedy_demands_raise_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]{%bro% enters your tent with a scroll at %their_greedy% side. %They_greedy% unfurls it, revealing a literal list of things %they_greedy% has killed. You inquire as to what %they_greedy% wants you to do with that. The scroll is tossed onto your desk and %they_greedy% responds.%SPEECH_ON%Compensate me. Higher pay starting right now. %newpay% crowns a day.%SPEECH_OFF% | %bro% apparently wants higher pay, %newpay% crowns a day instead of the %oldpay% crowns %they_greedy% earns now, stating that %they_greedy% has slain a great deal of enemies while in the company of the %companyname%.\n\nKilling lots of things is a good bargaining chip when that's the business you are in, you'll give %them_greedy% that much. | It appears that %bro% wants more pay on account of killing lots of, well, everything on your behalf. You tell %them_greedy% that none of it was on your personal behalf, just that you simply paid %them_greedy% to do it. %They_greedy% nods.%SPEECH_ON%Right. And now I want more pay. %newpay% crowns a day.%SPEECH_OFF% | %bro% feels as though %their_greedy% services for the company aren't being well compensated. %They're_greedy% asking for more pay, %newpay% crowns a day instead of the %oldpay% crowns %they_greedy% earns now, on account of how good %they_greedy% is at that whole mercenary business. | %bro% is demanding you pay %them_greedy% more, %newpay% crowns a day instead of the %oldpay% crowns %they_greedy% earned so far, now that %they_greedy% has proven %themselves_greedy% more than capable of fighting for the %companyname%.\n\n%They're_greedy% got a bit of a point, though you're not sure you're ready to hand the crowns over quite yet.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]{%bro% входит в ваш шатёр со свитком в руке. Он разворачивает его, и перед вами предстаёт буквально список всего, что он убил. Вы спрашиваете, что он хочет, чтобы вы с этим сделали. Свиток летит на ваш стол, и он отвечает.%SPEECH_ON%Заплатите мне по заслугам. Побольше жалованья, и прямо сейчас. %newpay% крон в день.%SPEECH_OFF% | Похоже, %bro% хочет больше денег: %newpay% крон в день вместо %oldpay% крон, которые он получает сейчас, заявляя, что перебил уйму врагов, служа в отряде %companyname%.\n\nУбивать много всякого — хороший козырь в торге, если ты в таком ремесле; это вы ему охотно уступаете. | Судя по всему, %bro% хочет больше жалованья за то, что убивал уйму всего — ну, буквально всего — в вашу пользу. Вы говорите ему, что ничего этого не было ради вашей личной выгоды: вы просто платили ему за то, чтобы он это делал. Он кивает.%SPEECH_ON%Верно. А теперь я хочу больше жалованья. %newpay% крон в день.%SPEECH_OFF% | %bro% считает, что его служба отряду оплачивается недостаточно. Он просит прибавки — %newpay% крон в день вместо %oldpay% крон, которые получает ныне, — ибо он так хорош в этом самом наёмном ремесле. | %bro% требует, чтобы вы платили ему больше: %newpay% крон в день вместо %oldpay% крон, что он получал до сих пор, — теперь, когда он доказал, что более чем способен сражаться за %companyname%.\n\nВ его словах есть доля правды, хотя вы пока не уверены, готовы ли уже раскошелиться на эти кроны.}"
     }
     // context: greedy_demands_raise_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]{You agree to %bro%'s terms. %They're_greedy% very unsurprisingly happy about it and you get on with your day. | %bro%'s demands aren't too much and you are happy to fork %them_greedy% a few extra crowns a day. %They_greedy% gives you a handshake. It's firm, but not too firm. | %bro% wavers on %their_greedy% feet as %they_greedy% readies for your answer. You tell %their_greedy% to relax as you've agreed to %their_greedy% terms. %They_greedy% finally sighs in relief.%SPEECH_ON%Thank you, sir. I thought I might have to, I dunno.%SPEECH_OFF%You raise an eyebrow.%SPEECH_ON%I hope that wasn't a threat.%SPEECH_OFF%The %person_greedy% awkwardly laughs and shakes %their_greedy% head.%SPEECH_ON%No, no of course not!%SPEECH_OFF% | You tell %bro% you'll increase %their_greedy% pay under one condition: he do a little dance.%SPEECH_ON%A victory dance?%SPEECH_OFF%You shrug.%SPEECH_ON%Any dance.%SPEECH_OFF%%They_greedy% raises %their_greedy% arms and swings them a little. You burst into laughter.%SPEECH_ON%No number of kills would amount to whatever that was.%SPEECH_OFF%The %person_greedy% snickers.%SPEECH_ON%Thank you, sir.%SPEECH_OFF% | You agree to give %bro% a higher wage.%SPEECH_ON%It would be my privilege.%SPEECH_OFF%The %person_greedy% raises an eyebrow.%SPEECH_ON%Spare me the ceremony. I'm here to kill, let's not dance around it.%SPEECH_OFF%You nod.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]{Вы соглашаетесь на условия %bro%. Он, как и следовало ожидать, очень доволен, и вы возвращаетесь к своим делам. | Требования %bro% не так уж велики, и вы с радостью отсчитываете ему лишних несколько крон в день. Он пожимает вам руку. Крепко, но не слишком. | %bro% переминается с ноги на ногу, ожидая вашего ответа. Вы говорите ему расслабиться: вы согласны на его условия. Наконец он с облегчением выдыхает.%SPEECH_ON%Спасибо, сэр. Я уж думал, что придётся, ну, не знаю.%SPEECH_OFF%Вы поднимаете бровь.%SPEECH_ON%Надеюсь, это была не угроза.%SPEECH_OFF%Он неловко смеётся и качает головой.%SPEECH_ON%Нет, нет, конечно нет!%SPEECH_OFF% | Вы говорите %bro%, что поднимете ему жалованье при одном условии: пусть он спляшет.%SPEECH_ON%Танец победы?%SPEECH_OFF%Вы пожимаете плечами.%SPEECH_ON%Любой танец.%SPEECH_OFF%Он вскидывает руки и слегка ими помахивает. Вы прыскаете со смеху.%SPEECH_ON%Никакое количество убитых не сравнится с тем, что я сейчас увидел.%SPEECH_OFF%Он усмехается.%SPEECH_ON%Спасибо, сэр.%SPEECH_OFF% | Вы соглашаетесь дать %bro% большее жалованье.%SPEECH_ON%Это будет для меня честью.%SPEECH_OFF%Он поднимает бровь.%SPEECH_ON%Избавьте от церемоний. Я здесь, чтобы убивать, так что не будем ходить вокруг да около.%SPEECH_OFF%Вы киваете.}"
     }
     // context: greedy_demands_raise_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]{You decline %bro%'s request. %They_greedy% purses %their_greedy% lips, wrings %their_greedy% hands, then nods, turns and leaves. The silence is a bit harsh, but the message well received: %they_greedy% ain't a happy man. | Declining %bro%'s request leads to a sudden outburst.%SPEECH_ON%Well, fark this shit. I'll still fight fer ya, but don't expect the best out of me!%SPEECH_OFF%You nod, but tell %them_greedy% %they_greedy%'d be dead without putting forth %their_greedy% best, so you'll get what you want regardless. | %bro% winces when you decline the suggestion.%SPEECH_ON%Alright then, I see how this place is run. In we go, out we go. No matter to you, right? We're just the pawns you use to get what you want. That's fine. That's absolutely fine.%SPEECH_OFF%%They_greedy% turns and leaves. You get the feeling it is not at all 'fine.' | You tell %bro% that you do not agree with his estimations of how much %they_greedy% should get paid. %They_greedy% responds with a few swears with an estimated volume of 'loud.' When %they're_greedy% finished, %they_greedy% nods.%SPEECH_ON%But that's alright. I get the business. And I'm sure you understand that you get why I must look after the business that is myself, too.%SPEECH_OFF% | %bro% presses for more pay, but you put your foot down.%SPEECH_ON%You'll get what we agreed upon, no more.%SPEECH_OFF%%They_greedy% nods and then slowly backs out of the tent.%SPEECH_ON%As you say, sir.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]{Вы отклоняете просьбу %bro%. Он поджимает губы, ломает руки, затем кивает, разворачивается и уходит. Тишина выходит несколько тяжёлой, но послание принято: счастливым он точно не выглядит. | Отказ удовлетворить просьбу %bro% вызывает внезапную вспышку.%SPEECH_ON%Ну и ладно, к чёрту всё это. Драться я за вас всё равно буду, но лучшего от меня не ждите!%SPEECH_OFF%Вы киваете, но замечаете, что без полной самоотдачи он давно был бы мёртв, так что желаемое вы получите в любом случае. | %bro% морщится, когда вы отклоняете его предложение.%SPEECH_ON%Ладно. Вижу, как тут заведено. Тут вошли, там вышли. Вам ведь всё равно, да? Мы просто пешки, которыми вы добиваетесь своего. И прекрасно. Просто прекрасно.%SPEECH_OFF%Он разворачивается и уходит. У вас создаётся ощущение, что всё далеко не 'прекрасно'. | Вы говорите %bro%, что не согласны с его оценкой того, сколько ему следует получать. Он отвечает парой ругательств, произнесённых на громкости, которую можно оценить как 'громко'. Когда он заканчивает, то кивает.%SPEECH_ON%Но это ничего. Я понимаю, как устроен этот бизнес. И уверен, вы понимаете, почему я тоже должен блюсти бизнес, который зовётся мной.%SPEECH_OFF% | %bro% настаивает на прибавке, но вы стоите на своём.%SPEECH_ON%Ты получишь то, о чём мы договорились, и не больше.%SPEECH_OFF%Он кивает и медленно пятится из шатра.%SPEECH_ON%Как скажете, сэр.%SPEECH_OFF%}"
     }
     // FILE: mod_legends\hooks\events\events\hedge_knight_vs_raider_event.nut
     // context: hedge_knight_vs_raider_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]%raider% is sitting out beside the campfire, eyes set deep into the flames. A few moments ago, a couple of the company were heard yelling. A past as a raider isn't winning the mercenary many friends. The hedge knight, %hedgeknight%, walks over and stands there beside. As the two exchange glances, you're suddenly worried a fight you can't stop is going to break out. Instead, the hedge knight takes a seat and speaks calmly, with a deep voice that is still soundly scary.%SPEECH_ON%You raided coasts, yes? Killed women and children? Stole from the clergy?%SPEECH_OFF%The raider nods.%SPEECH_ON%Aye, and worse.%SPEECH_OFF%%hedgeknight% picks up a chunk of smoldering wood from the fire. The knight crushes it in their hand, the flames hissing into ash and smoke, then lets it crumble out of a calloused palm.%SPEECH_ON%You shouldn't mind what others say, raider. This is a nasty, hungry world, and you mind its teeth well. Let the weak cry out and die. We can only armor ourselves by our very being, wreathed in the envy of the dead who would gladly crush an infant's skull for a mere sip of the breath our lungs draw.%SPEECH_OFF%The raider grabs his own chunk of firewood and grinds it up. They shake hands and say nothing more."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img]%raider% сидит у костра, вперив взгляд в пламя. Несколько минут назад двое из отряда громко кричали. Прошлое налётчика не снискало наёмнику много друзей. Безземельный рыцарь %hedgeknight% подходит и встаёт рядом. Когда они обмениваются взглядами, вы внезапно опасаетесь, что завяжется драка, которую вам не остановить. Но вместо этого рыцарь садится и спокойно заговаривает глубоким голосом, от которого всё равно становится по-настоящему жутко.%SPEECH_ON%Ты разорял побережья, да? Убивал женщин и детей? Крал у духовенства?%SPEECH_OFF%Налётчик кивает.%SPEECH_ON%Ага, и не только.%SPEECH_OFF%%hedgeknight% выхватывает из костра тлеющую головешку. Рыцарь сжимает её в кулаке; пламя с шипением обращается в пепел и дым, а затем угли рассыпаются из его мозолистой ладони.%SPEECH_ON%Не обращай внимания на то, что говорят другие, налётчик. Этот мир жесток и голоден, и ты умеешь беречься от его зубов. Пусть слабые кричат и умирают. Мы можем защитить себя лишь собственным естеством, укрытым завистью мёртвых, которые с радостью раздробили бы череп младенцу ради единого глотка воздуха из наших лёгких.%SPEECH_OFF%Налётчик хватает свою головешку и растирает её в пальцах. Они пожимают друг другу руки и больше не произносят ни слова."
     }
     // FILE: mod_legends\hooks\events\events\hedgeknight_vs_hedgeknight_event.nut
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%nonhedgeknight% sprints into your tent, nearly taking out one of the stakes and bringing the whole thing down. Sweat flies off the intruder's face and onto your maps. You look at the mercenary with a stare that demands a good answer. The mercenary explains that the hedge knights %hedgeknight1% and %hedgeknight2% are getting into it. They've both picked up weapons and look about ready to kill each other. Having the two largest soldiers in the company do battle probably isn't best for the health of... well, everyone. You quickly rush to the scene."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%nonhedgeknight% вбегает в ваш шатёр, едва не выдернув один из колышков и не обрушив всё сооружение. Пот с лица незваного гостя летит на ваши карты. Вы смотрите на наёмника взглядом, требующим внятного объяснения. Он рассказывает, что безземельные рыцари %hedgeknight1% и %hedgeknight2% сцепляются друг с другом. Оба уже схватились за оружие и, кажется, вот-вот поубивают друг друга. Если два самых здоровенных бойца отряда схлестнутся, это вряд ли пойдёт на пользу здоровью... ну, всех подряд. Вы поспешно мчитесь к месту событий."
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_35.png[/img]You find %hedgeknight1% with a great sword in hand and %hedgeknight2% is twirling a giant axe around like a child would a stick. Most of the company have cleared out. %nonhedgeknight% explains that the two {have unfinished business from a jousting tournament | met before on the battlefield, on opposite sides, and now look to continue a battle long past | seek to end a dispute between them by the old tradition of mortal combat}. Another comrade steps forward, begging that the hedge knights put their differences aside, but %hedgeknight2% throws the mediator out of the way. Golems of might and terror that they are, perhaps it is wise to seek an end to this confrontation?"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_35.png[/img]Вы застаёте %hedgeknight1% с двуручным мечом в руках, а %hedgeknight2% вертит огромную секиру, словно ребёнок палку. Большая часть отряда уже расступилась. %nonhedgeknight% объясняет, что эти двое {сводят старые счёты с рыцарского турнира | уже встречались на поле боя по разные стороны и теперь намерены продолжить давнюю битву | хотят разрешить свой спор по старинному обычаю смертного боя}. Вперёд выступает ещё один товарищ и умоляет безземельных рыцарей отложить разногласия, но %hedgeknight2% отшвыривает миротворца в сторону. Они, конечно, големы силы и ужаса, но, быть может, разумнее положить конец этой распре?"
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.Options[0].Text
     {
         en = "May the strongest win."
-        ru = ""
+        ru = "Пусть победит сильнейший."
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_35.png[/img]%nonhedgeknight% calls out to you, asking you to stop the fight. The two hedge knights look over, each breath heaving their massive chests. You throw a dismissive hand. The knights nod and charge one another. The clash is loud, metal-shattering, bone-crunching. Growls follow every attempt to kill, so sonorous become the weapon swings. The sword catches the shaft of the giant axe and the two blades snap against one another. The hedge knights exchange cruel stares over the crossing, then quickly disarm and pull daggers, stabbing each other repeatedly as they fall to the ground. Neither seems the least bit bothered by the wounds. They give up on the pitiful daggers and turn to using their own mitts, punching each other so fiercely you see teeth scattering amongst the bloodsprays.\n\nAgain, the company looks to you for guidance as it is becoming readily obvious that these two seek to fight to a finish."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_35.png[/img]%nonhedgeknight% окликает вас, прося остановить драку. Оба безземельных рыцаря оборачиваются, и каждый вдох вздымает их огромные груди. Вы небрежно машете рукой. Рыцари кивают и бросаются друг на друга. Столкновение выходит громким — металл в щепы, кости в хруст. За каждой попыткой убить следует рычание, столь оглушительны удары оружия. Меч цепляет древко огромной секиры, и оба клинка с лязгом сталкиваются. Рыцари обмениваются свирепыми взглядами поверх скрещённого оружия, затем быстро обезоруживают друг друга, выхватывают кинжалы и наносят удары снова и снова, пока падают на землю. Ни один, кажется, ничуть не обеспокоен ранами. Они бросают жалкие кинжалы и пускают в ход собственные кулаки, колошматя друг друга с такой яростью, что вы видите, как среди брызг крови разлетаются зубы.\n\nИ снова отряд смотрит на вас в поисках указаний: становится совершенно ясно, что эти двое намерены драться до конца."
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_35.png[/img]The two hedge knights stand there, eyes only on their opponent and with no regard to your words, each breath heaving their massive chests. A short moment and they charge one another. The clash is loud, metal-shattering, bone-crunching. Growls follow every attempt to kill, so sonorous become the weapon swings. The sword catches the shaft of the giant axe and the two blades snap against one another. The hedge knights exchange cruel stares over the crossing, then quickly disarm and pull daggers, stabbing each other repeatedly as they fall to the ground. Neither man seems the least bit bothered by the wounds. They give up on the pitiful daggers and turn to using their own mitts, punching each other so fiercely you see teeth scattering amongst the bloodsprays.\n\nThe company looks to you for guidance as it is becoming readily obvious that these two seek to fight to a finish."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_35.png[/img]Оба безземельных рыцаря стоят на месте, не сводя глаз только со своего противника и не обращая внимания на ваши слова; каждый вдох вздымает их огромные груди. Мгновение — и они бросаются друг на друга. Столкновение выходит громким — металл в щепы, кости в хруст. За каждой попыткой убить следует рычание, столь оглушительны удары оружия. Меч цепляет древко огромной секиры, и оба клинка с лязгом сталкиваются. Рыцари обмениваются свирепыми взглядами поверх скрещённого оружия, затем быстро обезоруживают друг друга, выхватывают кинжалы и наносят удары снова и снова, пока падают на землю. Ни один, кажется, ничуть не обеспокоен ранами. Они бросают жалкие кинжалы и пускают в ход собственные кулаки, колошматя друг друга с такой яростью, что вы видите, как среди брызг крови разлетаются зубы.\n\nОтряд смотрит на вас в поисках указаний: становится совершенно ясно, что эти двое намерены драться до конца."
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_35.png[/img]%nonhedgeknight% calls out to you, asking you to stop the fight. The two hedge knights look over, each breath heaving their massive chests. You throw a dismissive hand. The knights nod and charge one another. The clash is loud, metal-shattering, bone-crunching. Growls follow every attempt to kill, so sonorous become the weapon swings. The sword catches the shaft of the giant axe and the two blades snap against one another. The hedge knights exchange cruel stares over the crossing, then quickly disarm and pull daggers, stabbing each other repeatedly as they fall to the ground. Neither man seems the least bit bothered by the wounds. They give up on the pitiful daggers and turn to using their own mitts, punching each other so fiercely you see teeth scattering amongst the bloodsprays.\n\nAgain, the company looks to you for guidance as it is becoming readily obvious that these two seek to fight to a finish."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_35.png[/img]%nonhedgeknight% окликает вас, прося остановить драку. Оба безземельных рыцаря оборачиваются, и каждый вдох вздымает их огромные груди. Вы небрежно машете рукой. Рыцари кивают и бросаются друг на друга. Столкновение выходит громким — металл в щепы, кости в хруст. За каждой попыткой убить следует рычание, столь оглушительны удары оружия. Меч цепляет древко огромной секиры, и оба клинка с лязгом сталкиваются. Рыцари обмениваются свирепыми взглядами поверх скрещённого оружия, затем быстро обезоруживают друг друга, выхватывают кинжалы и наносят удары снова и снова, пока падают на землю. Ни один из них, кажется, ничуть не обеспокоен ранами. Они бросают жалкие кинжалы и пускают в ход собственные кулаки, колошматя друг друга с такой яростью, что вы видите, как среди брызг крови разлетаются зубы.\n\nИ снова отряд смотрит на вас в поисках указаний: становится совершенно ясно, что эти двое намерены драться до конца."
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]You bring out a satchel heavy with coins. The two hedge knights look over, the sound of gold clinking against itself hard to miss.%SPEECH_ON%A thousand crowns to each of you, yeah?%SPEECH_OFF%The two exchange a glance. They shrug. You nod.%SPEECH_ON%Alright, but this isn't happening again, understand?%SPEECH_OFF%The men nod too, walking over and accepting the crowns with shameless ease. Some comrades look a little miffed that these mercenaries just got free money for essentially choosing not to fight. The hedge knights begrudgingly find peace amongst themselves, being more concerned with counting money than killing each other. You just hope they got an equal amount lest the 'festivities' resume."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]Вы достаёте кошель, тяжёлый от монет. Оба безземельных рыцаря оборачиваются на звон золота, который трудно не услышать.%SPEECH_ON%По тысяче крон каждому, а?%SPEECH_OFF%Они переглядываются. Пожимают плечами. Вы киваете.%SPEECH_ON%Ладно, но чтобы это было в последний раз, понятно?%SPEECH_OFF%Мужчины тоже кивают, подходят и без малейшего стеснения принимают кроны. Кое-кто из товарищей выглядит недовольным: наёмники просто получили денег ни за что, по сути лишь решив не драться. Безземельные рыцари неохотно мирятся друг с другом, занятые больше подсчётом монет, чем убийством ближнего. Вы лишь надеетесь, что каждому досталось поровну, не то 'торжества' возобновятся."
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.start.bro.worsenMood()
     {
         en = "Angry about you bribing mercenaries to stop their fight"
-        ru = ""
+        ru = "Злится из-за того, что вы подкупили наёмников, чтобы остановить их драку"
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.start.bro.worsenMood()
     {
         en = "Concerned about you bribing mercenaries to stop their fight"
-        ru = ""
+        ru = "Обеспокоен тем, что вы подкупили наёмников, чтобы остановить их драку"
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_35.png[/img]Having seen enough, you order the company to intervene. They hesitate, but you quickly remind them of their contractual duties. The mercenaries grab great tarps of leather and blankets and some pots and pans and a few carry buckets. Their strategy is sound: buckets are slammed over the heads of the hedge knights, blinding them just long enough to throw everything else over them. As someone would wrestle a bull, the company tangle with the hedge knights, occasionally being thrown into the air, and one mercenary eats a kick to the face, suffering a black-gapped smile for the troubles. Another is swallowed up in the mass of blankets, being smashed in between the growling hedge knights like an amorphous blob of anger.\n\nEventually, the two knights cool down and the battle is over. They begrudgingly make peace, lest you have the rest of your company pick up real weapons to end the scuffle. The rest of the company recovers, picking themselves up as though a great tornado had just torn through the camp. You take account of the injuries and begin distributing aid."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_35.png[/img]Увидев достаточно, вы приказываете отряду вмешаться. Наёмники колеблются, но вы быстро напоминаете им об их договорных обязанностях. Они хватают огромные кожаные полотнища и одеяла, какие-то горшки и сковороды, а несколько человек — вёдра. Их тактика разумна: вёдра надеваются рыцарям на головы, ослепляя их ровно настолько, чтобы успеть накинуть сверху всё остальное. Словно кто-то борется с быком, наёмники вступают в схватку с рыцарями, время от времени кто-то отлетает в сторону, а одному наёмнику прилетает ногой в лицо, и в награду за труды он получает улыбку с чёрными провалами на месте зубов. Другого накрывает с головой груда одеял, и его вдавливают между рычащими рыцарями, словно бесформенный ком ярости.\n\nВ конце концов оба рыцаря остывают, и побоище заканчивается. Они неохотно мирятся — как бы вы не велели остальному отряду взяться за настоящее оружие, чтобы прекратить возню. Остальные наёмники приходят в себя и поднимаются так, словно через лагерь только что пронёсся великий смерч. Вы осматриваете ранения и начинаете оказывать помощь."
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_35.png[/img]You set yourself down on a stump and watch the rest of the fight. The two roll around on the ground, smashing each other in the face with punches that would kill a horse. Eventually, %hedgeknight1% squats on %hedgeknight2%'s shoulders. Seeing a rock nearby, %hedgeknight1% grabs it and cracks it over the opponent's skull. A bit of flesh is sheared off, revealing a slop of red and white beneath. The rock is brought down again. The brain pan splinters, shards of bone rupturing into fragments. %hedgeknight2% goes a bit limp, showing only a modicum of fight left in him. %hedgeknight1% punches a fist into the brainbox and rips out the namesake in one big gush of crimson. You gag at the sight, and a few of the company turn and vomit.\n\n%hedgeknight1% gets to his feet and throws the trophy into the tall grass. Wiping the forehead and saying only one word.%SPEECH_ON%Finished.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_35.png[/img]Вы усаживаетесь на пенёк и смотрите, что будет дальше. Двое катаются по земле, колошматя друг друга по лицу ударами, способными убить лошадь. Наконец %hedgeknight1% усаживается на плечи %hedgeknight2%. Завидев рядом камень, %hedgeknight1% хватает его и обрушивает на череп противника. Кусок плоти отлетает, обнажая месиво из красного и белого. Камень опускается снова. Черепная коробка трескается, осколки костей разлетаются вдребезги. %hedgeknight2% обмякает, и в нём остаётся лишь толика боевого пыла. %hedgeknight1% запускает кулак в черепную коробку и одним мощным кровавым потоком вырывает оттуда мозг. Вас мутит от зрелища, и несколько человек из отряда отворачиваются, чтобы их вырвало.\n\n%hedgeknight1% поднимается и швыряет трофей в высокую траву. Утирает лоб и произносит одно лишь слово.%SPEECH_ON%Кончено.%SPEECH_OFF%"
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.start.::Legends.addFallen()
     {
         // ::Legends.addFallen(dead, "Killed in a duel by " + _event.m.HedgeKnight1.getName());
         mode = "pattern"
-        en = "Killed in a duel by <_event.m.HedgeKnight1.getName()>"
-        ru = ""
+        en = "Killed in a duel by <killer:str>"
+        ru = "<killer> убил его на дуэли"
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.start.List.push().text
     {
         // text = _event.m.HedgeKnight2.getName() + " has died"
         mode = "pattern"
-        en = "<_event.m.HedgeKnight2.getName()> has died"
-        ru = ""
+        en = "<hedgeknight:str> has died"
+        ru = "<hedgeknight> погиб"
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.start.List.push().text
     {
         // text = _event.m.HedgeKnight1.getName() + " suffers " + injury.getNameOnly()
         mode = "pattern"
-        en = "<_event.m.HedgeKnight1.getName()> suffers <injury.getNameOnly()>"
-        ru = ""
+        en = "<hedgeknight:str> suffers <injury:str>"
+        ru = "<hedgeknight> получает травму: <injury>"
     }
     // context: hedgeknight_vs_hedgeknight_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]The monk nods, stepping forward and calmly walking between the two fighters. With hands raised, the fingers trailing to and fro as they mimic the shapes of old religious rites. the holy one speaks of the gods and how they judge folks for what they are and what they do. Some gods might find this battle favorable, but most would not. Most of all, though, the holy one says that if they truly wish to fight, then there is plenty of room for that after they die. However, if they kill one another, the loser is given great prestige in the afterlife, and the winner will not, for this violence serves no purpose than to give the victor pride. Surprisingly, this oddity in religious rules calms the fighters down. The monk invites them to talk more and they do so, the three walking off, hands gesticulating, backs arching in bellowing laughter. As for the rest of the company, they just seem happy nobody got killed."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Монах кивает, выходит вперёд и спокойно шагает между двумя противниками. Воздев руки и шевеля пальцами, словно повторяя очертания древних религиозных обрядов, святоша говорит о богах и о том, как они судят людей по тому, кто они и что делают. Иным богам такая битва могла бы прийтись по нраву, но большинству — нет. А главное, говорит святоша, если им так хочется драться, то после смерти места для этого будет предостаточно. Однако если они поубивают друг друга, проигравший получит великую славу в загробной жизни, а победитель — нет, ибо это насилие служит лишь тому, чтобы тешить гордыню победителя. Как ни странно, эта причуда религиозных правил остужает драчунов. Монах приглашает их продолжить беседу, и они соглашаются: все трое уходят прочь, размахивая руками и заливаясь раскатистым хохотом. Что до остальных в отряде, они, похоже, просто рады, что никто не погиб."
     }
     // FILE: mod_legends\hooks\events\events\herbs_along_the_way_event.nut
     // context: herbs_along_the_way_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "%terrainImage%While heading toward your destination, %volunteer% runs up to you with a bundle of herbs in hand. Now you know this fool knows nothing about plants or wildlife, but %they_volunteer% seems rather persistent in wanting to try them out. Something about 'hearing' of magical powers to be found in the essence of herbs. This talk gets the attention of a few others in the company. Soon, a number of them are asking to try out the 'medicine' for the good of their brothers."
-        ru = ""
+        ru = "%terrainImage%По пути к месту назначения к вам подбегает %volunteer% с пучком трав в руке. Вы-то знаете, что этот дурак ни бельмеса не смыслит в растениях и лесной живности, но упорно хочет их отведать. Будто бы он 'слышал', что в эссенции трав таятся магические силы. Эти разговоры привлекают внимание ещё нескольких человек из отряда. Вскоре уже многие просят дать им попробовать 'лекарство' ради блага братьев."
     }
     // context: herbs_along_the_way_event.o.create.::Legends.Screens.hook()._screen.start.Options.insert().Text
     {
         en = "{We actually have a herbalist, you know? | Let's ask %herbalist%.}"
-        ru = ""
+        ru = "{У нас ведь есть травник, знаете ли. | Давайте спросим %herbalist%.}"
     }
     // context: herbs_along_the_way_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_18.png[/img]From one end comes vomit and from the other shite. It appears the herbs were not worth a try after all. %volunteer% bravely elected %themselves_volunteer% ready to chow down on the mystery plants and, suffice it to say, the proportions which you are seeing come out of %them_volunteer% are definitely mystical in that strange, 'can the body really hold that much?', sort of way."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_18.png[/img]С одного конца выходит рвота, с другого — дерьмо. Похоже, травы всё-таки не стоили того, чтобы их пробовать. %volunteer% мужественно решает отведать таинственные растения, и, надо сказать, объёмы того, что выходит из него, поистине мистические — в том странном смысле, когда думаешь: 'неужели в человеке может столько поместиться?'"
     }
     // context: herbs_along_the_way_event.o.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_40.png[/img]%herbalist% steps forward and carefully examines the herbs separating them into separate stacks. %SPEECH_ON%These ones will give you the runs, these will swell your tongue and these give you a nasty rash in the nethers...%SPEECH_OFF% As %they_herbalist% drones on %volunteer% suddenly seems a lot less eager to test the herbs and quietly backs off. The herbalist finishes his work and hands you the stack of medicinal herbs."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_40.png[/img]%herbalist% выходит вперёд и внимательно осматривает травы, раскладывая их на отдельные кучки. %SPEECH_ON%От этих будет понос, от этих распухнет язык, а от этих пойдёт мерзкая сыпь в потаённых местах...%SPEECH_OFF% Пока травник бубнит своё, %volunteer% внезапно теряет всякую охоту пробовать травы и тихонько отступает. Травник заканчивает работу и вручает вам стопку лекарственных трав."
     }
     // context: herbs_along_the_way_event.o.create.m.Screens.push().Options.Text
     {
         en = "A right jester you are."
-        ru = ""
+        ru = "Ну ты и шутник."
     }
     // context: herbs_along_the_way_event.o.create.m.Screens.push().start.List.extend().text
     {
         // text = "You gain [color=%positiveEvent%]+" + amount + "[/color] Medical Supplies"
         mode = "pattern"
-        en = "You gain [color=%positiveEvent%]+<amount>[/color] Medical Supplies"
-        ru = ""
+        en = "You gain [color=%positiveEvent%]+<amount:int>[/color] Medical Supplies"
+        ru = "Вы получаете [color=%positiveEvent%]+<amount>[/color] медицинских припасов."
     }
     // context: herbs_along_the_way_event.o.create.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Was useful in finding medicine"
-        ru = ""
+        ru = "Приносит пользу в поиске лекарств"
     }
     // context: herbs_along_the_way_event.o.onPrepareVariables._vars.push()
     // en = "herbalist"  // внутренний ключ
@@ -52965,61 +52946,61 @@ local pairs = [
     // context: hidden_cache_forest_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]The forest is no friend of man which is why men of ill-repute sure love to put their keepsakes there. And today you've stumbled across one: a cache that %otherbrother% found by way of stubbing %their_otherbrother% toe on the edge of it. Digging out the crate and cracking it open, you find an assortment of weapons, armor, and gold. You clap the sellsword on the shoulder and thank him for %their_otherbrother% 'hard work'. %They_otherbrother% wags %their_otherbrother% boot around.%SPEECH_ON%Yessir, I've got a toe like the nose of a bloodhound.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]Лес человеку не друг, а потому люди сомнительной репутации обожают прятать там свои пожитки. И вот сегодня вы натыкаетесь на один тайник: %otherbrother% нашёл его, споткнувшись носком сапога о край. Выкапывая ящик и вскрывая его, вы обнаруживаете там всякое оружие, доспехи и золото. Вы хлопаете наёмника по плечу и благодарите за 'трудную работу'. Он болтает сапогом в воздухе.%SPEECH_ON%Так точно, сэр, у меня палец — что нос у гончей.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\historian_mysterious_text_event.nut
     // context: historian_mysterious_text_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_57.png[/img]You come across an abandoned chapel. Cobwebs dress its cracks, and bird nests the corners. The pews are tipped over or have been chopped up for firewood. The old gods have surely left this place.\n\n %historian% the historian comes to you with what look like muddy logs in %their_historian% hands.%SPEECH_ON%Would you look at this? Old scripts!%SPEECH_OFF%%They_historian% blows the blackened dust and ash off the scrolls.%SPEECH_ON%Have you ever seen something so spectacular? I don't know what they say yet, but it's still a most interesting of finds!%SPEECH_OFF%Right, whatever."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_57.png[/img]Вы натыкаетесь на заброшенную часовню. Паутина заплела её трещины, а в углах свили гнёзда птицы. Скамьи опрокинуты или разрублены на дрова. Старые боги уж точно покинули это место.\n\n %historian% Летописец подходит к вам с чем-то похожим на покрытые грязью поленья в руках.%SPEECH_ON%Вы только посмотрите на это! Старинные письмена!%SPEECH_OFF%Летописец сдувает черноватую пыль и пепел со свитков.%SPEECH_ON%Вы когда-нибудь видели нечто столь удивительное? Я пока не знаю, что там написано, но это всё равно интереснейшая находка!%SPEECH_OFF%Да, как скажешь."
     }
     // context: historian_mysterious_text_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_15.png[/img]As you make camp outside the temple, %historian% the historian enters your tent.%SPEECH_ON%Sir, I think you might be interested in this.%SPEECH_OFF%%They_historian%'s got the scrolls from the chapel in %their_historian% arms and unravels a few of them across your desk. There you see the historian's sloppy scribblings. %Their_historian% notes are in a language you can't read, but you can easily follow the arrows %they_historian%'s drawn over the pages to connect segments together. %They_historian% then unfurls another scroll, a fresh one, with all the translations.%SPEECH_ON%These are old training manuals. They speak of techniques I never knew existed. Shall I disperse them amongst the men?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]Когда вы разбиваете лагерь у храма, в ваш шатёр входит %historian% Летописец.%SPEECH_ON%Сэр, думаю, вас это заинтересует.%SPEECH_OFF%В руках у него свитки из часовни. Он разворачивает несколько на вашем столе. Вы видите небрежные каракули Летописца. Его записи сделаны на языке, которого вы не понимаете, но легко проследить за стрелками, что он нарисовал на страницах, соединяя отдельные отрывки. Затем он разворачивает ещё один свиток, чистовик, с полным переводом.%SPEECH_ON%Это старые наставления для тренировок. В них описаны приёмы, о существовании которых я и не подозревал. Раздать их бойцам?%SPEECH_OFF%"
     }
     // context: historian_mysterious_text_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_15.png[/img]While sitting in your tent outside the abandoned temple, %historian% the historian enters in a manner best described as reluctant. In %their_historian% hands are the scrolls %they_historian% found in the chapel a few days back.%SPEECH_ON%Sir, uh, the scrolls... they were most interesting.%SPEECH_OFF%Bored, you inquire as to 'how interesting.' The %person_historian% explains.%SPEECH_ON%Well, they've been written in a very ancient language. I'm not well versed in it, but I can certainly read portions here and there.%SPEECH_OFF%You ask %them_historian% what %they_historian% wants then.%SPEECH_ON%I'd like to read the scrolls, but I could use a little bit of confidence before I do. Would you grace the reading? That is what my old professors would do before any great undertaking.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]Вы сидите в шатре у заброшенного храма, как вдруг туда входит %historian% Летописец — точнее, входит с большой неохотой. В руках у него свитки, найденные в часовне несколько дней назад.%SPEECH_ON%Сэр, э-э, эти свитки... они оказались весьма любопытными.%SPEECH_OFF%Скучая, вы спрашиваете, насколько же 'любопытными'. Летописец пускается в объяснения.%SPEECH_ON%Ну, они написаны на очень древнем языке. Я не слишком в нём сведущ, но кое-какие отрывки прочесть могу.%SPEECH_OFF%Вы спрашиваете, чего же он хочет.%SPEECH_ON%Я бы хотел прочесть свитки вслух, но перед этим мне не помешала бы толика уверенности. Не окажете ли честь своим присутствием на чтении? Так поступали мои старые наставники перед любым великим начинанием.%SPEECH_OFF%"
     }
     // context: historian_mysterious_text_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_12.png[/img]%historian% picks up the scrolls. %They_historian% licks %their_historian% lips, clears %their_historian% throat, and begins to read aloud. The words that come forth are not ones you'd easily recognize. They sound so lazily produced as though %they_historian% were being wrangled from a deep sleep, and indeed bringing with %them_historian% the monsters that would inhabit the dreamworlds.\n\n %They_historian% stops and looks up.%SPEECH_ON%That was it. Do you feel anything?%SPEECH_OFF%You raise an eyebrow. Feel anything? Why would--\n\n Madness. You see a spiraling darkness wreathed in living shadows, the screaming specters of creatures that still yet yearn for finality in death, and amongst them swirl beings, grinning and yapping, like bestial puppet masters, maws slipped to yonder depths, their boned teeth the only light in this realm, their smiles but crescents of ill-shaped moons come to feast on the stars themselves.%SPEECH_ON%Oh naive one, does thou think Davkul does not listen?%SPEECH_OFF%You suddenly awake to %historian%'s screams. %They_historian% says all manner of monsters are afoot. With not a moment to waste you go to warn the men before all the hells and those not yet known can break loose."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_12.png[/img]%historian% берёт свитки. Он облизывает губы, откашливается и начинает читать вслух. Звуки, что срываются с его уст, не из тех, что легко узнать. Они звучат так лениво и вяло, словно его тянут из глубокого сна, и вправду вытаскивая с ними чудовищ, что обитают в мире грёз.\n\n Он замолкает и поднимает глаза.%SPEECH_ON%Вот и всё. Вы что-нибудь чувствуете?%SPEECH_OFF%Вы вскидываете бровь. Что-нибудь чувствуете? С чего бы...\n\n Безумие. Вы видите закручивающуюся тьму, укутанную живыми тенями, вопящие призраки тварей, что всё ещё жаждут последнего предела в смерти, а среди них кружатся существа, ухмыляясь и тявкая, словно звериные кукловоды; их пасти проваливаются в неведомые глубины, костяные зубы — единственный свет в этом царстве, а улыбки — лишь серпы уродливых лун, пришедших пировать самими звёздами.%SPEECH_ON%О наивный, неужели ты думаешь, что Давкул не слышит?%SPEECH_OFF%Вы внезапно просыпаетесь от крика %historian%. Он говорит, что повсюду рыщут всевозможные чудовища. Не теряя ни мгновения, вы идёте предупредить бойцов, пока все преисподние и те, о которых ещё не ведают, не вырвались на волю."
     }
     // context: historian_mysterious_text_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_15.png[/img]%historian% picks up the scroll and begins to read. The language is at both familiar and yet primordially ancient. It tickles the ear like the scratch of vipers over sand and by no means any less threatening. When %they_historian%'s finished, the historian looks up.%SPEECH_ON%Feel anything?%SPEECH_OFF%Suddenly a dark, yet soft hand wraps around the %person_historian% from behind, curving down toward %their_historian% loins.%SPEECH_ON%Oh, humans. We did not think you would survive this long, and indeed it has been long since our services were called upon.%SPEECH_OFF%Lithe, hip-swaying creatures slip so lightly into the tent as though they were hardly more than the wind itself. Outside, you can hear the murmur of the rest of the company being overcome by the seductive beings. One walks toward you, her shape flashing between all the women of your life, testing your response, and when your heart warms it settles on a young lady that once broke your heart. The succubus falls atop you.%SPEECH_ON%Don't mind me, human, this is for you. Relax.%SPEECH_OFF%You let the pleasures wash over you.\n\n Immeasurable hours later you awake with your trousers down and %historian% in the corner rubbing %their_historian% head.%SPEECH_ON%They were so wonderful, but the scroll's gone. I think it burned up after I said the words. Oh by the old gods do I wish I remember what they said!%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]%historian% берёт свиток и начинает читать. Язык этот одновременно знакомый и в то же время первобытно древний. Он щекочет слух, точно шипение гадюк по песку, и от этого не становится менее жутким. Когда Летописец заканчивает, он поднимает взгляд.%SPEECH_ON%Чувствуете что-нибудь?%SPEECH_OFF%Вдруг тёмная, но мягкая рука обхватывает его сзади и скользит ниже, к самому паху.%SPEECH_ON%Ах, люди. Мы не думали, что вы протянете так долго, и вправду немало воды утекло с тех пор, как призывали наши услуги.%SPEECH_OFF%Изящные, покачивающие бёдрами создания вплывают в шатёр так легко, словно они и есть не более чем ветер. Снаружи слышен гул остального отряда, сражённого чарами обольстительниц. Одна приближается к вам; её облик мелькает всеми женщинами вашей жизни, испытывая вашу стойкость, и, когда сердце ваше теплеет, она принимает вид девы, что когда-то его разбила. Суккуб опускается на вас.%SPEECH_ON%Не обращай на меня внимания, человек, это для тебя. Расслабься.%SPEECH_OFF%Вы позволяете наслаждению захлестнуть вас.\n\n Неизмеримые часы спустя вы просыпаетесь со спущенными штанами, а %historian% сидит в углу и растирает голову.%SPEECH_ON%Они были так чудесны, но свиток исчез. Думаю, он сгорел, едва я произнёс слова. О, старые боги, до чего же я хочу вспомнить, что там было написано!%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\historian_records_adventures_event.nut
     // context: historian_records_adventures_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_15.png[/img]Carrying a leathered tome in hand, %historian% shuffles into your tent. Without a word spoken %they_historian% lays the book on the table and takes a step back. You set your quill pen down and ask what it is. %They_historian% says to open it. Sighing, you open the book and come to find pages littered with names and events you know well. It is a history of the company and its adventures. You flip through the pages, seeing old tales that warm the heart and some that break it. You close the book and push it back across the table. %historian% asks if it is alright, and you nod. You say to give it to the men to read around camp for it will surely lift their spirits."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]Держа в руках том в кожаной оправе, %historian% Летописец входит в ваш шатёр. Не говоря ни слова, он кладёт книгу на стол и отступает на шаг. Вы откладываете гусиное перо и спрашиваете, что это. Он отвечает: откройте. Вздохнув, вы открываете книгу и видите страницы, испещрённые именами и событиями, хорошо вам знакомыми. Это история отряда и его приключений. Вы листаете страницы, натыкаясь на старые истории, что согревают сердце, а другие его разрывают. Вы закрываете книгу и подталкиваете её обратно через стол. %historian% спрашивает, всё ли в порядке, и вы киваете. Вы велите дать её бойцам почитать в лагере — уж она-то наверняка поднимет им дух."
     }
     // FILE: mod_legends\hooks\events\events\houndmaster_tames_wolf_event.nut
     // context: houndmaster_tames_wolf_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_44.png[/img]While traversing the forests of the realm, %houndmaster% the houndmaster has come to befriend a creature that's been trailing beside the company's march: a wolf. The houndmaster frequently remained in the rearguard, crouched low, hands at %their_houndmaster% side, locking eyes with the lone wolf for minutes on end. But today, using a bit of leftover meat, %they_houndmaster% plied the beast right into the middle of the camp. Now %they_houndmaster% squats at its side, dwarfed by its prominent, muscled withers, its pointed and attentive ears, and a lapping maw lined with mankilling canines.\n\n The rest of the men stand behind their weapons. One yells at the houndmaster to stop what %they_houndmaster% is doing. Another says the wolf can smell fear. Yet another throws a rock at it. The wolf winces, but doesn't react. Laughing, the houndmaster makes a 'tssst!' noise and points. The wolf launches forward, picking up the stone and bringing it back to the %person_houndmaster%. %They_houndmaster% rubs the beast's mane.%SPEECH_ON%See, easily trained, just like any dog. Only bigger, faster, and stronger. Smarter, too.%SPEECH_OFF%Its eyes meet yours. The wolf lays low, almost like a man bowing. %houndmaster% laughs again.%SPEECH_ON%See? It already knows who is alpha of this pack.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_44.png[/img]Пока отряд пробирается лесами королевства, %houndmaster%, псарь отряда, успел подружиться с существом, что давно крадётся следом за маршем отряда: волком. Псарь часто оставался в арьергарде, приседая низко, держа руки по бокам и подолгу, минутами, не отрывая взгляда от одинокого волка. Но сегодня, взяв кусок оставшегося мяса, он подманил зверя прямо в центр лагеря. Теперь он сидит на корточках рядом с волком, а тот нависает над ним своей могучей мускулистой холкой, навострив чуткие уши и разинув слюнявую пасть, усеянную клыками, способными убить человека.\n\n Остальные бойцы стоят позади, держа оружие наготове. Один кричит Псарю, чтобы тот прекращал. Другой говорит, что волк чует страх. Третий швыряет в него камень. Волк вздрагивает, но не реагирует. Смеясь, Псарь издаёт звук 'тссс!' и указывает пальцем. Волк бросается вперёд, подхватывает камень и приносит его обратно. Псарь треплет зверю гриву.%SPEECH_ON%Видите, выдрессировать его легко, как любую собаку. Только он крупнее, быстрее и сильнее. И умнее, к тому же.%SPEECH_OFF%Его глаза встречаются с вашими. Волк припадает к земле, почти как человек, отвешивающий поклон. %houndmaster% снова смеётся.%SPEECH_ON%Видите? Он уже знает, кто в этой стае главный.%SPEECH_OFF%"
     }
     // context: houndmaster_tames_wolf_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Houndmaster.improveMood()
     {
         en = "Managed to tame a wolf"
-        ru = ""
+        ru = "Сумел приручить волка"
     }
     // FILE: mod_legends\hooks\events\events\how_far_is_the_sun_event.nut
     // context: how_far_is_the_sun_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]While resting, the men start a conversation about how far away the sun is. %otherbrother% looks up at it, wincing and gritting %their_other% teeth as %they_other% just about blinds %themselves_other% in %their_other% measuring. Finally, %they_other% looks back down.%SPEECH_ON%I'd wager it's about ten to fifteen miles away.%SPEECH_OFF%%They_other% nods at %their_other% own presumably accurate summation.%SPEECH_ON%Aye, probably not even that far. I heard a story about an archer in a faraway land hitting it with an arrow.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]На привале бойцы затевают разговор о том, как далеко находится солнце. %otherbrother% поднимает на него взгляд, морщась и стиснув зубы: он едва не ослеп, пытаясь его измерить. Наконец он снова опускает голову.%SPEECH_ON%Держу пари, миль десять-пятнадцать будет.%SPEECH_OFF%Он кивает собственному, как ему мнится, точному расчёту.%SPEECH_ON%Ага, а может, и того меньше. Я слышал историю про лучника из далёких земель, что попал в него стрелой.%SPEECH_OFF%"
     }
     // context: how_far_is_the_sun_event.o.create.s.start.Options.insert().Text
     {
         en = "Our southern ascetic has lived %their_dervish% life under %their_dervish% Gilder's embrace, surely %they_dervish% have an idea"
-        ru = ""
+        ru = "Наш южный аскет всю жизнь прожил в объятиях Златоликого — уж у него-то наверняка есть ответ"
     }
     // context: how_far_is_the_sun_event.o.create.s.start.Options.insert().getResult
     // en = "Dervish"  // идентификатор экрана
@@ -53028,104 +53009,104 @@ local pairs = [
         // Text = "Our %southerner% from the learned south must surely have gleamed the truth of this?",
         mode = "pattern"
         en = "Our %southerner% from the learned south must surely have gleamed the truth of this?"
-        ru = ""
+        ru = "Наш %southerner% с учёного юга уж наверняка постиг эту истину?"
     }
     // context: how_far_is_the_sun_event.o.create.s.start.Options.insert().getResult
     // en = "Southerner"  // идентификатор экрана
     // context: how_far_is_the_sun_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%historian% the historian starts in on the conversation.%SPEECH_ON%I doubt the veracity of that claim about shooting it with a bow. Here's a much more truthful tale I've read of: there are men in the mountains of the east who have big spyglasses to stare up at the night sky. They think the sun is quite far away. At least ten thousand miles, even. They also think the nightlights are other suns and not the souls of dead heroes.%SPEECH_OFF%%otherbrother% gets up.%SPEECH_ON%Watch yer mouth, fool, and don't speak ill of our ancestors.%SPEECH_OFF%The historian nods.%SPEECH_ON%Of course! It was only an idea.%SPEECH_OFF%What hogwash. Pretty dumb shite for a supposed 'smart' %person_historian% like %historian%. A few of the brothers have a laugh at the historian's silly notions."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%historian% Летописец вмешивается в разговор.%SPEECH_ON%Я сомневаюсь в правдивости байки про выстрел из лука. Вот история, которую я читал и которая куда ближе к истине: в горах на востоке есть люди с большими подзорными трубами, что разглядывают ночное небо. Они считают, что солнце довольно далеко. По меньшей мере тысяч десять миль, а то и больше. Они также думают, что ночные огни — это другие солнца, а не души павших героев.%SPEECH_OFF%%otherbrother% встаёт.%SPEECH_ON%Следи за языком, дурак, и не говори дурного о наших предках.%SPEECH_OFF%Летописец кивает.%SPEECH_ON%Разумеется! Это была всего лишь идея.%SPEECH_OFF%Что за чушь. Довольно глупая дребедень для такого вроде бы 'умного' человека, как %historian%."
     }
     // context: how_far_is_the_sun_event.o.create.s.start.bro.improveMood()
     {
         // bro.improveMood(0.5, "Entertained by " + _event.m.Historian.getName() + "\'s silly notions about the sun");
         mode = "pattern"
-        en = "Entertained by <_event.m.Historian.getName()>'s silly notions about the sun"
-        ru = ""
+        en = "Entertained by <historian:str>'s silly notions about the sun"
+        ru = "Позабавили нелепые домыслы <historian> о солнце"
     }
     // context: how_far_is_the_sun_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%monk% the cleric starts in on the conversation.%SPEECH_ON%The sun is neither far nor close. It is the eye of many of the gods, the scope through which they use to watch over us.%SPEECH_OFF%%otherbrother% nods, but then, curious, asks about the moon. The holy %person_monk% smiles confidently.%SPEECH_ON%Do you think the gods would shine upon us for all hours? Of course they dim the lights a bit, to give us mortals a nice night to sleep in.%SPEECH_OFF%You nod. Truly the old gods are always looking out for us."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%monk% монах вступает в разговор.%SPEECH_ON%Солнце не далеко и не близко. Это око многих богов, линза, через которую они взирают на нас.%SPEECH_OFF%%otherbrother% кивает, но затем, заинтересовавшись, спрашивает о луне. Святой монах уверенно улыбается.%SPEECH_ON%Неужели вы думаете, что боги станут светить нам все часы напролёт? Разумеется, они приглушают свет, чтобы дать нам, смертным, спокойную ночь для сна.%SPEECH_OFF%Вы киваете. Воистину старые боги всегда присматривают за нами."
     }
     // context: how_far_is_the_sun_event.o.create.s.start.bro.improveMood()
     {
         // bro.improveMood(0.5, "Encouraged by " + _event.m.Monk.getName() + "\'s preaching");
         mode = "pattern"
-        en = "Encouraged by <_event.m.Monk.getName()>'s preaching"
-        ru = ""
+        en = "Encouraged by <monk:str>'s preaching"
+        ru = "Воодушевлён проповедью <monk>"
     }
     // context: how_far_is_the_sun_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%cultist% the cultist gets up and looks at the sun. As %they_cultist% continues to stare at it, a shadow slowly emerges over %their_cultist% face, as though some entity were shielding %them_cultist% from the light. Suddenly, %they_cultist% raises a hand and starts drawing some aerial rites with %their_cultist% hand. You swear the darkness on %their_cultist% face is moving as though an imprint of %their_cultist% drawings, a sort of shifting tattoo. When %they're_cultist% finished, %they_cultist% takes a seat.%SPEECH_ON%The sun is dying.%SPEECH_OFF%The men look concerned. One interjects.%SPEECH_ON%Dying? What do you mean?%SPEECH_OFF%%cultist% stares at him.%SPEECH_ON%Davkul wills it that all may die.%SPEECH_OFF%One man asks if this supposed 'Davkul' will die too. The cultist nods.%SPEECH_ON%When there is nothing left to die, Davkul may finally rest. A crueler god would have departed already. It is by Davkul's good graces that he will go last, and for that we praise him.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%cultist% встаёт и смотрит на солнце. Пока он не отрывает от него взгляда, на его лице медленно наползает тень, словно некая сущность заслоняет его от света. Внезапно он поднимает руку и начинает выводить в воздухе некие обрядовые знаки. Вы готовы поклясться, что тьма на его лице движется, точно отпечаток этих знаков, словно живая татуировка. Закончив, он садится.%SPEECH_ON%Солнце умирает.%SPEECH_OFF%Бойцы выглядят обеспокоенными. Один вмешивается.%SPEECH_ON%Умирает? Что ты имеешь в виду?%SPEECH_OFF%%cultist% смотрит на него в упор.%SPEECH_ON%Давкул желает, чтобы всё умерло.%SPEECH_OFF%Один человек спрашивает, умрёт ли и сам этот так называемый 'Давкул'. Культист кивает.%SPEECH_ON%Когда не останется ничего, что могло бы умереть, Давкул наконец упокоится. Более жестокий бог уже давно ушёл бы. Лишь по милости Давкула он уйдёт последним — и за это мы его славим.%SPEECH_OFF%"
     }
     // context: how_far_is_the_sun_event.o.create.s.start.bro.improveMood()
     {
         en = "Relished the opportunity to talk about the dying sun"
-        ru = ""
+        ru = "Воспользовался случаем поговорить об умирающем солнце"
     }
     // context: how_far_is_the_sun_event.o.create.s.start.bro.improveMood()
     {
         // bro.improveMood(0.5, "Relished " + _event.m.Cultist.getName() + "\'s speech about the dying sun");
         mode = "pattern"
-        en = "Relished <_event.m.Cultist.getName()>'s speech about the dying sun"
-        ru = ""
+        en = "Relished <cultist:str>'s speech about the dying sun"
+        ru = "С удовольствием выслушал, как <cultist> вещает об умирающем солнце"
     }
     // context: how_far_is_the_sun_event.o.create.s.start.bro.worsenMood()
     {
         // bro.worsenMood(1.0, "Angry about the heretical ramblings of " + _event.m.Cultist.getName());
         mode = "pattern"
-        en = "Angry about the heretical ramblings of <_event.m.Cultist.getName()>"
-        ru = ""
+        en = "Angry about the heretical ramblings of <cultist:str>"
+        ru = "Разгневан тем, что <cultist> несёт ересь"
     }
     // context: how_far_is_the_sun_event.o.create.s.start.bro.worsenMood()
     {
         en = "Terrified at the prospect of a dying sun"
-        ru = ""
+        ru = "Пришёл в ужас от мысли об умирающем солнце"
     }
     // context: how_far_is_the_sun_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%archer% takes the challenge, grabbing %their_archer% bow and a couple of arrows. %They_archer% licks %their_archer% finger and holds it up.%SPEECH_ON%Wind's right for a good star shootin'.%SPEECH_OFF%The archer nocks an arrow, draws, and takes aim. The blistering light is instantly blinding.%SPEECH_ON%Fark, I can't see shit.%SPEECH_OFF%%Their_archer% aim wobbles as dark spots take over %their_archer% vision. The arrow is loosed and sails wide of the sun. Real wide. %They_archer% looks at the company, eyes dimmed, hands out as %they_archer% tries to steady %themselves_archer% while %their_archer% sight returns.%SPEECH_ON%Did I hit it?%SPEECH_OFF%%otherbrother% hides %their_other% chuckling.%SPEECH_ON%Right on the button!%SPEECH_OFF%The men burst into laughter."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%archer% принимает вызов, хватает лук и пару стрел. Он облизывает палец и поднимает его вверх.%SPEECH_ON%Ветер в самый раз, чтобы звездануть по звёздам.%SPEECH_OFF%Лучник накладывает стрелу, натягивает тетиву и целится. Ослепительный свет мгновенно слепит его.%SPEECH_ON%Чёрт, да я ни хрена не вижу.%SPEECH_OFF%Прицел его дрожит, а в глазах расплываются тёмные пятна. Стрела срывается и летит куда-то далеко мимо солнца. Очень далеко. Он смотрит на отряд мутными глазами, вытянув руки и пытаясь удержать равновесие, пока зрение возвращается.%SPEECH_ON%Я попал?%SPEECH_OFF%%otherbrother% прячет усмешку.%SPEECH_ON%Прямо в яблочко!%SPEECH_OFF%Бойцы покатываются со смеху."
     }
     // context: how_far_is_the_sun_event.o.create.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/event_161.png[/img]%southerner% the southerner shakes %their_southerner% head and addresses the group. %SPEECH_ON%I\'m not sure on the specifics, but I have heard some varied ideas from the south. Apparently, learned men in their halls of wisdom know the exact distance, but greedily hoard it. Others claim the wise scholars lie, and that the sun cannot be measured. I don\'t really know, but I hear it can cause upset amongst the elite of the south. Street preachers claim that the sun is personal to those who view it, but I don\'t see how that can be true…%SPEECH_OFF%A few brothers grumble at such inconclusive answers, with one brother interrupting the southerner before they can continue.%SPEECH_ON%So, they don\'t have a farkin\' clue then?%SPEECH_OFF%The southerner ponders it for a moment, then agrees. Many of the company erupt into laughter and perhaps take pleasure in the fact that even the learned men of the south struggle over this age-old question. To their credit, the southerner joins in with the cheer, themselves likely having come to the blunt yet potent conclusion many times before: We don\'t have a farkin\' clue.",
         mode = "pattern"
         en = "[img]gfx/ui/events/event_161.png[/img]%southerner% the southerner shakes %their_southerner% head and addresses the group. %SPEECH_ON%I'm not sure on the specifics, but I have heard some varied ideas from the south. Apparently, learned men in their halls of wisdom know the exact distance, but greedily hoard it. Others claim the wise scholars lie, and that the sun cannot be measured. I don't really know, but I hear it can cause upset amongst the elite of the south. Street preachers claim that the sun is personal to those who view it, but I don't see how that can be true…%SPEECH_OFF%A few brothers grumble at such inconclusive answers, with one brother interrupting the southerner before they can continue.%SPEECH_ON%So, they don't have a farkin' clue then?%SPEECH_OFF%The southerner ponders it for a moment, then agrees. Many of the company erupt into laughter and perhaps take pleasure in the fact that even the learned men of the south struggle over this age-old question. To their credit, the southerner joins in with the cheer, themselves likely having come to the blunt yet potent conclusion many times before: We don't have a farkin' clue."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_161.png[/img]%southerner%, южанин, качает головой и обращается к отряду.%SPEECH_ON%В подробностях я не уверен, но с юга я слышал разные толки. Якобы учёные мужи в своих залах мудрости знают точное расстояние, только скупо держат его при себе. Другие утверждают, что мудрецы лгут и солнце вообще нельзя измерить. Не знаю, правда ли это, но поговаривают, будто из-за этого в южной знати царит смятение. Уличные проповедники твердят, что солнце у каждого своё, но не пойму, как такое может быть…%SPEECH_OFF%Несколько бойцов ворчат, недовольные столь уклончивым ответом, и один перебивает южанина, не дав тому продолжить.%SPEECH_ON%То есть они, выходит, сами ни хрена не знают?%SPEECH_OFF%Южанин размышляет мгновение, а затем соглашается. Многие в отряде заливаются смехом и, пожалуй, радуются тому, что даже учёные мужи юга ломают голову над этим извечным вопросом. Надо отдать южанину должное: он тоже присоединяется к веселью, ведь он и сам, верно, не раз приходил к простому и весомому выводу: понятия не имеем."
     }
     // context: how_far_is_the_sun_event.o.create.m.Screens.push().Options.Text
     {
         en = "All those tomes, yet so few answers..."
-        ru = ""
+        ru = "Столько томов, а ответов так мало..."
     }
     // context: how_far_is_the_sun_event.o.create.m.Screens.push().start.entry.::Legends.EventList.changeMood()
     {
         en = "Happy to share tales of southern beliefs"
-        ru = ""
+        ru = "Был рад поделиться рассказами о южных верованиях"
     }
     // context: how_far_is_the_sun_event.o.create.m.Screens.push().start.entry.::Legends.EventList.changeMood()
     {
         en = "Amused by tales of southern indecision"
-        ru = ""
+        ru = "Позабавили рассказы о нерешительности южан"
     }
     // context: how_far_is_the_sun_event.o.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_161.png[/img]%Dervish% the dervish lets out a plain smile, as though %they_dervish% was waiting for such a question for some time. %They_dervish% places %themselves_dervish% before the rest of the company and opens %their_dervish% arms towards the sun, graciously absorbing its heat for %themselves_dervish%. Confidently, %they_dervish% proclaims.%SPEECH_ON%The answer you seek cannot come from others - only you can know how close you are to our guiding sun.%SPEECH_OFF%A few of the company look on visibly taken aback and confused. One brother manages to capture the mood perfectly with a loud 'huh?'. The ascetic, still basking in the sun, elaborates %their_dervish% point.%SPEECH_ON%The Gilder above grants us the sun, both as a reward and punishment - the same sun that warms your bones on a cold day can scorch your skin. How close the sun is depends on your relationship with the Gilder: if you serve him loyally and well, the sun reaches balance and offers sublime radiance. If you are wicked and resist the Gilder, the sun ebbs and flows between scorching heat and frigid cold.%SPEECH_OFF%A few brothers scoff at such a silly notion, a sun that is personal to everyone beneath it? Many quickly shrug it off and go back to their own theories, some pulling at their collars and wiping sweat from their brows. The dervish, pleased with %their_dervish% speech, returns to the company. You spot a faint smile, but notably not a single bead of sweat on %them_dervish% as %they_dervish% gleefully listens to the company bounce between %their_dervish% own theories, like a father listening to nonsense ramblings of his children."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_161.png[/img]%Dervish%, дервиш, скупо улыбается, словно давно ждал такого вопроса. Он становится перед остальными бойцами, раскидывает руки навстречу солнцу и с наслаждением впитывает его тепло. Уверенно он провозглашает:%SPEECH_ON%Ответ, который вы ищете, не может прийти от других — лишь вы сами знаете, насколько близко к нашему путеводному солнцу.%SPEECH_OFF%Несколько человек в отряде заметно оторопели и смутились. Один боец отлично ухватывает настроение громким 'а?'. Аскет, всё ещё нежась на солнце, поясняет свою мысль.%SPEECH_ON%Златоликий свыше дарует нам солнце — и как награду, и как кару. Одно и то же солнце, что согревает кости в холодный день, может обжечь кожу. Насколько близко солнце, зависит от ваших отношений со Златоликим: если вы служите ему верно и праведно, солнце достигает равновесия и дарит дивное сияние. Если же вы злы и противитесь Златоликому, солнце мечется между палящим зноем и лютым холодом.%SPEECH_OFF%Несколько бойцов фыркают, услышав такую нелепую мысль: солнце, своё у каждого под ним? Многие быстро отмахиваются и возвращаются к собственным теориям; кое-кто тянет воротник и утирает пот со лба. Дервиш, довольный своей речью, возвращается к отряду. Вы замечаете едва заметную улыбку, но, что примечательно, ни единой капли пота на нём, пока он с упоением слушает, как отряд перескакивает с одной теории на другую, словно отец, внимающий несвязному лепету своих детей."
     }
     // context: how_far_is_the_sun_event.o.create.m.Screens.push().Options.Text
     {
         en = "It is a rather hot day, isn't it?"
-        ru = ""
+        ru = "Жарковато сегодня, не правда ли?"
     }
     // context: how_far_is_the_sun_event.o.create.m.Screens.push().start.entry.::Legends.EventList.changeMood()
     {
         en = "Bathed in the Gilder's resplendent light"
-        ru = ""
+        ru = "Искупался в лучезарном свете Златоликого"
     }
     // context: how_far_is_the_sun_event.o.onPrepareVariables._vars.push()
     // en = "dervish"  // внутренний ключ
@@ -53135,302 +53116,299 @@ local pairs = [
     // context: hunt_food_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]{As you help %otherguy% get their boot out of the mud, %hunter% comes out of the bushes with what must be nearly a dozen rabbits strung together, sets them down and starts to untie them. The little bunnies - eyes wide, horrified in the end - all look quite tasty. The hunter grabs one by its neck and twists its body in a circle before pushing all its guts out in one swift motion. The process is repeated until every rabbit has been slaughtered. As %hunter% wipes hands on %otherguy%'s cloak, the hunter points to the mound of emptied bunnies on the ground.%SPEECH_ON%That there is the eating pile.%SPEECH_OFF% Then points to the lump of rabbit guts.%SPEECH_ON%That there is not the eating pile. Got it? Good.%SPEECH_OFF%  | %hunter% ran on ahead of the party a few hours ago and just now you catch back up. The hunter is standing with a foot on a dead deer, its chest punctured by a single arrow. As you approach, the hunter grins, steps off and says if some of the company can help string it up, it can be skinned and prepared. | Forest birds chitter and chatter above the company's march. The sun winks between the canopy branches, a soft glint that peppers the ground with dots of light. You spot a squirrel resting in one of the sun beams, enjoying the warmth as it gnaws on an acorn. It stops, sensing you watching it, and then it suddenly jerks and a fleck of its blood meets your cheek. You wipe it away, turning back to see that the squirrel has been impaled by an arrow, every shrieking death throe quieter than the last as the volume of its life slowly turns down. %hunter% suddenly breaks through the bushes with a bow in hand and a grinning face. The hunter retrieves the kill and throws it in with a litter of others, a long hunter's line around which are tied all manner of critters foe and friend alike.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]{Пока вы помогаете %otherguy% вытащить сапог из грязи, %hunter% выходит из кустов с, верно, доброй дюжиной связанных зайцев. Он кладёт их на землю и начинает развязывать. Зайчата — глаза круглые, в конце уже полные ужаса — выглядят весьма аппетитно. Охотник хватает одного за шею, крутит тушку и одним быстрым движением выпускает из неё все потроха. Так повторяется, пока все зайцы не будут освежеваны. Вытерев руки о плащ %otherguy%, %hunter% указывает на кучку выпотрошенных тушек.%SPEECH_ON%Вот это — куча для еды.%SPEECH_OFF% Затем он указывает на груду заячьих потрохов.%SPEECH_ON%А вот это — не куча для еды. Понял? Вот и славно.%SPEECH_OFF% | %hunter% убежал вперёд несколько часов назад, и вот теперь вы его догоняете. Охотник стоит, поставив ногу на мёртвого оленя, грудь которого пронзена единственной стрелой. Когда вы подходите, он ухмыляется, убирает ногу и говорит, что если кто-нибудь из отряда поможет его подвесить, тушу можно будет освежевать и разделать. | Лесные птицы щебечут и стрекочут над идущим отрядом. Солнце подмигивает сквозь ветви крон — мягкий блик рассыпает по земле светлые точки. Вы замечаете белку, отдыхающую в одном из солнечных лучей: она греется и грызёт жёлудь. Заметив ваш взгляд, она замирает, а потом внезапно дёргается, и капля её крови попадает вам на щёку. Вы утираете её и оборачиваетесь: белка пригвождена стрелой, и каждый её предсмертный визг тише предыдущего, словно громкость её жизни медленно убавляют. Внезапно из кустов выныривает %hunter% с луком в руке и ухмылкой на лице. Охотник подбирает добычу и бросает её к целой веренице прочих — длинной охотничьей связке, на которой болтаются твари всякого рода, и друзья, и враги.}"
     }
     // FILE: mod_legends\hooks\events\events\imprisoned_wildman_event.nut
     // context: imprisoned_wildman_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_100.png[/img]The animal tamer leads you to a carriage. You immediately see why his hired hands quit: a frenzied and mercurial feral human is sitting inside the cage. Raw wrists bleed against shackles, signs of attempted escapes. Half-starved, the wild human gnaws on sticks poking out from a tumbleweed of hair. Seeing this sad sight, you grab the stranger by his shirt and slam him against the wagon.%SPEECH_ON%Does that look like an animal to you?%SPEECH_OFF%The animal tamer grins, ivory for teeth. He explains himself.%SPEECH_ON%Cityfolk have gotten wind of the 'uncivilized' humans and wish to see them up close. I am only fulfilling this new demand as any businessman would. Now, all I need help with is to get that dead body out of the cage.%SPEECH_OFF%He points toward a corpse in the corner of the cage. The wildling rears back, snarling, and goes to protectively sit on the body. The animal tamer shakes his head.%SPEECH_ON%One of my helpers got too close and, well, yeah. I can't go into town with that mess in there so I thought maybe you could help me fish it out. I'll pay plenty, of course. A pouch of 250 crowns sound good to you? Just reach on in there and yank that garbage out.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_100.png[/img]Укротитель зверей ведёт вас к повозке. Вы сразу понимаете, почему его работники уволились: в клетке сидит обезумевший и переменчивый одичавший человек. Сырые запястья кровоточат под кандалами — следы попыток побега. Полуголодный дикарь гложет палки, торчащие из спутанного клубка волос. При виде этой печальной картины вы хватаете чужака за рубаху и швыряете о повозку.%SPEECH_ON%По-твоему, это похоже на зверя?%SPEECH_OFF%Укротитель ухмыляется, сверкая белоснежными зубами. Он оправдывается.%SPEECH_ON%Городские прослышали про 'нецивилизованных' людей и желают увидеть их вблизи. Я лишь удовлетворяю новый спрос, как поступил бы любой торговец. А теперь помощь мне нужна только с одним: вытащить из клетки тот труп.%SPEECH_OFF%Он указывает на мертвеца в углу клетки. Дикарь отшатывается, рычит и нарочно усаживается на тело, защищая его. Укротитель качает головой.%SPEECH_ON%Один из моих помощников подошёл слишком близко, ну, сами видите. С таким бардаком в город не сунешься, поэтому я и подумал: может, вы поможете мне его оттуда выудить. Заплачу щедро, разумеется. Кошель в 250 крон вас устроит? Просто суньте туда руку и выдерните этот мусор.%SPEECH_OFF%"
     }
     // context: imprisoned_wildman_event.o.create.s.start.Options.push().Text
     {
         en = "Alright, I'll send a man in."
-        ru = ""
+        ru = "Хорошо, я пошлю туда человека."
     }
     // context: imprisoned_wildman_event.o.create.s.start.Options.push().Text
     {
         en = "We got our own wildling who could help."
-        ru = ""
+        ru = "У нас есть свой дикарь, он может помочь."
     }
     // context: imprisoned_wildman_event.o.create.s.start.Options.push().getResult
-    {
-        en = "Wildman"
-        ru = ""
-    }
+    // en = "Wildman"  // идентификатор результата выбора (не отображается)
     // context: imprisoned_wildman_event.o.create.s.start.Options.push().Text
     {
         en = "Our holy one seems a little disturbed by this."
-        ru = ""
+        ru = "Наш праведник, похоже, немного встревожен этим."
     }
     // context: imprisoned_wildman_event.o.create.s.start.Options.push().Text
     {
         en = "I won't put the life of my men at risk for this."
-        ru = ""
+        ru = "Я не стану рисковать жизнями своих людей ради этого."
     }
     // context: imprisoned_wildman_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_100.png[/img]%taskedbro% is the one tasked with cleaning out the wildling's corpse-featured terrarium. %They_other% rolls up %their_other% sleeves and approaches the cage with both hands out.%SPEECH_ON%Whoa there, easy now. Easy!%SPEECH_OFF%The wildling gets up off the dead body and goes to the other side of its habitat. The sellsword easily grabs the boot of the corpse and drags it toward the bars. It slips through with sickening ease, already clumped up in the fashion of discarded wet clothes. Guts and limbs dribble off the edge of the wagon's platform. The animal tamer cheers happily.%SPEECH_ON%Thank you so much! And you made it look so easy, too!%SPEECH_OFF%%taskedbro% stares at the dead body with the realization that could have easily been %their_other% end.%SPEECH_ON%Yeah. You're welcome.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_100.png[/img]%taskedbro% поручено вычистить террариум с трупом дикаря. Он закатывает рукава и приближается к клетке, выставив перед собой обе руки.%SPEECH_ON%Эй, тихо, спокойно. Спокойно!%SPEECH_OFF%Дикарь поднимается с мёртвого тела и отходит на другой край своего обиталища. Наёмник без труда хватает труп за сапог и подтаскивает к прутьям. Тот протискивается наружу с тошнотворной лёгкостью, уже слипшись, точно выброшенная мокрая одежда. Потроха и конечности стекают с края повозки. Укротитель зверей радостно ликует.%SPEECH_ON%Огромное спасибо! И вам это показалось так легко!%SPEECH_OFF%%taskedbro% смотрит на мертвеца, понимая, что на его месте легко мог оказаться он сам.%SPEECH_ON%Ага. Пожалуйста.%SPEECH_OFF%"
     }
     // context: imprisoned_wildman_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_100.png[/img]%taskedbro% is tasked with getting the corpse out of the habitat.  Approaching the cage like a harlot streetwalking a particularly pious town. When geting close the bars, %taskedbro%  smiles like an old friend.%SPEECH_ON%Hey there buddy. That's a nice corpse you got there. A great corpse, truly one of the best I've ever seen. How about I just... take it... out...%SPEECH_OFF%When the mercenary reaches in, the wildling swipes out. It's too fast to even see. %taskedbro% slowly turns around. There's a black hole where one of %their_other% eyes used to be. The wildling squishes the eye between its teeth, a white goop bursting forth like a popped pustule, and it turns into a filmy paste as it chews. The animal tamer throws you a sack of crowns and runs off.%SPEECH_ON%Not liable! I am not liable!%SPEECH_OFF%%taskedbro% passes out as a few vengeful brothers stab the imprisoned wildling to death. All the caged beasts roar up as though you'd just slain their leader. You quickly order the mercenaries away from the caravan before one of its beasts gets free and causes more damage."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_100.png[/img]%taskedbro% поручено вытащить труп из обиталища. Он приближается к клетке, как шлюха, выхаживающая по особо благочестивому городу. Подойдя к прутьям, %taskedbro% улыбается, точно старому другу.%SPEECH_ON%Привет, приятель. Славный у тебя труп. Отличный труп, право, один из лучших, что я видел. Может, я просто... достану... его... оттуда...%SPEECH_OFF%Едва наёмник протягивает руку, как дикарь бьёт когтями. Слишком быстро, даже не разглядеть. %taskedbro% медленно оборачивается. На месте одного глаза — чёрная дыра. Дикарь давит глаз зубами: белёсая жижа брызжет, точно лопнувшая пустула, и превращается в плёнчатую кашицу, пока он жуёт. Укротитель зверей швыряет вам мешок крон и убегает.%SPEECH_ON%Я не виноват! Я ни при чём!%SPEECH_OFF%%taskedbro% теряет сознание, а несколько жаждущих мести бойцов закалывают запертого дикаря насмерть. Все звери в клетках разом поднимают рёв, словно вы только что убили их вожака. Вы поспешно приказываете наёмникам отойти от каравана, пока кто-нибудь из его зверей не вырвался на свободу и не натворил ещё больше бед."
     }
     // context: imprisoned_wildman_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_100.png[/img]If anyone in the party could help talk the caged wildling down, it's probably %wildman%. Who goes to the cage and stares in. There's an exchange of hoots. Your wildling raps the bars with a knuckle, and the prisoner raps back and hoots somberly. Suddenly, %wildman% grabs the animal tamer by the head and drives him into the bars. You go to save the tamer, but the imprisoned wildling soars across the cage with atavistic terror in %they_wildman% eyes. Stepping back for your own safety, you can only watch as this bestial human sets upon the tamer. Both wildlings pull and drag on the man's face. The concussed man groggily yells.%SPEECH_ON%I thought we had an agreeeeeemeeeaahh!%SPEECH_OFF%%wildman% corks %their_wildman% thumbs into the man's eyes while the imprisoned wildling grips the tamer's mouth and pulls down. His head is literally ripped apart by the seams and sinews. A few men vomit as the tamer's brains falls out where his tongue should be, a truly awful way of speaking one's mind. The 'warden' taken care of, %wildman% looks at you and at the wildling with a sort of 'can we keep 'em?' gesture."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_100.png[/img]Если кто в отряде и способен успокоить запертого в клетке дикаря, так это %wildman%. Он подходит к клетке и заглядывает внутрь. Раздаётся обмен уханьем. Ваш дикарь стучит костяшкой по прутьям, пленник стучит в ответ и тоскливо ухает. Внезапно %wildman% хватает укротителя за голову и впечатывает её в прутья. Вы бросаетесь спасать укротителя, но запертый дикарь перелетает клетку с первобытным ужасом в глазах. Отступая ради собственной безопасности, вы можете лишь смотреть, как этот звероподобный человек набрасывается на укротителя. Оба дикаря тянут и рвут лицо мужчины. Оглушённый человек с трудом кричит.%SPEECH_ON%Я думал, мы договорилиииись!.. А-а-а!%SPEECH_OFF%%wildman% вдавливает большие пальцы ему в глаза, а запертый дикарь хватает укротителя за рот и тянет вниз. Голова буквально разрывается по швам и жилам. Несколько человек блюют, когда мозги укротителя вываливаются туда, где должен быть язык, — поистине жуткий способ высказать всё, что накипело. Покончив с 'тюремщиком', %wildman% смотрит на вас и на дикаря с видом 'а можно мы его оставим?'."
     }
     // context: imprisoned_wildman_event.o.create.s.Options[0].Text
     {
         en = "Absolutely disgusting. It's perfect."
-        ru = ""
+        ru = "Омерзительно. Идеально."
     }
     // context: imprisoned_wildman_event.o.create.s.Options[1].Text
     {
         en = "No, it's clearly far too dangerous."
-        ru = ""
+        ru = "Нет, это явно слишком опасно."
     }
     // context: imprisoned_wildman_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_100.png[/img]An outstanding capacity for violence is well-suited to a mercenary band. You agree to take the imprisoned wildling on."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_100.png[/img]Выдающиеся способности к насилию как нельзя лучше подходят наёмному отряду. Вы соглашаетесь взять запертого дикаря к себе."
     }
     // context: imprisoned_wildman_event.o.create.s.start._event.m.Dude.setTitle()
     {
         en = "the Animal"
-        ru = ""
+        ru = "Зверь"
     }
     // context: imprisoned_wildman_event.o.create.s.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "%name% was 'saved' by you during a confrontation with an animal tamer-turned-enslaver. A sense of gratitude and debt overcomes any language barriers: the once imprisoned wildling serves the company loyally for the rescue."
-        ru = ""
+        ru = "%name% был 'спасён' вами во время стычки с укротителем зверей, подавшимся в работорговцы. Чувство благодарности и долга преодолевает любые языковые барьеры: некогда запертый в клетке дикарь верно служит отряду в уплату за спасение."
     }
     // context: imprisoned_wildman_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_100.png[/img]You don't think the imprisoned wildling would fit in with the company, but you do set it free nonetheless. It shoots out the cage like a banshee and runs for the tree line. There it stands at a distance hooting and hollering until it runs off again."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_100.png[/img]Вы не думаете, что запертый дикарь приживётся в отряде, но всё же выпускаете его на волю. Он вылетает из клетки, точно банши, и мчится к опушке. Там он стоит на расстоянии, ухает и кричит, а потом снова убегает прочь."
     }
     // context: imprisoned_wildman_event.o.create.s.Options[0].Text
     {
         en = "I guess that's its way of saying thanks."
-        ru = ""
+        ru = "Пожалуй, так он говорит спасибо."
     }
     // context: imprisoned_wildman_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_100.png[/img]%monk% the monk steps forth, hands clasped, head bowed forward. The embodiment of a sermon, the posture of good morals, or misguided ones. %They_monk% pulls the tamer aside.%SPEECH_ON%The old gods would frown upon what you have done here.%SPEECH_OFF%The animal tamer laughs and leans against the cage, smugly crossing his arms. He states that in the south they consider slavery a part of the natural order. The monk continues.%SPEECH_ON%True, but neither you nor this wildman are kin to their way of life. You wish to enslave due to being an outsider. They do not understand the relationship which makes it especially grievous and improper. My suggestion is to have employ the wildman and learn from you. Foster friendship and you will have a friend for life-%SPEECH_OFF%The imprisoned wildman's hands dart through the bars and his fingers dig into the tamer's eyeballs. His face is ripped apart like a loaf of old bread, a couple of coathangers for a jawbone, a tongue lolling like an uprooted snake. %monk% vomits as his face is doused in blood. %otherbrother% shakes %their_other% head.%SPEECH_ON%I'd say we have a new recruit...%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_100.png[/img]%monk% монах выходит вперёд, сложив руки и склонив голову. Само воплощение проповеди — поза добродетели, а может, и заблуждения. Он отводит укротителя в сторону.%SPEECH_ON%Старые боги не одобрили бы того, что ты здесь устроил.%SPEECH_OFF%Укротитель зверей смеётся и, самодовольно скрестив руки, прислоняется к клетке. Он заявляет, что на юге рабство считается частью естественного порядка вещей. Монах продолжает.%SPEECH_ON%Верно, но ни ты, ни этот дикарь не сродни их образу жизни. Ты хочешь поработить его лишь потому, что он чужак. Они не понимают этой связи, отчего всё выглядит особенно тяжко и неправильно. Я советую тебе нанять дикаря, чтобы он учился у тебя. Прояви дружбу — и обретёшь друга на всю жизнь...%SPEECH_OFF%Руки запертого дикаря молниеносно проскальзывают сквозь прутья, а пальцы впиваются в глазницы укротителя. Лицо разрывается, точно ломоть чёрствого хлеба: пара вешалок вместо челюсти, язык болтается, как вырванная с корнем змея. %monk% извергает содержимое желудка, когда ему в лицо хлещет кровь. %otherbrother% качает головой.%SPEECH_ON%Сдаётся, у нас новый рекрут...%SPEECH_OFF%"
     }
     // context: imprisoned_wildman_event.o.create.s.start._event.m.Monk.worsenMood()
     {
         en = "Shaken by the violence they witnessed"
-        ru = ""
+        ru = "Потрясён увиденной жестокостью"
     }
     // FILE: mod_legends\hooks\events\events\jousting_tournament_event.nut
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%jouster% comes to you with a paper in hand. Slamming it on your table and saying they wish to enter. You pick up the scroll, unfurling it to show that a local town is hosting a jousting tournament. The mercenary crosses arms, awaiting your response."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%jouster% подходит к вам с бумагой в руке. Он хлопает ею по столу и говорит, что хочет участвовать. Вы берёте свиток и разворачиваете: в ближайшем городе проводят рыцарский турнир. Наёмник скрещивает руки в ожидании вашего ответа."
     }
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_96.png[/img]You agree to let %jouster% go to the tournament and, wanting to see it for yourself, you go along, too.\n\nThe jousting tourney crackles with energy as you near it. Squires hurry to and fro, carrying great armfulls of armor and weapons, and some step slowly about with enormous lances hefted over their shoulders. Other men brush very regal looking horses, many of which wear breastplates decorated with sigils. In the distance, you listen to brief gallops, heavy hooves stamping roughshod and lumbering and then there's a snapping twang of wood on metal and cheers erupt.\n\nAs you look about the festivities, a nobleman walks up and stops you. Weighing a purse in one hand and twisting a piece of broomstraw about the corner of his mouth with the other, he asks if you'd like to make a wager. You ask what for. He nods, pointing toward %jouster% who is across the mustering point signing themself into the tourney. Apparently he is to face this nobleman's own rider, a man by the name of %opponent%.%SPEECH_ON%A little bit of gamesmanship never hurt, no? How does %bet% crowns sound to you? Winner take all, of course.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_96.png[/img]Вы соглашаетесь отпустить %jouster% на турнир и, желая взглянуть собственными глазами, отправляетесь вместе с ним.\n\nТурнир искрится энергией, пока вы приближаетесь. Оруженосцы снуют туда-сюда с огромными охапками доспехов и оружия, а некоторые неспешно прохаживаются с громадными копьями на плечах. Другие чистят скребницей весьма царственных коней, многие из которых в нагрудниках, украшенных гербами. Вдалеке слышатся короткие галопы, тяжёлый топот копыт по утоптанной земле, а затем резкий треск дерева о металл — и взрываются приветственные крики.\n\nПока вы глазеете по сторонам празднества, к вам подходит дворянин и останавливает вас. Взвешивая кошель в одной руке и вертя соломинку в углу рта другой, он спрашивает, не желаете ли заключить пари. Вы спрашиваете, на что. Он кивает в сторону %jouster%, который на другом конце сборного поля записывается на турнир. Похоже, ему предстоит сразиться с собственным всадником этого дворянина — человеком по имени %opponent%.%SPEECH_ON%Немного игры на публику ещё никому не вредило, верно? Как вам ставка в %bet% крон? Победитель забирает всё, разумеется.%SPEECH_OFF%"
     }
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_96.png[/img]You take a seat amongst commoners and noblemen alike. Only the local lord has any separation from the riff-raff, sitting on a heightened row with the likes of his sons, daughters, and various royalty from around the land.\n\n%jouster% is up next, a squire helping lead the horse to one of the jousting lanes. Down the battleline, %opponent% rides onto the field, his horse black, his armor a vibrant purple with gold trimmings and tassels here and there. Both he and %jouster% take up their lances and slap down the faceplates of their helmets.\n\nA barker shouts their names from the royal-box, and then a clergyman says a few words about how this was ordained by the gods and, were anybody here to die today, they'd sit amongst the greatest of men in the next realm, and be remembered with them in this one. All that said, the two jousters lower their lances and charge before either the barker or priest can even take a seat."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_96.png[/img]Вы занимаете место среди простолюдинов и дворян. Лишь местный лорд держится отдельно от черни: он сидит на возвышении с сыновьями, дочерьми и всякой знатью со всей округи.\n\nОчередь — за %jouster%. Оруженосец помогает подвести коня к одной из турнирных дорожек. На другом конце поля появляется %opponent%: конь под ним вороной, а доспех — ярко-пурпурный, с золотой отделкой и кистями тут и там. И он, и %jouster% берут копья и опускают забрала шлемов.\n\nГлашатай выкрикивает их имена с королевской ложи, а затем священник произносит несколько слов о том, что всё это было предопределено богами и что, случись кому-то умереть здесь сегодня, он воссядет среди величайших мужей в мире ином и будет помянут вместе с ними в этом. После этих слов оба всадника опускают копья и бросаются в атаку, прежде чем глашатай или священник успевают хотя бы сесть."
     }
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_96.png[/img]Having never been to such an event, you can't help but hold your breath as the two riders barrel down the lanes toward each other. The horses are majestic, their legs in rhythm, their hooves tearing up great clods of earth, their armors glinting sundots across the crowds as they run, altogether leaving in their wake streams of giddy observers and shouting kids and drunks spilling their raised mugs and young princesses gripping their dresses and wantingly brave princes clapping their hands and, not knowing how it even came to be, you yourself are standing and shouting.\n\n %opponent% struggles to keep his aim steady, his lance bobbing up and down, the point of it wobbling in search of a true target.\n\n They don't find it."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_96.png[/img]Никогда не бывавший на подобном зрелище, вы невольно задерживаете дыхание, когда два всадника несутся по дорожкам навстречу друг другу. Кони величественны, их ноги движутся в такт, копыта вырывают огромные комья земли, а доспехи рассыпают солнечные зайчики по толпе; они оставляют за собой ручейки восторженных зевак, орущих детей, пьяниц, расплёскивающих поднятые кружки, юных принцесс, сжимающих подолы платьев, и жаждущих храбрости принцев, хлопающих в ладоши. И сами не понимая, как так вышло, вы уже стоите и кричите.\n\n %opponent% силится удержать прицел: его копьё ходит вверх-вниз, а острие вихляет в поисках верной цели.\n\n Но не находит её."
     }
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_96.png[/img]%jouster%'s lance shatters on their opponent's chest, a proverbial explosion of sawdust and splinters through which rides a horse with no rider, the jouster having been driven back over his cantle and clear of his saddle altogether, coming facedown on the battleground with nary a move or breath. A roar bursts from the crowd, an uncorked tempest which you are quick to join, drowning your ears in a blistering cacophony, swept up in a time and place you will never forget."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_96.png[/img]Копьё %jouster% разлетается вдребезги о грудь противника — истинный взрыв опилок и щепок, сквозь который мчится конь без всадника: противника отбросило назад через заднюю луку, прочь из седла, и он рухнул лицом вниз на турнирное поле, не шевелясь и не дыша. Рёв вырывается из толпы — буря, сорвавшаяся с цепи, к которой вы тут же присоединяетесь, оглушая себя неистовым гомоном, захваченные минутой и местом, которые не забудете никогда."
     }
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_96.png[/img]%jouster%'s lance shatters on their opponent's chest, a proverbial explosion of sawdust and splinters through which rides a horse with no rider, the jouster having been driven back over his cantle and clear of his saddle altogether, coming facedown on the battleground with nary a move or breath. A roar bursts from the crowd, an uncorked tempest which you are quick to join, drowning your ears in a blistering cacophony, swept up in a time and place you will never forget.\n\nWhile still celebrating, the nobleman you made a wager with comes over and places a purse into your hand. You wish to say a few words, but before you can he angrily turns and walks off."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_96.png[/img]Копьё %jouster% разлетается вдребезги о грудь противника — истинный взрыв опилок и щепок, сквозь который мчится конь без всадника: противника отбросило назад через заднюю луку, прочь из седла, и он рухнул лицом вниз на турнирное поле, не шевелясь и не дыша. Рёв вырывается из толпы — буря, сорвавшаяся с цепи, к которой вы тут же присоединяетесь, оглушая себя неистовым гомоном, захваченные минутой и местом, которые не забудете никогда.\n\nПока вы ещё празднуете, подходит дворянин, с которым вы бились об заклад, и вкладывает вам в руку кошель. Вы хотите сказать пару слов, но не успеваете: он сердито разворачивается и уходит."
     }
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_96.png[/img]Having never been to such an event, you can't help but hold your breath as the two riders barrel down the lanes toward each other. The horses are majestic, their legs in rhythm, their hooves tearing up great clods of earth, their armors glinting sundots across the crowds as they run, altogether leaving in their wake streams of giddy observers and shouting kids and drunks spilling their raised mugs and young princesses gripping their dresses and wantingly brave princes clapping their hands and, not knowing how it even came to be, you yourself are standing and shouting.\n\n%jouster% struggles to keep their aim steady, lance bobbing up and down, the point of it wobbling in search of a true target.\n\n They don't find it."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_96.png[/img]Никогда не бывавший на подобном зрелище, вы невольно задерживаете дыхание, когда два всадника несутся по дорожкам навстречу друг другу. Кони величественны, их ноги движутся в такт, копыта вырывают огромные комья земли, а доспехи рассыпают солнечные зайчики по толпе; они оставляют за собой ручейки восторженных зевак, орущих детей, пьяниц, расплёскивающих поднятые кружки, юных принцесс, сжимающих подолы платьев, и жаждущих храбрости принцев, хлопающих в ладоши. И сами не понимая, как так вышло, вы уже стоите и кричите.\n\n%jouster% силится удержать прицел: его копьё ходит вверх-вниз, а острие вихляет в поисках верной цели.\n\n Но не находит её."
     }
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_96.png[/img]%opponent%'s lance explodes as it lands square on %jouster%'s chest. Bent back in the saddle, a cloud of spinning splinters and powdered wood swirling in its wake. %jouster% reaches desperately for the reins. Finding them, you think they've recovered, but the bridlebit breaks off and the reins slip free. %jouster% falls backward, tumbling over the mount's hindquarters and landing feet first. Standing may be impressive, but %jouster% has lost.\n\nThe crowd erupts, clapping fervently to both winner and loser. Rolling their shoulder in a bit of pain, %jouster% clears the field. You find them back at the mustering grounds. %jouster% He says something was off about the lance, and you mention that the horse's bridlebit came loose. Just then, the winner walks by, a retinue of adoring women behind him and a squire leading a rather pompous looking horse. To your surprise, %opponent% and %jouster% shake hands and bid each other congratulations on a well-fought match."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_96.png[/img]Копьё %opponent% взрывается, врезавшись прямо в грудь %jouster%. Тот откидывается назад в седле, а за остриём клубится облако кружащихся щепок и древесной пыли. %jouster% отчаянно тянется к поводьям. Найдя их, вы уже думаете, что он удержался, но удила ломаются, и поводья выскальзывают из рук. %jouster% падает навзничь, перекатывается через круп коня и приземляется на ноги. Устоять на ногах, может, и впечатляет, но %jouster% проиграл.\n\nТолпа взрывается рукоплесканиями, щедро аплодируя и победителю, и проигравшему. Крутя ноющим плечом, %jouster% покидает поле. Вы находите его на сборном поле. Он говорит, что с копьём было что-то не так, а вы упоминаете, что у коня разошлись удила. Как раз в этот момент мимо проходит победитель в окружении обожающих женщин, а оруженосец ведёт под уздцы весьма напыщенного коня. К вашему удивлению, %opponent% и %jouster% пожимают друг другу руки и поздравляют друг друга с достойно проведённым поединком."
     }
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_96.png[/img]%opponent%'s lance explodes as it lands square on %jouster%'s chest. The mercenary is bent back in his saddle, a cloud of spinning splinters and powdered wood swirling in its wake. %jouster% reaches desperately for the reins. Finding them, you think they've recovered, but the bridlebit breaks off and the reins slip free. %jouster% falls backward, tumbling over the mount's hindquarters and landing feet first. Standing may be impressive, but %jouster% has lost.\n\n The crowd erupts, clapping fervently to both winner and loser. Rolling their shoulder in a bit of pain, %jouster% clears the field. You find them back at the mustering grounds. %jouster% says something was off about the lance, and you mention that the horse's bridlebit came loose. Just then, the winner walks by, a retinue of adoring women behind him and a squire leading a rather pompous looking horse. To your surprise, %opponent% and %jouster% shake hands and bid each other congratulations on a well-fought match. \n\n The nobleman you made a wager with isn't so keen on good sportsmanship. He comes to you rubbing his hands beneath a cheap grin. You begrudgingly pay the man what he is owed."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_96.png[/img]Копьё %opponent% взрывается, врезавшись прямо в грудь %jouster%. Наёмник откидывается назад в седле, а за остриём клубится облако кружащихся щепок и древесной пыли. %jouster% отчаянно тянется к поводьям. Найдя их, вы уже думаете, что он удержался, но удила ломаются, и поводья выскальзывают из рук. %jouster% падает навзничь, перекатывается через круп коня и приземляется на ноги. Устоять на ногах, может, и впечатляет, но %jouster% проиграл.\n\n Толпа взрывается рукоплесканиями, щедро аплодируя и победителю, и проигравшему. Крутя ноющим плечом, %jouster% покидает поле. Вы находите его на сборном поле. Он говорит, что с копьём было что-то не так, а вы упоминаете, что у коня разошлись удила. Как раз в этот момент мимо проходит победитель в окружении обожающих женщин, а оруженосец ведёт под уздцы весьма напыщенного коня. К вашему удивлению, %opponent% и %jouster% пожимают друг другу руки и поздравляют друг друга с достойно проведённым поединком. \n\n Дворянин, с которым вы заключили пари, не столь привержен честной игре. Он подходит к вам, потирая руки и растянув дешёвую ухмылку. Вы с неохотой отдаёте ему положенное."
     }
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]Telling %jouster% no does not go over well. The mercenary goes on a great deal about how much money they could have made at the tournament and how you are robbing them of those crowns. All very interesting complaints, sure, until they turn to you and demands %compensation% crowns, compensation for claimed lost earnings."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]То, что вы отказали %jouster%, пришлось ему не по вкусу. Наёмник долго распространяется о том, сколько денег мог бы заработать на турнире и как вы отнимаете у него эти кроны. Все эти жалобы, бесспорно, весьма занимательны, пока он не поворачивается к вам и не требует %compensation% крон в качестве компенсации за якобы упущенную выгоду."
     }
     // context: jousting_tournament_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]You stand up and pat %jouster% on the shoulder.%SPEECH_ON%I've no doubt that a mercenary of your skill and prowess would have run clean through the tournament. But I need you here, at camp. You need not prove any lost earnings, I will compensate you for them simply enough.%SPEECH_OFF%The rather diplomatic words calm them down. The mercenary nods and briefly looks as though it would be dishonorable to accept the payment. Not wanting the sellsword to test their resolve any further, or perhaps look a fool or of low honor, you order them to take it."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Вы встаёте и хлопаете %jouster% по плечу.%SPEECH_ON%Не сомневаюсь, что наёмник с вашими умениями и доблестью прошёл бы турнир насквозь. Но вы нужны мне здесь, в лагере. Доказывать упущенный заработок незачем — я просто возмещу его вам.%SPEECH_OFF%Довольно дипломатичные слова успокаивают наёмника. Он кивает и на миг оглядывается так, словно принять плату было бы бесчестьем. Не желая, чтобы наёмник испытывал свою решимость дальше — или выставлял себя дураком либо человеком без чести, — вы приказываете ему взять деньги."
     }
     // FILE: mod_legends\hooks\events\events\kids_and_dead_merchant_event.nut
     // context: kids_and_dead_merchant_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_97.png[/img]Despite the miniature military force arrayed before you, the goods are ordered to be taken. The little tyke in charge of this operation screams a warcry more dying cat than diving hawk.%SPEECH_ON%Take them down! Throw! Throw! Throooowww!%SPEECH_OFF%On his command, the mob of children start hurling stones from the treeline. The sellswords band together, holding shields up in a formation akin to a tortoise, and slowly move forward. It's a strange effort, like a shell-game artist sliding his cup over the ball, but the company manages to grab the merchant's goods and slide away out of the field, all the while being pelted from every which way. The little leader kid shakes his fist at you. You give him the finger and start back onto the path where you take a good look at the merchant's goods. %randombrother% stares at the rewards while rubbing a welt on %their_randombrother% forehead.%SPEECH_ON%Goddam, man. I've seen armies not nearly so fierce. I weep for the future men who have to cross swords with those lads and lasses.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_97.png[/img]Несмотря на выстроенное перед вами миниатюрное войско, вы приказываете забрать товары. Малыш, командующий этой операцией, издаёт боевой клич, больше похожий на вопль издыхающего кота, чем на клёкот пикирующего ястреба.%SPEECH_ON%Бей их! Бросай! Бросай! Броса-а-ай!%SPEECH_OFF%По его команде ватага детей начинает швырять камни из-за опушки. Наёмники смыкаются, подняв щиты в построении, похожем на черепаху, и медленно продвигаются. Зрелище странное, точно фокусник скользит стаканчиком над шариком, но отряд умудряется схватить товары торговца и выскользнуть с поля, пока со всех сторон в них летят камни. Маленький главарь грозит вам кулаком. Вы показываете ему средний палец и возвращаетесь на тропу, где как следует разглядываете товары торговца. %randombrother% смотрит на добычу, растирая шишку на лбу.%SPEECH_ON%Чёрт возьми, мужик. Я видел армии, которые были не вполовину так свирепы. Я плачу по будущим людям, которым придётся скрестить мечи с этими мальчиками и девочками.%SPEECH_OFF%"
     }
     // context: kids_and_dead_merchant_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_35.png[/img]%hedgeknight% steps forward and heaves a weapon to the fore, waving it at all the kids.%SPEECH_ON%Ah, so you want to be little bandits or heroes or some such shit? Well, that's good. That's fine. But I'll be watching to see who throws the first stone. He, or she, who does so will find out what happens when I get angry. And then after the rest of you have watched, I'll kill the lot of you. And I'll follow your little footprints all the way home, find your kin, and smash their farkin' heads in.%SPEECH_OFF%The hedge knight pauses to glare about.%SPEECH_ON%So, which of you shall throw the first stone?%SPEECH_OFF%The tyke in charge of this miniature army raises his hand and speaks.%SPEECH_ON%Let them go. We've better things to do than quarrel with these travelers.%SPEECH_OFF%Hey, that's a wise move. With pride-swallowing smarts like that the red-headed bugger might someday lead a company to great fortunes. But this day is yours. You take the merchant's goods and make your leave."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_35.png[/img]%hedgeknight% выходит вперёд, выставляет оружие и грозит им всем ребятишкам.%SPEECH_ON%Ага, значит, хотите побыть маленькими разбойниками или героями, или чем-то в этом духе? Что ж, это хорошо. Это славно. Но я буду следить, кто бросит первый камень. Тот или та, кто это сделает, узнает, что бывает, когда я злюсь. А потом, когда остальные на это посмотрят, я прикончу вас всех. И прослежу по вашим маленьким следам до самого дома, найду вашу родню и разнесу им черепа к чёртовой матери.%SPEECH_OFF%Безземельный рыцарь делает паузу и обводит всех свирепым взглядом.%SPEECH_ON%Так кто из вас бросит первый камень?%SPEECH_OFF%Малыш, командующий этим крошечным войском, поднимает руку и говорит.%SPEECH_ON%Пусть идут. У нас есть дела поважнее, чем связываться с этими путниками.%SPEECH_OFF%А ведь это мудрый ход. С такой способностью проглотить гордость рыжий бесёнок, глядишь, однажды приведёт отряд к великому богатству. Но этот день ваш. Вы забираете товары торговца и уходите."
     }
     // FILE: mod_legends\hooks\events\events\killer_vs_others_event.nut
     // context: killer_vs_others_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]While you attempt to study some poorly drawn maps, the sound of blades being drawn pierces your ears. You roll up your work and put it into a scroll's sleeve before making way to the disturbance.\n\n%killerontherun% is being held down by one mercenary's knee, while %otherguy1% and %otherguy2% look about ready to chop a head off. Seeing your arrival, the mercenaries calm down for a moment. They explain that the killer tried to slay one of them. Indeed, the speaker has a nick on the neck. A little bit deeper and something other than words would be coming out right about now. The company demand %killerontherun% be hanged for this attempted murder."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]Пока вы пытаетесь разобраться в криво начерченных картах, слух пронзает звон обнажаемых клинков. Вы сворачиваете работу, убираете её в чехол для свитка и спешите к месту переполоха.\n\n%killerontherun% прижат к земле коленом одного из наёмников, а %otherguy1% и %otherguy2%, кажется, вот-вот готовы отрубить голову. Завидев ваше приближение, наёмники на миг успокаиваются. Они объясняют, что убийца покушался на жизнь одного из них. И правда, у говорившего на шее свежий порез. Будь он чуть глубже, и оттуда сейчас вышло бы нечто большее, чем слова. Отряд требует повесить %killerontherun% за это покушение на убийство."
     }
     // context: killer_vs_others_event.o.create.s.Options[0].Text
     {
         en = "Have the knave flogged for this."
-        ru = ""
+        ru = "Выпороть мерзавца за это."
     }
     // context: killer_vs_others_event.o.create.s.Options[1].Text
     {
         en = "Have the villain hanged for this."
-        ru = ""
+        ru = "Повесить негодяя за это."
     }
     // context: killer_vs_others_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_38.png[/img]You order the %person_killer% flogged. %killer% spits on your name as the brothers tie %them_killer% up to a tree. You say do that again and you'll add more lashings. They rip %their_killer% shirt off and take turns with the whip as you stand by the side, counting. On the first lash a straight line of skin is stripped from %their_killer% back. The man flinches and you hear the ropes that bind %them_killer% draw taut as %their_killer% hands clench into fists. By the fifth lashing %they_killer% is no longer standing. By the tenth %they_killer% is no longer awake. After five more you call it and order the men to take %them_killer% down and tend %their_killer% wounds."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_38.png[/img]Вы приказываете выпороть %killer%. %killer% плюёт на ваше имя, пока братья привязывают его к дереву. Вы говорите, что если он снова это сделает, ударов будет больше. С него срывают рубаху, и наёмники по очереди хлещут его плетью, а вы стоите рядом и считаете. С первым ударом с его спины сходит ровная полоса кожи. Мужчина вздрагивает, и вы слышите, как натягиваются верёвки, стягивающие его, а его руки сжимаются в кулаки. После пятого удара он уже не стоит на ногах. После десятого — уже без сознания. После ещё пяти вы велите остановиться и приказываете людям отвязать его и обработать раны."
     }
     // context: killer_vs_others_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_02.png[/img]You order the %person_killer% hanged. Half the company cheers and %killerontherun% screams a shriek rather suitable for seeing death ordered to %their_killer% side. They drag the killer beneath a tree. Ropes are thrown up over the branches, again and again, looping and drawing taut. One sellsword ties a noose while the others cheer and clap and drink beer. A stool is placed and the condemned is forced to stand on it. As %killerontherun%'s head is put into the noose, %they_killer% says %they_killer% has a word for all of you, but whatever %they_killer% has to say is cut off when %otherguy1% kicks the stool out from beneath %them_killer%.\n\nThis is not a good way to die. It is by an executioner's hand or means. Ordinarily being dropped from a platform breaks the neck, or is even decapitated. This one hangs choking and kicking. You hear some screams in %their_killer% lungs, but they struggle to get past %their_killer% throat. A few minutes pass and %they_killer% is still fighting. %otherguy2% steps over to the dying person, grabbing one of %their_killer% jerking feet to keep %them_killer% still, and with %their_otherguy2% free hand %they_otherguy2% stabs %killerontherun% in the heart. And that was that.\n\n{Surprisingly, the mercenaries agree to cut the %them_killer% down and bury %them_killer%. | %They_killer% is left hanging there when the company's march begins anew.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_02.png[/img]Вы приказываете повесить убийцу. Половина отряда ликует, а %killerontherun% издаёт вопль, весьма подходящий тому, кто видит, как смерть подзывают к его боку. Они тащат убийцу под дерево. Верёвки одна за другой перелетают через ветви, обвиваются и натягиваются. Один наёмник вяжет петлю, а остальные ликуют, хлопают в ладоши и пьют пиво. Ставят табурет и заставляют приговорённого встать на него. Когда голову %killerontherun% суют в петлю, он говорит, что у него есть слово для всех вас, но всё, что он хотел сказать, обрывается, когда %otherguy1% выбивает табурет из-под его ног.\n\nЭто не хороший способ умирать. Для этого нужна рука палача или его приспособления. Обычно падение с помоста ломает шею или даже отрывает голову. Этот же висит, задыхаясь и дёргая ногами. Вы слышите хрип в его лёгких, но он едва пробивается через горло. Проходит несколько минут, а он всё ещё борется. %otherguy2% подходит к умирающему, хватает одну из дёргающихся ног, чтобы удержать его на месте, и свободной рукой вонзает кинжал в сердце %killerontherun%. И на этом всё.\n\n{Неожиданно наёмники соглашаются снять его с петли и похоронить. | Его так и оставляют висеть, когда отряд снова трогается в путь.}"
     }
     // context: killer_vs_others_event.o.create.s.start.List.push().text
     {
         // text = _event.m.Killer.getName() + " has died"
         mode = "pattern"
-        en = "<_event.m.Killer.getName()> has died"
-        ru = ""
+        en = "<killer:str> has died"
+        ru = "<killer> погиб"
     }
     // context: killer_vs_others_event.o.create.s.start.::Legends.addFallen()
     {
         en = "Hanged for attempted murder"
-        ru = ""
+        ru = "Повешен за покушение на убийство"
     }
     // context: killer_vs_others_event.o.create.s.start._event.m.OtherGuy1.improveMood()
     {
         // _event.m.OtherGuy1.improveMood(2.0, "Got satisfaction with " + _event.m.Killer.getNameOnly() + "\'s hanging");
         mode = "pattern"
-        en = "Got satisfaction with <_event.m.Killer.getNameOnly()>'s hanging"
-        ru = ""
+        en = "Got satisfaction with <killer:str>'s hanging"
+        ru = "Удовлетворён тем, что <killer> повесили"
     }
     // context: killer_vs_others_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]While you try to bring peace between a party of misfits, your attempts for neutrality only seem to anger a few of them. In particular, the one with the nicked neck is seething, swearing and kicking things over. A few of the others worry aloud about a lack of discipline."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Пока вы пытаетесь водворить мир в этом сборище разношёрстных наёмников, ваши старания сохранить нейтралитет, похоже, лишь злят некоторых из них. В особенности кипит тот самый тип с порезанной шеей: он ругается на чём свет стоит и сшибает всё вокруг ногами. Некоторые другие в голос беспокоятся об отсутствии дисциплины."
     }
     // context: killer_vs_others_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]The call for cooler heads to prevail seems to have failed as %killerontherun%'s body is found dead anyway. {It appears someone stabbed the killer in the back. | Someone garroted the killer with a line of strong linen. | %killerontherun% was nearly chopped in half, the work of a truly angry person. | %killerontherun%'s head was found resting next to %their_killer% chest, hands placed in such a manner as to be holding it. | Emphasis on the word 'body', as the head was nowhere to be found. | Someone had slit %killerontherun% 's throat in the night. | Bruises on the body and cuts on the hands suggests a fight, but whoever it was managed to gut the killer anyway.} You have a good guess as to who did it, but none of the mercenaries seem all that upset about the killer's death and certain proof would elude any kind of investigation. While all of that may be true, you still order the suspected mercenary to help bury the dead."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Призыв к благоразумию, похоже, так и не возымел действия: тело %killerontherun% всё-таки находят бездыханным. {Похоже, кто-то всадил убийце нож в спину. | Кто-то задушил убийцу прочной льняной верёвкой. | %killerontherun% был едва не разрублен пополам — работа по-настоящему разъярённого человека. | Голову %killerontherun% нашли лежащей у него на груди, а руки были сложены так, словно держали её. | Особо отметим слово 'тело': головы нигде не нашли. | Кто-то перерезал %killerontherun% горло ночью. | Синяки на теле и порезы на руках говорят о драке, но кто бы это ни был, убийцу всё равно выпотрошили.} У вас есть неплохая догадка, кто это сделал, но ни один из наёмников, похоже, не слишком убит горем из-за смерти убийцы, а неопровержимые доказательства ускользнули бы от любого расследования. Пусть всё так и есть, вы всё равно приказываете подозреваемому наёмнику помочь закопать покойника."
     }
     // context: killer_vs_others_event.o.create.s.start.::Legends.addFallen()
     {
         en = "Murdered by his fellow comrades"
-        ru = ""
+        ru = "Убит своими товарищами"
     }
     // context: killer_vs_others_event.o.create.s.start.bro.worsenMood()
     {
         en = "Concerned about lack of discipline"
-        ru = ""
+        ru = "Обеспокоен отсутствием дисциплины"
     }
     // context: killer_vs_others_event.o.create.s.Text
     {
         en = "Well, %killerontherun% isn't dead, but %they_killer% stands before you broken and beaten. It looks like vengeful justice found %them_killer% out anyway. %They_killer% demands that some suspected brothers be punished for going around your orders. You consider this, but then ask the %person_killer% what will happen if you continue this cycle of violence. It's hard to see the %person_killer%'s face as it is puffed up in blacks and purples, and %their_killer% eyes are lost behind puckered lids, but %they_killer% nods gingerly. You are right, %they_killer% says. It is best to let this whole thing die down lest it get out of control."
-        ru = ""
+        ru = "Что ж, %killerontherun% не погиб, но предстаёт перед вами избитым и сломленным. Похоже, карающая справедливость всё же настигла его. Он требует наказать нескольких наёмников, подозреваемых в неповиновении вашим приказам. Вы обдумываете это, а затем спрашиваете его: что будет, если этот круговорот насилия продолжится? Лица не разглядеть — оно распухло и пошло чёрно-багровыми пятнами, а глаза утонули за оплывшими веками, — но он осторожно кивает. Вы правы, говорит он. Лучше дать всему этому улечься, пока оно не вышло из-под контроля."
     }
     // FILE: mod_legends\hooks\events\events\lawmen_after_criminal_event.nut
     // context: lawmen_after_criminal_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_90.png[/img]Riders crest a nearby hill, their silhouettes dark and oddly shaped on its rim like a reef of rippling black. Not wholly able to see who they are, you order a few of your company to hide away. An ambush might be needed to defend yourself otherwise you stand no chance against such a mounted force. As the selected mercenaries dip into the bushes, the horsemen begin heading down the hill. The thunder of the hooves grows louder, but you stand resolute, hoping to give your men a good show of bravery.\n\nYou see that the bannerman is carrying a sigil of %noblehousename%. Behind him another horseman is dragging a travois with a few shackled men for cargo. When the men arrive, their leader stands up between the withers of his horse and points at you before talking.%SPEECH_ON%Mercenary! We have by the lord's authority the right to claim the - shackled! - hands of a %criminal%. This wretch is within your midst and must pay for past crimes. Hand the criminal over immediately and you will be rewarded.%SPEECH_OFF%You turn your head and spit. You nod at the lawman before asking him a question.%SPEECH_ON%And whose authority do you have? There are a lot of lords in these lands and not all of them pay me well.%SPEECH_OFF%The lawmen's captain sits back down in his saddle. His hands cross over his pommel, resting there with armored authority. He does not look the least bit amused and voices his displeasure as such.%SPEECH_ON%The punishment for willfully harboring a fugitive is death. You've but one more chance to release this criminal to me or you shall face a fate well suited for a sword-selling dog.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_90.png[/img]Всадники взбираются на ближний холм; их тёмные, причудливые силуэты вырисовываются на гребне, словно риф из колышущейся черноты. Толком не разглядев, кто это, вы велите нескольким своим людям спрятаться. Возможно, без засады вам не отбиться — против такого конного отряда у вас нет ни шанса. Пока избранные наёмники прячутся в кустах, всадники начинают спускаться с холма. Гром копыт становится всё громче, но вы стоите непоколебимо, желая показать людям достойный пример отваги.\n\nВы замечаете, что знаменосец несёт герб %noblehousename%. Позади него другой всадник тащит волокушу, на которой, словно груз, сидят несколько закованных в кандалы мужчин. Когда всадники подъезжают, их предводитель привстаёт в седле и, указав на вас, начинает говорить.%SPEECH_ON%Наёмник! Властью нашего господина мы вправе забрать — и заковать! — руки преступника %criminal%. Эта мразь укрывается среди вас и должна ответить за былые преступления. Немедленно выдай преступника, и будешь вознаграждён.%SPEECH_OFF%Вы отворачиваете голову и сплёвываете. Затем киваете законнику и задаёте вопрос.%SPEECH_ON%И чьей же властью ты говоришь? В этих землях много лордов, и не все платят мне хорошо.%SPEECH_OFF%Капитан законников откидывается в седле. Его руки скрещиваются на луке седла и лежат там с непререкаемой властностью. Он нисколько не весел и высказывает своё неудовольствие.%SPEECH_ON%Кара за укрывательство беглеца — смерть. У тебя остался один шанс выдать мне этого преступника, иначе разделишь участь, подобающую псу, торгующему мечом.%SPEECH_OFF%"
     }
     // context: lawmen_after_criminal_event.o.create.s.Options[0].Text
     {
         en = "The company would only suffer if we fought over this. The fugitive is yours."
-        ru = ""
+        ru = "Отряд лишь пострадает, если мы вступим за него в бой. Забирай беглеца."
     }
     // context: lawmen_after_criminal_event.o.create.s.Options[1].Text
     {
         en = "We'll not give up our own."
-        ru = ""
+        ru = "Мы не выдаём своих."
     }
     // context: lawmen_after_criminal_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_53.png[/img]You stand no chance against these men. Although it pains you mightily, you hand %criminal% over. Your former comrade barks curses at you as the lawmen lay on chains, and swears your name into the mud as they throw the fugitive in with the rest of the bound captives. The captain of the lawmen trots his horse over to you. He sneers at you before throwing a purse of coins to the ground. His body is close and there's an opening in his armor. You could fit a knife in there, right between the ribs, lead the blade right to his heart. It'd be quick. But you wouldn't last much long after, and all of your company would be quickly slain.\n\nInstead, you lean over and pick up the coins, swallow you pride, and say your thanks. The lawmen waste little time returning from whence they came."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_53.png[/img]Против этих людей у вас нет ни шанса. Хотя это причиняет вам сильную боль, вы выдаёте %criminal%. Бывший товарищ осыпает вас проклятиями, пока законники надевают на него цепи, и втаптывает ваше имя в грязь, когда беглеца бросают к остальным связанным пленникам. Капитан законников подъезжает к вам на коне. Он с презрением усмехается и швыряет на землю кошель с монетами. Он близко, а в его доспехе есть прореха. Туда можно вогнать кинжал — как раз между рёбер, прямо в сердце. Это было бы быстро. Но прожили бы вы после этого недолго, и весь ваш отряд быстро перебили бы.\n\nВместо этого вы наклоняетесь, подбираете монеты, проглатываете гордость и благодарите. Законники не медлят и вскоре уезжают туда, откуда приехали."
     }
     // context: lawmen_after_criminal_event.o.create.s.start.::Legends.addFallen()
     {
         en = "Handed over to authorities"
-        ru = ""
+        ru = "Выдан властям"
     }
     // context: lawmen_after_criminal_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_78.png[/img]The captain hands you a scroll with %criminal%'s face on it. True, the resemblance is there. But the figutive has been in your company long enough to gain a scar or two. Maybe they won't recognise the image? You ask the criminal to step forward, who nervously, does as told. You look to the captain.%SPEECH_ON%Is this the one you are after? I can see why you might think this is similar, but look at these scars. The face in the drawing has none. And look at the hair! The one in the drawing is straight, and this head nest is clearly matted and curly.%SPEECH_OFF%You stop because judging by the faces of your audience this isn't even coming close to working. The captain draws his sword.%SPEECH_ON%Do you take me for a fool? Kill them all.%SPEECH_OFF%Well, so much for that. Before the lawmen can charge you whistle as loud as you can. Half the company surges forth from the bushes, whooping and hollering like banshees. The sudden fright drives the horses wild, pitching their riders into the dirt and the travois-puller even runs off altogether, carrying with it a couple of very confused criminals.\n\n%randombrother% comes charging across the field of mayhem with a spear in hand, and plunges it deep into the captain's steed, bringing both man and beast crashing to the ground. The lawmen, what's left of them, gather around their captain. Seemingly growling, the man wipes blood from his face and spits out a tooth. He grins a gapped smile before ordering his men to charge."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_78.png[/img]Капитан протягивает вам свиток с портретом %criminal%. Сходство и правда есть. Но беглец пробыл в вашем отряде достаточно долго, чтобы обзавестись парой шрамов. Может, портрет не узнают? Вы просите преступника выйти вперёд, и тот нервно повинуется. Вы смотрите на капитана.%SPEECH_ON%Это тот, кого вы ищете? Понимаю, почему вам показалось, что он похож, но взгляните на эти шрамы. На рисунке их нет. А посмотрите на волосы! На портрете они прямые, а эта копна явно свалялась и вьётся.%SPEECH_OFF%Вы замолкаете: судя по лицам слушателей, номер не проходит даже близко. Капитан обнажает меч.%SPEECH_ON%Ты держишь меня за идиота? Убить всех.%SPEECH_OFF%Что ж, доигрались. Пока законники не успели броситься в атаку, вы свистите что есть мочи. Половина отряда высыпает из кустов с гиканьем и воем, словно банши. Внезапный испуг сводит лошадей с ума, всадники летят в грязь, а тот, кто тянул волокушу, и вовсе сбегает, увозя с собой пару порядком растерянных преступников.\n\n%randombrother% несётся по полю сумятицы с копьём в руке и всаживает его глубоко в коня капитана — и всадник, и животное с грохотом рушатся на землю. Уцелевшие законники собираются вокруг своего капитана. Капитан, кажется, рычит: вытирает кровь с лица и сплёвывает зуб. Он кривит щербатую улыбку, а затем приказывает своим людям атаковать."
     }
     // context: lawmen_after_criminal_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_12.png[/img]You walk directly toward the captain, stopping halfway between your men and his. With your fists to your hips, you call out to the captain's lawmen, asking if they know the name of the %companyname%. You see a few of the riders shift up on their saddles, balancing tented arms on their pommels as they stare intently at your banner. They quickly sit back down and hushed whispers trickle down and back up their battle line.\n\nOne man calls out, asking if it's true that you shorn the noses of those you slay. It is not true, but you've no reason to spill the truth. Another man asks if %randombrother% is in your ranks, and has a necklace of ears and eats bonemeal for breakfast. You stifle the urge to laugh, only nodding in return. Quite naturally, the rumors overtake your opponents and they begin to cry out that this fight is not theirs to have.\n\nThe captain tells them that you're full of shit and to charge, but none follow his orders. Eventually, the captain is forced to turn back, heading after his men who are now in retreat.\n\nThe supposed cannibal walks up, scratching their head.%SPEECH_ON%Bonemeal for breakfast?%SPEECH_OFF%A crackle of laughter rips through the company and soon a chant of 'don't eat me!' is to be had."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_12.png[/img]Вы шагаете прямо к капитану и останавливаетесь на полпути между своими людьми и его. Упершись кулаками в бока, вы окликаете законников капитана и спрашиваете, знают ли они, что за имя — %companyname%. Вы видите, как несколько всадников приподнимаются в сёдлах и, опираясь руками на луки, пристально разглядывают ваше знамя. Они поспешно садятся обратно, и по их боевому строю туда-сюда пробегает приглушённый шёпот.\n\nОдин человек кричит, правда ли, что вы отрезаете носы тем, кого убиваете. Это неправда, но разубеждать их вы не спешите. Другой спрашивает, служит ли у вас в строю %randombrother% — тот самый, что носит ожерелье из ушей и завтракает костной мукой. Вы сдерживаете смешок и лишь киваете в ответ. Разумеется, слухи берут верх над вашими противниками, и они начинают кричать, что это не их бой.\n\nКапитан говорит, что вы несёте полную чушь, и приказывает атаковать, но никто не слушается. В конце концов капитану приходится развернуться и поскакать вслед за своими людьми, которые уже отступают.\n\nМнимый людоед подходит, почесывая затылок.%SPEECH_ON%Костной мукой на завтрак?%SPEECH_OFF%По отряду прокатывается взрыв хохота, и вскоре все уже скандируют: 'Не ешь меня!'"
     }
     // FILE: mod_legends\hooks\events\events\lend_men_to_build_event.nut
     // context: lend_men_to_build_event.o.create.s.Options[1].Text
     {
         en = "Alright, I can spare a hand or few."
-        ru = ""
+        ru = "Ладно, могу выделить пару лишних рук."
     }
     // context: lend_men_to_build_event.o.create.s.Options[0].Text
     {
         en = "Don't get too used to this kind of work, mercenaries."
-        ru = ""
+        ru = "Не привыкайте к такой работе, наёмники."
     }
     // context: lend_men_to_build_event.o.create.s.start.::World.FactionManager.getFaction(_event.m.Town.getFactions()[0]).addPlayerRelation()
     {
         en = "You lend some help to build a mill"
-        ru = ""
+        ru = "Вы помогли построить мельницу"
     }
     // context: lend_men_to_build_event.o.create.s.start.bro.improveMood()
     {
         en = "Helped build a mill"
-        ru = ""
+        ru = "Помог построить мельницу"
     }
     // context: lend_men_to_build_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]You agree to help the man. Unfortunately, it appears as though he didn't plan things out too well. The rooftop collapses the second one of your 'laborers' steps foot on it, sending them through a sinkhole of shingles. Another mercenary hammers a nail into place only for the wooden support to splinter right in two, catching them in the face with shards of wood. Loose bricks find freedom, wet mud has them slipping, and all manner of workplace hazards ends the whole project in disaster.\n\n The local man apologizes profusely in between biting his nails and wondering how he's going to deal with the baron. Snapping his fingers, he exclaims that he'll just pay him the crowns."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_79.png[/img]Вы соглашаетесь помочь бедолаге. К несчастью, похоже, он всё продумал из рук вон плохо. Кровля обрушивается в ту же секунду, как один из ваших 'работников' ступает на неё, и он проваливается в дыру, полную щепок. Другой наёмник вбивает гвоздь, но деревянная опора раскалывается пополам и осыпает его лицо осколками. Кирпичи вырываются на волю, мокрая грязь так и норовит подставить ногу, а всевозможные опасности на стройке довершают дело, превращая его в сущий катаклизм.\n\n Местный житель рассыпается в извинениях, покусывая ногти и гадая, как ему теперь разобраться с бароном. Он щёлкает пальцами и восклицает, что просто заплатит ему кронами."
     }
     // context: lend_men_to_build_event.o.create.s.start.bro.worsenMood()
     {
         en = "Helped build a mill without getting paid"
-        ru = ""
+        ru = "Помог построить мельницу, не получив платы"
     }
     // FILE: mod_legends\hooks\events\events\location\abandoned_village_enter_event.nut
     // context: abandoned_village_enter_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -53458,451 +53436,451 @@ local pairs = [
     // context: mason_vs_thief_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]%mason% the mason is stoking the campfire with %thief% standing nearby. The thief is mulling a question over.%SPEECH_ON%Hmm, what was the hardest to break into? Well, vaults were the easiest, let's get that out of the way first. I once stole so much from a vault that they tried to hang the locksmith for being so easily defeated by a common thief. They couldn't find the locksmith, for you see I'm no common thief, for the locksmith was me. Ha-ha! To answer your question, a tower is the hardest to break into, especially a tower standing alone.%SPEECH_OFF%Sitting back on their laurels, the mason nods.%SPEECH_ON%Aye, thought you might say so. Towers be built for prisoners of import or items of peculiar fancy. Little more than cages in the sky for creatures with no wings. But one time, a prisoner, some notorious fish thief, did manage an escape. He spent years upon years pulling out strands of his own hair and tying them together until the 'rope' was long enough for him to throw it out and climb down. They caught him a day later, unfortunately. He did the same trick again a few years later, but that time he roped it half-as-long and simply hanged himself instead.%SPEECH_OFF%%thief% laughs.%SPEECH_ON%That's interesting and all, but I'm a true thief, mason, not a mere robber of fishmongers. My question is how do I get -into- the tower.%SPEECH_OFF%The mason nods.%SPEECH_ON%Simple. Commit a... herring offense.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img]%mason% каменщик ворошит лагерный костёр, а рядом стоит %thief%. Вор обдумывает вопрос.%SPEECH_ON%Хм, что было труднее всего обнести? Ну, хранилища — проще всего, с этого и начнём. Однажды я вынес из хранилища столько, что они хотели повесить слесаря за то, что его так легко одолел обычный вор. Но слесаря так и не нашли, ведь видишь ли, я не обычный вор: слесарем был я сам. Ха-ха! А если ответить на твой вопрос, труднее всего забраться в башню, особенно в одинокую.%SPEECH_OFF%Каменщик самодовольно откидывается и кивает.%SPEECH_ON%Ага, так я и думал. Башни строят для важных узников или для всяких диковинных прихотей. Всего лишь клетки в небе для тварей без крыльев. Но однажды одному узнику — какому-то печально известному вору рыбы — всё же удалось сбежать. Он годами выдёргивал пряди из собственных волос и связывал их вместе, пока 'верёвка' не стала достаточно длинной, чтобы выбросить её наружу и спуститься. К сожалению, его поймали на следующий день. Через несколько лет он повторил тот же трюк, но на сей раз сделал верёвку вдвое короче и просто повесился на ней.%SPEECH_OFF%%thief% смеётся.%SPEECH_ON%Всё это, конечно, интересно, но я настоящий вор, каменщик, а не какой-то грабитель рыбных лавок. Я спрашиваю, как мне попасть -внутрь- башни.%SPEECH_OFF%Каменщик кивает.%SPEECH_ON%Всё просто. Соверши... селёдочное преступление.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\master_no_use_apprentice_event.nut
     // context: master_no_use_apprentice_event.o.create.s.Text
     {
         en = "%townImage% While walking about %townname%, you run into an old man dragging a youthful %person_dude% by the ear.%SPEECH_ON%You want to be a master, it takes time! Blood! Sweat! Tears if yer of the cryin' sort and there's no shame in that if ya are. Here, look! A sellsword! If you want to fight so bad, why not go to him?%SPEECH_OFF%You hold your hands out and ask for an explanation before getting offloaded some annoying git. The elderly man calms himself and lets the kid's ear go.%SPEECH_ON%Aye, I suppose you are owed more of an explanation. I'm the fencing master of this town, but I teach discipline and patience before anyone so much can touch a sword! And this damned student of mine has neither! So I told %them_dude%, if you want to fight so bad, get the hell out!%SPEECH_OFF%You look at the kid. %They're_dude% got a fresh face, but there is in fact some impatient eagerness in %their_dude% eyes. You ask %them_dude% if what the swordmaster says is true. The kid nods.%SPEECH_ON%Yessir. And I'd be more than happy to fight for you, too.%SPEECH_OFF%"
-        ru = ""
+        ru = "%townImage% Прогуливаясь по %townname%, вы натыкаетесь на старика, который тащит за ухо юного парня.%SPEECH_ON%Чтобы стать мастером, нужно время! Кровь! Пот, и слёзы, коли ты из плаксивых, и в том нет позора. Глядите-ка! Наёмник! Если так уж хочется драться, почему бы тебе не пойти к нему?%SPEECH_OFF%Вы выставляете руки вперёд и просите объяснений, прежде чем вам подсунут какого-нибудь надоедливого юнца. Старик успокаивается и отпускает ухо парня.%SPEECH_ON%Да, пожалуй, я должен объяснить подробнее. Я — учитель фехтования в этом городе, но прежде чем кто-либо коснётся меча, я учу дисциплине и терпению! А у этого окаянного ученика нет ни того, ни другого! Вот я и сказал ему: раз так рвёшься драться, так катись отсюда к чертям!%SPEECH_OFF%Вы смотрите на парня. Лицо у него свежее, но в глазах и впрямь нетерпеливая жажда. Вы спрашиваете, правду ли говорит учитель фехтования. Парень кивает.%SPEECH_ON%Так точно, сэр. И я был бы рад сражаться за вас.%SPEECH_OFF%"
     }
     // context: master_no_use_apprentice_event.o.create.s.Options[0].Text
     {
         en = "Alright, we'll take %them_dude%."
-        ru = ""
+        ru = "Ладно, берём его."
     }
     // context: master_no_use_apprentice_event.o.create.s.Options[1].Text
     {
         en = "No, thanks. %They're_dude% all yours."
-        ru = ""
+        ru = "Нет, спасибо. Он твой."
     }
     // context: master_no_use_apprentice_event.o.create.s.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "An impatient student of a Swordmaster, %name% didn't have the mental aptitude to stick with the trials and tribulations of becoming a master of the blade %themselves%. But what %they% lacks in mental fortitude %they% more than makes up for in effort. You 'hired' %them% simply by taking %them% off the old man's hands."
-        ru = ""
+        ru = "Нетерпеливый ученик мастера клинка, %name% не обладал душевной стойкостью, чтобы выдержать испытания и тяготы на пути к званию мастера клинка. Зато недостаток твёрдости характера он с лихвой восполняет усердием. Вы 'наняли' его, просто забрав с рук старика."
     }
     // FILE: mod_legends\hooks\events\events\melon_thief_event.nut
     // context: melon_thief_event.o.create.s.start._event.m.Dude.setTitle()
     {
         en = "the Melon Mugger"
-        ru = ""
+        ru = "Дынный грабитель"
     }
     // context: melon_thief_event.o.create.s.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "%name% is just a regular melon thief - is what you tell people who ask."
-        ru = ""
+        ru = "%name% — обычный похититель дынь. Так вы говорите всем, кто спрашивает."
     }
     // context: melon_thief_event.o.create.s.start._event.m.Dude.improveMood()
     {
         en = "Satisfied his needs with a melon"
-        ru = ""
+        ru = "Удовлетворил свои потребности дыней"
     }
     // context: melon_thief_event.o.create.s.start._event.m.Dude.worsenMood()
     {
         en = "Almost got tarred and feathered"
-        ru = ""
+        ru = "Чуть не вываляли в смоле и перьях"
     }
     // FILE: mod_legends\hooks\events\events\minstrel_outsmarts_gambler_event.nut
     // context: minstrel_outsmarts_gambler_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img] %gambler%, the mercenary with a gambling problem, has apparently gone around camp asking folk to play a game of horseshoes - with a few crowns on the line, of course. It appears that %minstrel%, the wily minstrel, has obliged and taken the bet. The musician claims to be pretty good at the game to which the gambler claims to be the best. \n\n The two heave horseshoes until their arms tire and the sun wanes. Nobody is the winner as the game can't move off of a tie. After another indecisive round, %minstrel% calls for a double-or-nothing round if they go left-handed. %gambler% agrees and goes first, throwing three horseshoes. The first two go haywire, but the third manages to spin around the ring. The gambler grins and wishes the minstrel good luck. %minstrel% nods and rolls up their sleeves, sticks out their tongue out and slims the eyes, lining up the shot. The minstrel's feet do a little tap-dance and just before throwing looks back and says,%SPEECH_ON%I should probably let you know that I *am* left-handed.%SPEECH_OFF%Without even looking forward, the minstrel lets loose a horseshoe. The throw is perfect, landing dead center about the stake, and the next two are tossed so quickly and so seamlessly that anybody watching erupts in hooting laughter. The gambler's mouth can only drop in disbelief."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img] %gambler%, наёмник с пагубным пристрастием к азартным играм, по-видимому, обошёл весь лагерь, зазывая людей сыграть в подковы — разумеется, на несколько крон. Похоже, %minstrel%, хитрый менестрель, согласился и принял ставку. Музыкант утверждает, что весьма хорош в этой игре, а игрок — что лучшего не сыскать. \n\n Оба мечут подковы, пока не устают руки и солнце не начинает клониться к закату. Победитель так и не определяется: игра никак не может выйти из ничьей. После ещё одного безрезультатного раунда %minstrel% предлагает сыграть 'удвоить или ничего', но левой рукой. %gambler% соглашается и бросает первым — три подковы. Первые две летят куда угодно, но третья всё же обхватывает колышек. Игрок ухмыляется и желает менестрелю удачи. %minstrel% кивает, закатывает рукава, высовывает язык и щурится, прицеливаясь. Его ноги отбивают короткую чечётку, и перед самым броском он оглядывается и говорит:%SPEECH_ON%Пожалуй, стоит предупредить: я ведь *левша*.%SPEECH_OFF%Даже не глядя вперёд, менестрель отпускает подкову. Бросок безупречен: она ложится точно вокруг колышка, а следующие две летят так быстро и слаженно, что все зрители взрываются улюлюканьем и хохотом. У игрока просто отвисает челюсть от недоверия."
     }
     // FILE: mod_legends\hooks\events\events\minstrel_regals_refugee_event.nut
     // context: minstrel_regals_refugee_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img] The company sits around a fire when %minstrel% the minstrel notices the refugee, %refugee%, sitting solemnly alone. Within but a moment, the minstrel is up, standing high on a stump, and waving arms wide.%SPEECH_ON%Lo', the town of %refugee% was small, its place quaint, and its food, well, a little on the 'eh' side. But ho'! Were its people big! For here sits amongst our company one of its kin, the world after their spirit, death on their heels, yet here they be, and we've but only thanks - and crowns! - to offer! Such is the price of this company, and such we are willing to give.%SPEECH_OFF%The minstrel sits back down and bows to the refugee. All of the %companyname% stands up and cheers, bringing a rare smile to %refugee%'s face."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img] Отряд сидит у костра, и тут %minstrel% замечает беженца — %refugee%, — который сидит в одиночестве с торжественным видом. Мгновение спустя менестрель уже вскочил, встал повыше на пень и широко раскинул руки.%SPEECH_ON%Глядите: город %refugee% был мал, местечко — живописно, а еда, ну... так себе. Но как же велики были его люди! Ведь здесь, среди нашего отряда, сидит один из его родни: мир охотится за его душой, смерть идёт по пятам, а он всё равно здесь — и всё, что мы можем предложить, это благодарность... и кроны! Такова цена этого отряда, и мы готовы её заплатить.%SPEECH_OFF%Менестрель садится и кланяется беженцу. Все из %companyname% встают и ликуют, и на лице %refugee% появляется редкая улыбка."
     }
     // FILE: mod_legends\hooks\events\events\minstrel_teases_deserter_event.nut
     // context: minstrel_teases_deserter_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img] As the campfire crackles, %minstrel% the minstrel gets up and stands high on a stump. Beating their chest and pointing to %deserter%.%SPEECH_ON%Yo, yee man of such fleeting feet, feet that flee before you've been beat! The deserter! Oh, the deserter! A dessert for the deserter! His courage he did curdle, his honor he did hurdle, his manliness he did murder! The deserter!%SPEECH_OFF%In one swift motion the minstrel claps hands and drops back down onto the seat. %minstrel%'s only there for a moment before %deserter%'s hands are around their neck. The company is an uproar, stuck somewhere between separating the two and succumbing to fits of manic laughter."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img] Пока потрескивает костёр, %minstrel% встаёт и взбирается на пень. Бьёт себя в грудь и указывает на %deserter%.%SPEECH_ON%Эй ты, человек столь быстрых ног, ног, что бегут, не дождавшись побоев! Дезертир! О, дезертир! Десерт для дезертира! Отвага его скисла, честь его дала дёру, а мужество его померло! Дезертир!%SPEECH_OFF%Одним быстрым движением менестрель хлопает в ладоши и плюхается обратно на место. Не проходит и мгновения, как руки %deserter% уже сжимаются на его шее. Отряд в смятении: одни бросаются разнимать, другие корчатся от приступов истерического хохота."
     }
     // FILE: mod_legends\hooks\events\events\minstrel_writes_song_event.nut
     // context: minstrel_writes_song_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]{%minstrel% the minstrel picks up a lute. You've no clue where the instrument came from, but within a few strokes it has drawn the attention of the rest of the company. The mercenary's head picks up, eyes closed, and begins to sing.%SPEECH_ON%I... -strum- joined a band of mercenaries, my coffers all gone... -strum-... they wanted a fighter, but all I had were songs. The end.%SPEECH_OFF%The company laughs as the fool throws the lute over his shoulder. | %minstrel% the minstrel produces a lute seeming out of thin air like a magician would a rabbit, gives it a practiced strum, then breaks into song.%SPEECH_ON%There once was a monster that terrorized fair Riggabong... -strum-... They called it, if I recall, a real problem... -strum strum-...\n\nThis beast could only feast on the ladies, but just the virgins oh yeah it had great taste!...-plucky strum-... but obviously that was not, for man or woman, a desired fate!...-sketchy strum, a new one-...\n\n So they hired Sir Galicock, the greatest sword-swinger in the land...-playful strum-...and so he went door to door, and vanquished every virgin a good swordsman can!...-a lingering, sad strum-... and the monster starved to death. The end.%SPEECH_OFF% | As a fire crackles and the men begin to get weary eyed in front of its flame, %minstrel% the minstrel clears their throat in a manner best described as 'everybody listen.' Standing up, too, and raising a hand as though it carried a glass with which to toast.%SPEECH_ON%Aye, you are some of the finest men I've ever met. I say that because I never knew my father and I spent all my years with the womenfolk.%SPEECH_OFF%He stares longingly into the distance.%SPEECH_ON%Damn, have I been with a lot of women.%SPEECH_OFF%And then he sits down. A moment of silence lingers in the air before it's broken with uproarious laughter. | %minstrel% the minstrel is looking for a lute. Upon not to being able to find it, they resort to an 'air lute' instead, plucking playfully with a thumb.%SPEECH_ON%Hold on, that didn't sound quite right, lemme tune it.%SPEECH_OFF%Raising a hand and twisting his finger, then goes for another strum.%SPEECH_ON%The hell? That was worse than the first. Just a sec, I'll get it, I promise.%SPEECH_OFF%He tries again, but apparently this 'strum' wasn't any good either.%SPEECH_ON%To hell with this piece of shite!%SPEECH_OFF%The minstrel jumps to their feet and repeatedly smashes the invisible lute against the ground before heaving it into the tall grass. He sweeps the sweat from his brow.%SPEECH_ON%You were right, dear father, I should have been a blacksmith.%SPEECH_OFF%And then %minstrel% storms off, confused laughter from the company crackling behind him. | While throwing dirt into the fire, %minstrel% the minstrel begins to speak, to whom nobody can be sure.%SPEECH_ON%The old gods said let there be light, did they not? 'Tis the first thing they did, so clearly light must be important.%SPEECH_OFF%He picks up a piece of dirt and seems to analyze it.%SPEECH_ON%So why is there so much pleasure to be found where a woman is darkest?%SPEECH_OFF%The initially confused onlookers burst into laughter. | %minstrel% the minstrel stands up and clacks their boots together.%SPEECH_ON%Shall I show you fools how to dance?%SPEECH_OFF%A few men look up and shake their heads.%SPEECH_ON%Oh come on. It's simple. Watch.%SPEECH_OFF%The minstrel raises a leg, it goes into an angle no human's leg should before planting back on the ground. %minstrel% twirls, arms up high. Then fans both arms out as if to fly. It's actually quite beautiful, though you'd never admit as much to any living soul. You watch as the minstrel continues, leaning forward when suddenly rips a horrendous fart right into %otherbrother%'s face.\n\n %minstrel% straightens up in an instant, as though the gas had fixed a bad back and then sought the immediate use of it.%SPEECH_ON%I, uh... well, that's all folks! So hopefully you got the moves down pat!%SPEECH_OFF% %minstrel% runs off, a particularly slighted and smelly man on his heels. The rest of the men bowl over with laughter.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img]{%minstrel% берёт лютню. Откуда взялся инструмент, вы понятия не имеете, но уже через несколько переборов он приковывает внимание всего отряда. Менестрель поднимает голову, закрывает глаза и начинает петь.%SPEECH_ON%Я... -бренчание- примкнул к ватаге наёмников, а сундук мой опустел... -бренчание-... им нужен был боец, а у меня были только песни. Конец.%SPEECH_OFF%Отряд смеётся, а дуралей закидывает лютню за плечо. | %minstrel% извлекает лютню, словно фокусник кролика из воздуха, сноровисто бряцает по струнам и запевает.%SPEECH_ON%Жил-был на свете монстр, что наводил страх на славный Риггабонг... -бренчание-... Звали его, коль память не врёт, сущей напастью... -бренчание-бренчание-...\n\nЭтот зверь лакомился только дамами, но лишь девицами — о да, у него был отменный вкус!... -бойкое бренчание-... а такая участь, ясное дело, не прельщала ни мужчин, ни женщин!... -сбивчивое бренчание, уже другое-...\n\n И наняли они сэра Галикока, лучшего мастака меча на всю округу... -игривое бренчание-... и пошёл он от двери к двери и одолел всех девственниц, каких только под силу одолеть доброму мечнику!... -долгое, печальное бренчание-... и монстр помер с голоду. Конец.%SPEECH_OFF% | Пока костёр потрескивает и взгляды людей у огня начинают сонно тяжелеть, %minstrel% прокашливается так, что это лучше всего описать словами 'все слушают'. Он тоже встаёт и поднимает руку, словно держит бокал для тоста.%SPEECH_ON%Да, вы — одни из лучших людей, каких я когда-либо встречал. Говорю так, потому что отца своего я не знал и все годы провёл среди женщин.%SPEECH_OFF%Он задумчиво смотрит вдаль.%SPEECH_ON%Чёрт возьми, сколько же женщин у меня было.%SPEECH_OFF%И садится. В воздухе повисает миг тишины, а затем его разрывает оглушительный хохот. | %minstrel% ищет лютню. Не найдя инструмента, он пускает в ход 'воздушную лютню' и игриво перебирает струны большим пальцем.%SPEECH_ON%Погодите, что-то не так звучит, дайте настрою.%SPEECH_OFF%Он поднимает руку, крутит пальцем и делает ещё один перебор.%SPEECH_ON%Какого чёрта? Этот ещё хуже первого. Секунду, сейчас получится, обещаю.%SPEECH_OFF%Он пробует снова, но, видимо, и этот 'перебор' никуда не годится.%SPEECH_ON%Да пропади оно пропадом, это дерьмо!%SPEECH_OFF%Менестрель вскакивает и несколько раз колошматит невидимую лютню об землю, а потом швыряет её в высокую траву. Он стирает пот со лба.%SPEECH_ON%Ты был прав, дорогой отец, лучше бы я пошёл в кузнецы.%SPEECH_OFF%И %minstrel% уходит прочь, а вслед ему трещит растерянный смех отряда. | Подбрасывая землю в костёр, %minstrel% начинает говорить — к кому, никто не может сказать наверняка.%SPEECH_ON%Старые боги сказали: да будет свет, так? Это первое, что они сотворили, значит, свет явно важен.%SPEECH_OFF%Он подбирает комок земли и словно бы разглядывает его.%SPEECH_ON%Так отчего же столько наслаждения таится там, где женщина темнее всего?%SPEECH_OFF%Сначала озадаченные слушатели покатываются со смеху. | %minstrel% встаёт и щёлкает каблуками сапог.%SPEECH_ON%Может, показать вам, болванам, как танцуют?%SPEECH_OFF%Несколько человек поднимают глаза и качают головами.%SPEECH_ON%Ну же. Это просто. Смотрите.%SPEECH_OFF%Менестрель задирает ногу, которая выгибается под углом, невозможным для человеческой ноги, а затем опускает её на землю. %minstrel% кружится, вскинув руки. Потом разводит обе руки в стороны, словно собирается взлететь. Это, вообще-то, довольно красиво, хотя вы ни за что не признаетесь в этом ни одной живой душе. Вы смотрите, как менестрель продолжает, наклоняется вперёд, и вдруг с оглушительным треском выдаёт чудовищный пук прямо в лицо %otherbrother%.\n\n %minstrel% мгновенно выпрямляется, будто газы вылечили ему больную спину и он решил немедленно этим воспользоваться.%SPEECH_ON%Я, э-э... ну, вот и всё, народ! Надеюсь, вы уяснили движения как следует!%SPEECH_OFF% %minstrel% убегает, а за ним по пятам несётся особенно оскорблённый и дурно пахнущий мужчина. Остальные покатываются со смеху.}"
     }
     // FILE: mod_legends\hooks\events\events\monk_vs_monk_event.nut
     // context: monk_vs_monk_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img] Ah, the campfire is brimming with talk and chatter. The mercenaries are enjoying some beer and food when rather suddenly the shouts of two in particular get everyone else to quiet down, not because they yell louder than the rest, but because it's rather out of character for the both of them: the holy folk %monk1% and %monk2% are screaming-deep in a theological debate.\n\nYou've not the education to understand the intricacies nor complexities of what they are arguing, but you do understand that getting into another person's face and pointing furiously, or at a holy book, is probably asking for trouble one way or another."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img] Ах, костёр так и кипит разговорами и болтовнёй. Наёмники потягивают пиво и едят, когда внезапно крики двоих из них заставляют остальных замолчать — и не потому, что эти двое громче всех, а потому, что это совсем на них не похоже: благочестивые %monk1% и %monk2% уже криком кричат, увязнув в богословском споре.\n\nВы не настолько образованны, чтобы понять все тонкости и хитросплетения их доводов, но понимаете: когда лезешь человеку в лицо и яростно тычешь пальцем — в него или в священную книгу — это, скорее всего, не доведёт до добра."
     }
     // context: monk_vs_monk_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img] For a moment, you think to stop the debate before it gets out of hand and into fists, but then you remember that this isn't the first time you've seen two holy men exchanging rather heatedly. It's just what they do. So you decide to let them hash it out. In time, their voices lower in volume, and their faces lower together into a book. They quietly peruse it, bumping heads as they draw their eyes over the pages. Finally, %monk1% raises up, pointing to some sentence.%SPEECH_ON%There! Right there! 'Man from mud', not 'man from blood'. Man can't be from blood, he is blood! Man can't be from himself, see? Now does it make sense?%SPEECH_OFF%Scratching his chin, %monk2% nods, but then wonders aloud.%SPEECH_ON%What if...%SPEECH_OFF%Before the thought is finished %monk1% slaps the book closed with hands thrown into the air."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img] На миг вам хочется остановить спор, пока он не вышел из-под контроля и не дошёл до кулаков, но потом вы вспоминаете, что не впервые видите, как двое святош горячо препираются. Просто они так делают. Поэтому вы решаете дать им выяснить всё самим. Со временем их голоса стихают, а головы склоняются вместе над книгой. Они тихо листают её, стукаясь лбами, пока водят глазами по страницам. Наконец %monk1% выпрямляется и указывает на какую-то строку.%SPEECH_ON%Вот! Вот здесь! 'Человек из глины', а не 'человек из крови'. Человек не может быть из крови — он и есть кровь! Человек не может быть из самого себя, понимаешь? Теперь дошло?%SPEECH_OFF%Почесав подбородок, %monk2% кивает, но затем задумчиво произносит:%SPEECH_ON%А что, если...%SPEECH_OFF%Не успевает он закончить мысль, как %monk1% с хлопком закрывает книгу и вскидывает руки в воздух."
     }
     // context: monk_vs_monk_event.o.create.s.Options[0].Text
     {
         en = "The holy avert another crisis."
-        ru = ""
+        ru = "Святоши предотвращают очередной кризис."
     }
     // context: monk_vs_monk_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]Now, this isn't the first time you've seen two religious types squabbling. The last time it happened the debaters hashed it out right quick. So naturally you think these two will do the same. Alas, it isn't to be. Their voices grow louder and louder. You never knew the pious could be so sharp-tongued. Fierceness and lewdness don't even begin to describe the insults being thrown back and forth. It isn't but a few seconds later that they are on the ground, wrestling and punching until you order %otherguy% to put an end to it.\n\nThe company of sellswords and their bloody daywork, it seems, have left a mark on the once peaceful demeanor of the two."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]И это не первый раз, когда вы видите, как двое святош переругиваются. В прошлый раз спорщики быстро всё уладили. Поэтому вы, естественно, думаете, что эти двое сделают так же. Увы, не сбыться. Их голоса звучат всё громче. Вы и не подозревали, что благочестивые люди могут быть такими злыми на язык. Ярость и пошлость — даже это не до конца описывает оскорбления, которыми они осыпают друг друга. Не проходит и нескольких секунд, как они уже валяются на земле, борются и молотят друг друга кулаками, пока вы не приказываете %otherguy% прекратить это.\n\nПохоже, отряд наёмников и их кровавые будни наложили отпечаток на некогда мирный нрав обоих."
     }
     // context: monk_vs_monk_event.o.create.s.start.List.push().text
     {
         // text = _event.m.Monk1.getName() + " and " + _event.m.Monk2.getName() + " grow distant"
         mode = "pattern"
-        en = "<_event.m.Monk1.getName()> and <_event.m.Monk2.getName()> grow distant"
-        ru = ""
+        en = "<monk1:str> and <monk2:str> grow distant"
+        ru = "<monk1> и <monk2> отдаляются друг от друга"
     }
     // context: monk_vs_monk_event.o.create.s.start._event.m.Monk1.worsenMood()
     {
         en = "Lost composure and resorted to violence"
-        ru = ""
+        ru = "Потерял самообладание и пустил в ход силу"
     }
     // context: monk_vs_monk_event.o.create.s.start.List.push().text
     {
         // text = _event.m.Monk1.getName() + " suffers light wounds"
         mode = "pattern"
-        en = "<_event.m.Monk1.getName()> suffers light wounds"
-        ru = ""
+        en = "<monk1:str> suffers light wounds"
+        ru = "<monk1> получает лёгкие ранения"
     }
     // context: monk_vs_monk_event.o.create.s.start.List.push().text
     {
         // text = _event.m.Monk1.getName() + " suffers " + injury.getNameOnly()
         mode = "pattern"
-        en = "<_event.m.Monk1.getName()> suffers <injury.getNameOnly()>"
-        ru = ""
+        en = "<monk1:str> suffers <injury:str>"
+        ru = "<monk1> получает травму: <injury>"
     }
     // FILE: mod_legends\hooks\events\events\more_action_event.nut
     // context: more_action_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]You're sitting in your tent enjoying the peace and quiet which, like some increasable quantity, seemingly has accrued in such a way that each day is more enjoyable than the last. Suddenly, %combatbro1% and %combatbro2% enter. They demand you have a talk. You oblige, fanning your hands across your table and inviting them to sit. They do and quickly state that it has been a long while since they last saw combat. Taken aback, you quite literally lean back in your chair.%SPEECH_ON%Isn't that a good thing?%SPEECH_OFF%%combatbro1%'s head shakes and cuts a determined hand through the air.%SPEECH_ON%No. We were hired to fight, and fighting is what we want. We want battles, we want carnage, and we want the glory that comes with both.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Вы сидите в своей палатке и наслаждаетесь покоем и тишиной, которые, словно некая приумножающаяся величина, накопились так, что каждый день приятнее предыдущего. Вдруг в палатку входят %combatbro1% и %combatbro2%. Они требуют поговорить. Вы соглашаетесь, разводите руками над столом и приглашаете сесть. Они усаживаются и сразу заявляют, что давно уже не были в бою. Ошеломлённый, вы буквально откидываетесь на спинку стула.%SPEECH_ON%Разве это не хорошо?%SPEECH_OFF%%combatbro1% качает головой и решительно рассекает рукой воздух.%SPEECH_ON%Нет. Нас наняли сражаться, и сражаться — это то, чего мы хотим. Мы хотим битв, мы хотим кровавой бойни и хотим славы, которая приходит с ними обеими.%SPEECH_OFF%"
     }
     // context: more_action_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]You nod.%SPEECH_ON%I understand. You are two battle-earnest mercenaries. You even remind me of myself though, with your skills, I can assure you that only I come out looking better by such a comparison. You are fine warriors, but is it not true that you will be paid the same regardless of this battle or that? Why be so worried about battles? They will come. I've not paid you to sit. I've paid you to be ready to stand.%SPEECH_OFF%The mercenaries exchange a glance and then shrug and nod. They stand up in unison.%SPEECH_ON%You are right, sir. And, when the time comes, we will be ready to stand and fight for you!%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Вы киваете.%SPEECH_ON%Понимаю. Вы двое — наёмники, жаждущие битвы. Вы даже напоминаете мне меня самого, хотя, с вашими-то навыками, уверяю: от такого сравнения в выигрыше остаюсь только я. Вы славные воины, но разве вам не заплатят одинаково — что за этот бой, что за тот? К чему так тревожиться о битвах? Они придут. Я плачу вам не за то, чтобы вы сидели сложа руки. Я плачу за то, чтобы вы были готовы встать в строй.%SPEECH_OFF%Наёмники переглядываются, затем пожимают плечами и кивают. Они встают одновременно.%SPEECH_ON%Вы правы, сэр. И когда придёт время, мы встанем и сразимся за вас!%SPEECH_OFF%"
     }
     // context: more_action_event.o.create.s.Options[0].Text
     {
         en = "Good to have the company burn for battle like this."
-        ru = ""
+        ru = "Хорошо, когда отряд так рвётся в бой."
     }
     // context: more_action_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]You try and explain to the mercenaries that, regardless of whether or not they're fighting, they are going to be getting paid. But money is not their primary concern. They truly wish to fight and you words have little effect on their rather earnest attitudes."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Вы пытаетесь объяснить наёмникам, что плату они получат в любом случае — будут они сражаться или нет. Но деньги заботят их не в первую очередь. Они и вправду хотят драться, и ваши слова мало действуют на их довольно пылкий настрой."
     }
     // context: more_action_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]You stand up and flatten your knuckles on the table.%SPEECH_ON%Is it fighting you want?%SPEECH_OFF%The mercenaries exchange a glance then quickly nod at you.%SPEECH_ON%Then it is fighting you shall have! Fear not the sheathed sword, mercenaries. I will find you a good battle in due time!%SPEECH_OFF%Rising to their feet, the mercenaries shake your hand. They thank you as they leave the tent. Once they're gone, you go to your maps and look for the nearest ass to kick."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Вы встаёте и опираетесь костяшками пальцев о стол.%SPEECH_ON%Драк вам хочется?%SPEECH_OFF%Наёмники переглядываются и торопливо кивают.%SPEECH_ON%Что ж, драки вы получите! Не бойтесь меча в ножнах, наёмники. В своё время я найду вам славную битву!%SPEECH_OFF%Они поднимаются и жмут вам руку. Благодарят и выходят из палатки. Едва они уходят, вы склоняетесь над картами в поисках, кому бы поскорее надрать задницу."
     }
     // FILE: mod_legends\hooks\events\events\more_men_event.nut
     // context: more_men_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]The entire company - a motley little crew if you say so yourself - enters your tent all at once. A troupe of sellswords appearing in such a fashion is not the friendliest of sights and so for a split-second you think to reach for your sword. But then you notice that none of them have their weapons out nor do they carry the faces of mercenaries about to commit a murder. While they don't seem to be forming a mutiny to take your head, you keep the thought in mind nonetheless.\n\n You are only further relieved when they don't immediately start talking, instead waiting for your words to come first. This is a show of respect, and so the thought of reaching for your sword grows more distant. Crossing your arms over the table, you ask them what is on their minds.\n\n They explain that the company is too thin. Everywhere they go there is danger and they are now concerned that every new battle shall be their last. Finally, they state their wants outright: if they are going to survive, they're going to need more sellswords by their side."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Весь отряд — пёстрая ватага, как вы сами изволите выражаться — разом входит в вашу палатку. Появление такого количества наёмников разом не самое дружелюбное зрелище, и на миг вам хочется схватиться за меч. Но затем вы замечаете, что оружие у них не обнажено и на лицах нет выражения людей, готовых вот-вот совершить убийство. Хотя на бунт ради вашей головы это не похоже, вы всё же держите эту мысль в уме.\n\n Вы вздыхаете ещё с большим облегчением, когда они не начинают говорить сразу, а ждут ваших слов. Это знак уважения, и мысли о мече отступают ещё дальше. Скрестив руки над столом, вы спрашиваете, что у них на уме.\n\n Они объясняют, что отряд слишком мал. Куда ни пойди — везде опасность, и теперь они боятся, что каждый новый бой станет для них последним. Наконец они прямо излагают своё желание: чтобы выжить, им нужно больше наёмников рядом."
     }
     // context: more_men_event.o.create.s.Options.Text
     {
         en = "I'd hire more if only we could afford it."
-        ru = ""
+        ru = "Я бы нанял больше, если бы мы могли себе это позволить."
     }
     // context: more_men_event.o.create.s.Options.Text
     {
         en = "We'll reinforce the company with new recruits soon - you have my word."
-        ru = ""
+        ru = "Скоро мы пополним отряд новобранцами — даю слово."
     }
     // context: more_men_event.o.create.s.Options.Text
     {
         en = "There is no need to hire more, we're doing fine this way."
-        ru = ""
+        ru = "Незачем нанимать ещё, нам и так хорошо."
     }
     // context: more_men_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]You immediately stand up and rap the table with your knuckles.%SPEECH_ON%The best of minds truly must think alike for I have already set aside some crowns for hiring new comrades!%SPEECH_OFF%The anxious, almost sad faces on the mercenaries slowly begin to change. They smile and nod and say things like 'alright' and 'that's good.' When they turn to leave, you notice they've got daggers sheathed behind their backs."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Вы тут же встаёте и стучите костяшками по столу.%SPEECH_ON%Воистину великие умы мыслят одинаково, ведь я уже отложил несколько крон на наём новых товарищей!%SPEECH_OFF%Тревожные, почти печальные лица наёмников мало-помалу меняются. Они улыбаются, кивают и говорят что-то вроде 'ладно' и 'вот и славно'. Когда они поворачиваются уходить, вы замечаете у них за спиной кинжалы в ножнах."
     }
     // context: more_men_event.o.create.s.Options[0].Text
     {
         en = "Time to hire new recruits."
-        ru = ""
+        ru = "Пора нанять новобранцев."
     }
     // context: more_men_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]Unfortunately, you just don't agree.%SPEECH_ON%You are some of the finest soldiers I've ever seen. I don't think you have anything to fear. Our enemies fear for their own lives when they see you!%SPEECH_OFF%But your words don't go over well. One mercanary leans forward with an arm behind his back, but another claps a hand on the shoulder and quickly shakes their head. They only looks at you and say.%SPEECH_ON%This is most concerning news, sir, but we shall carry on.%SPEECH_OFF%When they turn to leave, you notice the clasp on one man's sheathed dagger has been unlatched."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]К сожалению, вы с ними не согласны.%SPEECH_ON%Вы — одни из лучших солдат, каких я только видел. Думаю, вам нечего бояться. Наши враги дрожат за собственную жизнь, едва завидев вас!%SPEECH_OFF%Но ваши слова встречают недобро. Один наёмник подаётся вперёд, заведя руку за спину, но другой хлопает его по плечу и торопливо качает головой. Он лишь смотрит на вас и говорит.%SPEECH_ON%Новости весьма тревожные, сэр, но мы продолжим.%SPEECH_OFF%Когда они поворачиваются уходить, вы замечаете, что застёжка на кинжале в ножнах одного из них расстёгнута."
     }
     // context: more_men_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]Fanning your arms out and pressing forth a smile that couldn't sell water to a thirsty man, you lie.%SPEECH_ON%We've simply not the coffers to take on more trainees.%SPEECH_OFF%The mercenaries don't take it well. One immediately turns around and exits the tent, a wake of curses and swears in the wake of his leaving. Another momentarily reaches behind their back. You glance at your sword again. Seeing you doing this, the mercenary puts hands back where you can see them. Finally, nodding, they state. %SPEECH_ON%We'll do as told, sir. For now.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Разведя руками и выдавив улыбку, которая не продала бы воды и умирающему от жажды, вы лжёте.%SPEECH_ON%У нас просто нет средств, чтобы взять ещё новичков.%SPEECH_OFF%Наёмники воспринимают это плохо. Один тут же разворачивается и выходит из палатки, оставляя за собой шлейф проклятий и брани. Другой на миг тянется рукой за спину. Вы снова бросаете взгляд на меч. Заметив это, наёмник убирает руки туда, где вы их видите. Наконец он кивает и произносит:%SPEECH_ON%Мы сделаем, как велено, сэр. Пока что.%SPEECH_OFF%"
     }
     // context: more_men_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]When you let the mercenaries know that you've not enough crowns on hand to hire more recruits, they nod.%SPEECH_ON%We thought you might say that. So here's our suggestion, and we don't say this lightly, but each of us will give you part of what we saved up for retirement so that you may hire others. And you'll pay us back with our wages.%SPEECH_OFF%You quickly glance up, the suggestion seemingly coming out of nowhere."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Когда вы сообщаете наёмникам, что у вас не хватает крон на новых новобранцев, они кивают.%SPEECH_ON%Мы так и думали, что вы это скажете. Поэтому вот наше предложение, и мы говорим это не с бухты-барахты: каждый из нас отдаст вам часть отложенного на старость, чтобы вы могли нанять других. А вы вернёте нам это из нашего жалованья.%SPEECH_OFF%Вы быстро вскидываете взгляд — предложение, кажется, свалилось из ниоткуда."
     }
     // context: more_men_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]You let the mercenaries know that you've not the crowns to take on more sellswords. They collectively sigh and nod.%SPEECH_ON%That's alright, sir. T'was only a suggestion. As always, we shall march on your orders.%SPEECH_OFF%The warriors turn and leave, a little slouched over and quieter than before."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Вы сообщаете наёмникам, что у вас нет крон, чтобы взять ещё мечников. Они разом вздыхают и кивают.%SPEECH_ON%Ничего страшного, сэр. Это было лишь предложение. Как всегда, мы пойдём туда, куда вы прикажете.%SPEECH_OFF%Воины разворачиваются и уходят, чуть ссутулившись и притихнув сильнее прежнего."
     }
     // context: more_men_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]You get up and shake the hands of each mercenary. While you loudly state that you wish it didn't come to this, you are secretly beaming at the fact you now have more crowns at your disposal."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Вы встаёте и пожимаете руку каждому наёмнику. Вслух вы сокрушаетесь, что до этого дошло, но втайне сияете от мысли, что теперь в вашем распоряжении больше крон."
     }
     // context: more_men_event.o.create.s.Options[0].Text
     {
         en = "Let's go hire some more comrades for the company!"
-        ru = ""
+        ru = "Наймём отряду ещё товарищей!"
     }
     // context: more_men_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]You look the mercenaries over. They are solemn creatures, not the ones you last saw grinning and laughing over their latest victory or triumph. While you can't yet afford to get them more recruits, there really is no need to cut their pay.%SPEECH_ON%I appreciate the selflessness and bravery it must've took to suggest such a thing, but I cannot possibly consider myself a leader of honor and grant you this request. Your savings shall remain untouched.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Вы оглядываете наёмников. Они печальны и серьёзны — совсем не те люди, которые ещё недавно ухмылялись и смеялись, празднуя очередную победу. Пусть вам пока и не по карману нанять им пополнение, но урезать их жалованье вовсе ни к чему.%SPEECH_ON%Я ценю самоотверженность и отвагу, нужные, чтобы предложить такое, но я не могу считать себя достойным вождём, если пойду на это. Ваши сбережения останутся нетронутыми.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\no_food_variety_event.nut
     // context: no_food_variety_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_52.png[/img]{You find the mercenaries circled around a campfire, except they've no real food to put over the flames. One throws %their_randombrother% bowl of soup down. It is such a sludge that it barely moves to spill which is, honestly, quite disgusting. %randombrother% looks at you.%SPEECH_ON%Sir, please, let us get some meat! Or something beyond this shite!%SPEECH_OFF%A bit of variety wouldn't hurt, you agree. | %randombrother% comes to you and slams a spoon on your desk. There's something on the spoon, but what exactly you can't tell. The mercenary leans back, thumbs jacked into %their_randombrother% beltline, %their_randombrother% chest growing with breath. Then %they_randombrother% sighs, for %they_randombrother% knows not to behave in such ill-manner in your presence. But %they_randombrother% does explain %themselves_randombrother%.%SPEECH_ON%Sir, the men are complaining about the food. I think it'd be great for company morale if perhaps we picked up some meats and other goods in the next town. Only a suggestion, of course.%SPEECH_OFF%%They_randombrother% quickly leaves. You pick up the spoon and look at whatever is in the scoop of it. That... that can't really be what they're eating out there, can it? Perhaps some variety wouldn't hurt... | %randombrother% approaches with a bowl in hand. %They_randombrother% tilts it forward, showing the contents which are colorless and slide ever so slowly down the rim of the bowl. The mercenary shakes %their_randombrother% head.%SPEECH_ON%The men are unhappy sir, and myself too, about the dinners we've been eating. A man can only eat the same contents day after day for so long, especially when %they_randombrother% knows %they_randombrother% can afford so much more. It is only a suggestion, sir, from myself and from all the men, that perhaps we liven up our food stocks so that not every meal is... well, this.%SPEECH_OFF%%They_randombrother% sets the bowl down and walks off. | A few of your mercenaries are complaining around a campfire. You stay within earshot, carefully listening as they might say things they wouldn't in your presence. Thankfully, it's not a mutiny in motion, but instead a series of cooking criticisms. There simply is not enough variety in the company's food stocks. They're tired of eating the same thing over and over. Perhaps this could be remedied in the next town the %companyname% visits?}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_52.png[/img]{Вы застаёте наёмников рассевшимися вокруг костра, только вот еды, которую можно было бы положить на огонь, у них нет. Один швыряет на землю миску с похлёбкой. Это такая густая жижа, что, выливаясь, она едва шевелится, и, честно говоря, зрелище довольно омерзительное. %randombrother% смотрит на вас.%SPEECH_ON%Сэр, ну пожалуйста, давайте раздобудем мяса! Или чего-нибудь не такого мерзкого!%SPEECH_OFF%Вы соглашаетесь, что немного разнообразия не помешало бы. | %randombrother% подходит к вам и шлёпает ложку на стол. На ложке что-то есть, но что именно — не разобрать. Наёмник откидывается назад, засунув большие пальцы за пояс и набрав в грудь воздуха. Затем он вздыхает, поскольку знает, что не должен вести себя так неподобающе в вашем присутствии. Но всё же объясняется.%SPEECH_ON%Сэр, люди жалуются на еду. Думаю, боевой дух отряда здорово поднялся бы, если бы мы закупили мяса и других припасов в следующем городе. Разумеется, это лишь предложение.%SPEECH_OFF%Он быстро уходит. Вы берёте ложку и смотрите на то, что в ней. Это... неужели они правда едят вот это? Пожалуй, немного разнообразия не помешало бы... | %randombrother% подходит с миской в руках. Он наклоняет её, показывая содержимое: бесцветное и стекающее по краю миски едва-едва. Наёмник качает головой.%SPEECH_ON%Люди недовольны, сэр, да и я тоже, тем, что мы едим. Человек может есть одно и то же день за днём лишь до поры, особенно когда знает, что может позволить себе гораздо больше. Это лишь предложение, сэр, от меня и от всех людей: может, разнообразим наши запасы, чтобы не каждое блюдо было... ну, вот таким.%SPEECH_OFF%Он ставит миску и уходит. | Несколько ваших наёмников ворчат у костра. Вы держитесь в пределах слышимости и внимательно прислушиваетесь, ведь они могут говорить то, чего не сказали бы в вашем присутствии. К счастью, это не готовящийся мятеж, а всего лишь череда кулинарных нареканий. В провианте отряда просто не хватает разнообразия. Им надоело изо дня в день есть одно и то же. Быть может, это можно поправить в следующем городе, куда заглянет %companyname%?}"
     }
     // FILE: mod_legends\hooks\events\events\noble_more_pay_lowborn_event.nut
     // context: noble_more_pay_lowborn_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img] %noble% suddenly enters your tent. %They're_noble% attired in armor and %their_noble% weapon is at %their_noble% side. It almost seems as if %they_noble% dressed up for this occasion, and %they_noble% does indeed stand upright and proper. You ask what it is %they_noble% wants, and %they_noble% speaks with %their_noble% head held high and %their_noble% eyes looking straight ahead.%SPEECH_ON%It has come to my attention that %lowborn% is paid more than I. While I've no issue with the %person_lowborn% personally, I do want to point out that %they_lowborn% is a %person_lowborn% with no birthright to anything but %their_lowborn% own two feet. You can't possibly have a lowborn being paid more than a %person_noble% of the purple. We nobles deserve more.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img] %noble% внезапно входит в вашу палатку. Он облачён в доспехи, а оружие висит на боку. Кажется, будто он принарядился ради этого случая, и держится он и вправду прямо и чинно. Вы спрашиваете, чего он хочет, и он отвечает с высоко поднятой головой и взглядом, устремлённым вперёд.%SPEECH_ON%До моего сведения дошло, что %lowborn% получает больше, чем я. Я ничего не имею лично против этого человека, но хочу заметить: он всего лишь простолюдин, и всё его достояние — собственные две ноги. Вы не можете позволить, чтобы низкорождённый получал больше, чем благородный пурпурной крови. Мы, дворяне, заслуживаем большего.%SPEECH_OFF%"
     }
     // context: noble_more_pay_lowborn_event.o.create.::Legends.Screens.hook()._screen.Options[0].Text
     {
         en = "I will see to it you are paid no less than %them_lowborn%."
-        ru = ""
+        ru = "Я прослежу, чтобы тебе платили не меньше, чем простолюдину."
     }
     // context: noble_more_pay_lowborn_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]You don't necessarily agree with %them_noble%, but at the same time you can see that denying this request may cause some heretofore unseen problems. With a few dashes of your quill pen across the roster scroll, you assign %noble% a higher salary and tell %them_noble% to expect a heavier purse come next payday. The %person_noble% finally looks at you and bows from the waist.%SPEECH_ON%You've made the good and proper decision.%SPEECH_OFF%%They_noble% turns on %their_noble% heels and marches back out with as much gusto as %they_noble% did coming in."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Вы не обязательно согласны с этим требованием, но в то же время понимаете, что отказ может вызвать доселе невиданные проблемы. Пара росчерков пером по списку личного состава — и вы назначаете %noble% жалованье повыше, велев ожидать кошель потяжелее в следующий день выплаты. Наконец он смотрит на вас и кланяется в пояс.%SPEECH_ON%Вы приняли верное и должное решение.%SPEECH_OFF%Он разворачивается на каблуках и выходит так же энергично, как и входил."
     }
     // context: noble_more_pay_lowborn_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]You tell the %person_noble% to look at you. %They_noble% slowly shifts %their_noble% eyes to yours. Having %their_noble% attention, you explain how it is around here.%SPEECH_ON%I pay on seniority and veterancy, not who you were before you signed the dotted line. You could be a goatfarmer for all I care, if you can swing a sword you'll get paid, and if you can swing it better than the next man then I'll be damned, you'll be getting paid more than the next man! Anything in that you don't understand?%SPEECH_OFF%%noble%'s jowls quiver as %they_noble% bottles a sudden spurt of rage. %They_noble% speaks through clenched teeth.%SPEECH_ON%No, sir.%SPEECH_OFF%With a flick of a wrist, you tell %them_noble% to get out of your sight. %They_noble% leaves in a hurry, %their_noble% upright stance falling into a seething slouch."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Вы велите %noble% посмотреть на вас. Он медленно переводит на вас глаза. Завладев его вниманием, вы объясняете, как здесь заведено.%SPEECH_ON%Я плачу за выслугу и опыт, а не за то, кем ты был до того, как поставил подпись на пунктирной линии. Будь ты хоть пастухом коз — мне плевать: умеешь махать мечом, получишь плату, а умеешь махать лучше соседа — будь я проклят, если не получишь больше соседа! Что-нибудь из этого непонятно?%SPEECH_OFF%Щёки %noble% дрожат, пока он сдерживает внезапный приступ ярости. Он говорит сквозь стиснутые зубы.%SPEECH_ON%Нет, сэр.%SPEECH_OFF%Взмахом руки вы велите ему уйти с глаз долой. Он поспешно удаляется, и его прямая осанка сменяется кипящей сутулостью."
     }
     // context: noble_more_pay_lowborn_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]You stand up out of your chair and yell at the %person_noble% to look at you. %They_noble% does as told and so you explain what is going to happen.%SPEECH_ON%%lowborn% made it through this world by dragging %themselves_lowborn% out of the mud. You were born with a silver spoon, but this isn't where you were born now is it? So from today consider your pay effectively lowered. You want the right to a higher salary? Earn it.%SPEECH_OFF%The noble's stance falters. %They_noble% opens %their_noble% mouth, but you quickly raise your hand.%SPEECH_ON%No more words. Get out of my sight.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Вы вскакиваете со стула и кричите на благородного, чтобы он смотрел на вас. Он повинуется, и вы объясняете, что будет дальше.%SPEECH_ON%%lowborn% пробился в этом мире, вытащив себя из грязи. А ты родился с серебряной ложкой во рту, но ведь не здесь ты родился, так? Так что с сегодняшнего дня считай, что твоя плата фактически урезана. Хочешь право на жалованье повыше? Заслужи его.%SPEECH_OFF%Осанка дворянина дрогнула. Он открывает рот, но вы быстро поднимаете руку.%SPEECH_ON%Ни слова больше. Убирайся с глаз моих.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\noble_vs_lowborn_event.nut
     // context: noble_vs_lowborn_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img] You find the %noble_noble% %nobleman_short% and the rather ragged-looking %lowborn% quarreling over the last piece of food on a spit. Apparently the lowborn got %their_lowborn% fork to it first, but the %noble_noble% claimed that %their_noble% high stature granted %them_noble% the right to the meat."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img] Вы застаёте знатного дворянина %nobleman_short% и довольно потрёпанного %lowborn% за перепалкой из-за последнего куска мяса на вертеле. По-видимому, низкорождённый первым дотянулся до него вилкой, но благородный заявил, что его высокое положение даёт ему право на мясо."
     }
     // context: noble_vs_lowborn_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img] As the they look to you for guidance, you fold your arms and shrug. They slowly turn back to one another. The other people in the camp stand up and step back, giving room to what is coming. The lowborn draws %their_lowborn% dagger first. It is a simple thing with a wooden handle and jagged, unnaturally serrated edges. The %noble_noble% pulls %their_noble% blade in return, brandishing a metal that curves with the care of a blacksmith's mastery. Two golden snakes curl up the handle to bite the pommel. Its wielder grins, saying the riff-raff should learn their place. The lowborn grins like a %person_lowborn% who has had no practice doing it.\n\nSurprisingly, both then chuck the daggers into the stumps upon which they sat and close rank with fists raised, the most equal of fighting grounds. In the ensuing battle the spit is immediately knocked aside and flames fan upward, raining wild embers and the felled food is now flavored with ash and soot.\n\nSeeing their meal ruined, the rest of the company finally puts an end to the combat, pulling the two apart. They threaten and spit at one another, but after a few minutes everything settles down."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img] Пока оба выжидающе смотрят на вас, вы скрещиваете руки на груди и пожимаете плечами. Они медленно поворачиваются друг к другу. Прочие люди в лагере встают и отступают, освобождая место для того, что сейчас произойдёт. Низкорождённый первым выхватывает кинжал. Простая вещь с деревянной рукоятью и зазубренным, неестественно рваным лезвием. Благородный в ответ обнажает клинок — металл изгибается с тщательностью, доступной лишь истинному мастеру-кузнецу. По рукояти вьются две золотые змеи, кусающие навершие. Владелец клинка ухмыляется и говорит, что черни должны знать своё место. Низкорождённый ухмыляется, как человек, которому никогда прежде не доводилось этого делать.\n\nНеожиданно оба швыряют кинжалы в пни, на которых сидели, и сближаются с поднятыми кулаками — самый равный из возможных поединков. В завязавшейся драке вертел тут же отлетает в сторону, пламя взмывает вверх, осыпая всех искрами, а упавшая еда теперь приправлена пеплом и сажей.\n\nУвидев, что их ужин испорчен, остальные наконец прекращают драку и растаскивают обоих. Они осыпают друг друга угрозами и плевками, но через несколько минут всё утихает."
     }
     // context: noble_vs_lowborn_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]%nobleman% looks aghast. %They_noble% slowly lifts %their_noble% fork from the spit and %lowborn% immediately shovels the last bit of meat into %their_lowborn% mouth. The %noble_noble% gets up and heads your way. %They_noble% straightens before you, bumping %their_noble% chest into yours as you lock eyes. A few of the people put their hands on their pommels.%SPEECH_ON%{Siding with the lowborn, huh? I fancied you would, being lowborn yourself. Don't ever expect to become one of us. You're a sellsword for life. Remember that. | You expect to get a piece of land when all this is said and done, yeah? I hope you do, because then I'll come and knock and show you how nobles really treat one another.}%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]%nobleman% приходит в ужас. Он медленно поднимает вилку от вертела, и %lowborn% тут же отправляет последний кусок мяса себе в рот. Благородный встаёт и направляется к вам. Он выпрямляется перед вами и упирается грудью в вашу грудь, встречаясь с вами взглядом. Несколько человек хватаются за рукояти мечей.%SPEECH_ON%{Значит, встаёшь на сторону низкорождённого, а? Я так и думал — сам ведь низкого рода. Даже не надейся когда-нибудь стать одним из нас. Ты наёмник до гробовой доски. Запомни это. | Ты ведь ждёшь, что после всего этого получишь клочок земли, да? Надеюсь, получишь, потому что тогда я приду и постучусь, и покажу тебе, как дворяне на самом деле обходятся друг с другом.}%SPEECH_OFF%"
     }
     // context: noble_vs_lowborn_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]%nobleman% grins as he knocks %lowborn%'s fork out of the way. The %noble_noble% takes the food for himself as the lowborn gets up and storms toward you. As %they_lowborn% nears, some sellswords look ready to draw swords, but you hold a hand out, calming them.%SPEECH_ON%I thought you were one of us, but I guess not. I suppose you think someday you'll be one of them, huh? Keep dreaming. As that man would say to me, 'Know your place'.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]%nobleman% ухмыляется и отбивает вилку %lowborn% в сторону. Благородный забирает еду себе, а низкорождённый поднимается и яростно шагает к вам. Когда он приближается, несколько наёмников, кажется, готовы обнажить мечи, но вы выставляете руку и успокаиваете их.%SPEECH_ON%Я думал, ты один из нас, но, видно, нет. Полагаю, ты надеешься когда-нибудь стать одним из них, а? Продолжай мечтать. Как сказал бы мне тот господин: 'Знай своё место'.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\oldguard_becomes_drunkard_event.nut
     // context: oldguard_becomes_drunkard_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_39.png[/img]You find %oldguard% nursing a rather large tankard next to a fire. In fact, it's not a tankard at all, but a wooden bucket filled with ale. A few more modest mugs are littered about %their_oldguard% feet. %They_oldguard% tips back, gulping from the bucket's lip. When %they_oldguard% sees you, %they_oldguard% tries to dress up, sloughing the foam off %their_oldguard% face and attempting a smile that quickly sloops into a drunken frown.%SPEECH_ON%Hey there, captain. Didn't mean for you to see me like this.%SPEECH_OFF%You set yourself down by the %person_oldguard% and ask how %they_oldguard% is doing.%SPEECH_ON%Being drunk.%SPEECH_OFF%Nodding, you reach for the bucket and the %person_oldguard% gives it up, though %their_oldguard% hands are shaped as if to still be holding it. You set the bucket down and ask again how %they_oldguard% is doing. %They_oldguard% finally drops %their_oldguard% hands into %their_oldguard% lap.%SPEECH_ON%Like shit. That's how I'm feeling. First, %casualty% went down. Then %othercasualty%. I know there's been at least five or six others. Just dead men. Come and gone. I got memories of them talking, and memories of them screaming, and I can't have one without the other. But I'm alright now cause right now I can't even think straight. If I can't unlearn a memory, I'll just go ahead and drown it. The ale does me well, heh.%SPEECH_OFF%With a sigh, you hand the bucket back to the %person_oldguard%. Eyes lost in the fire, %their_oldguard% mind lost in the past, %they_oldguard% says nothing else."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_39.png[/img]Вы находите %oldguard% с внушительной кружкой у костра. Впрочем, это вовсе не кружка, а деревянное ведро, полное эля. Вокруг его ног валяется ещё несколько куда более скромных кружек. Он запрокидывает голову и глотает прямо через край ведра. Завидев вас, он пытается приосаниться, стирает пену с лица и изображает улыбку, которая быстро превращается в пьяную гримасу.%SPEECH_ON%Здравствуй, капитан. Не хотелось, чтобы ты меня таким видел.%SPEECH_OFF%Вы усаживаетесь рядом с ним и спрашиваете, как он.%SPEECH_ON%Пьяный.%SPEECH_OFF%Кивая, вы тянетесь к ведру, и он отдаёт его, хотя его руки всё ещё сложены так, словно держат его. Вы ставите ведро на землю и снова спрашиваете, как он. Наконец он опускает руки на колени.%SPEECH_ON%Хреново. Вот как я себя чувствую. Сначала погиб %casualty%. Потом %othercasualty%. Знаю, было ещё как минимум пятеро или шестеро. Просто мёртвые. Пришли и ушли. В памяти их разговоры, в памяти их крики — и одно без другого уже не вспомнить. Но сейчас со мной всё в порядке, потому что сейчас я даже думать связно не могу. Раз от памяти не избавиться, я её просто утоплю. Эль мне помогает, хе-хе.%SPEECH_OFF%Со вздохом вы возвращаете ведро ему. Его взгляд теряется в огне, мысли — в прошлом, и он больше ничего не говорит."
     }
     // FILE: mod_legends\hooks\events\events\peddler_deal_event.nut
     // context: peddler_deal_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%peddler% comes to you, rubbing the back of their neck and nervously pulling on their shirt front. %peddler%  proposes a plan to go into town with a handful of goods to peddle around, as they've done so often in the past.\n\nOnly problem is that %peddler%  doesn't yet have the goods -  those will need to be bought from some local in the nearby hinterlands. All %peddler% needs now is a bit of money to get started and help purchase the goods. A sum of 500 crowns all in all. Naturally, as a partner, you will get a cut of the profits once it's all said and done."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%peddler% подходит к вам, потирая затылок и нервно теребя ворот рубахи. %peddler% предлагает план: отправиться в город с партией товара и распродать его, как он не раз делал прежде.\n\nВся беда в том, что товара у %peddler% ещё нет — его придётся закупить у кого-нибудь из местных в окрестностях. Всё, что ему сейчас нужно, — немного денег на первое время и на закупку товара. В общей сложности 500 крон. Разумеется, как компаньон, вы получите долю прибыли, когда всё будет сказано и сделано."
     }
     // context: peddler_deal_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]You hand %peddler% the crowns and send them off.\n\nA few hours later, the peddler comes running up with a small lockbox in hand. The wily grin on %peddler%'s face is undeniable, unwittingly fistpumping while gliding to you. When %peddler%  tries to speak, but is seized by gasps of breath. You hold your hand out, telling %peddler%  to take their time. Settling down, the mercenary hands over a heavy purse of coins, stating that it is your cut of the profits.\n\nBefore you can even say anything, the peddler wheels on their heels and jumps away, giddy with success."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]Вы отдаёте %peddler% кроны и отправляете его в путь.\n\nНесколько часов спустя коробейник прибегает обратно с небольшим ларцом в руках. Хитрая ухмылка на лице %peddler% не оставляет сомнений: он непроизвольно вскидывает кулак, подлетая к вам. Он пытается что-то сказать, но его душат приступы одышки. Вы поднимаете руку и говорите, чтобы он не торопился. Отдышавшись, наёмник протягивает вам тяжёлый кошель с монетами и сообщает, что это ваша доля прибыли.\n\nНе успеваете вы и слова сказать, как коробейник разворачивается на каблуках и уходит вприпрыжку, сияя от успеха."
     }
     // context: peddler_deal_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%peddler% makes off and you tend to other business for the day.\n\nAs you step out of your tent hours later, you see a slumped shape in the distance, steadily heading your way. It appears to be the peddler, carrying nothing but a frown. As %peddler% gets closer, you begin to see the bruises that dot their body. %peddler% explains that while managing to purchase the goods from the source, the actual townspeople weren't particularly warm to the selling tactics.\n\nWhat money was invested has been lost and %peddler% heads to a tent to nurse those wounds."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%peddler% отправляется в путь, а вы весь день занимаетесь другими делами.\n\nКогда несколько часов спустя вы выходите из палатки, то видите вдали сгорбленную фигуру, которая неспешно приближается к вам. Похоже, это коробейник, и вид у него самый мрачный. Когда %peddler% подходит ближе, вы начинаете различать синяки по всему его телу. Он объясняет, что хоть и сумел закупить товар у поставщика, горожане оказались не в восторге от его методов продажи.\n\nВложенные деньги потеряны, и %peddler% отправляется в палатку залечивать раны."
     }
     // context: peddler_deal_event.o.create.s.start.List.push().text
     {
         // text = _event.m.Peddler.getName() + " suffers light wounds"
         mode = "pattern"
-        en = "<_event.m.Peddler.getName()> suffers light wounds"
-        ru = ""
+        en = "<peddler:str> suffers light wounds"
+        ru = "<peddler> получает лёгкие ранения"
     }
     // context: peddler_deal_event.o.create.s.start._event.m.Peddler.worsenMood()
     {
         en = "Failed in a plan and lost a large amount of money"
-        ru = ""
+        ru = "Провалил затею и потерял крупную сумму денег"
     }
     // FILE: mod_legends\hooks\events\events\peddler_sells_rat_event.nut
     // context: peddler_sells_rat_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%SPEECH_ON%For the last time, no, I won't buy a rat.%SPEECH_OFF%You see %ratcatcher% the ratcatcher turn a corner with the skeevy peddler %peddler% in pursuit. The salesman throws another pitch.%SPEECH_ON%'Course you won't buy one! You're a ratcatcher, why would you buy one? But what if...%SPEECH_OFF%The ratcatcher stops and turns, planting a firm finger into the peddler's chest.%SPEECH_ON%Pet rats don't go grow on trees, %peddler%! They're born of a different stock! If I need a rat by my side I'll find it myself! Now, if you got a rat you need killin', that's a different matter.%SPEECH_OFF%%peddler%'s eyes fall to the ground, thinking for a moment. Suddenly, their gaze lifts along with their spirits and a pointing finger.%SPEECH_ON%Ah, a goldfish then? Would you buy a goldfish?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%SPEECH_ON%В последний раз: нет, я не стану покупать крысу.%SPEECH_OFF%Вы видите, как крысолов %ratcatcher% сворачивает за угол, а за ним по пятам спешит скользкий торгаш %peddler%. Тот заходит с новой стороны.%SPEECH_ON%Да кто ж говорит, что купишь! Ты же крысолов, зачем тебе её покупать? Но что, если...%SPEECH_OFF%Крысолов останавливается, оборачивается и решительно тычет пальцем в грудь коробейнику.%SPEECH_ON%Ручные крысы на деревьях не растут, %peddler%! Они другой породы! Если мне понадобится крыса под боком, я сам её найду! А вот если у тебя есть крыса, которую надо прикончить, — это уже другой разговор.%SPEECH_OFF%Глаза %peddler% опускаются к земле: он на миг задумывается. Внезапно взгляд его поднимается вместе с настроением, а вместе с ним — и указующий палец.%SPEECH_ON%А... золотая рыбка? Купишь золотую рыбку?%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\pessimist_won_battle_event.nut
     // context: pessimist_won_battle_event.o.create.s.Text
     {
         en = "[img]gfx/ui/events/event_64.png[/img]Ever the downer, %pessimist% mopes around, wallowing in victory as good as any pissy pessimist could. %They_pessimist% throws a dismissive hand out.%SPEECH_ON%We have tasted victory and what of it? Our victory was their defeat, so it very well may be that one day someone else's victory is going to come at our expense, don't you see? Let us not put the cart in front of the horse lest the shadows of morrow sneak upon us whilst we bask in this supposedly glorious light.%SPEECH_OFF%A few sellswords tell %them_pessimist% to stop being such a prick, but %their_pessimist% brunt realism tempers the zeal of others."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Вечный нытик %pessimist% бродит унылый, упиваясь победой так, как только и может брюзгливый пессимист. Он отмахивается рукой.%SPEECH_ON%Подумаешь, вкусили мы победы! Наша победа была их поражением, так что вполне может статься, что однажды чья-то победа достанется нам ценой нашей крови — вы разве не видите? Не будем запрягать телегу впереди лошади, иначе тени грядущего застанут нас врасплох, пока мы нежимся в этом мнимом сиянии славы.%SPEECH_OFF%Несколько наёмников говорят, чтобы он перестал быть таким придурком, но его суровый реализм охлаждает пыл остальных."
     }
     // FILE: mod_legends\hooks\events\events\pimp_vs_harlot_event.nut
     // context: pimp_vs_harlot_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_92.png[/img]With a parental appeal you take the pimp by the shoulder.%SPEECH_ON%You can take the woman out of a whore, but you can't take the whore out of a woman.%SPEECH_OFF%The pimp thinks it over. You do, too, as you were never one for logic. The pimp looks at you.%SPEECH_ON%What?%SPEECH_OFF%The lady steps forward, taking the pimp by the other shoulder.%SPEECH_ON%I think he's saying to cut me loose.%SPEECH_OFF%When the pimp raises an eyebrow, the woman clarifies.%SPEECH_ON%Figuratively speaking.%SPEECH_OFF%The pimp sighs.%SPEECH_ON%I don't understand what the hell you two are saying, but alright. I thought maybe I could get a business going here. A woman here, a woman there, peddle their gooches and mooches, make some crowns, retire early. Oh well, back to grinding wheat into flour until I keel over and die.%SPEECH_OFF%The man walks off, his nose sniffling."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]С отеческой укоризной вы берёте сводника за плечо.%SPEECH_ON%Можно вытащить женщину из шлюхи, но шлюху из женщины не вытащишь.%SPEECH_OFF%Сводник задумывается. Вы тоже — логика никогда не была вашей сильной стороной. Сводник смотрит на вас.%SPEECH_ON%Что?%SPEECH_OFF%Дама выступает вперёд и берёт сводника за другое плечо.%SPEECH_ON%Кажется, он говорит, чтобы ты меня отпустил.%SPEECH_OFF%Когда сводник поднимает бровь, женщина уточняет:%SPEECH_ON%В переносном смысле.%SPEECH_OFF%Сводник вздыхает.%SPEECH_ON%Не понимаю, что за чушь вы двое несёте, ну да ладно. Я думал, может, дело здесь заведу. Женщина тут, женщина там, приторговывать их прелестями, зашибить крон и выйти на покой пораньше. Эх, назад молоть пшеницу в муку, пока не протяну ноги.%SPEECH_OFF%Мужчина уходит, шмыгая носом."
     }
     // context: pimp_vs_harlot_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_92.png[/img]%minstrel% the minstrel glides forward.%SPEECH_ON%Ahoy, what is this but a tale of a dullard and tail of a whore? With one look I know what you need to do my friend: profess your undying love to this minge!%SPEECH_OFF%The woman crosses her arms and creases her eyebrows.%SPEECH_ON%Just what are you on abou--%SPEECH_OFF%The minstrel bats her out of the way and raises an arm and a singly voice with it.%SPEECH_ON%Ahoyyy! Love, yes, love is in the air! Best let it flare! - and I'm not just talking about his cock and balls. He loves you, my dear, can't you see? Why else would he make a harlot out of only thee? A pimp needs a diverse portfolio, not a business of one holy-oh, ohhh!%SPEECH_OFF%The pimp drops his head, face red and embarrassed. He admits it's true, all of it. The woman looks over, her face flushed. They lock eyes. You roll yours. They embrace and make off all lovey-dovey. %minstrel% scratches their chin.%SPEECH_ON%I'm a poet and I didn't even... realize it.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]%minstrel%-менестрель плавно выступает вперёд.%SPEECH_ON%Ахой, что это, как не сказ о тупице и заднице шлюхи? С первого взгляда вижу, что тебе нужно делать, друг мой: признайся в вечной любви этой киске!%SPEECH_OFF%Женщина скрещивает руки и хмурит брови.%SPEECH_ON%Да о чём ты вообще--%SPEECH_OFF%Менестрель отмахивается от неё и поднимает руку, а вместе с ней — звонкий голос.%SPEECH_ON%Ахой-й-й! Любовь, да, любовь витает в воздухе! Пусть лучше разгорится! — и я говорю не только о его члене и яйцах. Он любит тебя, милая, неужели не видишь? Иначе зачем бы он делал шлюху только из тебя одну? Своднику нужен разнообразный портфель, а не дело из одной святой-ой, о-о-о!%SPEECH_OFF%Сводник опускает голову, красный от смущения. Он признаёт, что всё правда, до последнего слова. Женщина смотрит на него, её лицо пылает. Их взгляды встречаются. Вы закатываете глаза. Они обнимаются и уходят, воркуя как голубки. %minstrel% чешет подбородок.%SPEECH_ON%Я поэт, и сам даже... не подозревал об этом.%SPEECH_OFF%"
     }
     // context: pimp_vs_harlot_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Minstrel.improveMood()
     {
         en = "Enchanted by their own poetry"
-        ru = ""
+        ru = "Очарован собственной поэзией"
     }
     // context: pimp_vs_harlot_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_92.png[/img]'Tsk, tsk, tsk.' %tailor% the tailor struts on up shaking their head and running a finger along the prostitute's dress. %tailor% remarks that whores are supposed to be pretty. The pimp raises his hand.%SPEECH_ON%That's my property you're spittin' on.%SPEECH_OFF%%tailor% bows.%SPEECH_ON%Apologies, sir, but I do believe you have already spit on her yourself dressing her in such a manner. I'd not know she's looking for a whore's coin had you not yelled at her with a pimp's, hm, lackadaisical sense of economics.%SPEECH_OFF%The pimp draws a dagger out and attacks. The tailor pirouettes, spinning beneath the blade's strike then springing back upright and jamming a thick pair of scissors to the pimp's throat.%SPEECH_ON%Mmm, what a quaint position to be in. I daresay you have but two ways out, and one is much shinier than the other. Yes, that's right, you get it don't you? Pay up or I'll cut yer throat and clip your nuts and the order which I do it just might surprise you.%SPEECH_OFF%The pimp hastily forks over some crowns to spare his life. The tailor 'snips' his scissors closed and pockets them.%SPEECH_ON%Good. Now for some advice. You can find linens for cheap down the street yonder. The man who works the shop there is, hm, particularly good at outfitting women... and men. Tata now.%SPEECH_OFF%%tailor% turns to you with a grin and asks for permission to go and visit some shops to spend the newly found gold."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]'Ц-ц-ц'. %tailor%-портной подходит, горделиво покачиваясь, качает головой и проводит пальцем по платью проститутки. %tailor% замечает, что шлюхи, вообще-то, должны быть красивыми. Сводник поднимает руку.%SPEECH_ON%Ты плюёшь на мою собственность.%SPEECH_OFF%%tailor% кланяется.%SPEECH_ON%Прошу прощения, сударь, но, полагаю, вы уже сами на неё плюнули, одев её подобным образом. Я бы и не догадался, что она ищет монету шлюхи, если бы вы не наорали на неё со своим, хм, разгильдяйским пониманием экономики, достойным сводника.%SPEECH_OFF%Сводник выхватывает кинжал и нападает. Портной делает пируэт: проскальзывает под ударом клинка, затем вновь выпрямляется и прижимает к горлу сводника толстые ножницы.%SPEECH_ON%М-м, что за занятное положение. Осмелюсь сказать, у вас всего два выхода, и один куда блестящее другого. Да, верно, вы всё поняли, не так ли? Платите, или я перережу вам глотку и отрежу яйца, и порядок, в котором я это сделаю, может вас удивить.%SPEECH_OFF%Сводник поспешно отсчитывает кроны, чтобы спасти шкуру. Портной 'щёлкает' ножницами и прячет их в карман.%SPEECH_ON%Хорошо. А теперь совет. Дешёвые ткани найдёте вон на той улице. Хозяин тамошней лавки, хм, особенно хорош в том, чтобы наряжать женщин... и мужчин. Чао.%SPEECH_OFF%%tailor% поворачивается к вам с ухмылкой и просит позволения заглянуть в лавки и потратить только что добытое золото."
     }
     // context: pimp_vs_harlot_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_92.png[/img]%monk% the monk steps forward, taking the pimp by the hands. Were you to do that, the pimp would no doubt shrink back or strike you. But the holy figure does it with such grace and humility that the pimp simply stares. The holy one smiles warmly.%SPEECH_ON%This is not the path for you, that much is clear. You have not the means to handle this woman, and this is but one woman, when a pimp really needs many. The old gods tell me you are meant for a different path, one which is for hardier men. I daresay you are fit for a mercenary company. Leave the women-wrangling to the snake handlers.%SPEECH_OFF%The pimp thinks for a time, but you can tell the words have gotten to him. He asks if you'd accept him into your company."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]%monk%-монах выступает вперёд и берёт сводника за руки. Сделай вы так же, сводник наверняка бы отшатнулся или ударил вас. Но монах делает это с таким изяществом и смирением, что сводник лишь остолбенело смотрит. Святой муж тепло улыбается.%SPEECH_ON%Этот путь не для тебя, и это ясно. У тебя нет ни средств, ни умения управиться с этой женщиной, а ведь она одна, тогда как настоящему своднику нужно много. Старые боги говорят мне, что тебе уготован иной путь — для более закалённых мужей. Осмелюсь сказать, ты годишься для наёмного отряда. Предоставь укрощение женщин заклинателям змей.%SPEECH_OFF%Сводник размышляет некоторое время, но видно, что слова задели его за живое. Он спрашивает, примете ли вы его в отряд."
     }
     // context: pimp_vs_harlot_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Monk.improveMood()
     {
         en = "Led a man back onto the path of righteousness"
-        ru = ""
+        ru = "Наставил человека на путь праведный"
     }
     // context: pimp_vs_harlot_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Dude.setTitle()
     {
         en = "the Pimp"
-        ru = ""
+        ru = "Сводник"
     }
     // context: pimp_vs_harlot_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         // _event.m.Dude.getBackground().m.RawDescription = "While visiting " + _event.m.Town.getName() + ", you found %name% quarreling with his only harlot. " + _event.m.Monk.getName() + " persuaded him to join the company and you agreed to take him along. Hopefully, he\'s better fighting in the shield wall than he is wrangling whores.";
         mode = "pattern"
-        en = "While visiting <_event.m.Town.getName()>, you found %name% quarreling with his only harlot. <_event.m.Monk.getName()> persuaded him to join the company and you agreed to take him along. Hopefully, he's better fighting in the shield wall than he is wrangling whores."
-        ru = ""
+        en = "While visiting <town:str>, you found %name% quarreling with his only harlot. <monk:str> persuaded him to join the company and you agreed to take him along. Hopefully, he's better fighting in the shield wall than he is wrangling whores."
+        ru = "Во время визита в <town> вы застали %name% за перебранкой со своей единственной шлюхой. <monk> уговорил его вступить в отряд, и вы согласились взять его с собой. Будем надеяться, что в стене щитов он дерётся лучше, чем обхаживал шлюх."
     }
     // FILE: mod_legends\hooks\events\events\player_plays_dice_event.nut
     // context: player_plays_dice_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_62.png[/img]While relaxing after the day's walk, %gambler% comes up to you with a pair of dice and a cup in hand and asks if you wish to have a little game. The rules are quite simple: you roll the dice from the cup, whoever has the highest numbers wins. It's pure chance! The wager will be a hundred crowns per dice roll."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_62.png[/img]Пока вы отдыхаете после дневного перехода, к вам подходит %gambler% с парой костей и стаканчиком в руке и спрашивает, не хотите ли сыграть партию-другую. Правила просты: вы трясёте кости в стаканчике и бросаете, у кого выпадут числа побольше, тот и выиграл. Всё решает чистая случайность! Ставка — сто крон за бросок."
     }
     // context: player_plays_dice_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_62.png[/img]You roll the dice, landing a total of %playerdice%.\n\n%gambler% goes next, rolling a total of %gamblerdice%.\n\n{Well, you lost. The gambler snatches the dice back up - as well as your hundred crowns - and aks if you wish to have another go. | The dice were not in your favor and the gambler takes the earnings and looks up to you, grinning.%SPEECH_ON%Wish to have another go?%SPEECH_OFF% | The numbers are counted up and, alas, you have lost. The gambler asks if you wish to go again. | Lost! But maybe if you roll again... | You lose! A simple roll of the dice, and simple loss. But this one hurts a lot less than which you've seen on the fields of battle. The gambler asks if you wish to have another go. | The gods have shunned you and your silly dice. Losing the game is a minor setback, but your pride costs a little more than a hundred crowns. Should you roll again? | The odds have betrayed you for a measly hundred crowns. Maybe if you roll again you can win them back? | You watch your dice tumble, seeing for but a moment the winning numbers before it tilts and falls to another side, revealing a losing total. The gambler laughs and asks if you wish to throw again. | Your throw was perfect! How could you lose? The gambler needed just those numbers to win! Shaking your head, you wonder if you should roll again.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_62.png[/img]Вы бросаете кости, и в сумме выпадает %playerdice%.\n\nХод переходит к %gambler%: у него в сумме %gamblerdice%.\n\n{Что ж, вы проиграли. Игрок сгребает кости обратно — вместе с вашими ста кронами — и спрашивает, не хотите ли попытать счастья ещё раз. | Кости были не на вашей стороне, и ваш соперник забирает выигрыш, а затем поднимает на вас взгляд с ухмылкой.%SPEECH_ON%Сыграем ещё?%SPEECH_OFF% | Подсчёт окончен, и, увы, вы проиграли. Игрок спрашивает, не желаете ли вы повторить. | Проигрыш! Но, может, стоит бросить ещё раз... | Вы проиграли! Простой бросок костей — и простой проигрыш. Но этот бросок болит куда меньше, чем раны, виденные вами на полях сражений. Игрок спрашивает, не хотите ли сыграть ещё разок. | Боги отвернулись от вас и ваших дурацких костей. Проиграть партию — мелкая неприятность, но ваша гордость стоит чуть больше сотни крон. Бросить ещё раз? | Удача изменила вам из-за каких-то жалких ста крон. Может, ещё один бросок поможет их отыграть? | Вы смотрите, как кости катятся, и на миг уже видите выигрышные числа, но тут одна кость накреняется и падает другой стороной, вскрывая проигрышную сумму. Игрок смеётся и спрашивает, не хотите ли бросить ещё. | Ваш бросок был идеален! Как можно было проиграть? Вашему сопернику едва хватило этих чисел, чтобы выиграть! Качая головой, вы раздумываете, не бросить ли ещё раз.}"
     }
     // context: player_plays_dice_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_62.png[/img]You roll the dice, landing a total of %playerdice%.\n\n%gambler% goes next, rolling a total of %gamblerdice%.\n\n{You won! The gambler claps hands.%SPEECH_ON%Beginner's luck!%SPEECH_OFF%You cross your arms.%SPEECH_ON%I thought it was all luck?%SPEECH_OFF%The gambler laughs and asks if you wish to test that theory. | The gambler leans back.%SPEECH_ON%Well I'll be damned. Let's throw again!%SPEECH_OFF% | The gambler leans back.%SPEECH_ON%{Well I'll be a horse's fartin' arse | I'll be damned if the gods haven't turned their backs on me | Now that right there is a poor showin' of lady luck | I'd bedded a lady by the name of Luck, what good it's done me though | That right there is a misfortune, for me that is | Oy, that's a winning roll | I'll be a ragamuffin | Son of a gelded horse | Shits on a wet a pig | As damned as a nun on her back | The throw of a master I say | Yer a robber with such a throw and yeah | May %randomtown% join the orcs | And they say a blind squirrel can't find a nut | Tickle m'anus with a rosebush and call me Sally Siegfried}, ya won! Let's roll again!%SPEECH_OFF% | You've won! Laughing, you take your earnings and the gambler asks if you wish to have another throw.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_62.png[/img]Вы бросаете кости, и в сумме выпадает %playerdice%.\n\nХод переходит к %gambler%: у него в сумме %gamblerdice%.\n\n{Вы выиграли! Игрок хлопает в ладоши.%SPEECH_ON%Везёт новичкам!%SPEECH_OFF%Вы скрещиваете руки.%SPEECH_ON%Я-то думал, тут всё решает удача?%SPEECH_OFF%Игрок смеётся и спрашивает, не хотите ли проверить эту теорию на деле. | Игрок откидывается назад.%SPEECH_ON%Вот же ж, чтоб мне провалиться. Давай бросай ещё!%SPEECH_OFF% | Игрок откидывается назад.%SPEECH_ON%{Чтоб я стал пердящим задом кобылы | Чтоб мне провалиться, если боги не отвернулись от меня | Ну и скверная же выдалась минута для госпожи Удачи | Я делил постель с дамой по имени Удача, и много ли мне от этого проку | Вот это, прямо здесь, — настоящее невезение, для меня-то уж точно | Ого, да это же выигрышный бросок | Чтоб я стал оборванцем | Сын мерина | Насрал в мокрую свинью | Проклят, как монахиня на спине | Бросок мастера, не иначе | С таким броском ты вор, и это точно | Чтоб %randomtown% присоединился к оркам | А ещё говорят, что слепая белка не найдёт орешка | Пощекочи мне зад розовым кустом и назови Салли Зигфрид}, ты выиграл! Давай бросай ещё!%SPEECH_OFF% | Вы выиграли! Смеясь, вы забираете выигрыш, а игрок спрашивает, не хотите ли бросить ещё раз.}"
     }
     // FILE: mod_legends\hooks\events\events\poacher_vs_thief_event.nut
     // context: poacher_vs_thief_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]You walk out of your tent to see %poacher% and %thief% regaling one another with stories. You're not sure what a poacher and a thief would have in common, but they seem to be having a good time. Laughing, %poacher% gives another story.%SPEECH_ON%One time, I was out in this pithy nobleman's lands hunting this buck. Shooting the damned deer was the easy part. In the middle of field dressing it, I hear hooves beating over the earth. So run a rope up a tree, tie the carcass to it, and haul that sucker up there. No more than a minute later, badda-badda-badda, there's the nobleman with the constable and a retinue of lawmen.%SPEECH_OFF%%thief% raises an eyebrow.%SPEECH_ON%That's a tight spot, sir.%SPEECH_OFF%The poacher nods.%SPEECH_ON%Tighter than a cross-legged virgin it was. So this nobleman comes wandering just underneath me and sees all the blood. He starts barking that I come out and turn myself in. I had no intention of doing that, but unfortunately, the goddam buck starts slipping. I reach out for it and I suppose the branch couldn't take no more and snapped. The nobleman looks up just in time to get splattered by the belly of this deer, meanwhile I'm falling to certain death until the damned rope snags my foot and hangs me upside down before my makers. I give a bit of a wave, 'hey fellas, don't mean to barge in like this.'%SPEECH_OFF%The thief laughs, but with a concerned face. %poacher% waves it off.%SPEECH_ON%Oh, they had a sense of humor about it, thank the old gods. I spent a short six months in a dark pit. Nothing too bad, really.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img]Вы выходите из шатра и видите, как %poacher% и %thief% потчуют друг друга историями. Неясно, что общего может быть у браконьера с вором, но, похоже, они отлично проводят время. Со смехом %poacher% рассказывает ещё одну историю.%SPEECH_ON%Как-то раз охотился я на оленя в угодьях одного захудалого дворянина. Подстрелить проклятого оленя было проще всего. Потрошу его, значит, и слышу стук копыт по земле. Ну, я перекидываю верёвку через ветку, привязываю тушу и затаскиваю эту образину наверх. Не проходит и минуты — топ-топ-топ, — а там уже дворянин с констеблем и целой свитой стражников.%SPEECH_OFF%%thief% поднимает бровь.%SPEECH_ON%Попал ты в переплёт, сударь.%SPEECH_OFF%Браконьер кивает.%SPEECH_ON%Теснее, чем у стыдливой девы, сжавшей колени, вот так. И вот этот дворянин бродит прямо подо мной и видит кровь. Начинает орать, чтобы я вылезал и сдавался. Сдаваться я не собирался, но, к несчастью, проклятый олень начинает соскальзывать. Я тянусь к нему, и, видимо, ветка больше не выдержала и обломилась. Дворянин поднимает голову как раз вовремя, чтобы его обдало оленьими потрохами, а я лечу к верной смерти, пока проклятая верёвка не цепляет меня за ногу и не подвешивает вверх тормашками перед моими создателями. Я даже помахал рукой: 'Эй, ребята, я не хотел вот так вламываться'.%SPEECH_OFF%Вор смеётся, но на лице у него тревога. %poacher% отмахивается.%SPEECH_ON%Да они отнеслись к этому с юмором, хвала старым богам. Полгода отсидел в тёмной яме. Не так уж и страшно, если честно.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\refugee_vs_raider_event.nut
     // context: refugee_vs_raider_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]%refugee%, a mercenary who once forced onto the roads as a refugee, stares blankly at %raider%. The raider, sensing being stared at, lowers their plate of food.%SPEECH_ON%Whatcha farkin' looking at, huh?%SPEECH_OFF%The refugee points a dripping spoon.%SPEECH_ON%Yer a raider, right?%SPEECH_OFF%%raider% nods.%SPEECH_ON%Was. Might be again someday. What's it to you?%SPEECH_OFF%Standing up, %refugee% points.%SPEECH_ON%It were brutes like you who forced good people out of their homes. Good people to drag their whole lives onto the damned road.%SPEECH_OFF%Laughing, %raider% stands suddenly.%SPEECH_ON%Oh, is that right? And what made them so good? That they couldn't swing a sword or protect themselves? Do you believe for one moment that were the boot on the other foot they wouldn't do the same to me? Or to you, too? Folk are only as good as their options.%SPEECH_OFF%The spate's getting wild and some of the other mercenaries get to their feet. Nobody can stop the initial scuffle, the two sellswords exchanging blows and curses as good as any tavern brawl you've seen. Thankfully, nothing too serious comes of the fight."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]%refugee%, наёмник, некогда сам бежавший из родных мест, невидящим взглядом смотрит на %raider%. Налётчик, чувствуя этот взгляд, опускает тарелку с едой.%SPEECH_ON%Какого хрена уставился, а?%SPEECH_OFF%Беженец указывает на него ложкой, с которой капает.%SPEECH_ON%Ты ведь налётчик, да?%SPEECH_OFF%%raider% кивает.%SPEECH_ON%Был. Может, ещё буду когда-нибудь. А тебе какое дело?%SPEECH_OFF%Поднимаясь, %refugee% тычет пальцем.%SPEECH_ON%Такие, как ты, сгоняли добрых людей с их домов. Добрых людей, которым пришлось тащить всю свою жизнь на проклятую дорогу.%SPEECH_OFF%Смеясь, %raider% внезапно встаёт.%SPEECH_ON%Ах, вот как? И чем же они такие добрые? Тем, что не умеют махать мечом и постоять за себя? Неужели ты хоть на миг веришь, что окажись они на моём месте, они не сделали бы со мной того же? Или с тобой? Люди таковы, каковы их возможности.%SPEECH_OFF%Перепалка накаляется, и несколько других наёмников поднимаются на ноги. Первую стычку никто не может остановить: оба наёмника обмениваются ударами и проклятиями не хуже, чем в любой таверной драке, какую вы только видели. К счастью, драка не перерастает во что-то серьёзное."
     }
     // FILE: mod_legends\hooks\events\events\religious_peasants_event.nut
     // context: religious_peasants_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_59.png[/img]The forests have always been a refuge for people - the wilds from whence we came, to the wilds where we always wish to return. And here you find a great number of people, a tribe of the lost, unconcerned with their departed civilizations, draped in religious habits, and carrying great sigils of faith, and tomes of truth. They're impoverished almost to the point of being decadently fashionable, like great kings looking to fit in with commoners. You sit and watch this shuffle by, clinking, clanging, hollow wooden beads rattling, whispers under their breath, raspy and dry. And so they go on, hardly even bothering to look at you."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_59.png[/img]Леса всегда были людям убежищем — дикие чащи, откуда мы пришли и куда всегда мечтаем вернуться. И вот здесь вы находите множество людей, племя заблудших, равнодушных к покинутым цивилизациям, облачённых в религиозные одеяния и несущих великие знаки веры и тома истины. Они нищенствуют почти до декадентской элегантности, словно великие короли, желающие слиться с простолюдинами. Вы садитесь и смотрите, как они бредут мимо: звеня, гремя, постукивая полыми деревянными бусами, шепча себе под нос хрипло и сухо. И так они и идут дальше, почти не удостаивая вас взглядом."
     }
     // context: religious_peasants_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_03.png[/img]Curious, you call out to the procession to ask where they are going. The man in front slowly turns to you, his eyes peering out from the dark of a wrapped shawl. He slowly draws the cloak back, revealing a head scarred in a pattern of religious rites. All the followers behind him slowly follow suit, like a row of cards falling by the brush of a chaotic and mad wind.%SPEECH_ON%Davkul shall see you in the next world!%SPEECH_OFF%One of them shouts and they charge."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_03.png[/img]Заинтересовавшись, вы окликаете процессию и спрашиваете, куда они направляются. Мужчина впереди медленно оборачивается к вам; его глаза выглядывают из темноты замотанного платка. Он неспешно откидывает плащ, открывая голову, изукрашенную шрамами в узоре религиозных обрядов. Все последователи позади него медленно повторяют его движение, словно ряд карт, падающих от дуновения безумного и хаотичного ветра.%SPEECH_ON%Давкул увидит вас в ином мире!%SPEECH_OFF%Кричит один из них, и они бросаются в атаку."
     }
     // context: religious_peasants_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_12.png[/img]{Obviously, this isn't an ordinary sight for you so, curious, you call out to the weary travelers. Words barely leave your lips before the entire line of men stops in an instant and bolts upright. Their cloaks unravel and droop from their heads, and their tomes and sticks and religious imports fall aside in a uniform clatter. The people look around, wide eyes more alive than ever. One screams. Then another. And soon they are all screaming, and some crumple to the ground, clutching their ears as though to silence the horrid howls their mouths had to give, while others wheel in circles, arms out, begging for answers.\n\n Your mere utterance has seemingly broken a spell that was so long over their heads it had brought them here, impoverished, hungry, and insane. Step by step, they were governed by a malicious higher power, and step by step they felt the control in their lives slip away, and with it the sanity all men require to be themselves. Unfortunately, you can hardly ask them what or who did this to them, for some fall over dead while others make naked sprints into the forest. | A curious sight such as this begs questioning, but the second a word leaves your lips the entire troop of religious men bolt upright, the sudden shuffle of clothes and gear clattering in such uniformity it as if a door was slammed shut. The men drop their things and begin screaming. It is a raspy chorus. They all begin to collapse, either buckling on bony knees or clutching their stomachs in pained hunger.\n\n %randombrother% comes up, shaking his head.%SPEECH_ON%Were they cursed? What could have done this?%SPEECH_OFF%You won't ever get an answer for a minute later every single one is dead, looking no better than corpses having recently been thawed out of the mountains. The spell must have forcibly piloted their pilgrimage here, straining the human body while keeping it alive by the mere strand of ethereal malevolence. Although they are all dead, you do not regret freeing them of such a horrid curse.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_12.png[/img]{Разумеется, зрелище для вас непривычное, и вы из любопытства окликаете усталых путников. Не успевают слова слететь с ваших губ, как вся вереница людей разом замирает и резко выпрямляется. Их плащи распахиваются и сползают с голов, а тома, посохи и прочая религиозная утварь с дружным грохотом падают на землю. Люди озираются, их широко распахнутые глаза живее, чем когда-либо. Один кричит. Потом другой. И вскоре кричат уже все: одни падают на землю, зажимая уши, словно пытаясь заглушить жуткий вой, что рвётся из их собственных ртов, другие кружатся на месте, раскинув руки и вымаливая ответы.\n\n Одно лишь ваше слово, похоже, разрушило чары, что так долго висели над ними, что привели их сюда — нищих, голодных и безумных. Шаг за шагом ими управляла злая высшая сила, и шаг за шагом они чувствовали, как ускользает контроль над их жизнями, а вместе с ним — и рассудок, необходимый каждому человеку, чтобы оставаться самим собой. К несчастью, спросить у них, что или кто это сделал, уже почти невозможно: одни падают замертво, другие нагишом бросаются в лес. | Зрелище, подобное этому, так и просит вопросов, но стоит первому слову слететь с ваших губ, как вся толпа религиозных людей резко выпрямляется, и внезапный шорох одежд и снаряжения звучит так слаженно, будто захлопнули дверь. Люди роняют свои пожитки и начинают кричать. Это хриплый хор. Все они начинают валиться с ног: одни подгибаются на костлявых коленях, другие хватаются за животы, корчась от мучительного голода.\n\n %randombrother% подходит, качая головой.%SPEECH_ON%Их кто-то проклял? Что могло с ними такое сделать?%SPEECH_OFF%Ответа вы так и не получите, ибо через минуту все до единого мертвы и выглядят не лучше трупов, недавно оттаявших в горах. Чары, должно быть, насильно вели их в это паломничество, изнуряя человеческое тело, но поддерживая в нём жизнь лишь тонкой нитью потусторонней злобы. Хотя все они мертвы, вы не жалеете, что избавили их от столь ужасного проклятия.}"
     }
     // context: religious_peasants_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_59.png[/img]Curious as to where these people are going, you open your mouth, but %monk% the holy one steps forward, cutting you off and going to the man in front of the troop and has quiet counsel with him. There is plenty of nodding, hrrumphing, and other gesticulations of those who dwell long on things well beyond the human realm. Eventually, the monk comes back.%SPEECH_ON%They're on a pilgrimage and now our name travels with them. Many shall hear of it.%SPEECH_OFF%You thank the monk for a job well done."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_59.png[/img]Вам любопытно, куда идут эти люди, вы открываете рот, но %monk%-монах выступает вперёд, обрывает вас на полуслове и подходит к мужчине во главе толпы, чтобы тихо с ним побеседовать. Слышится немало кивков, хмыканья и прочих телодвижений тех, кто подолгу размышляет о вещах, лежащих далеко за пределами человеческого мира. Наконец монах возвращается.%SPEECH_ON%Они идут в паломничество, и теперь наше имя путешествует вместе с ними. Многие о нём услышат.%SPEECH_OFF%Вы благодарите монаха за отлично выполненную работу."
     }
     // FILE: mod_legends\hooks\events\events\rookie_gets_hurt_event.nut
     // context: rookie_gets_hurt_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]After the battle is over, you find %noncombat% on their knees, body swaying back and forth, nursing a wound. You hear muffled cries in between all-too-loud moans. Approaching, you ask the if everything is alright. %noncombat%'s head shakes and explains that this was the first taste of real, vicious combat. %SPEECH_ON%It was not what I expected and I am not sure if I can continue.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]После боя вы находите %noncombat% на коленях: тело раскачивается взад-вперёд, руки прижаты к ране. Сквозь слишком громкие стоны слышатся приглушённые всхлипы. Подойдя, вы спрашиваете, всё ли в порядке. %noncombat% качает головой и объясняет, что это было первое настоящее, жестокое сражение в жизни.%SPEECH_ON%Я не этого ожидал и не уверен, что смогу продолжать.%SPEECH_OFF%"
     }
     // context: rookie_gets_hurt_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]You tell the mercenary to harden up. When %noncombat% pauses, stifling a cry, you repeat it again. This time, %noncombat% brings a leg out and plants a foot, steadying. With true grit, the mercenary manages to get standing again. Shirt is bloodslaked, face covered in mud and crimson and other viscera battle makes of the living. But %noncombat%'s eyes show a sign of resolve they did not before, the sellsword nods at you before walking back to join the rest of the men."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]Вы велите наёмнику взять себя в руки. Когда %noncombat% замирает, сдерживая крик, вы повторяете ещё раз. На этот раз %noncombat% выставляет ногу и упирается ступнёй, обретая опору. С истинной стойкостью наёмник умудряется снова подняться. Рубаха пропитана кровью, лицо покрыто грязью, багрянцем и прочими потрохами, которыми бой одаривает живых. Но в глазах %noncombat% появляется решимость, которой прежде не было; наёмник кивает вам и идёт обратно к остальным."
     }
     // context: rookie_gets_hurt_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]Unfortunately, telling the mercenary to 'suck it up' gets nowhere. %noncombat% turns to you, face covered in the blood and gore of battle, but before any words can come out, their lip quivers and they keel over again. You ask if %noncombat% wishes to be cut from the company, but the response comes back with a shaken head and a forceful no. I'll get better, he explains. You nod and walk off, but there's little doubt that this poor show of resolve has hurt the mercenary's pride."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]К сожалению, совет 'взять себя в руки' ни к чему не приводит. %noncombat% оборачивается к вам, лицо залито кровью и внутренностями после боя, но не успевает вымолвить ни слова, как губы дрожат и наёмник снова оседает на землю. Вы спрашиваете, не хочет ли %noncombat% покинуть отряд, но в ответ звучит лишь энергичное 'нет' и мотание головой. 'Я исправлюсь', — объясняет наёмник. Вы киваете и отходите, но нет сомнений, что эта жалкая попытка проявить стойкость задела гордость наёмника."
     }
     // context: rookie_gets_hurt_event.o.create.::Legends.Screens.hook()._screen.Options[0].Text
     {
         en = "We will be steeled by combat, or we will be killed by it."
-        ru = ""
+        ru = "Бой закалит нас или убьёт."
     }
     // context: rookie_gets_hurt_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]The mercenary looks around, at the bodies, at the land, at the sky. %noncombat% nods and gets to their feet. Before heading back to camp, thanking you for your words.%SPEECH_ON%Thankee, captain. I'll do a better job of hiding my fears.%SPEECH_OFF%You nod back with a terse smile before putting your fist to your chest.%SPEECH_ON%Bottle it all up right here and don't let anybody else see it. Half of any battle is convincing your opponent that you're crazier than they are. Being fearless is impossible, but faking it for a time is not.%SPEECH_OFF%The sellsword nods again and heads back to camp with head held a little bit higher."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]Наёмник оглядывается по сторонам: на тела, на землю, на небо. %noncombat% кивает и поднимается на ноги. Прежде чем вернуться в лагерь, благодарит вас за слова.%SPEECH_ON%Спасибо, капитан. Буду лучше скрывать свой страх.%SPEECH_OFF%Вы сдержанно улыбаетесь в ответ и прижимаете кулак к груди.%SPEECH_ON%Запри всё это вот здесь и не показывай никому. Половина любого боя — убедить противника, что ты ещё безумнее, чем он. Не бояться невозможно, а вот притворяться какое-то время — вполне.%SPEECH_OFF%Наёмник снова кивает и возвращается в лагерь, чуть выше подняв голову."
     }
     // context: rookie_gets_hurt_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]The mercenary turns to you, tears cutting through the crusts of bloody cheeks. %noncombat%'s head is shaking and asking %SPEECH_ON%How is it that I'm the only one out here crying?%SPEECH_OFF% You shrug and ask if the mercenary wishes to leave the company. %noncombat%'s head shakes again.%SPEECH_ON%I'll get better. I just.. I just need some time to do it, that's all.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]Наёмник оборачивается к вам, и слёзы прорезают корки крови на щеках. %noncombat% качает головой и спрашивает:%SPEECH_ON%Почему здесь плачу только я?%SPEECH_OFF% Вы пожимаете плечами и спрашиваете, не хочет ли наёмник покинуть отряд. %noncombat% снова качает головой.%SPEECH_ON%Я исправлюсь. Мне просто... просто нужно немного времени, вот и всё.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\running_around_event.nut
     // context: running_around_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "%terrainImage%{Walking, running, fighting, fucking, all good for a man's heart. The time spent traveling the land has improved the vitality and vigor of the mercenaries. You even caught one of the cheekier mercenaries flexing into pondwater, admiring %their_dude% own reflection like some a vain noble. | All this running about the land has increased the stamina of the mercenaries. One runs in place, holding a finger to %their_dude% neck. %They_dude% remarks that %their_dude% heart rate isn't going up at all. Another brother remarks that the sellsword doesn't even know how to count. The running %person_dude% pauses.%SPEECH_ON%Oh. That's right.%SPEECH_OFF%}"
-        ru = ""
+        ru = "%terrainImage%{Ходьба, бег, драки, траханье — всё полезно для мужского сердца. Время, проведённое в дороге по этим землям, прибавило наёмникам бодрости и силы. Вы даже застали одного из самых нахальных наёмников за тем, как он играет мышцами перед прудом, любуясь своим отражением, словно тщеславный дворянин. | Все эти пробежки по округе укрепили выносливость наёмников. Один бежит на месте, приложив палец к шее, и замечает, что пульс у него совсем не учащается. Другой брат замечает, что этот наёмник даже считать не умеет. Бегущий замирает.%SPEECH_ON%Ах. Точно.%SPEECH_OFF%}"
     }
     // FILE: mod_legends\hooks\events\events\sacrificed_man_event.nut
     // context: sacrificed_man_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Dude.setTitle()
     {
         en = "the Sacrifice"
-        ru = ""
+        ru = "Жертва"
     }
     // context: sacrificed_man_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "You found this man as a sacrifice, but he arose from his fate to be a servant of Davkul. He asked to fight for you, and you, for some reason, actually agreed."
-        ru = ""
+        ru = "Вы нашли этого человека приговорённым в жертву, но он вырвался из уготованной ему участи, чтобы стать слугой Давкула. Он попросил сражаться за вас, и вы, по какой-то причине, действительно согласились."
     }
     // FILE: mod_legends\hooks\events\events\scenario\lone_wolf_intro_event.nut
     // context: lone_wolf_intro_event.o.create.m.Screens.push().Text
@@ -54012,50 +53990,50 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_05.png[/img]While counting inventory, %sellsword% joins your side, mindlessly picking at this sword or that shield. You set your quill pen down and ask what\'s up for the hired blade sure as shit isn\'t here to count anything. The sellsword explains that another company wishes to use the mercenary\'s swordhand - and they\'re willing to pay more. You ask how much and the sellsword holds up hands to count.%SPEECH_ON%They\'re talking %newpay% crowns a day.%SPEECH_OFF% %sellsword%\'s earning %pay% crowns a day with you.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_05.png[/img]While counting inventory, %sellsword% joins your side, mindlessly picking at this sword or that shield. You set your quill pen down and ask what's up for the hired blade sure as shit isn't here to count anything. The sellsword explains that another company wishes to use the mercenary's swordhand - and they're willing to pay more. You ask how much and the sellsword holds up hands to count.%SPEECH_ON%They're talking %newpay% crowns a day.%SPEECH_OFF% %sellsword%'s earning %pay% crowns a day with you."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Пока вы пересчитываете припасы, %sellsword% подсаживается рядом и рассеянно трогает то меч, то щит. Вы откладываете перо и спрашиваете, что случилось, — уж наверняка наёмный клинок пришёл сюда не подсчёты вести. Наёмник объясняет, что другой отряд хочет нанять его меч — и готов платить больше. Вы спрашиваете, сколько именно, и наёмник поднимает руки, чтобы показать на пальцах.%SPEECH_ON%Они говорят о %newpay% кронах в день.%SPEECH_OFF% %sellsword% получает у вас %pay% крон в день."
     }
     // context: sellsword_gets_better_deal_event.o.create.::Legends.Screens.hook()._screen.Options[0].Text
     {
         en = "I see, time to part ways then."
-        ru = ""
+        ru = "Понятно, значит, пора расставаться."
     }
     // context: sellsword_gets_better_deal_event.o.create.::Legends.Screens.hook()._screen.Options[0].getResult.::Legends.addFallen()
     {
         en = "Got a better paying offer"
-        ru = ""
+        ru = "Получил более выгодное предложение"
     }
     // context: sellsword_gets_better_deal_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         // _screen.Text = "[img]gfx/ui/events/event_05.png[/img] You turn around, crossing your arms and jacking a boot against a crate. Staring out across the land, you tell %sellsword% that the company has been through a lot together and everyone, yourself especially, would hate to say farewell. There is a second family here with the %companyname% and that\'s a rare treat in the mercenary world. In other companies there is no guarantee of what may be found. You know, because you\'ve been there. You\'ve been in the sellsword's very shoes, and you took those shoes and walked. And regretted it.\n\nThe sellsword looks at the ground, thinking your words over. Finally the hired blade nods and agrees to stay. You reaffirm that it is definately the right choice. The mercenary turns and taps a quiver of arrows while walking away.%SPEECH_ON%Might want to refill that.%SPEECH_OFF%";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_05.png[/img] You turn around, crossing your arms and jacking a boot against a crate. Staring out across the land, you tell %sellsword% that the company has been through a lot together and everyone, yourself especially, would hate to say farewell. There is a second family here with the %companyname% and that's a rare treat in the mercenary world. In other companies there is no guarantee of what may be found. You know, because you've been there. You've been in the sellsword's very shoes, and you took those shoes and walked. And regretted it.\n\nThe sellsword looks at the ground, thinking your words over. Finally the hired blade nods and agrees to stay. You reaffirm that it is definately the right choice. The mercenary turns and taps a quiver of arrows while walking away.%SPEECH_ON%Might want to refill that.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img] Вы поворачиваетесь, скрещиваете руки и упираете сапог в ящик. Глядя вдаль, на раскинувшиеся земли, вы говорите %sellsword%, что отряд вместе прошёл через многое и что всем, а вам особенно, было бы тяжело прощаться. Здесь, с %companyname%, есть вторая семья, а это редкая роскошь в мире наёмников. В других отрядах никто не гарантирует, что тебя ждёт. Вы знаете это, потому что сами там были. Вы носили те же самые сапоги наёмного клинка, а потом надели их и ушли. И пожалели об этом.\n\nНаёмник смотрит в землю, обдумывая ваши слова. Наконец наёмный клинок кивает и соглашается остаться. Вы подтверждаете, что это, безусловно, правильный выбор. Наёмник поворачивается и, уходя, стучит пальцем по колчану со стрелами.%SPEECH_ON%Не помешало бы пополнить.%SPEECH_OFF%"
     }
     // context: sellsword_gets_better_deal_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         // _screen.Text = "[img]gfx/ui/events/event_16.png[/img] You turn around, crossing your arms and jacking a boot against a crate. Staring out across the land, you tell %sellsword% that the company has been through a lot together and everyone, yourself especially, would hate to say farewell. There is a second family here with the  %companyname% and that\'s a rare treat in the mercenary world. In other companies there is no guarantee of what may be found. You know, because you\'ve been there. You\'ve been in the sellsword's very shoes, and you took those shoes and walked. And regretted it.\n\n The sellsword looks at the ground, thinking your words over. Finally the hired blade's head shakes slowly, with pursed lips and a look of \'sorry\'. You argue that it is the wrong choice, but %sellsword%\'s having none of it. The mercenary turns and taps a quiver of arrows while walking away.%SPEECH_ON%Might want to refill that.%SPEECH_OFF%The arrows are a little low, but all you can think about is figuring out how to replace such a good swordhand";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_16.png[/img] You turn around, crossing your arms and jacking a boot against a crate. Staring out across the land, you tell %sellsword% that the company has been through a lot together and everyone, yourself especially, would hate to say farewell. There is a second family here with the  %companyname% and that's a rare treat in the mercenary world. In other companies there is no guarantee of what may be found. You know, because you've been there. You've been in the sellsword's very shoes, and you took those shoes and walked. And regretted it.\n\n The sellsword looks at the ground, thinking your words over. Finally the hired blade's head shakes slowly, with pursed lips and a look of 'sorry'. You argue that it is the wrong choice, but %sellsword%'s having none of it. The mercenary turns and taps a quiver of arrows while walking away.%SPEECH_ON%Might want to refill that.%SPEECH_OFF%The arrows are a little low, but all you can think about is figuring out how to replace such a good swordhand"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_16.png[/img] Вы поворачиваетесь, скрещиваете руки и упираете сапог в ящик. Глядя вдаль, на раскинувшиеся земли, вы говорите %sellsword%, что отряд вместе прошёл через многое и что всем, а вам особенно, было бы тяжело прощаться. Здесь, с  %companyname%, есть вторая семья, а это редкая роскошь в мире наёмников. В других отрядах никто не гарантирует, что тебя ждёт. Вы знаете это, потому что сами там были. Вы носили те же самые сапоги наёмного клинка, а потом надели их и ушли. И пожалели об этом.\n\n Наёмник смотрит в землю, обдумывая ваши слова. Наконец наёмный клинок медленно качает головой, поджав губы, и во взгляде его читается 'прости'. Вы убеждаете его, что это неверный выбор, но %sellsword% и слышать не желает. Наёмник поворачивается и, уходя, стучит пальцем по колчану со стрелами.%SPEECH_ON%Не помешало бы пополнить.%SPEECH_OFF%Стрел осталось маловато, но вы думаете только о том, как заменить такого хорошего рубаку."
     }
     // context: sellsword_gets_better_deal_event.o.create.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = _event.m.Sellsword.getName() + " leaves the " + ::World.Assets.getName()
         mode = "pattern"
-        en = "<_event.m.Sellsword.getName()> leaves the <::World.Assets.getName()>"
-        ru = ""
+        en = "<sellsword:str> leaves the <company:str>"
+        ru = "<sellsword> покидает <company>"
     }
     // context: sellsword_gets_better_deal_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         // _screen.Text = "[img]gfx/ui/events/event_04.png[/img] You sigh. %sellsword% nods and starts to leave, but you stop the mercenary. You\'ll pay the amount to stay the move. The %companyname% simply cannot afford to lose a blade like that.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_04.png[/img] You sigh. %sellsword% nods and starts to leave, but you stop the mercenary. You'll pay the amount to stay the move. The %companyname% simply cannot afford to lose a blade like that."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img] Вы вздыхаете. %sellsword% кивает и уже собирается уйти, но вы останавливаете наёмника. Вы заплатите эту сумму, чтобы он остался. %companyname% просто не может позволить себе потерять такой клинок."
     }
     // context: sellsword_gets_better_deal_event.o.create.::Legends.Screens.hook()._screen.Options[0].Text
     {
         en = "A good sword doesn't come cheap."
-        ru = ""
+        ru = "Хороший меч дёшево не купишь."
     }
     // FILE: mod_legends\hooks\events\events\sellsword_vs_raider_event.nut
     // context: sellsword_vs_raider_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -54063,34 +54041,34 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_82.png[/img]The raider, %raider%, is sharpening a weapon beside the campfire, telling stories of days raiding coasts and making off with piles of loot, a crooked smile grinning in the blade\'s sharpened sheen. %sellsword% the sellsword listens for a time then gets up laughing.%SPEECH_ON%Oh, friend, them quite the stories you tell. Here\'s mine: I earned my keep killing folk, whether in their homes or in battle, but folk nonetheless. You run about in yer boats, waitin\' for the menfolk to be gone, then ya scamper across the beaches to kick the little lads, rape the lasses, and steal from old friars. You got nothing to boast of, raider.%SPEECH_OFF%%raider% lowers the blade.%SPEECH_ON%We islanders at least have honor amongst us, whereas you\'d stab the %companyname% in the back for an extra crown in your purse. Speak ill of my past again, sellsword, and I\'ll have that mouth of yours gnawing dirt.%SPEECH_OFF%An exchange of fightin\' words leads to just that: a fight. Blades flash and blood is spilled. The rest of the company jumps in before too much damage can be done.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_82.png[/img]The raider, %raider%, is sharpening a weapon beside the campfire, telling stories of days raiding coasts and making off with piles of loot, a crooked smile grinning in the blade's sharpened sheen. %sellsword% the sellsword listens for a time then gets up laughing.%SPEECH_ON%Oh, friend, them quite the stories you tell. Here's mine: I earned my keep killing folk, whether in their homes or in battle, but folk nonetheless. You run about in yer boats, waitin' for the menfolk to be gone, then ya scamper across the beaches to kick the little lads, rape the lasses, and steal from old friars. You got nothing to boast of, raider.%SPEECH_OFF%%raider% lowers the blade.%SPEECH_ON%We islanders at least have honor amongst us, whereas you'd stab the %companyname% in the back for an extra crown in your purse. Speak ill of my past again, sellsword, and I'll have that mouth of yours gnawing dirt.%SPEECH_OFF%An exchange of fightin' words leads to just that: a fight. Blades flash and blood is spilled. The rest of the company jumps in before too much damage can be done."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_82.png[/img]Налётчик %raider% точит оружие у костра и рассказывает истории о днях, когда он разорял побережья и уходил с грудами добычи; кривая ухмылка отражается в начищенном блеске клинка. %sellsword%-наёмник слушает какое-то время, а затем встаёт со смехом.%SPEECH_ON%Ох, друг, и славные же ты рассказываешь истории. А вот моя: я добывал хлеб, убивая людей — в их домах или в бою, но всё же людей. А ты носишься на своих лодках, ждёшь, пока мужчины уйдут, а потом скачешь по пляжам, пиная мальчишек, насилуя девиц и обирая старых монахов. Нечем тебе хвастаться, налётчик.%SPEECH_OFF%%raider% опускает клинок.%SPEECH_ON%У нас, островитян, по крайней мере, есть честь меж своими, а ты воткнёшь нож в спину %companyname% ради лишней кроны в кошеле. Ещё раз дурно отзовёшься о моём прошлом, наёмник, и я заставлю эту твою глотку жевать землю.%SPEECH_OFF%Перепалка на словах приводит именно к тому, чем и должна: к драке. Сверкают клинки, льётся кровь. Остальные члены отряда бросаются разнимать, пока не случилось слишком большого урона."
     }
     // FILE: mod_legends\hooks\events\events\shady_character_offers_map_event.nut
     // context: shady_character_offers_map_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_41.png[/img]%peddler% the peddler steps forward, hands out just like the traveling merchant's had been. Apparently this is a common tactic amongst honest thieves.%SPEECH_ON%Sir, sir, please. Come on. That price is outrageous.%SPEECH_OFF%The merchant's face sours.%SPEECH_ON%There is nothing outrageous about it, I promise you.%SPEECH_OFF%But your peddler persists.%SPEECH_ON%Clearly there is something outrageous, because I just said so, did I not?%SPEECH_OFF%The merchant nods. The peddler continues.%SPEECH_ON%So we've decided to not purchase it at your original asking price. That much is clear. So, friend, I think we will purchase it for %newcost%. That is fair to all parties involved, and surely a fine businessman such as yourself can see a deal! We're hardly businessmen ourselves, but we know that's a good deal!%SPEECH_OFF%The merchant scratches his chin, then nods.%SPEECH_ON%Alright, that price is fair.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_41.png[/img]%peddler%-коробейник выступает вперёд, протягивая руки точно так же, как до него это делал бродячий торговец. Похоже, это распространённый приём среди честных воров.%SPEECH_ON%Сударь, сударь, ну пожалуйста. Ну что вы. Эта цена возмутительна.%SPEECH_OFF%Лицо торговца киснет.%SPEECH_ON%В ней нет ничего возмутительного, уверяю вас.%SPEECH_OFF%Но ваш коробейник не отступает.%SPEECH_ON%Очевидно, что-то возмутительное в ней есть, ведь я только что это сказал, разве нет?%SPEECH_OFF%Торговец кивает. Коробейник продолжает.%SPEECH_ON%Итак, мы решили не покупать у вас по первоначальной цене. Это ясно. Поэтому, друг мой, думаю, мы купим это за %newcost%. Это честно для всех сторон, и уж такой почтенный коммерсант, как вы, наверняка способен разглядеть выгодную сделку! Мы и сами не больно-то коммерсанты, но уж точно знаем, что это выгодная сделка!%SPEECH_OFF%Торговец чешет подбородок, затем кивает.%SPEECH_ON%Ладно, такая цена справедлива.%SPEECH_OFF%"
     }
     // context: shady_character_offers_map_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_41.png[/img]While you're talking to the merchant, %thief% the thief sidles up next to you, appearing rather interested in the conversation. %thief% glances at you. You do a double take. %thief% grins and nods. You quickly eye the salesman then glance back at the thief and nod. The merchant is in the middle of his sales pitch and sees none of this. He keeps talking, but you hear little of it. You just know to keep nodding for a merchant such as he only tells you things you want to hear anyway.\n\n The thief slips around the back and drops a weapon into the mud.%SPEECH_ON%Clumsy me.%SPEECH_OFF% %thief% bends down, pauses, there's a motion you can hardly detect, and then %thief%'s upright again. %thief% gives you a wink. You tell the merchant you appreciate the offer, but you'll have to pass. When he's gone, %thief% presents you with the map and grins.%SPEECH_ON%They say the best things in life are free.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_41.png[/img]Пока вы беседуете с торговцем, вор %thief% подкрадывается к вам сбоку, явно заинтересовавшись разговором. %thief% бросает на вас взгляд. Вы удивлённо смотрите ещё раз. %thief% ухмыляется и кивает. Вы быстро смотрите на продавца, затем снова на вора, и киваете. Торговец как раз расписывает свой товар и ничего этого не замечает. Он продолжает говорить, но вы почти не слушаете. Вы просто знаете, что надо кивать, ведь такой торговец всё равно говорит только то, что вы хотите услышать.\n\n Вор скользит за спину и роняет оружие в грязь.%SPEECH_ON%Какой же я неловкий.%SPEECH_OFF% %thief% наклоняется, медлит — неуловимое движение, — и снова выпрямляется. %thief% подмигивает вам. Вы говорите торговцу, что цените предложение, но вынуждены отказаться. Когда он уходит, %thief% с ухмылкой протягивает вам карту.%SPEECH_ON%Говорят, лучшие вещи в жизни достаются бесплатно.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\shooting_contest_event.nut
     // context: shooting_contest_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img] You throw your hands up and tell the company to do what they must before retiring back to your tent. Outside comes the twang of released arrows quickly followed by the thwap of them finding their targets. Again and again. The din of mercenaries grows louder as what you can only assume what is a throng of observers grows. Finally, the contest is at some sort of end - indicated by a refreshing silence - and you get back to work."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img] Вы вскидываете руки и говорите отряду делать что хотят, а сами уходите в шатёр. Снаружи слышится звон спущенных тетив, а следом — глухой стук попаданий в мишени. Снова и снова. Гул наёмников становится громче, и, по всей видимости, собирается всё больше зевак. Наконец состязание каким-то образом заканчивается — об этом говорит долгожданная тишина, — и вы возвращаетесь к работе."
     }
     // context: shooting_contest_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_10.png[/img]Feeling as though their arguments will never end, you give them the go-ahead to have their little competition before retiring back to your tent. Soon thereafter you hear the arrows nocking, releasing, and finding targets. Things which go 'thwang' soon go 'thwap' and the air is slowly filled with the din of a watching crowd. As you try to focus, you notice that the mercenaries have been shooting fervently for quite some time now. You step back out of your tent to find the two archers bickering some more, each one pointing a finger at the other before picking up an arrow and angrily launching it downrange. Their targets aren't even targets anymore, but small bushes of arrow shafts upon which break every other shot that lands upon them.\n\nShaking your head, you order the two to stop at once before they use up every last arrow the company has."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img]Чувствуя, что их спорам не будет конца, вы даёте им добро на небольшое состязание, а сами возвращаетесь в шатёр. Вскоре слышится, как стрелы ложатся на тетиву, срываются и находят цели. Звук 'тванг' вскоре сменяется звуком 'шлёп', и воздух постепенно наполняется гулом зевак. Пытаясь сосредоточиться, вы замечаете, что наёмники уже довольно долго ожесточённо стреляют. Вы снова выходите из шатра и застаёте двух лучников всё ещё переругивающимися: каждый тычет пальцем в другого, затем хватает стрелу и сердито пускает её в сторону мишеней. Их мишени уже давно не мишени, а маленькие кустики из стрел, и каждый второй попавший в них выстрел разбивается вдребезги.\n\nКачая головой, вы приказываете обоим немедленно остановиться, пока они не израсходовали все стрелы отряда."
     }
     // context: shooting_contest_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "You shake your head no for supplies are far too low to enage in such behavior. The mercenaries sigh and walk away, continuing to argue with one another long and loud into the distance."
-        ru = ""
+        ru = "Вы качаете головой: припасов слишком мало, чтобы позволить себе такие забавы. Наёмники вздыхают и уходят, продолжая громко и долго спорить друг с другом, пока не скрываются вдали."
     }
     // FILE: mod_legends\hooks\events\events\shortsighted_shoots_bro_event.nut
     // context: shortsighted_shoots_bro_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -54098,7 +54076,7 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_10.png[/img] You take a good, long look at the mercenaries, a gaze that flickers from one to the other and then back again, all the while shaking your head. %shortsightedtarget% is holding %their_otherguy% head, a rather large lump cresting at the hairline. %They_otherguy% looks at %shortsighted% then to you. Both sellswords shrug. You ask %shortsighted% what happened. %They_shortsighted% explains.%SPEECH_ON%Thought I saw somethin\' that wasn\'t there.%SPEECH_OFF%Incredulously, %shortsightedtarget% throws %their_otherguy% hand out.%SPEECH_ON%I said, \'Hey, it\'s me\' and you clocked me anyway.%SPEECH_OFF%Throwing out %their_shortsighted% own hands, %shortsighted% defends %themselves_shortsighted%.%SPEECH_ON%\'Hey it\'s me\' aren\'t words beholden to ya! Anyone can say them words! I reckon anyone ill-willed would say them very words before putting me to the sword, I bet ya!%SPEECH_OFF%It appears that %shortsighted%\'s poor eyesight has led to something of an accident.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_10.png[/img] You take a good, long look at the mercenaries, a gaze that flickers from one to the other and then back again, all the while shaking your head. %shortsightedtarget% is holding %their_otherguy% head, a rather large lump cresting at the hairline. %They_otherguy% looks at %shortsighted% then to you. Both sellswords shrug. You ask %shortsighted% what happened. %They_shortsighted% explains.%SPEECH_ON%Thought I saw somethin' that wasn't there.%SPEECH_OFF%Incredulously, %shortsightedtarget% throws %their_otherguy% hand out.%SPEECH_ON%I said, 'Hey, it's me' and you clocked me anyway.%SPEECH_OFF%Throwing out %their_shortsighted% own hands, %shortsighted% defends %themselves_shortsighted%.%SPEECH_ON%'Hey it's me' aren't words beholden to ya! Anyone can say them words! I reckon anyone ill-willed would say them very words before putting me to the sword, I bet ya!%SPEECH_OFF%It appears that %shortsighted%'s poor eyesight has led to something of an accident."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_10.png[/img] Вы долго и внимательно смотрите на наёмников, переводя взгляд с одного на другого и обратно, и всё это время качаете головой. %shortsightedtarget% держится за голову, у линии волос вздулась довольно большая шишка. Тот смотрит на %shortsighted%, потом на вас. Оба наёмника пожимают плечами. Вы спрашиваете %shortsighted%, что случилось. Наёмник объясняет.%SPEECH_ON%Показалось, что вижу что-то, чего там нет.%SPEECH_OFF%Не веря своим ушам, %shortsightedtarget% разводит руками.%SPEECH_ON%Я же сказал: 'Эй, это я', а ты всё равно меня стукнул.%SPEECH_OFF%Всплеснув руками, %shortsighted% оправдывается.%SPEECH_ON%Слова 'эй, это я' не тебе одному принадлежат! Любой может так сказать! Бьюсь об заклад, любой злодей скажет именно эти слова, прежде чем проткнуть меня мечом!%SPEECH_OFF%Похоже, плохое зрение %shortsighted% привело к своего рода несчастному случаю."
     }
     // FILE: mod_legends\hooks\events\events\spartan_should_eat_more_event.nut
     // context: spartan_should_eat_more_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -54106,27 +54084,27 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_05.png[/img] %spartan% has always been a bit tight with how much %they_spartan% eats. You\'re not sure if it\'s part of some religious rite, a sense of duty, or %they_spartan%\'s just not a big eater. Regardless, the lack of food has weakened the %person_spartan% and you find %them_spartan% barely able to sit upright on a log. You\'ve got a bowl of meat and corn in hand, wondering if maybe you should offer it to %them_spartan%.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_05.png[/img] %spartan% has always been a bit tight with how much %they_spartan% eats. You're not sure if it's part of some religious rite, a sense of duty, or %they_spartan%'s just not a big eater. Regardless, the lack of food has weakened the %person_spartan% and you find %them_spartan% barely able to sit upright on a log. You've got a bowl of meat and corn in hand, wondering if maybe you should offer it to %them_spartan%."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img] %spartan% всегда был несколько скромен в еде. Вы не уверены, часть ли это какого-то религиозного обряда, чувство долга или просто этот человек не любит много есть. Как бы то ни было, нехватка еды ослабила наёмника, и вы застаёте его едва способным сидеть прямо на бревне. В руках у вас миска с мясом и кукурузой, и вы раздумываете, не предложить ли её бедняге."
     }
     // context: spartan_should_eat_more_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img] You decide that the %person_spartan% has probably been through this before and decide to leave %them_spartan% be. A few moments later, you catch %them_spartan% walking and talking just fine. In fact, %they_spartan% gets around pretty well for a %person_spartan% who eats so lightly!"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img] Вы решаете, что бедолага, вероятно, уже проходил через это раньше, и оставляете его в покое. Несколько мгновений спустя вы застаёте его вполне бодро идущим и разговаривающим. Более того, он неплохо держится для человека, который так мало ест!"
     }
     // context: spartan_should_eat_more_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img] The %person_spartan%'s done this before, %they_spartan% can do it again. You turn around to go eat your meal elsewhere, only to hear the %person_spartan% crumple to the ground. %They_spartan%'s completely passed out and appears to have hit %their_spartan% head on the way down."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img] Этот человек уже через такое проходил, сможет и ещё раз. Вы отворачиваетесь, чтобы поесть в другом месте, и вдруг слышите, как тело с глухим стуком падает на землю. Бедняга без сознания и, похоже, ударился головой при падении."
     }
     // context: spartan_should_eat_more_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img] You order the %person_spartan% to eat. %They_spartan% resists, but you remind %them_spartan% that it is an 'order', not a request. The sellsword does as told, eating rather gingerly from your bowl. %They_spartan% complains that %they_spartan% does not wish to eat anymore, but you order %them_spartan% to finish the meal. In time, whatever ailed %them_spartan% seems lifted. Energy returns to %their_spartan% eyes and %they_spartan% gets up with a good spring in %their_spartan% step. Unfortunately, %they_spartan% does not care for being told to break %their_spartan% personal codes."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img] Вы приказываете поесть. Наёмник упирается, но вы напоминаете, что это 'приказ', а не просьба. Наёмник слушается и довольно осторожно ест из вашей миски. Он жалуется, что больше не хочет, но вы велите доесть. Со временем всё, что его мучило, будто отступает. В глазах возвращается блеск, и он поднимается с лёгкостью в движениях. К сожалению, ему совсем не по нраву, когда его заставляют нарушать собственные принципы."
     }
     // context: spartan_should_eat_more_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img] Ordering the %person_spartan% to eat, the %person_spartan% does as told. At first, %they_spartan% seems rather reluctant, but after a few bites %they_spartan% dives into the bowl, engorging %themselves_spartan% in juices and flecks of corn dot %their_spartan% cheeks. %They_spartan% is almost mad with delight. You've reminded %them_spartan% of just how good food can be. Personally, you thought the meat was a little overcooked."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img] Вы приказываете поесть, и наёмник подчиняется. Сначала он выглядит довольно неохотно, но после нескольких кусков набрасывается на миску, утопая в соке, а по щекам разлетаются кукурузные зёрна. Он чуть не сходит с ума от удовольствия. Вы напомнили ему, какой вкусной может быть еда. Лично вам мясо показалось слегка пережаренным."
     }
     // FILE: mod_legends\hooks\events\events\special\desertion_event.nut
     // context: desertion_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -54156,91 +54134,91 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_05.png[/img] %strong1% and %strong2% - the strongest mercenaries in the outfit by some measure - are apparently undertaking something of a competition to see who is the better. You watch as they carry enormous stones from one side of an ad hoc competitive ground to the other. Then they take turns seeing how far they can throw these very stones. And then they roll the stones up a nearby hill. And then they see who can completely bury a stone the fastest.\n\nAll in all, there are a lot of heavy stones being jostled about and by the end of the festive affair both sellswords are completely exhausted. Even without a winner, the time-honored tradition of moving rocks around to no real end has improved the company\'s morale.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_05.png[/img] %strong1% and %strong2% - the strongest mercenaries in the outfit by some measure - are apparently undertaking something of a competition to see who is the better. You watch as they carry enormous stones from one side of an ad hoc competitive ground to the other. Then they take turns seeing how far they can throw these very stones. And then they roll the stones up a nearby hill. And then they see who can completely bury a stone the fastest.\n\nAll in all, there are a lot of heavy stones being jostled about and by the end of the festive affair both sellswords are completely exhausted. Even without a winner, the time-honored tradition of moving rocks around to no real end has improved the company's morale."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img] %strong1% и %strong2% — по некоторым меркам самые сильные наёмники в отряде — по-видимому, затеяли что-то вроде состязания, чтобы выяснить, кто из них лучше. Вы смотрите, как они таскают огромные камни с одного края импровизированной площадки на другой. Затем они по очереди проверяют, как далеко можно зашвырнуть эти самые камни. Потом катят валуны вверх по соседнему холму. А затем выясняют, кто быстрее полностью закопает камень.\n\nВ общем, тяжёлых камней наворочали немало, и к концу этого празднества оба наёмника совершенно измотаны. Даже без победителя почтенная традиция таскать туда-сюда камни без всякого смысла подняла боевой дух отряда."
     }
     // FILE: mod_legends\hooks\events\events\supposed_witch_event.nut
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.Options.Text
     {
         en = "Alright, we'll take you."
-        ru = ""
+        ru = "Ладно, мы берём тебя с собой."
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.Options.Text
     {
         en = "I hope she finds somewhere safe to be."
-        ru = ""
+        ru = "Надеюсь, она найдёт себе безопасное место."
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Dude.setTitle()
     {
         en = "the Roasted"
-        ru = ""
+        ru = "Поджаренная"
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "While visiting the local village you found %name% tied to a stake and set %them% free, now %they% fights with you and for %their% freedom"
-        ru = ""
+        ru = "Во время посещения местной деревни вы нашли %name% привязанной к столбу и освободили; теперь она сражается с вами и за свою свободу"
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = bro.getName() + " suffers " + injury.getNameOnly()
         mode = "pattern"
-        en = "<bro.getName()> suffers <injury.getNameOnly()>"
-        ru = ""
+        en = "<bro:str> suffers <injury:str>"
+        ru = "<bro> получает травму: <injury>"
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = bro.getName() + " suffers light wounds"
         mode = "pattern"
-        en = "<bro.getName()> suffers light wounds"
-        ru = ""
+        en = "<bro:str> suffers light wounds"
+        ru = "<bro> получает лёгкие ранения"
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start.bro.improveMood()
     {
         en = "You saved a woman from being burned at the stake"
-        ru = ""
+        ru = "Спас женщину от сожжения на костре"
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()
     // en = "Witchhunter"  // идентификатор экрана
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Witchhunter.improveMood()
     {
         en = "Killed an evil spirit"
-        ru = ""
+        ru = "Убил злого духа"
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start.bro.improveMood()
     {
         en = "Saw an evil spirit meet its end"
-        ru = ""
+        ru = "Видел, как погиб злой дух"
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]The holy one, %monk%, sits with the town's own friar and talks for a time. When they are done, a nod is given to the torchman who sets the wooden pallets aflame. The woman screams for mercy, but the flames have none for her, slowly working up feet first. It is a horrific sight and only when the smoke is a choking cloud does the dying woman go silent. The fire consumes her entirely as the rest of the town claps and cheers. %monk% states that she was clearly a witch and had to be done away with. You're not sure. All you saw was a woman burned alive, but you trust that they know more than you about the war between the old gods and the evils of sorcery."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_79.png[/img]Святой муж %monk% садится рядом с местным монахом и о чём-то беседует с ним. Когда они заканчивают, факельщику подают знак, и тот поджигает деревянные подмостки. Женщина кричит, моля о пощаде, но пламя не знает пощады: оно медленно ползёт от ступней вверх. Это ужасное зрелище, и только когда дым превращается в удушливое облако, умирающая затихает. Огонь поглощает её целиком под аплодисменты и радостные крики остальных горожан. %monk% заявляет, что она явно была ведьмой и с ней пришлось покончить. Вы не уверены. Всё, что вы видели, — как женщину сожгли заживо, но вы полагаетесь на то, что им виднее, чем вам, в войне между старыми богами и злом колдовства."
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Monk.improveMood()
     {
         en = "Had a witch burned"
-        ru = ""
+        ru = "Добился сожжения ведьмы"
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start.bro.improveMood()
     {
         en = "Saw a witch burning at the stake"
-        ru = ""
+        ru = "Видел, как ведьму сжигали на костре"
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]%cultist% steps forward and looks the villagers up and down, with a slowing shaking head.%SPEECH_ON%You all should kill yourselves.%SPEECH_OFF%The town monk rustles up his cloak.%SPEECH_ON%E-excuse me?%SPEECH_OFF%The cultist starts to cut the woman down. A few of your mercenaries step forward to stop anyone from protesting. When she's free and sent running for her own safety, %cultist% speaks again.%SPEECH_ON%Kill yourselves. Each of you. Tonight. You've angered Davkul and his rage is a debt you'd do best to pay yourself.%SPEECH_OFF%The monk opens his mouth to say something, but his nose cracks as though indented by an invisible stone. He lurches, blood spewing from his nostrils. %cultist% nods.%SPEECH_ON%Hmm, he is angrier than I had thought. Davkul awaits us all, but he is now on your doorstep.%SPEECH_OFF%Screaming, the monk falls to the ground as his jaw sickeningly cracks open, his mouth left permanently ajar. The villagers scream and disperse like rabbits beneath the shadow of a hawk."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_79.png[/img]%cultist% выступает вперёд и оглядывает селян сверху вниз, медленно качая головой.%SPEECH_ON%Вам всем стоит убить себя.%SPEECH_OFF%Городской монах встряхивает складками плаща.%SPEECH_ON%П-простите?%SPEECH_OFF%Культист начинает развязывать женщину. Несколько ваших наёмников выходят вперёд, чтобы пресечь любой протест. Когда она освобождена и убегает в поисках безопасности, %cultist% снова говорит.%SPEECH_ON%Убейте себя. Каждый из вас. Сегодня ночью. Вы разгневали Давкула, и его ярость — это долг, который лучше всего заплатить собственной рукой.%SPEECH_OFF%Монах открывает рот, чтобы что-то сказать, но его нос хрустит, словно в него ударил невидимый камень. Он пошатывается, кровь хлещет из ноздрей. %cultist% кивает.%SPEECH_ON%Хм, он разгневан сильнее, чем я думал. Давкул ждёт нас всех, но сейчас он уже у вашего порога.%SPEECH_OFF%С воплем монах падает на землю: его челюсть с отвратительным треском распахивается, и рот остаётся открытым навсегда. Селяне кричат и разбегаются, как зайцы под тенью ястреба."
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Cultist.improveMood()
     {
         en = "Witnessed Davkul's power"
-        ru = ""
+        ru = "Стал свидетелем силы Давкула"
     }
     // context: supposed_witch_event.o.create.::Legends.Screens.hook()._screen.start.bro.worsenMood()
     {
         // bro.worsenMood(1.0, _event.m.Cultist.getName() + " freed a witch");
         mode = "pattern"
-        en = "<_event.m.Cultist.getName()> freed a witch"
-        ru = ""
+        en = "<cultist:str> freed a witch"
+        ru = "<cultist> освободил ведьму"
     }
     // FILE: mod_legends\hooks\events\events\surefooted_saves_damsel_event.nut
     // context: surefooted_saves_damsel_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -54248,7 +54226,7 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_85.png[/img]A few mercenaries come back to you with the most curious of stories. Apparently %surefooted%, the ever surefooted sellsword, managed to make a bit of a name for himself in %townname%.\n\n While carousing with ladies on a tavern staircase, the bannister broke and a damsel went careening downward. With a horn of ale in one hand and a wench wrapped in the tender grip of the other, the mercenary stuck his foot out and managed to catch the falling mistress on the toe of his boot, quite literally bringing her to heel much to the roaring applause of the inebriated crowd below. You ask where he is now. The mercenaries laugh.%SPEECH_ON%Dropping trou with the easily impressed, what else?%SPEECH_OFF%";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_85.png[/img]A few mercenaries come back to you with the most curious of stories. Apparently %surefooted%, the ever surefooted sellsword, managed to make a bit of a name for himself in %townname%.\n\n While carousing with ladies on a tavern staircase, the bannister broke and a damsel went careening downward. With a horn of ale in one hand and a wench wrapped in the tender grip of the other, the mercenary stuck his foot out and managed to catch the falling mistress on the toe of his boot, quite literally bringing her to heel much to the roaring applause of the inebriated crowd below. You ask where he is now. The mercenaries laugh.%SPEECH_ON%Dropping trou with the easily impressed, what else?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_85.png[/img]Несколько наёмников возвращаются к вам с прелюбопытнейшими историями. По-видимому, %surefooted%, тот самый наёмник с твёрдой поступью, сумел прославиться в %townname%.\n\n Пока он кутил с дамами на лестнице таверны, перила сломались, и одна девица полетела вниз. С рогом эля в одной руке и с девицей, зажатой в нежных объятиях другой, наёмник выставил ногу и умудрился поймать падающую красавицу носком сапога, буквально поставив её на каблук — к громовым аплодисментам пьяной толпы внизу. Вы спрашиваете, где он сейчас. Наёмники смеются.%SPEECH_ON%Спускает штаны перед теми, кого легко впечатлить, а что ещё?%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\swordmaster_teaches_event.nut
     // context: swordmaster_teaches_event.o.create.::Legends.Screens.hook()._screen.Text
@@ -54256,144 +54234,144 @@ local pairs = [
         // _screen.Text = "[img]gfx/ui/events/event_17.png[/img]An old mercenary\'s voice is heard quietly issuing orders.%SPEECH_ON%The foot leads, the body follows. Again.%SPEECH_OFF%You find %swordmaster% the swordmaster and %swordstudent% practicing in a field. The elder\'s head shakes at the most recent display of swordsmanship.%SPEECH_ON%The foot leads, the body follows. Again!%SPEECH_OFF%The student practices what is taught. Nodding, the swordmaster barks another order.%SPEECH_ON%Now do it in reverse. The foot retreats, the body follows. Do not retreat with your mind. Let your feet do the thinking for you. Instinct is survival! Thinking is death! Move as though the world demanded it. If a wind blows are you faster than the leaves which hear its call? I see. Good... you are learning. Now... again.%SPEECH_OFF%";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_17.png[/img]An old mercenary's voice is heard quietly issuing orders.%SPEECH_ON%The foot leads, the body follows. Again.%SPEECH_OFF%You find %swordmaster% the swordmaster and %swordstudent% practicing in a field. The elder's head shakes at the most recent display of swordsmanship.%SPEECH_ON%The foot leads, the body follows. Again!%SPEECH_OFF%The student practices what is taught. Nodding, the swordmaster barks another order.%SPEECH_ON%Now do it in reverse. The foot retreats, the body follows. Do not retreat with your mind. Let your feet do the thinking for you. Instinct is survival! Thinking is death! Move as though the world demanded it. If a wind blows are you faster than the leaves which hear its call? I see. Good... you are learning. Now... again.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_17.png[/img]Слышится тихий голос старого наёмника, отдающий приказы.%SPEECH_ON%Нога ведёт, тело следует. Ещё раз.%SPEECH_OFF%Вы находите %swordmaster%-мастера меча и %swordstudent% на поле, где они упражняются. Старик качает головой, глядя на очередное упражнение с мечом.%SPEECH_ON%Нога ведёт, тело следует. Ещё раз!%SPEECH_OFF%Ученик повторяет то, чему его учат. Кивнув, мастер меча рявкает новый приказ.%SPEECH_ON%А теперь в обратную сторону. Нога отступает, тело следует. Не отступай мыслью. Пусть ноги думают за тебя. Инстинкт — это выживание! Размышление — смерть! Двигайся так, словно этого требует весь мир. Если подует ветер, ты быстрее листьев, что слышат его зов? Понимаю. Хорошо... ты учишься. А теперь... ещё раз.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\the_horseman_event.nut
     // context: the_horseman_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "%terrainImage%You take out your blade and cut the man down. He crumples onto his shoulders and splays out, his lashed back in the dirt. The soil may as well have been salt judging by his wailing. One of the whippers stands up.%SPEECH_ON%Hey, just what do you think you're doing? We ain't finished here!%SPEECH_OFF%%randombrother% draws %their_randombrother% weapon and the man backs off. The horse owner spits and shakes his head.%SPEECH_ON%Are you really going to defend this piece of work? Ain't that some fucking horseshit. I guess now I can say I've seen it all which is exactly what I said when I caught this bastard porkin' my dead horse!%SPEECH_OFF%The man catches his breath then points at the recently rescued.%SPEECH_ON%I hope you die on your first day out ya filly fiddling bastard.%SPEECH_OFF%"
-        ru = ""
+        ru = "%terrainImage%Вы обнажаете клинок и перерезаете верёвки. Человек заваливается на плечо и распластывается на земле, исполосованная спина в грязи. Судя по его воплям, земля под ним могла бы быть и солью. Один из палачей с кнутом поднимается.%SPEECH_ON%Эй, какого чёрта ты делаешь? Мы ещё не закончили!%SPEECH_OFF%%randombrother% обнажает оружие, и мужчина отступает. Владелец лошади сплёвывает и качает головой.%SPEECH_ON%Ты правда собираешься защищать это ничтожество? Вот уж воистину конский навоз. Пожалуй, теперь я могу сказать, что повидал всё, — точь-в-точь как я сказал, когда застукал этого ублюдка за траханьем моей дохлой кобылы!%SPEECH_OFF%Мужчина переводит дух, а затем указывает на только что спасённого.%SPEECH_ON%Надеюсь, ты подохнешь в первый же день на воле, кобылий ублюдок.%SPEECH_OFF%"
     }
     // context: the_horseman_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Dude.setTitle()
     {
         en = "the Filly Fiddler"
-        ru = ""
+        ru = "Кобылий ухажёр"
     }
     // context: the_horseman_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "You found %name% being whipped for 'involving' himself with a dead horse. Hopefully that past is, er, behind him now."
-        ru = ""
+        ru = "Вы нашли %name% в тот момент, когда его стегали кнутом за 'близость' с дохлой лошадью. Будем надеяться, что это прошлое, э-э, осталось позади."
     }
     // context: the_horseman_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Dude.improveMood()
     {
         en = "Satisfied his needs with a dead horse"
-        ru = ""
+        ru = "Удовлетворил свои потребности с мёртвой лошадью"
     }
     // context: the_horseman_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Dude.worsenMood()
     {
         en = "Got whipped"
-        ru = ""
+        ru = "Получил порку"
     }
     // FILE: mod_legends\hooks\events\events\thief_caught_event.nut
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]During a short rest, your company managed to catch a thief that tried to make off with some of your supplies. The villain's clothes are but rags and looks more skeleton than human. What are you going to do with the crook?"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]Во время короткого привала ваш отряд сумел поймать вора, пытавшегося утащить часть припасов. Одежда злодея — сплошные лохмотья, а сам он больше похож на скелет, чем на человека. Что вы сделаете с этим проходимцем?"
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Options[0].Text
     {
         en = "Give that poor soul some food and water."
-        ru = ""
+        ru = "Дайте этой бедной душе еды и воды."
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Options[1].Text
     {
         en = "Give the rotter a good beating."
-        ru = ""
+        ru = "Задайте мерзавцу хорошую трёпку."
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Options[2].Text
     {
         en = "Put that thief to the sword."
-        ru = ""
+        ru = "Предайте этого вора мечу."
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]Under the cloak of night some thief managed to nick some of your supplies. Supplies that will probably be offered back to you in the next settlement..."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]Под покровом ночи какой-то вор сумел стащить часть ваших припасов. Припасов, которые, вероятно, предложат вам обратно в следующем поселении..."
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]%randombrother% gives the thief a proper beating with a short cane. The shaft lands viciously hard and you can hear the sound of the blows passing through the theif's almost hollow frame. The beaten culprit wilts and turns and tries hard to get away, but the sellsword is persistent in meting out the punishment. When it's all said and done, you leave the beaten thief behind, wimpering and clutching the dirt between frail fingers."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]%randombrother% как следует охаживает вора короткой палкой. Удары приходятся с лютой силой, и слышно, как они отдаются в почти пустом теле бедолаги. Избитый воришка сгибается, изворачивается и отчаянно пытается ускользнуть, но наёмник неумолимо продолжает экзекуцию. Когда всё кончено, вы оставляете избитого вора позади: он хнычет и цепляется пальцами за грязь."
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]Feeling bad for the feeble cutpurse, you decide to offer some water and food. The withered person almost snatches the meal away from you and drives a famished face into it. The thief thanks you between every bite."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]Сжалившись над немощным вором, вы решаете дать ему воды и еды. Измождённый человек почти выхватывает еду из ваших рук и жадно впивается в неё лицом. Вор благодарит вас между каждым куском."
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img] You tell the mercenaries to get back to marching. The thief uses a thin arm to wipe their mouth and stands up, wobbling on weak legs to take a few steps after you and asks if maybe they could join the company. %SPEECH_ON%I'll give my life for you, if I must, just anything to not have to steal anymore.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img] Вы велите наёмникам продолжить путь. Вор вытирает рот худой рукой и поднимается, дрожа на слабых ногах, делает несколько шагов вслед за вами и спрашивает, нельзя ли ему присоединиться к отряду.%SPEECH_ON%Я отдам за вас жизнь, если придётся, только бы больше не воровать.%SPEECH_OFF%"
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Options[1].Text
     {
         en = "We need warriors, not underfed thieves."
-        ru = ""
+        ru = "Нам нужны воины, а не голодные воры."
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]As you draw your sword, the thief cowers, beggin for mercy as their mirrored face ripples over the blade's fuller and edges. You raise the weapon. The theif screams out that %SPEECH_ON% I'll work for you, I'll work for free, anything to spare my life.%SPEECH_OFF% You hesitate, your sword still lingering in the air."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]Когда вы обнажаете меч, вор съёживается и молит о пощаде, а его отражение дрожит на долах и кромке клинка. Вы заносите оружие. Вор выкрикивает:%SPEECH_ON% Я буду работать на вас, буду работать бесплатно, только оставьте мне жизнь.%SPEECH_OFF% Вы медлите, меч всё ещё занесён."
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]%SPEECH_ON%The punishment for thievery is death.%SPEECH_OFF%You plunge the sword down, cutting off the thief's last words with a quick stab into their chest. The body seizes up, speechless save for the scratching of thin hands grabbing the killing implement, and then the face falls back, dead within moment. You retrieve your weapon and clean it off in the nook of your elbow. The dead head turns to a side as blood pools quietly beneath."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]%SPEECH_ON%Кара за воровство — смерть.%SPEECH_OFF%Вы вонзаете меч вниз, обрывая последние слова вора быстрым ударом в грудь. Тело содрогается, без звука, лишь худые руки скребут вонзившийся клинок, а затем голова запрокидывается — и через миг он мёртв. Вы вытаскиваете оружие и вытираете его о сгиб локтя. Мёртвая голова склоняется набок, под ней тихо растекается кровь."
     }
     // context: thief_caught_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]You lower your weapon and the theif crawls to you and hugs your legs, kissing your feet until you draw away.\n\nTo get things straight, you give a long list of orders and how it is to work in the company. You also give a contract which is then signed with a jagged 'x'. A few of the company then spend the rest of the day teaching the ropes and introducing the new sellsword to the rest of the company. By night's end, it seems like the new blood is already beginning to fit in. By next morning, you wake to see a great number of supplies are missing and the new recruit is nowhere in sight. It appears that, although you stayed the thief's execution, they went on ahead and stole things anyway. Let that be a lesson to you."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Вы опускаете оружие, и вор подползает к вам, обнимает ноги и целует сапоги, пока вы не отстраняетесь.\n\nЧтобы расставить всё по местам, вы зачитываете длинный список приказов и объясняете, как устроена служба в отряде. Вы также даёте ему контракт, который он подписывает корявым 'x'. Несколько членов отряда проводят остаток дня, обучая новичка премудростям и представляя его остальным. К концу ночи кажется, что свежая кровь уже начинает приживаться. На следующее утро вы просыпаетесь и обнаруживаете, что пропало множество припасов, а нового рекрута и след простыл. Похоже, хотя вы и отменили казнь вора, он всё равно не удержался и обокрал вас. Пусть это будет вам уроком."
     }
     // FILE: mod_legends\hooks\events\events\training_accident_event.nut
     // context: training_accident_event.o.create.::Legends.Screens.hook()._screen.Options[0].Text
     {
         en = "At least %they_clumsyguy% didn't kill %themselves_clumsyguy%"
-        ru = ""
+        ru = "Хорошо хоть не насмерть."
     }
     // context: training_accident_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_19.png[/img]While training, %clumsyguy%, not being the most dexterous fellow, manages to hurt %themselves_clumsyguy% with %their_clumsyguy% own weapon."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_19.png[/img]На тренировке %clumsyguy%, не самый ловкий боец в отряде, умудряется пораниться собственным оружием."
     }
     // context: training_accident_event.o.create.::Legends.Screens.hook()._screen.start.List.text
     {
         // text = _event.m.ClumsyGuy.getName() + " suffers " + injury.getNameOnly()
         mode = "pattern"
-        en = "<_event.m.ClumsyGuy.getName()> suffers <injury.getNameOnly()>"
-        ru = ""
+        en = "<clumsy:str> suffers <injury:str>"
+        ru = "<clumsy> получает травму: <injury>"
     }
     // context: training_accident_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_34.png[/img]Traveling, you like to keep your men fresh with the occasional training exercise. Unfortunately, while practicing a riposte, %clumsyguy% managed to stick %themselves_clumsyguy% in the foot. The %person_clumsyguy% appears even more hurt by the embarrassment."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_34.png[/img]В дороге вы любите поддерживать бойцов в форме редкими тренировками. К несчастью, отрабатывая ответный укол, %clumsyguy% умудряется проткнуть себе ногу. Похоже, смущение ранит ещё сильнее."
     }
     // context: training_accident_event.o.create.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = _event.m.ClumsyGuy.getName() + " suffers light wounds"
         mode = "pattern"
-        en = "<_event.m.ClumsyGuy.getName()> suffers light wounds"
-        ru = ""
+        en = "<clumsy:str> suffers light wounds"
+        ru = "<clumsy> получает лёгкие ранения"
     }
     // context: training_accident_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_34.png[/img]While doing inventory, you ask %clumsyguy% to carry over a quiver of arrows. The short, simple journey ends with the %person_clumsyguy% tripping over a rock and turning %themselves_clumsyguy% into a pincushion."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_34.png[/img]Пересчитывая припасы, вы просите %clumsyguy% принести колчан стрел. Короткий и простой путь заканчивается тем, что бедолага спотыкается о камень и превращается в подушечку для иголок."
     }
     // context: training_accident_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_34.png[/img]You find a rather drunk %clumsyguy% nursing the side of %their_clumsyguy% face. %otherguy1% explains that the idiot tried to dance over a series of rocks, only to fall and bash %themselves_clumsyguy% in the face. Great."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_34.png[/img]Вы находите %clumsyguy% изрядно пьяным — он прижимает руку к щеке. %otherguy1% объясняет, что этот идиот пытался станцевать на веренице камней, но упал и со всего маху приложился лицом. Замечательно."
     }
     // context: training_accident_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_34.png[/img]While %otherguy1% and %otherguy2% train, %clumsyguy% comes in between them, lecturing on how to do it properly while at the same time not watching where %they're_clumsyguy% going. A wayward wooden sword crosses paths with %their_clumsyguy% face and a moment later the idiot is unconscious."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_34.png[/img]Пока %otherguy1% и %otherguy2% тренируются, %clumsyguy% встаёт между ними и читает нотацию, как надо правильно, при этом не глядя, куда идёт. Деревянный меч, отклонившийся не туда, приходит прямо в лицо, и мгновение спустя идиот уже без сознания."
     }
     // context: training_accident_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_34.png[/img]It appears %clumsyguy% got a little too much to drink before partaking in today's sparring. As the story was explained to you, the drunkard mistook a tree for an enemy combatant. %They_clumsyguy% then, again as the story goes, proceeded to charge said tree, knocking %themselves_clumsyguy% out in the process."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_34.png[/img]Похоже, %clumsyguy% перебрал с выпивкой перед сегодняшними спаррингами. Как вам рассказали, пьяница принял дерево за вражеского бойца. А затем, по той же истории, бросился на это дерево и в процессе вырубил себя сам."
     }
     // FILE: mod_legends\hooks\events\events\traveling_troupe_event.nut
     // context: traveling_troupe_event.o.create.::Legends.Screens.hook()
@@ -54401,240 +54379,240 @@ local pairs = [
     // context: traveling_troupe_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]%entertainer% steps forward and picks up some of the troupe's tools of trade.  %entertainer% tests them out, impressing the entertainers with how well the mercenary is able to use their own equipment. The mime asks if perhaps they could play a couple of tunes together. Joining the entertainers with a nod, putting on a show that's for the ages. When it's all over, the troupe is so impressed that they try and recruit the mercenary. You tell them that ain't happening and %entertainer% nods.%SPEECH_ON%My time is with the %companyname% now, but I appreciate the compliment.%SPEECH_OFF%You ask how much for the show, but the troupe leader shakes his head.%SPEECH_ON%No need. It was a pleasure playing. We've not put on a show like that in some time and the practice will do us well.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img]%entertainer% выходит вперёд и берёт в руки кое-что из реквизита труппы.  %entertainer% пробует его на деле и впечатляет артистов тем, как ловко наёмник управляется с их собственным снаряжением. Мим спрашивает, не могли бы они вместе сыграть пару мелодий. Кивнув, присоединяется к артистам и устраивает представление на века. Когда всё заканчивается, труппа настолько впечатлена, что пытается переманить наёмника к себе. Вы говорите, что этому не бывать, и %entertainer% кивает.%SPEECH_ON%Теперь моё время принадлежит %companyname%, но за комплимент спасибо.%SPEECH_OFF%Вы спрашиваете, сколько труппа возьмёт за представление, но глава труппы качает головой.%SPEECH_ON%Не нужно. Играть было в удовольствие. Мы давно не давали такого представления, и практика нам на пользу.%SPEECH_OFF%"
     }
     // context: traveling_troupe_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_26.png[/img]Before the troupe can start, %nobleman% the noble gets up and asks if they know of a particular song from their days in the court.%SPEECH_ON%They used to sing it when I was a little child. It's been years since I've heard it.%SPEECH_OFF%The mime, again breaking character, grins and loudly proclaims that they know it. He snaps his fingers and the musicians of the group pick up their instruments. When they start, the tune is instantly catchy. It's a stringed and horn orchestration, played alongside a large woman singing from both heart and belly. She is a tempest of a singer, bringing both the quiet and ferocity of a large storm's coming and going, and her lyrics are that of incredible heroism of yore.\n\n After the troupe finishes, you ask how much you owe them. The mime shakes his head.%SPEECH_ON%No, sir, payment is not necessary. It's been awhile since that got requested and it was a pleasure to play it for you.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_26.png[/img]Прежде чем труппа начинает, %nobleman%-дворянин поднимается и спрашивает, знают ли они одну песню, которую прежде играли при дворе.%SPEECH_ON%Её пели, когда я был ещё ребёнком. Я не слышал её уже много лет.%SPEECH_OFF%Мим, снова выходя из образа, ухмыляется и громко объявляет, что они её знают. Он щёлкает пальцами, и музыканты берут инструменты. Едва они начинают, мелодия моментально западает в душу. Это струнно-духовая оркестровка, под которую крупная женщина поёт и сердцем, и нутром. Она — настоящая буря в образе певицы, приносящая и тишину, и неистовство большого урагана; а слова её — о невероятных геройских подвигах былых времён.\n\n Когда труппа заканчивает, вы спрашиваете, сколько им должны. Мим качает головой.%SPEECH_ON%Нет, сударь, плата не нужна. Её давно никто не просил, и сыграть её для вас было в удовольствие.%SPEECH_OFF%"
     }
     // context: traveling_troupe_event.o.create.::Legends.Screens.hook()
     // en = "Robbing"  // идентификатор экрана
     // context: traveling_troupe_event.o.create.::Legends.Screens.hook()._screen.start.bro.improveMood()
     {
         en = "Enjoyed beating up a traveling troupe"
-        ru = ""
+        ru = "С удовольствием избил бродячую труппу"
     }
     // FILE: mod_legends\hooks\events\events\troublemakers_bully_peasants_event.nut
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "%townImage%Entering %townname%, it isn't long until %troublemaker% is bothering the locals. %They_troublemaker%'s slapping buckets out of their hands and kicking women into the mud. When an old man confronts %them_troublemaker%, the sellsword draws out %their_troublemaker% weapon. Other peasants beg that you put a stop to this at once."
-        ru = ""
+        ru = "%townImage%Стоит вам войти в %townname%, как %troublemaker% принимается задирать местных: выбивает вёдра у них из рук и пинает женщин в грязь. Когда старик пытается ему помешать, наёмник выхватывает оружие. Остальные крестьяне умоляют вас немедленно положить этому конец."
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().Text
     {
         en = "%peacekeeperfull%, see if you can calm %troublemaker% with your wisdom."
-        ru = ""
+        ru = "%peacekeeperfull%, попробуйте успокоить %troublemaker% своей мудростью."
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.start.f.addPlayerRelation()
     {
         en = "One of your company caused havoc in town"
-        ru = ""
+        ru = "Один из вашей компании устроил разгром в городе"
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "%townImage%You shrug. %troublemaker% doesn't run the old man through, but %they_troublemaker% does threaten to, raising the weapon on high. When the old man cowers, the sellsword delivers a punch that knocks the elderly right out, his teeth peppering the muck like spits of white rain. This brings a few jeers from the villagers, but they know not to contest your presence any further.\n\nA few men drag the elder away while children boo and women hiss. One child even runs up to the sellsword, pointing at him as he yells '%they_troublemaker%'s a bad %person_troublemaker%.' %troublemaker% shrugs as %they_troublemaker% sheathes %their_troublemaker% weapon.%SPEECH_ON%And yet the bad %person_troublemaker% still stands. Would you also like a taste of the mud, little one?%SPEECH_OFF%The kid quickly runs off."
-        ru = ""
+        ru = "%townImage%Вы пожимаете плечами. %troublemaker% не пронзает старика, но всё же угрожающе заносит оружие высоко над головой. Когда старик съёживается от страха, наёмник наносит удар, от которого тот сразу валится без чувств, а зубы его разлетаются по грязи, словно брызги белого дождя. Это вызывает несколько насмешливых выкриков селян, но они понимают, что не стоит больше перечить вашему присутствию.\n\nНесколько мужчин оттаскивают старика прочь, пока дети улюлюкают, а женщины шипят. Один мальчишка даже подбегает к наёмнику, тычет в него пальцем и кричит: 'Плохой человек!' %troublemaker% пожимает плечами, убирая оружие в ножны.%SPEECH_ON%А плохой человек всё ещё стоит на ногах. Ты тоже хочешь попробовать грязи, малыш?%SPEECH_OFF%Мальчишка быстро убегает."
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Troublemaker.improveMood()
     {
         en = "Bullied the peasantfolk"
-        ru = ""
+        ru = "Издевался над крестьянами"
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "%townImage%As %troublemaker% raises %their_troublemaker% weapon on high, you grab %them_troublemaker% by the forearm and bring it back down. %They_troublemaker% swings around, looking at you sternly. The cowering old man backs off, soon collected by caretakers that shuttle %them_troublemaker% back inside before %they_troublemaker% gets himself hurt.\n\nA few other peasants linger around, watching with keen interest. You tell the sellsword to back down. %They_troublemaker%'s paid to fight who you deem %they_troublemaker% should fight, not a bunch of peasants who are minding their own.\n\n As %troublemaker% glances around, you realize you've left %them_troublemaker% no 'out' that will save face. In %their_troublemaker% eyes, there is a look that says %they_troublemaker%'s about to kill you. It'd be the end of %them_troublemaker%, but %they_troublemaker%'d go out with %their_troublemaker% suicidal pride intact. But the look fades, and embarrassment and humiliation take its place. %They_troublemaker% sheathes %their_troublemaker% weapon, spits, and remarks that %they_troublemaker% was only having some fun."
-        ru = ""
+        ru = "%townImage%Когда %troublemaker% заносит оружие высоко над головой, вы хватаете его за предплечье и опускаете руку. Он резко оборачивается и строго смотрит на вас. Съёжившийся старик отступает, и его вскоре подхватывают родные, уводя внутрь, пока он не пострадал.\n\nНесколько других крестьян топчутся рядом, с жадным любопытством наблюдая за происходящим. Вы велите наёмнику уняться. Ему платят за то, чтобы он сражался с теми, с кем вы сочтёте нужным, а не с кучкой крестьян, которые занимаются своими делами.\n\nКогда %troublemaker% оглядывается вокруг, вы понимаете, что не оставили ему выхода, который позволил бы сохранить лицо. В его глазах читается готовность убить вас. Это стало бы его концом, но он ушёл бы, сохранив свою самоубийственную гордость. Однако взгляд гаснет, уступая место смущению и унижению. Он вкладывает оружие в ножны, сплёвывает и замечает, что просто хотел немного развлечься."
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_30.png[/img]You look at the peasant who hailed you down.%SPEECH_ON%Who are you, peasant, to tell me or my company what to do?%SPEECH_OFF%The man takes a step back, stammering something about 'only trying to help.' Laughing, you tell your mercenaries to take what they want. If this village has no respect for the authority of armed warriors, then you will have to teach them that respect.\n\nWomen scream and bundle up their children as the order leaves your tongue. They run off and a few men join them. Other men stay behind, protecting their homes, but the %companyname% makes quick work of their modest defenses. Your mercenaries are soon pillaging each and every home, taking what they can with roaring laughter. Today is a good day."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_30.png[/img]Вы смотрите на крестьянина, который вас окликнул.%SPEECH_ON%Кто ты такой, крестьянин, чтобы указывать мне или моей компании, что делать?%SPEECH_OFF%Мужчина отступает на шаг, бормоча что-то о том, что 'просто хотел помочь'. Рассмеявшись, вы велите наёмникам брать всё, что захотят. Если эта деревня не уважает власть вооружённых воинов, вам придётся научить её этому уважению.\n\nЖенщины кричат и подхватывают детей, едва приказ слетает с ваших губ. Они разбегаются, и несколько мужчин следуют за ними. Другие остаются защищать свои дома, но %companyname% быстро расправляется с их жалкой обороной. Вскоре ваши наёмники грабят каждый дом, унося всё, что могут, под оглушительный хохот. Сегодня хороший день."
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.start.f.addPlayerRelation()
     {
         en = "You pillaged the town"
-        ru = ""
+        ru = "Вы разграбили город"
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.start.bro.improveMood()
     {
         en = "Enjoyed raiding and pillaging"
-        ru = ""
+        ru = "Наслаждался грабежом и мародёрством"
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.start.bro.worsenMood()
     {
         en = "Was appalled by the company's conduct"
-        ru = ""
+        ru = "Был потрясён поведением компании"
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "%townImage%%peacekeeperfull% places %themselves_peacekeeper% between %troublemaker% and the old man. %They_peacekeeper% shakes %their_peacekeeper% head 'no' in a very modest fashion, but you can't help but notice that %their_peacekeeper% swordhand is also on the pommel of %their_peacekeeper% weapon. The troublemaking sellsword briefly seems to consider cutting the %person_peacekeeper% down, but then a smile snaps across %their_troublemaker% face. %They_troublemaker% laughs as %they_troublemaker% sheathes %their_troublemaker% weapon.%SPEECH_ON%Only having a bit of fun, my friend.%SPEECH_OFF%The peasants slowly start going about their business again, but they are wary and stare side-eyed at your men for the rest of your duration in %townname%."
-        ru = ""
+        ru = "%townImage%%peacekeeperfull% встаёт между %troublemaker% и стариком. Он едва заметно качает головой, но вы невольно замечаете, что его рука уже лежит на навершии оружия. Наёмник-смутьян на миг, кажется, раздумывает, не сразить ли его, но затем по его лицу расплывается улыбка. Он со смехом убирает оружие в ножны.%SPEECH_ON%Просто немного развлекался, друг мой.%SPEECH_OFF%Крестьяне понемногу возвращаются к своим делам, но до конца вашего пребывания в %townname% они с опаской косятся на ваших людей."
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "%townImage%%peacekeeperfull% steps in between %troublemaker% and the old man. The troublemaking sellsword laughs and sheathes %their_troublemaker% weapon. %They_troublemaker% turns back to the rest of the company, grinning and shaking %their_troublemaker% head, but you notice that this smile quickly fades. Before you can say anything, %troublemaker% wheels a fist back around and knocks %peacekeeper% out cold.\n\n Well, that's one way to mollify a mercenary."
-        ru = ""
+        ru = "%townImage%%peacekeeperfull% встаёт между %troublemaker% и стариком. Наёмник-смутьян смеётся и убирает оружие в ножны. Он поворачивается к остальным в компании, ухмыляясь и качая головой, но вы замечаете, что улыбка быстро гаснет. Прежде чем вы успеваете что-либо сказать, %troublemaker% резко разворачивается и бьёт %peacekeeper% так, что тот валится без сознания.\n\nЧто ж, это один из способов утихомирить наёмника."
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = _event.m.Troublemaker.getName() + " and " + _event.m.Peacekeeper.getName() + " grow distant"
         mode = "pattern"
-        en = "<_event.m.Troublemaker.getName()> and <_event.m.Peacekeeper.getName()> grow distant"
-        ru = ""
+        en = "<troublemaker:str> and <peacekeeper:str> grow distant"
+        ru = "<troublemaker> и <peacekeeper> отдаляются друг от друга"
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = _event.m.Peacekeeper.getName() + " suffers " + injury.getNameOnly()
         mode = "pattern"
-        en = "<_event.m.Peacekeeper.getName()> suffers <injury.getNameOnly()>"
-        ru = ""
+        en = "<peacekeeper:str> suffers <injury:str>"
+        ru = "<peacekeeper> получает травму: <injury>"
     }
     // context: troublemakers_bully_peasants_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Peacekeeper.worsenMood()
     {
         en = "Was humiliated in front of the company"
-        ru = ""
+        ru = "Был унижен перед компанией"
     }
     // FILE: mod_legends\hooks\events\events\uber_courageous_event.nut
     // context: uber_courageous_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_50.png[/img]%juggernaut% carries a brand of courage one part fearless, one part craziness. %They_juggernaut% urgency to throw himself against %they_juggernaut% enemies is inspirational, if no doubt foolish to a mind of reason and rationality. But this is the %companyname%, a band of men who are drawn to the simple life of sword and coin. %juggernaut%'s indomitable nature in this struggle of kill or be killed has rubbed off on a few of the sellswords."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_50.png[/img]%juggernaut% наделён отвагой, в которой поровну безрассудства и безумия. Его стремление бросаться на врагов вдохновляет, хоть и кажется несомненно глупым здравомыслящему и разумному человеку. Но это же %companyname% — отряд людей, которых привлекает простая жизнь с мечом и звонкой монетой. Неукротимая натура %juggernaut% в этой борьбе 'убей или будь убит' передалась нескольким наёмникам."
     }
     // FILE: mod_legends\hooks\events\events\walkers_bond_event.nut
     // context: walkers_bond_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_16.png[/img]{Folk of the road, %walker1% and %walker2% share stories of their travels with one another. You don't really understand what's so rich about walking about, but the two do bond over their tales and that's good enough for you. | %walker1% and %walker2% have seen much of the world. They've spent years on the road, and now they're telling tales of those years to one another.\n\nTheir appreciation for each other rises, and your appreciation for not listening to boring travel stories also increases. | Most people find the task of walking about to be pretty simple, but those who do little else but walk about find more interest in the affair. Unsurprisingly, %walker1% and %walker2% have come to bond of their tales of... walking around.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_16.png[/img]{Странники с большой дороги, %walker1% и %walker2% делятся друг с другом историями о своих путешествиях. Вы не очень понимаете, что такого занимательного в том, чтобы ходить туда-сюда, но они сближаются за своими рассказами, и этого вам вполне достаточно. | %walker1% и %walker2% повидали немало этого мира. Они провели годы в дороге и теперь рассказывают друг другу о тех годах.\n\nИх взаимное уважение растёт, а ваша признательность за то, что вам не нужно слушать скучные дорожные истории, тоже. | Большинству людей ходить туда-сюда кажется простым делом, но те, кто почти ничем другим и не занимается, находят в этом куда больше интереса. Неудивительно, что %walker1% и %walker2% сблизились за рассказами о... хождении туда-сюда.}"
     }
     // FILE: mod_legends\hooks\events\events\wildman_causes_havoc_event.nut
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "%townImage%Civilization is no place for a %person_wildman% like %wildman% and %they_wildman% quickly proves it.\n\nApparently, the damned %person_wildman% went crazy while in a shop and trashed the whole place. As the story goes, %they_wildman% just walked in and started taking things, not quite understanding the social norms of paying for goods. The shop owner then came after %them_wildman% with a broom, trying to shoo the %person_wildman% out of his store. Believing the broom a monster, the %person_wildman% proceeded to go completely crazy. Judging by the reports, it was quite the commotion, up to and including shite throwing.\n\nNow the shop owner is in your face demanding compensation for the damage done. Apparently he's wanting %compensation% crowns. Behind him, a few town militia stand with very watchful eyes."
-        ru = ""
+        ru = "%townImage%Цивилизация не место для такого дикаря, как %wildman%, и он быстро это доказывает.\n\nСудя по всему, проклятый дикарь спятил в лавке и разгромил всё вокруг. Говорят, он просто вошёл и начал брать вещи, не совсем понимая, что товар положено оплачивать. Затем лавочник погнался за ним с метлой, пытаясь выдворить его из своей лавки. Приняв метлу за чудовище, дикарь окончательно обезумел. Судя по донесениям, переполох вышел знатный, вплоть до метания дерьма.\n\nТеперь лавочник наседает на вас, требуя возмещения ущерба. Похоже, он хочет %compensation% крон. Позади него стоят несколько ополченцев с очень внимательными взглядами."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "%townImage%Civilization is no place for a %person_berserker% like %berserker% and %they_berserker% quickly proves it.\n\nApparently, the damned %person_berserker% went crazy while in a shop and trashed the whole place. As the story goes, %they_berserker% just walked in and started taking things, not quite understanding the social norms of paying for goods. The shop owner then came after %them_berserker% with a broom, trying to shoo the %person_berserker% out of his store. Believing the broom a monster, the %person_berserker% proceeded to go completely crazy. Judging by the reports, it was quite the commotion, up to and including shite throwing.\n\nNow the shop owner is in your face demanding compensation for the damage done. Apparently he's wanting %compensation% crowns. Behind him, a few town militia stand with very watchful eyes."
-        ru = ""
+        ru = "%townImage%Цивилизация не место для такого берсерка, как %berserker%, и он быстро это доказывает.\n\nСудя по всему, проклятый берсерк спятил в лавке и разгромил всё вокруг. Говорят, он просто вошёл и начал брать вещи, не совсем понимая, что товар положено оплачивать. Затем лавочник погнался за ним с метлой, пытаясь выдворить его из своей лавки. Приняв метлу за чудовище, берсерк окончательно обезумел. Судя по донесениям, переполох вышел знатный, вплоть до метания дерьма.\n\nТеперь лавочник наседает на вас, требуя возмещения ущерба. Похоже, он хочет %compensation% крон. Позади него стоят несколько ополченцев с очень внимательными взглядами."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().Text
     {
         en = "This ain't our problem."
-        ru = ""
+        ru = "Это не наша забота."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().Text
     {
         en = "Fine, the company will cover the damages - but %wildman% will work it off."
-        ru = ""
+        ru = "Ладно, компания возместит ущерб, но %wildman% его отработает."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().Text
     {
         en = "Fine, the company will cover the damages - but %berserker% will work it off."
-        ru = ""
+        ru = "Ладно, компания возместит ущерб, но %berserker% его отработает."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().getResult
     // en = "X"  // идентификатор экрана
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().Text
     {
         en = "Fine, the company will cover the damages."
-        ru = ""
+        ru = "Ладно, компания возместит ущерб."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().Text
     {
         en = "Fine, the company will cover the damages. But %trader% will assess compensation."
-        ru = ""
+        ru = "Ладно, компания возместит ущерб. Но %trader% оценит размер компенсации."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Options.push().getResult
     // en = "T"  // идентификатор экрана
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.Options.Text
     {
         en = "To hell with your shop."
-        ru = ""
+        ru = "К чёрту твою лавку."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.::World.FactionManager.getFaction(_event.m.Town.getFactions()[0]).addPlayerRelation()
     {
         en = "You refused to pay for damages caused by one of your mercenaries"
-        ru = ""
+        ru = "Вы отказались возместить ущерб, причинённый одним из ваших наёмников"
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.Options.Text
     {
         en = "Charity through destruction?"
-        ru = ""
+        ru = "Благотворительность через разрушение?"
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_01.png[/img]You go and see the shop. The wild%person_wildman% truly did a number on the place. And it reeks of %their_wildman%... scent. It would be a bad look for the company to not handle this issue with great care. You agree to pay for the damages, something most mercenary bands would not have done. This act of kindness does not slip the townspeople by."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_01.png[/img]Вы идёте взглянуть на лавку. Дикарь и впрямь знатно всё здесь разгромил. И разит его... запахом. Компании было бы не к лицу не разобраться с этим делом со всей тщательностью. Вы соглашаетесь возместить ущерб, на что не пошла бы большая часть наёмных отрядов. Этот добрый поступок не ускользает от внимания горожан."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_01.png[/img]You go and see the shop. The berserker truly did a number on the place. And it reeks of %their_berserker%... scent. It would be a bad look for the company to not handle this issue with great care. You agree to pay for the damages, something most mercenary bands would not have done. This act of kindness does not slip the townspeople by."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_01.png[/img]Вы идёте взглянуть на лавку. Берсерк и впрямь знатно всё здесь разгромил. И разит его... запахом. Компании было бы не к лицу не разобраться с этим делом со всей тщательностью. Вы соглашаетесь возместить ущерб, на что не пошла бы большая часть наёмных отрядов. Этот добрый поступок не ускользает от внимания горожан."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "%townImage%Surveying the damage, you agree to compensate the businessman. But this isn't your fault, it's the wild%person_wildman%'s. You dock %their_wildman% pay: for some time to come, the mercenary's earnings will be halved. Furthermore, you take what earnings %they_wildman%'s made and hand them over to the shop owner. It doesn't even begin to cover the damages, but it's a start. One man is left happy, and another quite disgruntled.\n\nYou tell the wild cretin that now %they_wildman%'ll think twice about smearing shit all over someone else's walls. But the wild%person_wildman% doesn't seem to understand you. %They_wildman% just understands that the gold %they_wildman% once owned has been given to someone else, and %they_wildman% eyes its departure with sadness and bottled anger."
-        ru = ""
+        ru = "%townImage%Оценив ущерб, вы соглашаетесь возместить его торговцу. Но виноваты в этом не вы, а дикарь. Вы урезаете ему жалованье: какое-то время заработок наёмника будет уменьшен вдвое. Кроме того, вы забираете всё, что он уже заработал, и отдаёте лавочнику. Этого не хватит даже на часть ущерба, но для начала сойдёт. Один человек остаётся доволен, а другой — изрядно недоволен.\n\nВы говорите дикарю-недотёпе, что теперь он дважды подумает, прежде чем размазывать дерьмо по чужим стенам. Но дикарь, похоже, вас не понимает. Он понимает лишь то, что золото, которое когда-то принадлежало ему, досталось кому-то другому, и провожает его взглядом, полным грусти и сдержанной злобы."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.::World.FactionManager.getFaction(_event.m.Town.getFactions()[0]).addPlayerRelation()
     {
         en = "One of your mercenaries caused havoc in town"
-        ru = ""
+        ru = "Один из ваших наёмников устроил разгром в городе"
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.List.push().text
     {
         // text = _event.m.Wildman.getName() + " is now paid [color=" + ::Const.UI.Color.NegativeEventValue + "]" + _event.m.Wildman.getDailyCost() + "[/color] crowns a day"
         mode = "pattern"
-        en = "<_event.m.Wildman.getName()> is now paid [color=<::Const.UI.Color.NegativeEventValue>]<_event.m.Wildman.getDailyCost()>[/color] crowns a day"
-        ru = ""
+        en = "<wildman:str> is now paid [color=<color:word>]<cost:int>[/color] crowns a day"
+        ru = "<wildman> теперь получает [color=<color>]<cost>[/color] крон в день"
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start._event.m.Wildman.worsenMood()
     {
         en = "Got a pay cut"
-        ru = ""
+        ru = "Урезали жалованье"
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.Options.Text
     {
         en = "A shame it had to come to this."
-        ru = ""
+        ru = "Жаль, что до этого дошло."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.Options.getResult.::World.FactionManager.getFaction(_event.m.Town.getFactions()[0]).addPlayerRelation()
     {
         en = "You killed some of the militia"
-        ru = ""
+        ru = "Вы убили нескольких ополченцев"
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.Options.Text
     {
         en = "Fine. I did not wake up this morning looking to slaughter innocents."
-        ru = ""
+        ru = "Ладно. Я не для того сегодня утром просыпался, чтобы убивать невинных."
     }
     // context: wildman_causes_havoc_event.o.create.::Legends.Screens.hook()._screen.start.bro.worsenMood()
     {
         en = "The company backed down from a fight"
-        ru = ""
+        ru = "Компания уклонилась от боя"
     }
     // context: wildman_causes_havoc_event.o.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_20.png[/img]Surveying the damage, you agree to compensate the businessman. But this isn't your fault, it's the wildling's. You dock %their_berserker% pay: for some time to come, the mercenary's earnings will be halved. %berserker% doesn't take this information lightly, and as %their_berserker% face starts to contort in anger, you question whether it was good idea to discipline such a volatile brute. %berserker% quickly reaches the limit of %their_berserker% restraint and jumps at you, fists eager to smash your face! You almost faint before rest of %companyname% manages to restrain %berserker%. This time compensation for damage caused by wildlings of %companyname% was paid both with crowns and blood of your men."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_20.png[/img]Оценив ущерб, вы соглашаетесь возместить его торговцу. Но виноваты в этом не вы, а дикарь. Вы урезаете ему жалованье: какое-то время заработок наёмника будет уменьшен вдвое. %berserker% воспринимает эту новость тяжело, и когда лицо его искажается от ярости, вы задумываетесь, стоило ли наказывать таким образом столь вспыльчивую скотину. %berserker% быстро теряет остатки самообладания и бросается на вас с кулаками, готовый разбить вам лицо! Вы едва не теряете сознание, прежде чем остальным из %companyname% удаётся скрутить %berserker%. На этот раз ущерб, причинённый дикарями из %companyname%, был оплачен и кронами, и кровью ваших людей."
     }
     // context: wildman_causes_havoc_event.o.create.m.Screens.push().Options.Text
     {
         en = "That was not a good idea..."
-        ru = ""
+        ru = "Это была не лучшая идея..."
     }
     // context: wildman_causes_havoc_event.o.create.m.Screens.push().start.List.push().text
     {
         // text = _event.m.Berserker.getName() + " is now paid [color=" + ::Const.UI.Color.NegativeEventValue + "]" + _event.m.Berserker.getDailyCost() + "[/color] crowns a day"
         mode = "pattern"
-        en = "<_event.m.Berserker.getName()> is now paid [color=<::Const.UI.Color.NegativeEventValue>]<_event.m.Berserker.getDailyCost()>[/color] crowns a day"
-        ru = ""
+        en = "<berserker:str> is now paid [color=<color:word>]<cost:int>[/color] crowns a day"
+        ru = "<berserker> теперь получает [color=<color>]<cost>[/color] крон в день"
     }
     // context: wildman_causes_havoc_event.o.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_01.png[/img]%trader% goes and sees the shop. The wildling truly did a number on the place. %trader% demands a list for all caused by %vandal%. The shop owner hands it over... reluctantly. Your trader engages into heated discussion about proper evaluation of compensation for this act of vandalism. Looks like the shop owner wanted to earn extra coins on your account. Numbers on his list were so exaggerated, he could afford three new shops if you paid it. After proper evaluation of necessary compensation by %trader%,  you agree to pay for the damages, something most mercenary bands would not have done. This act of kindness does not slip the townspeople by."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_01.png[/img]%trader% идёт осмотреть лавку. Дикарь и впрямь знатно всё здесь разгромил. %trader% требует список всего, что натворил %vandal%. Лавочник протягивает его... неохотно. Ваш торговец затевает жаркий спор о справедливой оценке ущерба от этого погрома. Похоже, лавочник хотел нажиться за ваш счёт. Цифры в его списке были настолько завышены, что на них можно было бы отстроить три новые лавки. После того как %trader% определяет разумный размер возмещения, вы соглашаетесь заплатить за ущерб, на что не пошла бы большая часть наёмных отрядов. Этот добрый поступок не ускользает от внимания горожан."
     }
     // context: wildman_causes_havoc_event.o.onPrepareVariables._vars.push()
     // en = "trader"  // внутренний ключ
@@ -54643,107 +54621,96 @@ local pairs = [
     // context: wildman_causes_havoc_event.o.onPrepareVariables._vars.push()
     // en = "vandal"  // внутренний ключ
     // context: wildman_causes_havoc_event.o.onPrepareVariables._vars.push()
-    {
-        en = "compensation"
-        ru = ""
-    }
+    // en = "compensation"  // имя переменной шаблона
     // FILE: mod_legends\hooks\events\events\wildman_finds_something_event.nut
     // context: wildman_finds_something_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]While trying not to lose your temper at just how many low-hanging branches are catching you in the face, %otherguy% hurries to your side and says %wildman% the wildling has run off. You turn round to see the rest of the company looking as confused as you are. Holding your fist up to quiet the company, the forest returns your order of silence with muted chirps of distant birds and the buzz of a bee or wasp somewhere unseen. Shaking your head, you decide to continue the march.\n\nA few hours later, the wildling jumps out of a bush you were about to cleave with a machete. %wildman% has got an armful of random items in hand. Where these things came from, you've no idea, but you have the mercenaries sift through the findings. %wildman% returns to rank as though nothing happened at all. You glance at the wildling who's staring at their finger where a butterfly has landed. When you glance again, the butterfly is gone and the wildling is swallowing something. %otherguy% gives you a report on what was brought."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]Пытаясь не выйти из себя из-за того, что ветки то и дело хлещут вас по лицу, вы слышите, как %otherguy% спешит к вам и говорит, что дикарь %wildman% сбежал. Вы оборачиваетесь и видите, что остальные в отряде растеряны не меньше вашего. Вы поднимаете кулак, приказывая всем замолчать, и лес отвечает на ваш приказ тихим щебетом далёких птиц и жужжанием пчелы или осы где-то невидимой. Качнув головой, вы решаете продолжить путь.\n\nНесколько часов спустя дикарь выпрыгивает из куста, который вы уже собирались рассечь мачете. В руках у %wildman% целая охапка всякой всячины. Откуда всё это взялось, вы понятия не имеете, но велите наёмникам перебрать находки. %wildman% возвращается в строй, словно ничего не случилось. Вы бросаете взгляд на дикаря, который уставился на свой палец, где уселась бабочка. Когда вы смотрите снова, бабочка исчезла, а дикарь что-то сглатывает. %otherguy% докладывает вам о том, что было принесено."
     }
     // context: wildman_finds_something_event.o.create.::Legends.Screens.hook()._screen.Options[0].Text
     {
         en = "Where did these come from?"
-        ru = ""
+        ru = "Откуда всё это взялось?"
     }
     // FILE: mod_legends\hooks\events\events\wildman_offers_mushrooms_event.nut
     // context: wildman_offers_mushrooms_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]You take a rest at the base of an enormous tree. Somehow, the sun manages to sear a path through the forest canopy and blind your eyes. Getting up to move, you run into %wildman% the wildling, who is offering you a handful of various questionables: mushrooms, flower petals, berries. With a grunt, they are ushered toward your face."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]Вы отдыхаете у подножия огромного дерева. Каким-то образом солнце пробивается сквозь лесной полог и слепит вам глаза. Поднявшись, чтобы идти дальше, вы натыкаетесь на дикаря %wildman%, который протягивает вам горсть всяких сомнительных вещей: грибы, лепестки цветов, ягоды. С ворчанием он суёт её вам прямо в лицо."
     }
     // context: wildman_offers_mushrooms_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]Surprisingly, the bits of forest foods are actually quite good. Sweet, but not too sweet, and with a hint of oak. You thank teh weeldlung fore the gift, who rises hyyy into the skies, the skies of all things, shaking what are noww braanches you had earlier mistakenly assumed were human arms of humane purposes. Cats rain from %their_wildman% mouth as %they_wildman% speaks. Their tongue is a leenguage of marbled letters, floating before those lips innn.. innn... in great sighs for sentences. Feeling good about their graces, you give a weave, a wave of yer hand, but find yer fingers are also hands, something you had not noticed in the befores. A shock to your beliefs, yer memories of childhood flooded with fleeting feet rocking yer crib, yer domain, yer castle. All lies. All of it! Blackness comes. The darkness smiles.\n\nYou awake on the ground, %otherguy% gently dabbing a rag of water over your forehead.%SPEECH_ON%Boss is back! You alright?%SPEECH_OFF%You can't quite remember what happened, but your mind is desperately telling you not to ask. You simply nod in response and get the company back to marching."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]Как ни странно, лесные дары и впрямь весьма хороши. Сладкие, но не слишком, с лёгкой ноткой дуба. Вы благодарите дикаря за угощение, а он взмывает ввысь — в небеса, в сами небеса из всех вещей на свете, — тряся тем, что теперь ветви, а раньше вы по ошибке принимал их за человеческие руки, вполне человеческие. Коты дождём сыплются из его рта, пока он говорит. Его язык — речь из разрисованных букв, парящих перед губами, тянущимися в долгих вздохах вместо предложений. Расчувствовавшись от его милости, вы плетёте, машете рукой, но обнаруживаете, что ваши пальцы — тоже руки, чего вы прежде не замечали. Потрясение для ваших убеждений: воспоминания детства затоплены мелькающими ногами, качающими вашу колыбель, ваши владения, ваш замок. Всё ложь. Всё это! Приходит чернота. Темнота улыбается.\n\nВы пробуждаетесь на земле — %otherguy% бережно промакивает вам лоб влажной тряпицей.%SPEECH_ON%Босс вернулся! Ты в порядке?%SPEECH_OFF%Вы не можете вспомнить, что произошло, но разум отчаянно просит не спрашивать. Вы просто киваете и велите отряду продолжить путь."
     }
     // FILE: mod_legends\hooks\events\events\wildman_testing_money_event.nut
     // context: wildman_testing_money_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]You find %wildman% the wildling stacking %their_wildman% crowns into towers. %They_wildman% leans back from %their_wildman% moneyed manifestations with a wide grin, but then suddenly launches forward, knocking the towers over like a child would their blocks. %They_wildman% laughs maniacally as the coins scatter. The %person_wildman% playing with %their_wildman% money is a curious sight. Perhaps the %person_wildman% has no real conception of what crowns are good for? If so, maybe... maybe you could take them back?"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]Вы застаёте дикаря %wildman% за тем, как он складывает свои кроны в башни. Он откидывается назад, с широкой ухмылкой любуясь своим денежным великолепием, но затем внезапно подаётся вперёд и рушит башни, как ребёнок — свои кубики. Он маниакально хохочет, пока монеты разлетаются. Дикарь, играющий со своими деньгами, — любопытное зрелище. Быть может, этот дикарь и не представляет, для чего нужны кроны? Если так, может... может, вам стоит забрать их себе?"
     }
     // context: wildman_testing_money_event.o.create.::Legends.Screens.hook()._screen.Options[0].Text
     {
         en = "Let's see if %wildman% will trade it all away for something else."
-        ru = ""
+        ru = "Посмотрим, согласится ли %wildman% обменять всё это на что-нибудь другое."
     }
     // context: wildman_testing_money_event.o.create.::Legends.Screens.hook()._screen.Options[1].Text
     {
         en = "Better to leave the wildling crowns alone."
-        ru = ""
+        ru = "Лучше оставить кроны дикаря в покое."
     }
     // context: wildman_testing_money_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]You crouch down.%SPEECH_ON%Hey there %wildman%. Mind if I take one of these?%SPEECH_OFF%Carefully, you pick up a coin and measure the wildling's reaction. %They_wildman% shrugs and grunts as if to say 'it's yours'. You take another crown. And then another. The %person_wildman% glares at you, but you slowly produce a stick with a frilly bow tied to the top. Its whirly nature captures the %person_wildman%'s eye. When %they_wildman% reaches out for it, you draw it back and shake your head. You then point at the crowns, and then at the stick.%SPEECH_ON%One for the other, yes?%SPEECH_OFF%The wildling looks at %their_wildman% crowns, mulling them over like an accountant, but you know %their_wildman% thoughts are far more chaotic than that. Suddenly, %they_wildman% growls and pushes %their_wildman% crowns forward and takes the stick away from you. Looks like the trade is done."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]Вы приседаете на корточки.%SPEECH_ON%Эй, %wildman%. Не против, если я возьму одну?%SPEECH_OFF%Осторожно вы поднимаете монету и следите за реакцией дикаря. Он пожимает плечами и хрюкает, словно говоря 'бери, твоя'. Вы берёте ещё одну крону. Потом ещё. Дикарь сверлит вас взглядом, но вы неспешно достаёте палку с пышным бантом на конце. Её замысловатый вид приковывает взгляд дикаря. Когда он тянется к ней, вы отдёргиваете палку и качаете головой. Затем указываете на кроны, а потом на палку.%SPEECH_ON%Одно за другое, да?%SPEECH_OFF%Дикарь смотрит на свои кроны, раздумывая, словно счетовод, но вы-то знаете, что в его голове творится куда больший хаос. Внезапно он рычит, подталкивает свои кроны к вам и выхватывает палку. Похоже, сделка состоялась."
     }
     // context: wildman_testing_money_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]You crouch down and look at the mess of crowns.%SPEECH_ON%Those are real shiny, huh?%SPEECH_OFF%The %person_wildman% grunts and tries to shoo you away. Resisting, you pick up a crown. %Their_wildman% hands drop and %they_wildman% jerks %their_wildman% head up, glaring at you. Slowly, you put the coin down and then produce a stick with a string wrapped around its top. %Their_wildman% stare slackens, the sturdy stick a slick treat to the unkempt wildling. You motion that you'll give it to %them_wildman% in exchange for the crowns. %They_wildman% takes the stick. You take the crowns.\n\n But when the wildling plays with the string, it falls off and blows away in the wind. %They_wildman% cries out, then stares murderously at you, yourself standing there with both arms barreled to try and hold all the crowns. The wildling screams. You drop the crowns and run as fast as you can. There is all manner of chaos going on behind you - tools and weapons being broke, brothers running for their lives, and the absolute bedlam of a bunch of confused men beset by a wildling - but you dare not look."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]Вы приседаете и смотрите на кучу-малу из крон.%SPEECH_ON%Блестят-то как, а?%SPEECH_OFF%Дикарь хрюкает и пытается отогнать вас. Вы не отступаете и поднимаете крону. Его руки опускаются, а голова вскидывается — он сверлит вас злобным взглядом. Медленно вы кладёте монету обратно, затем достаёте палку с верёвкой, обмотанной вокруг конца. Его взгляд тускнеет: крепкая палка — что за диковинное лакомство для неухоженного дикаря. Вы показываете, что отдадите её в обмен на кроны. Он берёт палку. Вы забираете кроны.\n\nНо когда дикарь играет с верёвкой, та соскальзывает и улетает по ветру. Он вскрикивает и смотрит на вас с убийственной яростью, а вы стоите, прижимая обеими руками все кроны. Дикарь вопит. Вы бросаете кроны и бежите со всех ног. Позади творится сущий хаос — ломаются инструменты и оружие, братья разбегаются кто куда, и стоит полный бедлам из растерянных людей, осаждаемых дикарём, — но вы не смеете обернуться."
     }
     // FILE: mod_legends\hooks\events\events\witch_being_burned_event.nut
     // context: witch_being_burned_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]{You stroll into %townname% just in time to see a smoldering body keel forward from the blackened stake onto which they were tied. A few citizens pass you, cheering the death of a witch. Curious as to whether or not this was true, your very own witchhunter, %witchhunter%, goes to the body and examines it. With a sigh, %they_witchhunter% looks back at you and shakes %their_witchhunter% head. | %townname% welcomes you with horrifying screams. Three of its citizens are in the town center being burned alive. The fires grow beneath them until the flames come licking their feet, then crawling up their legs, drawing them to cry out for mercy to which the crowds responds by throwing rocks.\n\nYou about draw your sword to end this injustice when %witchhunter_short% the witchhunter stays your hand. %They_witchhunter% shakes %their_witchhunter% head and points at the burnings. Soon enough, the begging stops and all three victims open their mouths, issuing forth a rumbling that silences the crowd and even the crackle of fire beneath them. They speak in a guttural, uniform voice.%SPEECH_ON%Ye who watches us perish, shall perish themselves!%SPEECH_OFF%The bodies suddenly slump forward as though instantly made dead and the cooking of their flesh resumes with a steady popping. The witchhunter orders your men to look away, which you quickly do, and behind you comes renewed screams, but this time from the townspeople themselves. You shant forget this moment anytime soon.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_79.png[/img]{Вы входите в %townname% как раз вовремя, чтобы увидеть, как дымящееся тело обмякает и валится вперёд с почерневшего столба, к которому оно было привязано. Мимо проходят несколько горожан, ликуя смерти ведьмы. Желая узнать, правда ли это, ваш собственный охотник на ведьм, %witchhunter%, подходит к телу и осматривает его. Вздохнув, он оглядывается на вас и качает головой. | %townname% встречает вас ужасающими криками. Трое его жителей горят заживо на центральной площади. Огонь растёт под ними, пока пламя не начинает лизать ступни, затем взбирается по ногам, вырывая крики о пощаде, на которые толпа отвечает градом камней.\n\nВы уже готовы обнажить меч, чтобы остановить эту несправедливость, как %witchhunter_short%, охотник на ведьм, удерживает вашу руку. Он качает головой и указывает на горящих. Вскоре мольбы стихают, и все три жертвы открывают рты, издавая рокот, от которого умолкает толпа и даже треск огня под ними. Они говорят одним утробным, монотонным голосом.%SPEECH_ON%Кто видит нашу гибель, тот погибнет сам!%SPEECH_OFF%Внезапно тела обмякают и валятся вперёд, словно мгновенно испустив дух, и жарка их плоти возобновляется с мерным потрескиванием. Охотник на ведьм приказывает вашим людям отвернуться, что вы быстро и делаете, и позади раздаются новые крики, но на этот раз — от самих горожан. Вы не скоро забудете этот миг.}"
     }
     // FILE: mod_legends\hooks\events\events\witchhunter_ghoul_teeth_event.nut
     // context: witchhunter_ghoul_teeth_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]%witchhunter% the witch hunter comes to you with a vial of unknown liquid.%SPEECH_ON%Anti-poison.%SPEECH_OFF%%They_witchhunter% explains. %They_witchhunter% pops the cork off and gives you a smell. There's a strong scent of piss. %They_witchhunter% nods.%SPEECH_ON%Aye, it's wretched, but you need the wretched to fight the wretched, and a goblin's poison is a real wretched matter to contend with. But this will help.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]%witchhunter%, охотник на ведьм, подходит к вам со склянкой неизвестной жидкости.%SPEECH_ON%Противоядие.%SPEECH_OFF%Он объясняет. Вытаскивает пробку и даёт вам понюхать. Сильно пахнет мочой. Он кивает.%SPEECH_ON%Ага, мерзость, но против мерзости нужна мерзость, а яд гоблина — та ещё мерзость, с которой приходится иметь дело. Но это поможет.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\events\events\wound_gets_infected_event.nut
     // context: wound_gets_infected_event.o.create.::Legends.Screens.hook()._screen.Text
     {
         en = "[img]gfx/ui/events/event_34.png[/img]{You discover %woundedbrother% passed out in the grass and there's no mead or ale beside %them_injured% as a sort of coma culprit. Crouching down, you see that %their_injured% eyes are dimmed and %they_injured% does not respond to questions. %Their_injured% chest rises and falls to uneven breathing. You peel back the dressings over %their_injured% %wound% to reveal green, sickly flesh. | %woundedbrother% is laughing with the rest of the men when %they_injured% suddenly falls over with %their_injured% eyes going to the back of %their_injured% head. The rest of the men rush to %their_injured% aid.%SPEECH_ON%Sir, %their_injured% wound's beyond sore.%SPEECH_OFF%The flesh around %their_injured% %wound% has gotten pulpy, slathered with dead skin and the pulsing viridian of infections ready to be sloughed off. | %woundedbrother%'s %wound% has gotten infected. The flesh around the injury is black and that which has color is green, both very bad signs. | Infection is settling into %woundedbrother%'s %wound%. There's no saying if he'll survive or not, but either way %they_injured%'s going to be in bad shape for a time. | You come to find %woundedbrother% leaning against a tree. He's shaking and saliva is dropping from %their_injured% lips.%SPEECH_ON%I'm alright, sir. My %wound%'s just... a little infected. Give me time, I'll get better.%SPEECH_OFF%You purse your lips. Perhaps %they_injured%'ll get better on %their_injured% own, but %they_injured%'ll be hardly in fighting shape if %they_injured% goes without care. | %woundedbrother% is no longer in sound fighting shape. %Their_injured% wounds have gotten infected. Without immediate care, it may take some time for %them_injured% to get back into fighting shape. | %woundedbrother% stumbles into your tent. %They_injured% coughs into the crook of %their_injured% elbow and a stringy bit of saliva trails between it and %their_injured% lips.%SPEECH_ON%Ah shit, sorry sir. I'm uh, I think I'm a little sick.%SPEECH_OFF%Taking a look at %them_injured%, you surmise that %their_injured% wounds have gotten infected. %They_injured% may still be able to fight, but you probably shouldn't risk that until %they_injured% gets better. | While the company eats around a campfire, %woundedbrother% suddenly vomits. You see that there's sweat all over %their_injured% brow and %their_injured% eyes are a bit dazed. %otherbrother% shakes %their_other% head.%SPEECH_ON%Sir, %their_injured% wounds have gotten infected.%SPEECH_OFF%The wounded brother sails back into the grass, arms pawing the air.%SPEECH_ON%I'm fine, ya gits. I'll fight the lot of you.%SPEECH_OFF%%their_injured% balled fists pedal back and forth before %they_injured% slides into a deep sleep. Yeah, %they_injured%'s probably not gonna be battle ready for awhile. | Battles take a toll on men, and sometimes they survive wounds that come back to get them. %woundedbrother% is such a %person_injured% - infection from injuries has spread about %their_injured% body. He's very sick and should not fight unless absolutely necessary. | With each battle, a mercenary risks death. With each injury, %they_injured% risks infection. %woundedbrother% has received the latter and it just may preempt the former. %their_injured% wounds have become black and where they aren't black they are green. He's able to walk, but should probably be kept out of the frontlines until %they_injured% gets better. | A man may survive a battle with terrible wounds, but it only starts another battle against infection. %woundedbrother%'s injuries have gotten worse and may need time to heal. Unless absolutely necessary, %they_injured% should be kept out of the frontlines. | %woundedbrother%'s injuries have gotten worse, possibly infected. Some suggest maggots to help clear out the infection, while others hint at amputations and more drastic measures. As far as you're concerned, you simply need to give it time. That said, the mercenary should probably be kept out of the fights until %they_injured% gets better.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_34.png[/img]{Вы находите %woundedbrother% без сознания в траве, и рядом нет ни медовухи, ни эля, которые могли бы объяснить такой обморок. Присев рядом, вы видите, что взгляд его помутнел и он не отвечает на вопросы. Грудь его поднимается и опускается в неровном дыхании. Вы снимаете повязки с места ранения — %wound% — и видите зелёную, больную плоть. | %woundedbrother% хохочет вместе с остальными, как вдруг падает, а глаза его закатываются. Остальные бросаются ему на помощь.%SPEECH_ON%Сэр, рана уже не просто болит.%SPEECH_OFF%Плоть вокруг раны — %wound% — стала рыхлой, покрылась мёртвой кожей и пульсирующей зеленью инфекции, готовой вот-вот отторгнуться. | У %woundedbrother% заражение — %wound%. Плоть вокруг травмы почернела, а там, где сохранила цвет, стала зелёной; оба признака очень скверные. | Инфекция укореняется в ране %woundedbrother% — %wound%. Неизвестно, выживет ли он, но в любом случае какое-то время он будет в скверном состоянии. | Вы находите %woundedbrother% прислонившимся к дереву. Он дрожит, и с губ его капает слюна.%SPEECH_ON%Я в порядке, сэр. Просто моя рана — %wound% — немного заражена. Дайте мне время, я поправлюсь.%SPEECH_OFF%Вы поджимаете губы. Быть может, он поправится и сам, но вряд ли будет в состоянии сражаться без ухода. | %woundedbrother% больше не в состоянии нормально сражаться. Его раны заражены. Без немедленного ухода ему может понадобиться время, чтобы вернуться в строй. | %woundedbrother% вваливается в ваш шатёр. Он кашляет в сгиб локтя, и между рукавом и губами тянется ниточка слюны.%SPEECH_ON%Ах, чёрт, простите, сэр. Я, э-э, кажется, немного приболел.%SPEECH_OFF%Осмотрев его, вы приходите к выводу, что раны его заражены. Он ещё может сражаться, но вам, пожалуй, не стоит рисковать, пока ему не станет лучше. | Пока компания ест у костра, %woundedbrother% внезапно блюёт. Вы видите, что лоб его покрыт потом, а взгляд немного мутный. %otherbrother% качает головой.%SPEECH_ON%Сэр, его раны заражены.%SPEECH_OFF%Раненый брат падает навзничь на траву, хватая руками воздух.%SPEECH_ON%Да я в порядке, остолопы. Я вас всех одолею.%SPEECH_OFF%Его сжатые кулаки дёргаются вперёд-назад, прежде чем он проваливается в глубокий сон. Да, вряд ли он скоро будет готов к бою. | Битвы берут своё, и порой человек выживает в бою лишь для того, чтобы его потом доконали раны. %woundedbrother% как раз из таких: инфекция от ран разошлась по всему телу. Он очень болен и не должен сражаться, если в этом нет крайней необходимости. | С каждым боем наёмник рискует умереть. С каждой травмой он рискует получить инфекцию. %woundedbrother% получил второе, и оно вполне может опередить первое. Раны его почернели, а там, где не почернели, стали зелёными. Он может ходить, но до выздоровления его, пожалуй, стоит держать подальше от передовой. | Человек может пережить битву с ужасными ранами, но это лишь начало новой битвы — с инфекцией. Раны %woundedbrother% ухудшились, и на заживление может понадобиться время. Если в этом нет крайней необходимости, его следует держать подальше от передовой. | Раны %woundedbrother% ухудшились — возможно, в них заражение. Одни советуют опарышей, чтобы очистить инфекцию, другие намекают на ампутацию и более радикальные меры. Что до вас, то тут просто нужно время. Тем не менее наёмника, пожалуй, стоит держать подальше от боёв, пока ему не станет лучше.}"
     }
     // FILE: mod_legends\hooks\events\events\wound_heals_event.nut
     // context: wound_heals_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_34.png[/img]{You go to check on %hurtbrother% - %they_injured%'d suffered a terrible wound not long ago and sometimes it can lift a %person_injured%'s spirits just to let %them_injured% know others care. Thinking you'll find the %person_injured% nursing %their_injured% injuries, you instead are surprised to see that %they_injured% is in good health. The wounds have apparently healed in such speedy fashion that others might call it a miracle. | %hurtbrother% was injured in battle and you figure it'd be best to go see how %they_injured% is doing. Surprisingly, %they_injured%'s doing quite well. %Their_injured% wounds have healed in such quick fashion you almost want to believe %they_injured% consulted some dark arts while no one was looking. There are no signs of black magics around, just one sturdy and hard to kill %person_injured% of flesh and blood. | %hurtbrother% enters your tent and flashes %their_injured% wound - or what's left of it. The garish thing has seemingly healed entirely. The mercenary looks at you with a giddy smile.%SPEECH_ON%They'll have to try harder to take me out of this world, captain.%SPEECH_OFF% | %hurtbrother% comes into your tent and shows off an old wound. %They_injured% speaks excitedly.%SPEECH_ON%Is that a miracle or what?%SPEECH_OFF%The injury has healed almost completely. You tell the %person_injured% that %they_injured%'s made of hardier things and the gods had nothing to do with it. %They_injured% shakes %their_injured% head.%SPEECH_ON%You need to have more faith.%SPEECH_OFF% | You go looking for %hurtbrother% - the mercenary had taken quite the injury last you saw. The %person_injured%, however, is in high spirits. %They_injured% turns to you, taking a break from sharpening some steel.%SPEECH_ON%Need something, sir?%SPEECH_OFF%You inquire about %their_injured% injury. %They_injured% shrugs.%SPEECH_ON%I don't die easy. {I ate a lot of them pointy orange things when I was young. | I ate a lot of lettuce growing up. One might say I'm hard to... kale.}%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_34.png[/img]{Вы заходите проведать %hurtbrother% — недавно он получил ужасную рану, а порой человеку поднимает настроение уже то, что о нём кто-то заботится. Думая, что застанете его за лечением ран, вы, к своему удивлению, видите, что он в добром здравии. Раны, по-видимому, зажили с такой быстротой, что иные назвали бы это чудом. | %hurtbrother% был ранен в бою, и вы решаете, что лучше заглянуть и проведать его. Как ни странно, он чувствует себя прекрасно. Его раны зажили так быстро, что вы почти готовы поверить, будто он тайком прибегал к тёмным искусствам. Никаких следов чёрной магии вокруг нет — просто крепкий и живучий человек из плоти и крови. | %hurtbrother% входит в ваш шатёр и демонстрирует свою рану — вернее, то, что от неё осталось. Жуткая рана, похоже, зажила целиком. Наёмник смотрит на вас с восторженной улыбкой.%SPEECH_ON%Им придётся как следует постараться, чтобы выдворить меня с этого света, капитан.%SPEECH_OFF% | %hurtbrother% приходит в ваш шатёр и показывает старую рану. Он возбуждённо говорит.%SPEECH_ON%Разве это не чудо?%SPEECH_OFF%Травма зажила почти полностью. Вы говорите, что он из крепкого теста и боги тут ни при чём. Он качает головой.%SPEECH_ON%Вам нужно больше веры.%SPEECH_OFF% | Вы идёте проведать %hurtbrother% — в прошлый раз вы видели его тяжело раненым. Однако наёмник пребывает в отличном расположении духа. Он отрывается от точки стали и оборачивается к вам.%SPEECH_ON%Что-то нужно, сэр?%SPEECH_OFF%Вы спрашиваете о его ране. Он пожимает плечами.%SPEECH_ON%Меня не так-то легко убить. {В детстве я съел много этих оранжевых острых штук. | Я вырос на салате, так что меня не так-то просто... съесть.}%SPEECH_OFF%}"
     }
     // context: wound_heals_event.o.create.::Legends.Screens.hook()._screen.start.Text
     {
         en = "[img]gfx/ui/events/event_34.png[/img]{You go to check on %hurtbrother% - %they_injured%'d suffered a terrible wound not long ago and sometimes it can lift a %person_injured%'s spirits just to let %them_injured% know others care. Thinking you'll find the %person_injured% nursing %their_injured% injuries, you instead are surprised to see that %they_injured% is in good health. The wounds have apparently healed in such speedy fashion that others might call it a miracle. | %hurtbrother% was injured in battle and you figure it'd be best to go see how %they_injured% is doing. Surprisingly, %they_injured%'s doing quite well. %Their_injured% wounds have healed in such quick fashion you almost want to believe %they_injured% consulted some dark arts while no one was looking. There are no signs of black magics around, just one sturdy and hard to kill %person_injured% of flesh and blood. | %hurtbrother% enters your tent and flashes %their_injured% wound - or what's left of it. The garish thing has seemingly healed entirely. The mercenary looks at you with a giddy smile.%SPEECH_ON%They'll have to try harder to take me out of this world, captain.%SPEECH_OFF% | %hurtbrother% comes into your tent and shows off an old wound. %They_injured% speaks excitedly.%SPEECH_ON%Is that a miracle or what?%SPEECH_OFF%The injury has healed almost completely. You tell the %person_injured% that %they_injured%'s made of hardier things and the gods had nothing to do with it. %They_injured% nods.%SPEECH_ON%Yeah, I know. But it'd be nice if they were looking out for me, too. Just in case...%SPEECH_OFF% | You go looking for %hurtbrother% - the mercenary had taken quite the injury last you saw. The %person_injured%, however, is in high spirits. %They_injured% turns to you, taking a break from sharpening some steel.%SPEECH_ON%Need something, sir?%SPEECH_OFF%You inquire about %their_injured% injury. %They_injured% shrugs.%SPEECH_ON%I don't die easy. {I ate a lot of them pointy orange things when I was young. | I ate a lot of lettuce growing up. One might say I'm hard to... kale.}%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_34.png[/img]{Вы заходите проведать %hurtbrother% — недавно он получил ужасную рану, а порой человеку поднимает настроение уже то, что о нём кто-то заботится. Думая, что застанете его за лечением ран, вы, к своему удивлению, видите, что он в добром здравии. Раны, по-видимому, зажили с такой быстротой, что иные назвали бы это чудом. | %hurtbrother% был ранен в бою, и вы решаете, что лучше заглянуть и проведать его. Как ни странно, он чувствует себя прекрасно. Его раны зажили так быстро, что вы почти готовы поверить, будто он тайком прибегал к тёмным искусствам. Никаких следов чёрной магии вокруг нет — просто крепкий и живучий человек из плоти и крови. | %hurtbrother% входит в ваш шатёр и демонстрирует свою рану — вернее, то, что от неё осталось. Жуткая рана, похоже, зажила целиком. Наёмник смотрит на вас с восторженной улыбкой.%SPEECH_ON%Им придётся как следует постараться, чтобы выдворить меня с этого света, капитан.%SPEECH_OFF% | %hurtbrother% приходит в ваш шатёр и показывает старую рану. Он возбуждённо говорит.%SPEECH_ON%Разве это не чудо?%SPEECH_OFF%Травма зажила почти полностью. Вы говорите, что он из крепкого теста и боги тут ни при чём. Он кивает.%SPEECH_ON%Ага, знаю. Но было бы славно, если бы и они за мной присматривали. На всякий случай...%SPEECH_OFF% | Вы идёте проведать %hurtbrother% — в прошлый раз вы видели его тяжело раненым. Однако наёмник пребывает в отличном расположении духа. Он отрывается от точки стали и оборачивается к вам.%SPEECH_ON%Что-то нужно, сэр?%SPEECH_OFF%Вы спрашиваете о его ране. Он пожимает плечами.%SPEECH_ON%Меня не так-то легко убить. {В детстве я съел много этих оранжевых острых штук. | Я вырос на салате, так что меня не так-то просто... съесть.}%SPEECH_OFF%}"
     }
     // context: wound_heals_event.o.create.::Legends.Screens.hook()._screen.start.List.text
     {
         // text = _event.m.Injured.getName() + " no longer suffers from " + injury.getNameOnly()
         mode = "pattern"
-        en = "<_event.m.Injured.getName()> no longer suffers from <injury.getNameOnly()>"
-        ru = ""
+        en = "<injured:str> no longer suffers from <injury:str>"
+        ru = "<injured> больше не страдает от травмы '<injury>'"
     }
     // FILE: mod_legends\hooks\events\events\z_legendary_maps.nut
     // context: ::mods_hookExactClass().o.onDropLootForPlayer._lootTable.push().::new()
-    {
-        // _lootTable.push(::new("scripts/items/misc/legend_map_" + (::Legends.Maps.getNotVisitedLegendaryLocations().len() > 0 ? "legendary" : "named") + "_item"));
-        en = "scripts/items/misc/legend_map_legendary_item"
-        ru = ""
-    }
+    // en = "scripts/items/misc/legend_map_legendary_item"  // путь к предмету (ID дропа)
     // context: ::mods_hookExactClass().o.onDropLootForPlayer._lootTable.push().::new()
-    {
-        // _lootTable.push(::new("scripts/items/misc/legend_map_" + (::Legends.Maps.getNotVisitedLegendaryLocations().len() > 0 ? "legendary" : "named") + "_item"));
-        en = "scripts/items/misc/legend_map_named_item"
-        ru = ""
-    }
+    // en = "scripts/items/misc/legend_map_named_item"  // путь к предмету (ID дропа)
     // FILE: mod_legends\hooks\factions\actions\build_unique_locations_action.nut
     // context: build_unique_locations_action.o.updateBuildings
     {
