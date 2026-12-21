@@ -12,3 +12,12 @@ local mod = ::Hooks.register(def.ID, def.Version, def.Name);
 mod.require("mod_rosetta >= 0.6.0", "mod_legends");
 
 ::include("mod_legends_ru/rosetta_ru");
+::include("mod_legends_ru/nombres_ru");
+
+// Поздние JS-слои: тексты, зашитые в JS Legends и MSU, не проходят через Rosetta.
+mod.queue(">mod_legends", ">mod_rosetta", function () {
+    if (!::Hooks.hasMod("mod_legends")) return;
+    ::Hooks.registerLateJS("ui/mods/mod_legends_ru/msu_ru.js");
+    ::Hooks.registerLateJS("ui/mods/mod_legends_ru/legends_ru.js");
+    ::include("mod_legends_ru/legends_ru");
+});

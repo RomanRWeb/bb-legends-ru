@@ -1,0 +1,768 @@
+// Русские тексты интерфейса Legends 20.0.9, зашитые в JS-модулях Legends.
+// Легенды перекрывают переведённые ZoG файлы меню, экрана персонажа, города и
+// лагеря; статические файлы из data_014.dat при этом не видны. Здесь модули не
+// подменяются целиком: их методы оборачиваются, а уже отрисованный текст
+// переводится по словарю. Если Legends изменит разметку, текст останется
+// английским, но интерфейс продолжит работать.
+(function ()
+{
+	var propio = function (_obj, _clave) { return Object.prototype.hasOwnProperty.call(_obj, _clave); };
+	var tr = function (_mapa, _texto) { return typeof _texto === 'string' && propio(_mapa, _texto) ? _mapa[_texto] : _texto; };
+
+	// Общий словарь подписей, кнопок, заголовков и строк интерфейса.
+	var D = {
+		// Главное меню
+		'New Campaign': 'Новая кампания',
+		'Load Campaign': 'Загрузить кампанию',
+		'Scenarios': 'Сценарии',
+		'Options': 'Настройки',
+		'Tutorial Videos': 'Обучающие ролики',
+		'Credits': 'Авторы',
+		'Quit': 'Выход',
+		'Resume': 'Продолжить',
+		'Save Campaign': 'Сохранить кампанию',
+		'Retire': 'Уйти на покой',
+		'Retreat': 'Отступить',
+		'Save & Quit': 'Сохранить и выйти',
+		'Mod Options': 'Настройки модов',
+		'Quit Game': 'Выйти из игры',
+		'Wishlist our new game!': 'Добавьте нашу новую игру в список желаемого!',
+
+		// Новая кампания
+		'Company Origin': 'Выбор происхождения',
+		'Company Name': 'Название отряда',
+		'Late Game Crisis': 'Глобальный кризис',
+		'Random': 'Случайный выбор',
+		'Nobles at War': 'Война знати',
+		'Greenskin Invasion': 'Вторжение зеленокожих',
+		'Undead Scourge': 'Нашествие нежити',
+		'Holy War': 'Священная война',
+		'Permanent Destruction': 'Необратимое разрушение',
+		'Economic Difficulty': 'Сложность экономики',
+		'Starting Funds': 'Стартовые средства',
+		'Combat Difficulty': 'Сложность боя',
+		'Beginner': 'Новичок',
+		'Veteran': 'Ветеран',
+		'Expert': 'Эксперт',
+		'Legendary': 'Легендарный',
+		'High': 'Высокие',
+		'Medium': 'Средние',
+		'Low': 'Низкие',
+		'None': 'Нет',
+		'Ironman Mode': 'Режим \'Железный человек\'',
+		'Ironman': 'Железный человек',
+		'Unexplored Map': 'Неизведанная карта',
+		'Map Seed': 'Код карты',
+		'Next': 'Далее',
+		'Previous': 'Назад',
+		'Cancel': 'Отмена',
+		'Start': 'Начать',
+		'Solo Avatar': 'Одиночный герой',
+		'Special': 'Особый',
+		'Custom': 'Пользовательский',
+		'Customize Preset Name': 'Своё название набора',
+		'Configuration': 'Настройки',
+
+		// Общие кнопки и окна
+		'Ok': 'Ок',
+		'Accept': 'Принять',
+		'Apply': 'Применить',
+		'Confirm': 'Подтвердить',
+		'Close': 'Закрыть',
+		'Delete': 'Удалить',
+		'Save': 'Сохранить',
+		'Load': 'Загрузить',
+		'Enter Name': 'Введите название',
+		'New Savegame': 'Новое сохранение',
+		'Notice': 'Уведомление',
+		'Change Name & Title': 'Сменить имя и прозвище',
+		'Change Formation Name': 'Переименовать построение',
+		'Level Up': 'Новый уровень',
+		'Dismiss': 'Уволить',
+		'Hire': 'Нанять',
+		'Hire Follower': 'Нанять спутника',
+		'Try out': 'Испытать',
+		'Purchase': 'Купить',
+		'Purchase Camp Tools': 'Покупка лагерного снаряжения',
+		'Buy': 'Купить',
+		'Craft': 'Создать',
+		'Craft Forever': 'Создавать всегда',
+		'Unlock Perk': 'Изучить навык',
+		'Unlock Profession': 'Изучить профессию',
+		'Perks and Professions': 'Навыки и профессии',
+		'Start Campaign': 'Начать кампанию',
+		'Start Battle': 'Начать бой',
+		'Statistics': 'Статистика',
+		'Loot': 'Трофеи',
+		'Found Loot': 'Найденные трофеи',
+		'Continue': 'Продолжить',
+		'Leave': 'Выйти',
+		'Yes': 'Да',
+		'No': 'Нет',
+		'Obituary': 'Список павших',
+		'Factions & Relations': 'Фракции и отношения',
+		'Stash Size Changed': 'Размер обоза изменён',
+		'By continuing you would delete the last': 'Если продолжить, будут удалены последние',
+		'items in your stash.': 'предметов в вашем обозе.',
+		'Mod Error': 'Ошибка мода',
+		'Dev Input': 'Ввод отладки',
+		'Command': 'Команда',
+		'Arguments': 'Аргументы',
+		'Add to obituary?': 'Добавить в список павших?',
+		'Click here to level up!': 'Нажмите, чтобы повысить уровень!',
+		'Fulfill one of the below requirements:': 'Выполните одно из следующих требований:',
+
+		// Вкладки и заголовки экрана персонажа
+		'Stash': 'Предметы',
+		'Ground': 'Местность',
+		'Perks': 'Навыки',
+		'Professions': 'Профессии',
+		'Traits': 'Черты',
+		'Fate': 'Судьба',
+		'Lv': 'Ур.',
+		'Name': 'Имя',
+		'Name:': 'Название:',
+		'Title': 'Прозвище',
+		'Show Perks': 'Показать навыки',
+		'Swap Stat Order': 'Поменять порядок характеристик',
+		'Stacked Stars': 'Сложенные звёзды',
+		'Toggle accessory visibility': 'Показать или скрыть аксессуар',
+		'Stables': 'Конюшни',
+		'Formation': 'Построение',
+
+		// Лагерь и город
+		'Camp': 'Лагерь',
+		'Building': 'Постройки',
+		'Barber': 'Цирюльник',
+		'Taxidermist': 'Скорняк',
+		'Fletcher': 'Мастер стрел',
+		'Gather': 'Сбор',
+		'Hunting': 'Охота',
+		'Painter': 'Художник',
+		'Rest': 'Отдых',
+		'Scout': 'Разведка',
+		'Training': 'Тренировка',
+		'Training Hall': 'Ратный зал',
+		'Temple': 'Храм',
+		'Tavern': 'Таверна',
+		'Travel': 'Путешествие',
+		'Shop': 'Товары',
+		'Market': 'Рынок',
+		'Healer': 'Лекарь',
+		'Enchanter': 'Зачарователь',
+		'Workshop': 'Мастерская',
+		'Repair': 'Ремонт',
+		'Campfire': 'Привал',
+		'Stables': 'Конюшни',
+		'Kitchen': 'Кухня',
+		'Intensive Care': 'Усиленное лечение',
+		'Intensive: On': 'Усиленное: вкл',
+		'Intensive: Off': 'Усиленное: выкл',
+		'Repairs': 'Починка',
+		'Salvage': 'Разборка',
+		'Crafting Queue': 'Очередь изготовления',
+		'Components Required': 'Требуемые компоненты',
+		'Injuries List': 'Список травм',
+		'Injury Queue': 'Очередь травм',
+		'Costs': 'Стоимость',
+		'Requirements': 'Требования',
+		'Up Front': 'Аванс',
+		'Daily': 'Плата',
+		'Variant:': 'Вариант:',
+		'Armor': 'Броня',
+		'Helmet': 'Шлем',
+		'Mainhand': 'Основная рука',
+		'Offhand': 'Вторая рука',
+		'Body': 'Тело',
+		'Head': 'Голова',
+		'Base': 'Базовый',
+		'All': 'Все',
+		'Hair': 'Причёска',
+		'Hair Color': 'Цвет волос',
+		'Beard': 'Борода',
+		'Tattoo': 'Татуировка',
+		'Head Tattoo': 'Татуировка на голове',
+		'No training options available at this time.': 'Сейчас нет доступных вариантов тренировки.',
+		'Nothing can be crafted from your combination of trophies.': 'Из вашего набора трофеев нельзя ничего изготовить.',
+		'No one has been assigned to this tent.': 'За этой палаткой никто не закреплён.',
+		'PAUSED': 'ПАУЗА',
+		'(Press Spacebar)': '(Нажмите пробел)',
+		'Gold per 10 durability repaired': 'Золота за 10 ед. прочности ремонта',
+		'Gold per tool recovered': 'Золота за восстановленный инструмент',
+
+		// Прочее
+		'Are you sure?': 'Вы уверены?',
+		'Not sellable.': 'Нельзя продать.',
+		'This item cannot be sold.': 'Этот предмет нельзя продать.',
+		"This item is unique and can't be acquired again later!": 'Этот предмет уникален и не может быть получен повторно!',
+		'This item may not be acquirable later if you sell it.': 'Этот предмет может стать недоступным для покупки, если вы его продадите.',
+		'Are you sure you want to retire from the company? This will permanently end your campaign and leave the men in charge.':
+			'Вы уверены, что хотите уйти на покой? Кампания будет окончена, а ваши люди останутся без командира.',
+		'Permanently delete the campaign': 'Удалить кампанию навсегда:',
+		'No one has fallen since you took command': 'С тех пор как вы приняли командование, никто не погиб',
+		'A single man has fallen since you took command': 'С тех пор как вы приняли командование, погиб один человек',
+		'SwapStatOrder': 'Порядок характеристик',
+		'SwapStats': 'Порядок характеристик'
+	};
+
+	var envuelve = function (_obj, _nombre, _despues)
+	{
+		if (_obj === undefined || _obj === null || typeof _obj[_nombre] !== 'function') return;
+		var original = _obj[_nombre];
+		_obj[_nombre] = function ()
+		{
+			var ret = original.apply(this, arguments);
+			try { _despues.apply(this, arguments); } catch (e) {}
+			return ret;
+		};
+	};
+
+	var envuelveRet = function (_obj, _nombre, _despues)
+	{
+		if (_obj === undefined || _obj === null || typeof _obj[_nombre] !== 'function') return;
+		var original = _obj[_nombre];
+		_obj[_nombre] = function ()
+		{
+			var ret = original.apply(this, arguments);
+			try { _despues.call(this, ret, arguments); } catch (e) {}
+			return ret;
+		};
+	};
+
+	// Переводит элементы-листья с точным совпадением текста.
+	var retoca = function (_raiz, _selector, _mapa)
+	{
+		if (!_raiz || !_raiz.find) return;
+		_raiz.find(_selector).each(function ()
+		{
+			var e = $(this);
+			if (e.children().length === 0 && propio(_mapa, e.text())) e.text(_mapa[e.text()]);
+		});
+	};
+
+	var retocaVariables = function (_raiz)
+	{
+		if (!_raiz || !_raiz.find) return;
+		var variables = [
+			[/^Really dismiss (.*)\?$/, 'Действительно уволить $1?'],
+			[/^Really free (.*)\?$/, 'Действительно освободить $1?'],
+			[/^(.*) will permanently leave you and place his <br\/?>current equipment in the stash\.$/,
+				'$1 навсегда покинет вас и оставит <br/>своё текущее снаряжение в обозе.'],
+			[/^Pay (<img[^>]*>)(\d+) Compensation$/, 'Заплатить $1$2 компенсации'],
+			[/^Pay (<img[^>]*>)(\d+) Reparations$/, 'Заплатить $1$2 за ремонт'],
+			[/^Permanently delete the campaign (<span[^>]*>.*<\/span>)\?$/, 'Удалить кампанию $1 навсегда?']
+		];
+		_raiz.find('*').each(function ()
+		{
+			var e = $(this);
+			var html = e.html();
+			if (typeof html !== 'string') return;
+			for (var i = 0; i < variables.length; i++)
+			{
+				if (variables[i][0].test(html)) { e.html(html.replace(variables[i][0], variables[i][1])); break; }
+			}
+		});
+	};
+
+	var raizDe = function (_m)
+	{
+		if (!_m) return null;
+		var r = _m.mContainer || _m.mDialogContainer || _m.mRoot || _m.mMainContainer || null;
+		if (r && r.jquery && r.length) return r;
+		return null;
+	};
+
+	var traduceVista = function (_m)
+	{
+		var r = raizDe(_m);
+		if (!r) return;
+		retoca(r, '*', D);
+		retocaVariables(r);
+	};
+
+	// Обёртки jQuery: подписи, созданные через них, переводятся сразу и не
+	// зависят от того, когда контейнер будет добавлен в DOM.
+	var envuelveJQ = function (_nombre, _cambio)
+	{
+		var original = $.fn[_nombre];
+		if (typeof original !== 'function') return;
+		$.fn[_nombre] = function ()
+		{
+			var args = Array.prototype.slice.call(arguments);
+			try { _cambio(args); } catch (e) {}
+			return original.apply(this, args);
+		};
+	};
+
+	envuelveJQ('createTextButton', function (args) { args[0] = tr(D, args[0]); });
+	envuelveJQ('createTabTextButton', function (args) { args[0] = tr(D, args[0]); });
+	envuelveJQ('changeButtonText', function (args) { args[0] = tr(D, args[0]); });
+	envuelveJQ('createPopupDialog', function (args) { args[0] = tr(D, args[0]); });
+	envuelveJQ('createDialog', function (args) { args[0] = tr(D, args[0]); args[1] = tr(D, args[1]); });
+
+	var envuelveChangeProgressbarLabel = function ()
+	{
+		if (typeof $.fn.changeProgressbarLabel !== 'function') return;
+		var original = $.fn.changeProgressbarLabel;
+		$.fn.changeProgressbarLabel = function (_texto)
+		{
+			var args = Array.prototype.slice.call(arguments);
+			args[0] = tr(D, _texto);
+			return original.apply(this, args);
+		};
+	};
+	envuelveChangeProgressbarLabel();
+
+	// --- Главное меню ---
+	var menuTexto = {
+		'New Campaign': 'Новая кампания',
+		'Load Campaign': 'Загрузить кампанию',
+		'Scenarios': 'Сценарии',
+		'Options': 'Настройки',
+		'Tutorial Videos': 'Обучающие ролики',
+		'Credits': 'Авторы',
+		'Quit': 'Выход',
+		'Resume': 'Продолжить',
+		'Save Campaign': 'Сохранить кампанию',
+		'Retire': 'Уйти на покой',
+		'Retreat': 'Отступить',
+		'Save & Quit': 'Сохранить и выйти'
+	};
+
+	var conTextos = function (_fn, _this, _args)
+	{
+		var crea = $.fn.createTextButton;
+		var popup = $.fn.createPopupDialog;
+		try { return _fn.apply(_this, _args); }
+		finally { $.fn.createTextButton = crea; $.fn.createPopupDialog = popup; }
+	};
+
+	if (typeof MainMenuModule !== 'undefined')
+	{
+		var mm = MainMenuModule.prototype;
+		['createMainMenuButtons', 'createWorldMapMenuButtons', 'createTacticalMapMenuButtons'].forEach(function (_nombre)
+		{
+			envuelve(mm, _nombre, function ()
+			{
+				try { retoca(this.mButtonContainer, '*', menuTexto); } catch (e) {}
+				try
+				{
+					this.mButtonContainer.find('.is-map-seed').each(function ()
+					{
+						$(this).html($(this).html().replace('Map Seed:', 'Код карты:'));
+					});
+				} catch (e) {}
+			});
+		});
+
+		if (typeof mm.createRetireDialogContent === 'function')
+		{
+			envuelveRet(mm, 'createRetireDialogContent', function (_ret)
+			{
+				try { retoca(_ret, '*', D); retocaVariables(_ret); } catch (e) {}
+			});
+		}
+	}
+
+	var procesaBBCode = function (_texto)
+	{
+		if (typeof XBBCODE !== 'undefined' && XBBCODE && typeof XBBCODE.process === 'function')
+			return XBBCODE.process({ text: _texto, removeMisalignedTags: false, addInLineBreaks: true }).html;
+		return _texto.replace(/\n/g, '<br/>');
+	};
+
+	// MOTD главного меню (текст приходит из setMOTD уже отрисованным).
+	var motd = {
+		'Welcome to Legends. \n\n To report bugs, share strategies and ideas, or try out new test builds, join us on https://discord.gg/ZfCHGuC':
+			'Добро пожаловать в Legends. \n\n Чтобы сообщать об ошибках, делиться стратегиями и идеями или опробовать новые тестовые сборки, присоединяйтесь к нам в https://discord.gg/ZfCHGuC'
+	};
+	if (typeof MainMenuScreen !== 'undefined')
+	{
+		if (typeof MainMenuScreen.prototype.setMOTD === 'function')
+		{
+			envuelve(MainMenuScreen.prototype, 'setMOTD', function (_data)
+			{
+				this.mMOTD.html(procesaBBCode(tr(motd, _data)));
+			});
+		}
+		if (typeof MainMenuScreen.prototype.addCrossMarketing === 'function')
+		{
+			envuelve(MainMenuScreen.prototype, 'addCrossMarketing', function ()
+			{
+				try
+				{
+					var nodo = this.mMarketing.contents().get(0);
+					if (nodo && nodo.nodeType === 3 && nodo.nodeValue === 'Wishlist our new game!') nodo.nodeValue = 'Добавьте нашу новую игру в список желаемого!';
+				} catch (e) {}
+			});
+		}
+		if (typeof MainMenuScreen.prototype.setVersion === 'function')
+		{
+			envuelve(MainMenuScreen.prototype, 'setVersion', function ()
+			{
+				try
+				{
+					var v = this.mLegendsVersion.text();
+					v = v.replace(/^Legends Mod /, 'Мод Legends ').replace('Professions & Protectors', 'Профессии и защитники');
+					this.mLegendsVersion.text(v);
+				} catch (e) {}
+			});
+		}
+	}
+	try
+	{
+		$('.main-menu-module').each(function ()
+		{
+			var r = $(this);
+			retoca(r, '*', menuTexto);
+			r.find('.is-map-seed').each(function () { $(this).html($(this).html().replace('Map Seed:', 'Код карты:')); });
+		});
+		var motdDibujado = $('.motd');
+		if (motdDibujado.length && motdDibujado.text().indexOf('Welcome to Legends.') === 0)
+			motdDibujado.html(procesaBBCode(motd['Welcome to Legends. \n\n To report bugs, share strategies and ideas, or try out new test builds, join us on https://discord.gg/ZfCHGuC']));
+	} catch (e) {}
+
+	// --- Новая кампания ---
+	if (typeof NewCampaignMenuModule !== 'undefined')
+	{
+		var nc = NewCampaignMenuModule.prototype;
+		envuelve(nc, 'createDIV', function () { traduceVista(this); });
+		envuelve(nc, 'show', function () { traduceVista(this); });
+		envuelve(nc, 'addScenarioHeader', function (_group, _row)
+		{
+			try
+			{
+				var header = $(_row).children().last();
+				var html = header.html();
+				if (html && html.indexOf('Difficulty:') === 0)
+				{
+					header.html(html.replace('Difficulty:', 'Сложность:'));
+				}
+				else if (header.length && header.children().length === 0)
+				{
+					header.text(tr({ 'Solo Avatar': 'Одиночный герой', 'Special': 'Особый', 'Custom': 'Пользовательский', 'Random': 'Случайный' }, header.text()));
+				}
+			} catch (e) {}
+		});
+	}
+	try { traduceVista(Screens.MainMenuScreen.mNewCampaignModule); } catch (e) {}
+
+	// --- Загрузка/сохранение ---
+	['LoadCampaignMenuModule', 'SaveCampaignMenuModule'].forEach(function (_nombre)
+	{
+		if (typeof window[_nombre] === 'undefined') return;
+		var proto = window[_nombre].prototype;
+		envuelve(proto, 'createDIV', function () { traduceVista(this); });
+		envuelve(proto, 'show', function () { traduceVista(this); });
+		envuelveRet(proto, 'createDeleteDialogContent', function (_ret) { try { retoca(_ret, '*', D); retocaVariables(_ret); } catch (e) {} });
+		envuelveRet(proto, 'createEnterNameDialogContent', function (_ret) { try { retoca(_ret, '*', D); retocaVariables(_ret); } catch (e) {} });
+	});
+	if (typeof SaveCampaignMenuModule !== 'undefined')
+	{
+		envuelve(SaveCampaignMenuModule.prototype, 'addNewSavegameEntryToList', function ()
+		{
+			try { retoca(this.mListScrollContainer, '.label', D); } catch (e) {}
+		});
+	}
+
+	// --- Экран персонажа ---
+	if (typeof CharacterScreenRightPanelHeaderModule !== 'undefined')
+	{
+		var rph = CharacterScreenRightPanelHeaderModule.prototype;
+		var ponTabs = function (_m)
+		{
+			if (!_m) return;
+			var pon = function (_boton, _base, _htmlOriginal, _mapa)
+			{
+				if (!_boton) return;
+				var cont = _boton.findButtonText();
+				if (!cont || !cont.length) return;
+				var html = cont.html();
+				var puntos = /(<span[^>]*>\d+<\/span>)/.exec(html);
+				cont.html(_base + (puntos ? ' (' + puntos[1] + ')' : ''));
+			};
+			pon(_m.mSwitchToPerksButton, 'Навыки');
+			pon(_m.mSwitchToProfessionsButton, 'Профессии');
+			if (_m.mSwitchToInventoryButton)
+			{
+				var cont = _m.mSwitchToInventoryButton.findButtonText();
+				if (cont && cont.length)
+				{
+					var t = cont.text();
+					cont.html(t.indexOf('Ground') !== -1 ? 'Местность' : 'Предметы');
+				}
+			}
+		};
+		envuelve(rph, 'createDIV', function () { traduceVista(this); ponTabs(this); });
+		envuelve(rph, 'show', function () { traduceVista(this); ponTabs(this); });
+		envuelve(rph, 'updateButtonsByBrother', function () { ponTabs(this); });
+		envuelve(rph, 'updateButtonsByInventoryMode', function () { ponTabs(this); });
+	}
+
+	if (typeof CharacterScreenLeftPanelHeaderModule !== 'undefined')
+	{
+		var lph = CharacterScreenLeftPanelHeaderModule.prototype;
+		envuelve(lph, 'createDIV', function () { traduceVista(this); });
+		envuelve(lph, 'show', function () { traduceVista(this); });
+		['createDismissDialogContent', 'createChangeNameAndTitleDialogContent', 'createLevelUpDialogContent'].forEach(function (_nombre)
+		{
+			envuelveRet(lph, _nombre, function (_ret)
+			{
+				try { retoca(_ret, '*', D); retocaVariables(_ret); } catch (e) {}
+				try
+				{
+					if (this.mCurrentPopupDialog) { retoca(this.mCurrentPopupDialog, '*', D); retocaVariables(this.mCurrentPopupDialog); }
+				} catch (e) {}
+			});
+		});
+	}
+
+	if (typeof CharacterScreenPerksModule !== 'undefined')
+	{
+		var cpm = CharacterScreenPerksModule.prototype;
+		envuelve(cpm, 'createDIV', function () { traduceVista(this); });
+		envuelve(cpm, 'show', function () { traduceVista(this); });
+		['showPerkUnlockDialog', 'createPerkUnlockDialogContent'].forEach(function (_nombre)
+		{
+			envuelveRet(cpm, _nombre, function (_ret)
+			{
+				try { if (_ret && _ret.jquery) retoca(_ret, '*', D); } catch (e) {}
+				try { if (this.mCurrentPopupDialog) retoca(this.mCurrentPopupDialog, '*', D); } catch (e) {}
+			});
+		});
+	}
+
+	if (typeof CharacterScreenProfessionModule !== 'undefined')
+	{
+		var cpof = CharacterScreenProfessionModule.prototype;
+		envuelve(cpof, 'createDIV', function () { traduceVista(this); });
+		envuelve(cpof, 'show', function () { traduceVista(this); });
+		envuelve(cpof, 'updateCampPanel', function () { traduceVista(this); });
+		['showProfessionUnlockDialog', 'createProfessionUnlockDialogContent'].forEach(function (_nombre)
+		{
+			envuelveRet(cpof, _nombre, function (_ret)
+			{
+				try { if (_ret && _ret.jquery) retoca(_ret, '*', D); } catch (e) {}
+				try { if (this.mCurrentPopupDialog) retoca(this.mCurrentPopupDialog, '*', D); } catch (e) {}
+			});
+		});
+	}
+
+	if (typeof CharacterScreenInventoryListModule !== 'undefined')
+	{
+		var cim = CharacterScreenInventoryListModule.prototype;
+		envuelve(cim, 'createDIV', function () { traduceVista(this); });
+		envuelve(cim, 'show', function () { traduceVista(this); });
+	}
+
+	if (typeof CharacterScreenFormationsModule !== 'undefined')
+	{
+		var cfm = CharacterScreenFormationsModule.prototype;
+		envuelve(cfm, 'createDIV', function ()
+		{
+			traduceVista(this);
+			try { retoca(this.mContainer, '*', D); } catch (e) {}
+		});
+		envuelve(cfm, 'show', function () { traduceVista(this); });
+		envuelveRet(cfm, 'createChangeFormationNameDialogContent', function (_ret) { try { retoca(_ret, '*', D); retocaVariables(_ret); } catch (e) {} });
+	}
+
+	// --- Город, лагерь, экраны мира и боя ---
+	var clases = [
+		'CampScreenMainDialogModule', 'CampScreenCommanderDialogModule', 'CampScreenCraftingDialogModule',
+		'CampScreenFletcherDialogModule', 'CampScreenGathererDialogModule', 'CampScreenHealerDialogModule',
+		'CampScreenHunterDialogModule', 'CampScreenKitchenDialogModule', 'CampScreenPainterDialogModule',
+		'CampScreenRepairDialogModule', 'CampScreenRestDialogModule', 'CampScreenScoutDialogModule',
+		'CampScreenTrainingDialogModule', 'CampScreenWorkshopDialogModule', 'CampScreen',
+		'WorldTownScreen', 'WorldTownScreenMainDialogModule', 'WorldTownScreenBarberDialogModule',
+		'WorldTownScreenHireDialogModule', 'WorldTownScreenShopDialogModule',
+		'WorldTownScreenTaxidermistDialogModule', 'WorldTownScreenTempleDialogModule',
+		'WorldTownScreenTrainingDialogModule', 'WorldTownScreenTravelDialogModule',
+		'WorldTownScreenTavernDialogModule', 'WorldTownScreenStablesDialogModule',
+		'WorldObituaryScreen', 'WorldRelationsScreen', 'WorldCampfireScreenMainDialogModule',
+		'WorldCampfireScreenHireDialogModule', 'WorldCombatDialog', 'WorldGameFinishScreen',
+		'TacticalDialogScreen', 'TacticalCombatResultScreen', 'TacticalCombatResultScreenLootPanel',
+		'CharacterScreenBrothersListModule', 'CharacterScreenPaperdollModule', 'CharacterScreenStatsModule',
+		'CharacterScreenRightPanelModule', 'IndependentPerksScreenModule', 'IndependentPerksScreenPopup',
+		'ScenarioMenuModule', 'MSUPopup', 'CharacterScreen', 'MainMenuScreen',
+		'WorldScreenTopbarDayTimeModule'
+	];
+	clases.forEach(function (_nombre)
+	{
+		if (typeof window[_nombre] === 'undefined') return;
+		var proto = window[_nombre].prototype;
+		if (!proto) return;
+		['createDIV', 'show', 'queryData', 'queryLoad', 'queryRosterInformation', 'queryBlueprints'].forEach(function (_metodo)
+		{
+			if (typeof proto[_metodo] !== 'function') return;
+			envuelve(proto, _metodo, function ()
+			{
+				try { traduceVista(this); } catch (e) {}
+				try
+				{
+					if (this.mCurrentPopupDialog) { retoca(this.mCurrentPopupDialog, '*', D); retocaVariables(this.mCurrentPopupDialog); }
+				} catch (e) {}
+			});
+		});
+	});
+
+	// Таверна/магазин/выплаты: динамические строки в диалогах.
+	if (typeof WorldTownScreenShopDialogModule !== 'undefined')
+	{
+		envuelveRet(WorldTownScreenShopDialogModule.prototype, 'getSwapConfirmationOptionsFromResult', function (_ret)
+		{
+			if (!_ret) return;
+			_ret.Prompt = tr(D, _ret.Prompt);
+			_ret.Text = tr(D, _ret.Text);
+		});
+	}
+
+	// Модификаторы боя и обитатели: только то, что не проходит через Squirrel.
+	if (typeof WorldTownScreenBarberDialogModule !== 'undefined')
+	{
+		var barberoMap = { 'Hair Color': 'Цвет волос', 'Head': 'Голова', 'Hair': 'Причёска', 'Beard': 'Борода', 'Body': 'Тело', 'Tattoo': 'Татуировка', 'Head Tattoo': 'Татуировка на голове' };
+		var controlBarber = WorldTownScreenBarberDialogModule.prototype.createAppearanceControlDIV;
+		if (typeof controlBarber === 'function')
+		{
+			WorldTownScreenBarberDialogModule.prototype.createAppearanceControlDIV = function (_label)
+			{
+				var args = Array.prototype.slice.call(arguments);
+				args[0] = tr(barberoMap, _label);
+				return controlBarber.apply(this, args);
+			};
+		}
+	}
+
+	if (typeof WorldCampfireScreenHireDialogModule !== 'undefined')
+	{
+		envuelve(WorldCampfireScreenHireDialogModule.prototype, 'updateDetailsPanel', function ()
+		{
+			try { retoca(this.mDetailsPanel.RequirementsContainer, '*', { 'Fulfill one of the below requirements:': 'Выполните одно из следующих требований:' }); } catch (e) {}
+		});
+	}
+
+	if (typeof TacticalCombatResultScreenLootPanel !== 'undefined')
+	{
+		envuelve(TacticalCombatResultScreenLootPanel.prototype, 'createDIV', function ()
+		{
+			try { retoca(this.mContainer, '*', D); } catch (e) {}
+		});
+	}
+	if (typeof TacticalCombatResultScreen !== 'undefined')
+	{
+		envuelveRet(TacticalCombatResultScreen.prototype, 'createStashResizeHeader', function (_ret)
+		{
+			try
+			{
+				var e = _ret.find('.header-text');
+				e.html(e.html().replace(/^By continuing you would delete the last (\d+) items in your stash\.$/,
+					'Если продолжить, будут удалены последние $1 предметов в вашем обозе.'));
+			} catch (e) {}
+		});
+	}
+
+	// Обвинение/покупка у торговца, подписи обитателей.
+	if (typeof WorldScreenTopbarDayTimeModule !== 'undefined')
+	{
+		// тексты «Day N» приходят из Squirrel (WorldScreenTopbarIdentifier); их
+		// переводит Squirrel-хук, здесь только подписи паузы.
+	}
+
+	// Подзаголовок списка павших («N men have fallen...») ставится уже после
+	// отрисовки, поэтому переводим его в loadFromData.
+	if (typeof WorldObituaryScreen !== 'undefined')
+	{
+		envuelve(WorldObituaryScreen.prototype, 'loadFromData', function ()
+		{
+			try
+			{
+				var subtitulo = this.mDialogContainer.findDialogSubTitle();
+				var texto = subtitulo.text();
+				var m = /^(\d+) men have fallen since you took command$/.exec(texto);
+				if (m) subtitulo.text('С тех пор как вы приняли командование, погибло бойцов: ' + m[1]);
+				else if (texto === 'No one has fallen since you took command')
+					subtitulo.text('С тех пор как вы приняли командование, никто не погиб');
+				else if (texto === 'A single man has fallen since you took command')
+					subtitulo.text('С тех пор как вы приняли командование, погиб один человек');
+			} catch (e) {}
+		});
+	}
+
+	// Несовместимая версия/отсутствующий DLC в списке сохранений.
+	if (typeof $.fn.assignListCampaignDayName === 'function')
+	{
+		var diaPartida = $.fn.assignListCampaignDayName;
+		$.fn.assignListCampaignDayName = function (_valor)
+		{
+			var args = Array.prototype.slice.call(arguments);
+			args[0] = tr({
+				'- Incompatible Version or DLC Missing -': '- Несовместимая версия или отсутствует дополнение -',
+				'- Incompatible Version -': '- Несовместимая версия -'
+			}, _valor);
+			return diaPartida.apply(this, args);
+		};
+	}
+
+	// У MSU-попапа ошибок заголовок/кнопка рисуются в JS.
+	var ajustesMSU = {
+		'Disabled': 'Отключено',
+		'Enabled': 'Включено',
+		'Enabled (Cosmetic)': 'Включено (косметически)',
+		'Left': 'Слева',
+		'Middle': 'По центру',
+		'Right': 'Справа',
+		'Below': 'Снизу',
+		'All Ingredients Available': 'Все ингредиенты доступны',
+		'One Ingredient Available': 'Доступен один ингредиент',
+		'Always': 'Всегда',
+		'Default': 'По умолчанию',
+		'Limited': 'Ограничено',
+		'No': 'Нет',
+		'Yes': 'Да'
+	};
+	var traduceBotonMSU = function (_ajuste)
+	{
+		try
+		{
+			var valores = _ajuste.data.array;
+			if (!valores || !valores.every(function (_v) { return propio(ajustesMSU, _v); })) return;
+			_ajuste.button.changeButtonText(tr(ajustesMSU, _ajuste.data.value));
+		}
+		catch (e) {}
+	};
+	if (typeof EnumSetting !== 'undefined')
+	{
+		envuelve(EnumSetting.prototype, 'cycle', function () { traduceBotonMSU(this); });
+		envuelve(EnumSetting.prototype, 'updateValue', function () { traduceBotonMSU(this); });
+		if (typeof ModSettingsScreen !== 'undefined')
+		{
+			envuelve(ModSettingsScreen.prototype, 'switchToPage', function ()
+			{
+				try
+				{
+					this.mActiveSettings.forEach(function (_ajuste)
+					{
+						if (_ajuste instanceof EnumSetting) traduceBotonMSU(_ajuste);
+					});
+				}
+				catch (e) {}
+			});
+		}
+	}
+
+	if (typeof MSUPopup !== 'undefined')
+	{
+		envuelve(MSUPopup.prototype, 'createDIV', function () { try { retoca(this.mContainer, '*', D); } catch (e) {} });
+		envuelve(MSUPopup.prototype, 'showRawText', function () { try { retoca(this.mFooterContainer, '.label', { 'Quit Game': 'Выйти из игры' }); } catch (e) {} });
+	}
+
+	// При включении позднего JS меню/экраны могли быть уже отрисованы.
+	try
+	{
+		$('.world-town-screen, .camp-screen, .world-obituary-screen, .world-relations-screen, .character-screen').each(function ()
+		{
+			retoca($(this), '*', D);
+			retocaVariables($(this));
+		});
+	} catch (e) {}
+})();

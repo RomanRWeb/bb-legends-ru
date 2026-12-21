@@ -259,3 +259,39 @@ python tools/bbru.py build --install               # собрать zip и по�
   выполнены. При необходимости — хуки под Legends (тултипы, родовые токены, JS).
 - Из испанского корпуса в шапки партий подставляется `// es: "…"` как подсказка
   (путь `BB_ES_CORPUS`, по умолчанию `backup\ref\…\mod_legends_es.nut`).
+
+## Английский UI при включённых модах (исправлено)
+
+Причина: `mod_legends-20.0.9.zip` перекрывает 90 JS-модулей интерфейса (включая
+переведённые ZoG `data_014.dat`: меню, новая кампания, экран персонажа, город/лагерь),
+а JS-строки не проходят через Rosetta; кроме того, Legends генерирует имена навыков,
+профессий, черт, эффектов, действий и предысторий из `Const` через
+`DefsHelpers.convertToDisplayName` и подменяет описания в `::Legends.tooltip`
+(который делает `strip` до Rosetta).
+
+Что добавлено в пак:
+
+- `pack/mod_legends_ru/nombres_ru.nut` — словарь 661 русского отображаемого имени,
+  которых нет в корпусе (остальные имена берутся из пар Rosetta). В `legends_ru.nut`
+  имена применяются к `*DefObjects` (навыки, профессии, черты, эффекты, действия,
+  предыстории) и к `DefsHelpers.convertToDisplayName`.
+- `pack/mod_legends_ru/legends_ru.nut` — хуки после `mod_legends`/`mod_rosetta`:
+  обёртка `::Legends.tooltip` (перевод сырого текста до `strip`, разбор хвоста
+  `From the … perk group/profession tree`), обёртка `tooltip_events.buildTextFromTemplate`
+  (профессии и прочие шаблоны), `data_helper` (деревья навыков/профессий, `moraleLabel`,
+  `dayName`, `legendsVersion`, описание профессии), группы навыков в
+  `character_background`, хуки лагеря/города/тренировок/таверны/скилл-буков,
+  заголовки и подсказки. Префикс `Background:` заменён на `Предыстория:`.
+- `pack/ui/mods/mod_legends_ru/legends_ru.js` — поздний JS-слой (`registerLateJS`):
+  русские подписи кнопок/заголовков/вкладок Legends (главное меню, новая кампания,
+  загрузка/сохранение, экран персонажа, лагерь, город, обитатель, результаты боя,
+  всплывающие окна), перевод `Perks/Professions/Stash/Ground`, `MOTD`, версии Legends,
+  enum-значений настроек MSU; разметка не заменяется, текст переводится после отрисовки.
+- `pack/ui/mods/mod_legends_ru/msu_ru.js` — кнопка «Настройки модов» и экран настроек MSU.
+- `pack/scripts/!mods_preload/mod_legends_ru.nut` подключает `nombres_ru` и в очереди
+  `>mod_legends, >mod_rosetta` регистрирует поздние JS и `legends_ru`.
+
+Сборка `build --install` обновлена; корпус не менялся: 19549 пар, 929 внутренних.
+После запуска игры проверить `log.html`: `Adding 19549 ru pairs in mod_legends`,
+0 `Script Error`/`ERROR`, затем главное меню, новую кампанию, вкладки персонажа и
+подсказки навыков/профессий на русском.
