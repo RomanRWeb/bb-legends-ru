@@ -48320,29 +48320,25 @@ local pairs = [
     // en = "perks before: <perks>"  // отладочный лог
     // context: actor.o.kill.::Tactical.EventLog.logEx()
     {
-        // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(this) + "\'s " + ::Const.Strings.BodyPartName[this.m.HitInfo.BodyPart] + " is hit for [b]" + ::Math.floor(this.m.HitInfo.DamageInflictedHitpoints) + "[/b] damage");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this)>'s <::Const.Strings.BodyPartName[this.m.HitInfo.BodyPart]> is hit for [b]<::Math.floor(this.m.HitInfo.DamageInflictedHitpoints)>[/b] damage"
-        ru = ""
+        en = "<actor:str_tag>'s <part:str> is hit for [b]<damage:int>[/b] damage"
+        ru = "<actor>: <part> получает [b]<damage>[/b] урона"
     }
     // FILE: mod_legends\hooks\entity\tactical\enemies\alp.nut
     // context: alp.o.create.m.Flags.add()
     // en = "alp"  // внутренняя строка (v19)
     // context: alp.o.onDeath._tile.Properties.set()
-    {
-        en = "Corpse"
-        ru = ""
-    }
+    // en = "Corpse"  // внутренний ключ свойства клетки (Properties.set)
     // FILE: mod_legends\hooks\entity\tactical\humans\vizier.nut
     // context: vizier.o.create.m.Name.::String.replace()
     {
         en = "Ibn "
-        ru = ""
+        ru = "Ибн "
     }
     // context: vizier.o.create.m.Name.::String.replace()
     {
         en = "Bint "
-        ru = ""
+        ru = "Бинт "
     }
     // FILE: mod_legends\hooks\entity\tactical\objects\hook_tree_bush_rock_supply_objects.nut
     // context: rocks
@@ -48351,946 +48347,912 @@ local pairs = [
     // context: player.o.getHiringTalents.attributes
     {
         en = "Bravery"
-        ru = ""
+        ru = "Храбрость"
     }
     // context: player.o.getHiringTalents.attributes
     {
         en = "Stamina"
-        ru = ""
+        ru = "Выносливость"
     }
     // context: player.o.getTooltip.tooltip.push().text
     {
-        // text = "[color=%positive%]" + _targetedWithSkill.getHitchance(this) + "%[/color] chance to hit",
         mode = "pattern"
-        en = "[color=%positive%]<_targetedWithSkill.getHitchance(this)>%[/color] chance to hit"
-        ru = ""
+        en = "[color=%positive%]<chance:int>%[/color] chance to hit"
+        ru = "[color=%positive%]<chance>%[/color] шанс попадания"
     }
     // context: player.o.getTooltip.tooltip.extend().text
     {
         // text = ::Tactical.TurnSequenceBar.getActiveEntity() == this ? "Acting right now!": this.m.IsTurnDone || turnsToGo == null ? "Turn done": "Acts in " + turnsToGo + (turnsToGo > 1 ? " turns" : " turn")
         en = "Acting right now!"
-        ru = ""
+        ru = "Действует прямо сейчас!"
     }
     // context: player.o.getTooltip.tooltip.extend().text
     {
         // text = ::Tactical.TurnSequenceBar.getActiveEntity() == this ? "Acting right now!": this.m.IsTurnDone || turnsToGo == null ? "Turn done": "Acts in " + turnsToGo + (turnsToGo > 1 ? " turns" : " turn")
         en = "Turn done"
-        ru = ""
+        ru = "Ход завершён"
     }
     // context: player.o.getTooltip.tooltip.extend().text
     {
-        // text = ::Tactical.TurnSequenceBar.getActiveEntity() == this ? "Acting right now!": this.m.IsTurnDone || turnsToGo == null ? "Turn done": "Acts in " + turnsToGo + (turnsToGo > 1 ? " turns" : " turn")
         mode = "pattern"
-        en = "Acts in <turnsToGo> turns"
-        ru = ""
+        en = "Acts in <turns:int> turns"
+        ru = "Действует через <turns> ход(ов)"
     }
     // context: player.o.getTooltip.tooltip.extend().text
     {
-        // text = ::Tactical.TurnSequenceBar.getActiveEntity() == this ? "Acting right now!": this.m.IsTurnDone || turnsToGo == null ? "Turn done": "Acts in " + turnsToGo + (turnsToGo > 1 ? " turns" : " turn")
         mode = "pattern"
-        en = "Acts in <turnsToGo> turn"
-        ru = ""
+        en = "Acts in <turns:int> turn"
+        ru = "Действует через <turns> ход"
     }
     // context: player.o.getRosterTooltip.text
     {
         en = "With the company from the very beginning."
-        ru = ""
+        ru = "В отряде с самого начала."
     }
     // context: player.o.getRosterTooltip.text
     {
-        // text = "With the company for " + time + " days.";
         mode = "pattern"
-        en = "With the company for <time> days."
-        ru = ""
+        en = "With the company for <time:int> days."
+        ru = "В отряде уже <time> дн."
     }
     // context: player.o.getRosterTooltip.text
     {
         en = "Has just joined the company."
-        ru = ""
+        ru = "Только что вступил в отряд."
     }
     // context: player.o.getRosterTooltip.text
     {
-        // text = text + (" Took part in " + this.m.LifetimeStats.Battles + " battle");
         mode = "pattern"
-        en = "<text> Took part in <this.m.LifetimeStats.Battles> battle"
-        ru = ""
+        en = "<text:str> Took part in <battles:int> battle"
+        ru = "<text> Принял участие в <battles> бою"
     }
     // context: player.o.getRosterTooltip.text
     {
-        // text = text + (" Took part in " + this.m.LifetimeStats.Battles + " battles");
         mode = "pattern"
-        en = "<text> Took part in <this.m.LifetimeStats.Battles> battles"
-        ru = ""
+        plural = "battles"
+        en = "<text:str> Took part in <battles:int> battles"
+        n1 = "<text> Принял участие в <battles> бою"
+        n2 = "<text> Принял участие в <battles> боях"
+        n5 = "<text> Принял участие в <battles> боях"
     }
     // context: player.o.getRosterTooltip.text
     {
-        // text = text + (" and has " + this.m.LifetimeStats.Kills + " kill.");
         mode = "pattern"
-        en = "<text> and has <this.m.LifetimeStats.Kills> kill."
-        ru = ""
+        en = "<text:str> and has <kills:int> kill."
+        ru = "<text> и одержал <kills> победу."
     }
     // context: player.o.getRosterTooltip.text
     {
-        // text = text + (" and has " + this.m.LifetimeStats.Kills + " kills.");
         mode = "pattern"
-        en = "<text> and has <this.m.LifetimeStats.Kills> kills."
-        ru = ""
+        plural = "kills"
+        en = "<text:str> and has <kills:int> kills."
+        n1 = "<text> и одержал <kills> победу."
+        n2 = "<text> и одержал <kills> победы."
+        n5 = "<text> и одержал <kills> побед."
     }
     // context: player.o.getRosterTooltip.vanquishedText
     {
-        // local vanquishedText = "{" + (" The most powerful opponent %they% vanquished was " + this.m.LifetimeStats.MostPowerfulVanquished + ".") + "}";
         mode = "pattern"
-        en = "{ The most powerful opponent %they% vanquished was <this.m.LifetimeStats.MostPowerfulVanquished>.}"
-        ru = ""
+        en = "{ The most powerful opponent %they% vanquished was <vanquished:str>.}"
+        ru = "{ Самым могучим из побеждённых противников был <vanquished>.}"
     }
     // context: player.o.getRosterTooltip.tooltip.push().text
     {
-        // text = "Level " + this.m.Level
         mode = "pattern"
-        en = "Level <this.m.Level>"
-        ru = ""
+        en = "Level <level:int>"
+        ru = "Уровень <level>"
     }
     // context: player.o.getRosterTooltip.tooltip.push().text
     {
-        // text = "Paid [img]gfx/ui/tooltips/money.png[/img]" + this.getDailyCost() + " daily"
         mode = "pattern"
-        en = "Paid [img]gfx/ui/tooltips/money.png[/img]<this.getDailyCost()> daily"
-        ru = ""
+        en = "Paid [img]gfx/ui/tooltips/money.png[/img]<cost:int> daily"
+        ru = "Плата [img]gfx/ui/tooltips/money.png[/img]<cost> в день"
     }
     // context: player.o.getRosterTooltip.tooltip.push().text
     {
         en = "In the fighting line"
-        ru = ""
+        ru = "В боевом строю"
     }
     // context: player.o.getRosterTooltip.tooltip.push().text
     {
         en = "In reserve"
-        ru = ""
+        ru = "В резерве"
     }
     // context: player.o.getRosterTooltip.tooltip.push().text
     {
-        // text = injury.getName() + " (" + ht.Min + "-" + ht.Max + " days)"
         mode = "pattern"
-        en = "<injury.getName()> (<ht.Min>-<ht.Max> days)"
-        ru = ""
+        en = "<injury:str> (<min:int>-<max:int> days)"
+        ru = "<injury> (<min>-<max> дн.)"
     }
     // context: player.o.getRosterTooltip.tooltip.push().text
     {
-        // text = injury.getName() + " (" + ht.Min + " days)"
         mode = "pattern"
-        en = "<injury.getName()> (<ht.Min> days)"
-        ru = ""
+        en = "<injury:str> (<min:int> days)"
+        ru = "<injury> (<min> дн.)"
     }
     // context: player.o.getRosterTooltip.tooltip.push().text
     {
-        // text = injury.getName() + " (" + ht.Min + " day)"
         mode = "pattern"
-        en = "<injury.getName()> (<ht.Min> day)"
-        ru = ""
+        en = "<injury:str> (<min:int> day)"
+        ru = "<injury> (<min> день)"
     }
     // context: player.o.getRosterTooltip.tooltip.push().text
     {
-        // text = "Light Wounds (" + ht + " days)"
         mode = "pattern"
-        en = "Light Wounds (<ht> days)"
-        ru = ""
+        en = "Light Wounds (<days:int> days)"
+        ru = "Лёгкие раны (<days> дн.)"
     }
     // context: player.o.getRosterTooltip.tooltip.push().text
     {
-        // text = "Light Wounds (" + ht + " day)"
         mode = "pattern"
-        en = "Light Wounds (<ht> day)"
-        ru = ""
+        en = "Light Wounds (<days:int> day)"
+        ru = "Лёгкие раны (<days> день)"
     }
     // context: player.o.isReallyKilled.improveMood()
     {
         en = "Reborn to live again"
-        ru = ""
+        ru = "Перерождён, чтобы жить снова"
     }
     // context: player.o.getToggleAccessoryTooltip.text
     {
         en = "Accessory Layer"
-        ru = ""
+        ru = "Слой аксессуаров"
     }
     // context: player.o.getToggleAccessoryTooltip.text
     {
         en = "Click to toggle the visibility of the accessory layer."
-        ru = ""
+        ru = "Нажмите, чтобы показать или скрыть слой аксессуаров."
     }
     // context: player.o.getRemoveLayerTooltip.title
     {
         // title = _slot == ::Const.ItemSlot.Body ? "Chain Mail Layer" : "Helmet Layer";
         en = "Chain Mail Layer"
-        ru = ""
+        ru = "Слой кольчуги"
     }
     // context: player.o.getRemoveLayerTooltip.title
     {
         // title = _slot == ::Const.ItemSlot.Body ? "Chain Mail Layer" : "Helmet Layer";
         en = "Helmet Layer"
-        ru = ""
+        ru = "Слой шлема"
     }
     // context: player.o.getRemoveLayerTooltip.title
     {
         // title = _slot == ::Const.ItemSlot.Body ? "Plate Layer" : "Top Layer";
         en = "Plate Layer"
-        ru = ""
+        ru = "Слой лат"
     }
     // context: player.o.getRemoveLayerTooltip.title
     {
         // title = _slot == ::Const.ItemSlot.Body ? "Plate Layer" : "Top Layer";
         en = "Top Layer"
-        ru = ""
+        ru = "Верхний слой"
     }
     // context: player.o.getRemoveLayerTooltip.title
     {
         // title = _slot == ::Const.ItemSlot.Body ? "Tabard Layer" : "Vanity Layer";
         en = "Tabard Layer"
-        ru = ""
+        ru = "Слой табарда"
     }
     // context: player.o.getRemoveLayerTooltip.title
     {
         // title = _slot == ::Const.ItemSlot.Body ? "Tabard Layer" : "Vanity Layer";
         en = "Vanity Layer"
-        ru = ""
+        ru = "Декоративный слой"
     }
     // context: player.o.getRemoveLayerTooltip.title
     {
         // title = _slot == ::Const.ItemSlot.Body ? "Cloak Layer" : "Aesthetic Vanity Layer";
         en = "Cloak Layer"
-        ru = ""
+        ru = "Слой плаща"
     }
     // context: player.o.getRemoveLayerTooltip.title
     {
         // title = _slot == ::Const.ItemSlot.Body ? "Cloak Layer" : "Aesthetic Vanity Layer";
         en = "Aesthetic Vanity Layer"
-        ru = ""
+        ru = "Эстетический декоративный слой"
     }
     // context: player.o.getRemoveLayerTooltip.title
     {
         // title = _slot == ::Const.ItemSlot.Body ? "Upgrade Attachment Layer" : "Rune Layer";
         en = "Upgrade Attachment Layer"
-        ru = ""
+        ru = "Слой улучшения"
     }
     // context: player.o.getRemoveLayerTooltip.title
     {
         // title = _slot == ::Const.ItemSlot.Body ? "Upgrade Attachment Layer" : "Rune Layer";
         en = "Rune Layer"
-        ru = ""
+        ru = "Слой руны"
     }
     // context: player.o.getRemoveLayerTooltip.tt.push().text
     {
         // text = _slot == ::Const.ItemSlot.Body ? "A base piece of armor, such as a tunic or surcoat, needs to be worn in order to attach a layer": "A base piece of helmet, such as a hood or scarf, needs to be worn in order to attach a layer"
         en = "A base piece of armor, such as a tunic or surcoat, needs to be worn in order to attach a layer"
-        ru = ""
+        ru = "Чтобы прикрепить слой, нужно надеть базовую часть брони, например тунику или сюрко."
     }
     // context: player.o.getRemoveLayerTooltip.tt.push().text
     {
         // text = _slot == ::Const.ItemSlot.Body ? "A base piece of armor, such as a tunic or surcoat, needs to be worn in order to attach a layer": "A base piece of helmet, such as a hood or scarf, needs to be worn in order to attach a layer"
         en = "A base piece of helmet, such as a hood or scarf, needs to be worn in order to attach a layer"
-        ru = ""
+        ru = "Чтобы прикрепить слой, нужно надеть базовую часть шлема, например капюшон или платок."
     }
     // context: player.o.getRemoveLayerTooltip.tt.push().text
     {
         // text = _slot == ::Const.ItemSlot.Body ? "The layer can not be attached to this piece of armor.": "The layer can not be attached to this helmet"
         en = "The layer can not be attached to this piece of armor."
-        ru = ""
+        ru = "Этот слой нельзя прикрепить к этой броне."
     }
     // context: player.o.getRemoveLayerTooltip.tt.push().text
     {
         // text = _slot == ::Const.ItemSlot.Body ? "The layer can not be attached to this piece of armor.": "The layer can not be attached to this helmet"
         en = "The layer can not be attached to this helmet"
-        ru = ""
+        ru = "Этот слой нельзя прикрепить к этому шлему."
     }
     // context: player.o.getRemoveLayerTooltip.tt.push().text
     {
         en = "This layer is vacant. Right-click or drag a layer piece from the stash to attach it to this armor"
-        ru = ""
+        ru = "Этот слой пуст. Щёлкните правой кнопкой или перетащите деталь слоя из тайника, чтобы прикрепить её к этой броне."
     }
     // context: player.o.getRemoveLayerTooltip.tt.push().text
     {
-        // text = (!upgrade.isVisible() ? "Show" : "Hide") + " layer"
         mode = "pattern"
-        en = "<!>Show layer"
-        ru = ""
+        en = "Show layer"
+        ru = "Показать слой"
     }
     // context: player.o.getRemoveLayerTooltip.tt.push().text
     {
-        // text = (!upgrade.isVisible() ? "Show" : "Hide") + " layer"
         mode = "pattern"
-        en = "<!>Hide layer"
-        ru = ""
+        en = "Hide layer"
+        ru = "Скрыть слой"
     }
     // context: player.o.getRemoveLayerTooltip.tt.push().text
     {
         en = "Unequip layer"
-        ru = ""
+        ru = "Снять слой"
     }
     // context: player.o.getRemoveLayerTooltip.t.text
     {
         en = "Click this button to remove the attached layer and return it to the stash."
-        ru = ""
+        ru = "Нажмите эту кнопку, чтобы снять прикреплённый слой и вернуть его в тайник."
     }
     // FILE: mod_legends\hooks\entity\tactical\player_corpse_stub.nut
     // context: player_corpse_stub.o.getRosterTooltip.text
     {
         en = "Had just joined the company."
-        ru = ""
+        ru = "Только что вступил в отряд."
     }
     // context: player_corpse_stub.o.getRosterTooltip.text
     {
-        // text = text + (" Took part in " + this.m.LifetimeStats.Battles + " battles and has " + this.m.LifetimeStats.Kills + " kills.");
         mode = "pattern"
-        en = "<text> Took part in <this.m.LifetimeStats.Battles> battles and has <this.m.LifetimeStats.Kills> kills."
-        ru = ""
+        en = "<text:str> Took part in <battles:int> battles and has <kills:int> kills."
+        ru = "<text> Принял участие в <battles> боях и одержал <kills> побед."
     }
     // context: player_corpse_stub.o.getRosterTooltip.tooltip.push().text
     {
-        // text = "Paid [img]gfx/ui/tooltips/money.png[/img]" + this.m.DailyCost + " daily"
         mode = "pattern"
-        en = "Paid [img]gfx/ui/tooltips/money.png[/img]<this.m.DailyCost> daily"
-        ru = ""
+        en = "Paid [img]gfx/ui/tooltips/money.png[/img]<wage:int> daily"
+        ru = "Плата [img]gfx/ui/tooltips/money.png[/img]<wage> в день"
     }
     // FILE: mod_legends\hooks\entity\tactical\tactical_entity_manager.nut
     // context: tactical_entity_manager.o.spawn.bro.worsenMood()
     {
         en = "Too few indebted in battle"
-        ru = ""
+        ru = "Слишком мало должников в бою"
     }
     // context: tactical_entity_manager.o.onResurrect.::Tactical.EventLog.log()
     {
         en = "The simmering holy flame stops the dead from raising back to life again."
-        ru = ""
+        ru = "Тлеющее святое пламя не даёт мёртвым снова восстать из могил."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\amber_collector_location.nut
     // context: amber_collector_location.o.create.m.Description
     {
         en = "The collectors living in these huts search for valuable amber shards along the shore."
-        ru = ""
+        ru = "Живущие в этих хижинах сборщики ищут на берегу ценные куски янтаря."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\beekeeper_location.nut
     // context: beekeeper_location.o.create.m.Description
     {
         en = "Surrounded by humming bees, these small huts are home to beekeepers. The honey they produce is a precious ingredient to sweeten pastries and other foods. Contributes mead and farmhands to the local town."
-        ru = ""
+        ru = "Окружённые жужжанием пчёл, эти маленькие хижины служат домом пчеловодам. Мёд, который они производят, — ценный ингредиент для подслащивания выпечки и других блюд. Поставляет в ближайшее поселение: медовуху и батраков."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\brewery_location.nut
     // context: brewery_location.o.create.m.Description
     {
         en = "This brewery produces large quantities of beer for both local taverns and traders. Contributes beer, brawlers, monks and gamblers to the local town."
-        ru = ""
+        ru = "Эта пивоварня производит большие объёмы пива как для местных таверн, так и для торговцев. Поставляет в ближайшее поселение: пиво, драчунов, монахов и игроков."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\dye_maker_location.nut
     // context: dye_maker_location.o.create.m.Description
     {
         en = "This dye maker creates precious dies from all kinds of ingredients. The recipes for these expensive goods are well-kept secrets. Contributes dyes, paints and colourful clothes to the local town."
-        ru = ""
+        ru = "Этот красильщик создаёт ценные красители из всевозможных ингредиентов. Рецепты этих дорогих товаров хранятся в строгом секрете. Поставляет в ближайшее поселение: красители, краски и цветную одежду."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\fishing_huts_location.nut
     // context: fishing_huts_location.o.create.m.Description
     {
         en = "A small group of huts surrounded by nets, spears, hooks and other fishing equipment. The smell from baskets of fish guts travels quite a distance. Contributes fish, fishermen and nets to the local town."
-        ru = ""
+        ru = "Небольшая группа хижин, окружённых сетями, острогами, крючьями и другим рыболовным снаряжением. Запах из корзин с рыбьими потрохами разносится довольно далеко. Поставляет в ближайшее поселение: рыбу, рыбаков и сети."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\fletchers_hut_location.nut
     // context: fletchers_hut_location.o.create.m.Description
     {
         en = "The arrow makers in these sheds produce all kinds of ranged ammunition which they then sell at the nearest settlement. Contributes bows, crossbows, arrows, bolts, bowyers and archers to the local town."
-        ru = ""
+        ru = "Изготовители стрел в этих сараях производят всевозможные боеприпасы для дальнего боя, которые затем продают в ближайшем поселении. Поставляет в ближайшее поселение: луки, арбалеты, стрелы, болты, изготовителей луков и лучников."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\fortified_outpost_location.nut
     // context: fortified_outpost_location.o.create.m.Description
     {
         en = "Large barracks housing a host of professional soldiers. Contributes military weapons, armor, soldiers and knights to the local town."
-        ru = ""
+        ru = "Крупные казармы, где размещается множество профессиональных солдат. Поставляет в ближайшее поселение: военное оружие, доспехи, солдат и рыцарей."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\gatherers_hut_location.nut
     // context: gatherers_hut_location.o.create.m.Description
     {
         en = "Even in sparse environments an experienced gatherer can find berries, roots and other edible things. Although not the most delicious, it can still keep a man fed. Contributes roots, berries, spices, sickles, puddings, herbalists and daytalers to the local town."
-        ru = ""
+        ru = "Даже в скудных краях опытный собиратель найдёт ягоды, коренья и другую съедобную снедь. Пусть это и не самое вкусное, но прокормить человека она способна. Поставляет в ближайшее поселение: коренья, ягоды, пряности, серпы, пудинги, травников и подёнщиков."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\gem_mine_location.nut
     // context: gem_mine_location.o.create.m.Description
     {
         en = "The shiny gems found in this mine are usually brought directly to the next settlement in well-guarded caravans for further refinement. Contributes gems, miners, pickaxes, sellswords, caravan hands and thieves to the local town."
-        ru = ""
+        ru = "Блестящие самоцветы из этой шахты обычно сразу отправляют на дальнейшую обработку в хорошо охраняемых караванах. Поставляет в ближайшее поселение: самоцветы, шахтёров, кирки, наёмников, караванщиков и воров."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\goat_herd_location.nut
     // context: goat_herd_location.o.create.m.Description
     {
         en = "The goats held here are mainly used for their milk which is then turned into cheese to make it more durable. Contributes cheese, staves, slings, shepherds, farmhands and butchers to the local town."
-        ru = ""
+        ru = "Коз, которых держат здесь, разводят в основном ради молока, а из него делают сыр, чтобы он дольше хранился. Поставляет в ближайшее поселение: сыр, посохи, пращи, пастухов, батраков и мясников."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\gold_mine_location.nut
     // context: gold_mine_location.o.create.m.Description
     {
         en = "A deep mine built atop a gold ore vein. This rare metal has a tendency to bring out the worst in people. Contributes gold and silver ingots, miners, caravan hands, sellswords and thieves to the local town."
-        ru = ""
+        ru = "Глубокая шахта, проложенная по золотоносной жиле. Этот редкий металл имеет свойство пробуждать в людях худшее. Поставляет в ближайшее поселение: золотые и серебряные слитки, шахтёров, караванщиков, наёмников и воров."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\guarded_checkpoint_location.nut
     // context: guarded_checkpoint_location.o.create.m.Description
     {
         en = "A road checkpoint manned by professional soldiers. Contributes military weapons, armor and soldiers to the local town."
-        ru = ""
+        ru = "Дорожный пост, где несут службу профессиональные солдаты. Поставляет в ближайшее поселение: военное оружие, доспехи и солдат."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\harbor_location.nut
     // context: harbor_location.o.create.m.Description
     {
         en = "A harbor that serves both foreign trading ships and local fishermen. Contributes fish, nets, fishermen and fishmongers to the local town."
-        ru = ""
+        ru = "Гавань, обслуживающая как чужеземные торговые суда, так и местных рыбаков. Поставляет в ближайшее поселение: рыбу, сети, рыбаков и торговцев рыбой."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\hunters_cabin_location.nut
     // context: hunters_cabin_location.o.create.m.Description
     {
         en = "Hunters take shelter in these small huts while on the hunt. Chopped up game, venison and hides hung up to dry in the sun surround the huts. Contributes meat, furs, bows, poachers and hunters to the local town."
-        ru = ""
+        ru = "Охотники укрываются в этих маленьких хижинах во время промысла. Вокруг хижин — разделанная дичь, оленина и шкуры, развешенные сушиться на солнце. Поставляет в ближайшее поселение: мясо, меха, луки, браконьеров и охотников."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\incense_dryer_location.nut
     // context: incense_dryer_location.o.create.m.Description
     {
         en = "Tree sap is gathered from the surrounding trees and dried in the sun to create valuable incense. Contributes incense, spices, medicine and daytalers to the local town."
-        ru = ""
+        ru = "С окрестных деревьев собирают древесный сок и сушат его на солнце, получая ценный ладан. Поставляет в ближайшее поселение: ладан, пряности, медицину и подёнщиков."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\leather_tanner_location.nut
     // context: leather_tanner_location.o.create.m.Description
     {
         en = "This leather tanner's workshop produces durable leather pieces from hides. The supply of this leather will increase the availability of light armor in the nearest settlement."
-        ru = ""
+        ru = "В мастерской этого кожевника из шкур выделывают прочные кожаные изделия. Поставки этой кожи увеличат выбор лёгкой брони в ближайшем поселении."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\lumber_camp_location.nut
     // context: lumber_camp_location.o.create.m.Description
     {
         en = "This lumber camp is used as a base for lumberjacks on the search for the most precious and durable materials in the nearby woods. Contributes wood, wood products and lumberjacks to the local town."
-        ru = ""
+        ru = "Этот лесозаготовительный лагерь служит базой для лесорубов, ищущих самые ценные и прочные материалы в окрестных лесах. Поставляет в ближайшее поселение: древесину, изделия из дерева и лесорубов."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\militia_trainingcamp_location.nut
     // context: militia_trainingcamp_location.o.create.m.Description
     {
         en = "A large compound of militia barracks. This camp will turn ordinary peasants into somewhat able soldiers that can defend their home and their loved ones. Contributes weapons, armor and militia to the local town."
-        ru = ""
+        ru = "Большой комплекс казарм ополчения. Этот лагерь превратит обычных крестьян в более-менее умелых солдат, способных защитить свой дом и близких. Поставляет в ближайшее поселение: оружие, доспехи и ополченцев."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\militia_trainingcamp_oriental_location.nut
     // context: militia_trainingcamp_oriental_location.o.create.m.Description
     {
         en = "A large compound of militia barracks. This camp will turn ordinary peasants into somewhat able soldiers that can defend their home and their loved ones. Contributes ammo, conscripts and dervish to the local town."
-        ru = ""
+        ru = "Большой комплекс казарм ополчения. Этот лагерь превратит обычных крестьян в более-менее умелых солдат, способных защитить свой дом и близких. Поставляет в ближайшее поселение: боеприпасы, призывников и дервишей."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\mushroom_grove_location.nut
     // context: mushroom_grove_location.o.create.m.Description
     {
         en = "Hidden in the mud and reed, the expert gatherer can find groves and caves full of precious mushrooms like these. Contributes spices, mushrooms, cultists, herbalists, wildmen and their tools to the local town."
-        ru = ""
+        ru = "В грязи и камышах опытный собиратель может отыскать скрытые рощи и пещеры, полные ценных грибов, вроде этих. Поставляет в ближайшее поселение: пряности, грибы, культистов, травников, дикарей и их инструменты."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\orchard_location.nut
     // context: orchard_location.o.create.m.Description
     {
         en = "Dense rows of trees with ripe fruit frame a small warehouse where everything is stored until offered on local markets. Contributes fruit, blades and laborers to the local town."
-        ru = ""
+        ru = "Плотные ряды деревьев со спелыми плодами окружают небольшой склад, где всё хранится до продажи на местных рынках. Поставляет в ближайшее поселение: фрукты, клинки и работников."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\ore_smelters_location.nut
     // context: ore_smelters_location.o.create.m.Description
     {
         en = "The burning hot ore smelters produce high quality metal ingots used by able weapon smiths to create the most sophisticated of arms. Contributes blacksmiths, ingots and hammers to the local town."
-        ru = ""
+        ru = "Раскалённые плавильни выплавляют металлические слитки высокого качества, из которых умелые оружейники создают самое совершенное оружие. Поставляет в ближайшее поселение: кузнецов, слитки и молоты."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\peat_pit_location.nut
     // context: peat_pit_location.o.create.m.Description
     {
         en = "These peat pits produce a valuable fuel source once the peat has been dug up and dried. Contributes peat bricks, daytalers, peddlers and farming tools to the local town."
-        ru = ""
+        ru = "Эти торфяные ямы дают ценное топливо, если торф выкопать и высушить. Поставляет в ближайшее поселение: торфяные брикеты, подёнщиков, коробейников и сельскохозяйственные инструменты."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\pig_farm_location.nut
     // context: pig_farm_location.o.create.m.Description
     {
         en = "The smell of this pig farm is just as distinct as the squeeking sounds coming from the muddy pits. The pork chops produced here are usually sold in the nearby settlement."
-        ru = ""
+        ru = "Запах этой свинофермы так же характерен, как и визг из грязных ям. Свиные отбивные, производимые здесь, обычно продают в ближайшем поселении."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\plantation_location.nut
     // context: plantation_location.o.create.m.Description
     {
         en = "All kinds of wonderous spices and herbs are cultivated in this plantation. A small and rare fruitful spot in the barren desert. Contributes spices, dates and slaves to the nearby town"
-        ru = ""
+        ru = "На этой плантации выращивают всевозможные диковинные пряности и травы. Маленький редкий плодородный уголок в бесплодной пустыне. Поставляет в ближайшее поселение: пряности, финики и рабов."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\salt_mine_location.nut
     // context: salt_mine_location.o.create.m.Description
     {
         en = "A mine in which precious rock salt is extracted and shipped off to only the most trustworthy traders. Contributes salt, pickaxes and miners to the local town."
-        ru = ""
+        ru = "Шахта, где добывают драгоценную каменную соль и отправляют её только самым надёжным торговцам. Поставляет в ближайшее поселение: соль, кирки и шахтёров."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\silk_farm_location.nut
     // context: silk_farm_location.o.create.m.Description
     {
         en = "In these huts the precious silk is spun from cocoons of small insects by secret methods. Contributes silk, daytalers and belly dancers to the local town."
-        ru = ""
+        ru = "В этих хижинах драгоценный шёлк прядут из коконов мелких насекомых тайными способами. Поставляет в ближайшее поселение: шёлк, подёнщиков и танцовщиц живота."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\stone_watchtower_location.nut
     // context: stone_watchtower_location.o.create.m.Description
     {
         en = "A stone watchtower occupied by well trained soldiers on guard duty. Contributes soldiers, shield, weapons and armor to the local town."
-        ru = ""
+        ru = "Каменная сторожевая башня, занятая хорошо обученными солдатами, несущими караул. Поставляет в ближайшее поселение: солдат, щиты, оружие и доспехи."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\stone_watchtower_oriental_location.nut
     // context: stone_watchtower_oriental_location.o.create.m.Description
     {
         en = "A stone watchtower occupied by well trained soldiers on guard duty. Contributes soldiers, nomads, shield, weapons and armor to the local town."
-        ru = ""
+        ru = "Каменная сторожевая башня, занятая хорошо обученными солдатами, несущими караул. Поставляет в ближайшее поселение: солдат, кочевников, щиты, оружие и доспехи."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\trapper_location.nut
     // context: trapper_location.o.create.m.Description
     {
         en = "Small huts provide shelter for the trappers living here and setting traps for animals with valuable furs. Contributes furs, meat and poachers to the town"
-        ru = ""
+        ru = "Небольшие хижины служат пристанищем для живущих здесь звероловов, ставящих ловушки на зверей с ценным мехом. Поставляет в ближайшее поселение: меха, мясо и браконьеров."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\wheat_fields_location.nut
     // context: wheat_fields_location.o.create.m.Description
     {
         en = "Golden wheat can be seen glistening in the sun from afar. Many people from the nearby settlement work here. Contributes bread, grains, poridge, farmhands, daytalers, millers and bakers to the local town."
-        ru = ""
+        ru = "Золотистую пшеницу, блестящую на солнце, видно издалека. Многие жители окрестных мест работают здесь. Поставляет в ближайшее поселение: хлеб, зерно, кашу, батраков, подёнщиков, мельников и пекарей."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\winery_location.nut
     // context: winery_location.o.create.m.Description
     {
         en = "This winery is surrounded by a large vineyard. The wine produced here is a prized commodity in wealthier circles."
-        ru = ""
+        ru = "Эта винодельня окружена большим виноградником. Вино, производимое здесь, высоко ценится в богатых кругах."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location\workshop_location.nut
     // context: workshop_location.o.create.m.Description
     {
         en = "The workshop is proficient in making all kinds of tools and other supplies needed to keep carts and machines working. Contributes armor parts, ironmongers and blacksmiths to the local town."
-        ru = ""
+        ru = "Мастерская искусно изготавливает всевозможные инструменты и прочие припасы, необходимые для работы повозок и механизмов. Поставляет в ближайшее поселение: части брони, торговцев железом и кузнецов."
     }
     // FILE: mod_legends\hooks\entity\world\attached_location.nut
     // context: attached_location.o.getName.s
     {
-        // local s = "New " + this.world_entity.getName() + " Construction";
         mode = "pattern"
-        en = "New <this.world_entity.getName()> Construction"
-        ru = ""
+        en = "New <name:str> Construction"
+        ru = "Новое строительство: <name>"
     }
     // context: attached_location.o.getName.status
     {
         en = " (Abandoned)"
-        ru = ""
+        ru = " (Заброшено)"
     }
     // context: attached_location.o.getName.status
     {
         en = " (Ruins)"
-        ru = ""
+        ru = " (Руины)"
     }
     // context: attached_location.o.getDescription
     {
         en = "The nearby settlement's current economic situation is unable to sustain this location and it has been abandoned. It will be repopulated once the settlement grows to a sufficient level again."
-        ru = ""
+        ru = "Нынешнее экономическое положение ближайшего поселения не позволяет содержать это место, и оно было заброшено. Оно вновь будет заселено, когда поселение снова вырастет до достаточного уровня."
     }
     // context: attached_location.o.getDescription
     {
         en = "Once part of the nearby settlement, these are now burned down and abandoned ruins."
-        ru = ""
+        ru = "Когда-то часть ближайшего поселения, а теперь — сожжённые и заброшенные руины."
     }
     // context: attached_location.o.onInit.setSpriteColorization()
-    {
-        en = "lighting"
-        ru = ""
-    }
+    // en = "lighting"  // имя спрайта (setSpriteColorization)
     // FILE: mod_legends\hooks\entity\world\entity_manager.nut
     // context: entity_manager.o.manageAIFreeCompanies.description
     {
         // local description = ("Description" in themeTable) ? themeTable.Description : "A free company, out for their own share of crowns.";
         en = "A free company, out for their own share of crowns."
-        ru = ""
+        ru = "Вольная рота, идущая за своей долей крон."
     }
     // context: entity_manager.o.manageAIMercenaries.party.setDescription()
     {
         en = "A free mercenary company travelling the lands and lending their swords to the highest bidder."
-        ru = ""
+        ru = "Вольная наёмная рота, кочующая по землям и продающая свои мечи тому, кто больше заплатит."
     }
     // FILE: mod_legends\hooks\entity\world\location.nut
     // context: location.o.getTooltip.ret.push().text
     {
         en = "[color=%negative%][u]No extra items in the location[/u][/color]"
-        ru = ""
+        ru = "[color=%negative%][u]В этом месте нет дополнительных предметов[/u][/color]"
     }
     // context: location.o.getTooltip.ret.push().text
     {
         en = "[u]Items:[/u]"
-        ru = ""
+        ru = "[u]Предметы:[/u]"
     }
     // context: location.o.getTooltip.ret.push().text
     {
-        // text = "And " + (loot.len() - ::Math.round(::World.Assets.m.ProfessionEffect.LegendCutToTheChase)) + " more item(s)"
         mode = "pattern"
-        en = "And <loot.len()-::Math.round(::World.Assets.m.ProfessionEffect.LegendCutToTheChase)> more item(s)"
-        ru = ""
+        plural = "count"
+        en = "And <count:int> more item(s)"
+        n1 = "И ещё <count> предмет"
+        n2 = "И ещё <count> предмета"
+        n5 = "И ещё <count> предметов"
     }
     // context: location.o.getTooltip.ret.push().text
     {
-        // text = "Party resources: " + this.calculateResources()
         mode = "pattern"
-        en = "Party resources: <this.calculateResources()>"
-        ru = ""
+        en = "Party resources: <resources:val>"
+        ru = "Ресурсы отряда: <resources>"
     }
     // context: location.o.onDiscovered.getLabel()
-    {
-        en = "name"
-        ru = ""
-    }
+    // en = "name"  // идентификатор метки (getLabel)
     // FILE: mod_legends\hooks\entity\world\party.nut
     // context: party.o.getTooltip.ret.push().text
     {
-        // text = "A caravan from " + town.getName()
         mode = "pattern"
-        en = "A caravan from <town.getName()>"
-        ru = ""
+        en = "A caravan from <town:str>"
+        ru = "Караван из <town>"
     }
     // context: party.o.getTooltip.ret.push().text
     {
         en = "[color=%negative%][u]Inventory is empty[/u][/color]"
-        ru = ""
+        ru = "[color=%negative%][u]Инвентарь пуст[/u][/color]"
     }
     // context: party.o.getTooltip.ret.push().text
     {
         en = "[u]Transporting:[/u]"
-        ru = ""
+        ru = "[u]Перевозит:[/u]"
     }
     // context: party.o.getTooltip.ret.push().text
     {
-        // text = "And " + (inv.len() - ::Math.round(::World.Assets.m.ProfessionEffect.LegendGreasedPalms)) + " more item(s)"
         mode = "pattern"
-        en = "And <inv.len()-::Math.round(::World.Assets.m.ProfessionEffect.LegendGreasedPalms)> more item(s)"
-        ru = ""
+        plural = "extra"
+        en = "And <extra:int> more item(s)"
+        n1 = "И ещё <extra> предмет"
+        n2 = "И ещё <extra> предмета"
+        n5 = "И ещё <extra> предметов"
     }
     // context: party.o.getTooltip.ret.push().text
     {
-        // text = "Party resources: " + this.getStrength()
         mode = "pattern"
-        en = "Party resources: <this.getStrength()>"
-        ru = ""
+        en = "Party resources: <strength:val>"
+        ru = "Ресурсы отряда: <strength>"
     }
     // context: party.o.getTooltip.ret.extend().text
     {
-        // text = "Resources: " + this.getResources()
         mode = "pattern"
-        en = "Resources: <this.getResources()>"
-        ru = ""
+        en = "Resources: <resources:val>"
+        ru = "Ресурсы: <resources>"
     }
     // context: party.o.getTooltip.ret.extend().text
     {
-        // text = "Goods: " + this.getInventory().len()
         mode = "pattern"
-        en = "Goods: <this.getInventory().len()>"
-        ru = ""
+        en = "Goods: <goods:int>"
+        ru = "Товары: <goods>"
     }
     // context: party.o.create.m.StashInventory.setID()
     // en = "caravan"  // внутренний ключ
     // context: party.o.onUpdate.setOrders()
     {
         en = "Fighting"
-        ru = ""
+        ru = "Сражается"
     }
     // FILE: mod_legends\hooks\entity\world\settlement.nut
     // context: settlement.o.getTooltip.ret.insert().text
     {
         en = "Is currently being upgraded"
-        ru = ""
+        ru = "Сейчас улучшается"
     }
     // context: settlement.o.getTooltip.ret.push().text
     {
-        // text = "Buy Price: [color=%positive%]" + ::Math.ceil(this.getBuyPriceMult() * ::Const.World.Assets.BaseBuyPrice * ::Const.Difficulty.BuyPriceMult[::World.Assets.getEconomicDifficulty()] * 100) + "%[/color]"
         mode = "pattern"
-        en = "Buy Price: [color=%positive%]<::Math.ceil(this.getBuyPriceMult()*::Const.World.Assets.BaseBuyPrice*::Const.Difficulty.BuyPriceMult[::World.Assets.getEconomicDifficulty()]*100)>%[/color]"
-        ru = ""
+        en = "Buy Price: [color=%positive%]<price:int>%[/color]"
+        ru = "Цена покупки: [color=%positive%]<price>%[/color]"
     }
     // context: settlement.o.getTooltip.ret.push().text
     {
-        // text = "Sell Price: [color=%negative%]" + ::Math.floor(this.getSellPriceMult() * ::Const.World.Assets.BaseSellPrice * ::Const.Difficulty.SellPriceMult[::World.Assets.getEconomicDifficulty()] * 100) + "%[/color]"
         mode = "pattern"
-        en = "Sell Price: [color=%negative%]<::Math.floor(this.getSellPriceMult()*::Const.World.Assets.BaseSellPrice*::Const.Difficulty.SellPriceMult[::World.Assets.getEconomicDifficulty()]*100)>%[/color]"
-        ru = ""
+        en = "Sell Price: [color=%negative%]<price:int>%[/color]"
+        ru = "Цена продажи: [color=%negative%]<price>%[/color]"
     }
     // context: settlement.o.getTooltip.ret.push().text
     {
-        // text = "Has current event: " + s.getName()
         mode = "pattern"
-        en = "Has current event: <s.getName()>"
-        ru = ""
+        en = "Has current event: <event:str>"
+        ru = "Текущее событие: <event>"
     }
     // context: settlement.o.getTooltip.ret.push().text
     {
-        // text = "Generating Resources: " + this.getNewResources()
         mode = "pattern"
-        en = "Generating Resources: <this.getNewResources()>"
-        ru = ""
+        en = "Generating Resources: <resources:val>"
+        ru = "Прирост ресурсов: <resources>"
     }
     // context: settlement.o.getTooltip.ret.extend().divider
+    // en = "top"  // значение разделителя (divider)
+    // context: settlement.o.getTooltip.ret.extend().text
     {
-        en = "top"
-        ru = ""
+        mode = "pattern"
+        en = "Settlement Tier: <tier:val>"
+        ru = "Уровень поселения: <tier>"
     }
     // context: settlement.o.getTooltip.ret.extend().text
     {
-        // text = "Settlement Tier: " + this.getSize()
         mode = "pattern"
-        en = "Settlement Tier: <this.getSize()>"
-        ru = ""
-    }
-    // context: settlement.o.getTooltip.ret.extend().text
-    {
-        // text = "Wealth " + this.getWealth() + " %"
-        mode = "pattern"
-        en = "Wealth <this.getWealth()> %"
-        ru = ""
+        en = "Wealth <wealth:int> %"
+        ru = "Благосостояние <wealth> %"
     }
     // context: settlement.o.onLeave.updateAchievement()
     {
         en = "Trader"
-        ru = ""
+        ru = "Торговец"
     }
     // FILE: mod_legends\hooks\entity\world\settlements\buildings\tavern_building.nut
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Catchpole"
-        ru = ""
+        ru = "Пристав"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Mother Black"
-        ru = ""
+        ru = "Чёрная мать"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Ratcatcher"
-        ru = ""
+        ru = "Крысолов"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "Coachman's Inn"
-        ru = ""
+        ru = "Трактир кучера"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "Highwayman's Rest"
-        ru = ""
+        ru = "Отдых трактового разбойника"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Black Baron"
-        ru = ""
+        ru = "Чёрный барон"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Padfoot's Arms"
-        ru = ""
+        ru = "Герб Падфута"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Leaking Ghoul"
-        ru = ""
+        ru = "Сочащийся нахцерер"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Henhouse Tavern"
-        ru = ""
+        ru = "Таверна 'Курятник'"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Wurmtail Inn"
-        ru = ""
+        ru = "Трактир 'Хвост червя'"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Last March"
-        ru = ""
+        ru = "Последний марш"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The First Rest"
-        ru = ""
+        ru = "Первый отдых"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Last Rest"
-        ru = ""
+        ru = "Последний отдых"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Gatehouse"
-        ru = ""
+        ru = "Караульня"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Giblet"
-        ru = ""
+        ru = "Потроха"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Drunk Nobleman"
-        ru = ""
+        ru = "Пьяный дворянин"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Scarlet Maiden"
-        ru = ""
+        ru = "Алая дева"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Artroom"
-        ru = ""
+        ru = "Комната искусств"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "Crossroads Inn"
-        ru = ""
+        ru = "Трактир 'Перекрёсток'"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Nobleman's Demise"
-        ru = ""
+        ru = "Гибель дворянина"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "Trapper Tavern"
-        ru = ""
+        ru = "Таверна зверолова"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "Pilgrim's Rest"
-        ru = ""
+        ru = "Отдых паломника"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Raging Greenskin"
-        ru = ""
+        ru = "Яростный зеленокожий"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Ploughman"
-        ru = ""
+        ru = "Пахарь"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Frail Thief"
-        ru = ""
+        ru = "Тщедушный вор"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "Hollow Heart Inn"
-        ru = ""
+        ru = "Трактир 'Пустое сердце'"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Cutpurse"
-        ru = ""
+        ru = "Карманник"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Black Hag"
-        ru = ""
+        ru = "Чёрная ведьма"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "Drifter's Rest"
-        ru = ""
+        ru = "Отдых странника"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Swillbucket"
-        ru = ""
+        ru = "Помойное ведро"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "Lilac Donkey Inn"
-        ru = ""
+        ru = "Трактир 'Сиреневый осёл'"
     }
     // context: tavern_building.o.create.m.Name.::Legends.Array.rand()
     {
         en = "The Huntsmarshal"
-        ru = ""
+        ru = "Главный егерь"
     }
     // context: tavern_building.o.getDrinkResult.::Legends.Traits.grant().result.Result.push().Text
     {
         // Text = b.getName() + " is now a drunkard."
         mode = "pattern"
-        en = "<b.getName()> is now a drunkard."
-        ru = ""
+        en = "<bro:str> is now a drunkard."
+        ru = "<bro> теперь пьяница."
     }
     // context: tavern_building.o.getDrinkResult.::Legends.Effects.grant().result.Result.push().Text
     {
         // Text = b.getName() + " is now drunk."
         mode = "pattern"
-        en = "<b.getName()> is now drunk."
-        ru = ""
+        en = "<bro:str> is now drunk."
+        ru = "<bro> теперь пьян."
     }
     // context: tavern_building.o.getDrinkResult.b.improveMood()
     {
         en = "Got drunk with the company"
-        ru = ""
+        ru = "Напился с компанией"
     }
     // context: tavern_building.o.getRumor
     {
         // return (_isPaidFor ? "The patrons raise their cups to you, but it seems there is nothing more to be learned by talking to them tonight." : "The patrons talk about this and that.");
         en = "The patrons raise their cups to you, but it seems there is nothing more to be learned by talking to them tonight."
-        ru = ""
+        ru = "Посетители поднимают за вас кружки, но, похоже, сегодня из разговоров с ними больше ничего не узнать."
     }
     // context: tavern_building.o.getRumor
     {
         // return (_isPaidFor ? "The patrons raise their cups to you, but it seems there is nothing more to be learned by talking to them tonight." : "The patrons talk about this and that.");
         en = "The patrons talk about this and that."
-        ru = ""
+        ru = "Посетители болтают о том о сём."
     }
     // context: tavern_building.o.getRumor
     {
         en = "You pinpoint the location on your map.\n\n"
-        ru = ""
+        ru = "Вы отмечаете это место на своей карте.\n\n"
     }
     // context: tavern_building.o.buildText.vars
-    {
-        en = "item"
-        ru = ""
-    }
+    // en = "item"  // имя переменной шаблона (не отображается)
     // FILE: mod_legends\hooks\entity\world\settlements\situations\abducted_children_situation.nut
     // context: abducted_children_situation.o.create.m.Description
     {
         en = "Children have been disappearing from this settlement. Distrust and fear rule the streets and are slowly poisoning the community. The Witch Hunters have come to investigate."
-        ru = ""
+        ru = "Из этого поселения пропадают дети. Недоверие и страх правят улицами и медленно отравляют общину. Охотники на ведьм прибыли расследовать эти исчезновения."
     }
     // context: abducted_children_situation.o.create.m.Rumors.push()
     {
         // this.m.Rumors.push("You didn\'t hear this from me, but a bunch of pompous-looking Witch Hunters stopped by on their way to %settlement% a few days ago. One of them was yammering on about the punishment due for those who consort with witches!");
         mode = "pattern"
         en = "You didn't hear this from me, but a bunch of pompous-looking Witch Hunters stopped by on their way to %settlement% a few days ago. One of them was yammering on about the punishment due for those who consort with witches!"
-        ru = ""
+        ru = "Ты этого от меня не слышал, но несколько дней назад тут проходила кучка напыщенных Охотников на ведьм по пути в %settlement%. Один из них всё трещал о каре, что ждёт тех, кто водится с ведьмами!"
     }
     // FILE: mod_legends\hooks\entity\world\settlements\situations\ambushed_trade_routes_situation.nut
     // context: ambushed_trade_routes_situation.o.create.m.Description
     {
         en = "The roads leading here are unsafe of late, and many a caravan has been ambushed and plundered. With little successful trade, the selection of goods is lower and the prices higher. Former traders and caravan hands may be looking for new jobs. Upon resolution this will refresh the hiring roster in town."
-        ru = ""
+        ru = "Дороги, ведущие сюда, в последнее время небезопасны, и немало караванов попало в засады и было разграблено. Из-за слабой торговли выбор товаров стал меньше, а цены выше. Бывшие торговцы и караванщики, возможно, ищут новую работу. Когда ситуация разрешится, список нанимаемых в городе обновится."
     }
     // FILE: mod_legends\hooks\entity\world\settlements\situations\disappearing_villagers_situation.nut
     // context: disappearing_villagers_situation.o.create.m.Description
     {
         en = "Villagers have been disappearing from this town, putting everyone on edge. Fewer locals are to be found on the streets, the belongings of the disappeared have somehow appeared in the markets. Enterprising Ratcatchers and Beast Slayers have also turned up, offering to hunt down the beasts plaguing the settlement in exchange for coin."
-        ru = ""
+        ru = "Из этого города пропадают селяне, и все на нервах. На улицах всё меньше местных, а вещи пропавших неизвестно как оказываются на рынках. Объявились также предприимчивые крысоловы и Истребители чудовищ: за монету они предлагают изловить зверей, терзающих поселение."
     }
     // context: disappearing_villagers_situation.o.create.m.Rumors.push()
     {
         // this.m.Rumors.push("If ye are of the beast hunting sort, there\'s been talk of crowns to be made at %settlement% on account of the beast attacks there. Why, many a ratcatcher or so-called beast slayer has stopped by here on their way there. Fools, all of them!");
         mode = "pattern"
         en = "If ye are of the beast hunting sort, there's been talk of crowns to be made at %settlement% on account of the beast attacks there. Why, many a ratcatcher or so-called beast slayer has stopped by here on their way there. Fools, all of them!"
-        ru = ""
+        ru = "Если ты из тех, кто охотится на зверей, то поговаривают, что в %settlement% можно подзаработать крон на тамошних нападениях зверей. Чего уж там — многие крысоловы и так называемые истребители чудовищ заглядывали сюда по пути туда. Ну и дураки же они все!"
     }
     // FILE: mod_legends\hooks\entity\world\settlements\situations\greenskins_situation.nut
     // context: greenskins_situation.o.create.m.Description
     {
         en = "Greenskins are terrorizing the surrounding lands, and many lives have been lost as orcs or goblins continue to raid outlying farms and raze caravans. Supplies are beginning to run low and people become desperate. Deserters fleeing the carnage are seeking refuge, while mercenaries claiming to be able to protect the locals are seeking coin."
-        ru = ""
+        ru = "Зеленокожие терроризируют окрестные земли, и немало жизней уже потеряно: орки и гоблины продолжают разорять отдалённые фермы и сжигать караваны. Припасов начинает не хватать, и люди доходят до отчаяния. Дезертиры, бегущие от бойни, ищут приюта, а наёмники, обещающие защитить местных, ищут монеты."
     }
     // context: greenskins_situation.o.create.m.Rumors.push()
     {
         // this.m.Rumors.push("I just don\'t understand it. We had bunch of poor sods come by from %settlement% muttering that no noble house can promise them enough fortunes to fight a greenskin army ever again. Even so, a bunch of sheep-headed fools calling themselves sellswords said they were heading in that direction precisely for the coin.");
         mode = "pattern"
         en = "I just don't understand it. We had bunch of poor sods come by from %settlement% muttering that no noble house can promise them enough fortunes to fight a greenskin army ever again. Even so, a bunch of sheep-headed fools calling themselves sellswords said they were heading in that direction precisely for the coin."
-        ru = ""
+        ru = "Просто не понимаю. Проходили тут из %settlement% несколько бедолаг и бормотали, что ни один знатный дом больше не пообещает им достаточно богатства, чтобы снова сражаться с армией зеленокожих. А всё же ватага баранов, называющих себя наёмниками, сказала, что идёт туда именно ради монеты."
     }
     // FILE: mod_legends\hooks\entity\world\settlements\situations\seasonal_fair_situation.nut
     // context: seasonal_fair_situation.o.create.m.Rumors.push()
@@ -49298,170 +49260,150 @@ local pairs = [
         // this.m.Rumors.push("Big fairs like the one over in %settlement% attract the worst kinds of people, minstrels and troubadours.");
         mode = "pattern"
         en = "Big fairs like the one over in %settlement% attract the worst kinds of people, minstrels and troubadours."
-        ru = ""
+        ru = "Большие ярмарки вроде той, что в %settlement%, привлекают худший сброд — менестрелей и трубадуров."
     }
     // FILE: mod_legends\hooks\entity\world\settlements\situations\situation.nut
     // context: situation.o.m.SituationModifierTooltip.BuyPriceMult.text
     {
         en = "buying prices"
-        ru = ""
+        ru = "цены покупки"
     }
     // context: situation.o.m.SituationModifierTooltip.SellPriceMult.text
     {
         en = "selling prices"
-        ru = ""
+        ru = "цены продажи"
     }
     // context: situation.o.m.SituationModifierTooltip.FoodPriceMult.text
     {
         en = "food prices"
-        ru = ""
+        ru = "цены на еду"
     }
     // context: situation.o.m.SituationModifierTooltip.MedicalPriceMult.text
     {
         en = "medical supply prices"
-        ru = ""
+        ru = "цены на медицинские припасы"
     }
     // context: situation.o.m.SituationModifierTooltip.BuildingPriceMult.text
     {
         en = "building materials prices"
-        ru = ""
+        ru = "цены на строительные материалы"
     }
     // context: situation.o.m.SituationModifierTooltip.IncensePriceMult.text
     {
         en = "incense prices"
-        ru = ""
+        ru = "цены на благовония"
     }
     // context: situation.o.m.SituationModifierTooltip.BeastPartsPriceMult.text
     {
         en = "beast parts prices"
-        ru = ""
+        ru = "цены на части чудовищ"
     }
     // context: situation.o.m.SituationModifierTooltip.RarityMult.text
     {
         en = "item rarity"
-        ru = ""
+        ru = "редкость предметов"
     }
     // context: situation.o.m.SituationModifierTooltip.FoodRarityMult.text
     {
         en = "food rarity"
-        ru = ""
+        ru = "редкость еды"
     }
     // context: situation.o.m.SituationModifierTooltip.MedicalRarityMult.text
     {
         en = "medical supply rarity"
-        ru = ""
+        ru = "редкость медицинских припасов"
     }
     // context: situation.o.m.SituationModifierTooltip.MineralRarityMult.text
     {
         en = "mineral availability"
-        ru = ""
+        ru = "доступность минералов"
     }
     // context: situation.o.m.SituationModifierTooltip.BuildingRarityMult.text
     {
         en = "building material availability"
-        ru = ""
+        ru = "доступность строительных материалов"
     }
     // context: situation.o.m.SituationModifierTooltip.RecruitsMult.text
     {
         en = "the amount of available recruits"
-        ru = ""
+        ru = "количество доступных новобранцев"
     }
     // context: situation.o.m.SituationModifierTooltip.StablesMult.text
     {
         en = "the amount of available animals"
-        ru = ""
+        ru = "количество доступных животных"
     }
     // context: situation.o.getTooltip.tooltip.push().text
     {
         // text = (ratio > 1.0 ? "Increases " : "Decreases ") + data.text + " by "+ ::Legends.Text.colorize(::Math.abs(::Math.round((ratio - 1.0) * 100)), ratio, 1.0) + "%"});
         mode = "pattern"
-        en = "Increases <data.text> by <::Legends.Text.colorize(::Math.abs(::Math.round(ratio-1.0*100)), ratio, 1.0)>%"
-        ru = ""
+        en = "Increases <subject:str> by <amount:str_tag>%"
+        ru = "Увеличивает <subject:t> на <amount>%"
     }
     // context: situation.o.getTooltip.tooltip.push().text
     {
         // text = (ratio > 1.0 ? "Increases " : "Decreases ") + data.text + " by "+ ::Legends.Text.colorize(::Math.abs(::Math.round((ratio - 1.0) * 100)), ratio, 1.0) + "%"});
         mode = "pattern"
-        en = "Decreases <data.text> by <::Legends.Text.colorize(::Math.abs(::Math.round(ratio-1.0*100)), ratio, 1.0)>%"
-        ru = ""
+        en = "Decreases <subject:str> by <amount:str_tag>%"
+        ru = "Уменьшает <subject:t> на <amount>%"
     }
     // context: situation.o.getTooltip.tooltip.push().text
     {
         // text = "More likely recruits: " + bgNameString
         mode = "pattern"
-        en = "More likely recruits: <bgNameString>"
-        ru = ""
+        en = "More likely recruits: <names:line>"
+        ru = "Чаще встречаются новобранцы: <names:t>"
     }
     // FILE: mod_legends\hooks\entity\world\settlements\situations\terrified_villagers_situation.nut
     // context: terrified_villagers_situation.o.create.m.Description
     {
         en = "The villagers here are terrified of unknown horrors. Fewer potential recruits are to be found on the streets, and people deal less favourably with strangers. Those formerly in the business of graves are rightfully seeking new employment. Upon resolution this will refresh the hiring roster in town."
-        ru = ""
+        ru = "Местные селяне в ужасе от неведомых ужасов. На улицах меньше возможных новобранцев, а с чужаками люди обходятся менее приветливо. Те, кто раньше занимался могилами, не без оснований ищут новую работу. Когда ситуация разрешится, список нанимаемых в городе обновится."
     }
     // context: terrified_villagers_situation.o.create.m.Rumors.push()
     {
         // this.m.Rumors.push("Aye, it\'s a bad time to be in the gravedigging or graverobbing business, I tell ye. Especially if you are in %settlement%!");
         mode = "pattern"
         en = "Aye, it's a bad time to be in the gravedigging or graverobbing business, I tell ye. Especially if you are in %settlement%!"
-        ru = ""
+        ru = "Да уж, скажу я тебе, сейчас худое время для копания могил или грабежа захоронений. Особенно если ты в %settlement%!"
     }
     // FILE: mod_legends\hooks\entity\world\settlements\situations\terrifying_nightmares_situation.nut
     // context: terrifying_nightmares_situation.o.create.m.Description
     {
         en = "The people of this settlement are terrorized by nightmares. Many prefer to stay awake all night just to be safe. The local townsfolk have called in Witch Hunters and Beast Slayers alike, desperately hoping for either group to put an end to their terrors. Upon resolution this will refresh the hiring roster in town."
-        ru = ""
+        ru = "Жители этого поселения терзаемы кошмарами. Многие предпочитают на всякий случай не спать всю ночь. Местные созвали и Охотников на ведьм, и Истребителей чудовищ, отчаянно надеясь, что хоть кто-то из них положит конец их ужасам. Когда ситуация разрешится, список нанимаемых в городе обновится."
     }
     // context: terrifying_nightmares_situation.o.create.m.Rumors.push()
     {
         // this.m.Rumors.push("A Witch Hunter and a Beast Hunter walked in yesterday - No! This isn\'t a joke! Anyway the two were arguing over how best to kill a monster that haunts your dreams. I would avoid %settlement% if I were you.");
         mode = "pattern"
         en = "A Witch Hunter and a Beast Hunter walked in yesterday - No! This isn't a joke! Anyway the two were arguing over how best to kill a monster that haunts your dreams. I would avoid %settlement% if I were you."
-        ru = ""
+        ru = "Вчера сюда заходили Охотник на ведьм и Охотник на зверей — Нет! Это не шутка! Так вот, эти двое спорили, как лучше убить монстра, который является тебе во снах. Я бы на твоём месте обходил %settlement% стороной."
     }
     // FILE: mod_legends\hooks\entity\world\settlements\situations\unhold_attacks_situation.nut
     // context: unhold_attacks_situation.o.create.m.Description
     {
         en = "Large Unholds have been seen and heard in the area. The townsfolk are scared of leaving the vicinity of the settlement. Beast Slayers and Sellswords have shown up offering to slay these giants in exchange for coin."
-        ru = ""
+        ru = "В округе видели и слышали крупных троллей. Горожане боятся отходить далеко от поселения. Объявились Истребители чудовищ и наёмники, предлагающие перебить этих гигантов за монету."
     }
     // context: unhold_attacks_situation.o.create.m.Rumors.push()
     {
         // this.m.Rumors.push("Only a fool would go seeking after the unholds that attacked %settlement% recently. You couldn\'t pay me enough to do it, that\'s for sure!");
         mode = "pattern"
         en = "Only a fool would go seeking after the unholds that attacked %settlement% recently. You couldn't pay me enough to do it, that's for sure!"
-        ru = ""
+        ru = "Только дурак отправится искать троллей, недавно напавших на %settlement%. Никаких денег не хватит, чтобы я на это пошёл, это уж точно!"
     }
     // FILE: mod_legends\hooks\entity\world\world_entity.nut
     // context: world_entity.o.getTroopComposition.start.isFirstCharacter()
-    {
-        // local start = this.isFirstCharacter(::Const.Strings.EntityName[i], [
-        //  "A",
-        //  "E",
-        //  "I",
-        //  "O",
-        //  "U"
-        // ]) ? "An " : "A ";
-        en = "An "
-        ru = ""
-    }
+    // en = "An "  // служебный артикль; итоговая строка переводится pattern-правилом
     // context: world_entity.o.getTroopComposition.start.isFirstCharacter()
-    {
-        // local start = this.isFirstCharacter(::Const.Strings.EntityName[i], [
-        //  "A",
-        //  "E",
-        //  "I",
-        //  "O",
-        //  "U"
-        // ]) ? "An " : "A ";
-        en = "A "
-        ru = ""
-    }
+    // en = "A "  // служебный артикль; итоговая строка переводится pattern-правилом
     // context: world_entity.o.getTroopComposition.entities.push().text.removeFromBeginningOfText()
     {
         // text = start + this.removeFromBeginningOfText("The ", ::Const.Strings.EntityName[i])
         mode = "pattern"
-        en = "<start + this.removeFromBeginningOfText(The , ::Const.Strings.EntityName[i])>"
-        ru = ""
+        en = "<article:word> <name:line>"
+        ru = "<name:t>"
     }
     // FILE: mod_legends\hooks\events\event.nut
     // context: event.o.buildText.vars
@@ -54614,270 +54556,265 @@ local pairs = [
     // en = "scripts/items/misc/legend_map_named_item"  // путь к предмету (ID дропа)
     // FILE: mod_legends\hooks\factions\actions\build_unique_locations_action.nut
     // context: build_unique_locations_action.o.updateBuildings
-    {
-        // this.m["Build" + key] = false;
-        mode = "pattern"
-        en = "Build<key>"
-        ru = ""
-    }
+    // en = "Build<key>"  // ключ таблицы (не отображается)
     // context: build_unique_locations_action.o.onExecute.::logDebug()
     // en = ", retrying..."  // отладочный лог
     // FILE: mod_legends\hooks\factions\actions\defend_bandits_action.nut
     // context: defend_bandits_action.o.onExecute.party.getFaction().spawnEntity()
     {
         en = "Brigands"
-        ru = ""
+        ru = "Разбойники"
     }
     // context: defend_bandits_action.o.onExecute.party.setDescription()
     {
         en = "A rough and tough band of brigands preying on the weak."
-        ru = ""
+        ru = "Суровая и закалённая шайка разбойников, охотящаяся на слабых."
     }
     // FILE: mod_legends\hooks\factions\actions\defend_barbarians_action.nut
     // context: defend_barbarians_action.o.onExecute.party.setDescription()
     {
         en = "A warband of barbarian tribals."
-        ru = ""
+        ru = "Военный отряд варварских племён."
     }
     // FILE: mod_legends\hooks\factions\actions\defend_goblins_action.nut
     // context: defend_goblins_action.o.onExecute.party.getFaction().spawnEntity()
     {
         en = "Goblins"
-        ru = ""
+        ru = "Гоблины"
     }
     // context: defend_goblins_action.o.onExecute.party.setDescription()
     {
         en = "A band of mischievous goblins, small but cunning and not to be underestimated."
-        ru = ""
+        ru = "Шайка проказливых гоблинов — маленьких, но хитрых, и недооценивать их не стоит."
     }
     // FILE: mod_legends\hooks\factions\actions\defend_nomad_action.nut
     // context: defend_nomad_action.o.onExecute.party.getFaction().spawnEntity()
     {
         en = "Nomads"
-        ru = ""
+        ru = "Кочевники"
     }
     // context: defend_nomad_action.o.onExecute.party.setDescription()
     {
         en = "A band of desert raiders preying on anyone trying to cross the seas of sand."
-        ru = ""
+        ru = "Отряд пустынных налётчиков, охотящихся на всех, кто пытается пересечь море песков."
     }
     // FILE: mod_legends\hooks\factions\actions\defend_orcs_action.nut
     // context: defend_orcs_action.o.onExecute.party.getFaction().spawnEntity()
     {
         en = "Orcs"
-        ru = ""
+        ru = "Орки"
     }
     // context: defend_orcs_action.o.onExecute.party.setDescription()
     {
         en = "A band of menacing orcs, greenskinned and towering any man."
-        ru = ""
+        ru = "Шайка грозных орков — зеленокожих, возвышающихся над любым человеком."
     }
     // FILE: mod_legends\hooks\factions\actions\defend_undead_action.nut
     // context: defend_undead_action.o.onExecute.party.setDescription()
     {
         en = "Something seems wrong."
-        ru = ""
+        ru = "Что-то здесь не так."
     }
     // FILE: mod_legends\hooks\factions\actions\receive_ship_action.nut
     // context: receive_ship_action.o.onExecute.party.setDescription().format()
     {
         // party.setDescription(format("A ship from %s transporting goods and passengers.", start.getName()));
         mode = "pattern"
-        en = "A ship from <start.getName()> transporting goods and passengers."
-        ru = ""
+        en = "A ship from <start:str> transporting goods and passengers."
+        ru = "Корабль из <start>, перевозящий товары и пассажиров."
     }
     // FILE: mod_legends\hooks\factions\actions\send_bandit_roamers_action.nut
     // context: send_bandit_roamers_action.o.onExecute.party.getFaction().spawnEntity()
     {
         en = "Brigand Hunters"
-        ru = ""
+        ru = "Разбойники-охотники"
     }
     // context: send_bandit_roamers_action.o.onExecute.party.setDescription()
     {
         en = "A rough and tough band of brigands out to hunt for food."
-        ru = ""
+        ru = "Суровая и закалённая шайка разбойников, вышедшая на охоту за пропитанием."
     }
     // FILE: mod_legends\hooks\factions\actions\send_barbarian_roamers_action.nut
     // context: send_barbarian_roamers_action.o.onExecute.party.setDescription()
     {
         en = "A band of barbarians out to hunt game."
-        ru = ""
+        ru = "Отряд варваров, вышедший на охоту за дичью."
     }
     // FILE: mod_legends\hooks\factions\actions\send_beast_roamers_action.nut
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "Pale and haggard creatures creeping around."
-        ru = ""
+        ru = "Бледные и измождённые твари, крадущиеся вокруг."
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "A chaotic swarm of Basilisks"
-        ru = ""
+        ru = "Неистовая стая василисков"
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "A malevolent old crone, said to lure and abduct little children to make broth and concoctions out of, strike sinister pacts with villagers, and weave curses."
-        ru = ""
+        ru = "Злобная старая карга: говорят, она заманивает и похищает малых детей, чтобы варить из них отвары и зелья, заключает с селянами зловещие сделки и плетёт проклятия."
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "A pack of esurient hyenas on the hunt for prey."
-        ru = ""
+        ru = "Стая ненасытных гиен, вышедших на охоту."
     }
     // context: send_beast_roamers_action.o.create.beasts.Name
     {
         en = "Ifrits"
-        ru = ""
+        ru = "Ифриты"
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "Creatures of living stone shaped by the blistering heat and fire of the burning sun of the south."
-        ru = ""
+        ru = "Существа из живого камня, созданные палящим зноем и огнём южного солнца."
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "A Lindwurm - a wingless bipedal dragon resembling a giant snake."
-        ru = ""
+        ru = "Линдвурм — бескрылый двуногий дракон, похожий на гигантскую змею."
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "A creature of bark and wood, blending between trees and shambling slowly, its roots digging through the soil."
-        ru = ""
+        ru = "Создание из коры и дерева, сливающееся с деревьями и медленно бредущее, вгрызаясь корнями в почву."
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "Giant serpents slithering about."
-        ru = ""
+        ru = "Змеи-гиганты, скользящие вокруг."
     }
     // context: send_beast_roamers_action.o.create.beasts.Name
     {
         en = "Unholds"
-        ru = ""
+        ru = "Тролли"
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "One or more lumbering giants."
-        ru = ""
+        ru = "Один или несколько неповоротливых гигантов."
     }
     // context: send_beast_roamers_action.o.create.beasts.Name
     {
         en = "Frost Unholds"
-        ru = ""
+        ru = "Ледяные тролли"
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "One or more lumbering giants covered in white fur."
-        ru = ""
+        ru = "Один или несколько неповоротливых гигантов, покрытых белым мехом."
     }
     // context: send_beast_roamers_action.o.create.beasts.Name
     {
         en = "Bog Unholds"
-        ru = ""
+        ru = "Болотные тролли"
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "One or more lumbering giants covered in fungal growth and moss."
-        ru = ""
+        ru = "Один или несколько неповоротливых гигантов, покрытых грибком и мхом."
     }
     // context: send_beast_roamers_action.o.create.beasts.Name
     {
         en = "Greenwood Schrats"
-        ru = ""
+        ru = "Могучие лешие"
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "A black-red spider whose poison is known to be especially deadly."
-        ru = ""
+        ru = "Чёрно-красный паук, яд которого считается особенно смертоносным."
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "A terrifying creature, which seems to be wearing the skin of other beings upon its own."
-        ru = ""
+        ru = "Ужасающая тварь, которая, кажется, носит на себе кожу других существ."
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "A Stollwurm - a wingless bipedal dragon resembling a giant snake."
-        ru = ""
+        ru = "Штолльвурм — бескрылый двуногий дракон, похожий на гигантскую змею."
     }
     // context: send_beast_roamers_action.o.create.beasts.Name
     {
         en = "White Wolf"
-        ru = ""
+        ru = "Белый волк"
     }
     // context: send_beast_roamers_action.o.create.beasts.Description
     {
         en = "A magnificent creature whose pristine white fur can fetch a high price at a collector's."
-        ru = ""
+        ru = "Великолепное создание, чей белоснежный мех может принести высокую цену у коллекционера."
     }
     // context: send_beast_roamers_action.o.create.kraken.party.setDescription()
     {
         en = "A tentacled horror from another age."
-        ru = ""
+        ru = "Ужас с щупальцами из минувших времён."
     }
     // FILE: mod_legends\hooks\factions\actions\send_caravan_action.nut
     // context: send_caravan_action.o.onExecute.party.setDescription()
     {
         // party.setDescription("A trading caravan from " + this.m.Start.getName() + " that is transporting all manner of goods between settlements.");
         mode = "pattern"
-        en = "A trading caravan from <this.m.Start.getName()> that is transporting all manner of goods between settlements."
-        ru = ""
+        en = "A trading caravan from <start:str> that is transporting all manner of goods between settlements."
+        ru = "Торговый караван из <start>, перевозящий всевозможные товары между поселениями."
     }
     // FILE: mod_legends\hooks\factions\actions\send_citystate_army_action.nut
     // context: send_citystate_army_action.o.onExecute.party._faction.spawnEntity()
     {
         // local party = _faction.spawnEntity(spawnpoints[i], "Regiment of " + _faction.getNameOnly(), true, ::Const.World.Spawn.Southern, ::Math.rand(90, 120) * this.getScaledDifficultyMult());
         mode = "pattern"
-        en = "Regiment of <_faction.getNameOnly()>"
-        ru = ""
+        en = "Regiment of <faction:line>"
+        ru = "Полк: <faction:t>"
     }
     // context: send_citystate_army_action.o.onExecute.party.setDescription()
     {
         en = "Conscripted soldiers loyal to their city state."
-        ru = ""
+        ru = "Призывные солдаты, верные своему городу-государству."
     }
     // FILE: mod_legends\hooks\factions\actions\send_goblin_ambushers_action.nut
     // context: send_goblin_ambushers_action.o.onExecute.party.getFaction().spawnEntity()
     {
         en = "Goblin Raiders"
-        ru = ""
+        ru = "Гоблины-налётчики"
     }
     // FILE: mod_legends\hooks\factions\actions\send_goblin_roamers_action.nut
     // context: send_goblin_roamers_action.o.onExecute.party.getFaction().spawnEntity()
     {
         en = "Goblin Hunters"
-        ru = ""
+        ru = "Гоблины-охотники"
     }
     // FILE: mod_legends\hooks\factions\actions\send_nomad_roamers_action.nut
     // context: send_nomad_roamers_action.o.onExecute.party.setDescription()
     {
         en = "A band of nomads scouting the area."
-        ru = ""
+        ru = "Отряд кочевников, разведывающих окрестности."
     }
     // FILE: mod_legends\hooks\factions\actions\send_orc_marauders_action.nut
     // context: send_orc_marauders_action.o.onExecute.party.getFaction().spawnEntity()
     {
         en = "Orc Marauders"
-        ru = ""
+        ru = "Орки-мародёры"
     }
     // FILE: mod_legends\hooks\factions\actions\send_orc_roamers_action.nut
     // context: send_orc_roamers_action.o.onExecute.party.getFaction().spawnEntity()
     {
         en = "Orc Hunters"
-        ru = ""
+        ru = "Орки-охотники"
     }
     // FILE: mod_legends\hooks\factions\actions\send_ship_action.nut
     // context: send_ship_action.o.onExecute.party.setDescription().format()
     {
         // party.setDescription(format("A ship from %s transporting goods and passengers.", this.m.Settlement.getName()));
         mode = "pattern"
-        en = "A ship from <this.m.Settlement.getName()> transporting goods and passengers."
-        ru = ""
+        en = "A ship from <settlement:str> transporting goods and passengers."
+        ru = "Корабль из поселения <settlement>, перевозящий товары и пассажиров."
     }
     // FILE: mod_legends\hooks\factions\actions\send_undead_ambushers_action.nut
     // context: send_undead_ambushers_action.o.onExecute.party.setDescription()
     {
         en = "A legion of walking dead, back to claim from the living what was once theirs."
-        ru = ""
+        ru = "Легион ходячих мертвецов, вернувшийся отнять у живых то, что когда-то принадлежало ему."
     }
     // FILE: mod_legends\hooks\factions\faction.nut
     // context: faction.o.addContract
@@ -54906,148 +54843,133 @@ local pairs = [
     // context: faction_manager.o.createFreeCompany.f.setName()
     {
         en = "Free Companies"
-        ru = ""
+        ru = "Вольные компании"
     }
     // context: faction_manager.o.createDummyFaction.f.setName()
     {
         en = "Dummy Faction"
-        ru = ""
+        ru = "Фиктивная фракция"
     }
     // context: faction_manager.o.assignSettlementsToNobleHouses.vars
-    {
-        en = "noblehousename"
-        ru = ""
-    }
+    // en = "noblehousename"  // имя переменной шаблона (не отображается)
     // context: faction_manager.o.assignSettlementsToNobleHouses.vars
-    {
-        en = "regionname"
-        ru = ""
-    }
+    // en = "regionname"  // имя переменной шаблона (не отображается)
     // context: faction_manager.o.assignSettlementsToNobleHouses.vars
-    {
-        en = "factionfortressname"
-        ru = ""
-    }
+    // en = "factionfortressname"  // имя переменной шаблона (не отображается)
     // context: faction_manager.o.assignSettlementsToNobleHouses.vars
-    {
-        en = "othernoblehouse"
-        ru = ""
-    }
+    // en = "othernoblehouse"  // имя переменной шаблона (не отображается)
     // FILE: mod_legends\hooks\items\accessory\accessory.nut
     // context: accessory.o.getTooltip.tooltip.text
     {
         // tooltip.text = "Fatigue Weight Penalty [color=%negative%]" + this.m.StaminaModifier + "[/color]";
         mode = "pattern"
-        en = "Fatigue Weight Penalty [color=%negative%]<this.m.StaminaModifier>[/color]"
-        ru = ""
+        en = "Fatigue Weight Penalty [color=%negative%]<staminaModifier:int>[/color]"
+        ru = "Штраф к выносливости [color=%negative%]<staminaModifier>[/color]"
     }
     // context: accessory.o.getTooltip.result.push().text
     {
         // text = "Fatigue Weight Penalty [color=%positive%]" + this.m.StaminaModifier + "[/color]"
         mode = "pattern"
-        en = "Fatigue Weight Penalty [color=%positive%]<this.m.StaminaModifier>[/color]"
-        ru = ""
+        en = "Fatigue Weight Penalty [color=%positive%]<staminaModifier:int>[/color]"
+        ru = "Штраф к выносливости [color=%positive%]<staminaModifier>[/color]"
     }
     // context: accessory.o.getTooltip.result.push().text
     {
         // text = "Provides [color=%positive%]+" + this.m.StashModifier + "[/color] stash spaces. If you remove this accessory, spaces at the bottom of the stash will be lost, along with any items in those spaces."
         mode = "pattern"
-        en = "Provides [color=%positive%]+<this.m.StashModifier>[/color] stash spaces. If you remove this accessory, spaces at the bottom of the stash will be lost, along with any items in those spaces."
-        ru = ""
+        en = "Provides [color=%positive%]+<stashModifier:int>[/color] stash spaces. If you remove this accessory, spaces at the bottom of the stash will be lost, along with any items in those spaces."
+        ru = "Даёт [color=%positive%]+<stashModifier>[/color] мест в обозе. Если снять этот аксессуар, места в нижней части обоза исчезнут вместе со всеми предметами в них."
     }
     // FILE: mod_legends\hooks\items\accessory\alp_trophy_item.nut
     // context: alp_trophy_item.o.getTooltip.type
-    {
-        en = "image"
-        ru = ""
-    }
+    // en = "image"  // тип элемента тултипа (не отображается)
     // context: alp_trophy_item.o.getTooltip.text
     {
         en = "[color=%positive%]5%[/color] Experience Gain"
-        ru = ""
+        ru = "[color=%positive%]5%[/color] к получению опыта"
     }
     // context: alp_trophy_item.o.getTooltip.text
     {
         en = "Mitigates [color=%positive%]25%[/color] of night penalties."
-        ru = ""
+        ru = "Смягчает [color=%positive%]25%[/color] ночных штрафов."
     }
     // FILE: mod_legends\hooks\items\accessory\bandage_item.nut
     // context: bandage_item.o.m.AmmoType
     {
         en = "Medicine"
-        ru = ""
+        ru = "Медицина"
     }
     // context: bandage_item.o.getTooltip.result.push().text
     {
         // text = "Costs [color=%negative%]" + this.m.AmmoCost + "[/color] Medicine to refill"
         mode = "pattern"
-        en = "Costs [color=%negative%]<this.m.AmmoCost>[/color] Medicine to refill"
-        ru = ""
+        en = "Costs [color=%negative%]<ammoCost:int>[/color] Medicine to refill"
+        ru = "Для пополнения требуется [color=%negative%]<ammoCost>[/color] ед. медицины"
     }
     // context: bandage_item.o.setAmmo.m.Name
     {
         en = "Bandage"
-        ru = ""
+        ru = "Бинт"
     }
     // context: bandage_item.o.setAmmo.m.Name
     {
         en = "Bandage (Used)"
-        ru = ""
+        ru = "Бинт (использован)"
     }
     // context: bandage_item.o.setAmmo.m.Description
     {
         en = "A spent bandage bale."
-        ru = ""
+        ru = "Израсходованный тюк бинтов."
     }
     // FILE: mod_legends\hooks\items\accessory\berserker_mushrooms_item.nut
     // context: berserker_mushrooms_item.o.getTooltip.ret.insert().text
     {
         en = "Adds [color=%positive%]5[/color] stacks of [color=%perk%]Berserker Rage[/color]'s [color=%effect%]Rage[/color] at the start of the character's turn"
-        ru = ""
+        ru = "В начале хода персонажа добавляет [color=%positive%]5[/color] зарядов [color=%effect%]Ярости[/color] от навыка [color=%perk%]Ярость берсерка[/color]"
     }
     // FILE: mod_legends\hooks\items\accessory\ghoul_trophy_item.nut
     // context: ghoul_trophy_item.o.getTooltip.result.push().text
     {
         en = "Reduces the Resolve of any opponent engaged in melee by [color=%negative%]-3[/color]"
-        ru = ""
+        ru = "Снижает решимость любого противника в ближнем бою на [color=%negative%]-3[/color]"
     }
     // FILE: mod_legends\hooks\items\accessory\poison_item.nut
     // context: poison_item.o.create.m.Description
     {
         en = "A flask of poison used by goblins."
-        ru = ""
+        ru = "Фляга с ядом, которым пользуются гоблины."
     }
     // context: poison_item.o.getTooltip.result.extend().text
     {
         en = "Can be used to coat your weapons and arrowtips in Goblin Poison"
-        ru = ""
+        ru = "Можно использовать, чтобы покрыть оружие и наконечники стрел ядом гоблина"
     }
     // context: poison_item.o.getTooltip.result.push().text
     {
         en = "Cannot be refilled after battle, because the company has no one specializing in Alchemy"
-        ru = ""
+        ru = "Не пополняется после боя: в отряде нет специалиста по алхимии"
     }
     // context: poison_item.o.getTooltip.result.push().text
     {
         // text = "Costs [color=%negative%]" + this.m.AmmoCost + "[/color] Ammo to refill"
         mode = "pattern"
-        en = "Costs [color=%negative%]<this.m.AmmoCost>[/color] Ammo to refill"
-        ru = ""
+        en = "Costs [color=%negative%]<ammoCost:int>[/color] Ammo to refill"
+        ru = "Для пополнения требуется [color=%negative%]<ammoCost>[/color] ед. боеприпасов"
     }
     // context: poison_item.o.setAmmo.m.Name
     {
         en = "Goblin Poison"
-        ru = ""
+        ru = "Яд гоблина"
     }
     // context: poison_item.o.setAmmo.m.Name
     {
         en = "Goblin Poison (Used)"
-        ru = ""
+        ru = "Яд гоблина (использован)"
     }
     // context: poison_item.o.setAmmo.m.Description
     {
         en = "A spent poison vial."
-        ru = ""
+        ru = "Израсходованный флакон яда."
     }
     // FILE: mod_legends\hooks\items\accessory\special\arena_collar_item.nut
     // context: arena_collar_item.o.onEquip.skills.removeByID()
@@ -55056,836 +54978,836 @@ local pairs = [
     // context: spider_poison_item.o.create.m.Description
     {
         en = "A flask of oil laced with concentrated webknecht poison."
-        ru = ""
+        ru = "Фляга масла с примесью концентрированного яда сетеплёта."
     }
     // context: spider_poison_item.o.getTooltip.result.extend().text
     {
         en = "Can be used to coat your weapons and arrowtips in Webknecht Poison"
-        ru = ""
+        ru = "Можно использовать, чтобы покрыть оружие и наконечники стрел ядом сетеплёта"
     }
     // context: spider_poison_item.o.setAmmo.m.Name
     {
         en = "Poisoned Oil"
-        ru = ""
+        ru = "Отравленное масло"
     }
     // context: spider_poison_item.o.setAmmo.m.Name
     {
         en = "Poisoned Oil (Used)"
-        ru = ""
+        ru = "Отравленное масло (использовано)"
     }
     // context: spider_poison_item.o.setAmmo.m.Description
     {
         en = "A spent spider poison vial."
-        ru = ""
+        ru = "Израсходованный флакон паучьего яда."
     }
     // FILE: mod_legends\hooks\items\ammo\large_quiver_of_arrows.nut
     // context: large_quiver_of_arrows.o.getTooltip.result.push().text
     {
         // text = "[color=%negative%]" + this.m.StaminaModifier + "[/color] fatigue"
         mode = "pattern"
-        en = "[color=%negative%]<this.m.StaminaModifier>[/color] fatigue"
-        ru = ""
+        en = "[color=%negative%]<staminaModifier:int>[/color] fatigue"
+        ru = "[color=%negative%]<staminaModifier>[/color] выносливости"
     }
     // FILE: mod_legends\hooks\items\armor\legendary\ijirok_armor.nut
     // context: ijirok_armor.o.getTooltip.result.push().text
     {
         en = "Heals [color=%positive%]15[/color] hitpoints of the wearer each turn"
-        ru = ""
+        ru = "Восстанавливает [color=%positive%]15[/color] ОЗ владельца каждый ход"
     }
     // context: ijirok_armor.o.getTooltip.result.push().text
     {
         en = "Gain [color=%positive%]25%[/color] damage resistance from ranged and thrown attacks"
-        ru = ""
+        ru = "Получаете [color=%positive%]25%[/color] к сопротивлению урону от дальнобойных и метательных атак"
     }
     // context: ijirok_armor.o.getTooltip.result.push().text
     {
         en = "Receive [color=%negative%]50%[/color] more damage from burning attacks"
-        ru = ""
+        ru = "Получаете на [color=%negative%]50%[/color] больше урона от огненных атак"
     }
     // FILE: mod_legends\hooks\items\helmets\helmet.nut
     // context: helmet.o.getTooltip.result.push().text
     {
         // text = "Maximum Fatigue [color=%negative%]" + this.m.StaminaModifier + "[/color]"
         mode = "pattern"
-        en = "Maximum Fatigue [color=%negative%]<this.m.StaminaModifier>[/color]"
-        ru = ""
+        en = "Maximum Fatigue [color=%negative%]<staminaModifier:int>[/color]"
+        ru = "Максимальная выносливость [color=%negative%]<staminaModifier>[/color]"
     }
     // context: helmet.o.getTooltip.result.push().text
     {
         // text = "Vision [color=%negative%]" + this.m.Vision + "[/color]"
         mode = "pattern"
-        en = "Vision [color=%negative%]<this.m.Vision>[/color]"
-        ru = ""
+        en = "Vision [color=%negative%]<vision:int>[/color]"
+        ru = "Обзор [color=%negative%]<vision>[/color]"
     }
     // context: helmet.o.getTooltip.result.push().text
     {
         // text = "Vision [color=%positive%]" + this.m.Vision + "[/color]"
         mode = "pattern"
-        en = "Vision [color=%positive%]<this.m.Vision>[/color]"
-        ru = ""
+        en = "Vision [color=%positive%]<vision:int>[/color]"
+        ru = "Обзор [color=%positive%]<vision>[/color]"
     }
     // FILE: mod_legends\hooks\items\helmets\hunters_hat.nut
     // context: hunters_hat.o.create.m.Description
     {
         en = "A thick felt hat decorated with feathers as a hunter's trophy. Vision increased +1."
-        ru = ""
+        ru = "Плотная фетровая шляпа, украшенная перьями как охотничий трофей. Обзор увеличен на 1."
     }
     // FILE: mod_legends\hooks\items\helmets\jesters_hat.nut
     // context: jesters_hat.o.getTooltip.result.push().text
     {
         en = "Makes enemies much more likely to attack you"
-        ru = ""
+        ru = "Враги гораздо чаще будут атаковать вас"
     }
     // FILE: mod_legends\hooks\items\helmets\legendary\ijirok_helmet.nut
     // context: ijirok_helmet.o.getTooltip.result.push().text
     {
         en = "Heals [color=%positive%]10[/color] hitpoints of the wearer each turn"
-        ru = ""
+        ru = "Восстанавливает [color=%positive%]10[/color] ОЗ владельца каждый ход"
     }
     // context: ijirok_helmet.o.onTurnStart.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " heals for " + healthAdded + " points");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(actor)> heals for <healthAdded> points"
-        ru = ""
+        en = "<actor:str_tag> heals for <healthAdded:int> points"
+        ru = "<actor> восстанавливает <healthAdded> ОЗ"
     }
     // FILE: mod_legends\hooks\items\helmets\witchhunter_hat.nut
     // context: witchhunter_hat.o.getTooltip.result.push().text
     {
         en = "Wearer is not affected by night penalties"
-        ru = ""
+        ru = "На владельца не действуют ночные штрафы"
     }
     // FILE: mod_legends\hooks\items\item.nut
     // context: item.o.getTooltip.result.push().text
     {
         en = "Off Book Deal"
-        ru = ""
+        ru = "Неофициальная сделка"
     }
     // context: item.o.getRuneSigilTooltip
     {
         // return "This item is inscribed with a rune sigil, even though it shouldn't have been: please report this bug. Variant = " + this.getRuneVariant();
         mode = "pattern"
-        en = "This item is inscribed with a rune sigil, even though it shouldn't have been: please report this bug. Variant = <this.getRuneVariant()>"
-        ru = ""
+        en = "This item is inscribed with a rune sigil, even though it shouldn't have been: please report this bug. Variant = <variant:int>"
+        ru = "На этот предмет нанесена рунная сигила, хотя этого не должно было быть: пожалуйста, сообщите об этой ошибке. Вариант = <variant>"
     }
     // context: item.o.updateRuneSigilToken.m.Name
     {
         en = "Unknown Rune Sigil: Error"
-        ru = ""
+        ru = "Неизвестная рунная печать: Ошибка"
     }
     // context: item.o.updateRuneSigilToken.m.Description
     {
         en = "An inscribed rock that cannot be attached to a character's equipment."
-        ru = ""
+        ru = "Начертанный камень, который нельзя прикрепить к снаряжению персонажа."
     }
     // context: item.o.updateRuneSigil.m.Name
     {
         // this.m.Name =  this.m.Name + "[color=" + ::Const.UI.Color.RuneColor + "] (Runed)[/color]";
         mode = "pattern"
-        en = "<this.m.Name>[color=<::Const.UI.Color.RuneColor>] (Runed)[/color]"
-        ru = ""
+        en = "<name:str>[color=<color:word>] (Runed)[/color]"
+        ru = "<name>[color=<color>] (с рунами)[/color]"
     }
     // FILE: mod_legends\hooks\items\legend_helmets\helm\legend_helmet_skin_helm.nut
     // context: legend_helmet_skin_helm.o.getTooltip.result.push().text
     {
         en = "Regenerates itself by [color=%positive%]90[/color] points of durability each turn."
-        ru = ""
+        ru = "Восстанавливает каждый ход [color=%positive%]90[/color] ед. прочности."
     }
     // FILE: mod_legends\hooks\items\loot\golden_chalice_item.nut
     // context: golden_chalice_item.o.create.m.Description
     {
         en = "A drinking cup made from glinting gold. Should be worth a lot if you can find a buyer."
-        ru = ""
+        ru = "Кубок из поблёскивающего золота. Стоит немалых денег, если найдётся покупатель."
     }
     // FILE: mod_legends\hooks\items\loot\webbed_valuables_item.nut
     // context: webbed_valuables_item.o.create.m.Description
     {
         en = "Within the thick webs of webknechts sometimes valuables that once belonged to their unfortunate victims can be discovered - if one is brave enough to search through the sticky deathtraps."
-        ru = ""
+        ru = "В густой паутине сетеплётов порой можно найти ценности, когда-то принадлежавшие их несчастным жертвам, — если хватит смелости порыться в липких смертельных ловушках."
     }
     // FILE: mod_legends\hooks\items\misc\kraken_horn_plate_item.nut
     // context: kraken_horn_plate_item.o.create.m.Description
     {
         en = "Taken from the head of the legendary kraken, this large and hard horn plate is a trophy few in this world can claim."
-        ru = ""
+        ru = "Снятая с головы легендарного кракена, эта большая и твёрдая роговая пластина — трофей, которым могут похвастаться немногие в этом мире."
     }
     // FILE: mod_legends\hooks\items\misc\miracle_drug_item.nut
     // context: miracle_drug_item.o.create
     {
         en = "\n\nIritable and Headache will be treated instantly allowing the character to read again."
-        ru = ""
+        ru = "\n\nРаздражительность и головная боль будут вылечены мгновенно, и персонаж снова сможет читать."
     }
     // FILE: mod_legends\hooks\items\shields\ancient\coffin_shield.nut
     // context: coffin_shield.o.getTooltip.result.push().text
     {
         en = "Reduces any ranged damage taken by [color=%negative%]15%[/color]"
-        ru = ""
+        ru = "Снижает любой получаемый урон от дальнобойных атак на [color=%negative%]15%[/color]"
     }
     // FILE: mod_legends\hooks\items\shields\beasts\schrat_shield.nut
     // context: schrat_shield.o.create.m.Description
     {
         en = "The hardened bark from a schrat"
-        ru = ""
+        ru = "Затвердевшая кора лешего"
     }
     // FILE: mod_legends\hooks\items\shields\buckler_shield.nut
     // context: buckler_shield.o.getTooltip.tooltip.extend().text
     {
         // text = "Gain [color=%positive%]5% (" + (bonus != null ? bonus : 0) + ")[/color] of Initiative as Melee Defense"
         mode = "pattern"
-        en = "Gain [color=%positive%]5% (<bonus>)[/color] of Initiative as Melee Defense"
-        ru = ""
+        en = "Gain [color=%positive%]5% (<bonus:int>)[/color] of Initiative as Melee Defense"
+        ru = "Получаете [color=%positive%]5% (<bonus>)[/color] от инициативы в виде защиты в ближнем бою"
     }
     // context: buckler_shield.o.getTooltip.tooltip.extend().text
     {
         // text = "Gain [color=%positive%]5% (" + (bonus != null ? bonus : 0) + ")[/color] of Initiative as Melee Defense"
         mode = "pattern"
-        en = "Gain [color=%positive%]5% (<0>)[/color] of Initiative as Melee Defense"
-        ru = ""
+        en = "Gain [color=%positive%]5% (<bonus:val>)[/color] of Initiative as Melee Defense"
+        ru = "Получаете [color=%positive%]5% (<bonus>)[/color] от инициативы в виде защиты в ближнем бою"
     }
     // context: buckler_shield.o.getTooltip.tooltip.extend().text
     {
         // text = "Gain [color=%positive%]2.5% (" + (bonus != null ? ::Math.round(bonus / 2) : 0) + ")[/color] of Initiative as Ranged Defense"
         mode = "pattern"
-        en = "Gain [color=%positive%]2.5% (<::Math.round(bonus/2)>)[/color] of Initiative as Ranged Defense"
-        ru = ""
+        en = "Gain [color=%positive%]2.5% (<bonus:int>)[/color] of Initiative as Ranged Defense"
+        ru = "Получаете [color=%positive%]2.5% (<bonus>)[/color] от инициативы в виде защиты в дальнем бою"
     }
     // context: buckler_shield.o.getTooltip.tooltip.extend().text
     {
         // text = "Gain [color=%positive%]2.5% (" + (bonus != null ? ::Math.round(bonus / 2) : 0) + ")[/color] of Initiative as Ranged Defense"
         mode = "pattern"
-        en = "Gain [color=%positive%]2.5% (<0>)[/color] of Initiative as Ranged Defense"
-        ru = ""
+        en = "Gain [color=%positive%]2.5% (<bonus:val>)[/color] of Initiative as Ranged Defense"
+        ru = "Получаете [color=%positive%]2.5% (<bonus>)[/color] от инициативы в виде защиты в дальнем бою"
     }
     // context: buckler_shield.o.getTooltip.tooltip.extend().text
     {
         // text = "Gain [color=%positive%]5% (" + (bonus != null ? bonus : 0) + ")[/color] of Initiative as Block"
         mode = "pattern"
-        en = "Gain [color=%positive%]5% (<bonus>)[/color] of Initiative as Block"
-        ru = ""
+        en = "Gain [color=%positive%]5% (<bonus:int>)[/color] of Initiative as Block"
+        ru = "Получаете [color=%positive%]5% (<bonus>)[/color] от инициативы в виде блока"
     }
     // context: buckler_shield.o.getTooltip.tooltip.extend().text
     {
         // text = "Gain [color=%positive%]5% (" + (bonus != null ? bonus : 0) + ")[/color] of Initiative as Block"
         mode = "pattern"
-        en = "Gain [color=%positive%]5% (<0>)[/color] of Initiative as Block"
-        ru = ""
+        en = "Gain [color=%positive%]5% (<bonus:val>)[/color] of Initiative as Block"
+        ru = "Получаете [color=%positive%]5% (<bonus>)[/color] от инициативы в виде блока"
     }
     // FILE: mod_legends\hooks\items\shields\faction_kite_shield.nut
     // context: faction_kite_shield.o.getTooltip.result.push().text
     {
         en = "Reduces any ranged damage taken by [color=%negative%]30%[/color]"
-        ru = ""
+        ru = "Снижает любой получаемый урон от дальнобойных атак на [color=%negative%]30%[/color]"
     }
     // FILE: mod_legends\hooks\items\shields\legendary\gilders_embrace_shield.nut
     // context: gilders_embrace_shield.o.getTooltip.tooltip.extend().text
     {
         en = "Is indestructible"
-        ru = ""
+        ru = "Не поддаётся разрушению"
     }
     // context: gilders_embrace_shield.o.getTooltip.tooltip.extend().text
     {
         en = "Everyone striking this shield receives the 'Dazed' effect"
-        ru = ""
+        ru = "Каждый, кто нанесёт удар по этому щиту, получает эффект 'Выбит дух'"
     }
     // FILE: mod_legends\hooks\items\shields\named\named_lindwurm_shield.nut
     // context: named_lindwurm_shield.o.create.m.Description
     {
         en = "A sturdy wooden frame lays the base for a shimmering heap of rare Lindwurm scales to form a shield impenetrable."
-        ru = ""
+        ru = "Прочный деревянный каркас служит основой для переливающейся груды редкой чешуи линдвурма, образующей непробиваемый щит."
     }
     // context: named_lindwurm_shield.o.getTooltip.result.push().text
     {
         en = "Soaks the attacker in acid on getting hit."
-        ru = ""
+        ru = "При попадании обливает нападающего кислотой."
     }
     // FILE: mod_legends\hooks\items\shields\shield.nut
     // context: shield.o.getTooltip.result.push().text
     {
         en = "Block [color=%positive%]+%_block%[/color]"
-        ru = ""
+        ru = "Блок [color=%positive%]+%_block%[/color]"
     }
     // context: shield.o.getTooltip.result.push().text
     {
         en = "Damage of [color=%damage%]%_regularDamage%[/color] - [color=%damage%]%_regularDamageMax%[/color]"
-        ru = ""
+        ru = "Урон [color=%damage%]%_regularDamage%[/color] - [color=%damage%]%_regularDamageMax%[/color]"
     }
     // context: shield.o.getTooltip.result.push().text
     {
         en = "When scrapped, rune will be refunded"
-        ru = ""
+        ru = "При разборке руна будет возвращена"
     }
     // context: shield.o.getTooltip.result.push().text.::Legends.Text.inlineIcons()
     {
         // text = skill.getName() + (skill.isActive() ? " (" + skill.m.ActionPointCost + ::Legends.Text.inlineIcons("action_points") + ", " + skill.m.FatigueCost + ::Legends.Text.inlineIcons("fatigue") + ")" : "")
         mode = "pattern"
-        en = "<skill.getName()> (<skill.m.ActionPointCost + ::Legends.Text.inlineIcons(action_points)>, <skill.m.FatigueCost + ::Legends.Text.inlineIcons(fatigue)>)"
-        ru = ""
+        en = "<skill:str> (<ap:str>, <fatigue:str>)"
+        ru = "<skill:t> (<ap>, <fatigue>)"
     }
     // FILE: mod_legends\hooks\items\special\fountain_of_youth_item.nut
     // context: fountain_of_youth_item.o.getTooltip.result.push().text
     {
         en = "Will remove all temporary, permanent and prosthetic injuries, as well as the Old, Addicted, Exhausted and Hangover traits and status effects."
-        ru = ""
+        ru = "Снимет все временные, постоянные и протезные травмы, а также черты и эффекты состояния 'Старость', 'Зависимость', 'Измотанность' и 'Похмелье'."
     }
     // FILE: mod_legends\hooks\items\special\golden_goose_item.nut
     // context: golden_goose_item.o.getTooltip.result[index].text
     {
         // text = "Generates [color=%positive%]" + ::Legends.Items.Effects.GoldenGooseGoldPerDay + "[/color] crowns daily."
         mode = "pattern"
-        en = "Generates [color=%positive%]<::Legends.Items.Effects.GoldenGooseGoldPerDay>[/color] crowns daily."
-        ru = ""
+        en = "Generates [color=%positive%]<gold:int>[/color] crowns daily."
+        ru = "Ежедневно приносит [color=%positive%]<gold>[/color] крон."
     }
     // FILE: mod_legends\hooks\items\supplies\beer_item.nut
     // context: beer_item.o.create.m.Description
     {
         en = "Provisions. This fermented hop or barley drink is more durable and safer to drink than plain water.  Can either be consumed as provisions or drunk in battle"
-        ru = ""
+        ru = "Провиант. Этот напиток из сброженного хмеля или ячменя хранится дольше и безопаснее простой воды. Его можно употреблять как провиант или выпить в бою"
     }
     // FILE: mod_legends\hooks\items\supplies\cured_rations_item.nut
     // context: cured_rations_item.o.create.m.Description
     {
         en = "Provisions. These rations consist of assorted, well cured meats and vegetables that are sealed in small boxes. The ideal provision to take with you on long journeys and expeditions."
-        ru = ""
+        ru = "Провиант. Эти припасы состоят из разнообразного хорошо заготовленного мяса и овощей, упакованных в небольшие коробки. Идеальный провиант для долгих путешествий и экспедиций."
     }
     // FILE: mod_legends\hooks\items\supplies\cured_venison_item.nut
     // context: cured_venison_item.o.create.m.Description
     {
         en = "Provisions. A cured chunk of venison preserved by salt. Fine food for a travelling sellsword."
-        ru = ""
+        ru = "Провиант. Кусок оленины, просоленный для сохранности. Отличная еда для странствующего наёмника."
     }
     // FILE: mod_legends\hooks\items\supplies\dates_item.nut
     // context: dates_item.o.create.m.Name
     {
         en = "Dried Dates"
-        ru = ""
+        ru = "Сушёные финики"
     }
     // context: dates_item.o.create.m.Description
     {
         en = "Provisions. Dried dates are common in the south. These sweet, dried fruits are high energy and well preserved. They are dried to preserve them longer."
-        ru = ""
+        ru = "Провиант. Сушёные финики распространены на юге. Эти сладкие сушёные плоды сытны и хорошо хранятся. Их сушат, чтобы сохранить дольше."
     }
     // FILE: mod_legends\hooks\items\supplies\dried_fish_item.nut
     // context: dried_fish_item.o.create.m.Description
     {
         en = "Provisions. Fish is a common and filling food in coastal regions. It is dried to preserve it."
-        ru = ""
+        ru = "Провиант. Рыба — распространённая и сытная еда в прибрежных областях. Её сушат для сохранности."
     }
     // FILE: mod_legends\hooks\items\supplies\dried_fruits_item.nut
     // context: dried_fruits_item.o.create.m.Description
     {
         en = "Provisions. Fruits from orchards are both tasty and nutritious. They are dried to preserve them longer."
-        ru = ""
+        ru = "Провиант. Фрукты из садов вкусны и питательны. Их сушат, чтобы они хранились дольше."
     }
     // FILE: mod_legends\hooks\items\supplies\dried_lamb_item.nut
     // context: dried_lamb_item.o.create.m.Description
     {
         en = "Provisions. Dried Lamb is a specialty and a highly sought-after food in the south. A real treat for any hungry mercenary."
-        ru = ""
+        ru = "Провиант. Вяленая баранина — деликатес и весьма востребованная еда на юге. Настоящее угощение для любого голодного наёмника."
     }
     // FILE: mod_legends\hooks\items\supplies\fermented_unhold_heart_item.nut
     // context: fermented_unhold_heart_item.o.create.m.Description
     {
         en = "Provisions. Once a delicacy for barbarian kings of the north who wished to embolden their virility, fermented unhold heart tastes distinctively awful."
-        ru = ""
+        ru = "Провиант. Некогда деликатес для северных варварских королей, желавших укрепить мужскую силу, квашеное сердце тролля имеет отчётливо отвратительный вкус."
     }
     // FILE: mod_legends\hooks\items\supplies\ground_grains_item.nut
     // context: ground_grains_item.o.create.m.Description
     {
         en = "Provisions. Various kinds of grounded grain that will be cooked up with water or milk for a daily meal. It is satiating but tasteless."
-        ru = ""
+        ru = "Провиант. Разные виды молотого зерна, которые варят с водой или молоком для ежедневной трапезы. Сытно, но безвкусно."
     }
     // FILE: mod_legends\hooks\items\supplies\mead_item.nut
     // context: mead_item.o.create.m.Description
     {
         en = "Provisions. An alcoholic beverage made from honey. Both durable and tasty. Can be drunk in battle to grant +9% resolve, melee and ranged skill. At the expense of -36% initiative and -18% melee defense and ranged defense, the effect lasts for three turns. Will be used as provisions while travelling if left in the company stash."
-        ru = ""
+        ru = "Провиант. Алкогольный напиток из мёда. Долго хранится и вкусен. Можно выпить в бою, чтобы получить +9% к решимости, навыку ближнего боя и навыку дальнего боя. Ценой -36% к инициативе и -18% к защите в ближнем и дальнем бою; эффект длится три хода. Будет использоваться как провиант в пути, если оставить его в обозе отряда."
     }
     // FILE: mod_legends\hooks\items\supplies\pickled_mushrooms_item.nut
     // context: pickled_mushrooms_item.o.create.m.Description
     {
         en = "Provisions. Swampy regions offer little food, but pickled mushrooms are a favoured provision for travelers in these areas."
-        ru = ""
+        ru = "Провиант. В болотистых краях мало еды, но маринованные грибы — излюбленный провиант путешественников в этих местах."
     }
     // FILE: mod_legends\hooks\items\supplies\preserved_mead_item.nut
     // context: preserved_mead_item.o.create.m.Description
     {
         en = "Provisions. This ashen liquid has small sparkles of silver swirrling about. The taste is off, but it hardly ever spoils. Can be drunk in battle to grant +9% resolve, melee and ranged skill in exchange for -36% initiative, and -18% melee defense and ranged defense. The effect lasts for three turns."
-        ru = ""
+        ru = "Провиант. В этой пепельной жидкости кружатся серебристые искорки. Вкус странный, но она почти никогда не портится. Можно выпить в бою, чтобы получить +9% к решимости, навыку ближнего боя и навыку дальнего боя, ценой -36% к инициативе и -18% к защите в ближнем и дальнем бою. Эффект длится три хода."
     }
     // FILE: mod_legends\hooks\items\supplies\rice_item.nut
     // context: rice_item.o.create.m.Description
     {
         en = "Provisions. Rice is cheap and readily available in the south. Spiced up with various herbs it becomes a tasty dish."
-        ru = ""
+        ru = "Провиант. Рис на юге дёшев и в изобилии. Приправленный разными травами, он превращается в вкусное блюдо."
     }
     // FILE: mod_legends\hooks\items\supplies\roots_and_berries_item.nut
     // context: roots_and_berries_item.o.create.m.Name
     {
         en = "Dried Roots and Berries"
-        ru = ""
+        ru = "Сушёные коренья и ягоды"
     }
     // context: roots_and_berries_item.o.create.m.Description
     {
         en = "Provisions. Dried roots and berries are not the most exciting of rations but easy to come by and durable."
-        ru = ""
+        ru = "Провиант. Сушёные коренья и ягоды — не самый заманчивый паёк, зато их легко добыть, и они долго хранятся."
     }
     // FILE: mod_legends\hooks\items\supplies\smoked_ham_item.nut
     // context: smoked_ham_item.o.create.m.Description
     {
         en = "Provisions. There are many ways to preserve food. This piece of ham has been treated in a smoking hut."
-        ru = ""
+        ru = "Провиант. Есть много способов сохранить еду. Этот окорок был обработан в коптильне."
     }
     // FILE: mod_legends\hooks\items\supplies\strange_meat_item.nut
     // context: strange_meat_item.o.create.m.Description
     {
         en = "Provisions. Meat of indefinable origin. Eating this may seem risky, but is preferable to starving."
-        ru = ""
+        ru = "Провиант. Мясо неопределённого происхождения. Есть его может показаться рискованным, но это лучше, чем голодать."
     }
     // FILE: mod_legends\hooks\items\supplies\wine_item.nut
     // context: wine_item.o.create.m.Description
     {
         en = "Provisions. Wine made from squashed and fermented grapes. Both elaborate to produce and expensive to buy. Can be drunk in battle to gain +6% resolve, melee and ranged skill, at the expense of -12% initiative, melee and ranged defense. Will be used as provisions if left in the company stash"
-        ru = ""
+        ru = "Провиант. Вино из отжатого и перебродившего винограда. Сложно в производстве и дорого стоит. Можно выпить в бою, чтобы получить +6% к решимости, навыку ближнего боя и навыку дальнего боя, ценой -12% к инициативе, защите в ближнем и дальнем бою. Будет использоваться как провиант, если оставить его в обозе отряда."
     }
     // FILE: mod_legends\hooks\items\tools\acid_flask_item.nut
     // context: acid_flask_item.o.create.m.Description
     {
         en = "A flask filled with the concentrate of a Lindwurm's acidic blood. It is highly corrosive to many materials and burns through armor quickly. Can be thrown at short ranges. If the company has Alchemy Tools, this item is refilled after each battle, consuming 30 ammunition per use."
-        ru = ""
+        ru = "Колба, наполненная концентратом кислотной крови линдвурма. Она сильно разъедает многие материалы и быстро прожигает броню. Можно бросать на короткие расстояния. Если в отряде есть алхимические инструменты, предмет пополняется после каждого боя, расходуя 30 боеприпасов за применение."
     }
     // context: acid_flask_item.o.getTooltip.result.extend().text
     {
         en = "Worn in Offhand"
-        ru = ""
+        ru = "Носится во второй руке"
     }
     // context: acid_flask_item.o.getTooltip.result.extend().text
     {
         // text = "Range of [color=%positive%]" + this.m.RangeMax + "[/color] tiles"
         mode = "pattern"
-        en = "Range of [color=%positive%]<this.m.RangeMax>[/color] tiles"
-        ru = ""
+        en = "Range of [color=%positive%]<rangeMax:int>[/color] tiles"
+        ru = "Дальность [color=%positive%]<rangeMax>[/color] клеток"
     }
     // context: acid_flask_item.o.getTooltip.result.extend().text
     {
         en = "Reduces the target's armor by [color=%damage%]20%[/color] each turn for 3 turns"
-        ru = ""
+        ru = "Снижает броню цели на [color=%damage%]20%[/color] каждый ход в течение 3 ходов"
     }
     // context: acid_flask_item.o.getTooltip.result.extend().text
     {
         en = "Has a [color=%damage%]33%[/color] chance to hit bystanders at the same or lower height level as well"
-        ru = ""
+        ru = "Имеет [color=%damage%]33%[/color] шанс также задеть окружающих на той же или более низкой высоте."
     }
     // context: acid_flask_item.o.setAmmo.m.Name
     {
         en = "Acid Flask"
-        ru = ""
+        ru = "Кислотная колба"
     }
     // context: acid_flask_item.o.setAmmo.m.Name
     {
         en = "Acid Flask (Used)"
-        ru = ""
+        ru = "Кислотная колба (использована)"
     }
     // context: acid_flask_item.o.setAmmo.m.Description
     {
         en = "A spent and shattered flask. If the company has \"Alchemy Tools\", this item is refilled after each battle, consuming 30 ammunition per use."
-        ru = ""
+        ru = "Израсходованная и разбитая колба. Если в отряде есть 'Алхимические инструменты', предмет пополняется после каждого боя, расходуя 30 боеприпасов за применение."
     }
     // FILE: mod_legends\hooks\items\tools\daze_bomb_item.nut
     // context: daze_bomb_item.o.create.m.Description
     {
         en = "A throwable pot filled with mysterious powders that react violently on impact to create a bright flash and loud bang. Will daze anyone close by. If the company has Alchemy Tools, this item is refilled after each battle, consuming 30 ammunition per use."
-        ru = ""
+        ru = "Метательный горшок, наполненный таинственными порошками, которые бурно реагируют при ударе, создавая яркую вспышку и громкий хлопок. Выбьет дух у всех поблизости. Если в отряде есть алхимические инструменты, предмет пополняется после каждого боя, расходуя 30 боеприпасов за применение."
     }
     // context: daze_bomb_item.o.getTooltip.result.extend().text
     {
         en = "Will give up to [color=%damage%]7[/color] targets the Dazed status effect for 2 turns"
-        ru = ""
+        ru = "Даёт до [color=%damage%]7[/color] целям эффект состояния 'Выбит дух' на 2 хода"
     }
     // context: daze_bomb_item.o.getTooltip.result.push().text
     {
         en = "Cannot be refilled after battle, because the company has no one specializing in Petardry"
-        ru = ""
+        ru = "Не пополняется после боя: в отряде нет специалиста по пиротехнике"
     }
     // context: daze_bomb_item.o.setAmmo.m.Name
     {
         en = "Flash Pot"
-        ru = ""
+        ru = "Слепящий горшок"
     }
     // context: daze_bomb_item.o.setAmmo.m.Name
     {
         en = "Flash Pot (Used)"
-        ru = ""
+        ru = "Слепящий горшок (использован)"
     }
     // context: daze_bomb_item.o.setAmmo.m.Description
     {
         en = "A spent and shattered pot. If the company has \"Alchemy Tools\", this item is refilled after each battle, consuming 30 ammunition per use."
-        ru = ""
+        ru = "Израсходованный и разбитый горшок. Если в отряде есть 'Алхимические инструменты', предмет пополняется после каждого боя, расходуя 30 боеприпасов за применение."
     }
     // FILE: mod_legends\hooks\items\tools\fire_bomb_item.nut
     // context: fire_bomb_item.o.create.m.Description
     {
         en = "A pot filled with highly flammable liquid that will set an area ablaze with fire when thrown. If the company has Alchemy Tools, this item is refilled after each battle, consuming 30 ammunition per use."
-        ru = ""
+        ru = "Горшок, наполненный легковоспламеняющейся жидкостью: при броске поджигает область огнём. Если в отряде есть алхимические инструменты, предмет пополняется после каждого боя, расходуя 30 боеприпасов за применение."
     }
     // context: fire_bomb_item.o.getTooltip.result.extend().text
     {
         en = "Will set [color=%damage%]7[/color] tiles ablaze with burning fire for 2 rounds"
-        ru = ""
+        ru = "Подожжёт [color=%damage%]7[/color] клеток огнём на 2 раунда."
     }
     // context: fire_bomb_item.o.setAmmo.m.Name
     {
         en = "Fire Pot"
-        ru = ""
+        ru = "Огненный горшок"
     }
     // context: fire_bomb_item.o.setAmmo.m.Name
     {
         en = "Fire Pot (Used)"
-        ru = ""
+        ru = "Огненный горшок (использован)"
     }
     // FILE: mod_legends\hooks\items\tools\holy_water_item.nut
     // context: holy_water_item.o.create.m.Description
     {
         en = "A flask filled with water blessed by a man of the gods. Can be thrown at short ranges. If the company has Alchemy Tools, this item is refilled after each battle, consuming 30 ammunition per use."
-        ru = ""
+        ru = "Фляга с водой, освящённой служителем богов. Можно бросать на короткие расстояния. Если в отряде есть алхимические инструменты, предмет пополняется после каждого боя, расходуя 30 боеприпасов за применение."
     }
     // context: holy_water_item.o.getTooltip.result.extend().text
     {
         en = "Damage of [color=%damage%]20[/color] for [color=%damage%]3[/color] turns to any undead target hit"
-        ru = ""
+        ru = "Наносит [color=%damage%]20[/color] урона каждый ход в течение [color=%damage%]3[/color] ходов любой задетой нежити"
     }
     // context: holy_water_item.o.getTooltip.result.extend().text
     {
         en = "[color=%damage%]100%[/color] of damage ignores armor"
-        ru = ""
+        ru = "[color=%damage%]100%[/color] урона игнорирует броню"
     }
     // context: holy_water_item.o.getTooltip.result.extend().text
     {
         // text = "Will remove [color=%status%]Battle Forged[/color] from Wichts"
         mode = "pattern"
         en = "Will remove [color=%status%]Battle Forged[/color] from Wichts"
-        ru = ""
+        ru = "Снимает [color=%status%]Закалённость в бою[/color] с вихтов."
     }
     // context: holy_water_item.o.setAmmo.m.Name
     {
         en = "Holy Water"
-        ru = ""
+        ru = "Святая вода"
     }
     // context: holy_water_item.o.setAmmo.m.Name
     {
         en = "Holy Water (Used)"
-        ru = ""
+        ru = "Святая вода (использована)"
     }
     // context: holy_water_item.o.setAmmo.m.Description
     {
         en = "A spent and shattered flask of holy water. If the company has \"Alchemy Tools\", this item is refilled after each battle, consuming 30 ammunition per use."
-        ru = ""
+        ru = "Израсходованная и разбитая фляга святой воды. Если в отряде есть 'Алхимические инструменты', предмет пополняется после каждого боя, расходуя 30 боеприпасов за применение."
     }
     // FILE: mod_legends\hooks\items\tools\reinforced_throwing_net.nut
     // context: reinforced_throwing_net.o.getTooltip.result.push().text
     {
         en = "Doesn't prevent Double Gripping or unarmed followups"
-        ru = ""
+        ru = "Не мешает 'Двойному хвату' и добивающим атакам без оружия"
     }
     // context: reinforced_throwing_net.o.getTooltip.result.push().text
     {
         en = "[color=%negative%]Is broken and useless[/color]"
-        ru = ""
+        ru = "[color=%negative%]Порвана и бесполезна[/color]"
     }
     // context: reinforced_throwing_net.o.getTooltip.result.push().text
     {
         // text = "Requires " + this.getAmmoCost() + " Ammo to repair after battle"
         mode = "pattern"
-        en = "Requires <this.getAmmoCost()> Ammo to repair after battle"
-        ru = ""
+        en = "Requires <ammoCost:int> Ammo to repair after battle"
+        ru = "Для ремонта после боя требуется <ammoCost> боеприпасов"
     }
     // context: reinforced_throwing_net.o.updateAmmo.m.Name
     {
         en = "Reinforced Throwing Net"
-        ru = ""
+        ru = "Усиленная метательная сеть"
     }
     // context: reinforced_throwing_net.o.updateAmmo.m.Name
     {
         en = "Broken Throwing Net"
-        ru = ""
+        ru = "Порванная метательная сеть"
     }
     // context: reinforced_throwing_net.o.updateAmmo.m.Description
     {
         en = "A broken net that may be repaired if you have the supplies, or sold for scrap."
-        ru = ""
+        ru = "Порванная сеть, которую можно починить при наличии припасов или продать на утиль."
     }
     // FILE: mod_legends\hooks\items\tools\smoke_bomb_item.nut
     // context: smoke_bomb_item.o.create.m.Description
     {
         en = "A small pot that quickly creates a dense smoke cloud when broken on the ground. Useful for covering movement. If the company has Alchemy Tools, this item is refilled after each battle, consuming 30 ammunition per use."
-        ru = ""
+        ru = "Небольшой горшок, который при разбивании о землю быстро создаёт густое облако дыма. Полезен для прикрытия передвижения. Если в отряде есть алхимические инструменты, предмет пополняется после каждого боя, расходуя 30 боеприпасов за применение."
     }
     // context: smoke_bomb_item.o.getTooltip.result.extend().text
     {
         en = "Covers [color=%damage%]7[/color] tiles in smoke for one round, allowing anyone inside to move freely and ignore zones of control"
-        ru = ""
+        ru = "Заволакивает дымом [color=%damage%]7[/color] клеток на один раунд, позволяя всем внутри свободно двигаться и игнорировать зоны контроля"
     }
     // context: smoke_bomb_item.o.setAmmo.m.Name
     {
         en = "Smoke Pot"
-        ru = ""
+        ru = "Дымовой горшок"
     }
     // context: smoke_bomb_item.o.setAmmo.m.Name
     {
         en = "Smoke Pot (Used)"
-        ru = ""
+        ru = "Дымовой горшок (использован)"
     }
     // FILE: mod_legends\hooks\items\tools\throwing_net.nut
     // context: throwing_net.o.updateAmmo.m.Name
     {
         en = "Throwing Net"
-        ru = ""
+        ru = "Метательная сеть"
     }
     // FILE: mod_legends\hooks\items\trade\copper_ingots_item.nut
     // context: copper_ingots_item.o.create.m.Description
     {
         en = "Copper smolten and cast into ingots for easy transportation. Used together with Tin to make Bronze."
-        ru = ""
+        ru = "Медь, переплавленная и отлитая в слитки для удобной перевозки. Используется вместе с оловом для получения бронзы."
     }
     // FILE: mod_legends\hooks\items\trade\dies_item.nut
     // context: dies_item.o.create.m.Description
     {
         en = "Valuable dyes made from various plants or minerals. Could be used to make other things. Traders will pay good coin for this."
-        ru = ""
+        ru = "Ценные красители из различных растений или минералов. Могут пригодиться для изготовления других вещей. Торговцы хорошо заплатят за это."
     }
     // FILE: mod_legends\hooks\items\trade\trading_good_item.nut
     // context: trading_good_item.o.getTooltip.result.push().text
     {
         en = "Crafted %craftHistory%"
-        ru = ""
+        ru = "Изготовлено %craftHistory%"
     }
     // context: trading_good_item.o.getTooltip.result.push().param
     {
         // ["craftHistory", this.m.CraftedPrice > 0 ? "for [img]gfx/ui/tooltips/money.png[/img]" + this.m.CraftedPrice : " in camp"] // Assumes that 0 crafted price means it was crafted in camp instead of at a settlement taxidermist
         mode = "pattern"
-        en = "for [img]gfx/ui/tooltips/money.png[/img]<this.m.CraftedPrice>"
-        ru = ""
+        en = "for [img]gfx/ui/tooltips/money.png[/img]<price:int>"
+        ru = "за [img]gfx/ui/tooltips/money.png[/img]<price>"
     }
     // context: trading_good_item.o.getTooltip.result.push().param
     {
         // ["craftHistory", this.m.CraftedPrice > 0 ? "for [img]gfx/ui/tooltips/money.png[/img]" + this.m.CraftedPrice : " in camp"] // Assumes that 0 crafted price means it was crafted in camp instead of at a settlement taxidermist
         en = " in camp"
-        ru = ""
+        ru = "в лагере"
     }
     // FILE: mod_legends\hooks\items\weapons\barbarians\blunt_cleaver.nut
     // context: blunt_cleaver.o.create.m.Description
     {
         en = "This cleaver is heavy and blunt, but can still cause terrible wounds."
-        ru = ""
+        ru = "Этот тесак тяжёл и затуплен, но всё ещё способен наносить ужасные раны."
     }
     // FILE: mod_legends\hooks\items\weapons\barbarians\drum_item.nut
     // context: drum_item.o.create.m.Name
     {
         en = "Barbarian Drum"
-        ru = ""
+        ru = "Варварский барабан"
     }
     // context: drum_item.o.create.m.Description
     {
         en = "A barbarian instrument, can produce inspiring rhythms if you have the skill. The drum sticks make weak maces in a pinch."
-        ru = ""
+        ru = "Варварский инструмент, способный задавать вдохновляющий ритм, если умеете играть. В крайности барабанные палочки сойдут за слабые булавы."
     }
     // context: drum_item.o.create.m.Categories
     {
         en = "Musical Instrument, Two-Handed"
-        ru = ""
+        ru = "Музыкальный инструмент, двуручный"
     }
     // FILE: mod_legends\hooks\items\weapons\barbarians\heavy_javelin.nut
     // context: heavy_javelin.o.create.m.Categories
     {
         en = "Throwing Weapon/Spear, One-Handed"
-        ru = ""
+        ru = "Метательное оружие/Копьё, одноручное"
     }
     // FILE: mod_legends\hooks\items\weapons\barbarians\heavy_throwing_axe.nut
     // context: heavy_throwing_axe.o.create.m.Categories
     {
         en = "Throwing Weapon/Axe, One-Handed"
-        ru = ""
+        ru = "Метательное оружие/Топор, одноручный"
     }
     // FILE: mod_legends\hooks\items\weapons\exesword.nut
     // context: exesword.o.create.m.Categories
     {
         en = "Cleaver, Two-Handed"
-        ru = ""
+        ru = "Тесак, двуручный"
     }
     // FILE: mod_legends\hooks\items\weapons\greatsword.nut
     // context: greatsword.o.create.m.Description
     {
         en = "A long two-handed greatsword as good for crushing as for cutting, it has a good balance between the lighter longsword and heavier zweihander."
-        ru = ""
+        ru = "Длинный двуручный меч, одинаково хороший для сокрушения и рубки; он удачно уравновешивает более лёгкий длинный меч и более тяжёлый цвайхендер."
     }
     // FILE: mod_legends\hooks\items\weapons\greenskins\goblin_crossbow.nut
     // context: goblin_crossbow.o.create.m.Description
     {
         en = "A large and heavy crossbow with menacing spikes in front. More like a miniature ballista, it shoots stakes with enough force to knock back a target hit. Very effective against vampires."
-        ru = ""
+        ru = "Большой и тяжёлый арбалет с грозными шипами впереди. Скорее миниатюрная баллиста, чем арбалет, он стреляет кольями с силой, достаточной, чтобы отбросить поражённую цель. Очень эффективен против вампиров."
     }
     // context: goblin_crossbow.o.getTooltip.result.push().text
     {
         en = "Deals extra damage to vampires"
-        ru = ""
+        ru = "Наносит дополнительный урон вампирам"
     }
     // context: goblin_crossbow.o.addSkill._skill.m.Name
     {
         en = "Shoot Stake"
-        ru = ""
+        ru = "Выстрелить колом"
     }
     // FILE: mod_legends\hooks\items\weapons\greenskins\goblin_spear.nut
     // context: goblin_spear.o.create.m.Description
     {
         en = "A long shaft with a sharp metal blade at the top."
-        ru = ""
+        ru = "Длинное древко с острым металлическим лезвием на конце."
     }
     // FILE: mod_legends\hooks\items\weapons\greenskins\goblin_staff.nut
     // context: goblin_staff.o.create.m.Categories
     {
         en = "Staff, Two-Handed"
-        ru = ""
+        ru = "Посох, двуручный"
     }
     // context: goblin_staff.o.create.m.Description
     {
         en = "A gnarly staff carved from old and hard wood, adorned with bones and feathers. Can give a good wack."
-        ru = ""
+        ru = "Корявый посох из старого твёрдого дерева, украшенный костями и перьями. Им можно знатно огреть."
     }
     // FILE: mod_legends\hooks\items\weapons\legendary\lightbringer_sword.nut
     // context: lightbringer_sword.o.getTooltip.result.push().text
     {
         en = "Any successful attack will spawn lightning, which inflicts an additional [color=%damage%]10[/color] - [color=%damage%]20[/color] damage that ignores armor and chains to up to three targets"
-        ru = ""
+        ru = "Любая успешная атака вызывает молнию, которая наносит дополнительно [color=%damage%]10[/color] - [color=%damage%]20[/color] урона, игнорирующего броню, и перескакивает на до трёх целей."
     }
     // FILE: mod_legends\hooks\items\weapons\longsword.nut
     // context: longsword.o.create.m.Description
     {
         en = "A long, versatile two-handed blade that is both smaller and lighter than its cousins, but can be just as effective in skilled hands."
-        ru = ""
+        ru = "Длинный, универсальный двуручный клинок: он меньше и легче своих собратьев, но в умелых руках столь же эффективен."
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_axe.nut
     // context: named_axe.o.m.EffectTooltip.Text
     {
         en = "%[/color] Damage to Head"
-        ru = ""
+        ru = "%[/color] к урону по голове"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_battle_whip.nut
     // context: named_battle_whip.o.m.EffectTooltip.Text
     {
         en = "%[/color] to apply "
-        ru = ""
+        ru = "%[/color] наложить "
     }
     // context: named_battle_whip.o.m.EffectTooltip.Text
     {
         // Text = @(_item)"[color=%positive%]+" + _item.m.EffectChanceOrBonus + "%[/color] to apply "+ (_item.m.PossibleEffectIdx == 0 ? "Bleeding" : "Parried") + " to the Target on Hit" + ::Legends.Items.Named.getRangeOfSpecialEffect(_item),
         mode = "pattern"
-        en = "Bleeding to the Target on Hit<::Legends.Items.Named.getRangeOfSpecialEffect(_item)>"
-        ru = ""
+        en = "Bleeding to the Target on Hit<range:str>"
+        ru = "Кровотечение на цель при попадании<range>"
     }
     // context: named_battle_whip.o.m.EffectTooltip.Text
     {
         // Text = @(_item)"[color=%positive%]+" + _item.m.EffectChanceOrBonus + "%[/color] to apply "+ (_item.m.PossibleEffectIdx == 0 ? "Bleeding" : "Parried") + " to the Target on Hit" + ::Legends.Items.Named.getRangeOfSpecialEffect(_item),
         mode = "pattern"
-        en = "Parried to the Target on Hit<::Legends.Items.Named.getRangeOfSpecialEffect(_item)>"
-        ru = ""
+        en = "Parried to the Target on Hit<range:str>"
+        ru = "состояние 'Парирована' на цель при попадании<range>"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_crossbow.nut
     // context: named_crossbow.o.getTooltip.result.push().text
     {
         en = "[color=%negative%]Must be reloaded before firing again[/color]"
-        ru = ""
+        ru = "[color=%negative%]Перед следующим выстрелом нужно перезарядить[/color]"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_estoc.nut
     // context: named_estoc.o.m.EffectTooltip.Text
     {
         en = "%[/color] Initiative"
-        ru = ""
+        ru = "%[/color] к инициативе"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_flail.nut
     // context: named_flail.o.m.EffectTooltip.Text
     {
         en = "[color=%positive%]100%[/color] chance to Daze a target on a hit to the head"
-        ru = ""
+        ru = "[color=%positive%]100%[/color] шанс выбить дух у цели при попадании в голову"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_goblin_falchion.nut
     // context: named_goblin_falchion.o.m.EffectTooltip.Text
     {
         en = "[/color] Block"
-        ru = ""
+        ru = "[/color] к блоку"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_goblin_spear.nut
     // context: named_goblin_spear.o.create.m.Description
     {
         en = "A masterfully crafted goblin glaive. Accurate, fast and deadly in the hands of any skilled fighter."
-        ru = ""
+        ru = "Искусно сработанная гоблинская глефа. Точная, быстрая и смертоносная в руках любого умелого бойца."
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_polehammer.nut
     // context: named_polehammer.o.m.EffectTooltip.Text
     {
         en = "%[/color] Stun Chance"
-        ru = ""
+        ru = "%[/color] к шансу оглушения"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_polemace.nut
     // context: named_polemace.o.m.EffectTooltip.Text
     {
         en = "%[/color] Stagger Chance"
-        ru = ""
+        ru = "%[/color] к шансу пошатнуть"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_shamshir.nut
     // context: named_shamshir.o.m.EffectTooltip.Text
     {
         en = "%[/color] Lowered Injury Threshold"
-        ru = ""
+        ru = "%[/color] к снижению порога нанесения травм"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_spetum.nut
     // context: named_spetum.o.onEquip.::Legends.Actives.grant()._skill.m.BaseAttackName
     {
         en = "Prong"
-        ru = ""
+        ru = "Рожон"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_three_headed_flail.nut
     // context: named_three_headed_flail.o.create.m.Description
     {
         en = "An very rare weapon built from valuable and strong materials. Despite its ceremonial look it makes for a terrifying tool of destruction."
-        ru = ""
+        ru = "Очень редкое оружие, созданное из ценных и прочных материалов. Несмотря на церемониальный вид, это грозное орудие уничтожения."
     }
     // FILE: mod_legends\hooks\items\weapons\oriental\nomad_sling.nut
     // context: nomad_sling.o.create.m.Description
     {
         en = "A leather sling on a metal-reinforced staff, used to hurl stones at the enemy. It features a bigger pouch for heavier rocks, but trades off precision for damage and range. With rocks abundant everywhere it will never run out of ammunition."
-        ru = ""
+        ru = "Кожаная праща на укреплённом металлом посохе для метания камней во врага. У неё более вместительный карман для тяжёлых камней, но точность принесена в жертву урону и дальности. Поскольку камней вокруг в избытке, боеприпасы у неё никогда не закончатся."
     }
     // FILE: mod_legends\hooks\items\weapons\staff_sling.nut
     // context: staff_sling.o.create.m.Description
     {
         en = "A simple leather sling on a staff, used to hurl stones at the enemy. It features a bigger pouch for heavier rocks, but trades off precision for damage and range. With rocks being everywhere it will never run out of ammunition."
-        ru = ""
+        ru = "Простая кожаная праща на посохе для метания камней во врага. У неё более вместительный карман для тяжёлых камней, но точность принесена в жертву урону и дальности. А камней вокруг сколько угодно, так что боеприпасы у неё никогда не кончатся."
     }
     // FILE: mod_legends\hooks\items\weapons\throwing_spear.nut
     // context: throwing_spear.o.create.m.Description
     {
         en = "Lighter than a common spear, but heavier than a javelin, this weapon is intended to be thrown over short distances. The tip will bend on impact, potentially rendering shields unusable. Can be used against unshielded opponents as well for great effect."
-        ru = ""
+        ru = "Более лёгкое, чем обычное копьё, но более тяжёлое, чем дротик, это оружие рассчитано на бросок с короткой дистанции. При попадании наконечник гнётся, грозя сделать щиты бесполезными. Его также можно с большим успехом применять против противников без щита."
     }
     // context: throwing_spear.o.getTooltip.result.push().text
     {
         en = "Requires 6 ammunition to replenish after battle"
-        ru = ""
+        ru = "Требует 6 боеприпасов для пополнения после боя"
     }
     // context: throwing_spear.o.setAmmo.m.Name
     {
         en = "Throwing Spear"
-        ru = ""
+        ru = "Метательное копьё"
     }
     // context: throwing_spear.o.setAmmo.m.Name
     {
         en = "Throwing Spear (Used)"
-        ru = ""
+        ru = "Метательное копьё (использовано)"
     }
     // FILE: mod_legends\hooks\items\weapons\weapon.nut
     // context: weapon.o.getTooltip.tooltip.text
     {
         en = "[color=%negative%]Has no spare ammunition[/color]"
-        ru = ""
+        ru = "[color=%negative%]Нет запасных боеприпасов[/color]"
     }
     // FILE: mod_legends\hooks\mapgen\templates\world\worldmap_generator.nut
     // context: worldmap_generator.o.buildSettlements.::LoadingScreen.updateProgress()
@@ -64968,373 +64890,364 @@ local pairs = [
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Enraged Hyenas (Legendary)"
-        ru = ""
+        ru = "Бешеные гиены (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_148.png[/img][/p]\n[p=c]Face a dozen raging hyenas.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_148.png[/img][/p]\n[p=c]Сразитесь с дюжиной бешеных гиен.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_05.png[/img][/p]\n[p=c]Fight against Basilisk Drones[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_05.png[/img][/p]\n[p=c]Сразитесь с василисками-трутнями[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Höllenhunds (Legendary)"
-        ru = ""
+        ru = "Хёлленхунды (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_57.png[/img][/p]\n[p=c]Undead demon hounds[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_57.png[/img][/p]\n[p=c]Демонические псы-нежить[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Necrosavant Lords (Legendary)"
-        ru = ""
+        ru = "Лорды-некросаванты (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/legend_vampire.png[/img][/p]\n[p=c]Necrosavant Lords[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/legend_vampire.png[/img][/p]\n[p=c]Лорды-некросаванты[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Banshees (Legendary)"
-        ru = ""
+        ru = "Баньши (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_09.png[/img][/p]\n[p=c]Nightmares become reality[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_09.png[/img][/p]\n[p=c]Кошмары становятся явью[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Skin Ghouls (Legendary)"
-        ru = ""
+        ru = "Бледные упыри (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/legend_skin_ghoul.png[/img][/p]\n[p=c]Head to head vs the creepy naked beasties[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/legend_skin_ghoul.png[/img][/p]\n[p=c]Лицом к лицу с жуткими голыми тварями[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Redback Spiders (Legendary)"
-        ru = ""
+        ru = "Красные пауки (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/legend_redback.png[/img][/p]\n[p=c]Defend yourself from the deadly arachnids[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/legend_redback.png[/img][/p]\n[p=c]Защититесь от смертоносных паукообразных[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "White Wolf (Legendary)"
-        ru = ""
+        ru = "Белый волк (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/legend_white_wolf.png[/img][/p]\n[p=c]A brutal battle against a pack led by the white wolf[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/legend_white_wolf.png[/img][/p]\n[p=c]Жестокая битва со стаей, ведомой белым волком[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Rock Unhold (Legendary)"
-        ru = ""
+        ru = "Каменный тролль (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/legend_rock_unhold.png[/img][/p]\n[p=c]Toe to toe with a living mountain[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/legend_rock_unhold.png[/img][/p]\n[p=c]Лицом к лицу с живой горой[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Heartwood Schrats (Legendary)"
-        ru = ""
+        ru = "Могучие лешие (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/legend_heartwood.png[/img][/p]\n[p=c]It is just one tree, how bad could it be?[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/legend_heartwood.png[/img][/p]\n[p=c]Это всего лишь одно дерево — что тут может быть страшного?[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Demon Alps (Legendary)"
-        ru = ""
+        ru = "Демоны-альпы (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/legend_demonalp.png[/img][/p]\n[p=c]Nightmares become reality[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/legend_demonalp.png[/img][/p]\n[p=c]Кошмары становятся явью[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Stollwurm (Legendary)"
-        ru = ""
+        ru = "Штолльвурм (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/legend_stollwurm.png[/img][/p]\n[p=c]The ground is no ally, the beast approaches[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/legend_stollwurm.png[/img][/p]\n[p=c]Земля здесь не союзник — зверь приближается[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "The Coven (Legendary)"
-        ru = ""
+        ru = "Ковен (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/legend_hexe_leader.png[/img][/p]\n[p=c]A witch approaches.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/legend_hexe_leader.png[/img][/p]\n[p=c]Приближается ведьма.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Orc Battle(Legendary)"
-        ru = ""
+        ru = "Битва с орками (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_49.png[/img][/p]\n[p=c]ORC ORC ORC ORC ORC ORC. Difficult.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_49.png[/img][/p]\n[p=c]ОРКИ ОРКИ ОРКИ ОРКИ ОРКИ ОРКИ. Сложно.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Combat Basics"
-        ru = ""
+        ru = "Основы боя"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_28.png[/img][/p]\n[p=c]A simple scenario to learn combat basics. Easy.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_28.png[/img][/p]\n[p=c]Простой сценарий, чтобы освоить основы боя. Легко.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Swipe"
-        ru = ""
+        ru = "Взмах"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_133.png[/img][/p]\n[p=c]Few and easy opponents all over a map with lots of terrain features blocking sight. Well suited to get used to lines of sight, fog of war and ranged combat. Easy.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_133.png[/img][/p]\n[p=c]Немногочисленные и лёгкие противники по всей карте, где множество особенностей рельефа перекрывают обзор. Хорошо подходит, чтобы привыкнуть к линиям обзора, туману войны и дальнему бою. Легко.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Early Game"
-        ru = ""
+        ru = "Начало игры"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_09.png[/img][/p]\n[p=c]A possible early game encounter in enemy composition and equipment available. Moderate difficulty.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_09.png[/img][/p]\n[p=c]Возможная стычка ранней стадии игры по составу врагов и доступному снаряжению. Средняя сложность.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Defend the Hill"
-        ru = ""
+        ru = "Оборона холма"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_22.png[/img][/p]\n[p=c]Survive against overwhelming odds while positioned on top of a hill. Well suited to learn about height advantage and to test sight and usability issues with height levels. Difficult.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_22.png[/img][/p]\n[p=c]Выживите при подавляющем перевесе врага, стоя на вершине холма. Хорошо подходит, чтобы освоить преимущество высоты и проверить обзор и удобство игры на разных уровнях высоты. Сложно.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Line Battle (Undead)"
-        ru = ""
+        ru = "Линейный бой (нежить)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_143.png[/img][/p]\n[p=c]Featuring two battle lines pitted against each other in close combat from the start. Difficult.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_143.png[/img][/p]\n[p=c]Две боевые линии с самого начала сражаются друг с другом в ближнем бою. Сложно.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Line Battle (Goblins)"
-        ru = ""
+        ru = "Линейный бой (гоблины)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_48.png[/img][/p]\n[p=c]Featuring two battle lines pitted against each other in close combat from the start. Difficult.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_48.png[/img][/p]\n[p=c]Две боевые линии с самого начала сражаются друг с другом в ближнем бою. Сложно.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Noble Camp (Legendary)"
-        ru = ""
+        ru = "Лагерь знати (Легендарный)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_05.png[/img][/p]\n[p=c]Try out against the new noble troops. Very Difficult.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_05.png[/img][/p]\n[p=c]Проверьте себя против новых отрядов знати. Очень сложно.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Wolfriders"
-        ru = ""
+        ru = "Наездники на волках"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_60.png[/img][/p]\n[p=c]Defend against a pack of vicious Goblin Wolfriders. Don't let them encircle you! Moderate difficulty.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_60.png[/img][/p]\n[p=c]Обороняйтесь против стаи свирепых гоблинов-наездников на волках. Не позвольте им вас окружить! Средняя сложность.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "A Walk in the Woods"
-        ru = ""
+        ru = "Прогулка по лесу"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_127.png[/img][/p]\n[p=c]A possible late game encounter in enemy composition and equipment available. Difficult.[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_127.png[/img][/p]\n[p=c]Возможная стычка поздней стадии игры по составу врагов и доступному снаряжению. Сложно.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.name
     {
         en = "Camp battle (Experiment)"
-        ru = ""
+        ru = "Бой в лагере (эксперимент)"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.description
     {
         en = "[p=c][img]gfx/ui/events/event_05.png[/img][/p]\n[p=c]Taking the fight to an enemy may come with disadvantages, trial of wall combat[/p]"
-        ru = ""
+        ru = "[p=c][img]gfx/ui/events/event_05.png[/img][/p]\n[p=c]Перенос боя на вражескую территорию может быть невыгоден — испытание сражением у стен.[/p]"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.push().name
     {
         en = "Test"
-        ru = ""
+        ru = "Тест"
     }
     // context: main_menu_state.o.scenario_menu_module_onQueryData.result.push().description
     {
         en = "[p=c]An empty map for AI testing. Spawn combatants manually and let them fight it out.[/p]"
-        ru = ""
+        ru = "[p=c]Пустая карта для проверки ИИ. Расставляйте бойцов вручную и позвольте им сразиться.[/p]"
     }
     // FILE: mod_legends\hooks\states\tactical_state.nut
     // context: tactical_state.o.onBattleEnded.bro.improveMood()
     {
         en = "Won a fight in the arena"
-        ru = ""
+        ru = "Победил на арене"
     }
     // context: tactical_state.o.onBattleEnded.bro.improveMood()
     {
         en = "Won a battle"
-        ru = ""
+        ru = "Победил в бою"
     }
     // context: tactical_state.o.onBattleEnded.bro.worsenMood()
     {
         en = "Felt useless in reserve"
-        ru = ""
+        ru = "Чувствовал себя бесполезным в резерве"
     }
     // context: tactical_state.o.onBattleEnded.bro.worsenMood()
     {
         en = "Lost a battle"
-        ru = ""
+        ru = "Проиграл бой"
     }
     // context: tactical_state.o.onBattleEnded.bro.worsenMood()
     {
         en = "Retreated from battle"
-        ru = ""
+        ru = "Отступил с поля боя"
     }
     // context: tactical_state.o.gatherBrothers.::Legends.addFallen()
     {
         en = "Left to die"
-        ru = ""
+        ru = "Брошен умирать"
     }
     // context: tactical_state.o.turnsequencebar_onNextRound.logDebug()
     // en = "INFO: Next round issued: <_round>"  // отладочный лог
     // context: tactical_state.o.spawnHolyFlameOnTile.effect.Tooltip
     {
         en = "This is hallowed ground.\n\nAllies gain the Sanctified effect, becoming immune to injuries, bleeding, poison, and morale checks when taking damage.\n\nUndead and Cultists gain the Consecrated effect, dealing damage to them each turn and removing any immunity to injuries, bleeding, and being poisoned.\n\nAdditionally, Undead are unable to resurrect in the area while the flame is active."
-        ru = ""
+        ru = "Это освящённая земля.\n\nСоюзники получают эффект 'Освящённый', приобретая иммунитет к травмам, кровотечению, яду и проверкам боевого духа при получении урона.\n\nНежить и культисты получают эффект 'Осквернённый': он наносит им урон каждый ход и лишает их иммунитета к травмам, кровотечению и отравлению.\n\nКроме того, нежить не может воскресать в этой области, пока горит пламя."
     }
     // context: tactical_state.o.spawnShadowMistOnTile.effect.Tooltip
     {
         en = "A pitch black mist lingers here, emanating bone chilling air from within."
-        ru = ""
+        ru = "Здесь клубится кромешный чёрный туман, источая изнутри пробирающий до костей холод."
     }
     // context: tactical_state.o.spawnMiasmaOnTile.effect.Type
-    {
-        en = "miasma"
-        ru = ""
-    }
+    // en = "miasma"  // внутренний идентификатор типа эффекта на клетке
     // context: tactical_state.o.spawnMiasmaOnTile.effect.Tooltip
     {
         en = "Miasma lingers here, harmful to any living being"
-        ru = ""
+        ru = "Здесь клубятся миазмы, вредные для любого живого существа."
     }
     // context: tactical_state.o.spawnFireFirebombOnTile.effect.Type
-    {
-        en = "fire"
-        ru = ""
-    }
+    // en = "fire"  // внутренний идентификатор типа эффекта на клетке
     // context: tactical_state.o.spawnFireFirebombOnTile.effect.Tooltip
     {
         en = "Fire rages here, melting armor and flesh alike."
-        ru = ""
+        ru = "Здесь бушует огонь, плавящий и броню, и плоть."
     }
     // context: tactical_state.o.spawnFireRSWBlazingOnTile.effect.Tooltip
     {
         en = "Runic fire rages here, melting armor and flesh alike."
-        ru = ""
+        ru = "Здесь бушует рунический огонь, плавящий и броню, и плоть."
     }
     // context: tactical_state.o.spawnFireFirefieldOnTile.effect.Tooltip
     {
         en = "Magical fire rages here, melting armor and flesh alike."
-        ru = ""
+        ru = "Здесь бушует магический огонь, плавящий и броню, и плоть."
     }
     // FILE: mod_legends\hooks\states\world\asset_manager.nut
     // context: asset_manager.o.getGameFinishData.allowed
-    {
-        en = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_,-+# "
-        ru = ""
-    }
+    // en = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_,-+# "  // белый список символов для имени файла
     // context: asset_manager.o.create.m.FormationNames.push()
     {
         // this.m.FormationNames.push(i == 0 ? "Formation 1" : "NULL");
         en = "Formation 1"
-        ru = ""
+        ru = "Построение 1"
     }
     // context: asset_manager.o.create.m.FormationNames.push()
     // en = "NULL"  // внутренняя строка (v19)
     // context: asset_manager.o.update.bro.worsenMood()
     {
         en = "Did not get paid"
-        ru = ""
+        ru = "Не получил жалованья"
     }
     // context: asset_manager.o.update.bro.improveMood()
     {
         en = "A lack of medicine has caused me to deteriorate"
-        ru = ""
+        ru = "Из-за нехватки медикаментов мне становится хуже"
     }
     // context: asset_manager.o.update.bro.worsenMood()
     {
         en = "Went hungry"
-        ru = ""
+        ru = "Голодал"
     }
     // context: asset_manager.o.update.updateAchievement()
     {
         en = "Anniversary"
-        ru = ""
+        ru = "Годовщина"
     }
     // context: asset_manager.o.update.updateAchievement()
     {
         en = "Campaigner"
-        ru = ""
+        ru = "Ветеран похода"
     }
     // context: asset_manager.o.update.bro.improveMood()
     {
         // bro.improveMood(::Const.MoodChange.NearCity, "Has enjoyed the visit to " + town.getName());
         mode = "pattern"
-        en = "Has enjoyed the visit to <town.getName()>"
-        ru = ""
+        en = "Has enjoyed the visit to <town:str>"
+        ru = "Остался доволен визитом в <town>"
     }
     // context: asset_manager.o.changeFormation.setFormationName()
     {
         // this.setFormationName(_index, "Formation " + (_index + 1));
         mode = "pattern"
-        en = "Formation <_index + 1>"
-        ru = ""
+        en = "Formation <n:int>"
+        ru = "Построение <n>"
     }
     // FILE: mod_legends\hooks\states\world_state.nut
     // context: world_state.o.helper_handleDeveloperKeyInput.logDebug()
@@ -65366,7 +65279,7 @@ local pairs = [
     // context: world_state.o.helper_handleDeveloperKeyInput.party.faction.spawnEntity()
     {
         en = "TEST GROUP"
-        ru = ""
+        ru = "ТЕСТОВАЯ ГРУППА"
     }
     // context: world_state.o.helper_handleContextualKeyInput.logDebug()
     // en = "*** DEVELOPER MODE ENABLED ***"  // отладочный лог
@@ -65375,107 +65288,87 @@ local pairs = [
     // context: world_state.o.showCombatDialog.entities.push().Name
     {
         en = "Fortifications"
-        ru = ""
+        ru = "Укрепления"
     }
     // context: world_state.o.showCombatDialog.text
     {
         // text = "You can\'t make out who is attacking you in time.<br/>You have to defend yourself!";
         en = "You can't make out who is attacking you in time.<br/>You have to defend yourself!"
-        ru = ""
+        ru = "Вы не успеваете разглядеть, кто на вас нападает.<br/>Вам придётся защищаться!"
     }
     // context: world_state.o.showCombatDialog.text
     {
         en = "You can't make out who you'll be facing. Attack at your own peril and be prepared to retreat if need be!"
-        ru = ""
+        ru = "Вы не можете разобрать, с кем столкнётесь. Атакуйте на свой страх и риск и будьте готовы отступить, если понадобится!"
     }
     // context: world_state.o.showCombatDialog.m.CombatDialog.show()
     {
         // this.m.CombatDialog.show(entities, allyBanners, enemyBanners, _isPlayerInitiated || this.m.EscortedEntity != null, _allowFormationPicking, text, image, this.m.EscortedEntity != null ? "Flee!" : "Fall back!");
         en = "Flee!"
-        ru = ""
+        ru = "Бежать!"
     }
     // context: world_state.o.showCombatDialog.m.CombatDialog.show()
     {
         // this.m.CombatDialog.show(entities, allyBanners, enemyBanners, _isPlayerInitiated || this.m.EscortedEntity != null, _allowFormationPicking, text, image, this.m.EscortedEntity != null ? "Flee!" : "Fall back!");
         en = "Fall back!"
-        ru = ""
+        ru = "Отступить!"
     }
     // FILE: mod_legends\hooks\ui\global\data_helper.nut
     // context: data_helper.o.convertCampaignStorageToUIData.d._meta.getInt()
     {
         // d = " (" + ::Const.Strings.Difficulty[_meta.getInt("difficulty2")] + "/" + ::Const.Strings.Difficulty[_meta.getInt("difficulty")];
         mode = "pattern"
-        en = " (<::Const.Strings.Difficulty[_meta.getInt(difficulty2)]>/<::Const.Strings.Difficulty[_meta.getInt(difficulty)]>"
-        ru = ""
+        en = " (<diff2:str>/<diff1:str>"
+        ru = " (<diff2>/<diff1>"
     }
     // context: data_helper.o.convertCampaignStorageToUIData.d
     {
         // d = d + " Ironman";
         mode = "pattern"
-        en = "<d> Ironman"
-        ru = ""
+        en = "<d:str> Ironman"
+        ru = "<d> Железный человек"
     }
     // context: data_helper.o.convertCampaignStorageToUIData.legendsVersionText
     {
         // legendsVersionText = "Legends Version: " + _meta.getString("legendsVersion");
         mode = "pattern"
-        en = "Legends Version: <_meta.getString(legendsVersion)>"
-        ru = ""
+        en = "Legends Version: <ver:str>"
+        ru = "Версия Legends: <ver>"
     }
     // context: data_helper.o.convertCampaignStorageToUIData.groupName._meta.getString()
-    {
-        en = "groupname"
-        ru = ""
-    }
+    // en = "groupname"  // внутренний ключ метаданных сохранения
     // context: data_helper.o.convertCampaignStorageToUIData.banner._meta.getString()
-    {
-        en = "banner"
-        ru = ""
-    }
+    // en = "banner"  // внутренний ключ метаданных сохранения
     // context: data_helper.o.convertCampaignStorageToUIData.dayName
     {
         // dayName = "Day " + _meta.getInt("days") + d,
         mode = "pattern"
-        en = "Day <_meta.getInt(days) + d>"
-        ru = ""
+        en = "Day <days:int><suffix:str>"
+        ru = "День <days><suffix:t>"
     }
     // FILE: mod_legends\hooks\ui\screens\character\character_screen.nut
     // context: character_screen.o.show.m.JSHandle.asyncCall()
-    {
-        en = "show"
-        ru = ""
-    }
+    // en = "show"  // внутренняя команда JS-интерфейсу
     // context: character_screen.o.onDismissCharacter.otherSlave.improveMood()
     {
         // otherSlave.improveMood(::Const.MoodChange.SlaveCompensated, "Glad to see " + bro.getName() + " get reparations for his time");
         mode = "pattern"
-        en = "Glad to see <bro.getName()> get reparations for his time"
-        ru = ""
+        en = "Glad to see <bro:str> get reparations for his time"
+        ru = "Рад видеть, как <bro> получает компенсацию за своё время"
     }
     // context: character_screen.o.onDismissCharacter.news.set()
-    {
-        en = "Name"
-        ru = ""
-    }
+    // en = "Name"  // ключ поля новости
     // context: character_screen.o.onDismissCharacter.otherBro.worsenMood()
     {
         // otherBro.worsenMood(bro.getDaysWithCompany() >= 50 ? ::Const.MoodChange.VeteranDismissed : ::Const.MoodChange.BrotherDismissed, "Dismissed " + bro.getName());
         mode = "pattern"
-        en = "Dismissed <bro.getName()>"
-        ru = ""
+        en = "Dismissed <bro:str>"
+        ru = "Уволен <bro>"
     }
     // context: character_screen.o.onDismissCharacter.type
-    {
-        // local type = payCompensation ? "pos" : "neg";
-        en = "pos"
-        ru = ""
-    }
+    // en = "pos"  // внутренний ключ подбора текста
     // context: character_screen.o.onDismissCharacter.type
-    {
-        // local type = payCompensation ? "pos" : "neg";
-        en = "neg"
-        ru = ""
-    }
+    // en = "neg"  // внутренний ключ подбора текста
     // context: character_screen.o.queryData.logDebug()
     // en = "Generating stash list info :<result.stashSpaceUsed> : <result.stashSpaceMax>"  // отладочный лог
     // FILE: mod_legends\hooks\ui\screens\menu\main_menu_screen.nut
@@ -65483,38 +65376,38 @@ local pairs = [
     {
         // this.m.JSHandle.asyncCall("setVersion", [::GameInfo.getVersionNumber() + " " + ::GameInfo.getVersionName(), "Legends Mod " + ::Legends.Version + " " + ::Legends.BuildName]);
         mode = "pattern"
-        en = "Legends Mod <::Legends.Version> <::Legends.BuildName>"
-        ru = ""
+        en = "Legends Mod <version:str> <build:str>"
+        ru = "Мод Legends <version> <build>"
     }
     // context: main_menu_screen.o.connect.disabledMotdText
     {
         en = "You are missing critical files!"
-        ru = ""
+        ru = "Вам не хватает важных файлов!"
     }
     // context: main_menu_screen.o.connect
     {
         en = "\nLegends extensively uses features and assets from all official DLCs. We would not be able to offer this mod's experience without all the awesome work from Overhype."
-        ru = ""
+        ru = "\nLegends широко использует возможности и ресурсы всех официальных DLC. Мы не смогли бы предложить тот игровой опыт, который даёт этот мод, без всей той замечательной работы, которую проделала Overhype."
     }
     // context: main_menu_screen.o.connect
     {
         en = "\nMissing 'Beasts and Exploration' DLC"
-        ru = ""
+        ru = "\nОтсутствует DLC 'Звери и исследования'"
     }
     // context: main_menu_screen.o.connect
     {
         en = "\nMissing 'Warriors of the North' DLC"
-        ru = ""
+        ru = "\nОтсутствует DLC 'Воины Севера'"
     }
     // context: main_menu_screen.o.connect
     {
         en = "\nMissing 'Blazing Deserts' DLC"
-        ru = ""
+        ru = "\nОтсутствует DLC 'Пылающие пустыни'"
     }
     // context: main_menu_screen.o.connect.m.JSHandle.asyncCall()
     {
         en = "Welcome to Legends. \n\n To report bugs, share strategies and ideas, or try out new test builds, join us on https://discord.gg/ZfCHGuC"
-        ru = ""
+        ru = "Добро пожаловать в Legends. \n\n Сообщайте об ошибках, делитесь стратегиями и идеями или пробуйте новые тестовые сборки — присоединяйтесь к нам: https://discord.gg/ZfCHGuC"
     }
     // context: main_menu_screen.o.show.m.JSHandle.asyncCall()
     // en = "noshow"  // внутренняя строка (v19)
@@ -65522,23 +65415,23 @@ local pairs = [
     // context: turn_sequence_bar.o.onWaitTurnAllButtonPressed.::Tactical.State.showDialogPopup()
     {
         en = "Wait Round"
-        ru = ""
+        ru = "Ждать до конца раунда"
     }
     // context: turn_sequence_bar.o.onWaitTurnAllButtonPressed.::Tactical.State.showDialogPopup()
     {
         en = "Have all your characters wait until their turn comes up again later this round?"
-        ru = ""
+        ru = "Приказать всем вашим персонажам ждать, пока их ход снова не наступит в этом раунде?"
     }
     // FILE: mod_legends\hooks\ui\screens\tooltip\obituary_tooltips.nut
     // context: tooltip_events.o.onQueryUIElementTooltipData.desc
     {
         en = "Every man and woman in the area stand secretly wants to be them, children play in streets dressed and fighting like they do. As they should."
-        ru = ""
+        ru = "Все мужчины и женщины в округе втайне хотят быть на их месте, дети на улицах играют, одеваясь и сражаясь, как они. Так и должно быть."
     }
     // context: tooltip_events.o.onQueryUIElementTooltipData.desc
     {
         en = "With a single fist raised, the stops crowd cheering. With both raised, they shout their name from the stands. Gladiators rather wrestle a Lindwurm than fight them in the arena."
-        ru = ""
+        ru = "Стоит поднять один кулак — и толпа смолкает. Когда подняты оба, с трибун скандируют их имя. Гладиаторы скорее схватятся с Линдвурмом, чем выйдут против них на арене."
     }
     // FILE: mod_legends\hooks\ui\screens\tooltip\tooltip_events.nut
     // context: tooltip_events.o.general_queryUIProfessionTooltipData.ret.push().text
@@ -68463,61 +68356,55 @@ local pairs = [
     // context: world_screen_topbar_daytime_module.o.showMessage._primary
     {
         en = "ENCAMPED\n(PAUSED)"
-        ru = ""
+        ru = "В ЛАГЕРЕ\n(ПАУЗА)"
     }
     // FILE: mod_legends\hooks\ui\screens\world\modules\world_campfire_screen\campfire_main_dialog_module.nut
     // context: campfire_main_dialog_module.o.queryData.ret.Title
     {
         en = "Camping Tools"
-        ru = ""
+        ru = "Походные инструменты"
     }
     // context: campfire_main_dialog_module.o.queryData.ret.SubTitle
     {
         en = "Manage your camping tools"
-        ru = ""
+        ru = "Управление походными инструментами"
     }
     // FILE: mod_legends\hooks\ui\screens\world\modules\world_town_screen\town_barber_dialog_module.nut
     // context: town_barber_dialog_module.o.queryRosterInformation.result.SubTitle
     {
         en = "Customize the appearance of your mercenaries at the barber"
-        ru = ""
+        ru = "Измените внешность ваших наёмников у цирюльника"
     }
     // context: town_barber_dialog_module.o.onUpdateAppearance.color
-    {
-        en = "blonde"
-        ru = ""
-    }
+    // en = "blonde"  // внутренний ключ цвета волос
     // context: town_barber_dialog_module.o.onUpdateAppearance.color
-    {
-        en = "red"
-        ru = ""
-    }
+    // en = "red"  // внутренний ключ цвета волос
     // FILE: mod_legends\hooks\ui\screens\world\modules\world_town_screen\town_tavern_dialog_module.nut
     // context: town_tavern_dialog_module.o.queryData.result.RightInfo
     {
         // result.RightInfo = "Pay a round for your mercenaries to get their spirits up ([img]gfx/ui/tooltips/money.png[/img]" + ::Math.round(::World.getPlayerRoster().getSize() * 5 * this.m.Tavern.getSettlement().getBuyPriceMult()) + ").";
         mode = "pattern"
-        en = "Pay a round for your mercenaries to get their spirits up ([img]gfx/ui/tooltips/money.png[/img]<::Math.round(::World.getPlayerRoster().getSize()*5*this.m.Tavern.getSettlement().getBuyPriceMult())>)."
-        ru = ""
+        en = "Pay a round for your mercenaries to get their spirits up ([img]gfx/ui/tooltips/money.png[/img]<cost:int>)."
+        ru = "Поставить наёмникам по кружке, чтобы поднять им настроение ([img]gfx/ui/tooltips/money.png[/img]<cost>)."
     }
     // FILE: mod_legends\hooks\ui\screens\world\modules\world_town_screen\town_taxidermist_dialog_module.nut
     // context: town_taxidermist_dialog_module.o.queryBlueprints.result.Title
     {
         // result.Title = "Taxidermist (" + ::Legends.Professions.ProfessionDefObjects[::World.State.getCurrentTown().getBuilding(taxidermist).m.TaxidermistSpecialization].Name + ")";
         mode = "pattern"
-        en = "Taxidermist (<::Legends.Professions.ProfessionDefObjects[::World.State.getCurrentTown().getBuilding(taxidermist).m.TaxidermistSpecialization].Name>)"
-        ru = ""
+        en = "Taxidermist (<specName:str>)"
+        ru = "Таксидермист (<specName>)"
     }
     // context: town_taxidermist_dialog_module.o.queryBlueprints.result.SubTitle
     {
         en = "A taxidermist can create useful items from all kinds of beast trophies that you bring"
-        ru = ""
+        ru = "Таксидермист может создавать полезные предметы из всевозможных трофеев со зверей, которые вы ему приносите"
     }
     // FILE: mod_legends\hooks\ui\screens\world\modules\world_town_screen\town_training_dialog_module.nut
     // context: town_training_dialog_module.o.queryRosterInformation.result.SubTitle
     {
         en = "Have your men train for combat and learn from veterans"
-        ru = ""
+        ru = "Пусть ваши люди тренируются бою и учатся у ветеранов"
     }
     // context: town_training_dialog_module.o.queryRosterInformation.mercilessRegimenNameBlock
     {
@@ -68525,22 +68412,22 @@ local pairs = [
         //         "<span style='font-size: 18px;'>Merciless Regimen</span><br>" +
         //         "<span style='color:" + ::Const.UI.Color.PositiveValue + "; font-size: 16px;'>Current: " + this.new(::Legends.Traits.TraitDefObjects[trait.m.TraitGained].Script).getName() + "</span>" +
         mode = "pattern"
-        en = "<div style='display: block; line-height: 18px; margin-top: -8px;'><span style='font-size: 18px;'>Merciless Regimen</span><br><span style='color:<::Const.UI.Color.PositiveValue>; font-size: 16px;'>Current: <this.new(::Legends.Traits.TraitDefObjects[trait.m.TraitGained].Script).getName()></span></div>"
-        ru = ""
+        en = "<open:str>Merciless Regimen<tags:str>; font-size: 16px;'>Current: <rest:line>"
+        ru = "<open>Беспощадный режим<tags>; font-size: 16px;'>Сейчас: <rest>"
     }
     // context: town_training_dialog_module.o.onTrainExt.::Time.scheduleEvent().::format()
     {
         // ::format("Trait [color=%s]%s[/color] gained. [color=%s]1[/color] perk point granted.", ::Const.UI.Color.PositiveEventValue, ::Legends.Traits.get(entity, traitConst).getName(), ::Const.UI.Color.PositiveEventValue)
         mode = "pattern"
-        en = "Trait [color=<::Const.UI.Color.PositiveEventValue>]<::Legends.Traits.get(entity, , , traitConst).getName()>[/color] gained. [color=<::Const.UI.Color.PositiveEventValue>]1[/color] perk point granted."
-        ru = ""
+        en = "Trait [color=<color1:word>]<trait:str>[/color] gained. [color=<color2:word>]1[/color] perk point granted."
+        ru = "Получена черта [color=<color1>]<trait>[/color]. Начислено [color=<color2>]1[/color] очко навыка."
     }
     // context: town_training_dialog_module.o.onTrainExt.::Time.scheduleEvent().::format()
     {
         // ::format("Trained trait changed to [color=%s]%s[/color].", ::Const.UI.Color.PositiveEventValue, ::Legends.Traits.get(entity, traitConst).getName())
         mode = "pattern"
-        en = "Trained trait changed to [color=<::Const.UI.Color.PositiveEventValue>]<::Legends.Traits.get(entity, , , traitConst).getName()>[/color]."
-        ru = ""
+        en = "Trained trait changed to [color=<color:word>]<trait:str>[/color]."
+        ru = "Обученная черта изменена на [color=<color>]<trait>[/color]."
     }
     // FILE: mod_legends\patch\bdplus\arena.nut
     // context: arena_composition.o.getEntityList
