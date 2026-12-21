@@ -58550,3311 +58550,3284 @@ local pairs = [
     // context: adventurous_noble_background.o.create.m.BackgroundDescription
     {
         en = "Adventurous Nobles tend to have high resolve and are martially trained, but tend to not be particularly aware of dangers."
-        ru = ""
+        ru = "Дворяне-авантюристы обычно обладают высокой решимостью и обучены военному делу, но не слишком хорошо замечают опасность."
     }
     // context: adventurous_noble_background.o.create.m.GoodEnding
     {
         en = "Adventurousness never leaves the soul of a %person% like %name%. {Instead of returning to %their% noble family, %they% left the %companyname% and headed east in search of rare beasts. Word has it %they% returned to town with the head of what looked like a giant lizard, but you don't believe such fantastical tripe. | %They% departed the %companyname% and ventured west, sailing across the oceans to unseen lands. There's no telling where %they% is these days, but you've little doubt that %they%'ll be coming back with stories to tell. | %They% retired from the %companyname% and, instead of returning to %their% noble family, headed south. Word has it %they% fought in a great noble civil war, killed an orc warlord, climbed the highest mountain in the land, and is currently writing an epic about %their% travels. | The %noble% left the %companyname% and, preferring the life of adventure to noble boredom, %they% headed north. Word has it that %they%'s currently marching a troop of explorers to the furthest reaches of the world.}"
-        ru = ""
+        ru = "Дух приключений никогда не покидает душу такого человека, как %name%. {Вместо возвращения к своей знатной семье он покинул %companyname% и отправился на восток в поисках редких зверей. Говорят, он вернулся в город с головой чего-то похожего на гигантскую ящерицу, но вы не верите в такую фантастическую чушь. | Он ушёл из %companyname% и подался на запад, переплыв океаны в невиданные земли. Неизвестно, где он нынче, но вы мало сомневаетесь, что он вернётся с историями для рассказа. | Он ушёл на покой из %companyname% и, вместо возвращения к своей знатной семье, отправился на юг. Говорят, он сражался в великой междоусобной войне знати, убил орка-полководца, взошёл на высочайшую гору страны и сейчас пишет эпопею о своих странствиях. | Дворянин покинул %companyname% и, предпочтя жизнь приключений знатной скуке, отправился на север. Говорят, сейчас он ведёт отряд исследователей к самым дальним краям света.}"
     }
     // context: adventurous_noble_background.o.create.m.BadEnding
     {
         en = "%name% departed the %companyname% and continued %their% adventuring elsewhere. {%They% headed east, hoping to discover the source of the greenskins, but the %noble% has not been heard from since. | %They% headed north into the snowy wastes. Word has it %they% was seen a week ago, marching south this time, looking rather pale and shuffling moreso than walking. | %They% headed south into brutal marshlands. Word has it that a mysterious flame appeared in the fog and %they% walked toward it. The men who saw this said %they% disappeared into the mist and never returned. | %They% headed west and sailed the open sea. Despite having no experience at sea, %they% saw fit to make %themselves% captain of the boat. They say pieces of %their% ship and dead sailors kept washing ashore for weeks.}"
-        ru = ""
+        ru = "%name% покинул %companyname% и продолжил свои приключения в других краях. {Он отправился на восток, надеясь найти родину зеленокожих, но с тех пор о нём ничего не слышно. | Он отправился на север, в снежные пустоши. Говорят, неделю назад его видели идущим на юг: он выглядел довольно бледным и скорее шаркал, чем шёл. | Он отправился на юг, в беспощадные болота. Говорят, в тумане появилось таинственное пламя, и он пошёл к нему. Видевшие это люди рассказывали, что он растворился в дымке и больше не возвращался. | Он отправился на запад и вышел в открытое море. Не имея никакого морского опыта, он всё же счёл нужным сделать себя капитаном корабля. Говорят, обломки его судна и тела мёртвых моряков неделями прибивало к берегу.}"
     }
     // context: adventurous_noble_background.o.setGender.m.Name
     {
         en = "Adventurous Lady"
-        ru = ""
+        ru = "Искательница приключений"
     }
     // context: adventurous_noble_background.o.onBuildDescription
     {
         en = "{A minor noble | As the third in the line of succession | A young and brash %noble% | A skilled swords%person%}, %name%'s life at court {had grown stale for %them% | was not exciting enough for %them% with endless studying of court etiquette and family lineage | felt like wasting the best time of %their% life | was not half as exciting to %them% as the tales of adventures, battles, fearsome beasts to vanquish and fair maidens to conquer}. {Wearing the family crest proudly | At the encouragement of %their% brother | To the frustration of %their% mother | Finally making a decision to change things}, %name% rode out to {prove %themselves% | make a name for themselves | earn glory on the battlefield | test %their% skills in battle} and {live life to its fullest as %they% imagined it from behind the castle walls | see all the wonders and exotic places of the world | earn %their% place in the world | be knighted for %their% valor | become famous and loved in all the known world | become infamous and feared in all the known world}."
-        ru = ""
+        ru = "{Мелкий дворянин | Третий в линии наследования | Юный и дерзкий дворянин | Искусный мечник}, придворная жизнь %name% {стала для него пресной | не была достаточно захватывающей с его бесконечным изучением придворного этикета и родословной | казалась ему тратой лучших лет жизни | не была и вполовину так увлекательна для него, как рассказы о приключениях, битвах, грозных зверях, которых нужно одолеть, и прекрасных девах, которых нужно покорить}. {С гордостью нося фамильный герб | По уговору своего брата | К огорчению своей матери | Наконец решив всё изменить}, %name% отправился в путь, чтобы {доказать себя | прославить своё имя | стяжать славу на поле боя | испытать своё мастерство в битве} и {прожить жизнь сполна, как он представлял её за стенами замка | увидеть все чудеса и экзотические места мира | занять своё место в мире | быть посвящённым в рыцари за доблесть | стать знаменитым и любимым во всём известном мире | стать печально известным и внушающим страх во всём известном мире}."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\anatomist_background.nut
     // context: anatomist_background.o.create.m.BackgroundDescription
     {
         en = "Part scientist and part surgeon, Anatomists are unaccustomed to battle but well served by steady hands."
-        ru = ""
+        ru = "Наполовину учёные, наполовину хирурги, анатомы не привычны к бою, но им верно служат твёрдые руки."
     }
     // context: anatomist_background.o.create.m.GoodEnding
     {
         en = "Out of all the %people% you came to know in the %companyname%, it was %name% the anatomist who is perhaps the most difficult to forget. An unending stream of letters only helps ensure you never will. You skim over %their% latest, one-sided correspondence: \"Captain! I've managed to...\" skimming, skimming, \"...the greatest invention! The most...\" skimming, skimming. \"I'm going to be famous! My brain will be studied for its weight is surely...\" Nothing new, it seems, though you are glad %they're% still in good health, albeit perhaps more so in body than mind."
-        ru = ""
+        ru = "Из всех людей, которых вы знали в %companyname%, труднее всего, пожалуй, забыть анатома %name%. Бесконечный поток писем лишь укрепляет уверенность, что вы его никогда не забудете. Вы пробегаете глазами очередное одностороннее послание: 'Капитан! Мне удалось...' — пробегаете, пробегаете, '...величайшее изобретение! Самый...' — пробегаете, пробегаете. 'Я стану знаменитым! Мой мозг будут изучать, ведь его вес наверняка...' Похоже, ничего нового, хотя вы рады, что он всё ещё в добром здравии — пожалуй, больше телом, чем умом."
     }
     // context: anatomist_background.o.create.m.BadEnding
     {
         en = "Having fled the %companyname%, %name% the anatomist continued %their% studies elsewhere. %They% was admonished by %their% peers for venturing out in such an uncouth manner and found %themselves% suffering in intellectual mediocrity. Some years later, %they% made a small contribution to the study of beetles after which %they% promptly threw %themselves% off a seaside cliff, donating %their% brain to the rocks and %their% body to the ocean."
-        ru = ""
+        ru = "Сбежав из %companyname%, анатом %name% продолжил свои исследования в других краях. Коллеги упрекали его за столь грубое вторжение в их среду, и он оказался обречён прозябать в интеллектуальной посредственности. Несколько лет спустя он внёс небольшой вклад в изучение жуков, после чего сразу же бросился со скалы у моря, подарив свой мозг камням, а тело — океану."
     }
     // context: anatomist_background.o.create.m.Titles
     {
         en = "the Vulture"
-        ru = ""
+        ru = "Стервятник"
     }
     // context: anatomist_background.o.create.m.Titles
     {
         en = "the Crow"
-        ru = ""
+        ru = "Ворон"
     }
     // context: anatomist_background.o.create.m.Titles
     {
         en = "the Mortician"
-        ru = ""
+        ru = "Бальзамировщик"
     }
     // context: anatomist_background.o.create.m.Titles
     {
         en = "the Undertaker"
-        ru = ""
+        ru = "Гробовщик"
     }
     // context: anatomist_background.o.create.m.Titles
     {
         en = "the Grim"
-        ru = ""
+        ru = "Мрачный"
     }
     // context: anatomist_background.o.create.m.Titles
     {
         en = "the Anatomist"
-        ru = ""
+        ru = "Анатом"
     }
     // context: anatomist_background.o.create.m.Titles
     {
         en = "the Tainted"
-        ru = ""
+        ru = "Порочный"
     }
     // context: anatomist_background.o.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+15%[/color] Experience Gain"
-        ru = ""
+        ru = "[color=%positive%]+15%[/color] к получению опыта"
     }
     // context: anatomist_background.o.onBuildDescription
     {
         en = "{%name% is a sharp woman with a complexion wrecked by constant and virulent testing. You hope that her methodologies may be better applied to her enemies rather than her own self. | Rumors about %name% suggest she tried to figure out how to fly. Not by machine, rather, but by growing wings. How exactly she intended to do that, or what became of her experiments, is unknown. Yet, here she is, rather shrewdly grounded and looking over her shoulders. | Like many anatomists, %name% went out on her own into the world. Of course, also like many, she was quickly chewed up by the hungriness of those to whom science means nothing. For now, she will fight alongside sellswords, if only to buy herself extra time to truly get to her studies. | %name% is cynical to the world, upset that some of her peers could see to their education in full, while she must earn coin just to support her studies. May her anger present itself on the battlefield. | One would expect a woman like %name% to appear after a battle, not actually participate in it. The fact such an intelligent, albeit bizarre figure would still need a sellsword's earnings has you wondering if your own prospects of getting anywhere in this world are even worse than you realized. | One cannot overstate %name%'s intellect. She is a wicked smart woman, the sort who can make you question why the gods bothered to give you a mind of your own if it is to be so dwarfed. But, in sellsword matters, she would be just another fighter. Hopefully her martial skills are as sharp as her wits. | You can never know for certain if it were hard times which forced %name% into sellswording, or if she's merely pursuing scientific inquiries by another, far crueler path. That she spends evenings dissecting wagon-crushed dogs and wingless butterflies makes you ponder a lot of things about the curious lass. | Curiosity, not coin, brought %name% to sellswording. She has a keen interest in discovering the creatures of the world, and what they look like on the inside. So long as she makes said insides visible, you could care less what else she does with them.}"
-        ru = ""
+        ru = "{%name% — смышлёная женщина с лицом, изъеденным постоянными и едкими опытами. Вы надеетесь, что её методы лучше применить к врагам, а не к ней самой. | Ходят слухи, что %name% пыталась выяснить, как летать. Не с помощью механизма, а отрастив крылья. Как именно она собиралась это сделать и что стало с её опытами — неизвестно. И всё же вот она здесь: вполне рассудительно стоит на земле и оглядывается по сторонам. | Как и многие анатомы, %name% отправилась по миру сама по себе. Впрочем, как и многих, её быстро пережевала жадность тех, для кого наука ничего не значит. Пока она будет сражаться бок о бок с наёмниками — хотя бы ради того, чтобы выкроить себе время для настоящих исследований. | %name% цинично смотрит на мир и злится, что некоторые её коллеги смогли получить полное образование, тогда как ей приходится зарабатывать на жизнь, чтобы оплачивать учёбу. Пусть её гнев проявит себя на поле боя. | Можно было бы ожидать, что такая женщина, как %name%, появится после битвы, а не станет в ней участвовать. То, что столь умная, хоть и странная особа всё ещё нуждается в заработке наёмника, заставляет вас задуматься: а не хуже ли ваши собственные перспективы в этом мире, чем вы думали? | Невозможно переоценить ум %name%. Она чертовски умна — из тех, кто заставляет задуматься, зачем боги вообще дали вам собственный разум, если он так меркнет по сравнению с её умом. Но в делах наёмников она будет лишь ещё одним бойцом. Надеюсь, её боевое мастерство так же остро, как и ум. | Никогда нельзя сказать наверняка, тяжёлые времена заставили %name% податься в наёмники или она просто ведёт научные изыскания иным, куда более жестоким путём. То, что вечера она проводит, потроша раздавленных телегами собак и бескрылых бабочек, заставляет вас многое передумать об этой любопытной девице. | Не деньги, а любопытство привело %name% в наёмники. Ей живо интересно открывать для себя существ этого мира и то, как они выглядят изнутри. Пока она выставляет эти внутренности напоказ, вам всё равно, что ещё она с ними делает.}"
     }
     // context: anatomist_background.o.onBuildDescription
     {
         en = "{%name% is a sharp man with a complexion wrecked by constant and virulent testing. You hope that his methodologies may be better applied to his enemies rather than his own self. | Rumors about %name% suggest he tried to figure out how to fly. Not by machine, rather, but by growing wings. How exactly he intended to do that, or what became of his experiments, is unknown. Yet, here he is, rather shrewdly grounded and looking over his shoulders. | Like many anatomists, %name% went out on his own into the world. Of course, also like many, he was quickly chewed up by the hungriness of those to whom science means nothing. For now, he will fight alongside sellswords, if only to buy himself extra time to truly get to his studies. | %name% is cynical to the world, upset that some of his peers could see to their education in full, while he must earn coin just to support his studies. May his anger present itself on the battlefield. | One would expect a man like %name% to appear after a battle, not actually participate in it. The fact such an intelligent, albeit bizarre figure would still need a sellsword's earnings has you wondering if your own prospects of getting anywhere in this world are even worse than you realized. | One cannot overstate %name%'s intellect. He is a wicked smart man, the sort who can make you question why the gods bothered to give you a mind of your own if it is to be so dwarfed. But, in sellsword matters, he would be just another fighter. Hopefully his martial skills are as sharp as his wits. | You can never know for certain if it were hard times which forced %name% into sellswording, or if he's merely pursuing scientific inquiries by another, far crueler path. That he spends evenings dissecting wagon-crushed dogs and wingless butterflies makes you ponder a lot of things about the curious fellow. | Curiosity, not coin, brought %name% to sellswording. He has a keen interest in discovering the creatures of the world, and what they look like on the inside. So long as he makes said insides visible, you could care less what else he does with them.}"
-        ru = ""
+        ru = "{%name% — смышлёный мужчина с лицом, изъеденным постоянными и едкими опытами. Вы надеетесь, что его методы лучше применить к врагам, а не к нему самому. | Ходят слухи, что %name% пытался выяснить, как летать. Не с помощью механизма, а отрастив крылья. Как именно он собирался это сделать и что стало с его опытами — неизвестно. И всё же вот он здесь: вполне рассудительно стоит на земле и оглядывается по сторонам. | Как и многие анатомы, %name% отправился по миру сам по себе. Впрочем, как и многих, его быстро пережевала жадность тех, для кого наука ничего не значит. Пока он будет сражаться бок о бок с наёмниками — хотя бы ради того, чтобы выкроить себе время для настоящих исследований. | %name% цинично смотрит на мир и злится, что некоторые его коллеги смогли получить полное образование, тогда как ему приходится зарабатывать на жизнь, чтобы оплачивать учёбу. Пусть его гнев проявит себя на поле боя. | Можно было бы ожидать, что такой мужчина, как %name%, появится после битвы, а не станет в ней участвовать. То, что столь умный, хоть и странный человек всё ещё нуждается в заработке наёмника, заставляет вас задуматься: а не хуже ли ваши собственные перспективы в этом мире, чем вы думали? | Невозможно переоценить ум %name%. Он чертовски умён — из тех, кто заставляет задуматься, зачем боги вообще дали вам собственный разум, если он так меркнет по сравнению с его умом. Но в делах наёмников он будет лишь ещё одним бойцом. Надеюсь, его боевое мастерство так же остро, как и ум. | Никогда нельзя сказать наверняка, тяжёлые времена заставили %name% податься в наёмники или он просто ведёт научные изыскания иным, куда более жестоким путём. То, что вечера он проводит, потроша раздавленных телегами собак и бескрылых бабочек, заставляет вас многое передумать об этом любопытном малом. | Не деньги, а любопытство привело %name% в наёмники. Ему живо интересно открывать для себя существ этого мира и то, как они выглядят изнутри. Пока он выставляет эти внутренности напоказ, вам всё равно, что ещё он с ними делает.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\apprentice_background.nut
     // context: apprentice_background.o.create.m.BackgroundDescription
     {
         en = "Apprentices tend to be eager for knowledge and learn faster than others."
-        ru = ""
+        ru = "Ученики обычно жаждут знаний и учатся быстрее остальных."
     }
     // context: apprentice_background.o.create.m.GoodEnding
     {
         en = "Perhaps one of the sharpest men you've ever met, %name% the apprentice was the quickest learner in the %companyname%. With plenty of crowns stored, %they% retired from fighting to take %their% talents to the business world. Last you heard %they% was doing very well for %themselves% across multiple trades. If you ever have a child, this is the %person% you'll send them to for apprenticeship."
-        ru = ""
+        ru = "Пожалуй, один из самых сообразительных людей, каких вы встречали, ученик %name% схватывал всё быстрее всех в %companyname%. Скопив немало крон, он оставил сражения и отправился применять свои таланты в делах. Последнее, что вы слышали, — он весьма преуспевает сразу в нескольких ремёслах. Если у вас когда-нибудь родится ребёнок, именно к нему вы отдадите его в ученики."
     }
     // context: apprentice_background.o.create.m.BadEnding
     {
         en = "%name% the apprentice was, by far, the quickest learner in the %companyname%. Little surprise then that %they% was also one of the quickest to recognize its inevitable downfall and leave while %they% still could. Had %they% been born in a different time %they% would have gone on to do great things. Instead, many wars, invasions, and plagues spreading across the land ultimately ensured %name% and many other talented men went to total waste."
-        ru = ""
+        ru = "Ученик %name% схватывал науки быстрее всех в %companyname%. Неудивительно, что он одним из первых распознал неизбежный упадок отряда и ушёл, пока ещё мог. Родись он в другое время, он совершил бы великие дела. Но войны, вторжения и эпидемии, расползавшиеся по стране, в конце концов привели к тому, что %name% и многие другие талантливые люди пропали впустую."
     }
     // context: apprentice_background.o.create.m.Titles
     {
         en = "the Learner"
-        ru = ""
+        ru = "Познающий"
     }
     // context: apprentice_background.o.create.m.Titles
     {
         en = "Quickmind"
-        ru = ""
+        ru = "Быстрый Ум"
     }
     // context: apprentice_background.o.create.m.Titles
     {
         en = "the Apprentice"
-        ru = ""
+        ru = "Подмастерье"
     }
     // context: apprentice_background.o.create.m.Titles
     {
         en = "the Understudy"
-        ru = ""
+        ru = "Помощник"
     }
     // context: apprentice_background.o.create.m.Titles
     {
         en = "Goodhand"
-        ru = ""
+        ru = "Золотые Руки"
     }
     // context: apprentice_background.o.create.m.Titles
     {
         en = "the Student"
-        ru = ""
+        ru = "Студент"
     }
     // context: apprentice_background.o.create.m.Titles
     {
         en = "the Young"
-        ru = ""
+        ru = "Юный"
     }
     // context: apprentice_background.o.create.m.Titles
     {
         en = "the Kid"
-        ru = ""
+        ru = "Юнец"
     }
     // context: apprentice_background.o.create.m.Titles
     {
         en = "the Bright"
-        ru = ""
+        ru = "Смышлёный"
     }
     // context: apprentice_background.o.onBuildDescription
     {
         en = "{One enters the world always looking to be the best they can be, | Mastery of an art is prestigious, | Everybody looks up to the best,} {but no one gets there in an instant. | so what better way to be the best than to learn underneath one? | and it's no secret most look toward the masters for help.} {%name% thought the same, taking the role of an apprentice in %townname%. | Believing this to be true, %name% took up an apprenticeship in %townname%. | When %randomtown%'s college asked for apprentices, %name% was the first to sign up. | Urged by %their% parents to better %their% craft, %name% looked to start %their% career as an apprentice. | Not to be outdone by %their% overachieving brother, %name% began looking for an apprenticeship.} {Unfortunately, %their% master was poorly chosen: an insane carpenter with a penchant for chopping the neckline instead of the treeline. Fleeing the impending doom by association, %name% has ended up in the company of sellswords. | Learning all %they% could, %name% built the greatest work of art possibly ever seen in the field of underwater basket-weaving. %Their% master, though, was a jealous one. Not to be outdone by a pupil, they burned the project to ash and eye-watering fumes. It was clear to %name%: %they% could learn fast, but perhaps there were better masters to study beneath. | %They% had soaked up all there was to learn: masonry, carpentry, blacksmithing, lovemaking. Now %they% turns %their% eyes on the martial arts. While %they% isn't exactly a warrior yet, %name% is a fast learner.}"
-        ru = ""
+        ru = "{Входя в этот мир, каждый всегда стремится стать лучшим, каким только может быть, | Овладеть искусством — почётно, | Все равняются на лучших,} {но никто не достигает этого в одночасье. | так что же лучше для того, чтобы стать лучшим, чем учиться у одного из них? | и ни для кого не секрет, что большинство ищет помощи у мастеров.} {%name% думал так же и стал учеником в %townname%. | Уверовав в это, %name% начал обучение в %townname%. | Когда колледж %randomtown% объявил набор учеников, %name% записался первым. | По настоянию родителей, желавших, чтобы %name% отточил своё ремесло, он решил начать карьеру с ученичества. | Не желая уступать своему преуспевающему брату, %name% пустился в поиски учителя.} {К несчастью, мастер ему достался неудачный: безумный плотник, которому больше нравилось рубить шеи, чем лес. Спасаясь от неминуемой гибели из-за такой связи, %name% оказался в компании наёмников. | Усвоив всё, чему мог, %name% создал величайшее произведение искусства, какое только видывали в области подводного плетения корзин. Однако его мастер оказался завистливым. Не желая быть превзойдённым учеником, он сжёг творение в пепел и едкий дым, от которого слезились глаза. %name% всё понял: он схватывает быстро, но, возможно, есть мастера получше, у которых стоит поучиться. | Он впитал всё, чему можно было научиться: каменную кладку, плотницкое дело, кузнечное ремесло, искусство любви. Теперь он обращает взор на боевые искусства. Хотя он пока не совсем воин, %name% схватывает всё на лету.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\assassin_background.nut
     // context: assassin_background.o.create.m.BackgroundDescription
     {
         en = "The same as any other mercenary, a skilled assassin can be hired for a good sum of crowns."
-        ru = ""
+        ru = "Как и любого другого наёмника, умелого убийцу можно нанять за хорошую сумму крон."
     }
     // context: assassin_background.o.create.m.GoodEnding
     {
         en = "%name% joined the company in place of the bastard nobleman %they% had come to kill. So strange was this agreement that you kept your eye on the assassin for many days. But all %they% did was fight for the %companyname%, and fight well. Last you heard, the assassin departed the company and has not been seen or heard from since. You checked in on the bastard nobleman himself to see if perhaps the assassin had finished the job, but the man was alive and well. A peculiar run in, in the end."
-        ru = ""
+        ru = "%name% присоединился к отряду вместо бастарда-дворянина, которого пришёл убить. Соглашение было настолько странным, что вы много дней не спускали глаз с убийцы. Но он лишь сражался за %companyname%, и сражался хорошо. Последнее, что вы слышали: убийца покинул отряд, и с тех пор о нём не было ни слуху ни духу. Вы наведались к самому бастарду-дворянину — проверить, не завершил ли убийца работу, — но тот был жив и здоров. Странная вышла встреча, в конце концов."
     }
     // context: assassin_background.o.create.m.BadEnding
     {
         en = "%name% joined the company in place of the bastard nobleman %they% had come to kill. So strange was this agreement that you kept your eye on the assassin for many days. But all %they% did was fight for the %companyname%, and fight well. Last you heard, the assassin departed the company not long after your hurried retirement. You decided to check in on %their% target the bastard nobleman only to find out that %they% had been slain by an unseen assassin. It appears %name% finished the job in the end."
-        ru = ""
+        ru = "%name% присоединился к отряду вместо бастарда-дворянина, которого пришёл убить. Соглашение было настолько странным, что вы много дней не спускали глаз с убийцы. Но он лишь сражался за %companyname%, и сражался хорошо. Последнее, что вы слышали: убийца покинул отряд вскоре после вашего поспешного ухода на покой. Вы решили проведать его цель — того самого бастарда-дворянина — и обнаружили, что тот пал от руки невидимого убийцы. Похоже, %name% в конце концов довёл дело до конца."
     }
     // context: assassin_background.o.create.m.Titles
     {
         en = "the Assassin"
-        ru = ""
+        ru = "Убийца"
     }
     // context: assassin_background.o.create.m.Titles
     {
         en = "the Silent"
-        ru = ""
+        ru = "Безмолвный"
     }
     // context: assassin_background.o.create.m.Titles
     {
         en = "the Rogue"
-        ru = ""
+        ru = "Плут"
     }
     // context: assassin_background.o.create.m.Titles
     {
         en = "the Sly"
-        ru = ""
+        ru = "Хитрец"
     }
     // context: assassin_background.o.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+10%[/color] Chance To Hit Head"
-        ru = ""
+        ru = "[color=%positive%]+10%[/color] к шансу попадания в голову"
     }
     // context: assassin_background.o.onBuildDescription
     {
         en = "{%name% likes %their% hoods and loose robes, as %they% walks you can make out a barely audible jingle under %their% coat. | %name% occasionally ducks into alleyways, bushes and dark doorways to exchange items with another figure in a flurry of hands as a predator would stash a fresh kill.} {Although shockingly average, %they% is much quieter than the other recruits you have had the displeasure of meeting. | %name% naturally gravitates to dark corners as rats would to grain and insists that %they% is very famous in certain circles, however %they% quickly changes the subject when you ask %them% for details.} {%They% is often lost in the maddening throng of the towns and hamlets dotted around the countryside - never have you met such an average looking mercenary who also doesn't hesitate to slit the throat of the nearest man if it would so benefit %them%, even if %they% does grumble when travelling during daylight.}"
-        ru = ""
+        ru = "{%name% любит капюшоны и просторные одеяния; когда он идёт, под плащом слышится едва различимый звон. | %name% то и дело ныряет в переулки, кусты и тёмные дверные проёмы, чтобы в стремительном мелькании рук обменяться с другой фигурой вещами, словно хищник, припрятывающий свежую добычу.} {Хотя он поразительно зауряден, он куда тише других новобранцев, с которыми вам доводилось встречаться к своему несчастью. | %name% естественно тянется к тёмным углам, как крысы к зерну, и утверждает, что очень знаменит в определённых кругах; впрочем, он быстро меняет тему, стоит спросить о подробностях.} {Он часто теряется в безумной толпе городов и деревень, разбросанных по округе, — вы никогда не встречали столь заурядно выглядящего наёмника, который при этом без колебаний перерезал бы глотку ближайшему человеку, если бы это было ему выгодно, хоть и ворчит, когда приходится путешествовать днём.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\assassin_southern_background.nut
     // context: assassin_southern_background.o.create.m.BackgroundDescription
     {
         en = "An assassin has to be quick on %their% feet and skilled with the use of weapons."
-        ru = ""
+        ru = "Убийца должен быть быстр на ноги и искусен в обращении с оружием."
     }
     // context: assassin_southern_background.o.create.m.GoodEnding
     {
         en = "%name% the assassin departed the %companyname% with a large chest of gold and traveled far away. From what rumors you've heard, %they% built a castle in the mountains east of the southern kingdoms. You're not sure if it's true, but there's been a steady increase in dead viziers and lords alike as of late."
-        ru = ""
+        ru = "Убийца %name% покинул %companyname%, унося большой сундук с золотом, и отправился далеко. Судя по слухам, он построил замок в горах к востоку от южных королевств. Неизвестно, правда ли это, но в последнее время всё чаще гибнут визири и лорды."
     }
     // context: assassin_southern_background.o.create.m.BadEnding
     {
         en = "%name% disappeared not long after your retirement from the %companyname%. The assassin presumably does not want to be found and there's no telling where %they% is. In moments of honesty, you tell others you wished you never hired %them% at all. You just can't shake the terror that it is you %they% is stalking and hunting, and you spend many nights with one eye open, looking for the %person% in black with the crooked dagger."
-        ru = ""
+        ru = "%name% исчез вскоре после того, как вы оставили %companyname%. Убийца, по-видимому, не желает, чтобы его нашли, и неизвестно, где он. В минуты откровенности вы говорите другим, что лучше бы вовсе не нанимали его. Вас не покидает ужас, что именно за вами он следит и охотится, и многие ночи вы спите с одним открытым глазом, высматривая человека в чёрном с кривым кинжалом."
     }
     // context: assassin_southern_background.o.create.m.Titles
     {
         en = "the Shadow"
-        ru = ""
+        ru = "Тень"
     }
     // context: assassin_southern_background.o.create.m.Titles
     {
         en = "the Insidious"
-        ru = ""
+        ru = "Коварный"
     }
     // context: assassin_southern_background.o.create.m.Titles
     {
         en = "the Backstabber"
-        ru = ""
+        ru = "Спинорез"
     }
     // context: assassin_southern_background.o.create.m.Titles
     {
         en = "the Unseen"
-        ru = ""
+        ru = "Невидимый"
     }
     // context: assassin_southern_background.o.create.m.Titles
     {
         en = "the Murderer"
-        ru = ""
+        ru = "Душегуб"
     }
     // context: assassin_southern_background.o.create.m.Titles
     {
         en = "the Dagger"
-        ru = ""
+        ru = "Кинжал"
     }
     // context: assassin_southern_background.o.create.m.Titles
     {
         en = "the Elusive"
-        ru = ""
+        ru = "Неуловимый"
     }
     // context: assassin_southern_background.o.onBuildDescription
     {
         en = "{You wouldn't think it at first, but %name% is like any other %person%. Ordinary. Just an ordinary %person%. | %name% looks almost like the mold of every %person% you've ever met put together. %They% has a face you'd never remember. | %name% has a gentle smile and demeanor. %They% talks to all others as equals, weighing the opinions of wealthy and poor seemingly to measure %themselves% between them. | %name% offers nothing with which to garner a second look. %They% is wholly simple, and wholly a %person% meant to be a part of this world.} {Of course, this is by design. %They% is an assassin sent by a guild of trained killers. A scroll %they% carries suggests, without threat, that you take %them% under your employ. | This unassuming existence is a trained face for a %person% who is, in actuality, a trained assassin carrying a one-of-a-kind Qatal dagger from %their% guild. | A bland face has a murderous past, though, for the %person% carries a Qatal dagger given only to the best killers of one of the South's guild of assassins. | But the 'familiar stranger' face is a put on, intended to hide the fact that %they% is a %person% from a guild of assassins sent out for reasons you may never know.} {%name% could be standing right next to you, yet feel as though %they're% disappeared into a crowd of two. | Despite knowing you've never met the %person% until now, you can't help but feel you've seen %name% somewhere before. | You naturally feel at ease around %name%, which almost feels like a setup in and of itself, so in turn you force yourself to stay alert around %them% instead.}"
-        ru = ""
+        ru = "{С первого взгляда и не скажешь, но %name% — как любой другой человек. Обычный. Просто обычный человек. | %name% выглядит почти как смесь всех людей, которых вы когда-либо встречали. У него лицо, которое вы никогда не запомните. | %name% обладает мягкой улыбкой и приятными манерами. Он говорит со всеми как равный, взвешивая мнения богатых и бедных, словно примеряя себя между ними. | %name% не даёт ничего, что заставило бы взглянуть на него второй раз. Он совершенно прост и целиком тот человек, которому место в этом мире.} {Конечно, так и задумано. Он — убийца, посланный гильдией обученных головорезов. Свиток, который он носит с собой, без всяких угроз предлагает вам взять его на службу. | Эта неприметная внешность — выученная маска для человека, который на самом деле является обученным убийцей с уникальным кинжалом каталь своей гильдии. | За невыразительным лицом скрывается убийственное прошлое: этот человек носит кинжал каталь, который вручают лишь лучшим убийцам одной из южных гильдий убийц. | Но лицо 'знакомого незнакомца' — всего лишь маска, призванная скрыть, что он — человек из гильдии убийц, посланный по причинам, которых вы, возможно, никогда не узнаете.} {%name% может стоять прямо рядом с вами, но при этом казаться растворившимся в толпе из двух человек. | Хотя вы знаете, что никогда прежде не встречали этого человека, вы не можете отделаться от чувства, что уже где-то видели %name%. | Рядом с %name% вы естественно чувствуете себя непринуждённо, что само по себе кажется подстроенным, и потому вы заставляете себя держаться настороже.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\barbarian_background.nut
     // context: barbarian_background.o.create.m.GoodEnding
     {
         en = "%name% the barbarian took all the coin %they% earned with the company and ventured north. With %their% money, %they% gathered a band of warriors and conquered so many tribes that, last you heard, %they% had been ordained 'king of the north'."
-        ru = ""
+        ru = "Варвар %name% забрал все монеты, заработанные в отряде, и отправился на север. На свои деньги он собрал отряд воинов и завоевал столько племён, что, по последним слухам, его провозгласили 'королём севера'."
     }
     // context: barbarian_background.o.create.m.BadEnding
     {
         en = "With things the way they were, %name% departed. Last you heard %they% was traveling north. Penniless with little to %their% name but an axe, and not looking anything like the natives or speaking their tongue, you figure the barbarian did not get far. Based upon what you've seen happen to %their% ilk, %they're% either been killed already or captured as a slave."
-        ru = ""
+        ru = "При таком положении дел %name% ушёл. Последнее, что вы слышали, — он отправился на север. Без гроша, с одним топором за душой, ничуть не похожий на местных и не говорящий на их языке, — вы полагаете, что варвар недалеко ушёл. Судя по тому, что вам доводилось видеть с его сородичами, его либо уже убили, либо взяли в рабы."
     }
     // context: barbarian_background.o.onBuildDescription
     {
         en = "{%name% survived the battle between yourself and %their% own tribe of warriors. %They% offered %themselves% to your company or to your sword. Impressed by %their% bravery, you chose to take %them% in. A foreign brute, %they% hardly speaks your native tongue and %they% is not well liked by the rest of the company. But if anything can bond two people it is fighting beside one another, killing when it counts, and drinking the night away at the tavern.}"
-        ru = ""
+        ru = "{%name% пережил битву между вами и своим родным племенем воинов. Он предложил себя на службу вашему отряду или вашему мечу. Впечатлённый его храбростью, вы решили взять его к себе. Чужеземный дикарь, он едва говорит на вашем родном языке, и остальные в отряде его не жалуют. Но если что и может сблизить двух людей, так это бой плечом к плечу, убийство, когда это важно, и ночь, проведённая за выпивкой в таверне.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\bastard_background.nut
     // context: bastard_background.o.create.m.BackgroundDescription
     {
         en = "Bastards often have profited from some training in melee fighting and know the weaknesses of noble armies."
-        ru = ""
+        ru = "Бастарды нередко успели перенять кое-какие навыки ближнего боя и знают слабости дворянских армий."
     }
     // context: bastard_background.o.create.m.GoodEnding
     {
         en = "{%name%, the bastard %offspring% of a familially inconsiderate nobleman, departed the %companyname% to try to carve out %their% own family lineage. The last you heard, %they%'d managed to acquire %themselves% a good plot of land and a modest stone castle rests on it. While successful, %they% still harbors resentment for %their% family. | A bastard %offspring% of a nobleman, %name% couldn't help but always have that lingering feeling %they% just didn't belong in this world. But the %companyname% gave %them% a brotherhood to call family. As far as you know, %they% still fights with the company to this day.}"
-        ru = ""
+        ru = "{%name%, бастард, рождённый от дворянина, не считавшегося с семьёй, покинул %companyname%, чтобы попытаться основать собственный род. По последним слухам, ему удалось заполучить хороший участок земли, на котором теперь стоит скромный каменный замок. Добившись успеха, он всё ещё таит обиду на свою семью. | Бастард дворянина, %name% никак не мог избавиться от стойкого чувства, что ему просто нет места в этом мире. Но %companyname% дал ему братство, которое можно назвать семьёй. Насколько вам известно, он до сих пор сражается в отряде.}"
     }
     // context: bastard_background.o.create.m.BadEnding
     {
         en = "Bastards like %name% usually don't get far in this world. They're too hated in the highborn world in which they live, and hated by the lowborn because they don't understand the politics that would make a bastard more common to them than any nobleman. Not long after you left the company, you got wind of %name%'s passing. Apparently, a young and cruel lord took over %their% noble house and saw the bastard as a threat to %their% throne. Despite the bastard wanting nothing to do with that life anymore, it managed to catch up with %them% anyway. %They% was assassinated in a tavern bed, %their% throat cut as %they% slept."
-        ru = ""
+        ru = "Такие бастарды, как %name%, обычно недалеко идут в этом мире. Их слишком ненавидят в знатных кругах, где они вращаются, и ненавидят простолюдины, не понимающие политики, из-за которой один бастард мог бы стать им ближе любого дворянина. Вскоре после того, как вы оставили отряд, до вас дошла весть о кончине %name%. По-видимому, молодой жестокий лорд захватил их знатный дом и увидел в бастарде угрозу собственному трону. Хотя бастард больше не желал иметь ничего общего с той жизнью, она всё равно его настигла. Его убили в таверне, в постели, перерезав горло, пока он спал."
     }
     // context: bastard_background.o.onBuildDescription
     {
         // return "{%name% was born during a fiery military campaign far away from %their% father\'s home. | %name%\'s mother hailed from a pub in %randomtown%. Which is strange, because %their% father is a married royal in %townname%. | With a wife cursed by a witch, %name%\'s father gave himself to another woman to \'continue\' the bloodline. | With the king away so long, %name%\'s queen of a mother could hardly resist the temptations of a local servant. | %name% was born nine months after raiders pillaged %their% parents\' castle.} {The life of a bastard was not an easy one: the %person% was constantly hounded by jealous half-%sibling%s. | Like some kind of royal leper, the bastard was kept far away from the public eye. | Thankfully, for much of %their% life %name% knew not that %they% was a bastard child. | A controversy at birth, %name% was only spared abandonment by the omens of a local oracle. | Being a royal bastard gave the %person% a good life, so long as %they% kept his head low, and %their% unwanted status even lower. | Hatred by both strangers and family steeled the bastard for the eventual difficulties outside %their% royal upbringing.} {Angered by %their% role in life, %name% did attempt a coup to take the throne. It did not go far. %They% is now banished from every court in the land. | When a half-%sibling% pelted %them% with stones, %name% felt little remorse running the sibling through with a sword. %They% blamed it on a servant, but quickly left %their% royal housing thereafter. | %name%\'s father tried to pass %them% off as legitimate, but when a royal marriage fell through the ensuing scandal of impropriety proved too much. The bastard now roams the land, free of the shackles of controversy. | Being the oldest %offspring% in line made %name% a target for %their% younger, legitimate brothers. It was an easy choice to leave that life of politics and backstabbing. | Found in bed with a sibling, the scandals in %name%\'s life grew far too heavy to stay in the royal courts. | Tired of the trivialities of royal processions, %name% only wishes to join a group of men that care not for bloodlines and legitimacy. | When an assassin poisoned %their% father\'s wine, %name% was quickly blamed for the murder. Escaping an angry mob was only the beginning of an exciting, new life. | While %they% came to love %them% dearly, %name%\'s father knew the royal court was not safe. %They% sent the %person% away to forge a life on %their% own terms.}";
         mode = "pattern"
         en = "{%name% was born during a fiery military campaign far away from %their% father's home. | %name%'s mother hailed from a pub in %randomtown%. Which is strange, because %their% father is a married royal in %townname%. | With a wife cursed by a witch, %name%'s father gave himself to another woman to 'continue' the bloodline. | With the king away so long, %name%'s queen of a mother could hardly resist the temptations of a local servant. | %name% was born nine months after raiders pillaged %their% parents' castle.} {The life of a bastard was not an easy one: the %person% was constantly hounded by jealous half-%sibling%s. | Like some kind of royal leper, the bastard was kept far away from the public eye. | Thankfully, for much of %their% life %name% knew not that %they% was a bastard child. | A controversy at birth, %name% was only spared abandonment by the omens of a local oracle. | Being a royal bastard gave the %person% a good life, so long as %they% kept his head low, and %their% unwanted status even lower. | Hatred by both strangers and family steeled the bastard for the eventual difficulties outside %their% royal upbringing.} {Angered by %their% role in life, %name% did attempt a coup to take the throne. It did not go far. %They% is now banished from every court in the land. | When a half-%sibling% pelted %them% with stones, %name% felt little remorse running the sibling through with a sword. %They% blamed it on a servant, but quickly left %their% royal housing thereafter. | %name%'s father tried to pass %them% off as legitimate, but when a royal marriage fell through the ensuing scandal of impropriety proved too much. The bastard now roams the land, free of the shackles of controversy. | Being the oldest %offspring% in line made %name% a target for %their% younger, legitimate brothers. It was an easy choice to leave that life of politics and backstabbing. | Found in bed with a sibling, the scandals in %name%'s life grew far too heavy to stay in the royal courts. | Tired of the trivialities of royal processions, %name% only wishes to join a group of men that care not for bloodlines and legitimacy. | When an assassin poisoned %their% father's wine, %name% was quickly blamed for the murder. Escaping an angry mob was only the beginning of an exciting, new life. | While %they% came to love %them% dearly, %name%'s father knew the royal court was not safe. %They% sent the %person% away to forge a life on %their% own terms.}"
-        ru = ""
+        ru = "{%name% родился в разгар огненного военного похода далеко от дома своего отца. | Мать %name% была родом из таверны в %randomtown%. Что странно, ведь его отец — женатый представитель знати в %townname%. | С женой, проклятой ведьмой, отец %name% отдался другой женщине, чтобы 'продолжить' род. | Пока король был так долго в отлучке, мать %name%, королева, едва ли могла устоять перед соблазнами местного слуги. | %name% родился через девять месяцев после того, как разбойники разграбили замок его родителей.} {Жизнь бастарда была нелёгкой: его постоянно травили завистливые сводные братья и сёстры. | Словно какого-то королевского прокажённого, бастарда держали подальше от чужих глаз. | К счастью, большую часть жизни %name% не знал, что он — незаконнорождённый ребёнок. | Рождённый среди пересудов, %name% избежал участи быть брошенным лишь благодаря знамениям местного оракула. | Будучи королевским бастардом, он жил неплохо, пока держал голову низко, а свой нежеланный статус — ещё ниже. | Ненависть и чужих, и родни закалила бастарда перед будущими трудностями за пределами королевского воспитания.} {Разгневанный своей ролью в жизни, %name% всё же попытался совершить переворот и захватить трон. Далеко он не продвинулся. Теперь он изгнан из всех дворов страны. | Когда кто-то из сводных братьев и сестёр закидал его камнями, %name% без особых угрызений совести пронзил его мечом. Он свалил вину на слугу, но вскоре после этого покинул королевские покои. | Отец %name% пытался выдать его за законного сына, но когда королевский брак расстроился, последовавший скандал из-за непристойности оказался слишком велик. Теперь бастард скитается по земле, свободный от оков пересудов. | Как старший в очереди наследования, %name% стал мишенью для младших законных братьев. Покинуть ту жизнь политики и коварных ударов в спину оказалось легко. | После того как его застали в постели с кем-то из родни, скандалы в жизни %name% стали слишком тяжёлыми, чтобы оставаться при королевском дворе. | Устав от пустых королевских церемоний, %name% желает лишь присоединиться к людям, которым нет дела до родословных и законности. | Когда убийца отравил вино его отца, %name% поспешно обвинили в убийстве. Побег от разъярённой толпы стал лишь началом увлекательной новой жизни. | Хотя он и полюбил его всем сердцем, отец %name% знал, что королевский двор — небезопасное место. Он отослал его прочь, чтобы тот сам выковал себе жизнь по собственному усмотрению.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\beast_hunter_background.nut
     // context: beast_hunter_background.o.create.m.BackgroundDescription
     {
         en = "Beast Slayers are used to expertly hunt monstrous beasts at all ranges."
-        ru = ""
+        ru = "Истребители чудовищ привыкли искусно охотиться на чудовищных зверей на любой дистанции."
     }
     // context: beast_hunter_background.o.create.m.GoodEnding
     {
         en = "%name% retired from the company and bought the deed to an abandoned castle. There he commands a troop of fellow beast slayers who journey the land protecting it from monsters. Last you spoke to him he had a raven-haired lady friend who did not take kindly to your presence, nor the presence of anyone else for that matter. You're sure he's happy."
-        ru = ""
+        ru = "%name% ушёл на покой и купил грамоту на заброшенный замок. Там он командует отрядом таких же истребителей чудовищ, которые странствуют по земле, защищая её от монстров. В последний раз, когда вы с ним говорили, рядом с ним была черноволосая дама, которой не слишком нравилось ваше присутствие — впрочем, как и присутствие кого-либо ещё. Вы уверены, он счастлив."
     }
     // context: beast_hunter_background.o.create.m.BadEnding
     {
         en = "After leaving the %companyname%, %name% retired from beast slaying altogether and last you heard he fathered an albino daughter. Unfortunately, rumors spread quickly about the girl having supernatural powers and her mother was executed by fire. The father and child were never caught nor seen again."
-        ru = ""
+        ru = "Покинув %companyname%, %name% и вовсе оставил охоту на чудовищ, и последнее, что вы слышали, — у него родилась дочь-альбинос. К несчастью, слухи о том, что у девочки есть сверхъестественные способности, разлетелись быстро, и её мать сожгли на костре. Отца с ребёнком так и не поймали и больше не видели."
     }
     // context: beast_hunter_background.o.create.m.Titles
     {
         en = "the Beasthunter"
-        ru = ""
+        ru = "Зверолов"
     }
     // context: beast_hunter_background.o.create.m.Titles
     {
         en = "Woodstalker"
-        ru = ""
+        ru = "Лесной Следопыт"
     }
     // context: beast_hunter_background.o.create.m.Titles
     {
         en = "the Beastslayer"
-        ru = ""
+        ru = "Истребитель Чудовищ"
     }
     // context: beast_hunter_background.o.create.m.Titles
     {
         en = "the Trophyhunter"
-        ru = ""
+        ru = "Охотник за Трофеями"
     }
     // context: beast_hunter_background.o.create.m.Titles
     {
         en = "the Hunter"
-        ru = ""
+        ru = "Охотник"
     }
     // context: beast_hunter_background.o.setGender.m.GoodEnding
     {
         en = "%name% retired from the company and bought the deed to an abandoned castle. There she commands a troop of fellow beast slayers who journey the land protecting it from monsters. Last you spoke to her she had a raven-haired lady friend who did not take kindly to your presence, nor the presence of anyone else for that matter. You're sure she's happy."
-        ru = ""
+        ru = "%name% ушла на покой и купила грамоту на заброшенный замок. Там она командует отрядом таких же истребителей чудовищ, которые странствуют по земле, защищая её от монстров. В последний раз, когда вы с ней говорили, рядом с ней была черноволосая дама, которой не слишком нравилось ваше присутствие — впрочем, как и присутствие кого-либо ещё. Вы уверены, она счастлива."
     }
     // context: beast_hunter_background.o.setGender.m.BadEnding
     {
         en = "After leaving the %companyname%, %name% retired from beast slaying altogether and last you heard she was mother of an albino daughter. Unfortunately, rumors spread quickly about the girl having supernatural powers and her father was executed by fire. The mother and child were never caught nor seen again."
-        ru = ""
+        ru = "Покинув %companyname%, %name% и вовсе оставила охоту на чудовищ, и последнее, что вы слышали, — у неё родилась дочь-альбинос. К несчастью, слухи о том, что у девочки есть сверхъестественные способности, разлетелись быстро, и её отца сожгли на костре. Мать с ребёнком так и не поймали и больше не видели."
     }
     // context: beast_hunter_background.o.onBuildDescription
     {
         en = "{{%name%'s past is hardly an extravagant one. | %name% has been traveling these parts for some time, but not always in %their% current vocation. | Despite %their% grisly job, %name% did not come from an extraordinary life. | A long list of defeated beasts and the pelts to prove it misleads one as to %name%'s background.} {The beast slayer was once a mere hunter, armed with both bow and wisdom. However, upon discovering a monstrous direwolf in one of %their% traps %they% acquired a taste for hunting more dangerous foes. | When %their% village kept getting attacked by webknechts, the %person% took to learning all %they% could about hunting beasts. And then doing just that to much success. | It's said %they% was a village's miller until alps haunted the town whole. Never much of a sleeper %themselves%, %they% spent nights learning about the monsters until %they% bettered them. | %They% served as prey finder for a local lord. But when a hunt went awry and into the jaws of an unhold, the %person% turned to studying beasts and how to slay them. | A mere lumberjack, the beast slayer came into true being when all %their% peers were slaughtered at the hands of a schrat, a living tree. %They% avenged %their% friends and vowed to learn all %they% could of monsters. | A former ascetic, the %person% turned to studying beasts and swords alike after nachzehrers ravaged %their% monastery.} {Times are changing, though, and not even this skilled monstrum hunter can go it alone. %They% seeks to join a company and kill as many beasts as %they% can. | The days are uncharacteristically short and the moon blooms bright every night. This slayer feels a change in the air, and if %they%'s going to fight what's coming %they%'ll need more than just %themselves% to do it. | While not fond of company, the beast slayer wants to kill as many creatures as %they% can, and %they%'ll need the help of some fine comrades to do just that. | In a world becoming more dangerous and desperate, the beast slayer seeks coin and company both. | A professional journey%person% such as this could be of great use to a mercenary company and you've little doubt %they%'ll be diligent in %their% death dealing. | Unfortunately, the %person% took an apprentice under %their% wings only for the kid to be slaughtered by a direwolf. The broken beast slayer now seeks sturdier company.}}"
-        ru = ""
+        ru = "{{Прошлое %name% вряд ли можно назвать роскошным. | %name% уже какое-то время странствует по этим краям, но не всегда в нынешнем ремесле. | Несмотря на свою жуткую работу, %name% не из необычной жизни. | Длинный список побеждённых зверей и шкуры в доказательство вводят в заблуждение относительно прошлого %name%.} {Истребитель чудовищ когда-то был простым охотником, вооружённым и луком, и житейской мудростью. Однако, обнаружив в одной из своих ловушек чудовищного лютоволка, он обрёл вкус к охоте на более опасных врагов. | Когда его деревню раз за разом атаковали сетеплёты, он принялся изучать всё, что мог, об охоте на зверей. А затем занялся именно этим — и не без успеха. | Говорят, он был деревенским мельником, пока демоны-альпы не наводнили весь город. Сам он никогда не отличался крепким сном, поэтому ночами изучал монстров, пока не научился их одолевать. | Он выискивал добычу для местного лорда. Но когда охота пошла не так и привела прямо в пасть троллю, он обратился к изучению зверей и тому, как их убивать. | Всего лишь лесоруб, он по-настоящему стал истребителем чудовищ, когда всех его товарищей перебили на глазах у лешего — живого дерева. Он отомстил за друзей и поклялся узнать о монстрах всё, что сможет. | Бывший аскет, он обратился к изучению зверей и мечей после того, как нахцереры разорили его монастырь.} {Но времена меняются, и даже столь умелому охотнику на монстров не справиться в одиночку. Он хочет присоединиться к отряду и убить как можно больше зверей. | Дни стали необычно короткими, а луна ярко цветёт каждую ночь. Этот истребитель чувствует перемены в воздухе, и если ему предстоит сразиться с тем, что надвигается, ему понадобится нечто большее, чем он сам. | Не любя компании, истребитель чудовищ хочет убить как можно больше тварей, и для этого ему понадобится помощь хороших товарищей. | В мире, который становится всё опаснее и отчаяннее, истребитель чудовищ ищет и монеты, и компанию. | Странствующий профессионал вроде этого мог бы стать весьма полезен наёмному отряду, и вы мало сомневаетесь, что он будет усердно сеять смерть. | К несчастью, он взял под своё крыло ученика, но мальчика загрыз лютоволк. Сломленный истребитель чудовищ теперь ищет компанию понадёжнее.}}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\beggar_background.nut
     // context: beggar_background.o.create.m.BackgroundDescription
     {
         en = "Beggars aren't the most determined persons, and living on the street tends to be detrimental to their health."
-        ru = ""
+        ru = "Нищие не отличаются особой целеустремлённостью, а жизнь на улице обычно идёт во вред их здоровью."
     }
     // context: beggar_background.o.create.m.GoodEnding
     {
         en = "Having enough of all the fighting, %name% the once-beggar retired from the %companyname%. You know the %person% made a pretty crown in %their% time with the mercenary company, yet the other day you saw %them% out begging again. You asked if %they%'d wasted all %their% money and %they% laughed. %They% said %they%'d purchased land and was doing just fine. Then %they% held out %their% little tin and asked for a crown. You gave %them% two."
-        ru = ""
+        ru = "Сыт по горло всеми этими сражениями, бывший нищий %name% ушёл из %companyname%. Вы знаете, что за время службы в наёмном отряде он сколотил кругленькую сумму в кронах, но на днях вы снова увидели его попрошайничающим. Вы спросили, неужели он потратил все деньги, и он рассмеялся. Он сказал, что купил землю и живёт вполне хорошо. А потом протянул свою маленькую кружку и попросил крону. Вы дали ему две."
     }
     // context: beggar_background.o.create.m.BadEnding
     {
         en = "The fighting life is a rough one, and %name% the once-beggar saw fit to retire from it before it became a deadly one. Unfortunately, %they% went back to beggaring. Word has it that a nobleman cleaned a city of riff-raff and sent them marching north despite it being winter. Cold and hungry, %name% died on the side of a road, a tin cup frozen to %their% finger."
-        ru = ""
+        ru = "Жизнь бойца сурова, и бывший нищий %name% счёл за лучшее оставить её, пока она не стала смертельной. К несчастью, он вернулся к попрошайничеству. Говорят, один дворянин очистил город от сброда и отправил их маршем на север, невзирая на зиму. Холодный и голодный, %name% умер у обочины дороги, а жестяная кружка примерзла к его пальцу."
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Dirty"
-        ru = ""
+        ru = "Грязный"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Poor"
-        ru = ""
+        ru = "Бедняк"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Ragged"
-        ru = ""
+        ru = "Оборванец"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Sick"
-        ru = ""
+        ru = "Больной"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Liar"
-        ru = ""
+        ru = "Лжец"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Idle"
-        ru = ""
+        ru = "Праздный"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Sloth"
-        ru = ""
+        ru = "Ленивец"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Useless"
-        ru = ""
+        ru = "Никчёмный"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Weasel"
-        ru = ""
+        ru = "Хорёк"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Skunk"
-        ru = ""
+        ru = "Скунс"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Sluggard"
-        ru = ""
+        ru = "Лежебока"
     }
     // context: beggar_background.o.create.m.Titles
     {
         en = "the Homeless"
-        ru = ""
+        ru = "Бездомный"
     }
     // context: beggar_background.o.setGender.m.Name
     {
         en = "Widow"
-        ru = ""
+        ru = "Вдова"
     }
     // context: beggar_background.o.setGender.m.BackgroundDescription
     {
         en = "Widows who can't find another husband have few choices, mercenary work is a last resort of the hopeless."
-        ru = ""
+        ru = "У вдов, не сумевших найти нового мужа, мало выбора: работа наёмницы — последнее прибежище для тех, кто потерял всякую надежду."
     }
     // context: beggar_background.o.getTooltip.ret.push().text
     {
         en = "[color=%positive%]50% less likely[/color] to be targeted by an enemy."
-        ru = ""
+        ru = "[color=%positive%]На 50% меньше вероятность[/color], что враг выберет вас целью."
     }
     // context: beggar_background.o.onBuildDescription
     {
         en = "{After losing her husband to a fire | After her husband's gambling addiction got the better of him | Her husband was framed for a crime he didn't commit, and having to pay the constable everything to keep herself out of the dungeons | A refugee and widow after her village was burned to the ground | Banished from her home after a violent struggle with her husband | A woman with few talents and no husband | After being released alone from a lord's dungeon where she spent countless years chained to a wall | After giving all her worldly possessions to an obscure cult that took her husband and promised salvation of her eternal soul | Married to a very intelligent man until a brigand knocked him over the head}, {%name% found herself on the streets, | %name% was forced onto the streets,} {having to beg for bread | depending on the goodwill of others | being beaten and resigned to her fate | spending what little coin she had to drink the days away | digging into the trash of others and scurrying away from lawmen | avoiding ruffians and thugs while she begged for crowns}. {While she seems earnest in becoming a mercenary, there is little doubt that all her time on the street, and her former marriage, have robbed %name% of her best years. | Years have passed and took a toll on her health by now. | Once a woman like %name% has spent a few days on the streets, much less a few years, even the very dangerous job of being a sellsword seems like the greenest of pastures. | Only the gods know what %name% has done to survive, but she is a frail woman standing before you now. | At the sight of you she rises with open arms to embrace you, claiming to know you well from years past and many a shared adventure, although your name escapes her at the moment.}"
-        ru = ""
+        ru = "{После того как она потеряла мужа в огне | После того как пристрастие её мужа к азартным играм сломило его | Её мужа оклеветали, обвинив в преступлении, которого он не совершал, и ей пришлось отдать констеблю всё, чтобы не угодить в подземелья | Беженка и вдова после того, как её деревню сожгли дотла | Изгнана из дома после жестокой схватки с мужем | Женщина без особых талантов и без мужа | После того как её одну выпустили из темницы лорда, где она провела бессчётные годы, прикованная к стене | После того как она отдала всё своё мирское имущество некоему тёмному культу, который забрал её мужа и посулил спасение её вечной душе | Была замужем за весьма умным человеком, пока разбойник не огрел его по голове}, {%name% оказалась на улице, | %name% была вынуждена выйти на улицу,} {выпрашивая хлеб | завися от доброты других | терпя побои и смирившись со своей судьбой | тратя те скудные монеты, что у неё были, на пьянство день за днём | роясь в чужом мусоре и шарахаясь от стражников | избегая смутьянов и громил, пока она просила подаяние}. {Хотя она, кажется, искренне хочет стать наёмницей, вряд ли стоит сомневаться: годы на улице и прежний брак отняли у %name% лучшие её годы. | Годы прошли и уже успели подкосить её здоровье. | Стоит такой женщине, как %name%, провести на улице несколько дней — не говоря уже о нескольких годах — и даже весьма опасное ремесло наёмницы покажется ей зеленейшим пастбищем. | Только боги знают, что %name% делала, чтобы выжить, но сейчас перед вами стоит хрупкая женщина. | При виде вас она поднимается с распростёртыми объятиями, чтобы обнять вас, уверяя, что хорошо знает вас с давних лет и что вы пережили немало приключений вместе, хотя ваше имя сейчас вылетело у неё из головы.}"
     }
     // context: beggar_background.o.onBuildDescription
     {
         en = "{After losing everything to a fire | After his gambling addiction got the better of him | Framed for a crime he didn't commit, and having to pay the constable everything to keep himself out of the dungeons | A refugee after his village was burned to the ground | Banished from his home after a violent struggle with his brother | A man with few talents and no ambition | After being released from a lord's dungeon where he spent countless years chained to a wall | After giving all his worldly possessions to an obscure cult promising salvation of his eternal soul | A very intelligent man until a brigand knocked him over the head}, {%name% found himself on the streets, | %name% was forced onto the streets,} {having to beg for bread | depending on the goodwill of others | being beaten and resigned to his fate | spending what little coin he had to drink the days away | digging into the trash of others and scurrying away from lawmen | avoiding ruffians and thugs while he begged for crowns}. {While he seems earnest in becoming a mercenary, there is little doubt that all his time on the street have robbed %name% of his best years. | Years have passed and took a toll on his health by now. | Once a man like %name% has spent a few days on the streets, much less a few years, even the very dangerous job of being a sellsword seems like the greenest of pastures. | Only the gods know what %name% has done to survive, but he is a frail man standing before you now. | At the sight of you he rises with open arms to embrace you, claiming to know you well from years past and many a shared adventure, although your name escapes him at the moment.}"
-        ru = ""
+        ru = "{После того как он потерял всё в огне | После того как пристрастие к азартным играм сломило его | Оклеветанный, обвинённый в преступлении, которого не совершал, и вынужденный отдать констеблю всё, чтобы не угодить в подземелья | Беженец после того, как его деревню сожгли дотла | Изгнан из дома после жестокой схватки с братом | Мужчина без особых талантов и без честолюбия | После того как его выпустили из темницы лорда, где он провёл бессчётные годы, прикованный к стене | После того как он отдал всё своё мирское имущество некоему тёмному культу, посулившему спасение его вечной душе | Весьма умный человек, пока разбойник не огрел его по голове}, {%name% оказался на улице, | %name% был вынужден выйти на улицу,} {выпрашивая хлеб | завися от доброты других | терпя побои и смирившись со своей судьбой | тратя те скудные монеты, что у него были, на пьянство день за днём | роясь в чужом мусоре и шарахаясь от стражников | избегая смутьянов и громил, пока он просил подаяние}. {Хотя он, кажется, искренне хочет стать наёмником, вряд ли стоит сомневаться: годы на улице отняли у %name% лучшие его годы. | Годы прошли и уже успели подкосить его здоровье. | Стоит такому мужчине, как %name%, провести на улице несколько дней — не говоря уже о нескольких годах — и даже весьма опасное ремесло наёмника покажется ему зеленейшим пастбищем. | Только боги знают, что %name% делал, чтобы выжить, но сейчас перед вами стоит хрупкий мужчина. | При виде вас он поднимается с распростёртыми объятиями, чтобы обнять вас, уверяя, что хорошо знает вас с давних лет и что вы пережили немало приключений вместе, хотя ваше имя сейчас вылетело у него из головы.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\beggar_southern_background.nut
     // context: beggar_southern_background.o.onBuildDescription
     {
         en = "{After losing everything to a fire | After %their% gambling addiction got the better of %them% | Framed for a crime %they% didn't commit, and having to pay the constable everything to keep %themselves% out of the dungeons | A refugee after %their% village was burned to the ground | Banished from %their% home after a violent struggle with %their% brother | A man with few talents and no ambition | After being released from a dungeon where %they% spent countless years chained to a wall | After giving all %their% worldly possessions to an obscure cult promising salvation of %their% eternal soul | A very intelligent %person% until a nomad knocked %them% over the head}, {%name% found %themselves% on the streets, | %name% was forced onto the streets,} {having to beg for bread | depending on the goodwill of others | being beaten and resigned to %their% fate | spending what little coin %they% had to drink the days away | digging into the trash of others and scurrying away from lawmen | avoiding ruffians and thugs while %they% begged for crowns}. {While %they% seems earnest in becoming a mercenary, there is little doubt that all %their% time on the street have robbed %name% of %their% best years. | Years have passed and took a toll on %their% health by now. | Once a %person% like %name% has spent a few days on the streets, much less a few years, even the very dangerous job of being a sellsword seems like the greenest of pastures. | Only the gods know what %name% has done to survive, but %they% is a frail %person% standing before you now. | At the sight of you %they% rises with open arms to embrace you, claiming to know you well from years past and many a shared adventure, although your name escapes %them% at the moment.}"
-        ru = ""
+        ru = "{После того как он потерял всё в огне | После того как пристрастие к азартным играм сломило его | Оклеветанный, обвинённый в преступлении, которого не совершал, и вынужденный отдать констеблю всё, чтобы не угодить в подземелья | Беженец после того, как его деревню сожгли дотла | Изгнан из дома после жестокой схватки с братом | Мужчина без особых талантов и без честолюбия | После того как его выпустили из темницы, где он провёл бессчётные годы, прикованный к стене | После того как он отдал всё своё мирское имущество некоему тёмному культу, посулившему спасение его вечной душе | Весьма умный человек, пока кочевник не огрел его по голове}, {%name% оказался на улице, | %name% был вынужден выйти на улицу,} {выпрашивая хлеб | завися от доброты других | терпя побои и смирившись со своей судьбой | тратя те скудные монеты, что у него были, на пьянство день за днём | роясь в чужом мусоре и шарахаясь от стражников | избегая смутьянов и громил, пока он просил подаяние}. {Хотя он, кажется, искренне хочет стать наёмником, вряд ли стоит сомневаться: годы на улице отняли у %name% лучшие его годы. | Годы прошли и уже успели подкосить его здоровье. | Стоит такому мужчине, как %name%, провести на улице несколько дней — не говоря уже о нескольких годах — и даже весьма опасное ремесло наёмника покажется ему зеленейшим пастбищем. | Только боги знают, что %name% делал, чтобы выжить, но сейчас перед вами стоит хрупкий мужчина. | При виде вас он поднимается с распростёртыми объятиями, чтобы обнять вас, уверяя, что хорошо знает вас с давних лет и что вы пережили немало приключений вместе, хотя ваше имя сейчас вылетело у него из головы.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\belly_dancer_background.nut
     // context: belly_dancer_background.o.create.m.GoodEnding
     {
         en = "%name% the southern belly dancer left the company in good time. While %their%... particularities made %them% an excellent soldier, it was not %them% life's passion. To entertain, through rhythmic, confusingly erotic motions, that is what %they% wanted. The last you heard, they were in the court of a Vizier serving not only as an entertainer, but, thanks to time with the %companyname%, also as an adviser on martial matters."
-        ru = ""
+        ru = "Южная танцовщица живота %name% покинула отряд как нельзя вовремя. Хотя её... особенности делали её превосходной воительницей, это не было делом её жизни. Развлекать — ритмичными, сбивающими с толку эротическими движениями — вот чего она хотела. Последнее, что вы слышали, — она находится при дворе визиря и служит не только как танцовщица, но, благодаря времени, проведённому с %companyname%, также как советница по военным делам."
     }
     // context: belly_dancer_background.o.create.m.BadEnding
     {
         en = "As the company failed to achieve the success you had hoped for, many departed its ranks. The southern belly dancer joined them. Unfortunately, %name% sought to ply %them% trade in the north, thinking %they% might be able to spread culture there. The indigenous population was quick to accuse %them% of 'unregulated body sorcery' and burn %name% at the stake."
-        ru = ""
+        ru = "Когда отряд не добился успеха, на который вы надеялись, многие его покинули. Южная танцовщица живота ушла вместе с ними. К несчастью, %name% отправилась промышлять своим ремеслом на север, полагая, что сможет распространять там культуру. Местные жители не замедлили обвинить её в 'недозволенном телесном колдовстве' и сжечь %name% на костре."
     }
     // context: belly_dancer_background.o.onBuildDescription
     {
         en = "%name% caught your eye during a festival held on a street corner, her singing voice was the most serene thing you had ever heard, {yet the chains of slavemasters rattled and clattered, masking her falsettos. | yet her owners keep her at a distance, despite her delicate demeanour.} After verifying her claims that she stabbed a man twice her size to death in the street only a few weeks ago, you may think that she has what it takes to work in more gainful employment. %name% talks at length about her routine as a slave girl. { She always wore as little clothing as she could get away with and her dances enthralled men and women alike | She would dance for hours in public or private, normally for the wealthiest men in the land } and then she killed them with mundane objects like incense sticks, candles and even her own clothes. This would explain why %name% wears broken shackles and is currently on the run from her employers. {%name% used to be a slave girl, she is very particular on using the past tense when describing her past involving 'the rice and that stupid noble boy'. | When asked why she dances, she laughs and motions to the flowers and herbs adorning her hair. While you are no expert, you do recognise at least two types that could kill a donkey in just a few bites. } {She is a mysterious character, under whose clothing you can hear the occasional rattle of chains and the flash of a knife. | While having all the hallmarks of a slave and an assassin, she prefers to recite political treatise and poetry, almost word for word, to anyone who will listen. | Either a political captive or perhaps a recently learned woman, she can sit down with anyone and explain how to effectively, silently and efficiently kill any man with nothing but a scrap of metal and the element of surprise. Almost word for word.}"
-        ru = ""
+        ru = "%name% привлекла ваш взгляд на празднике, устроенном на углу улицы: её поющий голос был самым безмятежным, что вы когда-либо слышали, {но цепи работорговцев гремели и бренчали, заглушая её фальцеты. | но хозяева держат её на расстоянии, несмотря на её изящные манеры.} Убедившись, что её слова правдивы и что всего пару недель назад она заколола насмерть на улице мужчину вдвое крупнее себя, вы можете подумать, что ей хватит умения для более доходного занятия. %name% долго и подробно рассказывает о своей жизни рабыни. { Она всегда носила как можно меньше одежды, насколько ей позволяли, а её танцы пленяли и мужчин, и женщин | Она танцевала часами на людях или в одиночестве, обычно для самых богатых мужчин в стране } а затем убивала их обычными предметами — палочками для благовоний, свечами и даже собственной одеждой. Это объяснило бы, почему %name% носит разбитые кандалы и сейчас скрывается от своих хозяев. {%name% когда-то была рабыней и очень тщательно использует прошедшее время, описывая своё прошлое, связанное с 'рисом и тем глупым знатным мальчишкой'. | Когда её спрашивают, зачем она танцует, она смеётся и указывает на цветы и травы, украшающие её волосы. Хотя вы и не знаток, вы узнаёте по крайней мере два вида, способных убить осла за несколько укусов. } {%name% — загадочная личность: под её одеждой время от времени слышится звон цепей и мелькает блеск ножа. | При всех признаках рабыни и убийцы, она предпочитает декламировать политические трактаты и стихи почти слово в слово любому, кто готов слушать. | Будь она политической пленницей или просто недавно получившей образование женщиной, она может сесть с кем угодно и объяснить, как эффективно, бесшумно и быстро убить любого мужчину, имея лишь кусок металла и преимущество внезапности. Почти слово в слово.}"
     }
     // context: belly_dancer_background.o.onAdded.actor.setTitle()
     {
         en = "the Belly Dancer"
-        ru = ""
+        ru = "Танцовщица Живота"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\bowyer_background.nut
     // context: bowyer_background.o.create.m.BackgroundDescription
     {
         en = "Bowyers tend to have some knowledge about how to use the ranged weaponry they used to craft."
-        ru = ""
+        ru = "Мастера луков обычно неплохо разбираются в том, как пользоваться оружием дальнего боя, которое они делали."
     }
     // context: bowyer_background.o.create.m.GoodEnding
     {
         en = "While at a jousting tournament, a young %child% was using an oddly shaped, yet perfectly crafted bow. %Their% aiming hand was shaky, yet the arrows did not wobble upon being loosed. After %they% won the competition, you inquired about where the %child% had gotten such an incredible bow. %They% stated that a bowyer by the name of %name% had crafted it. Apparently, %they're% known for making the finest bows in all the land!"
-        ru = ""
+        ru = "Однажды на турнире по копейным сшибкам в руках юного стрелка красовался лук странной формы, но безупречной работы. Рука дрожала, однако стрелы при спуске не виляли. После победы в состязании вы поинтересовались, где юный стрелок раздобыл столь удивительный лук. Ответ был таков: этот лук — работа мастера луков по имени %name%. Оказывается, %name% славится тем, что делает лучшие луки во всех землях!"
     }
     // context: bowyer_background.o.create.m.BadEnding
     {
         en = "After you left the %companyname%, you sent a letter inquiring about the status of %name% the bowyer. You got word that he had discovered a way to craft the finest bow possible and, instead of giving this secret to the company, he departed to start his own business. He did not get far: whatever he had learned about his trade died with him on a muddy road out {north | south | west | east} of here, his body ironically skewered with what is said to have been a dozen arrows."
-        ru = ""
+        ru = "После того как вы покинули %companyname%, вы отправили письмо с расспросами о том, как поживает мастер луков %name%. До вас дошли вести, что он нашёл способ делать самый лучший лук на свете и, вместо того чтобы открыть этот секрет компании, ушёл, чтобы начать собственное дело. Далеко уйти не удалось: всё, чему он научился в ремесле, умерло вместе с ним на раскисшей дороге {к северу | к югу | к западу | к востоку} отсюда, а тело его, по иронии судьбы, было утыкано, как говорят, доброй дюжиной стрел."
     }
     // context: bowyer_background.o.create.m.Titles
     {
         en = "the Bowyer"
-        ru = ""
+        ru = "Мастер луков"
     }
     // context: bowyer_background.o.create.m.Titles
     {
         en = "the Fletcher"
-        ru = ""
+        ru = "Флетчер"
     }
     // context: bowyer_background.o.create.m.Titles
     {
         en = "the Arrowmaker"
-        ru = ""
+        ru = "Мастер стрел"
     }
     // context: bowyer_background.o.setGender.m.Name
     {
         en = "Fletcher"
-        ru = ""
+        ru = "Флетчер"
     }
     // context: bowyer_background.o.setGender.m.BackgroundDescription
     {
         en = "Fletchers have a good understanding of how bows and crossbows work, even if they do lack practical experience."
-        ru = ""
+        ru = "Флетчеры хорошо разбираются в том, как устроены луки и арбалеты, хотя им и не хватает практического опыта."
     }
     // context: bowyer_background.o.setGender.m.BadEnding
     {
         en = "After you left the %companyname%, you sent a letter inquiring about the status of %name% the fletcher. You got word that she had discovered a way to craft the finest arrow possible and, instead of giving this secret to the company, she departed to start his own business. She did not get far: whatever she had learned about her trade died with her on a muddy road out {north | south | west | east} of here, her body ironically skewered with what is said to have been a dozen arrows."
-        ru = ""
+        ru = "После того как вы покинули %companyname%, вы отправили письмо с расспросами о том, как поживает флетчер %name%. До вас дошли вести, что она нашла способ делать самые лучшие стрелы на свете и, вместо того чтобы открыть этот секрет компании, ушла, чтобы начать собственное дело. Далеко уйти не удалось: всё, чему она научилась в ремесле, умерло вместе с ней на раскисшей дороге {к северу | к югу | к западу | к востоку} отсюда, а тело её, по иронии судьбы, было утыкано, как говорят, доброй дюжиной стрел."
     }
     // context: bowyer_background.o.onBuildDescription
     {
         en = "{With calloused hands and an eye for thin strings, | Born to a blacksmith, it's definitely somewhat curious that | Picking up %their% trade from a long lineage of strong-sighted forefathers,} %name% is a fletcher and bowyer. {Plying %their% trade for royalty, %their% career came to an end when a bowstring snapped, cutting off the finger of a promising heir. | Unfortunately, war destroyed the forests from which %they% used to draw the finest wood. | Sadly, %they% sold arrows to a young boy which led to a horrible, arrow-related accident. After much debate, she was no longer wanted in town. | But after so many years of making weapons for others, she began to wonder what else there was to life besides wood and string.} {Now, %name% seeks a different path. If she can't sell arrows, maybe she can use them. | Now %name% rests in the company of the very men she used to supply. | With her interest in bowmaking gone, can the former bowyer shoot arrows as well as she makes them?}"
-        ru = ""
+        ru = "{С мозолистыми руками и верным глазом на тонкие тетивы, | Родившись в семье кузнеца, что довольно странно, | Переняв ремесло у длинного рода зорких предков,} %name% — флетчер и мастер луков. {Она делала оружие для знати, но её карьера закончилась, когда лопнула тетива и оторвала палец многообещающему наследнику. | К сожалению, война уничтожила леса, из которых она брала лучшую древесину. | Увы, она продала стрелы мальчишке, а это привело к ужасной трагедии, связанной со стрелами. После долгих споров её больше не желали видеть в городе. | Но после стольких лет изготовления оружия для других она задумалась: неужели в жизни есть что-то ещё, кроме дерева и тетивы?} {Теперь %name% ищет новый путь. Если не получается продавать стрелы, может, стоит воспользоваться ими самой? | Теперь %name% находится в отряде тех самых людей, которых раньше снабжала. | Потеряв интерес к изготовлению луков, сумеет ли бывшая мастерица луков стрелять так же хорошо, как делала их?}"
     }
     // context: bowyer_background.o.onBuildDescription
     {
         en = "{With calloused hands and an eye for thin strings, | Born to a blacksmith, it's definitely somewhat curious that | Picking up his trade from a long lineage of strong-sighted forefathers,} %name% is a fletcher and bowyer. {Plying his trade for royalty, his career came to an end when a bowstring snapped, cutting off the finger of a promising heir. | Unfortunately, war destroyed the forests from which he used to draw the finest wood. | Sadly, he sold a bow to a young boy which led to a horrible, arrow-related accident. After much debate, he was no longer wanted in town. | But after so many years of making weapons for others, he began to wonder what else there was to life besides wood and string.} {Now, %name% seeks a different path. If he can't sell bows, maybe he can use them. | Now %name% rests in the company of the very men he used to supply. | With his interest in bowmaking gone, can the former bowyer shoot arrows as well as he makes them?}"
-        ru = ""
+        ru = "{С мозолистыми руками и верным глазом на тонкие тетивы, | Родившись в семье кузнеца, что довольно странно, | Переняв ремесло у длинного рода зорких предков,} %name% — флетчер и мастер луков. {Он делал оружие для знати, но его карьера закончилась, когда лопнула тетива и оторвала палец многообещающему наследнику. | К сожалению, война уничтожила леса, из которых он брал лучшую древесину. | Увы, он продал лук мальчишке, а это привело к ужасной трагедии, связанной со стрелами. После долгих споров его больше не желали видеть в городе. | Но после стольких лет изготовления оружия для других он задумался: неужели в жизни есть что-то ещё, кроме дерева и тетивы?} {Теперь %name% ищет другой путь. Если не выходит продавать луки, может, стоит взяться за них самому? | Теперь %name% находится в отряде тех самых людей, которых раньше снабжал. | Потеряв интерес к изготовлению луков, сумеет ли бывший мастер луков стрелять так же хорошо, как делал их?}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\brawler_background.nut
     // context: brawler_background.o.create.m.BackgroundDescription
     {
         en = "Brawlers are unmatched in unarmed combat, and physical exercise tends to leave them in good shape."
-        ru = ""
+        ru = "Драчуны не знают себе равных в бою без оружия, а физические упражнения обычно держат их в хорошей форме."
     }
     // context: brawler_background.o.create.m.GoodEnding
     {
         en = "A brawler like %name% is dangerous with just %their% fists, and proved %themselves% similarly savage with weapons. Before you left the %companyname%, you talked to the fighter about whether or not %they%'d stay in the band. %They% said %they% had no desire to return to prizefighting, shook your hand, and thanked you for giving %them% the opportunity. Last you heard, the company chose %them% for a one-on-one, winner take all fight to settle compensation differences with a competing mercenary band. %They% won in the first round."
-        ru = ""
+        ru = "Драчун вроде %name% опасен и голыми кулаками, а с оружием показал себя столь же свирепым. Перед тем как вы покинули %companyname%, вы поговорили с бойцом, останется ли он в отряде. Тот ответил, что вовсе не желает возвращаться к кулачным боям за деньги, пожал вам руку и поблагодарил за предоставленную возможность. Последнее, что вы слышали, — отряд выбрал его для поединка один на один, где победитель забирает всё, чтобы уладить разногласия в оплате с конкурирующей наёмной бандой. Он победил в первом же раунде."
     }
     // context: brawler_background.o.create.m.BadEnding
     {
         en = "%name% the brawler left the company when it became clear it would soon dissolve and probably end up killing everyone who stayed onboard. %They% returned to prizefighting, grinding out the following years in brutal, weekly bouts. As %they% got older, %their% chin disappeared, as did %their% speed and power. %They% was left jobbing, intentionally taking falls and losing badly when %they% didn't. Eventually, no one would give %them% a fight. A nobleman offered %them% a large sum to wrestle a bear and the desperate %name% took %them% up on it. When the 'fight' was over, the brawler lay dead, mangled beyond recognition, being dragged around the mud by a ferocious beast as drunken highborn cheered and clapped."
-        ru = ""
+        ru = "Драчун %name% покинул отряд, когда стало ясно, что тот вот-вот распадётся и, скорее всего, погубит всех, кто останется. Он вернулся к кулачным боям за деньги и следующие годы грызся в жестоких еженедельных поединках. С возрастом подбородок у него пропал, как пропали скорость и сила. Ему осталось лишь подрабатывать подставным бойцом: намеренно принимать падения и безбожно проигрывать, когда не удавалось проиграть по-настоящему. В конце концов никто больше не соглашался выходить против него. Какой-то дворянин предложил ему крупную сумму за борьбу с медведем, и отчаявшийся %name% согласился. Когда 'бой' закончился, драчун лежал мёртвый, изувеченный до неузнаваемости, а свирепый зверь таскал его по грязи, пока пьяная знать восторженно аплодировала и подбадривала."
     }
     // context: brawler_background.o.onBuildDescription
     {
         en = "{Burly and with churchbells for fists, %name% has spent much of the past year sharpening %their% boxing skills on the grindstone that is %their% fellow man. | With a face contorted to the shapes of others' knuckles, it's not hard to realize that %name% is a career fighter. | %name% loves the drink as much as %they% does a good fight, a potent combination. | A hard upbringing by %their% father and brothers honed %name% into being a temperamental fighter. | Bullies in %name%'s spriteful youth forged %them% into a %person% that prefers to seek out a fight rather than wait for it to come to %them%.  | %name% only ever had one real talent: using %their% fists to bloody the noses of men and not going down no matter what. | Growing up, %name% wrestled bulls on the family farm. Unfortunately for men, %they% found time to venture into the cities.} {For the past year %they% has been employed by a local lord, paraded around to fistfight the champions of royalty. | A lover of the bar brawl, the %person% has apparently been banned from too many taverns to count. | Gaining notoriety as a fighter in %randomtown% meant %they% had to fight every single proud, boasting, and drunk man who came %their% way. | Although %they% became an undefeated prizefighter, %they% was hardly earning enough to get by. | Fiery in spirit, %they're% always willing to take up fisticuffs. Local fighting rings say %they're% got a mean left hook.} {Hearing of greater fights to be had, %name% has put down %their% mitts to take up the more lucrative vocation of being a sellsword. | Only one person has bested %name%: %their% %partner%. After being chided for being an embarrassment with no ambition, %they% decided to take up the more 'prestigious' field of mercenary work. | Years of martial combat practically destroyed %their% memory. Some think %they% mistook a mercenary camp as an item on %their% shopping list. | Very low on crowns and barely able to open %their% broken hands to hug %their% own son much less throw a punch, %name% seeks a new career. | After years of hardship, the promise of regular pay for mercenary work is a tempting offer for %them%, even though %they% has little idea of actual warfare. | This %person% could murder a rock and injure a stone - a good addition to any outfit.}"
-        ru = ""
+        ru = "{Могуч, а кулаки что церковные колокола: %name% провёл большую часть прошлого года, оттачивая боксёрское мастерство на точильном камне, имя которому — ближний его. | Лицо, перекошенное под формы чужих костяшек, ясно говорит: %name% — профессиональный кулачный боец. | %name% любит выпивку не меньше, чем хорошую драку, — гремучая смесь. | Суровое воспитание от отца и братьев закалило %name% в драчливого бойца с крутым нравом. | Задиры из беспокойной юности %name% выковали из него человека, который предпочитает сам искать драку, а не дожидаться её. | Настоящий талант у %name% был только один: разбивать кулаками носы и не падать, что бы ни случилось. | В детстве %name% боролся с быками на семейной ферме. К несчастью для мужчин, нашлось время и в город выбраться.} {Последний год он служил у местного лорда, где его выставляли напоказ для кулачных боёв с чемпионами знати. | Любитель кабацких драк, этот малый, похоже, заработал запрет в стольких тавернах, что и не счесть. | Прославившись бойцом в %randomtown%, он был вынужден драться с каждым гордецом, хвастуном и пьяницей, что вставал у него на пути. | Хоть он и стал непобедимым кулачным бойцом за деньги, зарабатывал он едва ли на кусок хлеба. | С огнём в душе он всегда готов пустить в ход кулаки. В местных бойцовских кругах говорят, что левый хук у него — просто зверь.} {Услышав о боях покрупнее, %name% отложил боевые рукавицы и взялся за более прибыльное ремесло наёмника. | Лишь один человек сумел одолеть %name%: его %partner%. После упрёков в том, что он — позор без всяких амбиций, он решил податься в более 'престижную' стезю наёмного воина. | Годы ратных сражений почти начисто стёрли его память. Некоторые думают, что он принял наёмный лагерь за пункт в списке покупок. | Совсем без крон, едва способный разжать изувеченные руки, чтобы обнять родного сына, — а уж ударить и подавно, — %name% ищет новую стезю. | После долгих лет лишений обещание постоянной платы за наёмную службу — заманчивое предложение для него, хотя он и смутно представляет, что такое настоящая война. | Такой человек и скалу убьёт, и камень покалечит — отличное приобретение для любого отряда.}"
     }
     // context: brawler_background.o.getTooltip.ret.push().text
     {
         en = "[color=%positive%]5%[/color] bonus damage to [color=#400080]Hand to Hand[/color] and [color=#400080]Choke[/color]"
-        ru = ""
+        ru = "[color=%positive%]5%[/color] к урону [color=#400080]Рукопашного боя[/color] и [color=#400080]Удушения[/color]"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\butcher_background.nut
     // context: butcher_background.o.create.m.BackgroundDescription
     {
         en = "Butchers are used to bloodshed."
-        ru = ""
+        ru = "Мясники привычны к кровопролитию."
     }
     // context: butcher_background.o.create.m.GoodEnding
     {
         en = "Mercenary work is a bloody business, which is probably why a butcher like %name% felt right at home in it. While an outstanding fighter, you hear that he still has problems with the war dogs in the party and has been repeatedly caught trying to slaughter them. Eventually, if not desperately, the company gave the man an adorable puppy to raise as his own. From what you know of, the little runt's glowy doe eyes converted the dog hater into a lover. Now he goes into an insatiable bloodlust whenever a wardog is harmed and his little mongrel grew up to be the fiercest beast in the company!"
-        ru = ""
+        ru = "Наёмное дело — занятие кровавое, и, пожалуй, именно поэтому мясник вроде %name% чувствовал себя в нём как рыба в воде. Хоть он и выдающийся боец, вы слышали, что с боевыми псами в отряде у него до сих пор нелады: его не раз заставали за попыткой прирезать их. В конце концов, если не от отчаяния, отряд выдал этому человеку очаровательного щенка, чтобы он вырастил его как своего. Насколько вам известно, светящиеся оленьи глаза малыша превратили ненавистника собак в собачьего любителя. Теперь он впадает в неутолимую жажду крови всякий раз, когда ранят боевого пса, а его маленькая дворняга выросла в самого свирепого зверя в отряде!"
     }
     // context: butcher_background.o.create.m.BadEnding
     {
         en = "%name% the butcher eventually left the declining company. He joined up with another outfit, but was caught slaughtering one of their war dogs. Apparently, he had been feeding the mercenaries dogmeat from all their mongrels that had gone 'missing'. They did not take this news kindly, stripped the butcher, and fed him to the beasts."
-        ru = ""
+        ru = "Мясник %name% в конце концов покинул хиреющий отряд. Он примкнул к другой банде, но был пойман на том, что убивал одного из их боевых псов. По-видимому, он всё это время кормил наёмников собачьим мясом от всех их шавок, которые 'пропали без вести'. Новость приняли неласково: мясника раздели и скормили зверям."
     }
     // context: butcher_background.o.create.m.Titles
     {
         en = "the Butcher"
-        ru = ""
+        ru = "Мясник"
     }
     // context: butcher_background.o.create.m.Titles
     {
         en = "the Cleaver"
-        ru = ""
+        ru = "Тесак"
     }
     // context: butcher_background.o.create.m.Titles
     {
         en = "the Red"
-        ru = ""
+        ru = "Красный"
     }
     // context: butcher_background.o.create.m.Titles
     {
         en = "Redmeat"
-        ru = ""
+        ru = "Красное мясо"
     }
     // context: butcher_background.o.create.m.Titles
     {
         en = "Bloodeye"
-        ru = ""
+        ru = "Кровавый глаз"
     }
     // context: butcher_background.o.setGender.m.Name
     {
         en = "Fishmonger"
-        ru = ""
+        ru = "Торговка рыбой"
     }
     // context: butcher_background.o.setGender.m.BackgroundDescription
     {
         en = "Fishmongers are used to spilled guts."
-        ru = ""
+        ru = "Торговки рыбой привычны к виду вывалившихся потрохов."
     }
     // context: butcher_background.o.setGender.m.GoodEnding
     {
         en = "Mercenary work is a bloody business, which is probably why a fishmonger like %name% felt right at home in it. While an outstanding fighter, you hear that she still has problems with the war dogs in the party and has been repeatedly caught trying to slaughter them. Eventually, if not desperately, the company gave the woman an adorable puppy to raise as her own. From what you know of, the little runt's glowy doe eyes converted the dog hater into a lover. Now she goes into an insatiable bloodlust whenever a wardog is harmed and her little mongrel grew up to be the fiercest beast in the company!"
-        ru = ""
+        ru = "Наёмное дело — занятие кровавое, и, пожалуй, именно поэтому торговка рыбой вроде %name% чувствовала себя в нём как рыба в воде. Хоть она и выдающийся боец, вы слышали, что с боевыми псами в отряде у неё до сих пор нелады: её не раз заставали за попыткой прирезать их. В конце концов, если не от отчаяния, отряд выдал этой женщине очаровательного щенка, чтобы она вырастила его как своего. Насколько вам известно, светящиеся оленьи глаза малыша превратили ненавистницу собак в собачью любительницу. Теперь она впадает в неутолимую жажду крови всякий раз, когда ранят боевого пса, а её маленькая дворняга выросла в самого свирепого зверя в отряде!"
     }
     // context: butcher_background.o.setGender.m.BadEnding
     {
         en = "%name% the fishmonger eventually left the declining company. She joined up with another outfit, but was caught slaughtering one of their war dogs. Apparently, she had been feeding the mercenaries dogmeat from all their mongrels that had gone 'missing'. They did not take this news kindly, stripped the butcher, and fed her to the beasts."
-        ru = ""
+        ru = "Торговка рыбой %name% в конце концов покинула хиреющий отряд. Она примкнула к другой банде, но была поймана на том, что убивала одного из их боевых псов. По-видимому, она всё это время кормила наёмников собачьим мясом от всех их шавок, которые 'пропали без вести'. Новость приняли неласково: её раздели и скормили зверям."
     }
     // context: butcher_background.o.onBuildDescription
     {
         en = "{After her father's death, %name% took over the family butcher shop in %randomtown%. | Growing up poor, %name% quickly learned to kill and strip animals, eventually founding a butcher's shop. | With droughts ruining the farmlands, %name%'s butcher shop took off in %randomtown%. | Always a strange girl, %name% took to butchering not only for profit, but for pleasure. | Grinning ear to ear, %name% never looked so happy as when her shop opened and she got her first order of live pigs in stock. | As a butcher, %name% has spent years squishing guts out of dead rabbits and lopping heads off sometimes-dead fish.} {But rumors of animal torture eventually drove the cleaver-swinger from her business. | Given the terrible rumors of dark arts already going around, it wasn't long until people began questioning the source of her meats and drove her out of business. | But killing animals, for one reason or another, didn't quite excite her anymore. She sought something new. | After a human finger was found in one of her deer wrappings, the woman was driven from his business. | Some say she most enjoyed butchering for soldiers during the orc invasions and wishes to return to that experience once more. | Unfortunately, the war drove through her shop, leaving behind a number of carcasses she wouldn't dare butcher. | Living in a city under siege, she provided meat for the hungry. When it was found out where that meat came from, she was handed over to the besiegers who, unwittingly, let her live. | The woman's friendliness with poachers caught up with her, ultimately leaving her on the road with a retinue of the local lords's men on her tail. | Butchering a tiny fish became a scandal when it turned out to be a nobleman's pet. She fled to save her own scales.} {Something about blood and guts sits just right with %name%. In that case, welcome to the battlefield. | %name% looks at everything as a potential meat sale with breathing, moving packaging. | Many are disturbed by %name%'s mere presence and all-too-wide eyes. | %name% is known to bite her tongue and savor the blood. | %name%'s ears perk whenever a pig squeals. The same thing happens when a man screams. Interesting. | %name%'s a butcher, but apparently has little interest in actually feeding the outfit.}"
-        ru = ""
+        ru = "{После смерти отца %name% взяла на себя семейную мясную лавку в %randomtown%. | Выросши в бедности, %name% быстро научилась забивать и свежевать скот и в конце концов открыла собственную мясную лавку. | Когда засуха погубила поля, мясная лавка %name% расцвела в %randomtown%. | Всегда странная девочка, %name% пристрастилась к разделке туш не только ради прибыли, но и ради удовольствия. | Улыбаясь во весь рот, %name% никогда не выглядела такой счастливой, как в день открытия лавки, когда получила первый заказ на живых свиней. | В мясном деле %name% годами потрошила мёртвых кроликов и рубила головы порой уже снулой рыбе.} {Но слухи об истязании животных в конце концов выжили её из лавки. | Учитывая ходившие вокруг страшные слухи о тёмных искусствах, люди вскоре начали спрашивать, откуда берётся её мясо, и выжили её из дела. | Но убивать зверей, по той или иной причине, ей больше не доставляло былого восторга. Она искала чего-то нового. | После того как в одной из её обёрток с олениной нашли человеческий палец, женщину выгнали из лавки. | Говорят, больше всего ей нравилось разделывать туши для солдат во время вторжения орков, и она мечтает снова пережить это. | К несчастью, война прокатилась по её лавке, оставив после себя несколько туш, которые она не осмелилась бы разделать. | Живя в осаждённом городе, она снабжала голодных мясом. Когда выяснилось, откуда это мясо, её передали осаждающим, которые, сами того не зная, оставили её в живых. | Дружба женщины с браконьерами вышла ей боком: в итоге она оказалась на дороге, а по пятам за ней шёл отряд людей местного лорда. | Разделка крошечной рыбёшки обернулась скандалом, когда выяснилось, что это любимица какого-то дворянина. Она бежала, спасая собственную чешую.} {Что-то в крови и потрохах пришлось %name% по вкусу. Что ж, добро пожаловать на поле боя. | %name% видит во всём лишь потенциальную продажу мяса в дышащей, шевелящейся упаковке. | Многих смущает одно лишь присутствие %name% и её чересчур широко распахнутые глаза. | Известно, что %name% прикусывает язык и смакует кровь. | У %name% уши навостряются всякий раз, как визжит свинья. То же самое происходит, когда кричит человек. Любопытно. | %name% — мясник, но, похоже, кормить отряд ей вовсе неинтересно.}"
     }
     // context: butcher_background.o.onBuildDescription
     {
         en = "{After his father's death, %name% took over the family butcher shop in %randomtown%. | Growing up poor, %name% quickly learned to kill and strip animals, eventually founding a butcher's shop. | With droughts ruining the farmlands, %name%'s butcher shop took off in %randomtown%. | Always a strange boy, %name% took to butchering not only for profit, but for pleasure. | Grinning ear to ear, %name% never looked so happy as when his shop opened and he got his first order of live pigs in stock. | As a butcher, %name% has spent years squishing guts out of dead rabbits and lopping heads off sometimes-dead fish.} {But rumors of animal torture eventually drove the cleaver-swinger from his business. | Given the terrible rumors of dark arts already going around, it wasn't long until people began questioning the source of his meats and drove him out of business. | But killing animals, for one reason or another, didn't quite excite him anymore. He sought something new. | After a human finger was found in one of his deer wrappings, the man was driven from his business. | Some say he most enjoyed butchering for soldiers during the orc invasions and wishes to return to that experience once more. | Unfortunately, the war drove through his shop, leaving behind a number of carcasses he wouldn't dare butcher. | Living in a city under siege, he provided meat for the hungry. When it was found out where that meat came from, he was handed over to the besiegers who, unwittingly, let him live. | The man's friendliness with poachers caught up with him, ultimately leaving him on the road with a retinue of the local lords's men on his tail. | Butchering a tiny pig became a scandal when it turned out to be a nobleman's pet. He fled to save his own bacon.} {Something about blood and guts sits just right with %name%. In that case, welcome to the battlefield. | %name% looks at everything as a potential meat sale with breathing, moving packaging. | Many are disturbed by %name%'s mere presence and all-too-wide eyes. | %name% is known to bite his tongue and savor the blood. | %name%'s ears perk whenever a pig squeals. The same thing happens when a man screams. Interesting. | %name%'s a butcher, but apparently has little interest in actually feeding the outfit.}"
-        ru = ""
+        ru = "{После смерти отца %name% взял на себя семейную мясную лавку в %randomtown%. | Выросши в бедности, %name% быстро научился забивать и свежевать скот и в конце концов открыл собственную мясную лавку. | Когда засуха погубила поля, мясная лавка %name% расцвела в %randomtown%. | Всегда странный мальчик, %name% пристрастился к разделке туш не только ради прибыли, но и ради удовольствия. | Улыбаясь во весь рот, %name% никогда не выглядел таким счастливым, как в день открытия лавки, когда получил первый заказ на живых свиней. | В мясном деле %name% годами потрошил мёртвых кроликов и рубил головы порой уже снулой рыбе.} {Но слухи об истязании животных в конце концов выжили его из лавки. | Учитывая ходившие вокруг страшные слухи о тёмных искусствах, люди вскоре начали спрашивать, откуда берётся его мясо, и выжили его из дела. | Но убивать зверей, по той или иной причине, ему больше не доставляло былого восторга. Он искал чего-то нового. | После того как в одной из его обёрток с олениной нашли человеческий палец, мужчину выгнали из лавки. | Говорят, больше всего ему нравилось разделывать туши для солдат во время вторжения орков, и он мечтает снова пережить это. | К несчастью, война прокатилась по его лавке, оставив после себя несколько туш, которые он не осмелился бы разделать. | Живя в осаждённом городе, он снабжал голодных мясом. Когда выяснилось, откуда это мясо, его передали осаждающим, которые, сами того не зная, оставили его в живых. | Дружба мужчины с браконьерами вышла ему боком: в итоге он оказался на дороге, а по пятам за ним шёл отряд людей местного лорда. | Разделка крошечного поросёнка обернулась скандалом, когда выяснилось, что это любимец какого-то дворянина. Он бежал, спасая свой бекон.} {Что-то в крови и потрохах пришлось %name% по вкусу. Что ж, добро пожаловать на поле боя. | %name% видит во всём лишь потенциальную продажу мяса в дышащей, шевелящейся упаковке. | Многих смущает одно лишь присутствие %name% и его чересчур широко распахнутые глаза. | Известно, что %name% прикусывает язык и смакует кровь. | У %name% уши навостряются всякий раз, как визжит свинья. То же самое происходит, когда кричит человек. Любопытно. | %name% — мясник, но, похоже, кормить отряд ему вовсе неинтересно.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\butcher_southern_background.nut
     // context: butcher_southern_background.o.onBuildDescription
     {
         en = "{After his father's death, %name% took over the family butcher shop in %randomtown%. | Growing up poor, %name% quickly learned to kill and strip animals, eventually founding a butcher's shop. | With droughts ruining the farmlands, %name%'s butcher shop took off in %randomcitystate%. | Always a strange boy, %name% took to butchering not only for profit, but for pleasure. | Grinning ear to ear, %name% never looked so happy as when his shop opened and he got his first order of live pigs in stock. | As a butcher, %name% has spent years squishing guts out of dead rabbits and lopping heads off sometimes-dead fish.} {But rumors of animal torture eventually drove the cleaver-swinger from his business. | Given the terrible rumors of dark arts already going around, it wasn't long until people began questioning the source of his meats and drove him out of business. | But killing animals, for one reason or another, didn't quite excite him anymore. He sought something new. | After a human finger was found in one of his deer wrappings, the man was driven from his business. | Some say he most enjoyed butchering for the viziers' men during one of their campaigns against the desert tribes and wishes to return to that experience once more. | Unfortunately, the war drove through his shop, leaving behind a number of carcasses he wouldn't dare butcher. | Butchering a tiny pig became a scandal when it turned out to be a nobleman's pet. He fled to save his own bacon.} {Something about blood and guts sits just right with %name%. In that case, welcome to the battlefield. | %name% looks at everything as a potential meat sale with breathing, moving packaging. | Many are disturbed by %name%'s mere presence and all-too-wide eyes. | %name% is known to bite his tongue and savor the blood. | %name%'s ears perk whenever a pig squeals. The same thing happens when a man screams. Interesting. | %name%'s a butcher, but apparently has little interest in actually feeding the outfit.}"
-        ru = ""
+        ru = "{После смерти отца %name% взял на себя семейную мясную лавку в %randomtown%. | Выросши в бедности, %name% быстро научился забивать и свежевать скот и в конце концов открыл собственную мясную лавку. | Когда засуха погубила поля, мясная лавка %name% расцвела в %randomcitystate%. | Всегда странный мальчик, %name% пристрастился к разделке туш не только ради прибыли, но и ради удовольствия. | Улыбаясь во весь рот, %name% никогда не выглядел таким счастливым, как в день открытия лавки, когда получил первый заказ на живых свиней. | В мясном деле %name% годами потрошил мёртвых кроликов и рубил головы порой уже снулой рыбе.} {Но слухи об истязании животных в конце концов выжили его из лавки. | Учитывая ходившие вокруг страшные слухи о тёмных искусствах, люди вскоре начали спрашивать, откуда берётся его мясо, и выжили его из дела. | Но убивать зверей, по той или иной причине, ему больше не доставляло былого восторга. Он искал чего-то нового. | После того как в одной из его обёрток с олениной нашли человеческий палец, мужчину выгнали из лавки. | Говорят, больше всего ему нравилось разделывать туши для людей визирей во время одного из их походов против пустынных племён, и он мечтает снова пережить это. | К несчастью, война прокатилась по его лавке, оставив после себя несколько туш, которые он не осмелился бы разделать. | Разделка крошечного поросёнка обернулась скандалом, когда выяснилось, что это любимец какого-то дворянина. Он бежал, спасая свой бекон.} {Что-то в крови и потрохах пришлось %name% по вкусу. Что ж, добро пожаловать на поле боя. | %name% видит во всём лишь потенциальную продажу мяса в дышащей, шевелящейся упаковке. | Многих смущает одно лишь присутствие %name% и его чересчур широко распахнутые глаза. | Известно, что %name% прикусывает язык и смакует кровь. | У %name% уши навостряются всякий раз, как визжит свинья. То же самое происходит, когда кричит человек. Любопытно. | %name% — мясник, но, похоже, кормить отряд ему вовсе неинтересно.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\caravan_hand_background.nut
     // context: caravan_hand_background.o.create.m.BackgroundDescription
     {
         en = "Caravan hands are used to long and exhausting travels."
-        ru = ""
+        ru = "Служба в караване приучает к долгим и изнурительным странствиям."
     }
     // context: caravan_hand_background.o.create.m.GoodEnding
     {
         en = "%name% the once-caravan hand retired from fighting. %They% used %their% mercenary money to start a trade-guarding business that specializes in transporting goods through dangerous lands."
-        ru = ""
+        ru = "Караванщик %name% больше не сражается: наёмные сбережения пошли на собственное дело по охране торговли, специализирующееся на перевозке товаров через опасные земли."
     }
     // context: caravan_hand_background.o.create.m.BadEnding
     {
         en = "%name% the caravan hand retired back into guarding trade wagons. %They% died when defending against a brigand ambush. They took %their% shirt and left %their% body in a ditch."
-        ru = ""
+        ru = "Караванщик %name% снова занялся охраной торговых повозок. Жизнь оборвалась в стычке с разбойниками из засады: те сняли с него рубаху, а тело оставили в канаве."
     }
     // context: caravan_hand_background.o.onBuildDescription
     {
         en = "{Always the adventurous type, %name% was easily drawn to the life of a caravan hand. | Orphaned by war and pestilence, %name% grew up under the wings of a traveling merchant. | A caravan hand's life is tough, but %name% could hardly stand staying in one place for too long. | Though the work is dangerous, being a caravan hand allowed %name% to see the world. | When %their% family and obligations were destroyed by fire, %name% saw no reason not to join a passing caravan. | Hardy and resolute, %name% was the first chosen by a merchant to protect his stock as a caravan hand. | Running away from home, it didn't take long for %name% to join and eventually work for a caravan.} {But the trader %they% worked for turned out to be abusive, nary a whip away from being a slave driver. After an intense argument with the man, %name% thought it better to leave before %they% did something awful. | One day, goods went missing and the hand was blamed for it, promptly ending %their% time with the caravan. | But a caravan needs protection for a reason, and an ambush by brigands proved why. %name% barely made it out alive. | Years on the road went without a hitch until a new caravan master refused to pay %name%. With just one hand the caravanner punched her boss and grabbed %their% wages. %They% used both legs to run, though. | Caravans are frequently tense places to be. One fateful evening, in a dispute over gambling debts, %they% stove in the head of another traveler. Fearing retribution, %name% was gone before morning. | Sadly, with the expanding war the caravan's profits were marginal. %name% was let go as the merchants retired their wagons. | After seeing the foul work of beasts on a fellow caravan, it didn't take long for %name% to figure out %their% wages didn't quite meet the level of threats around %them%. | But war deprived the caravan of stock and soon its driver took to selling slaves. Appalled, %name% freed as many as %they% could before leaving for good. | Sadly, %their% caravan began to sell human chattel. While the profits were enormous, it garnered the attention of a local militia - and their pitchforks. One ambush later and %name% was running for %their% life.} {Now uncertain of what to do, %they% seeks any opportunity that might come by. | A %person% like %name% is no stranger to danger, making %them% a good fit for any mercenary group. | With %their% caravan days behind %them%, working as a sellsword was just another avenue for adventure and profit. | In %name%'s mind, being a mercenary is a lot like being a caravanner. Just better paid. | Well versed to traveling, %name% seems like a natural fit to the tasks already befit for a mercenary. | Years of road travel have molded %name% into quite the durable figure. Any group of mercenaries could use more %people% like her.}"
-        ru = ""
+        ru = "{От природы авантюрного склада, %name% легко поддался соблазну жизни караванщика. | Осиротев из-за войны и мора, %name% вырос под крылом странствующего торговца. | Жизнь караванщика тяжела, но %name% с трудом выносил долгое сидение на одном месте. | Хоть работа и опасна, она позволила %name% повидать мир. | Когда семья и обязательства %name% сгорели в огне, он не нашёл причин не примкнуть к проходящему каравану. | Крепкий и решительный, %name% первым был выбран торговцем для охраны его груза. | Сбежав из дома, %name% вскоре прибился к каравану и со временем стал работать на него.} {Но торговец, на которого он работал, оказался жестоким — от рабовладельца его отделял разве что кнут. После жаркой перепалки с этим человеком %name% решил, что лучше уйти, пока он не натворил чего похуже. | Однажды пропал товар, и вину свалили на караванщика, что разом положило конец его работе в караване. | Но караван не зря нуждается в охране, и засада разбойников доказала это на деле. %name% едва выбрался живым. | Годы в дороге шли без сучка без задоринки, пока новый хозяин каравана не отказался платить %name%. Одной рукой караванщик съездил начальнику по лицу и забрал жалованье. Удирал он, впрочем, на обеих ногах. | В караванах частенько царит напряжение. В один судьбоносный вечер, в споре из-за карточных долгов, %name% проломил голову другому путнику. Опасаясь возмездия, беглец исчез ещё до рассвета. | К сожалению, с разгорающейся войной прибыли каравана стали скудными. %name% рассчитали, когда торговцы поставили повозки на прикол. | Посмотрев на грязную работу зверей с другим караваном, %name% вскоре понял, что его жалованье не слишком соответствует уровню угроз вокруг. | Но война лишила караван товара, и вскоре его хозяин пустился в торговлю рабами. Возмущённый %name% освободил столько, сколько смог, и ушёл насовсем. | Увы, караван %name% начал торговать людьми. Прибыли были огромными, но это привлекло внимание местной милиции — и её вил. После одной засады %name% пустился наутёк, спасая жизнь.} {Теперь, не зная, что делать, он хватается за любую возможность, что подвернётся. | Такому человеку, как %name%, опасность не в новинку, потому он отлично впишется в любую наёмную ватагу. | Оставив караванные дни позади, он пошёл в наёмники — ещё одна тропа к приключениям и прибыли. | На взгляд %name%, быть наёмником почти то же самое, что караванщиком. Просто платят лучше. | Искушённый в дорогах и странствиях, %name% как будто создан для дела наёмника. | Годы дорожных скитаний сделали %name% весьма выносливым: любой наёмной ватаге пригодилось бы побольше таких людей.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\caravan_hand_southern_background.nut
     // context: caravan_hand_southern_background.o.setGender.m.GoodEnding
     {
         en = "%name% the once-caravan hand retired from fighting. She used her mercenary money to start a trade-guarding business that specializes in transporting goods through dangerous lands."
-        ru = ""
+        ru = "Бывшая караванщица %name% отошла от ратных дел. На заработанные наёмницей деньги она открыла дело по охране торговли, специализирующееся на перевозке товаров через опасные земли."
     }
     // context: caravan_hand_southern_background.o.setGender.m.BadEnding
     {
         en = "%name% the caravan hand retired back into guarding trade wagons. She died when defending against an ambush by brigands. They took her clothes and left her body in a ditch."
-        ru = ""
+        ru = "Караванщица %name% снова занялась охраной торговых повозок. В стычке с разбойниками из засады она погибла. Те сняли с неё одежду, а тело бросили в канаву."
     }
     // context: caravan_hand_southern_background.o.onBuildDescription
     {
         en = "{Always the adventurous type, %name% was easily drawn to the life of a caravan hand. | Orphaned by war and pestilence, %name% grew up under the wings of a traveling merchant. | A caravan hand's life is tough, but %name% could hardly stand staying in one place for too long. | Though the work is dangerous, being a caravan hand allowed %name% to see the world. | When %their% family and obligations were destroyed by fire, %name% saw no reason not to join a passing caravan. | Hardy and resolute, %name% was the first chosen by a merchant to protect his stock as a caravan hand. | Running away from home, it didn't take long for %name% to join and eventually work for a caravan.} {But the trader %they% worked for turned out to be abusive, nary a whip away from being a slave driver. After an intense argument with the man, %name% thought it better to leave before %they% did something awful. | One day, goods went missing and the hand was blamed for it, promptly ending %their% time with the caravan. | But a caravan needs protection for a reason, and an ambush by desert raiders proved why. %name% barely made it out alive. | Years on the road went without a hitch until a new caravan master refused to pay %name%. With just one hand the caravanner punched her boss and grabbed %their% wages. %They% used both legs to run, though. | Caravans are frequently tense places to be. One fateful evening, in a dispute over gambling debts, %they% stove in the head of another traveler. Fearing retribution, %name% was gone before morning. | Sadly, with the expanding war the caravan's profits were marginal. %name% was let go as the merchants retired their wagons. | After seeing the foul work of beasts on a fellow caravan, it didn't take long for %name% to figure out %their% wages didn't quite meet the level of threats around %them%. | But war deprived the caravan of stock and soon its driver took to selling slaves. Appalled, %name% freed as many as %they% could before leaving for good. | Sadly, %their% caravan began to sell human chattel. While the profits were enormous, it garnered the attention of a local militia - and their pitchforks. One ambush later and %name% was running for %their% life.} {Now uncertain of what to do, %they% seeks any opportunity that might come by. | A %person% like %name% is no stranger to danger, making %them% a good fit for any mercenary group. | With %their% caravan days behind %them%, working as a sellsword was just another avenue for adventure and profit. | In %name%'s mind, being a mercenary is a lot like being a caravanner. Just better paid. | Well versed to traveling, %name% seems like a natural fit to the tasks already befit for a mercenary. | Years of road travel have molded %name% into quite the durable figure. Any group of mercenaries could use more %people% like her.}"
-        ru = ""
+        ru = "{От природы авантюрного склада, %name% легко поддался соблазну жизни караванщика. | Осиротев из-за войны и мора, %name% вырос под крылом странствующего торговца. | Жизнь караванщика тяжела, но %name% с трудом выносил долгое сидение на одном месте. | Хоть работа и опасна, она позволила %name% повидать мир. | Когда семья и обязательства %name% сгорели в огне, он не нашёл причин не примкнуть к проходящему каравану. | Крепкий и решительный, %name% первым был выбран торговцем для охраны его груза. | Сбежав из дома, %name% вскоре прибился к каравану и со временем стал работать на него.} {Но торговец, на которого он работал, оказался жестоким — от рабовладельца его отделял разве что кнут. После жаркой перепалки с этим человеком %name% решил, что лучше уйти, пока он не натворил чего похуже. | Однажды пропал товар, и вину свалили на караванщика, что разом положило конец его работе в караване. | Но караван не зря нуждается в охране, и засада пустынных налётчиков доказала это на деле. %name% едва выбрался живым. | Годы в дороге шли без сучка без задоринки, пока новый хозяин каравана не отказался платить %name%. Одной рукой караванщик съездил начальнику по лицу и забрал жалованье. Удирал он, впрочем, на обеих ногах. | В караванах частенько царит напряжение. В один судьбоносный вечер, в споре из-за карточных долгов, %name% проломил голову другому путнику. Опасаясь возмездия, беглец исчез ещё до рассвета. | К сожалению, с разгорающейся войной прибыли каравана стали скудными. %name% рассчитали, когда торговцы поставили повозки на прикол. | Посмотрев на грязную работу зверей с другим караваном, %name% вскоре понял, что его жалованье не слишком соответствует уровню угроз вокруг. | Но война лишила караван товара, и вскоре его хозяин пустился в торговлю рабами. Возмущённый %name% освободил столько, сколько смог, и ушёл насовсем. | Увы, караван %name% начал торговать людьми. Прибыли были огромными, но это привлекло внимание местной милиции — и её вил. После одной засады %name% пустился наутёк, спасая жизнь.} {Теперь, не зная, что делать, он хватается за любую возможность, что подвернётся. | Такому человеку, как %name%, опасность не в новинку, потому он отлично впишется в любую наёмную ватагу. | Оставив караванные дни позади, он пошёл в наёмники — ещё одна тропа к приключениям и прибыли. | На взгляд %name%, быть наёмником почти то же самое, что караванщиком. Просто платят лучше. | Искушённый в дорогах и странствиях, %name% как будто создан для дела наёмника. | Годы дорожных скитаний сделали %name% весьма выносливым: любой наёмной ватаге пригодилось бы побольше таких людей.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\character_background.nut
     // context: character_background.o.getName
     {
         // return "Background: Cultist " + this.m.Name;
         mode = "pattern"
-        en = "Background: Cultist <this.m.Name>"
-        ru = ""
+        en = "Background: Cultist <name:str>"
+        ru = "Предыстория: Культист <name>"
     }
     // context: character_background.o.getName
     {
         // return "Background: " + this.m.Name;
         mode = "pattern"
-        en = "Background: <this.m.Name>"
-        ru = ""
+        en = "Background: <name:str>"
+        ru = "Предыстория: <name>"
     }
     // context: character_background.o.getPerkTreeGroupDescription.text
     {
         // text = text + " and " + _p[i].Descriptions[::Math.rand(0, _p[i].Descriptions.len() - 1)];
         mode = "pattern"
-        en = "<text> and <_p[i].Descriptions[::Math.rand(0, _p[i].Descriptions.len()-1)]>"
-        ru = ""
+        en = "<text:str> and <desc:str>"
+        ru = "<text:t> и <desc:t>"
     }
     // context: character_background.o.getPerkTreeGroupDescription.text
     {
         // text = text + " and ";
         mode = "pattern"
-        en = "<text> and "
-        ru = ""
+        en = "<text:str> and "
+        ru = "<text:t> и "
     }
     // context: character_background.o.getPerkBackgroundDescription.getPerkTreeGroupDescription()
     {
         en = "Has an aptitude for"
-        ru = ""
+        ru = "Обладает способностями к"
     }
     // context: character_background.o.getPerkBackgroundDescription.getPerkTreeGroupDescription()
     {
         en = "Likes wearing"
-        ru = ""
+        ru = "Любит носить"
     }
     // context: character_background.o.getPerkBackgroundDescription.getPerkTreeGroupDescription()
     {
         en = "Is skilled in"
-        ru = ""
+        ru = "Искусен в"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.capacities.key
     // en = "Stash"  // внутренний ключ
     // context: character_background.o.getBackgroundDescriptionTooltip.capacities.name
     {
         en = "Inventory Space"
-        ru = ""
+        ru = "Место в обозе"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.capacities.name
     {
         en = "Tools and Supplies"
-        ru = ""
+        ru = "Инструменты и припасы"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.capacities.name
     {
         en = "Ammunition"
-        ru = ""
+        ru = "Боеприпасы"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.capacities.key
     // en = "Meds"  // внутренний ключ
     // context: character_background.o.getBackgroundDescriptionTooltip.capacities.name
     {
         en = "Medical Supplies"
-        ru = ""
+        ru = "Медицинские припасы"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.tooltip.push().text
     {
         en = "[u]Company Capacity[/u]"
-        ru = ""
+        ru = "[u]Вместимость компании[/u]"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.skills.key
     // en = "Injury"  // внутренний ключ
     // context: character_background.o.getBackgroundDescriptionTooltip.skills.name
     {
         en = "Treating Injuries"
-        ru = ""
+        ru = "Лечение травм"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.skills.name
     {
         en = "Medical Supplies Efficiency"
-        ru = ""
+        ru = "Эффективность медицинских припасов"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.skills.name
     {
         en = "Tools Efficiency"
-        ru = ""
+        ru = "Эффективность инструментов"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.skills.name
     {
         en = "Gathering Supplies"
-        ru = ""
+        ru = "Сбор припасов"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.skills.key
-    {
-        en = "Haggle"
-        ru = ""
-    }
+    // en = "Haggle"  // ключ модификатора (не отображается)
     // context: character_background.o.getBackgroundDescriptionTooltip.skills.name
     {
         en = "Haggling"
-        ru = ""
+        ru = "Торг"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.tooltip.push().text
     {
         en = "[u]Company Skills[/u]"
-        ru = ""
+        ru = "[u]Навыки компании[/u]"
     }
     // context: character_background.o.getBackgroundDescriptionTooltip.tooltip.push().text
     {
         en = "[u]Terrain Movement Modifiers[/u]"
-        ru = ""
+        ru = "[u]Модификаторы передвижения по местности[/u]"
     }
     // context: character_background.o.getEffectsTooltip.ret.push().text
     {
         en = "[u]Background Effects[/u]"
-        ru = ""
+        ru = "[u]Эффекты предыстории[/u]"
     }
     // context: character_background.o.getTooltip.ret.push().text
     {
         // text = "Gain a perk point every [color=%positive%]" + this.getContainer().getActor().getVeteranPerks() + "[/color] Levels"
         mode = "pattern"
-        en = "Gain a perk point every [color=%positive%]<this.getContainer().getActor().getVeteranPerks()>[/color] Levels"
-        ru = ""
+        plural = "n"
+        en = "Gain a perk point every [color=%positive%]<n:int>[/color] Levels"
+        n1 = "Получаете очко навыка каждый [color=%positive%]<n>[/color] уровень"
+        n2 = "Получаете очко навыка каждые [color=%positive%]<n>[/color] уровня"
+        n5 = "Получаете очко навыка каждые [color=%positive%]<n>[/color] уровней"
     }
     // context: character_background.o.getAttributesTooltip.getStat.text
     {
         // local text = potential.min + " to " + potential.max;
         mode = "pattern"
-        en = "<potential.min> to <potential.max>"
-        ru = ""
+        en = "<min:int> to <max:int>"
+        ru = "<min> - <max>"
     }
     // context: character_background.o.getAttributesTooltip.text
     {
         en = "Projection of this character's base attribute ranges calculated as if that attribute is improved on every level up from current level to 12."
-        ru = ""
+        ru = "Прогноз диапазонов базовых характеристик этого персонажа, рассчитанный так, будто эта характеристика повышается на каждом уровне с текущего по 12-й."
     }
     // context: character_background.o.getPerkTreeDescription
     {
         // text += "\nTier " + (i + 1) + ": ";
         mode = "pattern"
-        en = "\nTier <i + 1>: "
-        ru = ""
+        en = "\nTier <tier:int>: "
+        ru = "\nСтупень <tier>: "
     }
     // context: character_background.o.buildDescription.vars
-    {
-        en = "randomcity"
-        ru = ""
-    }
+    // en = "randomcity"  // внутренний ключ
     // context: character_background.o.buildDescription.vars
-    {
-        en = "randomvizier"
-        ru = ""
-    }
+    // en = "randomvizier"  // внутренний ключ
     // context: character_background.o.buildDescription.vars
     // en = "randomnamefemale"  // внутренний ключ
     // context: character_background.o.buildDescription.vars.push()
-    {
-        en = "fullname"
-        ru = ""
-    }
+    // en = "fullname"  // внутренний ключ
     // context: character_background.o.getBackgroundTypes
     {
         // return "[color=%negative%]Background Type: " + ret.slice(0, ret.len() - 2) + "[/color]";
         mode = "pattern"
-        en = "[color=%negative%]Background Type: <ret.slice(0, ret.len()-2)>[/color]"
-        ru = ""
+        en = "[color=%negative%]Background Type: <types:str>[/color]"
+        ru = "[color=%negative%]Тип предыстории: <types>[/color]"
     }
     // context: character_background.o.setBodyCharacteristics.sprites
-    {
-        en = "Bodies"
-        ru = ""
-    }
+    // en = "Bodies"  // внутренний ключ
     // context: character_background.o.setBodyCharacteristics.sprites
-    {
-        en = "Faces"
-        ru = ""
-    }
+    // en = "Faces"  // внутренний ключ
     // context: character_background.o.setBodyCharacteristics.sprites
-    {
-        en = "Hairs"
-        ru = ""
-    }
+    // en = "Hairs"  // внутренний ключ
     // context: character_background.o.setBodyCharacteristics.sprites
-    {
-        en = "Beards"
-        ru = ""
-    }
+    // en = "Beards"  // внутренний ключ
     // FILE: mod_legends\hooks\skills\backgrounds\companion_1h_background.nut
     // context: companion_1h_background.o.create.m.GoodEnding
     {
         en = "%They% was with you from the start, %name%, and %they% was with you in retirement, leaving the company not long after you did. But %they% wasn't yet done with the fighting life and took up fighting for another company - %their% own. Having learned so much from your leadership, %they% is making you about as proud as any %offspring% could. Ironically, %they% hates the notion of you being a parental figure to %them%, and you always tell %them% you'd never parent a %offspring% so ugly to begin with. You keep in touch to this day."
-        ru = ""
+        ru = "С самого начала %name% был с вами и оставался рядом даже после вашего ухода на покой, покинув отряд вскоре после вас. Но с ратной жизнью он ещё не покончил и пошёл сражаться за другую компанию — за собственную. Переняв так много от вашего руководства, он делает вас почти настолько гордым, насколько может гордиться отец собственным отпрыском. По иронии судьбы, ему ненавистна мысль о том, что вы для него фигура родителя, а вы вечно говорите ему, что ни за что не стали бы воспитывать такого уродливого отпрыска. Вы до сих пор поддерживаете связь."
     }
     // context: companion_1h_background.o.create.m.BadEnding
     {
         en = "With you from the start, %name% was as loyal as %they% was talented. %They% stayed with the company for a time before eventually leaving to forge out a path for %themselves%. The other day, you received a letter from the mercenary stating that %they% had started %their% own company and was in dire need of help. Unfortunately, the message was dated to nearly a full year ago. When you investigated the existence of %their% company, you learned that it had been completely annihilated in a battle between nobles."
-        ru = ""
+        ru = "С самого начала %name% был рядом с вами: верный не меньше, чем талантливый. Он оставался в отряде некоторое время, а потом ушёл прокладывать собственный путь. На днях вы получили письмо от наёмника о том, что тот основал собственную компанию и остро нуждается в помощи. К несчастью, письмо было датировано почти годом ранее. Когда вы навели справки о существовании его компании, то узнали, что её целиком истребили в битве между дворянами."
     }
     // context: companion_1h_background.o.onBuildDescription
     {
         en = "%name% is not known to be a big talker, but he has every right to be. {He's saved the lives of both %2h% and %ranged%. | He once spared you from an orc's wicked chain. | An assassin would have killed you in a pub were it not for this man. | A misfired crossbow nearly took out your eye - hadn't %name%'s shield been there to stop it. | He once pushed two men off a cliff using only his shield and two strong legs. | He learned how to fight from his father, a vanguard at the Battle of Many Names. | Sacrificing his family's heirloom - an old shield of wood and studded iron - he saved your life. | A man of rather consistent heroism, he pulled a drunken %2h% from a pub fire. | Faced with a horde of goblins, he used his shield and strength to push a hole in their lines, opening the way for %2h% and %ranged% to kill them all.} With quick whirls and whips of his shield, the man's deflected all manner of mortal danger. Although rather quiet, you've found %name%'s place in a shield-wall to be rather indispensable."
-        ru = ""
+        ru = "%name% не слывёт большим любителем поговорить, но у него есть на то все основания. {Он спас жизни и %2h%, и %ranged%. | Однажды он избавил вас от худой цепи орка. | Убийца прикончил бы вас в кабаке, если бы не этот человек. | Шальной арбалетный болт едва не лишил вас глаза — не окажись на его пути щита %name%. | Однажды он столкнул с утёса двух человек, орудуя лишь щитом и двумя крепкими ногами. | Он учился бою у отца, служившего в авангарде в Битве Многих Имён. | Пожертвовав семейной реликвией — старым щитом из дерева с железными заклёпками, — он спас вам жизнь. | Неизменно доблестный, он вытащил пьяного %2h% из горящей таверны. | Столкнувшись с ордой гоблинов, он щитом и силой пробил брешь в их строю, открыв %2h% и %ranged% путь, чтобы прикончить всех до единого.} Быстрыми кругами и взмахами щита этот человек отводил любую смертельную опасность. Хоть он и молчалив, место %name% в стене щитов оказалось для вас поистине незаменимым."
     }
     // context: companion_1h_background.o.onPrepareVariables._vars.push()
-    {
-        en = "1h"
-        ru = ""
-    }
+    // en = "1h"  // внутренний ключ
     // context: companion_1h_background.o.onPrepareVariables._vars.push()
     // en = "2h"  // внутренний ключ
     // context: companion_1h_background.o.onPrepareVariables._vars.push()
-    {
-        en = "ranged"
-        ru = ""
-    }
+    // en = "ranged"  // внутренний ключ
     // FILE: mod_legends\hooks\skills\backgrounds\companion_2h_background.nut
     // context: companion_2h_background.o.onBuildDescription
     {
         en = "Brooding and at times suicidal, it's no surprise that %name% is frequently found diving into battle with nothing more than a large two-hander. {Clothed in murderous intent, you once saw him cleave a man in two - top to bottom. | It is said that he once cleaved a warrior orc in two, leaving the trunk of its legs still standing. | The man is known to ignore the fragility of his own mortality just to end the life of another. | He thrives being in the thick of battle where he can swing his weapons with little regard for safety or accuracy. | Supposedly, he once won a jousting tournament, but had to flee after bedding a watching nobleman's wife. | The man is not a murderer, but he would have made a fine one. | Seemingly unstoppable at times, you are glad to have the man on your side. | In a fit of bloodthirsty rage he once impaled two goblins on one pike. | A strong brute, you once saw %name% kill someone just on his backswing.} He'll use any weapon you give him, but %name% has a proclivity towards those that can make calamitous ruin out of a man's body."
-        ru = ""
+        ru = "Угрюмый и порой одержимый мыслью о самоубийстве, %name% то и дело бросается в бой, имея при себе лишь большой двуручник, — и в этом нет ничего удивительного. {Однажды вы видели, как он, преисполненный убийственных намерений, разрубил человека надвое — от макушки до пят. | Говорят, однажды он рассёк воина-орка надвое, и нижняя половина его туловища ещё оставалась стоять. | Этот человек, как известно, пренебрегает хрупкостью собственной жизни, лишь бы отнять чужую. | Он расцветает в гуще боя, где может размахивать оружием, мало заботясь о безопасности и меткости. | Якобы однажды он победил в турнире по копейным сшибкам, но пришлось бежать, соблазнив жену наблюдавшего за ним дворянина. | Этот человек не убийца, но из него вышел бы отменный убийца. | Порой кажущийся неостановимым, вы рады, что он на вашей стороне. | В приступе кровожадной ярости он однажды насадил на одну пику двух гоблинов. | Сильный громила, однажды вы видели, как %name% убил человека одним лишь обратным замахом.} Он возьмётся за любое оружие, что вы ему дадите, но %name% предпочитает то, что способно превратить человеческое тело в кровавое месиво."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\companion_ranged_background.nut
     // context: companion_ranged_background.o.onBuildDescription
     {
         en = "%name% is one of the more talented marksman you've encountered in your travels. {After he saved your life with an arrow into the heart of a would-be assassin, you hired the man on the spot. | Learning of the man was easy - you just had to find the winner of a local shooting competition. | He once won an archery contest that had over a hundred participants from all the lands. | It is said that he can split an arrow - mid-flight. | You found the man on a farm where, obviously, you thought his shooting talents were going to waste. | A poacher, a bowyer, an archer, the man's skills have gotten plenty of use. You suspect he readily accepted your offer for mercenary work just to say 'he's done it all'. | You once saw him shoot the moon, but that may have been some sort of trick. | A clever bowman, he once loosed two arrows simultaneously to kill a charging set of brigands.} While he has a fondness for killing from afar, %name%'s no slouch in close-quarters combat."
-        ru = ""
+        ru = "%name% — один из самых метких стрелков, каких вы встречали в своих странствиях. {После того как он спас вам жизнь, всадив стрелу в сердце наёмного убийцы, вы наняли этого человека на месте. | Узнать о нём оказалось легко — достаточно было найти победителя местного состязания стрелков. | Однажды он победил в состязании по стрельбе из лука, где участвовало более сотни стрелков со всех земель. | Говорят, он способен расщепить стрелу — прямо в полёте. | Вы нашли этого человека на ферме, где, как вам очевидно показалось, его талант стрелка пропадал зря. | Браконьер, мастер луков, стрелок — его умения получили немалое применение. Вы подозреваете, что он с лёгкостью согласился на ваше предложение стать наёмником хотя бы ради того, чтобы сказать: 'он всё это уже испробовал'. | Однажды вы видели, как он подстрелил луну, но, возможно, это была какая-то хитрость. | Искусный лучник, он однажды выпустил две стрелы разом, чтобы прикончить двух бросившихся в атаку разбойников.} Хотя он любит убивать издалека, %name% отнюдь не слабак в ближнем бою."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\converted_cultist_background.nut
     // context: converted_cultist_background.o.create.m.Titles
     {
         en = "the Cultist"
-        ru = ""
+        ru = "Культист"
     }
     // context: converted_cultist_background.o.create.m.Titles
     {
         en = "the Mad"
-        ru = ""
+        ru = "Безумный"
     }
     // context: converted_cultist_background.o.create.m.Titles
     {
         en = "the Believer"
-        ru = ""
+        ru = "Верующий"
     }
     // context: converted_cultist_background.o.create.m.Titles
     {
         en = "the Insane"
-        ru = ""
+        ru = "Сумасшедший"
     }
     // context: converted_cultist_background.o.onBuildDescription
     {
         en = "Who this figure was no longer matters. They now bear the mark of Davkul on their forehead and while their lips do not yet know the words of his newfound religion, they speak of the cult's fascination in a familiar tongue. Darkness, they say, is coming."
-        ru = ""
+        ru = "Кем была эта фигура раньше, уже не имеет значения. Теперь у них на лбу знак Давкула, и хотя их губы ещё не знают слов этой новой веры, они говорят о притягательности культа на знакомом языке. Тьма, говорят они, уже близко."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\cripple_background.nut
     // context: cripple_background.o.create.m.BackgroundDescription
     {
         en = "The only thing swift about a cripple is their expected demise in a real battle."
-        ru = ""
+        ru = "Единственное, что у калеки скорого, — это его предсказуемая погибель в настоящем бою."
     }
     // context: cripple_background.o.create.m.GoodEnding
     {
         en = "It's shocking that a %person% of %name%'s stature survived at all, but the cripple did retire from the %companyname% with a sizeable stack of crowns. %They% runs an orphanage these days, spending %their% crowns to help the world's broken and abandoned children. That, or it's just a front for cheap labor. Can't be too sure these days."
-        ru = ""
+        ru = "Поразительно, что человек такого сложения, как %name%, вообще выжил, но калека всё-таки ушёл на покой из %companyname%, унося с собой внушительную стопку крон. Теперь он содержит приют для сирот и тратит свои кроны, помогая искалеченным и брошенным детям этого мира. Впрочем, возможно, это лишь прикрытие для дешёвой рабочей силы. В нынешние времена ни в чём нельзя быть уверенным."
     }
     // context: cripple_background.o.create.m.BadEnding
     {
         en = "When you left the %companyname%, there was one thing you were almost certain of: that damned cripple, %name%, wouldn't last long. Despite all odds, %they% did survive. Long enough in fact to retire %themselves%, albeit departing with about as many crowns as %they% had when %they% joined up. You've no idea what became of %them%, but surely %they're% dead by now. Surely, right?"
-        ru = ""
+        ru = "Когда вы покидали %companyname%, в одном вы были почти уверены: этот проклятый калека %name% долго не протянет. Вопреки всему он выжил. И прожил достаточно долго, чтобы самому уйти на покой, хотя унёс с собой примерно столько же крон, сколько имел, когда присоединился к отряду. Вы понятия не имеете, что с ним стало, но к нынешнему дню он уж точно мёртв. Точно, правда?"
     }
     // context: cripple_background.o.create.m.Titles
     {
         en = "the Cripple"
-        ru = ""
+        ru = "Калека"
     }
     // context: cripple_background.o.create.m.Titles
     {
         en = "the Maimed"
-        ru = ""
+        ru = "Изувеченный"
     }
     // context: cripple_background.o.create.m.Titles
     {
         en = "the Broken"
-        ru = ""
+        ru = "Сломленный"
     }
     // context: cripple_background.o.create.m.Titles
     {
         en = "the Grotesque"
-        ru = ""
+        ru = "Урод"
     }
     // context: cripple_background.o.onBuildDescription
     {
         en = "%name% {hobbles toward you like a mangy dog | greets you with a hand missing numerous fingers | smiles at you with a toothless grin | carries the slouching posture of a woman with a broken back | wobbles on two very stiff, possibly even wooden legs | uses a cane to walk toward you | crawls toward you at first, but then rises to her feet with all the grace of a drunk on church steps | has bones that creak and croak with every step | carries an arm in a sling, and has a cane standing in support for one of her legs | has a smashed nose and two blackened eyes | looks like someone tried to scalp and burn her alive | has flesh that smells partly cooked, her eyes wincing with every step she takes toward you | is missing two ears, though the holes she still hears | reeks of shit and urine | is missing one eye, and the other wanders severely | has two lazy eyes and a crooked, gap-filled smile}. She explains that {she was once a mason, but that she was attacked by a madman for trying to replicate his work | she once donned the atire of a belly dancer, but that cruel fate has taken all of that from her | once upon a time she was a Vizier's wife, but her poor vocabulary suggests this may be a lie | she was a peddler once, but the sale of a lobo-rail ended with her at the mercy of an angry town mob | she dabbled in cultism, but when she bailed they punished her for it | she used to wash and cook for decadent traders, but a beatdown by nomad raiders left her crippled | she used to serve food in the arena, but a bad match ended with her horribly crippled | she used to rob graves, but when she got caught a parishioner broke more of her bones than she knew a skeleton even had | she dabbled in {the arcane arts | necromancy} but, made obvious by her near-deathly state, that experiment was shortlived | she was once a successful gambler, but as it turns out not paying back your debts is bad for business - and your bones | she used to catch rats for a living, but apparently a giant rat paid her a vengeful visit in the night | she once served a vizier of %randomcitystate%, but after dropping a plate of food she was sent to the dungeons where she was promptly forgotten for years | she once killed a man, sure, but that she deserved a better fate than the irreversible torture she received as punishment | she used to hunt witches, but a cruel mistress tricked her into drinking a concoction which crippled her very bones | she once deserted an a master and, obviously, got caught | she used to dance for the rich until she accidentally fell down some steps in the middle of a performance. The steps proved rather edgy against her bones, it seems | she was born with a horrific deformity | her father brutally attacked her for not finding a husband early enough | her mother scarred her with endless torture | her siblings tortured hr all her life}. {The woman looks so weak you can almost see her mortal coil flapping in the wind. | Hiring her would almost certainly be the woman's doom. How merciful! | You don't want to be seen as hiring just anybody, but if this woman is a nobody, does that still count as 'anybody'? | You've seen dead people who look better than this woman. | This woman is wolf-lunch on two legs. | The good news is that if she comes back from the dead she shouldn't be too hard to put down a second time. | Dreams and inanimate objects are more threatening than this poor wench. | To be honest, you'd rather hire a child, but apparently people look down on that so here we are instead. | And you thought %randombrother% smelled bad. | Hiring a woman such as this would send anyone's moral compass spinning. | Oh c'mon, look at her! Are the %companyname% really that in need of warm bodies? | Hiring this woman just wouldn't be right. Whelp, here goes. | A pair of crutches has more value than this poor woman. | This woman is in such a sorry state she can play dead standing up.}"
-        ru = ""
+        ru = "%name% {ковыляет к вам, словно паршивая собака | здоровается с вами рукой, на которой не хватает нескольких пальцев | улыбается вам беззубой ухмылкой | сутулится, словно у неё сломана спина | шатается на двух очень жёстких, возможно, даже деревянных ногах | подходит к вам, опираясь на трость | сначала ползёт к вам, но затем поднимается на ноги с грацией пьяницы на церковных ступенях | кости у неё скрипят и хрустят при каждом шаге | держит руку на перевязи, а для одной из ног использует трость как опору | у неё свёрнут нос и два подбитых глаза | такое ощущение, что кто-то пытался снять с неё скальп и сжечь её заживо | от её плоти пахнет словно от полуготового мяса, и она морщится от боли при каждом шаге к вам | у неё нет обоих ушей, но сквозь оставшиеся дыры она всё ещё слышит | от неё разит дерьмом и мочой | у неё нет одного глаза, а второй сильно косит в разные стороны | у неё оба глаза косят, а на лице кривая, щербатая улыбка}. Она объясняет, что {когда-то она была каменщицей, но на неё напал безумец, когда она попыталась повторить его работу | однажды она надела костюм танцовщицы живота, но жестокая судьба отняла у неё всё это | когда-то она была женой визиря, но её скудный словарный запас заставляет думать, что это ложь | когда-то она была торговкой вразнос, но продажа волкорыси закончилась тем, что она оказалась во власти разъярённой городской толпы | увлекалась культизмом, но когда бросила это дело, её за это наказали | стирала и готовила для развратных торговцев, но избиение кочевниками-налётчиками оставило её калекой | подавала еду на арене, но неудачный поединок искалечил её | грабила могилы, но когда её поймали, прихожанин сломал ей больше костей, чем она подозревала у себя в скелете | увлекалась {тайными искусствами | некромантией}, но, судя по её почти мёртвому виду, эксперимент длился недолго | когда-то она успешно играла в азартные игры, но, как оказалось, не платить по долгам вредно для дела — и для костей | зарабатывала на жизнь ловлей крыс, но, видимо, одна гигантская крыса нанесла ей ночью ответный визит из мести | однажды прислуживала визирю %randomcitystate%, но после того как уронила тарелку с едой, её бросили в темницу, где вскоре забыли на долгие годы | она действительно однажды убила человека, но сама заслуживала лучшей участи, чем необратимые пытки, которым её подвергли в наказание | охотилась на ведьм, но жестокая госпожа обманом заставила её выпить зелье, которое искалечило её кости | однажды сбежала от хозяина и, разумеется, была поймана | танцевала для богачей, пока посреди выступления случайно не упала с лестницы. Видимо, ступени оказались слишком ребристыми для её костей | родилась с чудовищным уродством | отец жестоко избил её за то, что она вовремя не нашла мужа | мать изувечила её бесконечными пытками | братья и сёстры пытали её всю жизнь}. {Женщина выглядит такой слабой, что кажется, будто её бренная оболочка трепещет на ветру. | Нанять её — почти наверняка обречь эту женщину на погибель. Как милосердно! | Вы не хотите, чтобы вас видели нанимающим кого попало, но если эта женщина — никто, разве это всё равно 'кто попало'? | Вы видели покойников и получше, чем эта женщина. | Эта женщина — волчий обед на двух ногах. | Хорошая новость: если она вернётся с того света, прикончить её во второй раз не составит труда. | Сны и неодушевлённые предметы внушают больше страха, чем эта бедная девица. | Честно говоря, вы бы скорее наняли ребёнка, но, как видно, люди на это смотрят косо, так что будем иметь дело с тем, что есть. | А вы-то думали, что от %randombrother% плохо пахнет. | Наём такой женщины заставит закружиться любой нравственный компас. | Да ладно, посмотрите на неё! Неужели %companyname% так отчаянно нуждается в тёплых телах? | Нанять эту женщину было бы просто неправильно. Что ж, поехали. | Пара костылей ценнее этой бедной женщины. | Эта женщина в таком жалком состоянии, что может притворяться мёртвой стоя.}"
     }
     // context: cripple_background.o.onBuildDescription
     {
         en = "%name% {hobbles toward you like a mangy dog | greets you with a hand missing numerous fingers | smiles at you with a toothless grin | carries the slouching posture of a man with a broken back | wobbles on two very stiff, possibly even wooden legs | uses a cane to walk toward you | crawls toward you at first, but then rises to his feet with all the grace of a drunk on church steps | has bones that creak and croak with every step | carries an arm in a sling, and has a cane standing in support for one of his legs | has a smashed nose and two blackened eyes | looks like someone tried to scalp and burn him alive | has flesh that smells partly cooked, his eyes wincing with every step he takes toward you | is missing two ears, though the holes he still hears | reeks of shit and urine | is missing one eye, and the other wanders severely | has two lazy eyes and a crooked, gap-filled smile}. He explains that {he was once a mason, but that he was attacked by a madman for trying to replicate his work | he once donned armor as a knight, but that cruel fate has taken all of that from him | once upon a time he was a Vizier, but his poor vocabulary suggests this may be a lie | he was a peddler once, but the sale of a lobo-rail ended with him at the mercy of an angry town mob | he dabbled in cultism, but when he bailed they punished him for it | he used to brawl for decadent traders, but a beatdown by other fighters left him crippled | he used to fight in the arena, but a bad match ended with him horribly crippled | he used to rob graves, but when he got caught a parishioner broke more of his bones than he knew a skeleton even had | he dabbled in {the arcane arts | necromancy} but, made obvious by his near-deathly state, that experiment was shortlived | he was once a successful gambler, but as it turns out not paying back your debts is bad for business - and your bones | he used to catch rats for a living, but apparently a giant rat paid him a vengeful visit in the night | he once served a vizier of %randomcitystate%, but after dropping a plate of food he was sent to the dungeons where he was promptly forgotten for years | he once killed a man, sure, but that he deserved a better fate than the irreversible torture he received as punishment | he used to hunt witches, but a cruel mistress tricked him into drinking a concoction which crippled his very bones | he once deserted an army and, obviously, got caught | he used to juggle for the rich until he accidentally fell down some steps in the middle of a stunt. The steps proved rather edgy against his bones, it seems | he was born with a horrific deformity | his father brutally attacked him for not living up to his image | his mother scarred him with endless torture | his siblings tortured him all his life}. {The man looks so weak you can almost see his mortal coil flapping in the wind. | Hiring him would almost certainly be the man's doom. How merciful! | You don't want to be seen as hiring just anybody, but if this guy is a nobody, does that still count as 'anybody'? | You've seen dead people who look better than this man. | This guy is wolf-lunch on two legs. | The good news is that if he comes back from the dead he shouldn't be too hard to put down a second time. | Dreams and inanimate objects are more threatening than this poor git. | To be honest, you'd rather hire a child, but apparently people look down on that so here we are instead. | And you thought %randombrother% smelled bad. | Hiring a man such as this would send anyone's moral compass spinning. | Oh c'mon, look at him! Are the %companyname% really that in need of warm bodies? | Hiring this man just wouldn't be right. Whelp, here goes. | A pair of crutches has more value than this poor man. | This man is in such a sorry state he can play dead standing up.}"
-        ru = ""
+        ru = "%name% {ковыляет к вам, словно паршивый пёс | здоровается с вами рукой, на которой не хватает нескольких пальцев | улыбается вам беззубой ухмылкой | сутулится, словно у него сломана спина | шатается на двух очень жёстких, возможно, даже деревянных ногах | подходит к вам, опираясь на трость | сначала ползёт к вам, но затем поднимается на ноги с грацией пьяницы на церковных ступенях | кости у него скрипят и хрустят при каждом шаге | держит руку на перевязи, а для одной из ног использует трость как опору | у него свёрнут нос и два подбитых глаза | такое ощущение, что кто-то пытался снять с него скальп и сжечь его заживо | от его плоти пахнет словно от полуготового мяса, и он морщится от боли при каждом шаге к вам | у него нет обоих ушей, но сквозь оставшиеся дыры он всё ещё слышит | от него разит дерьмом и мочой | у него нет одного глаза, а второй сильно косит в разные стороны | у него оба глаза косятся, а на лице кривая, щербатая улыбка}. Он объясняет, что {когда-то он был каменщиком, но на него напал безумец, когда он попытался повторить его работу | однажды он облачился в рыцарские доспехи, но жестокая судьба отняла у него всё это | когда-то он был визирем, но его скудный словарный запас заставляет думать, что это ложь | когда-то он был торговцем вразнос, но продажа волкорыси закончилась тем, что он оказался во власти разъярённой городской толпы | увлекался культизмом, но когда бросил это дело, его за это наказали | участвовал в кулачных боях для развратных торговцев, но побои от других бойцов сделали его калекой | сражался на арене, но неудачный поединок искалечил его | грабил могилы, но когда его поймали, прихожанин сломал ему больше костей, чем он подозревал у себя в скелете | увлекался {тёмными искусствами | некромантией}, но, судя по его почти мёртвому виду, эксперимент длился недолго | когда-то он успешно играл в азартные игры, но, как оказалось, не платить по долгам вредно для дела — и для костей | зарабатывал на жизнь ловлей крыс, но, видимо, одна гигантская крыса нанесла ему ночью ответный визит из мести | однажды прислуживал визирю %randomcitystate%, но после того как уронил тарелку с едой, его бросили в темницу, где вскоре забыли на долгие годы | он действительно однажды убил человека, но сам заслуживал лучшей участи, чем необратимые пытки, которым его подвергли в наказание | охотился на ведьм, но жестокая госпожа обманом заставила его выпить зелье, которое искалечило его кости | однажды дезертировал из армии и, разумеется, был пойман | жонглировал для богачей, пока посреди трюка случайно не упал со ступеней. Видимо, ступени оказались слишком ребристыми для его костей | родился с чудовищным уродством | отец жестоко избил его за то, что он не оправдал его ожиданий | мать изувечила его бесконечными пытками | братья и сёстры пытали его всю жизнь}. {Мужчина выглядит таким слабым, что кажется, будто его бренная оболочка трепещет на ветру. | Нанять его — почти наверняка обречь этого мужчину на погибель. Как милосердно! | Вы не хотите, чтобы вас видели нанимающим кого попало, но если этот тип — никто, разве это всё равно 'кто попало'? | Вы видели покойников и получше, чем этот мужчина. | Этот тип — волчий обед на двух ногах. | Хорошая новость: если он вернётся с того света, прикончить его во второй раз не составит труда. | Сны и неодушевлённые предметы внушают больше страха, чем этот бедный недоумок. | Честно говоря, вы бы скорее наняли ребёнка, но, как видно, люди на это смотрят косо, так что будем иметь дело с тем, что есть. | А вы-то думали, что от %randombrother% плохо пахнет. | Наём такого мужчины заставит закружиться любой нравственный компас. | Да ладно, посмотрите на него! Неужели %companyname% так отчаянно нуждается в тёплых телах? | Нанять этого мужчину было бы просто неправильно. Что ж, поехали. | Пара костылей ценнее этого бедного мужчины. | Этот мужчина в таком жалком состоянии, что может притворяться мёртвым стоя.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\cripple_southern_background.nut
     // context: cripple_southern_background.o.onBuildDescription
     {
         en = "%name% {hobbles toward you like a mangy dog | greets you with a hand missing numerous fingers | smiles at you with a toothless grin | carries the slouching posture of a %person% with a broken back | wobbles on two very stiff, possibly even wooden legs | uses a cane to walk toward you | crawls toward you at first, but then rises to %their% feet with all the grace of a drunk on church steps | has bones that creak and croak with every step | carries an arm in a sling, and has a cane standing in support for one of %their% legs | has a smashed nose and two blackened eyes | looks like someone tried to scalp and burn %them% alive | has flesh that smells partly cooked, %their% eyes wincing with every step %they% takes toward you | is missing two ears, though the holes still hear | reeks of shit and urine | is missing one eye, and the other wanders severely | has two lazy eyes and a crooked, gap-filled smile}. %They% explains that {%they% was once a mason, but that %they% was attacked by a madman for trying to replicate %their% work | %they% once donned the attire of a belly dancer, but that cruel fate has taken all of that from %them% | once upon a time %they% was a Vizier's wife, but her poor vocabulary suggests this may be a lie | she was a peddler once, but the sale of a lobo-rail ended with her at the mercy of an angry town mob | she dabbled in cultism, but when she bailed they punished her for it | she used to wash and cook for decadent traders, but a beatdown by nomad raiders left her crippled | she used to serve food in the arena, but a bad match ended with her horribly crippled | she used to rob graves, but when she got caught a parishioner broke more of her bones than she knew a skeleton even had | she dabbled in {the arcane arts | necromancy} but, made obvious by her near-deathly state, that experiment was shortlived | she was once a successful gambler, but as it turns out not paying back your debts is bad for business - and your bones | she used to catch rats for a living, but apparently a giant rat paid her a vengeful visit in the night | she once served a vizier of %randomcitystate%, but after dropping a plate of food she was sent to the dungeons where she was promptly forgotten for years | she once killed a man, sure, but that she deserved a better fate than the irreversible torture she received as punishment | she used to hunt witches, but a cruel mistress tricked him into drinking a concoction which crippled her very bones | she once deserted an a master and, obviously, got caught | she used to dance for the rich until she accidentally fell down some steps in the middle of a performance. The steps proved rather edgy against her bones, it seems | she was born with a horrific deformity | her father brutally attacked her for not finding a husband early enough | her mother scarred her with endless torture | her siblings tortured hr all her life}. {The woman looks so weak you can almost see her mortal coil flapping in the wind. | Hiring her would almost certainly be the woman's doom. How merciful! | You don't want to be seen as hiring just anybody, but if this woman is a nobody, does that still count as 'anybody'? | You've seen dead people who look better than this woman. | This woman is wolf-lunch on two legs. | The good news is that if she comes back from the dead she shouldn't be too hard to put down a second time. | Dreams and inanimate objects are more threatening than this poor wench. | To be honest, you'd rather hire a child, but apparently people look down on that so here we are instead. | And you thought %randombrother% smelled bad. | Hiring a woman such as this would send anyone's moral compass spinning. | Oh c'mon, look at her! Are the %companyname% really that in need of warm bodies? | Hiring this woman just wouldn't be right. Whelp, here goes. | A pair of crutches has more value than this poor woman. | This woman is in such a sorry state she can play dead standing up.}"
-        ru = ""
+        ru = "%name% {ковыляет к вам, словно паршивая собака | здоровается с вами рукой, на которой не хватает нескольких пальцев | улыбается вам беззубой ухмылкой | сутулится, словно у неё сломана спина | шатается на двух очень жёстких, возможно, даже деревянных ногах | подходит к вам, опираясь на трость | сначала ползёт к вам, но затем поднимается на ноги с грацией пьяницы на церковных ступенях | кости у неё скрипят и хрустят при каждом шаге | держит руку на перевязи, а для одной из ног использует трость как опору | у неё свёрнут нос и два подбитых глаза | такое ощущение, что кто-то пытался снять с неё скальп и сжечь её заживо | от её плоти пахнет словно от полуготового мяса, и она морщится от боли при каждом шаге к вам | у неё нет обоих ушей, но сквозь оставшиеся дыры она всё ещё слышит | от неё разит дерьмом и мочой | у неё нет одного глаза, а второй сильно косит в разные стороны | у неё оба глаза косят, а на лице кривая, щербатая улыбка}. Она объясняет, что {когда-то она была каменщицей, но на неё напал безумец, когда она попыталась повторить его работу | однажды она надела костюм танцовщицы живота, но жестокая судьба отняла у неё всё это | когда-то она была женой визиря, но её скудный словарный запас заставляет думать, что это ложь | когда-то она была торговкой вразнос, но продажа волкорыси закончилась тем, что она оказалась во власти разъярённой городской толпы | увлекалась культизмом, но когда бросила это дело, её за это наказали | стирала и готовила для развратных торговцев, но избиение кочевниками-налётчиками оставило её калекой | подавала еду на арене, но неудачный поединок искалечил её | грабила могилы, но когда её поймали, прихожанин сломал ей больше костей, чем она подозревала у себя в скелете | увлекалась {тайными искусствами | некромантией}, но, судя по её почти мёртвому виду, эксперимент длился недолго | когда-то она успешно играла в азартные игры, но, как оказалось, не платить по долгам вредно для дела — и для костей | зарабатывала на жизнь ловлей крыс, но, видимо, одна гигантская крыса нанесла ей ночью ответный визит из мести | однажды прислуживала визирю %randomcitystate%, но после того как уронила тарелку с едой, её бросили в темницу, где вскоре забыли на долгие годы | она действительно однажды убила человека, но сама заслуживала лучшей участи, чем необратимые пытки, которым её подвергли в наказание | охотилась на ведьм, но жестокая госпожа обманом заставила её выпить зелье, которое искалечило её кости | однажды сбежала от хозяина и, разумеется, была поймана | танцевала для богачей, пока посреди выступления случайно не упала с лестницы. Видимо, ступени оказались слишком ребристыми для её костей | родилась с чудовищным уродством | отец жестоко избил её за то, что она вовремя не нашла мужа | мать изувечила её бесконечными пытками | братья и сёстры пытали её всю жизнь}. {Женщина выглядит такой слабой, что кажется, будто её бренная оболочка трепещет на ветру. | Нанять её — почти наверняка обречь эту женщину на погибель. Как милосердно! | Вы не хотите, чтобы вас видели нанимающим кого попало, но если эта женщина — никто, разве это всё равно 'кто попало'? | Вы видели покойников и получше, чем эта женщина. | Эта женщина — волчий обед на двух ногах. | Хорошая новость: если она вернётся с того света, прикончить её во второй раз не составит труда. | Сны и неодушевлённые предметы внушают больше страха, чем эта бедная девица. | Честно говоря, вы бы скорее наняли ребёнка, но, как видно, люди на это смотрят косо, так что будем иметь дело с тем, что есть. | А вы-то думали, что от %randombrother% плохо пахнет. | Наём такой женщины заставит закружиться любой нравственный компас. | Да ладно, посмотрите на неё! Неужели %companyname% так отчаянно нуждается в тёплых телах? | Нанять эту женщину было бы просто неправильно. Что ж, поехали. | Пара костылей ценнее этой бедной женщины. | Эта женщина в таком жалком состоянии, что может притворяться мёртвой стоя.}"
     }
     // context: cripple_southern_background.o.onBuildDescription
     {
         en = "%name% {hobbles toward you like a mangy dog | greets you with a hand missing numerous fingers | smiles at you with a toothless grin | carries the slouching posture of a man with a broken back | wobbles on two very stiff, possibly even wooden legs | uses a cane to walk toward you | crawls toward you at first, but then rises to his feet with all the grace of a drunk on church steps | has bones that creak and croak with every step | carries an arm in a sling, and has a cane standing in support for one of his legs | has a smashed nose and two blackened eyes | looks like someone tried to scalp and burn him alive | has flesh that smells partly cooked, his eyes wincing with every step he takes toward you | is missing two ears, though the holes still hear | reeks of shit and urine | is missing one eye, and the other wanders severely | has two lazy eyes and a crooked, gap-filled smile}. He explains that {he was once a mason, but that he was attacked by a madman for trying to replicate his work | he once donned armor as a knight, but that cruel fate has taken all of that from him | once upon a time he was a Vizier, but his poor vocabulary suggests this may be a lie | he was a peddler once, but the sale of a lobo-rail ended with him at the mercy of an angry town mob | he dabbled in cultism, but when he bailed they punished him for it | he used to brawl for decadent traders, but a beatdown by other fighters left him crippled | he used to fight in the arena, but a bad match ended with him horribly crippled | he used to rob graves, but when he got caught a parishioner broke more of his bones than he knew a skeleton even had | he dabbled in {the arcane arts | necromancy} but, made obvious by his near-deathly state, that experiment was shortlived | he was once a successful gambler, but as it turns out not paying back your debts is bad for business - and your bones | he used to catch rats for a living, but apparently a giant rat paid him a vengeful visit in the night | he once served a vizier of %randomcitystate%, but after dropping a plate of food he was sent to the dungeons where he was promptly forgotten for years | he once killed a man, sure, but that he deserved a better fate than the irreversible torture he received as punishment | he used to hunt witches, but a cruel mistress tricked him into drinking a concoction which crippled his very bones | he once deserted an army and, obviously, got caught | he used to juggle for the rich until he accidentally fell down some steps in the middle of a stunt. The steps proved rather edgy against his bones, it seems | he was born with a horrific deformity | his father brutally attacked him for not living up to his image | his mother scarred him with endless torture | his siblings tortured him all his life}. {The man looks so weak you can almost see his mortal coil flapping in the wind. | Hiring him would almost certainly be the man's doom. How merciful! | You don't want to be seen as hiring just anybody, but if this guy is a nobody, does that still count as 'anybody'? | You've seen dead people who look better than this man. | This guy is wolf-lunch on two legs. | The good news is that if he comes back from the dead he shouldn't be too hard to put down a second time. | Dreams and inanimate objects are more threatening than this poor git. | To be honest, you'd rather hire a child, but apparently people look down on that so here we are instead. | And you thought %randombrother% smelled bad. | Hiring a man such as this would send anyone's moral compass spinning. | Oh c'mon, look at him! Are the %companyname% really that in need of warm bodies? | Hiring this man just wouldn't be right. Whelp, here goes. | A pair of crutches has more value than this poor man. | This man is in such a sorry state he can play dead standing up.}"
-        ru = ""
+        ru = "%name% {ковыляет к вам, словно паршивый пёс | здоровается с вами рукой, на которой не хватает нескольких пальцев | улыбается вам беззубой ухмылкой | сутулится, словно у него сломана спина | шатается на двух очень жёстких, возможно, даже деревянных ногах | подходит к вам, опираясь на трость | сначала ползёт к вам, но затем поднимается на ноги с грацией пьяницы на церковных ступенях | кости у него скрипят и хрустят при каждом шаге | держит руку на перевязи, а для одной из ног использует трость как опору | у него свёрнут нос и два подбитых глаза | такое ощущение, что кто-то пытался снять с него скальп и сжечь его заживо | от его плоти пахнет словно от полуготового мяса, и он морщится от боли при каждом шаге к вам | у него нет обоих ушей, но сквозь оставшиеся дыры он всё ещё слышит | от него разит дерьмом и мочой | у него нет одного глаза, а второй сильно косит в разные стороны | у него оба глаза косятся, а на лице кривая, щербатая улыбка}. Он объясняет, что {когда-то он был каменщиком, но на него напал безумец, когда он попытался повторить его работу | однажды он облачился в рыцарские доспехи, но жестокая судьба отняла у него всё это | когда-то он был визирем, но его скудный словарный запас заставляет думать, что это ложь | когда-то он был торговцем вразнос, но продажа волкорыси закончилась тем, что он оказался во власти разъярённой городской толпы | увлекался культизмом, но когда бросил это дело, его за это наказали | участвовал в кулачных боях для развратных торговцев, но побои от других бойцов сделали его калекой | сражался на арене, но неудачный поединок искалечил его | грабил могилы, но когда его поймали, прихожанин сломал ему больше костей, чем он подозревал у себя в скелете | увлекался {тёмными искусствами | некромантией}, но, судя по его почти мёртвому виду, эксперимент длился недолго | когда-то он успешно играл в азартные игры, но, как оказалось, не платить по долгам вредно для дела — и для костей | зарабатывал на жизнь ловлей крыс, но, видимо, одна гигантская крыса нанесла ему ночью ответный визит из мести | однажды прислуживал визирю %randomcitystate%, но после того как уронил тарелку с едой, его бросили в темницу, где вскоре забыли на долгие годы | он действительно однажды убил человека, но сам заслуживал лучшей участи, чем необратимые пытки, которым его подвергли в наказание | охотился на ведьм, но жестокая госпожа обманом заставила его выпить зелье, которое искалечило его кости | однажды дезертировал из армии и, разумеется, был пойман | жонглировал для богачей, пока посреди трюка случайно не упал со ступеней. Видимо, ступени оказались слишком ребристыми для его костей | родился с чудовищным уродством | отец жестоко избил его за то, что он не оправдал его ожиданий | мать изувечила его бесконечными пытками | братья и сёстры пытали его всю жизнь}. {Мужчина выглядит таким слабым, что кажется, будто его бренная оболочка трепещет на ветру. | Нанять его — почти наверняка обречь этого мужчину на погибель. Как милосердно! | Вы не хотите, чтобы вас видели нанимающим кого попало, но если этот тип — никто, разве это всё равно 'кто попало'? | Вы видели покойников и получше, чем этот мужчина. | Этот тип — волчий обед на двух ногах. | Хорошая новость: если он вернётся с того света, прикончить его во второй раз не составит труда. | Сны и неодушевлённые предметы внушают больше страха, чем этот бедный недоумок. | Честно говоря, вы бы скорее наняли ребёнка, но, как видно, люди на это смотрят косо, так что будем иметь дело с тем, что есть. | А вы-то думали, что от %randombrother% плохо пахнет. | Наём такого мужчины заставит закружиться любой нравственный компас. | Да ладно, посмотрите на него! Неужели %companyname% так отчаянно нуждается в тёплых телах? | Нанять этого мужчину было бы просто неправильно. Что ж, поехали. | Пара костылей ценнее этого бедного мужчины. | Этот мужчина в таком жалком состоянии, что может притворяться мёртвым стоя.}"
     }
     // context: cripple_southern_background.o.setGender.m.GoodEnding
     {
         en = "It's shocking that a woman of %name%'s stature survived at all, but the cripple did retire from the %companyname% with a sizeable stack of crowns. She runs an orphanage these days, spending her crowns to help the world's broken and abandoned children. That, or it's just a front for cheap labor. Can't be too sure these days."
-        ru = ""
+        ru = "Поразительно, что женщина такого сложения, как %name%, вообще выжила, но калека всё-таки ушла на покой из %companyname%, унося с собой внушительную стопку крон. Теперь она содержит приют для сирот и тратит свои кроны, помогая искалеченным и брошенным детям этого мира. Впрочем, возможно, это лишь прикрытие для дешёвой рабочей силы. В нынешние времена ни в чём нельзя быть уверенным."
     }
     // context: cripple_southern_background.o.setGender.m.BadEnding
     {
         en = "When you left the %companyname%, there was one thing you were almost certain of: that damned cripple, %name%, wouldn't last long. Despite all odds, she did survive. Long enough in fact to retire herself, albeit departing with about as many crowns as she had when she joined up. You've no idea what became of her, but surely she's dead by now. Surely, right?"
-        ru = ""
+        ru = "Когда вы покидали %companyname%, в одном вы были почти уверены: эта проклятая калека %name% долго не протянет. Вопреки всему она выжила. И прожила достаточно долго, чтобы самой уйти на покой, хотя унесла с собой примерно столько же крон, сколько имела, когда присоединилась к отряду. Вы понятия не имеете, что с ней стало, но к нынешнему дню она уж точно мертва. Точно, правда?"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\crusader_background.nut
     // context: crusader_background.o.create.m.Titles
     {
         en = "the Exalted"
-        ru = ""
+        ru = "Возвышенный"
     }
     // context: crusader_background.o.create.m.Titles
     {
         en = "the Crusader"
-        ru = ""
+        ru = "Крестоносец"
     }
     // context: crusader_background.o.create.m.Titles
     {
         en = "the Argent"
-        ru = ""
+        ru = "Серебряный"
     }
     // context: crusader_background.o.create.m.Titles
     {
         en = "the Holy Champion"
-        ru = ""
+        ru = "Святой Чемпион"
     }
     // context: crusader_background.o.create.m.Titles
     {
         en = "the Venerable"
-        ru = ""
+        ru = "Почтенный"
     }
     // context: crusader_background.o.onBuildDescription
     {
         en = "%name% joined your party during the undead scourge. Little is known about him and he almost never talks save for the occasional grunt while swinging his sword. His language seems to be codified into one simple structure: killing creatures of evil."
-        ru = ""
+        ru = "%name% присоединился к вашему отряду, когда королевство опустошал бич нежити. О нём мало что известно, и он почти никогда не говорит, разве что изредка издаёт рык, взмахивая мечом. Его язык, похоже, сводится к одной простой структуре: убивать порождения зла."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\cultist_background.nut
     // context: cultist_background.o.create.m.BackgroundDescription
     {
         en = "Cultists have a resolve to spread further their cult that is second to few."
-        ru = ""
+        ru = "Культисты обладают решимостью распространять свою веру — мало кто может с ней сравниться."
     }
     // context: cultist_background.o.create.m.GoodEnding
     {
         en = "The cultist, %name%, left the company with a band of cloaked converts. You know not what became of the fanatic, but every so often they appear in your dreams. Often standing alone in a great void and there is always someone, or something, lingering in the black beyond. Every night, this image gets a little more clear, and each night you find yourself staying up later and later just to avoid dreaming at all."
-        ru = ""
+        ru = "Культист %name% покинул отряд в сопровождении шайки обращённых в плащах. Вы не знаете, что стало с этим фанатиком, но время от времени он является вам во сне. Чаще всего он стоит один посреди огромной пустоты, а там, в черноте за её пределами, всегда кто-то или что-то таится. С каждой ночью этот образ становится чуть яснее, и с каждой ночью вы ложитесь всё позже, лишь бы вообще не видеть снов."
     }
     // context: cultist_background.o.create.m.BadEnding
     {
         en = "You heard that %name%, the cultist, left the company at some juncture and went out to spread the faith. There's no telling what became of the fanatic, but there was a recent inquisition against unholy faiths and hundreds of 'folk in dark cloaks with even darker intentions' were burned at the stake across the realm."
-        ru = ""
+        ru = "Вы слышали, что культист %name% в какой-то момент покинул отряд и отправился нести веру в народ. Что сталось с этим фанатиком, неведомо, но недавно началась инквизиция против нечестивых верований, и сотни 'людей в тёмных плащах с ещё более тёмными намерениями' были сожжены на кострах по всему королевству."
     }
     // context: cultist_background.o.create.m.Titles
     {
         en = "the Occultist"
-        ru = ""
+        ru = "Оккультист"
     }
     // context: cultist_background.o.create.m.Titles
     {
         en = "the Follower"
-        ru = ""
+        ru = "Последователь"
     }
     // context: cultist_background.o.create.m.Titles
     {
         en = "the Lost"
-        ru = ""
+        ru = "Потерянный"
     }
     // context: cultist_background.o.create.m.Titles
     {
         en = "the Odd"
-        ru = ""
+        ru = "Чудак"
     }
     // context: cultist_background.o.create.m.Titles
     {
         en = "the Misguided"
-        ru = ""
+        ru = "Заблудший"
     }
     // context: cultist_background.o.create.m.Titles
     {
         en = "the Fanatic"
-        ru = ""
+        ru = "Фанатик"
     }
     // context: cultist_background.o.create.m.Titles
     {
         en = "the Zealot"
-        ru = ""
+        ru = "Ревнитель"
     }
     // context: cultist_background.o.onBuildDescription
     {
         en = "{The cultist stands with a placard hanging from their neck. | Their face is wreathed in garish tattoos. They carry a note. | The face is hidden inside a deep cowl, an islanded tip of a nose all that you see in the darkness. They carry a placard around their neck. | Clothed in rags, it is strange they neither sweat nor shake in heat or cold. Clutching a scroll as if it protects from the very elements. | Scripture is written across their arm in scars, the coda of madness. | The stranger writes in the dirt as quick as someone who has done it a thousand times. The message is clear to see. | They stand with a tome nestled behind a crooked arm. They hand it to you. Opening it, the leather feels like none you've ever touched before. There is only one passage inside, written over and over.} It reads: \"Ph'nglui mglw'nafh Davkul R'lyeh wgah'nagl fhtagn. Nn'nilgh'ri, nn'nglui. Sgn'wahl sll'ha ep'shogg.\" Hmm... quaint."
-        ru = ""
+        ru = "{Культист стоит с табличкой, висящей на шее. | Лицо сплошь покрыто аляповатыми татуировками. В руках — записка. | Лицо скрыто под глубоким капюшоном, и в темноте виден лишь одинокий кончик носа. На шее висит табличка. | В лохмотьях, но, как ни странно, не потеет и не дрожит ни в жару, ни в холод. Сжимает свиток так, словно тот защищает от самой стихии. | Рука исполосована шрамами, складывающимися в писание — коду безумия. | Незнакомец быстро чертит что-то на земле, словно делал это уже тысячу раз. Послание легко прочесть. | Незнакомец стоит, зажав том под кривой рукой, и протягивает его вам. Открыв книгу, вы чувствуете, что кожа переплёта не похожа ни на что, к чему вы когда-либо прикасались. Внутри — лишь один отрывок, повторённый бесчисленное множество раз.} Там написано: Ph'nglui mglw'nafh Davkul R'lyeh wgah'nagl fhtagn. Nn'nilgh'ri, nn'nglui. Sgn'wahl sll'ha ep'shogg. Хм... занятно."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\daytaler_background.nut
     // context: daytaler_background.o.create.m.BackgroundDescription
     {
         en = "Daytalers are used to all kinds of physical work, but don't excel in any."
-        ru = ""
+        ru = "Подёнщики привычны к любой физической работе, но ни в одном деле не преуспевают."
     }
     // context: daytaler_background.o.create.m.GoodEnding
     {
         en = "%name% the daytaler retired from fighting and, well, %they% keeps working with %their% hands. Now %they're% back to laying bricks and carrying hay instead of slaying beasts and crushing heads. %They% took all %their% mercenary money to purchase a bit of land and settle down. While not the richest %person%, word has it that there is hardly a happier %person% in the realm."
-        ru = ""
+        ru = "Подёнщик %name% оставил ратные труды и, что ж, продолжает работать руками. Теперь он снова кладёт кирпичи и таскает сено вместо того, чтобы рубить зверей и дробить головы. Все заработанные наёмничеством деньги он потратил на небольшой клочок земли и осел на месте. Пусть он и не самый богатый человек, но, говорят, вряд ли во всём королевстве найдётся кто-то счастливее."
     }
     // context: daytaler_background.o.create.m.BadEnding
     {
         en = "%name% retired from fighting while %they% still had most of %their% fingers and toes intact. %They% went back to working for the nobility. Last you heard %they% was out {south | north | east | west} building a great tower for some nobleman. Sadly, you also heard that tower collapsed halfway through its construction with many workers going down with it."
-        ru = ""
+        ru = "Подёнщик %name% оставил бои, пока у него ещё были целы почти все пальцы на руках и ногах. Он вернулся к работе на знать. В последний раз вы слышали, что он строит где-то {на юге | на севере | на востоке | на западе} великую башню для какого-то дворянина. Увы, вы также слышали, что эта башня рухнула на полпути, погубив многих рабочих."
     }
     // context: daytaler_background.o.setGender.m.Name
     {
         en = "Washerwoman"
-        ru = ""
+        ru = "Прачка"
     }
     // context: daytaler_background.o.setGender.m.BackgroundDescription
     {
         en = "Washerwomen are used to all kinds of physical work, scrubbing isn't easy work."
-        ru = ""
+        ru = "Прачки привычны к любой физической работе, а стирка — дело не из лёгких."
     }
     // context: daytaler_background.o.onBuildDescription
     {
         en = "{Working here and there | With no steady work | Working on and off | Doing this and that | Having learned no craft}, %name% is known as a washerwoman, someone to ask whenever the linens need their rinse. {Work had been sparse for a while now, so | There was little work to be a had these past weeks, so | %name% wanted to do something she had not done before, so | Despite having no experience in battle, staring too deep into the bottle made her believe that | %name% considered the fighting profession one that doesn't run out of work these days, so | %name% lost her loved one to sickness, as befalls so many these days, and broke down. After weeks blurred by drinking her sorrows away,} a travelling mercenary company seemed a good opportunity {to seek redemption | to earn some coin | to see a bit of the world | to clear her head | to get her to the next village while filling her pockets}."
-        ru = ""
+        ru = "{Работая то тут, то там | Без постоянного заработка | Работая с перебоями | Занимаясь тем и этим | Не обучившись никакому ремеслу}, %name% известна как прачка — к ней обращаются, когда надо прополоскать бельё. {Дел было мало уже довольно давно, поэтому | В последние недели работы почти не было, поэтому | %name% захотела попробовать то, чего ещё никогда не делала, поэтому | Несмотря на отсутствие боевого опыта, слишком глубокий взгляд на дно бутылки укрепил её в мысли, что | %name% сочла ратное ремесло занятием, которое в наши дни не останется без работы, поэтому | %name% потеряла близкого человека из-за болезни, которая, как и многих сегодня, сразила его, и сломалась. После недель, слившихся в пьяном забытьи,} странствующий наёмный отряд — хорошая возможность {искать искупления | заработать немного монет | повидать мир | проветрить голову | добраться до следующей деревни, набивая карманы}."
     }
     // context: daytaler_background.o.onBuildDescription
     {
         en = "{Working here and there | With no steady work | Working on and off | Doing this and that | Having learned no craft}, %name% is known as a daytaler, someone to ask whenever an extra hand is needed. {Work had been sparse for a while now, so | There was little work to be a had these past weeks, so | %name% wanted to do something he had not done before, so | Despite having no experience in battle, staring too deep into the bottle made him believe that | %name% considered the fighting profession one that doesn't run out of work these days, so | %name% lost his loved one to sickness, as befalls so many these days, and broke down. After weeks blurred by drinking his sorrows away,} a travelling mercenary company seemed a good opportunity {to stay with for a while | to earn some coin | to see a bit of the world | to clear his head | to get him to the next village while filling his pockets}."
-        ru = ""
+        ru = "{Работая то тут, то там | Без постоянного заработка | Работая с перебоями | Занимаясь тем и этим | Не обучившись никакому ремеслу}, %name% известен как подёнщик — к нему обращаются, когда нужны лишние руки. {Дел было мало уже довольно давно, поэтому | В последние недели работы почти не было, поэтому | %name% захотел попробовать то, чего ещё никогда не делал, поэтому | Несмотря на отсутствие боевого опыта, слишком глубокий взгляд на дно бутылки укрепил его в мысли, что | %name% счёл ратное ремесло занятием, которое в наши дни не останется без работы, поэтому | %name% потерял близкого человека из-за болезни, которая, как и многих сегодня, сразила его, и сломался. После недель, слившихся в пьяном забытьи,} странствующий наёмный отряд — хорошая возможность {остаться на какое-то время | заработать немного монет | повидать мир | проветрить голову | добраться до следующей деревни, набивая карманы}."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\deserter_background.nut
     // context: deserter_background.o.create.m.BackgroundDescription
     {
         en = "Deserters have received some martial training, but usually aren't eager to put it to use."
-        ru = ""
+        ru = "Дезертиры получили некоторую военную подготовку, но обычно не горят желанием применить её на деле."
     }
     // context: deserter_background.o.create.m.GoodEnding
     {
         en = "%name% the deserter continued fighting for the %companyname%, ever striving to redeem %their% name. Word has it that during a brutal fight with orcs, %they% dove headfirst into a crowd of greenskins, surfing across the top of their shocked heads. %Their% heroism rallied the men to an incredible victory and %they% lives out %their% days getting toasted in every bar %they% enters."
-        ru = ""
+        ru = "Дезертир %name% продолжал сражаться за %companyname%, всё время стремясь восстановить своё доброе имя. Говорят, в жестоком бою с орками он нырнул головой вперёд в самую гущу зеленокожих и прокатился по верхушкам их ошеломлённых голов. Его героизм воодушевил людей на невероятную победу, и теперь он доживает свои дни, принимая здравицы в каждом кабаке, куда ни зайдёт."
     }
     // context: deserter_background.o.create.m.BadEnding
     {
         en = "You heard %name% the deserter actually renewed %their% title and fled a battle the %companyname% had with some greenskins. Goblins caught %them% out in the woods and turned %their% head into a goblet for an orc warlord."
-        ru = ""
+        ru = "Вы слышали, что дезертир %name% всё-таки подтвердил своё звание и сбежал из боя, который %companyname% вела с зеленокожими. Гоблины поймали его в лесу и сделали из его головы кубок для оркского вождя."
     }
     // context: deserter_background.o.create.m.Titles
     {
         en = "Turncloak"
-        ru = ""
+        ru = "Клятвоотступник"
     }
     // context: deserter_background.o.create.m.Titles
     {
         en = "the Betrayer"
-        ru = ""
+        ru = "Предатель"
     }
     // context: deserter_background.o.create.m.Titles
     {
         en = "the Runner"
-        ru = ""
+        ru = "Беглец"
     }
     // context: deserter_background.o.create.m.Titles
     {
         en = "the Worm"
-        ru = ""
+        ru = "Червь"
     }
     // context: deserter_background.o.onBuildDescription
     {
         en = "{%name% used to be a common soldier in a lord's army, but suffering loss after loss, | Once a watchwoman on the outskirts of %randomtown%, %name% watched all her friends die to the beasts that lurk there. After so many losses | When two lords quarreled over a petty matter of who owned a local pond, %name% was conscripted to help settle the matter. Being a nobody, it was clear her life was of little value. One slaughter later, | While employed in a lord's professional army, a horrible disease fell upon %name% and her comrades. Fearing its wrath, | While on a lengthy military campaign, %name% felt that there was too much marching and too little spoils to be had. So} she {stuck her weapons in the ground and walked off. | waited until night to desert her outfit. | and several others disbanded in protest. | volunteered for a patrol and, at the first opening, abandoned her soldiering career.} {It is no secret that deserters are widely despised - and %name% keeps her head hung low to stay out of others' eyes. | Most deserters spend the rest of their days avoiding the noose, and %name% is no different. | Donning the garb of the common folk, %name% has, for a time, avoided the deserter's punishment. | By total luck, %name% has, thus far, gotten away with her crime.} {But now broke and penniless, she seeks a return to his former field. | Perhaps compelled by lawmen closing in, she now finds herself joining another fighting force. | Unfortunately, she is not a smart woman. Lacking the imagination to pursue a safer career, %name% once again returns to fighting. | Feeling guilty about deserting her comrades in the field, she now seeks redemption in fighting for another outfit. But who is to say she won't flee again? | With an empty coin purse from drinking her memories away, she now considers any opportunity to make a living.}"
-        ru = ""
+        ru = "{%name% когда-то была простым солдатом в армии лорда, но, терпя поражение за поражением, | Когда-то %name% была стражницей на окраине %randomtown% и видела, как все её друзья гибнут от обитающих там тварей. После стольких потерь | Когда два лорда затеяли мелкую ссору из-за того, кому принадлежит местный пруд, %name% призвали уладить дело. Ясно, что её жизнь ничего не стоила, ведь она была никем. После одной резни | Пока %name% служила в профессиональной армии лорда, на неё и её товарищей обрушилась ужасная болезнь. Опасаясь её гнева, | Во время долгого военного похода %name% почувствовала, что маршей слишком много, а добычи слишком мало. И тогда} она {воткнула оружие в землю и ушла. | дождалась ночи и дезертировала из части. | и несколько других самовольно покинули строй в знак протеста. | вызвалась в патруль и при первой же возможности оставила солдатскую стезю.} {То, что дезертиров повсеместно презирают, не секрет, и %name% ходит, опустив голову, чтобы не попадаться никому на глаза. | Большинство дезертиров проводят остаток дней, избегая петли, и %name% не исключение. | Переодевшись в простонародное платье, %name% какое-то время избегала наказания, положенного дезертиру. | По чистой случайности %name% до сих пор сумела уйти от расплаты за своё преступление.} {Но теперь, разорённая и без гроша, она ищет возвращения к прежнему ремеслу. | Возможно, спасаясь от настигающих законников, она теперь присоединяется к другому воинскому отряду. | К несчастью, она не блещет умом. Не хватает воображения, чтобы найти более безопасное ремесло, и %name% вновь возвращается к боям. | Чувствуя вину за то, что бросила товарищей на поле боя, она теперь ищет искупления, сражаясь за другой отряд. Но кто поручится, что она не сбежит снова? | С кошельком, опустевшим от попыток утопить воспоминания в вине, она теперь рассмотрит любую возможность заработать на жизнь.}"
     }
     // context: deserter_background.o.onBuildDescription
     {
         en = "{%name% used to be a common soldier in a lord's army, but suffering loss after loss, | Once a watchman on the outskirts of %randomtown%, %name% watched all his friends die to the beasts that lurk there. After so many losses | When two lords quarreled over a petty matter of who owned a local pond, %name% was conscripted to help settle the matter. Being a nobody, it was clear his life was of little value. One slaughter later, | While employed in a lord's professional army, a horrible disease fell upon %name% and his comrades. Fearing its wrath, | While on a lengthy military campaign, %name% felt that there was too much marching and too little spoils to be had. So} he {stuck his weapons in the ground and walked off. | waited until night to desert his outfit. | and several others disbanded in protest. | volunteered for a patrol and, at the first opening, abandoned his soldiering career.} {It is no secret that deserters are widely despised - and %name% keeps his head hung low to stay out of others' eyes. | Most deserters spend the rest of their days avoiding the noose, and %name% is no different. | Donning the garb of the everyman, %name% has, for a time, avoided the deserter's punishment. | By total luck, %name% has, thus far, gotten away with his crime.} {But now broke and penniless, he seeks a return to his former field. | Perhaps compelled by lawmen closing in, he now finds himself joining another fighting force. | Unfortunately, he is not a smart man. Lacking the imagination to pursue a safer career, %name% once again returns to fighting. | Feeling guilty about deserting his brothers in the field, he now seeks redemption in fighting for another outfit. But who is to say he won't flee again? | With an empty coin purse from drinking his memories away, he now considers any opportunity to make a living.}"
-        ru = ""
+        ru = "{%name% когда-то был простым солдатом в армии лорда, но, терпя поражение за поражением, | Когда-то %name% нёс сторожевую службу на окраине %randomtown% и видел, как все его друзья гибнут от обитающих там тварей. После стольких потерь | Когда два лорда затеяли мелкую ссору из-за того, кому принадлежит местный пруд, %name% призвали уладить дело. Ясно, что его жизнь ничего не стоила, ведь он был никем. После одной резни | Пока %name% служил в профессиональной армии лорда, на него и его товарищей обрушилась ужасная болезнь. Опасаясь её гнева, | Во время долгого военного похода %name% почувствовал, что маршей слишком много, а добычи слишком мало. И тогда} он {воткнул оружие в землю и ушёл. | дождался ночи и дезертировал из части. | и несколько других самовольно покинули строй в знак протеста. | вызвался в патруль и при первой же возможности оставил солдатскую стезю.} {То, что дезертиров повсеместно презирают, не секрет, и %name% ходит, опустив голову, чтобы не попадаться никому на глаза. | Большинство дезертиров проводят остаток дней, избегая петли, и %name% не исключение. | Переодевшись в простонародное платье, %name% какое-то время избегал наказания, положенного дезертиру. | По чистой случайности %name% до сих пор сумел уйти от расплаты за своё преступление.} {Но теперь, разорённый и без гроша, он ищет возвращения к прежнему ремеслу. | Возможно, спасаясь от настигающих законников, он теперь присоединяется к другому воинскому отряду. | К несчастью, он не блещет умом. Не хватает воображения, чтобы найти более безопасное ремесло, и %name% вновь возвращается к боям. | Чувствуя вину за то, что бросил товарищей на поле боя, он теперь ищет искупления, сражаясь за другой отряд. Но кто поручится, что он не сбежит снова? | С кошельком, опустевшим от попыток утопить воспоминания в вине, он теперь рассмотрит любую возможность заработать на жизнь.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\disowned_noble_background.nut
     // context: disowned_noble_background.o.create.m.BackgroundDescription
     {
         en = "Disowned nobles often have profited from some training at court and know the weaknesses of noble armies."
-        ru = ""
+        ru = "Отвергнутые дворяне нередко успели получить кое-какую придворную выучку и знают слабые места дворянских армий."
     }
     // context: disowned_noble_background.o.create.m.GoodEnding
     {
         en = "A noble at heart, the disowned %noble% %name% returned to %their% family. Word has it %they% kicked in the doors and demanded a royal seat. An usurper challenged %them% in combat and, well, %name% learned a lot in %their% days with the %companyname% and %they% now sits on a very, very comfortable throne."
-        ru = ""
+        ru = "Благородный по духу отвергнутый дворянин %name% вернулся к своей семье. Говорят, он вышиб двери и потребовал себе королевский трон. Узурпатор вызвал его на бой, и, что ж, %name% немало узнал за дни, проведённые с %companyname%, а теперь он восседает на очень, очень удобном троне."
     }
     // context: disowned_noble_background.o.create.m.BadEnding
     {
         en = "A %person% of nobility at heart, %name% the disowned noble returned to %their% family home. Word has it an usurper arrested %them% at the gates. %Their% head currently rests on a pike with crows for a crown."
-        ru = ""
+        ru = "Благородный по духу отвергнутый дворянин %name% вернулся в родовое поместье. Говорят, у ворот его арестовал узурпатор. Ныне его голова красуется на пике, увенчанная воронами вместо короны."
     }
     // context: disowned_noble_background.o.create.m.Titles
     {
         en = "the Disowned"
-        ru = ""
+        ru = "Отвергнутый"
     }
     // context: disowned_noble_background.o.create.m.Titles
     {
         en = "the Exiled"
-        ru = ""
+        ru = "Изгнанник"
     }
     // context: disowned_noble_background.o.create.m.Titles
     {
         en = "the Disgraced"
-        ru = ""
+        ru = "Опальный"
     }
     // context: disowned_noble_background.o.setGender.m.Name
     {
         en = "Disowned Lady"
-        ru = ""
+        ru = "Отвергнутая дворянка"
     }
     // context: disowned_noble_background.o.onBuildDescription
     {
         // return "{A constant disappointment to a delusional father | A victim of court intrigue involving poison and cake | After openly denouncing %their% own heritage | After an incestous relationship with %their% brother came to light | After a coup to dispose %their% older %sibling% failed | After pride and hubris had %their% leading %their% father\'s army to total defeat | For accidentally killing %their% oldest brother and heir to the throne on a hunt | As a price to be paid for choosing %their% allies poorly in a war of succession | For attempting to sell captured poachers as slaves | Caught bedding a fellow noble%person% | Discovered to be the head of a child stealing plot that shocked the peasantry | For turning %their% back on the gods and causing a riot amongst the laymen | Seen with the cultists\' book of Davkul tucked under an arm}, %name% {was disowned and cast away from %their% family\'s estate, never to return. | was stripped of %their% titles and exiled from the land. | was forcibly removed from %their% land and told never to return. | came to see, by the threat of an executioner\'s axe, that %they% no longer belonged in the court. | saw the hangman\'s noose, and only by a clever ploy did %they% slip it. | was branded with the symbol of shame and cast out from %their% lands. | was believed to have been involved in one too many conspiracies and was removed from the lands. | was seen as being too ambitious, a dangerous trait amongst the nobility.} {%name% now seeks to redeem %themselves% and live up to the family name. A bit selfish for a mercenary outfit, noble nonetheless. | %Their% posture slumped by scandal, %name%\'s resistance to difficulties has diminished. | A skilled fighter %they% may be, but %name% rarely talks about anyone but %themselves%. | Though quick with a sword, you get the feeling someone like %name% was disowned for a reason. | Down on %their% luck and essentially broke, %name% ventures in the field of sellswords. | Without title or land, %name% seeks to join the sort of people %they% used to lord over. | Well-geared this former noble may be, you do notice that the most used piece of equipment %name% has are %their% boots.}";
         mode = "pattern"
         en = "{A constant disappointment to a delusional father | A victim of court intrigue involving poison and cake | After openly denouncing %their% own heritage | After an incestous relationship with %their% brother came to light | After a coup to dispose %their% older %sibling% failed | After pride and hubris had %their% leading %their% father's army to total defeat | For accidentally killing %their% oldest brother and heir to the throne on a hunt | As a price to be paid for choosing %their% allies poorly in a war of succession | For attempting to sell captured poachers as slaves | Caught bedding a fellow noble%person% | Discovered to be the head of a child stealing plot that shocked the peasantry | For turning %their% back on the gods and causing a riot amongst the laymen | Seen with the cultists' book of Davkul tucked under an arm}, %name% {was disowned and cast away from %their% family's estate, never to return. | was stripped of %their% titles and exiled from the land. | was forcibly removed from %their% land and told never to return. | came to see, by the threat of an executioner's axe, that %they% no longer belonged in the court. | saw the hangman's noose, and only by a clever ploy did %they% slip it. | was branded with the symbol of shame and cast out from %their% lands. | was believed to have been involved in one too many conspiracies and was removed from the lands. | was seen as being too ambitious, a dangerous trait amongst the nobility.} {%name% now seeks to redeem %themselves% and live up to the family name. A bit selfish for a mercenary outfit, noble nonetheless. | %Their% posture slumped by scandal, %name%'s resistance to difficulties has diminished. | A skilled fighter %they% may be, but %name% rarely talks about anyone but %themselves%. | Though quick with a sword, you get the feeling someone like %name% was disowned for a reason. | Down on %their% luck and essentially broke, %name% ventures in the field of sellswords. | Without title or land, %name% seeks to join the sort of people %they% used to lord over. | Well-geared this former noble may be, you do notice that the most used piece of equipment %name% has are %their% boots.}"
-        ru = ""
+        ru = "{Вечное разочарование для отца, живущего иллюзиями | Жертва придворных интриг с ядом и пирожными | После открытого отречения от собственного наследия | После того как раскрылась кровосмесительная связь с собственным братом | После провала переворота с целью отстранить старшего наследника | После того как из-за гордыни и высокомерия войско отца под собственным началом потерпело полное поражение | За случайное убийство старшего брата и наследника престола на охоте | В расплату за неудачно выбранных союзников в войне за престолонаследие | За попытку продать пойманных браконьеров в рабство | После того как застали в постели с другим представителем знати | После раскрытия заговора похитителей детей во главе с этим дворянином, потрясшего крестьян | За отречение от богов и разжигание бунта среди мирян | После обнаружения книги Давкула от культистов, припрятанной под мышкой}, %name% {лишается наследства и изгоняется из родового поместья без права на возвращение. | лишается титулов и изгоняется из страны. | силой сгоняется с собственных земель с приказом никогда не возвращаться. | под угрозой топора палача понимает, что больше не место при дворе. | видит петлю палача и лишь хитростью ускользает от неё. | получает клеймо позора и изгоняется со своих земель. | оказывается в центре слишком многих заговоров и теряет свои земли. | проявляет чрезмерные амбиции — опасная черта среди знати.} {%name% теперь стремится искупить вину и оправдать родовое имя. Немного эгоистично для наёмного отряда, но по-своему благородно. | Сгорбившись под гнётом скандала, %name% хуже переносит трудности. | Пусть %name% и умелый боец, но он редко говорит о ком-либо, кроме себя. | Хоть %name% и быстр с мечом, у вас возникает чувство, что отвергли %name% не просто так. | Оставшись без удачи и практически без гроша, %name% подаётся в наёмники. | Без титула и земли %name% хочет присоединиться к тем, кто прежде был у него в подчинении. | Пусть этот бывший дворянин и хорошо снаряжён, но вы замечаете, что сильнее всего у %name% износились сапоги.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\eunuch_background.nut
     // context: eunuch_background.o.create.m.BackgroundDescription
     {
         en = "The fact that eunuchs can't sire children is probably a secondary concern for a mercenary company."
-        ru = ""
+        ru = "То, что евнухи не могут иметь детей, для наёмного отряда, вероятно, дело второстепенное."
     }
     // context: eunuch_background.o.create.m.GoodEnding
     {
         en = "For %name%, some things would just always come up a little short. But that didn't stop the eunuch from enjoying himself. Retiring from the %companyname% with a large pile of crowns, and completely devoid of the allures of women, the man went on to live a wonderful, extremely focused life."
-        ru = ""
+        ru = "Для %name% кое-какие вещи в жизни всегда оказывались коротковаты. Но это не мешало евнуху наслаждаться жизнью. Уйдя на покой из %companyname% с большой грудой крон и совершенно освободившись от женских чар, этот мужчина зажил прекрасной, до предела сосредоточенной жизнью."
     }
     // context: eunuch_background.o.create.m.BadEnding
     {
         en = "It's said that %name% the eunuch departed from the company shortly after you did. He traveled the lands, broke and broken, wasting his scant crowns on ale and wenches. Insulted by a whore for his cockless nature, the drunken and enraged eunuch stabbed the woman in the eye with a goat horn. Still inebriated when the constable found him, the confused and bewildered eunuch was stripped, hanged, and mutilated by the townspeople before having his body fed to pigs."
-        ru = ""
+        ru = "Говорят, евнух %name% покинул отряд вскоре после вас. Он скитался по землям — нищий и сломленный, — спуская свои скудные кроны на эль и распутниц. Оскорблённый шлюхой за свою мужскую несостоятельность, пьяный и разъярённый евнух вонзил ей в глаз козий рог. Когда констебль нашёл его всё ещё пьяным, растерянного и ошеломлённого евнуха раздели, повесили и изувечили горожане, а тело потом скормили свиньям."
     }
     // context: eunuch_background.o.create.m.Titles
     {
         en = "the Eunuch"
-        ru = ""
+        ru = "Евнух"
     }
     // context: eunuch_background.o.create.m.Titles
     {
         en = "the Gelding"
-        ru = ""
+        ru = "Кастрат"
     }
     // context: eunuch_background.o.onBuildDescription
     {
         en = "{When %name% was just a boy, a local clergymen castrated him so that his voice could carry a higher pitch in the local choir. | When raiders invaded his village, %name% fought back only for his cock and balls to be cut from his body as punishment. | Accused of a heinous crime in the bed of an unwanting woman, %name% had the option of death or living life as a eunuch. You don't need physical evidence to know which one he chose. | Once a monk in training, it is said that %name% bedded a woman of another faith. He was kicked out of the faith and, in an attempt to regain their sympathies, the man removed the offending 'equipment.' It appears the faithful did not welcome him back. | As a child, %name%'s drunkard {mother | father | elder sister | elder brother} took a {hot pan | jagged knife} {to his cock while he slept | to his cock as a form of vicious torture}. | When %name% was traversing the forests not far from %townname%, he was attacked by a wild {boar | bear | dog | hawk} which tore great strands of flesh from his body. Surviving, he eventually realized the beast had castrated him, too. | %name% hails from the whorehouses of %randomtown% where mutilation of his body was made to satisfy a particular customer's requests.} {The man was adrift when you ran across him. Now, it just seems like he wants to get away from the world, even if it means joining {sellswords | mercenaries}. Though his plight is not one you would wish upon anyone, he is a rather calm fellow. | You found the man being bullied by kids when you found him. Seeing your sword, he politely asked to join your band of men where one's past, or physical deformities, do not matter. He is already used to life's struggles, perhaps in a way most men can't speak to. | Surprisingly, the man stands straighter than most. He looks rather calm and collected for man who has had something so dear to him removed. | While the horrors of the man's past raise your hairs, and lower your nether regions into nearly being tucked, the eunuch seems unbothered by what has happened to him. He is a calm, almost passive figure. | The man has more stoicism in his movements than most monks you've seen. He seems at peace with his calamitous past. | No longer able to satiate his carnal desires, the man seems rather pacified and calm. Resolute, even, and seeing more in the world than what its physical appearances might initially offer.}"
-        ru = ""
+        ru = "{Когда %name% был ещё мальчиком, местный священник оскопил его, чтобы его голос звучал выше в церковном хоре. | Когда налётчики вторглись в его деревню, %name% дал отпор, но в наказание ему отрезали член и яйца. | Обвинённый в тяжком преступлении в постели не желавшей его женщины, %name% мог выбрать смерть или жизнь евнухом. Чтобы понять, что он выбрал, не нужно никаких вещественных доказательств. | Будучи послушником, %name%, как говорят, делил ложе с женщиной другой веры. Его изгнали из веры, и, пытаясь вернуть расположение братьев, он удалил провинившееся 'оборудование'. Похоже, верующие так и не приняли его обратно. | В детстве %name% едва не лишился мужского достоинства из-за {пьяной матери | пьяного отца | пьяной старшей сестры | пьяного старшего брата}: {раскалённая сковорода пошла | зазубренный нож пошёл} в ход {прямо по его члену, пока он спал | прямо по его члену в качестве жестокой пытки}. | Когда %name% пробирался лесами недалеко от %townname%, на него напал дикий {кабан | медведь | пёс | ястреб}, который вырвал из его тела огромные клочья плоти. Выжив, он в конце концов понял, что зверь заодно и оскопил его. | %name% родом из борделей %randomtown%, где его тело изуродовали в угоду особым пожеланиям одного клиента.} {Этот человек был словно неприкаянный, когда вы наткнулись на него. Теперь он, похоже, просто хочет уйти от мира, даже если для этого придётся примкнуть к {наёмным мечам | наёмникам}. Хоть его участь и не пожелаешь никому, он довольно спокойный человек. | Вы нашли его, когда над ним издевались дети. Увидев ваш меч, он вежливо попросил позволения присоединиться к вашему отряду, где не имеют значения ни прошлое человека, ни телесные недостатки. Он уже привык к тяготам жизни — пожалуй, так, как не может объяснить большинство мужчин. | Удивительно, но этот человек держится прямее многих. Он выглядит довольно спокойным и собранным для того, у кого отняли нечто столь дорогое. | Хоть ужасы прошлого этого человека и поднимают волосы дыбом, а всё, что ниже пояса, заставляют поджаться, самого евнуха, кажется, нисколько не тревожит случившееся. Он спокойная, почти безучастная фигура. | В его движениях больше стоицизма, чем у большинства знакомых вам монахов. Кажется, он смирился со своим горестным прошлым. | Больше не имея возможности утолять плотские желания, этот человек кажется умиротворённым и спокойным. Даже решительным — и видящим в мире больше, чем может показать его внешний облик.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\eunuch_southern_background.nut
     // context: eunuch_southern_background.o.onBuildDescription
     {
         en = "{When desert raiders invaded his village, %name% fought back only for his cock and balls to be cut from his body as punishment. | Accused of a heinous crime in the bed of an unwanting woman, %name% had the option of death or living life as a eunuch. You don't need physical evidence to know which one he chose. | As a child, %name%'s drunkard {mother | father | elder sister | elder brother} took a {hot pan | jagged knife} {to his cock while he slept | to his cock as a form of vicious torture}. | When %name% was traversing the endless deserts, he was attacked by a wild hyena which tore great strands of flesh from his body. Surviving, he eventually realized the beast had castrated him, too. | %name% hails from the whorehouses of %randomcitystate% where mutilation of his body was made to satisfy a particular customer's requests.} {The man was adrift when you ran across him. Now, it just seems like he wants to get away from the world, even if it means joining {sellswords | mercenaries}. Though his plight is not one you would wish upon anyone, he is a rather calm fellow. | You found the man being bullied by kids when you found him. Seeing your sword, he politely asked to join your band of men where one's past, or physical deformities, do not matter. He is already used to life's struggles, perhaps in a way most men can't speak to. | Surprisingly, the man stands straighter than most. He looks rather calm and collected for man who has had something so dear to him removed. | While the horrors of the man's past raise your hairs, and lower your nether regions into nearly being tucked, the eunuch seems unbothered by what has happened to him. He is a calm, almost passive figure. | The man has more stoicism in his movements than most monks you've seen. He seems at peace with his calamitous past. | No longer able to satiate his carnal desires, the man seems rather pacified and calm. Resolute, even, and seeing more in the world than what its physical appearances might initially offer.}"
-        ru = ""
+        ru = "{Когда пустынные налётчики вторглись в его деревню, %name% дал отпор, но в наказание ему отрезали член и яйца. | Обвинённый в тяжком преступлении в постели не желавшей его женщины, %name% мог выбрать смерть или жизнь евнухом. Чтобы понять, что он выбрал, не нужно никаких вещественных доказательств. | В детстве %name% едва не лишился мужского достоинства из-за {пьяной матери | пьяного отца | пьяной старшей сестры | пьяного старшего брата}: {раскалённая сковорода пошла | зазубренный нож пошёл} в ход {прямо по его члену, пока он спал | прямо по его члену в качестве жестокой пытки}. | Когда %name% бродил по бескрайним пустыням, на него напала дикая гиена и вырвала из его тела огромные клочья плоти. Выжив, он в конце концов понял, что зверь заодно и оскопил его. | %name% родом из борделей %randomcitystate%, где его тело изуродовали в угоду особым пожеланиям одного клиента.} {Этот человек был словно неприкаянный, когда вы наткнулись на него. Теперь он, похоже, просто хочет уйти от мира, даже если для этого придётся примкнуть к {наёмным мечам | наёмникам}. Хоть его участь и не пожелаешь никому, он довольно спокойный человек. | Вы нашли его, когда над ним издевались дети. Увидев ваш меч, он вежливо попросил позволения присоединиться к вашему отряду, где не имеют значения ни прошлое человека, ни телесные недостатки. Он уже привык к тяготам жизни — пожалуй, так, как не может объяснить большинство мужчин. | Удивительно, но этот человек держится прямее многих. Он выглядит довольно спокойным и собранным для того, у кого отняли нечто столь дорогое. | Хоть ужасы прошлого этого человека и поднимают волосы дыбом, а всё, что ниже пояса, заставляют поджаться, самого евнуха, кажется, нисколько не тревожит случившееся. Он спокойная, почти безучастная фигура. | В его движениях больше стоицизма, чем у большинства знакомых вам монахов. Кажется, он смирился со своим горестным прошлым. | Больше не имея возможности утолять плотские желания, этот человек кажется умиротворённым и спокойным. Даже решительным — и видящим в мире больше, чем может показать его внешний облик.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\executioner_background.nut
     // context: executioner_background.o.create.m.BackgroundDescription
     {
         en = "Executioners are dour and used to violence, although they have little experience in true warfare."
-        ru = ""
+        ru = "Палачи угрюмы и привычны к насилию, хотя в настоящей войне опыта у них мало."
     }
     // context: executioner_background.o.create.m.GoodEnding
     {
         en = "%name% eventually retired from the company and once again found %themselves% plying the executioner's trade. %Their% considerable decapitation skills only honed further by sellswording, the %person% has apparently gained such notoriety in %their% field that the local nobility frequently get into feuds over who may keep %them% on retainer."
-        ru = ""
+        ru = "%name% в конце концов покинул отряд и вновь взялся за ремесло палача. Немалые способности к обезглавливанию, отточенные годами наёмничества, принесли ему такую известность в своём деле, что местная знать часто затевает распри из-за того, кому заполучить его к себе на службу."
     }
     // context: executioner_background.o.create.m.BadEnding
     {
         en = "%Their% skill with the headsman's blade sharpened further by combat, %name% left the company and resumed work as an executioner. The townsfolk found little spectacle in %their% efficiency, however, and %they% was soon replaced with a more crowd-pleasing amateur. Left destitute, it wasn't long before the %person% was found hanging from a tree outside of town."
-        ru = ""
+        ru = "Отточив в боях своё мастерство палаческого клинка, %name% покинул отряд и вернулся к ремеслу палача. Однако горожане не находили зрелища в его расторопности, и вскоре его сменил более угодный толпе любитель. Оставшись без гроша, он недолго протянул после того, как его нашли висящим на дереве за городом."
     }
     // context: executioner_background.o.create.m.Titles
     {
         en = "Headtaker"
-        ru = ""
+        ru = "Головоруб"
     }
     // context: executioner_background.o.create.m.Titles
     {
         en = "Neckrender"
-        ru = ""
+        ru = "Горлорез"
     }
     // context: executioner_background.o.create.m.Titles
     {
         en = "the Axe"
-        ru = ""
+        ru = "Топор"
     }
     // context: executioner_background.o.create.m.Titles
     {
         en = "the Judicator"
-        ru = ""
+        ru = "Судия"
     }
     // context: executioner_background.o.create.m.Titles
     {
         en = "the Headsman"
-        ru = ""
+        ru = "Палач"
     }
     // context: executioner_background.o.create.m.Titles
     {
         en = "the Hangman"
-        ru = ""
+        ru = "Вешатель"
     }
     // context: executioner_background.o.onBuildDescription
     {
         en = "{As with many men, %name%'s direction in life was dictated by the family business: executing criminals for the burgomeister of %randomtown%. | As a %child%, %name% dreamed of becoming a knight clad in shining armor. As a %person%, %they% became an executioner clad in a dark hood. | %name%'s whole family was slain in a bandit raid. Unable to join the manhunt himself, %they% became an apprentice to the local executioner in the hopes of one day meting out revenge in %their% own way. | Once a brigand %themselves%, %name% had a change of heart and turned %themselves% in. The local guard offered %them% a pardon if %they% agreed to execute any criminals they captured, and %they're% been in the trade ever since. | With the distant stare of one who has seen much death, and the worn blade of one who has dealt it, it's obvious that %name% is an executioner. | An executioner, %name% is about as cheerful as the gallows %they% operates.} {Though content with %their% profession, it made %them% unpopular. After carrying out the beheading of {a local youth sentenced for stealing from a noble | a beloved whore who slept with the wrong lord | a respected craftsman accused of embezzling}, %they% was ostracized by the townsfolk. | %They% always viewed %themselves% as a necessary, if grisly, part of law for the common folk. But when %they% learned {%their% employer was making backroom deals with brigands | the local lord was ordering the deaths of the innocent | a man %they% executed was innocent | of the horrible things the local lord did with the heads of the condemned}, %they% resigned %their% post in disgust. | One day %they% was tasked with killing a strange cultist from distant lands. After %they% broke a third blade halfway through the strangely cheerful man's neck, %they% decided it was time to find a new profession. | But one day %they% woke up and found %they% could no longer stomach the idea of slaying a man who couldn't fight back. | But eventually %they% grew unhappy with %their% role, finding little satisfaction in slaying men after they'd already performed their evil works.} {With few other careers available to %them%, %name% decided mercenary work seemed the best fit for %their% talents. | While not a warrior, %name% knows how to handle a blade, and so sellswording was the obvious career change. | With a skillset predominantly based around necklines, %name% decided %they% could either become a mercenary or a tailor. The former seemed like it paid better, and now here %they% is. | In need of a new career but with few other skills, %name% decided that mercenary work was sort of like executing with more steps.} {The %person% stands silently before you, staring wide-eyed and expectant but not saying a word. Ok then. | Less confident in conversation than in killing, %they% mumbles out a nervous greeting to you and asks about pay. | Not much for words, %they% grunts expectantly at you. As long as %they% can kill, you suppose you don't mind the quiet. | %They% approaches and barks something at you that %their% heavy hood muffles beyond comprehension. After a few moments of silence %they% follows up with '...please?' and you realize %they're% asking to join the company. Oh.}"
-        ru = ""
+        ru = "{Как и многих, жизненный путь %name% определило семейное ремесло: казнить преступников для бургомистра %randomtown%. | В детстве %name% мечтал стать рыцарем в сияющих доспехах. Став взрослым, он сделался палачом в тёмном капюшоне. | Вся семья %name% погибла в набеге разбойников. Не имея возможности самому присоединиться к облаве, он пошёл в подмастерья к местному палачу в надежде однажды отомстить по-своему. | Прежде %name% был разбойником, но передумал и сдался властям. Местная стража пообещала ему помилование, если он согласится казнить всех пойманных преступников, — с тех пор он и занимается этим ремеслом. | Отрешённый взгляд человека, повидавшего много смертей, и изношенный клинок того, кто их раздавал, ясно говорят: %name% — палач. | Палач %name% весел ровно настолько, насколько весела виселица, которой он заправляет.} {Хотя ремесло его устраивало, оно сделало его непопулярным. После того как он обезглавил {местного юнца, приговорённого за кражу у знати | любимую всеми шлюху, переспавшую не с тем лордом | уважаемого ремесленника, обвинённого в растрате}, горожане отвернулись от него. | Он всегда считал себя необходимой, пусть и мрачной частью закона для простого люда. Но когда он узнал, {наниматель тайно якшается с разбойниками | местный лорд приказывает убивать невинных | человек, которого он казнил, был невиновен | какими чудовищными делами занимается местный лорд с головами осуждённых}, он с отвращением оставил свой пост. | Однажды ему поручили убить странного культиста из далёких земель. Сломав третий клинок на полпути через шею этого на редкость весёлого человека, он решил, что пора искать новое ремесло. | Но однажды он проснулся и понял, что больше не в силах убивать человека, который не может дать сдачи. | Но со временем ему опостылела его роль: он находил мало радости в том, чтобы убивать людей, уже совершивших свои злодеяния.} {Столь мало было других поприщ, доступных ему, что %name% решил: лучше всего его дарования подойдут для наёмного дела. | Не будучи воином, %name% умеет обращаться с клинком, так что наёмничество было очевидной сменой ремесла. | Поскольку его навыки вращались в основном вокруг шей, %name% рассудил, что может стать либо наёмником, либо портным. Первое, похоже, оплачивалось лучше — вот он и здесь. | Нуждаясь в новом ремесле, но не умея почти ничего другого, %name% решил, что наёмная работа — это вроде казни, только в несколько шагов.} {Он молча стоит перед вами, глядя во все глаза с ожиданием и не говоря ни слова. Ну ладно. | Не столь уверенный в разговорах, сколь в убийстве, он бормочет вам нервное приветствие и спрашивает о жалованье. | Не больно-то разговорчивый, он с ожиданием хмыкает на вас. Если он умеет убивать, вы полагаете, тишина вас не смутит. | Он подходит и рявкает что-то, чего не разобрать из-под тяжёлого капюшона. После нескольких секунд молчания он добавляет: '...пожалуйста?' — и вы понимаете, что он просится в отряд. Ага.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\executioner_southern_background.nut
     // context: executioner_southern_background.o.onBuildDescription
     {
         en = "{Once an executioner in the many nomad tribes of the South, %name% was banished {for a beheading gone horribly wrong | when it was discovered %they%'d slain the wrong man | after %they% faked the death of a friend}. Aimless, %they% drifted into %randomcitystate% and resumed %their% trade in service of the viziers. | An executioner, %name% was tasked with beheading, hanging, quartering, and all the other punishments conveyed upon those criminals deemed unworthy of repaying their debts to the Gilder in life, and those who had been given the chance and failed. | %name% worked for %randomvizier% as an executioner, meting out grisly justice to the criminals of the South. | From %their% distinctive hood, it's clear %name% is an executioner. From %their% grim affect, it's clear %they're% been in the trade for some time.} {In the city states, however, even criminals are more valuable alive than dead, and soon %they% found %themselves% running out of work and out of crowns. | One day %they% was charged with severing the neck of another headsman who had 'ruined' an execution by allowing the condemned to predict the killing blow and scream. %name% carried out %their% own task in silence, then decided it was time to find a new line of work. | For many years %they% was content with %their% work, but one day %they% was tasked with {hanging a young boy who had stolen food from the market | beheading a beautiful concubine who had displeased her master | drowning an old man too feeble even to stand}. %They% performed %their% duty, but found %they% no longer had a taste for the profession after that. | Though happy enough in %their% role, %they% learned that all of %their% predecessors had eventually been indebted or executed themselves after displeasing %their% employer. Seeing the writing on the wall, %they% began looking for a new line of work.} {Unsure what else to do, %name% decided mercenary work was a good fit for %their% skillset. | Figuring %they%'d be no less respected as a Crownling, but better paid, %name% now pursues a sellsword's career. | Accustomed to blood and blades alike, mercenary work is an obvious next step for %name%. | %name% tried %their% hand at a few occupations before deciding that %their% particular talents were best suited for the bloody, and well-paid, work of a sellsword.}"
-        ru = ""
+        ru = "{Некогда палач в многочисленных кочевых племенах Юга, %name% был изгнан {за казнь, пошедшую ужасно не так | когда выяснилось, что он казнил не того человека | после того, как он инсценировал смерть друга}. Не найдя цели, он забрёл в %randomcitystate% и возобновил своё ремесло на службе у визирей. | Будучи палачом, %name% рубил головы, вешал, четвертовал и исполнял все прочие кары над преступниками, сочтёнными недостойными выплатить свой долг Златоликому при жизни, и над теми, кому дали шанс, но они его упустили. | %name% служил палачом у %randomvizier%, верша мрачное правосудие над преступниками Юга. | По характерному капюшону ясно, что %name% — палач. По угрюмому виду ясно, что он занимается этим уже немало времени.} {Однако в городах-государствах даже преступники ценнее живыми, чем мёртвыми, и вскоре он остался без работы и без крон. | Однажды ему поручили перерезать шею другому палачу, который 'испортил' казнь, позволив осуждённому предугадать смертельный удар и закричать. %name% молча исполнил свою задачу, а затем решил, что пора искать другое занятие. | Многие годы он был доволен своей работой, но однажды ему поручили {повесить мальчишку, укравшего еду на рынке | обезглавить прекрасную наложницу, прогневившую своего господина | утопить старика, слишком немощного даже чтобы стоять}. Он исполнил свой долг, но после этого понял, что ремесло ему больше не по вкусу. | Хотя на своём месте он был вполне счастлив, он узнал, что все его предшественники в конце концов залезали в долги или сами шли на казнь, прогневив нанимателя. Увидев, куда всё идёт, он стал искать другое занятие.} {Не зная, чем ещё заняться, %name% решил, что наёмная работа хорошо подходит его умениям. | Рассудив, что кроновцем его будут уважать не меньше, а платить больше, %name% теперь стремится сделать карьеру наёмного меча. | Привычный и к крови, и к клинку, %name% видит в наёмной работе очевидный следующий шаг. | %name% перепробовал несколько занятий, прежде чем решить, что его особые таланты лучше всего подходят для кровавой и хорошо оплачиваемой работы наёмного меча.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\farmhand_background.nut
     // context: farmhand_background.o.create.m.BackgroundDescription
     {
         en = "Farmhands are used to hard physical labor."
-        ru = ""
+        ru = "Батраки привыкли к тяжёлому физическому труду."
     }
     // context: farmhand_background.o.create.m.GoodEnding
     {
         en = "The former farmhand, %name%, retired from the %companyname%. The money %they% made was put toward purchasing a bit of land. %They% spends the rest of %their% days happily farming and starting a family with way too many children."
-        ru = ""
+        ru = "Бывший батрак %name% покинул %companyname%. Заработанные деньги он потратил на покупку клочка земли. Остаток дней он счастливо занимается хозяйством и растит семью с непомерным количеством детей."
     }
     // context: farmhand_background.o.create.m.BadEnding
     {
         en = "The former farmhand, %name%, soon left the %companyname%. %They% purchased a bit of land out {south | north | east | west} and was doing quite well for %themselves% - until noble soldiers hanged %them% from a tree for refusing to hand over all %their% crops."
-        ru = ""
+        ru = "Бывший батрак %name% вскоре покинул %companyname%. Он приобрёл клочок земли на {юге | севере | востоке | западе} и вполне преуспевал, пока знатные солдаты не повесили его на дереве за отказ отдать весь урожай."
     }
     // context: farmhand_background.o.setGender.m.Name
     {
         en = "Milkmaid"
-        ru = ""
+        ru = "Доярка"
     }
     // context: farmhand_background.o.setGender.m.BackgroundDescription
     {
         en = "Milkmaids are used to physical labor."
-        ru = ""
+        ru = "Доярки привыкли к физическому труду."
     }
     // context: farmhand_background.o.onBuildDescription
     {
         en = "{Tilling the soil is hard work, requiring the blood and sweat of sturdier women. | Every farm in the land needs a stable of hardy folk to work the fields.  | A woman puts her sweat into the earth to feed herself, and she feeds herself to put her sweat into the Earth another day. | No matter the weather, a farm needs working. | Pigsties, stables, and ungated pens, these are the dreams and nightmares of farming women. | While some women earn their keep by killing, others look below their own two feet, wondering what crops the soil may hold. | A special breed of women comes out of ranchers and farmers. Sturdy, resolute, hard-working. | With food so needed, there's little wonder why farmers are the most common sort of woman in all the land. | A farm wife hates to see her land fertilized in blood, but that's becoming more and more common these days. | In war, farms are hotspots for armies. Not just to feed themselves, but to recruit from the stable of strong women who work those lands. | As cities grow and distance themselves from the hinterland, citizens often forget to whom their full bellies owe gratitude.} %name% {is a burly, sweat-sculpted farmhand. | hails from the outskirts of %randomtown% where she drove ploughs and broke horses. | knows a couple kinds of hoes, all of which the farmhand can swing with ease. | grew up on one of the land's many farms. | spent many years harvesting the crops that feed everyone in the land. | worked as a farmhand for a simple homestead. | fell into farming after her father's boating business went under. | became a farmhand to help feed her dozen kids and layabout husband. | took up farming as a means to a belly-filled end. | carries the stocky frame best used for planting, harvesting, and surviving winters.} {Unfortunately, it didn't take war and turmoil long to find her farm. | But poor harvests have driven her from the farms. | Sadly, her farm was one of the first to be attacked during these trying times. | Word of coming violence, however, drove her from the peaceful vocation of farming. | Droughts, poorly-timed as ever, have now driven the woman from her work. | Unpaid for her labor, she eventually abandoned the farm life. | With more crowns than ever in the killing businesses, the woman was easily drawn away from her motley crops. | One day, she realized her strong body had more value chopping heads than milking cows. | After raiders pillaged her crops, she'd had enough, leaving the farm life for good. | After the weather soured her harvest, the farmer decided to choose a vocation not wholly based on the whims of Mother Nature. | Word has it she really did sleep with the farmer's son. What a surprise she's no longer on the farm.} {Cornfed and barnbred, %name% stands before you as fit a woman you've ever seen. | She misses the cows, true, but %name% should take to the mercenary's tough life with ease. | Growing up on a farm gives a woman all the nutrients she'd ever need, and %name% certainly took advantage. | %name% once took a mule kick to the face. Its foot broken, they had to put the animal down. | If women were trees, %name% would never fall down. Or something gracious like that. | Don't let her simple past fool you, %name% could fit right in with any wrestler or fighter. | %name% shares a lot in common with draught animals. Just point her the right way. | Judging by her size, there must have been a lot of meat in that corn %name% spent all her life eating. | %name% is big enough to wring a guy's neck like it was a cow's udder.}"
-        ru = ""
+        ru = "{Возделывать землю — тяжёлый труд, требующий крови и пота женщин покрепче. | Каждой ферме в стране нужна ватага выносливых людей для работы в поле. | Женщина отдаёт свой пот земле, чтобы прокормить себя, а кормит себя, чтобы на следующий день снова отдать пот земле. | В какую бы погоду ни было, ферма требует труда. | Свинарники, конюшни и загоны без ворот — вот мечты и кошмары фермерских женщин. | Пока одни женщины добывают хлеб убийством, другие смотрят себе под ноги и гадают, какой урожай принесёт земля. | Из скотоводов и землепашцев выходит особая порода женщин. Крепкие, решительные, работящие. | Поскольку еда так нужна, неудивительно, что фермерши — самые распространённые женщины во всей стране. | Фермерская жена ненавидит видеть свою землю удобренной кровью, но в нынешние дни это становится всё обычнее. | На войне фермы — места притяжения для армий. Не только чтобы прокормиться, но и чтобы навербовать пополнение из крепких женщин, работающих на этих землях. | С ростом городов и их отдалением от глубинки горожане часто забывают, кому они должны быть благодарны за сытые животы.} %name% {— дородная батрачка, вылепленная потом. | родом с окраин %randomtown%, где она водила плуг и объезжала лошадей. | знает пару видов мотыг и управляется с каждой из них играючи. | выросла на одной из многочисленных ферм страны. | много лет собирала урожай, которым кормится вся земля. | работала батрачкой в простом крестьянском хозяйстве. | подалась в землепашцы после того, как прогорело лодочное дело её отца. | стала батрачкой, чтобы прокормить дюжину детей и мужа-лежебоку. | взялась за земледелие ради набитого живота. | носит коренастое сложение, лучше всего подходящее для посева, жатвы и зимовок.} {Увы, война и смута не заставили долго ждать и вскоре добрались до её фермы. | Но скудные урожаи выгнали её с полей. | К сожалению, её ферма была одной из первых, подвергшихся нападению в эти трудные времена. | Однако слухи о грядущем насилии отвратили её от мирного земледельческого труда. | Засухи, как всегда некстати, отлучили женщину от работы. | Не получая платы за труд, она в конце концов бросила жизнь на ферме. | Поскольку в ремесле убийств стало больше крон, чем когда-либо, женщину легко увлекли прочь от её разношёрстных посевов. | Однажды она поняла, что её сильное тело стоит больше в рубке голов, чем в доении коров. | После того как налётчики разграбили её урожай, чаша её терпения переполнилась, и она навсегда покинула ферму. | После того как погода испортила урожай, фермерша решила выбрать ремесло, не зависящее целиком от прихотей матушки-природы. | Говорят, она и правда переспала с сыном фермера. Что за неожиданность, что её больше нет на ферме.} {Вскормленная кукурузой и выращенная в амбаре, %name% стоит перед вами — самая статная женщина из всех, кого вы только видели. | Она скучает по коровам, правда, но %name% без труда освоится с суровой жизнью наёмницы. | Жизнь на ферме даёт женщине все питательные вещества, какие ей только нужны, и %name% определённо ими не пренебрегала. | Однажды %name% получила копытом в лицо от мула. Нога у него была сломана, и животное пришлось пустить под нож. | Если бы женщины были деревьями, %name% никогда бы не упала. Или что-то в этом духе, столь же изящное. | Пусть её простое прошлое вас не обманывает: %name% запросто встала бы в один ряд с любым борцом или бойцом. | У %name% много общего с тягловым скотом. Просто направьте её в нужную сторону. | Судя по её габаритам, в той кукурузе, которой %name% питалась всю жизнь, должно было быть немало мяса. | %name% достаточно крупная, чтобы свернуть человеку шею, словно коровье вымя.}"
     }
     // context: farmhand_background.o.onBuildDescription
     {
         en = "{Tilling the soil is hard work, requiring the blood and sweat of sturdier men. | Every farm in the land needs a stable of hardy men to work the fields.  | Man puts his sweat into the earth to feed himself, and he feeds himself to put his sweat into the Earth another day. | No matter the weather, a farm needs working. | Pigsties, stables, and ungated pens, these are the dreams and nightmares of farming men. | While some men earn their keep by killing, others look below their own two feet, wondering what crops the soil may hold. | A special breed of men comes out of ranchers and farmers. Sturdy, resolute, hard-working. | With food so needed, there's little wonder why farmers are the most common sort of man in all the land. | A farmer hates to see his land fertilized in blood, but that's becoming more and more common these days. | In war, farms are hotspots for armies. Not just to feed themselves, but to recruit from the stable of strong men who work those lands. | As cities grow and distance themselves from the hinterland, citizens often forget to whom their full bellies owe gratitude.} %name% {is a burly, sweat-sculpted farmhand. | hails from the outskirts of %randomtown% where he drove ploughs and broke horses. | knows a couple kinds of hoes, all of which the farmhand can swing with ease. | grew up on one of the land's many farms. | spent many years harvesting the crops that feed everyone in the land. | worked as a farmhand for a simple homestead. | fell into farming after his boating business went under. | became a farmhand to help feed his dozen kids and two wives. | took up farming as a means to a belly-filled end. | carries the stocky frame best used for planting, harvesting, and surviving winters.} {Unfortunately, it didn't take war and turmoil long to find his farm. | But poor harvests have driven him from the farms. | Sadly, his farm was one of the first to be attacked during these trying times. | Word of coming violence, however, drove him from the peaceful vocation of farming. | Droughts, poorly-timed as ever, have now driven the man from his work. | Unpaid for his labor, he eventually abandoned the farm life. | With more crowns than ever in the killing businesses, the man was easily drawn away from his motley crops. | One day, he realized his strong body had more value chopping heads than milking cows. | After raiders pillaged his crops, he'd had enough, leaving the farm life for good. | After the weather soured his harvest, the farmer decided to choose a vocation not wholly based on the whims of Mother Nature. | Word has it he really did sleep with the farmer's daughter. What a surprise he's no longer on the farm.} {Cornfed and barnbred, %name% stands before you as fit a man you've ever seen. | He misses the cows, true, but %name% should take to the mercenary's tough life with ease. | Growing up on a farm gives a man all the nutrients he'd ever need, and %name% certainly took advantage. | %name% once took a mule kick to the face. Its foot broken, they had to put the animal down. | If men were trees, %name% would never fall down. Or something gracious like that. | Don't let his simple past fool you, %name% could fit right in with any wrestler or fighter. | %name% shares a lot in common with draught animals. Just point him the right way. | Judging by his size, there must have been a lot of meat in that corn %name% spent all his life eating. | %name% is big enough to wring a guy's neck like it was a cow's udder.}"
-        ru = ""
+        ru = "{Возделывать землю — тяжёлый труд, требующий крови и пота мужчин покрепче. | Каждой ферме в стране нужна ватага выносливых людей для работы в поле. | Мужчина отдаёт свой пот земле, чтобы прокормить себя, а кормит себя, чтобы на следующий день снова отдать пот земле. | В какую бы погоду ни было, ферма требует труда. | Свинарники, конюшни и загоны без ворот — вот мечты и кошмары фермеров. | Пока одни мужчины добывают хлеб убийством, другие смотрят себе под ноги и гадают, какой урожай принесёт земля. | Из скотоводов и землепашцев выходит особая порода мужчин. Крепкие, решительные, работящие. | Поскольку еда так нужна, неудивительно, что фермеры — самые распространённые мужчины во всей стране. | Фермер ненавидит видеть свою землю удобренной кровью, но в нынешние дни это становится всё обычнее. | На войне фермы — места притяжения для армий. Не только чтобы прокормиться, но и чтобы навербовать пополнение из крепких мужчин, работающих на этих землях. | С ростом городов и их отдалением от глубинки горожане часто забывают, кому они должны быть благодарны за сытые животы.} %name% {— дородный батрак, вылепленный потом. | родом с окраин %randomtown%, где он водил плуг и объезжал лошадей. | знает пару видов мотыг и управляется с каждой из них играючи. | вырос на одной из многочисленных ферм страны. | много лет собирал урожай, которым кормится вся земля. | работал батраком в простом крестьянском хозяйстве. | подался в землепашцы после того, как прогорело лодочное дело его отца. | стал батраком, чтобы прокормить дюжину детей и двух жён. | взялся за земледелие ради набитого живота. | носит коренастое сложение, лучше всего подходящее для посева, жатвы и зимовок.} {Увы, война и смута не заставили долго ждать и вскоре добрались до его фермы. | Но скудные урожаи выгнали его с полей. | К сожалению, его ферма была одной из первых, подвергшихся нападению в эти трудные времена. | Однако слухи о грядущем насилии отвратили его от мирного земледельческого труда. | Засухи, как всегда некстати, отлучили мужчину от работы. | Не получая платы за труд, он в конце концов бросил жизнь на ферме. | Поскольку в ремесле убийств стало больше крон, чем когда-либо, мужчину легко увлекли прочь от его разношёрстных посевов. | Однажды он понял, что его сильное тело стоит больше в рубке голов, чем в доении коров. | После того как налётчики разграбили его урожай, чаша его терпения переполнилась, и он навсегда покинул ферму. | После того как погода испортила урожай, фермер решил выбрать ремесло, не зависящее целиком от прихотей матушки-природы. | Говорят, он и правда переспал с дочерью фермера. Что за неожиданность, что его больше нет на ферме.} {Вскормленный кукурузой и выращенный в амбаре, %name% стоит перед вами — самый статный мужчина из всех, кого вы только видели. | Он скучает по коровам, правда, но %name% без труда освоится с суровой жизнью наёмника. | Жизнь на ферме даёт мужчине все питательные вещества, какие ему только нужны, и %name% определённо ими не пренебрегал. | Однажды %name% получил копытом в лицо от мула. Нога у него была сломана, и животное пришлось пустить под нож. | Если бы мужчины были деревьями, %name% никогда бы не упал. Или что-то в этом духе, столь же изящное. | Пусть его простое прошлое вас не обманывает: %name% запросто встал бы в один ряд с любым борцом или бойцом. | У %name% много общего с тягловым скотом. Просто направьте его в нужную сторону. | Судя по его габаритам, в той кукурузе, которой %name% питался всю жизнь, должно было быть немало мяса. | %name% достаточно крупный, чтобы свернуть человеку шею, словно коровье вымя.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\fisherman_background.nut
     // context: fisherman_background.o.create.m.BackgroundDescription
     {
         en = "Fishers are used to physical labor."
-        ru = ""
+        ru = "Рыбаки привыкли к физическому труду."
     }
     // context: fisherman_background.o.create.m.GoodEnding
     {
         en = "%name% retired from fighting and returned to %their% fishing ventures. A huge storm ran up the shores, destroying every skiff and drifter - except that wily fisher's! The only boat afloat, %name%'s business boomed. %They% lives a comfortable life waking up to a nice beachfront view every morning."
-        ru = ""
+        ru = "%name% оставил бои и вернулся к рыбному промыслу. Сильнейший шторм обрушился на берега, уничтожив все лодки и плоскодонки — кроме посудины этого хитрого рыбака! Оставшись единственным на плаву, его промысел пошёл в гору. Теперь он живёт в достатке и каждое утро просыпается с прекрасным видом на берег."
     }
     // context: fisherman_background.o.create.m.BadEnding
     {
         en = "With the fighting career going so poorly, %name% decided to retire from the field and return to fishing. %They% went missing at sea after an enormous storm wrecked the shorelines."
-        ru = ""
+        ru = "Поскольку боевая карьера складывалась из рук вон плохо, %name% решил оставить поле боя и вернуться к рыбалке. Он пропал в море после того, как чудовищный шторм разорил побережье."
     }
     // context: fisherman_background.o.create.m.Titles
     {
         en = "the Angler"
-        ru = ""
+        ru = "Рыболов"
     }
     // context: fisherman_background.o.create.m.Titles
     {
         en = "the Fisher"
-        ru = ""
+        ru = "Рыбак"
     }
     // context: fisherman_background.o.create.m.Titles
     {
         en = "the Net Caster"
-        ru = ""
+        ru = "Метатель Сетей"
     }
     // context: fisherman_background.o.onBuildDescription
     {
         en = "{%name% loved the sea and the serenity of fishing alone on the water | Ironically, %name% always hated the water, but became a fisher after %their% father and %their% father's father | %name% was a strong and able fisher | %name% was content with being a fisher | %name% always had a lucky hand in finding the best fishing grounds and catching the fattest fish}. As long as there was no storm, %they% was out there, fishing, day in and out. {Sadly, %their% fishing cabin burned to the ground while %they% was out at sea. | But disaster struck as %they% lost %their% best friend at sea when a storm suddenly came up, leaving %them% with a badly damaged boat and no one to sail out with. | But disaster struck when %their% %partner% died during in an accident, shattering all what %they% held dear. | After being unable pay %their% debts for some time, however, %their% boat was taken from %them% by a merciless loan shark. | It was after %they% strangled %their% %partner% in a fit of rage that %they% lost all interest in the fishing trade. | Much to %their% dismay, for almost a whole summer most of the fish %they% caught was already dead and rotten inside. | It was after a priest of the gods told %name% that the life of a fisher was not what they desired of %them%, but that they wished for %them% to spill blood in their name, that %they% would set %their% eyes on another trade.} Visiting the tavern one evening, a new opportunity presented itself with the promise of coin for dangerous work."
-        ru = ""
+        ru = "{%name% любил море и безмятежность рыбалки в одиночестве на воде | Как ни странно, %name% всегда ненавидел воду, но стал рыбаком вслед за отцом и дедом по отцовской линии | %name% был сильным и умелым рыбаком | %name% был доволен участью рыбака | У %name% всегда была лёгкая рука в поиске лучших рыбных мест и ловле самых упитанных рыб}. Пока не было шторма, он день за днём пропадал на воде за ловлей. {Увы, его рыбацкая хижина сгорела дотла, пока он был в море. | Но случилась беда: в неожиданно налетевшем шторме он потерял в море лучшего друга, и у него осталась лишь сильно повреждённая лодка, а выходить в море стало не с кем. | Но случилась беда: он потерял %partner% в результате несчастного случая, и всё, что было ему дорого, рухнуло. | Однако после того, как он какое-то время не мог расплатиться с долгами, безжалостный ростовщик забрал у него лодку. | Именно после того, как в приступе ярости он задушил %partner%, он навсегда потерял интерес к рыбному промыслу. | К его великому огорчению, почти всё лето почти вся пойманная им рыба оказывалась уже мёртвой и гнилой внутри. | Именно после того, как жрец богов сказал %name%, что жизнь рыбака — не то, чего они от него желают, а что они хотят, чтобы он проливал кровь во имя их, он обратил взор на другое ремесло.} Однажды вечером, зайдя в таверну, он получил новую возможность: обещание звонкой монеты за опасную работу."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\flagellant_background.nut
     // context: flagellant_background.o.create.m.BackgroundDescription
     {
         en = "Flagellants have a high resolve in what they do, and a high tolerance for pain, but their work has often left their bodies scarred for life."
-        ru = ""
+        ru = "Флагелланты отличаются высокой решимостью в своих делах и высокой терпимостью к боли, но их ремесло часто оставляет на телах шрамы на всю жизнь."
     }
     // context: flagellant_background.o.create.m.GoodEnding
     {
         en = "One of the more disturbing members of the group, %name% the flagellant at least put aside the whip long enough to bring blades to your enemies. Although he was a capable if not unsettlingly diligent mercenary, it became increasingly obvious that his habits would be the end of him. After another night of harsh personal repudiation, the company found the man unconscious and nearly bleeding out yet again. Hoping to save %name% from himself, they dropped the flagellant off at a monastery where he eventually woke to painful confusion. A kind monk nursed him to health and taught him the ways of peaceful religiosity. To this day, %name% walks the cloisters, giving tempered talks to the young and sparing them from notions of savage spirituality."
-        ru = ""
+        ru = "Одним из самых тревожных членов отряда был %name%, флагеллант, — по крайней мере, он на время откладывал кнут, чтобы нести клинки вашим врагам. Хотя он был способным, пусть и пугающе усердным наёмником, становилось всё очевиднее, что его привычки его же и погубят. После очередной ночи жестокого самобичевания отряд снова нашёл этого человека без сознания, почти истёкшего кровью. Желая спасти %name% от самого себя, его оставили в монастыре, где он в конце концов очнулся в мучительном недоумении. Добрый монах выходил его и научил мирному благочестию. По сей день %name% бродит по монастырским галереям, даёт сдержанные наставления молодым и уберегает их от мыслей о дикой духовности."
     }
     // context: flagellant_background.o.create.m.BadEnding
     {
         en = "With the company rapidly declining, many mercenaries turned to desperate measures. %name% the flagellant was one such measure. Due to chaos and confusion, some men came to believe %name% could lead them to honor and salvation. A handful of survivors broke off from the %companyname% and went mad, joining his cult of savage spirituality. A howling %name% at their helm, the converts wander aimlessly, sulking half-bent across the earth, rinds of raw hides for backs."
-        ru = ""
+        ru = "Когда отряд стремительно увядал, многие наёмники прибегали к отчаянным мерам. Одной из таких мер был %name%-флагеллант. В хаосе и смятении некоторые уверовали, что %name% способен привести их к чести и спасению. Горстка выживших отделилась от %companyname% и сошла с ума, вступив в его культ дикой духовности. С воющим %name% во главе обращённые бесцельно бродят по земле, сгорбившись, с сыромятными шкурами вместо спин."
     }
     // context: flagellant_background.o.onBuildDescription
     {
         en = "{The gods pity men, spurring many, not unlike %name%, to seek their favor. | Illiterate and born to poverty, %name% found refuge in tales of the gods. | Always one to devour books, it wasn't long until %name% discovered texts of the gods. | Some say the gods speak to us and, if true, they definitely spoke to %name%. | With new cults springing up in the wilds, %name% returned to the familiarity of the gods. | Raised by %their% firebrand father, %name% spent much of %their% early years nursing wounds from good floggings. The gods would approve.} {When war came to the land, the gods told %them% to take part for greater justice. | As cultists spread their vile word like disease on a rat, %name% saw fit to take up arms and battle the heresy. | Straying from %their% faith, %they% committed a horrific crime in %randomtown%. While flagellating %themselves% nightly, %they% seeks redemption. | Hearing but a mere rumor of a holy place, the pilgrim took up staff and supplies to seek it out. | Now that war has returned to the land, the gods devotee wished to find out why, through prayer and corporeal means. | A night spent in a cave revealed to the believer that the gods demanded blood. %name% was not one to refuse their beckoning. | After raiders looted the coffers of their church, %name%'s quest was to refill the pure purses.} {As the laws of the universe bend to a world-consuming war, a thaumaturge like %name% might be useful to have around. | %They% carries a whip with glass-barbed leather. This is not for your enemies, %they% states, but for purity. Interesting. | %They% professes to hate evil, but for a few crowns %name% can be persuaded to make anything 'evil'. | This chosen one seeks the difficult road, no doubt why %they% saw fit to join a mercenary band. | If %name% had the power, you believe %they%'d purge the entire world. | Talks of the gods might be a tad irksome, but %name%'s fiery passion lends itself well to the battlefield. | So enamored with the world of the gods, it's not much of a surprise that the pilgrim sees the real one filled with enemies.}"
-        ru = ""
+        ru = "{Боги жалеют людей и побуждают многих, не в пример %name%, искать их благоволения. | Неграмотный и рождённый в нищете, %name% нашёл приют в сказаниях о богах. | Всегда пожиравший книги, %name% вскоре открыл для себя священные тексты. | Говорят, боги говорят с нами, и если так, то с %name% они определённо говорили. | Когда в глуши стали появляться новые культы, %name% вернулся к знакомой вере в богов. | Воспитанный отцом-фанатиком, %name% провёл значительную часть юности, залечивая раны после славных порок. Боги бы это одобрили.} {Когда на землю пришла война, боги велели ему участвовать в ней ради высшей справедливости. | Пока культисты разносили своё мерзкое слово, словно болезнь на крысах, %name% счёл нужным взяться за оружие и вступить в борьбу с ересью. | Отступив от веры, он совершил чудовищное преступление в %randomtown%. Теперь каждую ночь он бичует себя в поисках искупления. | Услышав лишь слух о святом месте, паломник взял посох и припасы и отправился на его поиски. | Теперь, когда война вернулась на землю, преданный богам хотел выяснить почему — молитвой и телесными средствами. | Ночь, проведённая в пещере, открыла верующему, что боги жаждут крови. %name% был не из тех, кто отказывает их зову. | После того как разбойники разграбили сундуки его церкви, задачей %name% стало вновь наполнить чистые кошели.} {Когда законы мироздания гнутся под войной, пожирающей мир, чудотворец вроде %name% может пригодиться рядом. | Он носит кожаный хлыст со стеклянными шипами. Он не для врагов, утверждает он, а для чистоты. Любопытно. | Он якобы ненавидит зло, но за пару крон %name% можно убедить объявить 'злом' что угодно. | Этот избранник ищет трудный путь — неудивительно, что он счёл нужным вступить в отряд наёмников. | Будь у %name% власть, вы уверены, он бы очистил весь мир. | Разговоры о богах могут слегка утомлять, но огненная страсть %name% отлично подходит для поля боя. | Настолько восхищён миром богов, что нет ничего удивительного в том, что паломник видит реальный мир полным врагов.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\gambler_background.nut
     // context: gambler_background.o.create.m.BackgroundDescription
     {
         en = "Gamblers tend to have quick reflexes and a higher resolve than their opponents at the card table."
-        ru = ""
+        ru = "У игроков обычно быстрая реакция и более высокая решимость, чем у их противников за карточным столом."
     }
     // context: gambler_background.o.create.m.GoodEnding
     {
         en = "It was perhaps a risk to take a gambler like %name% into your ranks. Now, many days later it's obvious you made the right choice. Last you heard, %they% was still with the company and uses %their% earnings to enrich %their% habits. Rumor has it that, through all %their% winnings, %they%'s secretly become one of the richest men in all the land. You think it's a bunch of hogwash, but a surprising number of mayors have become suddenly lax on gaming..."
-        ru = ""
+        ru = "Пожалуй, принять в свои ряды такого игрока, как %name%, было риском. Но теперь, спустя много дней, очевидно, что вы сделали правильный выбор. Последнее, что о нём было слышно, — он всё ещё в отряде и тратит заработок на свои привычки. Ходят слухи, что благодаря всем своим выигрышам он тайно стал одним из самых богатых людей во всей стране. Вы считаете это вздором, но, как ни удивительно, многие мэры вдруг стали снисходительны к азартным играм..."
     }
     // context: gambler_background.o.create.m.BadEnding
     {
         en = "%name% the gambler retired from the declining company and returned to %their% gambling ways. %They% quickly acquired great debts %they% could not pay. You saw %them% begging on a street corner with one of %their% hands missing and gaps in %their% teeth. You dropped a few crowns into %their% tin and said a few words, but %they% did not recognize you."
-        ru = ""
+        ru = "Игрок %name% покинул угасающий отряд и вернулся к своей жизни в ставках. Вскоре он наделал больших долгов, которых не мог выплатить. Вы видели, как он просил милостыню на углу улицы без одной руки и с дырами в зубах. Вы бросили несколько крон в его кружку и сказали пару слов, но он вас не узнал."
     }
     // context: gambler_background.o.create.m.Titles
     {
         en = "Deuces"
-        ru = ""
+        ru = "Двойки"
     }
     // context: gambler_background.o.create.m.Titles
     {
         en = "the Wild Card"
-        ru = ""
+        ru = "Дикая Карта"
     }
     // context: gambler_background.o.create.m.Titles
     {
         en = "the Luck Maker"
-        ru = ""
+        ru = "Кузнец Удачи"
     }
     // context: gambler_background.o.create.m.Titles
     {
         en = "the Lucky"
-        ru = ""
+        ru = "Счастливчик"
     }
     // context: gambler_background.o.create.m.Titles
     {
         en = "the Cardsharper"
-        ru = ""
+        ru = "Шулер"
     }
     // context: gambler_background.o.create.m.Titles
     {
         en = "the Gambler"
-        ru = ""
+        ru = "Игрок"
     }
     // context: gambler_background.o.onBuildDescription
     {
         en = "{They say luck is the devil, so just how long can a gambler like %name% play with it? | Everyone gambles, so %name% figured why not do it for money? | Dice, cards, marbles - there are a lot of ways to take a man's money, and %name% knows all of them. | %name%'s got the eyes of a desert snake - and shaping cards is %their% rattle. | In a world of life or death, taking risks is %name%'s game. | A %person% like %name% sees everything coming, especially the next card in the deck.} {%They% supported %themselves% by playing cards from town to town, only leaving after %they%'d cleaned out their pockets. | But it is a mystery as to how a %person% decides to take up cards as a lifestyle. | The constant coming and going of mercenaries made for easy targets - until one sore loser ran %them% off with a bastard sword. | Orphaned by %their% own birth, %they%'s always scrounged up a living by gambling with others. | When %they% was a kid, a trickster's cup-game showed %them% the value in hustling. | When %their% father fell into gambling debts, %they% figured the best way to pay them back was to become an even better hustler %themselves%. | After taking all their crowns, towns across the land banned %name% from hustling in a fit of so-called 'religious revival.'} {Now, the gambler seeks to throw %their% dice into the wind - as well as the mud, taking rank with any outfit that pays. | One has to wonder what a cardplayer is doing not playing cards. Then again, maybe it's good that %they% sees your group as a smart gamble. | Perhaps years of scamming mercenaries has given %them% the notion that %they% could just as easily be one. | Clever and quick-thinking, the cardshaper survives by moving before anyone else does, a skill as useful as any other in this world. | Ironically, a bad play put %them% into enormous debt with a baron. Now %they% has to find another way to pay it back. | Wars have sapped most of the fish from %their% cards games. Instead of waiting around %they% figured %they%'d just go ahead and follow them.}"
-        ru = ""
+        ru = "{Говорят, удача — это дьявол, так долго ли может играть с ним такой игрок, как %name%? | Все играют, так почему бы %name% не делать это ради денег? | Кости, карты, шарики — есть немало способов отобрать у человека деньги, и %name% знает их все. | У %name% глаза пустынной змеи, а тасование карт — его погремушка. | В мире, где речь идёт о жизни и смерти, риск — это игра %name%. | Такой человек, как %name%, видит всё заранее, особенно следующую карту в колоде.} {Он кормился тем, что играл в карты от города к городу, уходя лишь после того, как обчищал всем карманы. | Но остаётся загадкой, как человек решает сделать карты своим образом жизни. | Постоянное движение наёмников давало лёгкую добычу — пока один злопамятный неудачник не прогнал его бастардом. | Осиротев прямо при собственном рождении, он всегда добывал пропитание игрой с другими. | В детстве игра мошенника в стаканчики показала ему, какую ценность таит в себе шулерство. | Когда его отец погряз в карточных долгах, он решил, что лучше всего расплатиться, став ещё более ловким мошенником. | После того как он обобрал все их кроны, города по всей стране запретили %name% заниматься шулерством в порыве так называемого 'религиозного возрождения'.} {Теперь игрок стремится бросить свои кости на ветер — и в грязь, — вставая в строй любого отряда, который платит. | Остаётся гадать, что делает картёжник, когда не играет в карты. Впрочем, может, и хорошо, что он видит в вашей группе разумную ставку. | Возможно, годы надувательства наёмников внушили ему мысль, что он и сам мог бы стать одним из них. | Умный и сообразительный, шулер выживает, опережая всех остальных, — навык не менее полезный, чем любой другой в этом мире. | Как ни иронично, неудачная партия втянула его в огромный долг перед бароном. Теперь ему нужно найти другой способ расплатиться. | Войны вымели почти всю рыбку из его карточных игр. Вместо того чтобы сидеть на месте, он решил двинуться вслед за ней.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\gambler_southern_background.nut
     // context: gambler_southern_background.o.onBuildDescription
     {
         en = "{They say luck is the devil, so just how long can a gambler like %name% play with it? | Everyone gambles, so %name% figured why not do it for money? | Dice, cards, marbles - there are a lot of ways to take a %person%'s money, and %name% knows all of them. | %name%'s got the eyes of a desert snake - and shaping cards is %their% rattle. | In a world of life or death, taking risks is %name%'s game. | A %person% like %name% sees everything coming, especially the next card in the deck.} {%They% supported %themselves% by playing cards from town to town, only leaving after %they%'d cleaned out their pockets. | But it is a mystery as to how a %person% decides to take up cards as a lifestyle. | The constant coming and going of mercenaries made for easy targets - until one sore loser ran %them% off with a bastard sword. | Orphaned by %their% own birth, %they%'s always scrounged up a living by gambling with others. | When %they% was a kid, a trickster's cup-game showed %them% the value in hustling. | When %their% father fell into gambling debts, %they% figured the best way to pay them back was to become an even better hustler %themselves%. | After taking all their crowns, towns across the land banned %name% from hustling in a fit of so-called 'religious revival.'} {Now, the gambler seeks to throw %their% dice into the wind - as well as the mud, taking rank with any outfit that pays. | One has to wonder what a cardplayer is doing not playing cards. Then again, maybe it's good that %they% sees your group as a smart gamble. | Perhaps years of scamming mercenaries has given %them% the notion that %they% could just as easily be one. | Clever and quick-thinking, the cardshaper survives by moving before anyone else does, a skill as useful as any other in this world. | Ironically, a bad play put %them% into enormous debt with a baron. Now %they% has to find another way to pay it back. | Wars have sapped most of the fish from %their% cards games. Instead of waiting around %they% figured %they%'d just go ahead and follow them.}"
-        ru = ""
+        ru = "{Говорят, удача — это дьявол, так долго ли может играть с ним такой игрок, как %name%? | Все играют, так почему бы %name% не делать это ради денег? | Кости, карты, шарики — есть немало способов отобрать у человека деньги, и %name% знает их все. | У %name% глаза пустынной змеи, а тасование карт — его погремушка. | В мире, где речь идёт о жизни и смерти, риск — это игра %name%. | Такой человек, как %name%, видит всё заранее, особенно следующую карту в колоде.} {Он кормился тем, что играл в карты от города к городу, уходя лишь после того, как обчищал всем карманы. | Но остаётся загадкой, как человек решает сделать карты своим образом жизни. | Постоянное движение наёмников давало лёгкую добычу — пока один злопамятный неудачник не прогнал его бастардом. | Осиротев прямо при собственном рождении, он всегда добывал пропитание игрой с другими. | В детстве игра мошенника в стаканчики показала ему, какую ценность таит в себе шулерство. | Когда его отец погряз в карточных долгах, он решил, что лучше всего расплатиться, став ещё более ловким мошенником. | После того как он обобрал все их кроны, города по всей стране запретили %name% заниматься шулерством в порыве так называемого 'религиозного возрождения'.} {Теперь игрок стремится бросить свои кости на ветер — и в грязь, — вставая в строй любого отряда, который платит. | Остаётся гадать, что делает картёжник, когда не играет в карты. Впрочем, может, и хорошо, что он видит в вашей группе разумную ставку. | Возможно, годы надувательства наёмников внушили ему мысль, что он и сам мог бы стать одним из них. | Умный и сообразительный, шулер выживает, опережая всех остальных, — навык не менее полезный, чем любой другой в этом мире. | Как ни иронично, неудачная партия втянула его в огромный долг перед бароном. Теперь ему нужно найти другой способ расплатиться. | Войны вымели почти всю рыбку из его карточных игр. Вместо того чтобы сидеть на месте, он решил двинуться вслед за ней.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\gladiator_background.nut
     // context: gladiator_background.o.create.m.BackgroundDescription
     {
         en = "Gladiators are expensive, but a life in the arena has forged them into skilled fighters. Always a show off, gladiators fight better if there are no allies nearby."
-        ru = ""
+        ru = "Гладиаторы стоят дорого, но жизнь на арене выковала из них умелых бойцов. Гладиаторы всегда любят покрасоваться и сражаются лучше, когда рядом нет союзников."
     }
     // context: gladiator_background.o.create.m.GoodEnding
     {
         en = "You thought that %name% the gladiator would return to the arenas as you thought %they% might. However, news from the south speaks of an uprising of indebted and gladiators alike. Unlike previous revolts, this one has viziers swinging from rooftops and slavers being lynched in the streets. The general upheaval is apparently about to sit the once-ringfighter as a legitimate powerbroker in the region."
-        ru = ""
+        ru = "Вы думали, что гладиатор %name% вернётся на арены, как, по вашим предположениям, он и поступит. Однако с юга приходят вести о восстании должников и гладиаторов. В отличие от прежних бунтов, в этом на крышах болтаются визири, а на улицах линчуют работорговцев. Похоже, общая смута вот-вот возведёт бывшего аренного бойца в законного вершителя судеб в этом краю."
     }
     // context: gladiator_background.o.create.m.BadEnding
     {
         en = "The call of the crowd was too loud for the gladiator %name%. After your quick retirement from the unsuccessful %companyname%, the fighter returned to the southern kingdoms' fighting arenas. Unfortunately, the wear and tear of %their% time with mercenaries slowed %them% a step and %they% was mortally slain by a half-starved slave wielding a pitchfork and a net."
-        ru = ""
+        ru = "Зов толпы оказался слишком громким для гладиатора %name%. После вашего скорого ухода из неудачного отряда %companyname% боец вернулся на боевые арены южных королевств. Увы, износ, накопленный за время службы наёмником, замедлил его на шаг, и его смертельно поразил полуголодный раб с вилами и сетью."
     }
     // context: gladiator_background.o.getTooltip.ret.push().text
     {
         en = "[color=%positive%]10%[/color] damage increase when no ally is within 2 tiles"
-        ru = ""
+        ru = "[color=%positive%]10%[/color] к урону, когда в радиусе 2 клеток нет союзников"
     }
     // context: gladiator_background.o.onBuildDescription
     {
         en = "{The South is littered with slaves of all sorts, called the indebted for their debt to the Gilder. While most find themselves in the fields, a select few are taken to the fighting pits to battle it out. | While northerners do partake in combat tournaments, nothing gets close to the violence and gore of a southern gladiatorial pit. | In the South, rich and poor alike enjoy cheering on the gladiators of the fighting pits. | Southern gladiatorial pits are filled with indebted and voluntary killers alike. | A bloody house of combat and betting, a gladiatorial pit is the one place in the South one may find rich and poor crowded together.} {It was from these ranks %name% came. %They% rapidly grew through the ranks and managed to buy %their% way out of the pits and into whatever 'freedom' one could find after such a life. | A crowd-favorite, %name%'s time as a gladiator ended after a 'pardon' by %their% wealthy sponsors. But in early retirement %they% found %their% life unfulfilled. | Successful killers such as %name% can buy their way to freedom, though the bloodlust has yet to leave the %person%. | %name% was involved in a 'diving' incident and received a year long ban from the pits. | But gladiators like %name% are not just popular with the public, but particularly with lusty folk. A raunchy tryst with a noble led to the fighter being spirited away under the cover of night lest %they% be mutilated. | A pit's most popular fighter is usually a blend of murderous handsomeness, and a %person% such as %name% was only the former. Dispirited by the lack of fame %they% thought %they% had earned, %they% purchased %their% freedom and departed the blood sport.} {Gladiators usually cross from fighting pit to fighting pit, so a sturdy, well skilled fighter such as %name% is rare to find in the wild. Yet here %they% stands, albeit with enough scars to make a flagellant blush. | You've met many a warrior, but rarely one with the particular skillsets of a pit fighter such as %name%. All the clashing in the arenas has made %them% a clever warrior indeed, and also one with many a scar and injury to match %their% time there. | There's many pairings in this world, and a gladiator with an untouched body is not one of them. %name% is a skilled fighter, but %they% earned those experiences with %their% own blood and body. | An impressive gladiatorial resume such as the one %name% brings hints at a %person% well versed in killing. The many scars, however, flatly state that %their% time in the pits came with an irreversible price of their own. | Gladiators such as %name% could be the most skilled fighters in all the land, but the fighting pits are full of games and are designed to bring harm to all who partake. The %person% is a talented warrior, but %they% wears the scars and wounds of a career in the arena.}"
-        ru = ""
+        ru = "{Юг кишит рабами всякого рода, называемыми должниками за их долг Златоликому. Большинство оказывается на полях, но избранных немногих уводят на бойцовские ямы, чтобы они сражались там. | Хотя северяне и участвуют в боевых турнирах, ничто не сравнится с кровью и жестокостью южной гладиаторской ямы. | На Юге и богатые, и бедные с радостью болеют за гладиаторов бойцовских ям. | Южные гладиаторские ямы полны как должниками, так и добровольными убийцами. | Кровавый дом боя и ставок, гладиаторская яма — единственное место на Юге, где богачи и бедняки толкутся бок о бок.} {Именно из этих рядов вышел %name%. Он быстро поднимался по ступеням и сумел откупиться из ям и выйти к той 'свободе', какую вообще можно найти после подобной жизни. | Любимец публики, %name% закончил карьеру гладиатора после 'помилования' от богатых покровителей. Но на раннем покое он чувствовал неудовлетворённость. | Успешные убийцы, вроде %name%, могут купить себе свободу, хотя жажда крови ещё не покинула его. | %name% оказался замешан в деле о 'поддавках' и получил годовую дисквалификацию от ям. | Но гладиаторы, вроде %name%, популярны не только у публики, но особенно у похотливых людей. Срамная связь со знатью привела к тому, что бойца спешно увезли под покровом ночи, чтобы не изувечили. | Самый популярный боец ямы обычно сочетает убийственную красоту с доблестью, а у такого, как %name%, было только первое. Обескураженный нехваткой славы, которую, как ему казалось, он заслужил, он купил свободу и оставил кровавый спорт.} {Гладиаторы обычно переходят из ямы в яму, так что крепкого и хорошо обученного бойца, вроде %name%, редко встретишь в глуши. И всё же он здесь — правда, со шрамами, которых хватило бы, чтобы заставить флагелланта покраснеть. | Вы встречали немало воинов, но редко — кого-то с особыми навыками бойца ямы, как у %name%. Бесчисленные схватки на аренах и правда сделали его хитроумным воином, как и обладателем множества шрамов и ран в соответствии с проведённым там временем. | В этом мире много пар, и гладиатор с нетронутым телом — не одна из них. %name% — умелый боец, но этот опыт он добыл собственной кровью и телом. | Столь внушительные гладиаторские послужные списки, какие приносит %name%, говорят о человеке, искушённом в убийствах. Однако многочисленные шрамы ясно гласят, что время в ямах обошлось ему в непоправимую цену. | Гладиаторы, вроде %name%, могли бы быть самыми умелыми бойцами во всей стране, но бойцовские ямы полны уловок и созданы, чтобы калечить всех участников. Он талантливый воин, но носит шрамы и раны, оставленные карьерой на арене.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\gravedigger_background.nut
     // context: gravedigger_background.o.create.m.BackgroundDescription
     {
         en = "Gravediggers are used to physical labor and handling the dead."
-        ru = ""
+        ru = "Могильщики привыкли к физическому труду и обращению с мёртвыми."
     }
     // context: gravedigger_background.o.create.m.GoodEnding
     {
         en = "With the great successes of the %companyname%, %name% the gravedigger got continued practice in %their% trade. As the crowns began to stack, %they% eventually left the company and returned to the graveyards. Last you heard, %they% had retired to digging holes again and was happily raising a family of sextons."
-        ru = ""
+        ru = "Благодаря громким успехам %companyname% могильщик %name% получил немало новой практики в своём ремесле. Когда кроны начали копиться, он в конце концов покинул отряд и вернулся на кладбища. Последнее, что вы слышали, — он снова ушёл на покой копать ямы и счастливо растит династию могильщиков."
     }
     // context: gravedigger_background.o.create.m.BadEnding
     {
         en = "The way you heard things, %name% the gravedigger was one of the last men to leave the %companyname%. With hardly a crown to %their% name, %they% slipped hard into drinking and last you heard %their% body was found in a muddied gully."
-        ru = ""
+        ru = "Судя по тому, что вы слышали, могильщик %name% был одним из последних, кто покинул %companyname%. Почти без гроша за душой он крепко запил, и последнее, что о нём известно, — его тело нашли в заиленном овраге."
     }
     // context: gravedigger_background.o.onBuildDescription
     {
         en = "{%name% got %their% start as a gravedigger by burying %their% baby brother. | Putting a sword to %their% drunken father's neck, %name%'s start in gravedigging was a nasty one. First %they% buried the crime, and then %they% buried the lawmen who came around asking questions. | After disease swept through %townname%, %name% was the last %person% standing. %They% had to abandon %their% trade to take up the only thing left: gravedigging.} There's a look in the dead, they say. But there's also a look in those who have seen the dead. %name% has now spent a life and a half {staring at corpses | putting bodies in the ground | digging graves, big ones and small}. To the gravedigger, {death is now but a science | the dead have been better company than the living | earning gold for burying the dead is no new task}. {Employed by a wagon-train, %name% traveled the land and dug it up, too. But one day %their% burial was suddenly undone. Not by the buzzards or rats, but by the dead itself. Seeing such a sight, and having to bury the same man twice, no doubt compels a swift career change. | Every gravedigger is eyed with suspicion. It wasn't long until %their% patrons became accusers and the notion of a horrific crime of undead passion drove %them% from %their% work. The claims are absurd, but you can't get a read on %their% pale face. It's like playing cards with the moon. | By now, the %person% looks as if %they% could use a change of scenery. Just don't ask %them% to bury the casualties.}"
-        ru = ""
+        ru = "{%name% начал карьеру могильщика с того, что похоронил своего младшего брата. | Приставив клинок к шее пьяного отца, %name% вступил в ремесло могильщика весьма мерзким путём. Сначала он закопал преступление, а затем закопал законников, явившихся задавать вопросы. | Когда болезнь прошлась по %townname%, %name% остался последним из живущих. Ему пришлось бросить своё ремесло и взяться за единственное, что осталось: копать могилы.} Говорят, у мёртвых есть взгляд. Но есть он и у тех, кто видел мёртвых. %name% уже прожил полторы жизни, {уставившись на трупы | опуская тела в землю | копая могилы, большие и малые}. Для могильщика {смерть теперь лишь наука | мёртвые всегда были лучшей компанией, чем живые | зарабатывать золото на погребении мёртвых — не новость}. {Состоя при обозе, %name% исколесил всю землю и перекопал её тоже. Но однажды одно из его погребений внезапно разрыли. Не стервятники и не крысы — сами мёртвые. Увидев такое и похоронив одного и того же человека дважды, поневоле срочно сменишь ремесло. | На каждого могильщика смотрят с подозрением. Вскоре его заказчики превратились в обвинителей, и слух об ужасном преступлении, о страсти к мертвецам, вынудил его бросить работу. Обвинения нелепы, но ничего не прочтёшь на его бледном лице. Будто играешь в карты с луной. | Похоже, сейчас ему не помешала бы смена обстановки. Только не просите его хоронить погибших.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\graverobber_background.nut
     // context: graverobber_background.o.create.m.BackgroundDescription
     {
         en = "Graverobbers are not faint of heart."
-        ru = ""
+        ru = "Грабители могил не из робкого десятка."
     }
     // context: graverobber_background.o.create.m.GoodEnding
     {
         en = "Graverobbers like %name% aren't exactly the most well liked men in this world, but all you needed from him was to be a great mercenary and he came through in spades. After you left the business, you learned that the graverobber stayed for the long haul. From what you know, he's now the company's trainer, helping green recruits get up to speed."
-        ru = ""
+        ru = "Такие грабители могил, как %name%, не слишком любимы в этом мире, но от него требовалось лишь быть отличным наёмником — и он блестяще с этим справлялся. После того как вы оставили это дело, вы узнали, что грабитель могил остался всерьёз и надолго. Насколько вам известно, теперь он обучает новобранцев отряда, помогая зелёной молодёжи войти в курс дела."
     }
     // context: graverobber_background.o.create.m.BadEnding
     {
         en = "A man like %name% the graverobber came to the company to help escape from his most unlawful and immoral errors, and what better way to do that than killing people for money? Unfortunately, the %companyname% slowly began to fall apart. You learned that %name% eventually left the company and joined with a similar, competing outfit. You're not sure where he is now, and you're not sure whether to be insulted by his betrayal or understand the reasoning behind it. Business is only business, after all."
-        ru = ""
+        ru = "Такой человек, как %name%, грабитель могил, пришёл в отряд, чтобы сбежать от своих самых противозаконных и безнравственных ошибок, — а какой способ лучше, чем убивать людей за деньги? К несчастью, %companyname% постепенно начала разваливаться. Вы узнали, что %name% в конце концов покинул отряд и присоединился к похожей конкурирующей шайке. Вы не уверены, где он теперь, и не знаете, обижаться ли на его предательство или понимать его причины. Бизнес есть бизнес, в конце концов."
     }
     // context: graverobber_background.o.onBuildDescription
     {
         en = "{What compels a man to disturb those who have passed away? | With rumors of the dead rising again, perhaps it is but forward thinking to go around digging up graves. | An enemy to moral standards and sensibilities, men who take spades to fresh graves find few allies. | A coward attacks a man when he's down, a graverobber attacks a man when he's really down. | It is trivial how easily a man abrogated by death can be acquired by mere graverobbing. | When it comes to death, worms take the flesh, and time the bones, but graverobbers get the jewels.} {Raised by an abusive mother, %name% found happier coordinance with the dead than the living. | After many lonely nights in hermitry, %name% is said to have taken up dancing with the dead. | %name% romanced beneath the stars, but pale and cold describes more than just the night sky. | For entertainment in a boring life, %name% is known to visit the murky gastines of graveyards. | Swindled by a salesman, %name% found himself digging up graves for loot. So the story goes, anyway. | Once a fine jeweler, dementia drove %name% into crafting a very different style of attire. A toothy necklace chatters at you as he explains.} {The deviancies of such a man may know no bounds, but his for-now warm body could be of use. | He's not right in the head, but maybe he's right with a sword in hand. Maybe. | Disturbing as he might be, desperate times call for desperate recruits. | He wears a plain necklace with a subtle offwhite color best described as 'bone'. | Driven away by an especially mad mob, %name% is one of many outcasts to venture into the world of mercenaries. | The man is quiet, but you can't shut him up around a graveyard. | Hopefully he likes putting cold bodies into graves as much as he likes digging them up.}"
-        ru = ""
+        ru = "{Что заставляет человека тревожить тех, кто уже ушёл из жизни? | Если верить слухам, что мёртвые снова поднимаются, то ходить и раскапывать могилы — пожалуй, дальновидно. | Враг нравственных устоев и чувств, человек с лопатой у свежей могилы обретает немного союзников. | Трус нападает на человека, когда тот повержен, а грабитель могил — когда тот уже совсем недвижим. | До чего же легко завладеть тем, кто уже сражён смертью, всего лишь разрыв могилу. | Когда приходит смерть, черви забирают плоть, время — кости, а грабители могил — драгоценности.} {Воспитанный жестокой матерью, %name% нашёл больше согласия с мёртвыми, чем с живыми. | После многих одиноких ночей в отшельничестве, говорят, %name% пустился в пляс с мертвецами. | %name% предавался романтике под звёздами, но 'бледный и холодный' описывает не только ночное небо. | Ради развлечения в скучной жизни %name%, как известно, наведывается в мрачные углы кладбищ. | Обманутый торговцем, %name% занялся тем, что стал выкапывать могилы ради добычи. Такова, во всяком случае, история. | Некогда искусный ювелир, из-за помутнения рассудка %name% начал мастерить совсем иной стиль убранства. Зубастое ожерелье дребезжит на него, пока он объясняется.} {Пороки такого человека могут не знать границ, но его пока ещё тёплое тело может пригодиться. | Он не в своём уме, но, может быть, он в ладу с мечом в руке. Может быть. | Как бы тревожно ни было, отчаянные времена требуют отчаянных новобранцев. | Он носит простое ожерелье с незаметным беловатым оттенком, который лучше всего назвать 'костяным'. | Изгнанный особенно безумной толпой, %name% — один из многих изгоев, отправившихся в мир наёмников. | Этот человек молчалив, но на кладбище его не заставить замолчать. | Будем надеяться, ему так же нравится опускать холодные тела в могилы, как и выкапывать их оттуда.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\hedge_knight_background.nut
     // context: hedge_knight_background.o.create.m.BackgroundDescription
     {
         en = "Hedge Knights are competitive individuals that excel in fighting man against man with brute strength and heavy armor, but less so in cooperating with others or in swiftness."
-        ru = ""
+        ru = "Безземельные рыцари — люди азартные, превосходно сражающиеся один на один грубой силой и тяжёлым доспехом, но куда хуже ладящие с другими и не отличающиеся быстротой."
     }
     // context: hedge_knight_background.o.create.m.GoodEnding
     {
         en = "A %person% like %name% would always find a way. The hedge knight eventually, if not inevitably, left the company and set out on %their% own. Unlike many other mercenaries, %they% did not spend %their% crowns on land or ladders with which to climb the noble life. Instead, %they% bought %themselves% the finest war horses and the talents of armorers. The behemoth of a %person% rode from one jousting tournament to the next, winning them all with ease. %They're% still at it to this day, and you think %they% won't stop until %they're% dead. The hedge knight simply knows no other life."
-        ru = ""
+        ru = "Такой человек, как %name%, всегда найдёт свой путь. Безземельный рыцарь в конце концов — если не сказать неизбежно — покинул отряд и отправился в собственное странствие. В отличие от многих других наёмников, он не тратил кроны на землю или лестницы, чтобы взобраться к знатной жизни. Вместо этого он покупал себе лучших боевых коней и услуги оружейников. Этот громила-человек скакал с одного рыцарского турнира на другой, с лёгкостью побеждая на всех. Он занимается этим по сей день, и вы думаете, что не остановится, пока не умрёт. Безземельный рыцарь просто не знает другой жизни."
     }
     // context: hedge_knight_background.o.create.m.BadEnding
     {
         en = "%name% the hedge knight eventually left the company. %They% traveled the lands, returning to %their% favorite pastime of jousting, which was really a cover for %their% real favorite pastime of lancing men off horses in a shower of splinters and glory. At some point, %they% was ordered to 'throw' a match against a pitiful and gangly prince to earn the nobleman some prestige. Instead, the hedge knight drove %their% lance through the man's skull. Furious, the lord of the land ordered the hedge knight killed. They say over a hundred soldiers took to %their% home and only half returned alive."
-        ru = ""
+        ru = "%name%, безземельный рыцарь, в конце концов покинул отряд. Он странствовал по землям, вернувшись к любимому времяпрепровождению — турнирам, которые на самом деле были лишь прикрытием для настоящей любимой забавы: выбивать людей из седла копьём под градом щепок и славы. Однажды ему приказали 'поддаться' в поединке против жалкого и нескладного принца, чтобы принести знатному вельможе немного славы. Вместо этого безземельный рыцарь пробил копьём череп бедняге. В ярости местный лорд приказал убить рыцаря. Говорят, за ним к дому отправилось больше сотни солдат, и лишь половина вернулась живой."
     }
     // context: hedge_knight_background.o.create.m.Titles
     {
         en = "the Wolf"
-        ru = ""
+        ru = "Волк"
     }
     // context: hedge_knight_background.o.create.m.Titles
     {
         en = "the Hound"
-        ru = ""
+        ru = "Пёс"
     }
     // context: hedge_knight_background.o.create.m.Titles
     {
         en = "the Jouster"
-        ru = ""
+        ru = "Турнирщик"
     }
     // context: hedge_knight_background.o.create.m.Titles
     {
         en = "the Giant"
-        ru = ""
+        ru = "Гигант"
     }
     // context: hedge_knight_background.o.create.m.Titles
     {
         en = "the Mountain"
-        ru = ""
+        ru = "Гора"
     }
     // context: hedge_knight_background.o.create.m.Titles
     {
         en = "Strongface"
-        ru = ""
+        ru = "Крепкоскулый"
     }
     // context: hedge_knight_background.o.create.m.Titles
     {
         en = "the Defiler"
-        ru = ""
+        ru = "Осквернитель"
     }
     // context: hedge_knight_background.o.create.m.Titles
     {
         en = "the Knightslayer"
-        ru = ""
+        ru = "Рыцареубийца"
     }
     // context: hedge_knight_background.o.create.m.Titles
     {
         en = "the Hedge Knight"
-        ru = ""
+        ru = "Безземельный Рыцарь"
     }
     // context: hedge_knight_background.o.onBuildDescription
     {
         en = "{Some people are born to be feared. Well over six feet tall, %name%'s stature alone is a threatening one. | %name%'s shadow casts over smaller men - and they seem to only further shrink when %they% walks by. | Standing amongst men like a bear in a suit of armor, %name% earns plenty of double-takes. | Years of brutal combat with %their% equally huge brothers left %name% a scarred and scary figure.} {The hedge knight has spent many seasons taking %their% prized horse to jousting tournaments. Unfortunately, a polearm crowned %their% mount, leaving %them% without a ride. | A mercenary in the company of %themselves%, the hedge knight wandered for years, doing battle for those who offered the most crowns. | When %they% cleaved five men with one swing, three of which were on %their% side, the hedge knight was banned from service in every army in the land. | Ordered to kill a lord's enemies, the hedge knight kicked in the door of a family and slaughtered them all with %their% bare hands. When the lord refused to pay, %name% killed him, too. | The hedge knight has spent many nights sleeping peacefully beneath a pale moon - and just as many days killing ruthlessly beneath a shining sun.} {Always on the hunt for more crowns, the company of sellswords seemed like a good fit. | Too terrifying to be employed for long, %name% seeks the company of men who will not piss themselves when %they% grabs a weapon. | Tired of killing jousters and lords, as well as women and children, %name% sees mercenary work as something of a vacation. | War has apparently gotten in the way of %name%'s jousting career. %They% seeks to amend that problem.}"
-        ru = ""
+        ru = "{Некоторые рождены, чтобы внушать страх. Ростом куда выше шести футов, %name% уже одним своим видом внушает угрозу. | Тень %name% накрывает мужчин пониже — и те, кажется, сжимаются ещё сильнее, когда %name% проходит мимо. | Возвышаясь среди людей, словно медведь в доспехах, %name% то и дело приковывает к себе взгляды. | Годы жестоких боёв с не менее огромными братьями оставили %name% фигурой в шрамах, внушающей ужас.} {Безземельный рыцарь провёл немало сезонов, возя своего драгоценного коня на турниры. К несчастью, древковое оружие пробило голову его скакуну, оставив его без ездового животного. | Наёмник, предоставленный самому себе, безземельный рыцарь годами скитался, сражаясь за тех, кто предлагал больше крон. | Когда он одним ударом разрубил пятерых, трое из которых были на его стороне, безземельного рыцаря запретили принимать на службу в любую армию страны. | Получив приказ убить врагов лорда, безземельный рыцарь вышиб дверь в доме одной семьи и перебил всех голыми руками. Когда лорд отказался платить, %name% убил и его. | Безземельный рыцарь провёл немало ночей, мирно спал под бледной луной, — и столько же дней, безжалостно убивая под сияющим солнцем.} {Вечно в поисках новых крон, он счёл отряд наёмников удачным выбором. | Слишком страшный, чтобы его долго нанимали, %name% ищет общество мужчин, которые не обмочатся, когда он берётся за оружие. | Устав убивать турнирщиков и лордов, а также женщин и детей, %name% смотрит на наёмный труд как на своего рода отпуск. | Война, по-видимому, встала на пути турнирной карьеры %name%. Он намерен исправить эту проблему.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\historian_background.nut
     // context: historian_background.o.create.m.BackgroundDescription
     {
         en = "Historians are studious individuals with vast amounts of knowledge, none of it any use on the battlefield."
-        ru = ""
+        ru = "Летописцы — учёные люди, обладающие обширными познаниями, но на поле боя от них нет никакой пользы."
     }
     // context: historian_background.o.create.m.GoodEnding
     {
         en = "You did not expect the historian, %name%, to stay in the company forever. He eventually left and it is said he took with him a large trove of scrolls. As it turns out, he was compiling a list of the %companyname%'s achievements. He created a codex of all its accomplishments, enshrining the name of all the mercenaries into the history books for future generations to see. You hope they learn something from your doings."
-        ru = ""
+        ru = "Вы не ожидали, что летописец %name% останется в отряде навсегда. В конце концов он ушёл и, как говорят, унёс с собой целый сундук свитков. Как выяснилось, он составлял перечень свершений отряда %companyname%. Он создал кодекс всех его достижений, вписав имена всех наёмников в летописи, чтобы их увидели будущие поколения. Вы надеетесь, что они извлекут из ваших деяний хоть какой-то урок."
     }
     // context: historian_background.o.create.m.BadEnding
     {
         en = "The %companyname% continued its decline and many non-fighters such as %name% the historian saw this as a good time to leave. You tried to keep up with these men, but the historian was particularly easy to find: he left a paper trail. You sought the man out, asking scribes if they had heard of him. They said he was a mere little man writing a tome about how dark, violent, and pointless the life of a sellsword is."
-        ru = ""
+        ru = "Отряд %companyname% продолжал приходить в упадок, и многие нестроевые люди, вроде летописца %name%, сочли это удачным моментом, чтобы уйти. Вы пытались следить за этими людьми, но летописца было особенно легко найти: он оставил бумажный след. Вы разыскивали этого человека, спрашивая писцов, не слышали ли они о нём. Они говорили, что это был всего лишь мелкий человечек, писавший трактат о том, сколь мрачна, жестока и бессмысленна жизнь наёмника."
     }
     // context: historian_background.o.create.m.Titles
     {
         en = "the Owl"
-        ru = ""
+        ru = "Сова"
     }
     // context: historian_background.o.create.m.Titles
     {
         en = "the Studious"
-        ru = ""
+        ru = "Учёный"
     }
     // context: historian_background.o.create.m.Titles
     {
         en = "the Historian"
-        ru = ""
+        ru = "Летописец"
     }
     // context: historian_background.o.onBuildDescription
     {
         en = "{Always a voracious reader, %name%'s early life consisted of long nights in %randomcity%'s library. | Bullied by his stronger peers, a young %name% retreated into the world of books. | Looking for where man's past truly lies, %name% read books and studied human nature. | With so many changes in the world, %name% decided to help record them. | A quick-learner with a penchant for a good read, %name% sought to envision the world on paper for others. | A scholar of %randomcity%'s small college, %name% records the histories of the world for future generations. | Chilled by dark events in the world, %name% stopped studying plants and began recording human history.} {A proper historian seeks the closest sources he can get, which has brought the man to the company of mercenaries. | After brigands ruined his written works, the man strapped on his boots to carve out new research - personally. | When his professor said his research was rubbish, the historian went out into the world to prove him wrong. | Accused of plagiarism, the historian was kicked out of academia. He seeks redemption in the world of what he studied: war. | Using his position in academia to bed women, eventual scandals and controversies drove the historian from his field, and left him penniless and ready to take on any job. | Bored with reading about adventurers, the historian figured he'd suit up to fashion himself a closer look at the real thing. | With so many mercenary bands floating around, the historian sought to attach himself for some real-life studying.} {%name% has little in common with actual soldiers, but his imaginative mind fancies a good battle nonetheless. | While %name% spent all his life writing, he spent exactly none of it fighting. Until now. | %name% has the itch to record your outfit's travels. He can help by grabbing a sword and suiting up. | A bag of books is hefted over %name%'s shoulder. You suggest a flail as replacement. It's similar, but pointier and stabbier. | %name% is frequently found scribbling notes as he still sees the world with a researcher's eye. | %name% comes with a pocketful of quill pens. The feathers would make for some pretty good arrows. | You can place good faith in %name%'s earnest want to research, but maybe not so much faith in his ability to swing a sword. | %name%'s time with the outfit is to develop a theory, but can he survive the experiments? | You promise %name% that, shall he perish, you will find a way to record his life. He thanks you and hands over his will. It's written in a language foreign to you and you can read absolutely none of it. You smile back anyway.}"
-        ru = ""
+        ru = "{Всегда жадный до чтения, %name% в юности проводил долгие ночи в библиотеке %randomcity%. | Затравленный более сильными сверстниками, юный %name% уходил в мир книг. | В поисках того, где на самом деле кроется прошлое человека, %name% читал книги и изучал людскую природу. | Видя столько перемен в мире, %name% решил помогать их записывать. | Быстро схватывающий и охочий до хорошей книги, %name% стремился показать мир другим на бумаге. | Учёный из небольшого колледжа %randomcity%, %name% записывает историю мира для будущих поколений. | Охлаждённый мрачными событиями в мире, %name% оставил изучение растений и начал записывать историю людей.} {Настоящий летописец ищет самые ближайшие источники, какие только может получить, и это привело его в отряд наёмников. | После того как разбойники уничтожили его труды, он натянул сапоги, чтобы добыть новые материалы для исследований — лично. | Когда профессор назвал его изыскания чепухой, летописец отправился в мир, чтобы доказать свою правоту. | Обвинённый в плагиате, летописец был изгнан из учёных кругов. Он ищет искупления в мире того, что изучал: в войне. | Используя своё положение в академии, чтобы затаскивать женщин в постель, он в конце концов стал предметом скандалов и пересудов, которые выгнали летописца из его области и оставили без гроша, готовым взяться за любую работу. | Устав читать о приключениях, летописец решил надеть снаряжение, чтобы самому поближе разглядеть настоящее дело. | Поскольку вокруг шаталось столько наёмных отрядов, летописец постарался примкнуть к одному из них, чтобы изучать жизнь вживую.} {%name% мало общего имеет с настоящими солдатами, но его богатое воображение всё же не прочь доброй битвы. | %name% всю жизнь писал, но не провёл в боях ни дня. До сегодняшнего дня. | %name% не терпится записать странствия вашего отряда. Он может помочь, взяв меч и облачившись в доспехи. | На плече %name% висит мешок книг. Вы предлагаете заменить его на цеп. Похоже, но шипастее и колючее. | %name% часто можно застать за строчкой заметок: он всё ещё смотрит на мир взглядом исследователя. | У %name% в кармане полно гусиных перьев. Из перьев вышли бы неплохие стрелы. | Вы можете возложить надежды на искреннее желание %name% исследовать, но вряд ли так же надеяться на его умение махать мечом. | Время, которое %name% проводит в отряде, нужно ему для разработки теории, но переживёт ли он эксперименты? | Вы обещаете %name%, что если он погибнет, вы найдёте способ записать его жизнь. Он благодарит и передаёт вам завещание. Оно написано на незнакомом вам языке, и вы не понимаете ни слова. Вы всё равно улыбаетесь в ответ.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\historian_southern_background.nut
     // context: historian_southern_background.o.onBuildDescription
     {
         en = "{Always a voracious reader, %name%'s early life consisted of long nights in the many libraries of %randomcitystate%. | Bullied by his stronger peers, a young %name% retreated into the world of books. | Looking for where man's past truly lies, %name% read books and studied human nature. | With so many changes in the world, %name% decided to help record them. | A quick-learner with a penchant for a good read, %name% sought to envision the world on paper for others. | A scholar of %randomcitystate%'s college, %name% records the histories of the world for future generations. | Chilled by dark events in the world, %name% stopped studying plants and began recording human history.} {A proper historian seeks the closest sources he can get, which has brought the man to the company of mercenaries. | After desert raiders ruined his written works, the man strapped on his boots to carve out new research - personally. | When his professor said his research was rubbish, the historian went out into the world to prove him wrong. | Accused of plagiarism, the historian was kicked out of academia. He seeks redemption in the world of what he studied: war. | Using his position in academia to bed women, eventual scandals and controversies drove the historian from his field, and left him penniless and ready to take on any job. | Bored with reading about adventurers, the historian figured he'd suit up to fashion himself a closer look at the real thing. | With so many mercenary bands floating around, the historian sought to attach himself for some real-life studying.} {%name% has little in common with actual soldiers, but his imaginative mind fancies a good battle nonetheless. | While %name% spent all his life writing, he spent exactly none of it fighting. Until now. | %name% has the itch to record your outfit's travels. He can help by grabbing a sword and suiting up. | A bag of books is hefted over %name%'s shoulder. You suggest a flail as replacement. It's similar, but pointier and stabbier. | %name% is frequently found scribbling notes as he still sees the world with a researcher's eye. | %name% comes with a pocketful of quill pens. The feathers would make for some pretty good arrows. | You can place good faith in %name%'s earnest want to research, but maybe not so much faith in his ability to swing a sword. | %name%'s time with the outfit is to develop a theory, but can he survive the experiments? | You promise %name% that, shall he perish, you will find a way to record his life. He thanks you and hands over his will. It's written in a language foreign to you and you can read absolutely none of it. You smile back anyway.}"
-        ru = ""
+        ru = "{Всегда жадный до чтения, %name% в юности проводил долгие ночи в многочисленных библиотеках %randomcitystate%. | Затравленный более сильными сверстниками, юный %name% уходил в мир книг. | В поисках того, где на самом деле кроется прошлое человека, %name% читал книги и изучал людскую природу. | Видя столько перемен в мире, %name% решил помогать их записывать. | Быстро схватывающий и охочий до хорошей книги, %name% стремился показать мир другим на бумаге. | Учёный из колледжа %randomcitystate%, %name% записывает историю мира для будущих поколений. | Охлаждённый мрачными событиями в мире, %name% оставил изучение растений и начал записывать историю людей.} {Настоящий летописец ищет самые ближайшие источники, какие только может получить, и это привело его в отряд наёмников. | После того как пустынные налетчики уничтожили его труды, он натянул сапоги, чтобы добыть новые материалы для исследований — лично. | Когда профессор назвал его изыскания чепухой, летописец отправился в мир, чтобы доказать свою правоту. | Обвинённый в плагиате, летописец был изгнан из учёных кругов. Он ищет искупления в мире того, что изучал: в войне. | Используя своё положение в академии, чтобы затаскивать женщин в постель, он в конце концов стал предметом скандалов и пересудов, которые выгнали летописца из его области и оставили без гроша, готовым взяться за любую работу. | Устав читать о приключениях, летописец решил надеть снаряжение, чтобы самому поближе разглядеть настоящее дело. | Поскольку вокруг шаталось столько наёмных отрядов, летописец постарался примкнуть к одному из них, чтобы изучать жизнь вживую.} {%name% мало общего имеет с настоящими солдатами, но его богатое воображение всё же не прочь доброй битвы. | %name% всю жизнь писал, но не провёл в боях ни дня. До сегодняшнего дня. | %name% не терпится записать странствия вашего отряда. Он может помочь, взяв меч и облачившись в доспехи. | На плече %name% висит мешок книг. Вы предлагаете заменить его на цеп. Похоже, но шипастее и колючее. | %name% часто можно застать за строчкой заметок: он всё ещё смотрит на мир взглядом исследователя. | У %name% в кармане полно гусиных перьев. Из перьев вышли бы неплохие стрелы. | Вы можете возложить надежды на искреннее желание %name% исследовать, но вряд ли так же надеяться на его умение махать мечом. | Время, которое %name% проводит в отряде, нужно ему для разработки теории, но переживёт ли он эксперименты? | Вы обещаете %name%, что если он погибнет, вы найдёте способ записать его жизнь. Он благодарит и передаёт вам завещание. Оно написано на незнакомом вам языке, и вы не понимаете ни слова. Вы всё равно улыбаетесь в ответ.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\houndmaster_background.nut
     // context: houndmaster_background.o.create.m.BackgroundDescription
     {
         en = "Houndmasters are used to handle dogs of war."
-        ru = ""
+        ru = "Псари привыкли управляться с боевыми псами."
     }
     // context: houndmaster_background.o.create.m.GoodEnding
     {
         en = "Dogs were not simply 'hounds' to %name%, despite %their% title as 'houndmaster.' To %them%, they were the most loyal friends of %their% life. After leaving the company, %they% discovered an ingenious way to breed the animals specifically tailored to the desires of the nobility. Wanted a brutish beast for a guard dog? %They% could do it. Wanted something small and cuddly for the children? %They% could do that, too. The former mercenary now earns an incredible earning doing what %they% loves - working with dogs."
-        ru = ""
+        ru = "Собаки не были для %name% просто 'псами', несмотря на титул 'псаря'. Для него они были самыми преданными друзьями в жизни. Покинув отряд, он открыл хитроумный способ выводить животных, подогнанных под желания знати. Нужен свирепый зверь для охраны? Он мог это устроить. Нужно что-то маленькое и милое для детей? Это тоже было ему по силам. Бывший наёмник теперь получает невероятный доход, занимаясь тем, что любит, — работой с собаками."
     }
     // context: houndmaster_background.o.create.m.BadEnding
     {
         en = "What's merely a hound to one man is a loyal beast to %name%. After leaving the company, the houndmaster went out to work for the nobility. Unfortunately, %they% refused to let hundreds of %their% dogs be used as a battle vanguard to be thrown away for some short-lived tactical advantage. %They% was hanged for %their% 'traitorous ideals'."
-        ru = ""
+        ru = "То, что для одного человека просто пёс, для %name% — верный зверь. Покинув отряд, псарь поступил на службу к знати. К несчастью, он отказался отдать сотни своих собак в авангард, чтобы их бросили на произвол ради кратковременного тактического преимущества. За 'предательские взгляды' его повесили."
     }
     // context: houndmaster_background.o.create.m.Titles
     {
         en = "the Houndmaster"
-        ru = ""
+        ru = "Псарь"
     }
     // context: houndmaster_background.o.create.m.Titles
     {
         en = "the Kennelmaster"
-        ru = ""
+        ru = "Смотритель Псарни"
     }
     // context: houndmaster_background.o.create.m.Titles
     {
         en = "the Dogkeeper"
-        ru = ""
+        ru = "Собачник"
     }
     // context: houndmaster_background.o.getTooltip.ret.push().text
     {
         en = "Wardogs unleashed by this character will start at confident morale"
-        ru = ""
+        ru = "Боевые псы, спущенные этим персонажем, начинают бой при решительном боевом духе."
     }
     // context: houndmaster_background.o.onBuildDescription
     {
         en = "{%name%'s fondness for dogs started after her father won a pup in a shooting contest. | When a dog saved her from a bear, %name% dedicated her life to the canine lot. | Seeing a dog stave off a would-be robber, %name%'s fondness for the mutts only grew. | A young, bird-hunting %name% quickly saw the honor, loyalty, and workmanship of a dog. | Once bitten by a wild dog, %name% confronted her fear of canines by learning to train them.} {The houndmaster spent many years working for a local lord. She gave up the post after the liege struck a dog down just for sport. | Quick with training her mongrels, the houndmaster put her dogs into a lucrative traveling tradeshow. | The woman made a great deal of money on the dog-fighting circuits, her mutts renowned for their easily commanded - and unleashed - ferocity. | Employed by lawmen, the houndmaster used her strong-nosed dogs to hunt down many a criminal element. | Used by a local lord, many of the houndmaster's dogs found their way onto the battlefield. | For many years, the houndmaster used her dogs to help lift the spirits of orphaned children and the crippled.} {Now, though, %name% seeks a change of vocation. | When she heard word of a mercenary's pay, %name% decided to try her hand at being a sellsword. | Approached by a sellsword to buy one of her dogs, %name% became more interested in the prospect of she, herself, becoming a mercenary. | Tired of training dogs for this purpose or that, %name% seeks to train herself for... well, this purpose or that. | An interesting prospect, you can only hope %name% is as loyal as the dogs she once commanded.}"
-        ru = ""
+        ru = "{%name% полюбила собак после того, как её отец выиграл щенка в состязании по стрельбе. | Когда пёс спас её от медведя, %name% посвятила свою жизнь собачьему племени. | Увидев, как пёс отгоняет потенциального грабителя, %name% ещё сильнее привязалась к этим дворнягам. | Юная %name%, охотившаяся на птиц, быстро разглядела в собаке благородство, верность и мастерство. | Однажды укушенная дикой собакой, %name% встретилась лицом к лицу со своим страхом перед собаками, научившись их дрессировать.} {Псарь много лет служила местному лорду. Она оставила службу после того, как господин убил собаку просто ради забавы. | Ловко дрессируя своих дворняг, псарь устроила с ними прибыльное передвижное представление. | Женщина заработала немало денег на собачьих боях, её псы славились свирепостью, которую легко было как направить, так и спустить с поводка. | Служа законникам, псарь использовала своих чутьистых псов, чтобы выслеживать немало преступников. | Использованные местным лордом, многие собаки псаря оказались на поле боя. | Многие годы псарь с помощью своих собак помогала поднимать настроение детям-сиротам и калекам.} {Теперь же %name% ищет перемены участи. | Услышав о жалованье наёмника, %name% решила попробовать себя в роли наёмницы. | Когда один наёмник подошёл к ней, чтобы купить одну из её собак, %name% заинтересовалась больше перспективой сама стать наёмницей. | Устав дрессировать собак для того или этого, %name% хочет обучить себя для... ну, того или этого. | Заманчивая перспектива; остаётся лишь надеяться, что %name% будет так же верна, как псы, которыми она когда-то командовала.}"
     }
     // context: houndmaster_background.o.onBuildDescription
     {
         en = "{%name%'s fondness for dogs started after his father won a pup in a shooting contest. | When a dog saved him from a bear, %name% dedicated his life to the canine lot. | Seeing a dog stave off a would-be robber, %name%'s fondness for the mutts only grew. | A young, bird-hunting %name% quickly saw the honor, loyalty, and workmanship of a dog. | Once bitten by a wild dog, %name% confronted his fear of canines by learning to train them.} {The houndmaster spent many years working for a local lord. He gave up the post after the liege struck a dog down just for sport. | Quick with training his mongrels, the houndmaster put his dogs into a lucrative traveling tradeshow. | The man made a great deal of money on the dog-fighting circuits, his mutts renowned for their easily commanded - and unleashed - ferocity. | Employed by lawmen, the houndmaster used his strong-nosed dogs to hunt down many a criminal element. | Used by a local lord, many of the houndmaster's dogs found their way onto the battlefield. | For many years, the houndmaster used his dogs to help lift the spirits of orphaned children and the crippled.} {Now, though, %name% seeks a change of vocation. | When he heard word of a mercenary's pay, %name% decided to try his hand at being a sellsword. | Approached by a sellsword to buy one of his dogs, %name% became more interested in the prospect of he, himself, becoming a mercenary. | Tired of training dogs for this purpose or that, %name% seeks to train himself for... well, this purpose or that. | An interesting prospect, you can only hope %name% is as loyal as the dogs he once commanded.}"
-        ru = ""
+        ru = "{%name% полюбил собак после того, как его отец выиграл щенка в состязании по стрельбе. | Когда пёс спас его от медведя, %name% посвятил свою жизнь собачьему племени. | Увидев, как пёс отгоняет потенциального грабителя, %name% ещё сильнее привязался к этим дворнягам. | Юный %name%, охотившийся на птиц, быстро разглядел в собаке благородство, верность и мастерство. | Однажды укушенный дикой собакой, %name% встретился лицом к лицу со своим страхом перед собаками, научившись их дрессировать.} {Псарь много лет служил местному лорду. Он оставил службу после того, как господин убил собаку просто ради забавы. | Ловко дрессируя своих дворняг, псарь устроил с ними прибыльное передвижное представление. | Мужчина заработал немало денег на собачьих боях, его псы славились свирепостью, которую легко было как направить, так и спустить с поводка. | Служа законникам, псарь использовал своих чутьистых псов, чтобы выслеживать немало преступников. | Использованные местным лордом, многие собаки псаря оказались на поле боя. | Многие годы псарь с помощью своих собак помогал поднимать настроение детям-сиротам и калекам.} {Теперь же %name% ищет перемены участи. | Услышав о жалованье наёмника, %name% решил попробовать себя в роли наёмника. | Когда один наёмник подошёл к нему, чтобы купить одну из его собак, %name% заинтересовался больше перспективой самому стать наёмником. | Устав дрессировать собак для того или этого, %name% хочет обучить себя для... ну, того или этого. | Заманчивая перспектива; остаётся лишь надеяться, что %name% будет так же верен, как псы, которыми он когда-то командовал.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\hunter_background.nut
     // context: hunter_background.o.create.m.BackgroundDescription
     {
         en = "Hunters are used to expertly hunt animals with bow and arrow, and traverse the woods on their own."
-        ru = ""
+        ru = "Охотники искусно бьют зверя из лука и привыкли в одиночку бродить по лесам."
     }
     // context: hunter_background.o.create.m.GoodEnding
     {
         en = "While the %companyname% continued on with great success, %name% the hunter eventually saw fit to leave it all behind. %They% returned to the forests and fields, hunting deer and small game. %They% rarely showed the grim reality of hunting humans, but you have to imagine %they%'d just rather stop doing it. As far as you know, %they're% doing well for %themselves% these days. %They% purchased a bit of land and helps guide nobles on pricy hunting trips."
-        ru = ""
+        ru = "Пока отряд %companyname% продолжал пожинать громкие успехи, охотник %name% в конце концов счёл за благо оставить всё это позади. Он вернулся в леса и поля, охотиться на оленей и мелкую дичь. Он редко показывал, насколько мрачной была реальность охоты на людей, но, должно быть, просто предпочёл перестать этим заниматься. Насколько вам известно, сейчас он вполне неплохо устроился. Он купил клочок земли и водит знатных господ на дорогие охотничьи выезды."
     }
     // context: hunter_background.o.create.m.BadEnding
     {
         en = "With the decline of the %companyname% readily obvious, %name% the hunter departed from the company and returned to game hunting. Unfortunately, a hunting trip with a nobleman went awry when the lord was gored through both cheeks by a boar. The hunter, feeling %they%'d be blamed, shot by the nobleman and his guard and fled through the forests on %their% own. %They% has not been seen since."
-        ru = ""
+        ru = "Когда упадок %companyname% стал очевиден, охотник %name% покинул отряд и вернулся к охоте на зверя. К несчастью, охота с одним вельможей пошла прахом, когда кабан пронзил лорду клыками обе щеки. Охотник, чувствуя, что его обвинят, пронёсся мимо дворянина и его стражи и в одиночку скрылся в лесах. С тех пор его больше не видели."
     }
     // context: hunter_background.o.create.m.Titles
     {
         en = "the Deerhunter"
-        ru = ""
+        ru = "Охотник на Оленей"
     }
     // context: hunter_background.o.create.m.Titles
     {
         en = "the Woodsman"
-        ru = ""
+        ru = "Лесник"
     }
     // context: hunter_background.o.create.m.Titles
     {
         en = "True-Shot"
-        ru = ""
+        ru = "Меткий Стрелок"
     }
     // context: hunter_background.o.create.m.Titles
     {
         en = "One Shot"
-        ru = ""
+        ru = "Один Выстрел"
     }
     // context: hunter_background.o.create.m.Titles
     {
         en = "Eagle Eye"
-        ru = ""
+        ru = "Орлиный Глаз"
     }
     // context: hunter_background.o.onBuildDescription
     {
         en = "{Without %their% father around, %name%'s mother taught %them% how to shoot a bow, and how to feed the rest of %their% family. | Born in the hinterlands of %randomtown%, %name% has spent much of %their% life stalking the beasts amongst the trees. | %name% once took a bet to shoot an apple off a pig's head. %They% missed. With a belly full of bacon, %they% became determined to never miss again - unless it meant more bacon, of course. | Early in %their% life, %name% liked to traipse about the forests. When a rabid fox attacked %them%, %they% learned to take a bow. When a devilish eagle clawed %their% face, %they% learned to shoot it.} {Once employed by local royalty, a disastrous boar hunt ended with a gored baron and all the blame - and blood - on %name%'s hands. | The hunter hid the thought well, but for the longest time %they% wondered what it would be like to hunt the ultimate game: man. | Sadly, a bad game of peasant-roulette forced the deer hunter into seeking other means of income. | Unfortunately, %they% is not nearly as good at cooking deer as %they% is at shooting them. A dinner consisting of undercooked meats poisoned %their% entire family. %their% desperation for a new life is understandable. | After an arduous trip to town to sell meats and leathers, %they% followed the call of mercenary work. | War drove the game out of the forests, and the hunt out of %name%. Now %they% seeks another line of work. | When %their% %partner% fell ill, %they% could not heal her with hunted meat. Needing to earn crowns to pay for treatment, %they% took up the vocation of sellswords - or sellbows, as it were.} {Any outfit could use a deadeye such as this %person%. | Not entirely without faults, %name% is a professional bowman nonetheless. | A quick demonstration is offered: %name% shoots one arrow high into the sky, and with another %they% knocks it out. Impressive. | %name% looks like %they% has something to prove - just make sure %they% does it at range. When first given a sword, %they% grabbed it at the wrong end. Yes, that end. | The hunter wields %their% bow like another limb, and shoots %their% arrows like a preacher does words.}"
-        ru = ""
+        ru = "{Без отца рядом мать %name% учила стрелять из лука и кормить остальную семью. | Родившийся в глуши близ %randomtown%, %name% провёл большую часть жизни, выслеживая зверя среди деревьев. | Однажды %name% поспорил, что собьёт яблоко с головы свиньи. Он промахнулся. Набив брюхо беконом, он решил никогда больше не промахиваться — если только это не сулило ещё больше бекона. | В ранние годы %name% любил бродить по лесам. Когда на него напала бешеная лиса, %name% научился владеть луком. Когда зловредный орёл вцепился ему в лицо, он научился его подстреливать.} {Когда-то служивший местной знати, он пережил катастрофическую охоту на кабана, которая закончилась тем, что барон был поднят на клыки, а вся вина — и кровь — оказалась на руках %name%. | Охотник хорошо скрывал свои мысли, но очень долго гадал, каково это — охотиться на самую главную дичь: человека. | К несчастью, неудачная партия в крестьянскую рулетку заставила охотника на оленей искать другие способы заработка. | К сожалению, готовить оленину он умеет куда хуже, чем стрелять в оленей. Ужин из плохо прожаренного мяса отравил всю его семью. Его отчаянное желание начать новую жизнь понятно. | После изнурительного похода в город, чтобы продать мясо и шкуры, он последовал зову наёмного дела. | Война выгнала дичь из лесов, а охоту — из %name%. Теперь он ищет другую работу. | Когда %partner% заболела, он не мог вылечить её охотничьим мясом. Чтобы заработать крон на лечение, он взялся за ремесло наёмника — или, точнее, наёмного лучника.} {Любому отряду пригодится такой меткий стрелок. | Не без недостатков, но %name% всё же профессиональный лучник. | Он быстро показывает своё умение: %name% выпускает одну стрелу высоко в небо и второй сбивает её. Впечатляет. | %name% выглядит так, будто ему есть что доказывать, — только проследите, чтобы он делал это на расстоянии. Впервые получив меч, он схватил его не за тот конец. Да, за тот самый. | Охотник владеет луком, как ещё одной конечностью, и пускает стрелы, как проповедник — слова.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\juggler_background.nut
     // context: juggler_background.o.create.m.BackgroundDescription
     {
         en = "Jugglers need to have good reflexes and hand-eye-coordination for their profession."
-        ru = ""
+        ru = "Жонглёрам для их ремесла нужны хорошая реакция и координация глаз и рук."
     }
     // context: juggler_background.o.create.m.GoodEnding
     {
         en = "%name% the juggler took all %their% mercenary money and started a traveling troupe of performers. Last you heard, %they% started an entire theater and puts on a new play a month!"
-        ru = ""
+        ru = "Жонглёр %name% потратил все заработанные наёмничеством деньги и основал передвижную труппу артистов. Последнее, что вы слышали, — он открыл целый театр и ставит новую пьесу каждый месяц!"
     }
     // context: juggler_background.o.create.m.BadEnding
     {
         en = "%name% the juggler retired from fighting. %They% was performing for a gaudy nobleman in the {south | north | east | west} when an act went horribly wrong. Word has it %they% was thrown off a tower for %their% mistake, but you prefer to not believe that."
-        ru = ""
+        ru = "Жонглёр %name% оставил бои. Он выступал перед кричаще разодетым вельможей на {юге | севере | востоке | западе}, когда один номер пошёл ужасно не так. Говорят, за свою ошибку он был сброшен с башни, но вы предпочитаете в это не верить."
     }
     // context: juggler_background.o.create.m.Titles
     {
         en = "the Juggler"
-        ru = ""
+        ru = "Жонглёр"
     }
     // context: juggler_background.o.create.m.Titles
     {
         en = "the Jester"
-        ru = ""
+        ru = "Шут"
     }
     // context: juggler_background.o.create.m.Titles
     {
         en = "the Fool"
-        ru = ""
+        ru = "Дурак"
     }
     // context: juggler_background.o.onBuildDescription
     {
         en = "{Taught by %their% step-brother, %name% took up juggling like a sailor to %their% oars. | Although sneered at by %their% peers, %name% always loved juggling. | Visited by a troupe of jesters, %name% was most enamored - and eventually taught - by one particularly interesting man: a juggler. | %Offspring% to a local lord, %name%'s embarrassing obsession with juggling and entertaining had %them% exiled from the family line. | %name% didn't juggle just for the sake of it, but to earn the laughter and applause of an audience.} {Unfortunately, there's not many folks to entertain when war is ravaging the land. | But crowds and crowns are sparse in a land of misery and suffering. | But a juggling accident involving adzes and a royal infant had the entertainer running for %their% life. | So good at flipping swords and daggers, it wasn't long until %they% was accused of sorcery and driven from %their% passion. | Sadly, %name%'s skill in juggling led to much jealousy amongst %their% fellow jesters. They conspired against %them% - and %their% poor wrists. | When an assassin killed the lord %they% was entertaining, the juggler was the first to be accused. %They% barely escaped with %their% life.} {Now, %name% seeks a new path, even if death itself has become %their% audience. | Now, %name% finds respite in the company of equally down-on-their-luck men. | With fast hands and quick reactions, %name% should have no problem hitting %their% targets. | Juggling knives with %their% eyes closed, %name% knows exactly where to throw each blade. | There is far more coin in killing than juggling, a sad reality %name% has come to accept.}"
-        ru = ""
+        ru = "{Обученный сводным братом, %name% взялся за жонглирование, как моряк за вёсла. | Хотя сверстники и насмехались, %name% всегда любил жонглировать. | После визита труппы шутов %name% больше всего восхитился — и в конце концов обучился у него — одним особенно интересным человеком: жонглёром. | %name% был отпрыском местного лорда, и позорная одержимость жонглированием и лицедейством привела к изгнанию из рода. | %name% жонглировал не просто ради забавы, а чтобы заслужить смех и аплодисменты публики.} {К несчастью, когда война разоряет землю, развлекать почти некого. | Но в земле горя и страданий и зрителей, и крон мало. | Но несчастный случай при жонглировании теслами и королевским младенцем заставил артиста бежать, спасая жизнь. | Настолько искусно он вертел мечи и кинжалы, что вскоре его обвинили в колдовстве и прогнали от любимого занятия. | К сожалению, умение %name% жонглировать вызвало зависть среди собратьев-шутов. Они сговорились против него — и против его бедных запястий. | Когда убийца расправился с лордом, которого он развлекал, жонглёра обвинили первым. Он едва спасся с жизнью.} {Теперь %name% ищет новый путь, даже если сама смерть стала его публикой. | Теперь %name% находит покой в обществе таких же неудачников. | С быстрыми руками и быстрой реакцией %name% без труда поражает свои цели. | Жонглируя ножами с закрытыми глазами, %name% точно знает, куда бросить каждый клинок. | Убийство приносит куда больше монет, чем жонглирование, — печальную истину %name% уже принял.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\juggler_southern_background.nut
     // context: juggler_southern_background.o.onBuildDescription
     {
         en = "{Natural talent is rare, and %name% had it in ample supply. A quick and easy career awaited %them% as a street performer beneath the gilded domes of the city-states. Eventually catching the eye of a wealthy Vizier, %they% enjoyed courtly luxuries until a vicious mockery of a steward's nose ended badly for %them%. Given the choice between being thrown into the arena and a self-imposed exile, %they% quickly chose the merciless deserts over the spectacle arena offered. | %name% is a mercurial character, very different from the usual performers of the South. Other jugglers swear they have never seen %them% before, yet a single look at %their% craft speaks louder than any reputation. When asked about %their% routine or history, %name% casually waves off the questions with a wry smile and a joke. %Their% startling obsession with perfectly balanced daggers and exotic throwing blades makes you wonder if 'juggling' is merely a convenient cover for something much more shady. | In the sweltering southern bazaars, crowds quickly bore of the everyday sight of simple balls and clubs. To keep the coins flowing, %name% escalated to juggling flaming torches, then curved shamshirs, and finally, vials of volatile alchemical fire. A tragic miscalculation left a merchant's silk stall in ashes and several onlookers horribly burned. Fleeing a furious Qadi and a hefty blood-debt, %name% decided a mercenary company offered the safest refuge %they% could think of in the limited time available. | Even for a performer, %name% is bizarre and often erratic, going on at length about the ideas %they% has for new stage plays, sometimes for hours. Such novel ideas found %them% recently in fresh trouble concerning some knives, a target and a young street girl. When pushed for answers all %they% can grumble is 'I did not hit her' and 'It's not true', yet there has to be a reason why %they% has chosen to abandon %their% previous life for that of a mercenary. | Jaded by a life of performance, %name% retired from physical acts and instead devoted %their% time to writing plays for others. %They% had dreamt about this moment for years, but when push came to shove, %their% audience informed %them% that %their% works were, quite frankly, terrible. Unimpeded by the opinions of the 'uninitiated', %they% doubled down on writing some of %their% more radical ideas, which culminated with %them% being cast out of %their% home by a mob. | Slathered in the cheap musk of bazaar perfumes, %name% strides around as though %they% was still performing for the Vizier himself and everyone should know %their% name. Once a celebrated entertainer for a southern merchant prince, %their% arrogance grew faster than %their% talent. Overly critical and thin-skinned %themselves%, %name% managed to get on the bad side of almost everyone %they% met, somehow without realising %they% was doing so at all. After throwing %their% bile at the wrong guest, %name% was stripped of %their% silks, beaten and thrown into the streets. In just a few moments %they% destroyed all %their% life's work and, still considering %themselves% above it all, without thinking twice set out to find work in a mercenary band, much to the relief of %their% fellow performers. | While the juggling arts are rarely considered lethal, there isn't much difference between throwing knives with cruel intent and for the sake of providing joy. Recently, while performing in a sun-baked southern alley, %they% witnessed a violent mugging. Acting on instinct, %name% applied %their% uncanny hand-eye coordination, burying three knives into the juvenile assailants' throats before they even realized what was coming. This alone wouldn't force the street-raised urchin, %name% was to uproot %their% cosy life, but with news naming one of the youngsters as a son of an influential merchant and the local Muhtasib seeking a juggler named as a culprit for the unexplained carnage, %name% wisely decided it was due time for a change of profession.}"
-        ru = ""
+        ru = "{Природный талант — редкость, но у %name% его было в избытке. Быстрая и лёгкая карьера ждала его в роли уличного артиста под позолоченными куполами городов-государств. В конце концов он привлёк внимание богатого визиря и вкусил придворную роскошь, пока злая насмешка над носом управляющего не кончилась для него дурно. Получив выбор между ареной и добровольным изгнанием, он быстро предпочёл безжалостные пустыни тому зрелищу, которое предлагала арена. | %name% — персонаж переменчивый, совсем не похожий на обычных артистов Юга. Другие жонглёры клянутся, что никогда прежде не видели его, но одного взгляда на его мастерство достаточно, чтобы сказать больше любой славы. Когда его спрашивают о выступлении или прошлом, %name% небрежно отмахивается от вопросов с ироничной улыбкой и шуткой. Его поразительная одержимость идеально сбалансированными кинжалами и экзотическими метательными клинками заставляет задуматься: а не служит ли 'жонглирование' лишь удобным прикрытием для чего-то куда более тёмного. | В душных южных базарах толпа быстро скучает от привычного зрелища простых шаров и булав. Чтобы монеты продолжали течь, %name% перешёл к жонглированию горящими факелами, затем изогнутыми шамширами и, наконец, склянками с летучим алхимическим огнём. Трагический просчёт оставил от шёлкового прилавка купца одну золу, а нескольких зевак — ужасно обожжёнными. Отступая от разъярённого кадия и огромного долга кровью, %name% решил, что наёмный отряд — самое безопасное убежище, какое только можно придумать за оставшееся время. | Даже для артиста %name% — фигура странная и зачастую непредсказуемая: он подолгу, порой часами, рассуждает об идеях для новых сценических пьес. Эти свежие замыслы недавно втянули его в новые неприятности, связанные с несколькими ножами, мишенью и юной уличной девчонкой. Когда его прижимают с ответами, он только бормочет: 'Я не бил её' и 'Это неправда', но должна же быть причина, по которой он предпочёл прежнюю жизнь ремеслу наёмника. | Пресытившись жизнью на сцене, %name% оставил физические номера и посвятил время сочинению пьес для других. Он мечтал об этом мгновении годами, но когда дошло до дела, публика сообщила ему, что его произведения, мягко говоря, ужасны. Не смутившись мнением 'непосвящённых', он удвоил старания и принялся писать свои более радикальные идеи, что закончилось тем, что толпа выгнала его из дома. | Пропитавшись дешёвой мускусной парфюмерией базаров, %name% расхаживает так, словно всё ещё выступает перед самим визирем и все должны знать его имя. Некогда прославленный артист южного купца-князя, он набирался высокомерия быстрее, чем росло его мастерство. Чересчур придирчивый и при этом крайне обидчивый, %name% умудрился восстановить против себя почти каждого встречного — каким-то образом даже не замечая этого. После того как он выплеснул свою желчь на не того гостя, с него сорвали шелка, избили и выбросили на улицу. Всего за несколько мгновений он разрушил дело всей своей жизни и, по-прежнему считая себя выше всех, недолго думая отправился искать работу в наёмном отряде — к великому облегчению своих собратьев-артистов. | Хотя искусство жонглирования редко считают смертоносным, между метанием ножей с жестоким умыслом и ради радости зрителей не так уж много разницы. Недавно, выступая в раскалённом солнцем южном переулке, он стал свидетелем жестокого ограбления. Действуя по наитию, %name% пустил в ход свою поразительную координацию глаз и рук и всадил три ножа в глотки юным нападавшим, прежде чем те успели понять, что происходит. Одни лишь эти вести не заставили бы уличного оборвыша %name% бросить налаженную жизнь, но после того, как одного из юнцов назвали сыном влиятельного купца, а местный мухтасиб стал разыскивать жонглёра по имени как виновника необъяснимой резни, %name% благоразумно решил, что пора сменить ремесло.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\killer_on_the_run_background.nut
     // context: killer_on_the_run_background.o.create.m.BackgroundDescription
     {
         en = "A killer on the run may kill again, and %they% knows where to aim."
-        ru = ""
+        ru = "Беглый убийца может убить снова — и он знает, куда целиться."
     }
     // context: killer_on_the_run_background.o.create.m.GoodEnding
     {
         en = "Always a risk taker, you accepted %name% into the %companyname%'s ranks despite %them% being a killer on the run. It worked in your favor as %they% proved %themselves% an able and brave sellsword. As far as you know, %they% is still with the company, thoroughly enjoying every 'business' opportunity it affords %them%."
-        ru = ""
+        ru = "Всегда рискуя, вы приняли %name% в ряды %companyname%, несмотря на то, что он был беглым убийцей. Это сыграло вам на руку: он оказался умелым и отважным наёмником. Насколько вам известно, он всё ещё в отряде и сполна наслаждается каждой 'деловой' возможностью, которую тот ему даёт."
     }
     // context: killer_on_the_run_background.o.create.m.BadEnding
     {
         en = "While many doubted the risk of hiring a killer on the run such as %name%, the %person% did prove %themselves% a very capable sellsword. Unfortunately, an old life never trails far behind and bounty hunters kidnapped %them% in the night. You can find %their% skeleton squatting in a gibbet fifty feet in the air."
-        ru = ""
+        ru = "Хотя многие сомневались, стоит ли рисковать и нанимать такого беглого убийцу, как %name%, этот человек доказал, что он весьма умелый наёмник. К несчастью, прошлое никогда не отстаёт надолго, и ночью его похитили охотники за головами. Его скелет можно отыскать скорчившимся в железной клетке на высоте пятидесяти футов над землёй."
     }
     // context: killer_on_the_run_background.o.create.m.Titles
     {
         en = "Darkhearted"
-        ru = ""
+        ru = "Черносердый"
     }
     // context: killer_on_the_run_background.o.create.m.Titles
     {
         en = "Backblade"
-        ru = ""
+        ru = "Спинорез"
     }
     // context: killer_on_the_run_background.o.create.m.Titles
     {
         en = "Throatslash"
-        ru = ""
+        ru = "Горлорез"
     }
     // context: killer_on_the_run_background.o.create.m.Titles
     {
         en = "on the Run"
-        ru = ""
+        ru = "В Бегах"
     }
     // context: killer_on_the_run_background.o.create.m.Titles
     {
         en = "the Wanted"
-        ru = ""
+        ru = "Разыскиваемый"
     }
     // context: killer_on_the_run_background.o.onBuildDescription
     {
         // return "{%fullname% has a face that no one desires - one fit for a wanted poster. | With blood on %their% hands, %name% resembles a %person% recently described to you by bounty hunters. | %name% looks about ready to join any outfit - or disappear into its ranks. | Upon meeting people, %name% stammers out %their% name as if reluctant to part with it.} {Recognizing %name% is no hard feat: this %person% is a known-murderer, the blood of both %their% cuckolding %partner% and " + (this.isBackgroundType(::Const.BackgroundType.Female) ? "his" : "her") + " lover on %their% hands. | %Their% eyes are dark and shifting. There is a crime behind them, but also a sense of humanity, as if %they% knows %they% has done wrong and is looking to make amends. | Mud stands up to %their% legs. %They're% been running for a long time. %Their% hands tremble, too, for %their% legs run from what %their% hands have done. | They say %they% killed %their% newborn daughter, having always wanted a son instead. | Some believe %they% struck down a man in self-defense. | Being blackmailed with scandalous information, it\'s hard to blame the %person% for what %they% has done.} {Even if %they% has done wrong, a party of killers could use a %person% such as %they%. But can the %person% be trusted? | %name%\'s eyes skirt from yours. When you ask how %they% is with a weapon, %they% mumbles about only having to hit \'the man\' once. | A %person% of %name%\'s physique could be useful, but how much can you depend upon a %person% whose former life was one of being on the run? | The %person% chamfers on %their% fingernails like a beaver would a tree. %They're% jumpy, but maybe that\'s a good thing in this world. | Mercenary bands are just the thing for a %person% like %them%.}";
         en = "{%fullname% has a face that no one desires - one fit for a wanted poster. | With blood on %their% hands, %name% resembles a %person% recently described to you by bounty hunters. | %name% looks about ready to join any outfit - or disappear into its ranks. | Upon meeting people, %name% stammers out %their% name as if reluctant to part with it.} {Recognizing %name% is no hard feat: this %person% is a known-murderer, the blood of both %their% cuckolding %partner% and his lover on %their% hands. | %Their% eyes are dark and shifting. There is a crime behind them, but also a sense of humanity, as if %they% knows %they% has done wrong and is looking to make amends. | Mud stands up to %their% legs. %They're% been running for a long time. %Their% hands tremble, too, for %their% legs run from what %their% hands have done. | They say %they% killed %their% newborn daughter, having always wanted a son instead. | Some believe %they% struck down a man in self-defense. | Being blackmailed with scandalous information, it's hard to blame the %person% for what %they% has done.} {Even if %they% has done wrong, a party of killers could use a %person% such as %they%. But can the %person% be trusted? | %name%'s eyes skirt from yours. When you ask how %they% is with a weapon, %they% mumbles about only having to hit 'the man' once. | A %person% of %name%'s physique could be useful, but how much can you depend upon a %person% whose former life was one of being on the run? | The %person% chamfers on %their% fingernails like a beaver would a tree. %They're% jumpy, but maybe that's a good thing in this world. | Mercenary bands are just the thing for a %person% like %them%.}"
-        ru = ""
+        ru = "{У %fullname% лицо, которого никто не пожелает, — как раз для объявления о розыске. | С кровью на руках %name% похожа на человека, которого вам недавно описывали охотники за головами. | Кажется, %name% готова вступить в любой отряд — или раствориться в его рядах. | Знакомясь с людьми, %name% запинается, произнося своё имя, словно неохотно с ним расстаётся.} {Признать %name% нетрудно: эта женщина — известная убийца, на её руках кровь и неверного %partner%, и его любовницы. | Её глаза тёмные и бегающие. За ними — преступление, но есть и проблеск человечности, будто она знает, что поступила дурно, и ищет искупления. | Грязь доходит ей до ног. Она бежит уже долго. Её руки тоже дрожат, ведь ноги убегают от того, что сделали руки. | Говорят, она убила свою новорождённую дочь, всегда мечтая вместо неё о сыне. | Некоторые верят, что она убила человека в целях самообороны. | Если её шантажируют позорными сведениями, трудно винить женщину за то, что она сделала.} {Даже если она поступила дурно, отряду убийц пригодится такая женщина, как она. Но можно ли ей доверять? | Глаза %name% ускользают от ваших. Когда вы спрашиваете, как она владеет оружием, та бормочет, что ей пришлось ударить 'того мужчину' всего один раз. | Женщина с таким телосложением, как у %name%, может пригодиться, но насколько можно положиться на ту, чья прежняя жизнь прошла в бегах? | Она обкусывает ногти, как бобр обгрызает дерево. Она дёрганая, но, возможно, в этом мире это даже к лучшему. | Наёмные отряды — как раз то, что нужно такой женщине, как она.}"
     }
     // context: killer_on_the_run_background.o.onBuildDescription
     {
         // return "{%fullname% has a face that no one desires - one fit for a wanted poster. | With blood on %their% hands, %name% resembles a %person% recently described to you by bounty hunters. | %name% looks about ready to join any outfit - or disappear into its ranks. | Upon meeting people, %name% stammers out %their% name as if reluctant to part with it.} {Recognizing %name% is no hard feat: this %person% is a known-murderer, the blood of both %their% cuckolding %partner% and " + (this.isBackgroundType(::Const.BackgroundType.Female) ? "his" : "her") + " lover on %their% hands. | %Their% eyes are dark and shifting. There is a crime behind them, but also a sense of humanity, as if %they% knows %they% has done wrong and is looking to make amends. | Mud stands up to %their% legs. %They're% been running for a long time. %Their% hands tremble, too, for %their% legs run from what %their% hands have done. | They say %they% killed %their% newborn daughter, having always wanted a son instead. | Some believe %they% struck down a man in self-defense. | Being blackmailed with scandalous information, it\'s hard to blame the %person% for what %they% has done.} {Even if %they% has done wrong, a party of killers could use a %person% such as %they%. But can the %person% be trusted? | %name%\'s eyes skirt from yours. When you ask how %they% is with a weapon, %they% mumbles about only having to hit \'the man\' once. | A %person% of %name%\'s physique could be useful, but how much can you depend upon a %person% whose former life was one of being on the run? | The %person% chamfers on %their% fingernails like a beaver would a tree. %They're% jumpy, but maybe that\'s a good thing in this world. | Mercenary bands are just the thing for a %person% like %them%.}";
         en = "{%fullname% has a face that no one desires - one fit for a wanted poster. | With blood on %their% hands, %name% resembles a %person% recently described to you by bounty hunters. | %name% looks about ready to join any outfit - or disappear into its ranks. | Upon meeting people, %name% stammers out %their% name as if reluctant to part with it.} {Recognizing %name% is no hard feat: this %person% is a known-murderer, the blood of both %their% cuckolding %partner% and her lover on %their% hands. | %Their% eyes are dark and shifting. There is a crime behind them, but also a sense of humanity, as if %they% knows %they% has done wrong and is looking to make amends. | Mud stands up to %their% legs. %They're% been running for a long time. %Their% hands tremble, too, for %their% legs run from what %their% hands have done. | They say %they% killed %their% newborn daughter, having always wanted a son instead. | Some believe %they% struck down a man in self-defense. | Being blackmailed with scandalous information, it's hard to blame the %person% for what %they% has done.} {Even if %they% has done wrong, a party of killers could use a %person% such as %they%. But can the %person% be trusted? | %name%'s eyes skirt from yours. When you ask how %they% is with a weapon, %they% mumbles about only having to hit 'the man' once. | A %person% of %name%'s physique could be useful, but how much can you depend upon a %person% whose former life was one of being on the run? | The %person% chamfers on %their% fingernails like a beaver would a tree. %They're% jumpy, but maybe that's a good thing in this world. | Mercenary bands are just the thing for a %person% like %them%.}"
-        ru = ""
+        ru = "{У %fullname% лицо, которого никто не пожелает, — как раз для объявления о розыске. | С кровью на руках %name% похож на человека, которого вам недавно описывали охотники за головами. | Кажется, %name% готов вступить в любой отряд — или раствориться в его рядах. | Знакомясь с людьми, %name% запинается, произнося своё имя, словно неохотно с ним расстаётся.} {Признать %name% нетрудно: этот человек — известный убийца, на его руках кровь и неверной %partner%, и её любовника. | Его глаза тёмные и бегающие. За ними — преступление, но есть и проблеск человечности, будто он знает, что поступил дурно, и ищет искупления. | Грязь доходит ему до ног. Он бежит уже долго. Его руки тоже дрожат, ведь ноги убегают от того, что сделали руки. | Говорят, он убил свою новорождённую дочь, всегда мечтая вместо неё о сыне. | Некоторые верят, что он убил человека в целях самообороны. | Если его шантажируют позорными сведениями, трудно винить человека за то, что он сделал.} {Даже если он поступил дурно, отряду убийц пригодится такой человек, как он. Но можно ли ему доверять? | Глаза %name% ускользают от ваших. Когда вы спрашиваете, как он владеет оружием, тот бормочет, что ему пришлось ударить 'того мужчину' всего один раз. | Мужчина с таким телосложением, как у %name%, может пригодиться, но насколько можно положиться на того, чья прежняя жизнь прошла в бегах? | Он обкусывает ногти, как бобр обгрызает дерево. Он дёрганый, но, возможно, в этом мире это даже к лучшему. | Наёмные отряды — как раз то, что нужно такому человеку, как он.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\kings_guard_background.nut
     // context: kings_guard_background.o.create.m.GoodEnding
     {
         en = "You thought %name% a simple peasant when you found him freezing in the wastes of the north. As it turned out, he was very much a King's Guard, not only in title but in action. He fought like a man protecting his liege from the world at large. Thankfully, for a time, that 'liege' happened to be you. Last you heard he traveled to the southern realms and is protecting an upstart nomad king trying to overthrow the local Viziers."
-        ru = ""
+        ru = "Вы приняли %name% за простого крестьянина, когда нашли его замерзающим в пустошах севера. Как выяснилось, перед вами был не только по званию, но и на деле настоящий Королевский гвардеец. Он сражался так, словно защищал своего государя от всего мира. К счастью, на какое-то время этим 'государем' стали вы. Последнее, что вы слышали, — он отправился в южные земли и теперь защищает выскочку-кочевого короля, пытающегося свергнуть местных визирей."
     }
     // context: kings_guard_background.o.create.m.BadEnding
     {
         en = "You never truly found out which king %name% supposedly 'guarded' in his days before joining the %companyname%, but it matters not now. After your abrupt retirement, the King's Guard took himself to the southern deserts. He served a Vizier for a time but failed to protect the royal from a concubine's poison. For punishment, %name%'s equipment was melted into a pot and poured down his throat."
-        ru = ""
+        ru = "Вы так и не узнали, какого короля %name% якобы 'охранял' в те дни, прежде чем присоединиться к %companyname%, но теперь это неважно. После вашего внезапного ухода Королевский гвардеец отправился в южные пустыни. Он некоторое время служил визирю, но не уберёг вельможу от яда наложницы. В наказание снаряжение %name% расплавили в котле и вылили ему в глотку."
     }
     // context: kings_guard_background.o.onAdded.actor.setTitle()
     {
         en = "the Kingsguard"
-        ru = ""
+        ru = "Королевский Гвардеец"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\lindwurm_slayer_background.nut
     // context: lindwurm_slayer_background.o.create.m.BackgroundDescription
     {
         en = "This mercenary is a one of a kind Lindwurm hunter, descendant of Dirk the Dragonslayer."
-        ru = ""
+        ru = "Этот наёмник — единственный в своём роде охотник на линдвурма, потомок Дирка Драконоубийцы."
     }
     // context: lindwurm_slayer_background.o.create.m.GoodEnding
     {
         en = "%name% left the %companyname% and started a lucrative career as a 'dragon specialist' advisor to the nobility. As far as you can tell %they% does very little actual work, instead spending %their% days attending lavish banquets, entertaining hosts and their guests with war-stories whilst quaffing their wine."
-        ru = ""
+        ru = "%name% покинул %companyname% и начал прибыльную карьеру советника знати в роли 'специалиста по драконам'. Насколько вы можете судить, настоящей работы он почти не ведёт: вместо этого дни напролёт проводит на роскошных пирах, развлекая хозяев и гостей байками о войне и осушая их вино."
     }
     // context: lindwurm_slayer_background.o.create.m.BadEnding
     {
         en = "Disillusioned with the %companyname%, %name% left to pursue a solo dragon hunting career in order to finally live-up to the legacy of %their% famous father. %They% was last seen taking odd beast hunting contracts, but news of his exploits has no spread far and you fear the worst."
-        ru = ""
+        ru = "Разочаровавшись в %companyname%, %name% ушёл, чтобы самостоятельно охотиться на драконов и наконец сравняться с наследием своего знаменитого отца. Последний раз его видели, когда он брался за случайные контракты по охоте на тварей, но слухи о его подвигах не разошлись далеко, и вы опасаетесь худшего."
     }
     // context: lindwurm_slayer_background.o.onBuildDescription
     {
         en = "{%name% is a supposedly famous monster hunter with a particular talent for slaying lindwurms. %They% says %they% is the %offspring% of Dirk the Dragonslayer, the monster hunter who ostensibly slew the last living dragon.}"
-        ru = ""
+        ru = "{%name% — якобы знаменитый охотник на чудовищ, с особым талантом к убийству линдвурмов. Он утверждает, что является потомком Дирка Драконоубийцы — охотника на чудовищ, который, по слухам, сразил последнего живого дракона.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\lumberjack_background.nut
     // context: lumberjack_background.o.create.m.BackgroundDescription
     {
         en = "Lumberjacks are used to hard physical labor. And axes."
-        ru = ""
+        ru = "Лесорубы привычны к тяжёлому физическому труду. И к топорам."
     }
     // context: lumberjack_background.o.create.m.GoodEnding
     {
         en = "%name% the burly lumberjack eventually left the company to return to the woods. He started a woodcutting business and operates every day of the year. Luckily, timing was on his side: the nobility have recently really gotten 'into' cabins and are paying out crowns left and right to anyone who can build them."
-        ru = ""
+        ru = "Дюжий лесоруб %name% в конце концов покинул отряд и вернулся в леса. Он открыл лесозаготовительное дело и работает каждый день в году. К счастью, время было на его стороне: знать недавно прямо-таки 'загорелась' хижинами и щедро платит кроны направо и налево всякому, кто умеет их строить."
     }
     // context: lumberjack_background.o.create.m.BadEnding
     {
         en = "%name% the lumberjack had enough of the sellsword's life and returned to woodcutting. Last you heard, he was involved in a tree-falling accident and his body could have been rolled up like a rug the bones were so thoroughly squashed."
-        ru = ""
+        ru = "Лесоруб %name% сыт по горло жизнью наёмника и вернулся к рубке леса. Последнее, что вы слышали, — он попал под падающее дерево, и его тело можно было скатать, как ковёр: кости были сплющены в лепёшку."
     }
     // context: lumberjack_background.o.create.m.Titles
     {
         en = "the Sturdy"
-        ru = ""
+        ru = "Прочный"
     }
     // context: lumberjack_background.o.onBuildDescription
     {
         en = "A lumberjack, %fullname% {spent most of his days in the woods, chopping down trees | earned his crowns by chopping trees for firewood | was never seen without either axe or wood on his shoulder | always was a quiet man that prefered the serenity of the woods to the company of people | was eyed by many a young woman for his good stature and strong hands | always used to day-dream he was a knight, swinging his axe not against trees but orcs and trolls}. {A large and sturdy man, working outside came easily to him | He loved his collection of axes, having named every single one after a woman he once knew | He worked hard every day, but it was honest work | Alone in the woods he would talk to the trees and have them tell him which ones would give the best wood | Few men could swing an axe like he did, having a tree fall just like he wanted it | With his large and sturdy build he could carry on his back what other people would be crushed by}. {Like most people, he took on the profession of his father. Yet over the years, it dawned on him that he wanted to see more from the world than the same woods every day. After thinking long and hard, he made up his mind to | His life collapsed on him as his beloved wife died in childbirth. With everything taken from him, he became more and more reclusive, and not even the woods could bring him peace anymore. Just wanting to get away, he decided to | Returning from the woods one day, he saw smoke from afar. His village was burning, the people slaughtered or taken. His home destroyed. Full of anger he set off and decided to | Over time, strange creatures began to appear in the woods. One villager after the other disappared, some moved away. After a long night with no sleep, he decided it was time for him to leave as well. With nothing to live off, he was desperate to | Curious to all the villagers, it seemed %name% lost his interest in the woods with time, speaking of going away every more often if he spoke at all. One fateful day, they saw him volunteer to | One fateful day a tree he fell slew a deer. %name% did not want to waste it and so took it home, only to find himself accused of poaching. Before a sentence was cast he decided to leave the village in haste and attempt to} join a travelling mercenary company."
-        ru = ""
+        ru = "Лесоруб %fullname% {большую часть дней проводил в лесу, валя деревья | зарабатывал кроны, рубя деревья на дрова | никогда не появлялся без топора или поленницы на плече | всегда был молчаливым человеком, предпочитавшим тишину леса обществу людей | привлекал взгляды многих молодых женщин своим ладным сложением и сильными руками | вечно мечтал о том, что он рыцарь и машет топором не на деревья, а на орков и троллей}. {Крупный и крепкий мужчина, работа на свежем воздухе давалась ему легко | Он любил свою коллекцию топоров и назвал каждый в честь женщины, которую когда-то знал | Он трудился каждый день, но это был честный труд | Наедине с лесом он разговаривал с деревьями, и те отвечали, какие из них дадут лучшую древесину | Мало кто мог махать топором так, как он, заставляя дерево падать именно туда, куда хотелось | Со своим крупным и крепким телосложением он мог унести на спине то, что раздавило бы других}. {Как и большинство людей, он перенял ремесло отца. Но годы шли, и он всё чаще понимал, что хочет увидеть в мире больше, чем один и тот же лес каждый день. Долго и упорно размышляя, он решил | Его жизнь рухнула, когда любимая жена умерла при родах. Лишившись всего, он становился всё более нелюдимым, и даже лес больше не приносил ему покоя. Желая лишь убраться подальше, он решил | Однажды, возвращаясь из леса, он увидел вдали дым. Его деревня горела, людей убивали или уводили. Дом был разрушен. Полный ярости, он отправился в путь и решил | Со временем в лесу начали появляться странные твари. Один односельчанин за другим исчезал, некоторые уезжали. После долгой бессонной ночи он решил, что ему тоже пора уходить. Оставшись без средств к существованию, он отчаянно хотел | К удивлению всех односельчан, казалось, %name% со временем потерял интерес к лесу и всё чаще, если вообще говорил, заговаривал об уходе. В один судьбоносный день они увидели, как он записался добровольцем, чтобы | В один судьбоносный день дерево, которое он валил, придавило оленя. %name% не хотел выбрасывать добычу и принёс её домой, но его тут же обвинили в браконьерстве. Не дожидаясь приговора, он решил поспешно покинуть деревню и попытаться} присоединиться к странствующему наёмному отряду."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\manhunter_background.nut
     // context: manhunter_background.o.create.m.BackgroundDescription
     {
         en = "Manhunters are used to hunting down people in the rough environment of the south."
-        ru = ""
+        ru = "Охотники за головами привыкли выслеживать людей в суровых условиях юга."
     }
     // context: manhunter_background.o.create.m.GoodEnding
     {
         en = "%name% the manhunter stuck with the %companyname% for a long while after you left it. You haven't gotten much word other than %name%'s found far more income in the world of sellswords than that of hunting down the indebted."
-        ru = ""
+        ru = "Охотник за головами %name% оставался в отряде %companyname% ещё долго после вашего ухода. Вы мало что слышали о нём, кроме того, что %name% нашёл в мире наёмников куда больший доход, чем в охоте на должников."
     }
     // context: manhunter_background.o.create.m.BadEnding
     {
         en = "Upset with how time in the company of the %companyname% has gone, %name% the manhunter deserted and returned south. It's hard to say what became of the slaver, but the business of tracking and hunting human prey carries endless dangers. The only news you haveis ancillary to the vocation: that of numerous indebted uprisings with many manhunters being buried alive or fed to a variety of desert-borne creatures."
-        ru = ""
+        ru = "Недовольный тем, как сложилась служба в %companyname%, охотник за головами %name% дезертировал и вернулся на юг. Трудно сказать, что сталось с работорговцем, но выслеживание и охота на людей таят в себе бесконечные опасности. Единственные доходящие до вас вести касаются ремесла лишь косвенно: в них говорится о многочисленных восстаниях должников, во время которых многих охотников за головами закапывали заживо или скармливали всевозможным пустынным тварям."
     }
     // context: manhunter_background.o.create.m.Titles
     {
         en = "the Manhunter"
-        ru = ""
+        ru = "Охотник за Головами"
     }
     // context: manhunter_background.o.create.m.Titles
     {
         en = "the Mancatcher"
-        ru = ""
+        ru = "Ловец Людей"
     }
     // context: manhunter_background.o.create.m.Titles
     {
         en = "the Ruthless"
-        ru = ""
+        ru = "Беспощадный"
     }
     // context: manhunter_background.o.create.m.Titles
     {
         en = "the Bounty Hunter"
-        ru = ""
+        ru = "Охотник за Наградой"
     }
     // context: manhunter_background.o.create.m.Titles
     {
         en = "the Brutal"
-        ru = ""
+        ru = "Жестокий"
     }
     // context: manhunter_background.o.create.m.Titles
     {
         en = "the Merciless"
-        ru = ""
+        ru = "Беспощадный"
     }
     // context: manhunter_background.o.create.m.Titles
     {
         en = "the Catcher"
-        ru = ""
+        ru = "Ловец"
     }
     // context: manhunter_background.o.create.m.Titles
     {
         en = "the Heartless"
-        ru = ""
+        ru = "Бессердечный"
     }
     // context: manhunter_background.o.create.m.Titles
     {
         en = "the Swine"
-        ru = ""
+        ru = "Боров"
     }
     // context: manhunter_background.o.create.m.Titles
     {
         en = "the Slaver"
-        ru = ""
+        ru = "Работорговец"
     }
     // context: manhunter_background.o.onBuildDescription
     {
         en = "{The large population of slaves, prisoners, criminals, and indebted servants in the south has produced an economy of sellers, buyers, and, given the flighty nature of the product, hunters. | Southern city states must have enormous reserves of labor to fuel their desert-borne economies. While many are born into working tirelessly for Viziers, some must be coerced into a life of servitude. | The deserts so sparse in natural resources, it is often an ample supply of captured criminals and indebted souls which bolsters the southern economy. And the business of hunting down these eventual servants is a prosperous one. | Southern Viziers are so fearful of rebellions that an entire market of Manhunters has emerged to nip them in the bud.} {%name% entered manhunting with a vengeful attitude: their entire family was massacred in a slave uprising. | %name% was once an ordinary caravan guard but turned to manhunting nomads who kept trying to ambush their convoys. Finding more profit in the human trade, %name%'s stuck with it ever since. | %name% is a manhunter with a good nose for tracking criminals, deserters, prisoners of war, and more. You sometimes wonder if %name%'s got a keen sense of smell for fearful sweat. | Once a big game hunter, %name% grew fond of chasing the greatest game of all: man. %name% is an expert tracker with a nose for sniffing out desperation.} {For %name%, the opportunity of working for a mercenary band simply brings in more consistent work than waiting around for some pressed criminal to get antsy about his chains. | %name% is a rugged, shady individual and it is quite possibly just as flighty as those being hunted. | Hunters like %name% carry traits and skills that would be useful in a mercenary band, but to some their past may be an ever present slight. Not all manhunters are seen in good light. | Capturing humans for the purpose of labor is frowned upon by many and catching those seeking their freedom equally so. Manhunters like %name% certainly have useful skills, but may rub some the wrong way. | To no surprise, many see slavers like %name% as opportunistic slugs. If %name% can make it with the company, it may take time to change the minds of some about the past.}"
-        ru = ""
+        ru = "{Огромное число рабов, заключённых, преступников и должников-слуг на юге породило экономику продавцов, покупателей и — учитывая переменчивость этого товара — охотников. | Южным городам-государствам нужны огромные запасы рабочей силы для их пустынных экономик. Многие рождаются, чтобы без устали трудиться на визирей, но некоторых приходится принуждать к жизни в услужении. | Пустыни столь скудны природными ресурсами, что южную экономику нередко подпитывает обильный поток пойманных преступников и должников. И охота на этих будущих слуг — дело выгодное. | Южные визири так боятся восстаний, что возник целый рынок охотников за головами, чтобы пресекать их в зародыше.} {%name% пришёл в охоту на людей из мести: всю семью %name% перебили во время рабского восстания. | Когда-то %name% был обычным охранником караванов, но переключился на охоту на кочевников, которые раз за разом пытались нападать на его обозы. Найдя больше выгоды в торговле людьми, %name% с тех пор этим и занимается. | %name% — охотник за головами с отличным чутьём на преступников, дезертиров, военнопленных и прочих. Вы иногда гадаете, не улавливает ли %name% особо тонко запах страха. | Некогда охотник на крупную дичь, %name% пристрастился к погоне за самой крупной дичью — человеком. %name% — опытный следопыт с чутьём на отчаяние.} {Для %name% возможность работать в наёмном отряде — это просто более постоянный заработок, чем ожидание, пока какой-нибудь загнанный преступник занервничает из-за своих цепей. | %name% — грубый и тёмный человек, и, вполне возможно, такой же переменчивый, как те, на кого он охотится. | Такие охотники, как %name%, обладают чертами и навыками, полезными в наёмном отряде, но для некоторых их прошлое может быть вечным укором. Не ко всем охотникам за головами относятся хорошо. | Ловить людей для работы осуждают многие, как и ловить тех, кто ищет свободы. У таких охотников за головами, как %name%, безусловно есть полезные навыки, но они могут прийтись кое-кому не по нраву. | Неудивительно, что многие видят в работорговцах вроде %name% оппортунистических слизняков. Если %name% удастся прижиться в отряде, некоторым может потребоваться время, чтобы изменить мнение о его прошлом.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\mason_background.nut
     // context: mason_background.o.create.m.BackgroundDescription
     {
         en = "A good mason is used to physical labor and studying to improve %their% craft."
-        ru = ""
+        ru = "Хороший каменщик привычен к тяжёлому труду и к учёбе ради совершенствования своего мастерства."
     }
     // context: mason_background.o.create.m.GoodEnding
     {
         en = "Masonry has its own call, notably a call for perfectly cut stones and impossible towers that defy the eye's ability to even shape them against the skies. %name% the mason returned to %their% old trade and, with all the money %they%'d made with the %companyname%, %they% started a reputable business renowned for its ability to construct stone rooms that held the heat during winters and the cool during summers."
-        ru = ""
+        ru = "У каменного дела свой зов — зов к идеально отёсанным камням и немыслимым башням, бросающим вызов глазу, который не способен даже охватить их на фоне неба. Каменщик %name% вернулся к прежнему ремеслу и на все деньги, заработанные с %companyname%, открыл почтенное дело, прославившееся умением строить каменные покои, которые хранили тепло зимой и прохладу летом."
     }
     // context: mason_background.o.create.m.BadEnding
     {
         en = "The %companyname% continued to suffer losses long after you'd left. More and more of the brothers departed the company, a good lot of them returning to old trades. %name% the mason was no different. Sadly, all the time spent fighting had destroyed any steadiness %they% had left. With hands that wouldn't stop shaking, %they% could no longer shape stones like %they% used to. Last you heard, %they% was hauling rocks as a daytaler instead of shaping them as a mason."
-        ru = ""
+        ru = "Отряд %companyname% продолжал терпеть убытки ещё долго после вашего ухода. Всё больше братьев покидало отряд, и многие возвращались к прежним ремёслам. Каменщик %name% не стал исключением. К сожалению, годы сражений уничтожили всю оставшуюся твёрдость рук. С руками, которые больше не переставали дрожать, он уже не мог обрабатывать камень, как прежде. Последнее, что вы слышали, — он таскал камни подёнщиком, вместо того чтобы обтёсывать их как каменщик."
     }
     // context: mason_background.o.onBuildDescription
     {
         en = "{Growing up in %townname%, %name% spent %their% youth poring over construction books with earnest. | Raised by a guild of tradesmen, %name%'s swift ascent through the field of masonry was of little surprise. | A student of %randomtown%'s esteemed college, %name% graduated with great expectations, and even greater things yet to build. | With a bricklayer for a father, %name%'s entrance into masonry was but the smallest of steps. | Amazed by the regal structures of church and state, %name% fell in love with masonry. | When %randomtown% was in dire need of defensive walls, %name% took to masonry like a very fortunately-timed natural.} {Unfortunately, %their% time as a mason was short-lived. A church %they% built collapsed and out of its ruins rose a murderous mob looking for revenge. | Five buildings built, five buildings knocked down. Endless wars made the %person%'s vocation an impossible one. | Betrayed by a fellow architect, the mason bricked %their% rival inside the walls of %their% next project. It wasn't long until people started asking questions. | While roofing, the %person% took a misstep and fell. The ensuing injuries forced %them% out of %their% field. | But when a lord demanded %they% build a horrific dungeon, the mason refused. Now %they% is banished from ever laying a brick again. | A misplaced blueprint had the mason building the temple of the Davkulians and not the temple of the Davkuliads. Now %they% says the gods themselves are after %them%.} {Putting down %their% hammer and chisel for a hammer and a sharpened chisel called a sword, %name% now works in the field of mercenaries. | One day, a poster for a mercenary troop caught %their% eye. Much like %their% old buildings, the rest is history. | Years of masonry made the %person% fit for a life of blood and mud. | %name% finds a flaw in every building %they% passes. Hopefully %they% can tune that annoying analysis to the battlefield.}"
-        ru = ""
+        ru = "{Выросший в %townname%, %name% провёл юность, с усердием корпя над книгами о строительстве. | Воспитанный гильдией ремесленников, %name% стремительно взошёл в каменном деле — и это было неудивительно. | Студент почтенного колледжа %randomtown%, %name% выпустился с большими надеждами и ещё более великими планами, что предстояло построить. | Имея отца-каменщика, %name% вошёл в каменное ремесло лишь самым малым шагом. | Поражённый величественными постройками церкви и власти, %name% полюбил каменное дело. | Когда %randomtown% остро понадобились оборонительные стены, %name% взялся за каменное ремесло, словно вовремя явившийся самородок.} {К несчастью, время %name% в роли каменщика оказалось недолгим. Церковь, которую он строил, рухнула, а из её развалин поднялась жаждущая мести разъярённая толпа. | Пять построек возведено — пять построек разрушено. Бесконечные войны сделали это ремесло невозможным. | Преданный коллегой-архитектором, каменщик замуровал соперника в стены своего следующего строения. Вскоре люди начали задавать вопросы. | Во время кровельных работ он оступился и упал. Полученные травмы вынудили его оставить ремесло. | Но когда лорд потребовал построить ужасную темницу, каменщик отказался. Теперь ему навсегда запрещено класть кирпич. | Перепутанный чертёж заставил каменщика построить храм давкулиан вместо храма давкулиадов. Теперь он говорит, что сами боги ополчились против него.} {Сменив молоток и зубило на молот и заострённое зубило по имени меч, %name% теперь трудится на поприще наёмников. | Однажды его взгляд привлёк плакат о наборе в наёмный отряд. Как и в случае с его старыми постройками, остальное — история. | Годы каменного дела сделали его пригодным к жизни в крови и грязи. | %name% находит изъян в каждом здании, мимо которого проходит. Будем надеяться, он сумеет настроить этот докучливый анализ на поле боя.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\messenger_background.nut
     // context: messenger_background.o.create.m.BackgroundDescription
     {
         en = "Messengers are used to long and tiring travels."
-        ru = ""
+        ru = "Гонцы привыкли к долгим и утомительным дорогам."
     }
     // context: messenger_background.o.create.m.GoodEnding
     {
         en = "The oddity of having %name% the messenger in your band did not seem so strange after %they% showed %themselves% to be a killer sellsword. As far as you know, %they%'s still with the company, preferring the march of a mercenary to that of a messenger. You don't blame %them%: an errand %child% must bend the knee to every nobleman %they% comes across, but in the company of sellswords %they%'ll no doubt get the occasional chance to kill one of them bastards. Not a hard trade off to accept!"
-        ru = ""
+        ru = "Странность того, что в вашем отряде был гонец %name%, перестала казаться такой уж странной, когда он показал себя безжалостным наёмным мечом. Насколько вам известно, он всё ещё в отряде и предпочитает походную жизнь наёмника жизни гонца. Вы его не вините: мальчишка на посылках должен преклонять колено перед каждым дворянином, который встречается ему на пути, а в отряде наёмников у него наверняка будет случай прикончить какого-нибудь из этих ублюдков. Не такая уж тяжёлая плата."
     }
     // context: messenger_background.o.create.m.BadEnding
     {
         en = "%name% the messenger departed the %companyname% and returned to being an errand %child% for the letters of lieges. You tried to find out where the %person% had gone to and eventually tracked %them% down - or what was left of %them%. Unfortunately, 'don't shoot the messenger' is not an adage well followed in these fractured lands."
-        ru = ""
+        ru = "Гонец %name% покинул %companyname% и снова стал посыльным при письмах господ. Вы пытались выяснить, куда он подевался, и в конце концов вышли на его след — точнее, на то, что от него осталось. К сожалению, поговорку 'не стреляй в гонца' в этих раздробленных землях соблюдают далеко не все."
     }
     // context: messenger_background.o.create.m.Titles
     {
         en = "the Messenger"
-        ru = ""
+        ru = "Гонец"
     }
     // context: messenger_background.o.create.m.Titles
     {
         en = "the Courier"
-        ru = ""
+        ru = "Курьер"
     }
     // context: messenger_background.o.onBuildDescription
     {
         en = "{Some people are so important that they require others to carry their words. %name% is such a %person% - the latter, that is. | %name%'s shoulders are yoked with bags of mail, the receivers almost certainly dead on arrival. | To escape a life of servitude, %name% took up the vocation of a messenger. | With so many hurrying to find out the status of relatives, %name% has found ample work as a messenger. | %name% once traveled the land as a modest messenger. | The %child% of a long line of messengers, %name% took messages across the land for royalty and laymen alike. | Picking up a dead messenger's bags, %name% soon found %themselves% in the role of a would-be messenger. | Once a refugee, %name% figured %they% might as well deliver letters if %they% was already wandering the land.} {But making the rounds gets boring. The mail%person% seeks a new field of work. | Carrying love letters, the would-be adventurer wondered what the hell %they% was doing. | Claiming to be a budding hero, %name% now believes the task of delivering mail is beneath %them%. | Rain or sunshine, sure, snow or sleet, sure, but all out war? Maybe another time. | But after opening a letter that would ruin a goodhearted noble, the messenger decided to leave %their% post. | When robbers made %their% life hell, %name% figured %they%'d be better off traveling in the company of armed men. | After sleeping with a mayor's daughter, the messenger had a small army on %their% heels. %They% figured %they%'d best slip into a different outfit for %their% own safety.} {%name% has spent years memorizing messages. Now %they%'ll have to remember keeping the shield wall as arrows rain down on it. | Ironically, %name% has never written anything in %their% life. | Rolling up %their% sleeves, %name% boasts %they% has one last message to give the world. Everybody look out. | Perhaps %their% joining mercenaries suggests that, indeed, the pen is not mightier than a sword. | %name% has a tendency to repeat everything said to %them%. Old messenger habits die hard. | Ironically, the well-traveled messenger has probably seen more horrors on the road than most of the men in the outfit. | Few, if any, of %name%'s skills make %them% ready for combat. But %they% does have some sturdy legs, hopefully just not for running away.}"
-        ru = ""
+        ru = "{Некоторые люди настолько важны, что им нужно, чтобы другие разносили их слова. %name% как раз из таких — из тех, кто носит. | Плечи %name% оттягивают мешки с почтой, и адресаты почти наверняка мертвы ещё до доставки. | Чтобы вырваться из жизни в услужении, %name% избрал ремесло гонца. | Поскольку столько людей спешат узнать о судьбе родных, %name% нашёл вдоволь работы гонцом. | %name% когда-то странствовал по земле скромным гонцом. | %name% из длинной династии гонцов и развозил послания по всей земле и знати, и простолюдинам. | Подобрав сумки мёртвого гонца, %name% вскоре сам оказался в роли начинающего гонца. | Бывший беженец, %name% рассудил: раз уж он всё равно скитается по свету, почему бы не разносить письма.} {Но однообразные обходы надоедают. Гонец ищет новое поприще. | Разнося любовные письма, несостоявшийся искатель приключений гадал, какого чёрта он вообще делает. | %name% мнит себя восходящим героем и теперь считает, что доставлять почту ниже его достоинства. | В дождь и в солнце — согласен, в снег и в мокрый снег — тоже, но в разгар войны? Как-нибудь в другой раз. | Но, вскрыв письмо, которое разорило бы добросердечного дворянина, гонец решил оставить пост. | Когда разбойники превратили его жизнь в ад, %name% решил, что ему будет лучше в отряде вооружённых людей. | После ночи с дочерью мэра за гонцом по пятам шла небольшая армия. Он рассудил, что ради собственной безопасности лучше переодеться в другую одежду.} {%name% годами заучивал послания. Теперь ему придётся вспоминать, как удерживать стену щитов, когда на неё дождём сыплются стрелы. | По иронии судьбы, %name% за всю жизнь не написал ни строчки. | Засучив рукава, %name% хвастается, что у него есть последнее послание миру. Всем беречься. | Возможно, то, что он подался в наёмники, говорит о том, что перо и вправду не сильнее меча. | У %name% есть привычка повторять всё, что ему говорят. Старые привычки гонца живучи. | По иронии судьбы, много повидавший гонец, пожалуй, видел на дорогах больше ужасов, чем большинство людей в отряде. | Немногие, если вообще какие-либо, навыки %name% готовят его к бою. Зато ноги у него крепкие — будем надеяться, не для того, чтобы бежать.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\militia_background.nut
     // context: militia_background.o.create.m.BackgroundDescription
     {
         en = "Anyone that's been in the militia will have received at least some basic training in matters of combat."
-        ru = ""
+        ru = "Всякий, кто служил в ополчении, получил хотя бы начальную боевую подготовку."
     }
     // context: militia_background.o.create.m.GoodEnding
     {
         en = "A former militiaman such as %name% eventually left the %companyname%. %They% traveled the lands, visiting villages and helping them establish credible militias with which to defend themselves. Finding success in an increasingly dangerous world, %name% eventually came to be a known name, called upon as a sort of 'fixer' to come and ensure these villages would remain safe. Last you heard, %they're% purchased a plot of land and was raising a family far from the strife of the world."
-        ru = ""
+        ru = "Бывший ополченец %name% в конце концов покинул %companyname%. Он странствовал по землям, заходил в деревни и помогал им создать надёжное ополчение для собственной защиты. Добившись успеха во всё более опасном мире, %name% со временем стал известным человеком: к нему обращались как к 'решале', который может приехать и обеспечить этим деревням безопасность. Последнее, что вы слышали, — он купил участок земли и растит семью вдали от распрей этого мира."
     }
     // context: militia_background.o.create.m.BadEnding
     {
         en = "%name% left the collapsing company and returned to %their% village. Back in the militia, it wasn't long until {greenskins | raiders} attacked and %they% was called to action. It's said that %they% stood tall, rallying the defense as %they% slew through countless enemies before succumbing to mortal wounds. When you visited the village, you found children playfighting beneath a statue made in the militiaman's image."
-        ru = ""
+        ru = "%name% покинул разваливающийся отряд и вернулся в свою деревню. В ополчении он недолго оставался без дела: вскоре напали {зеленокожие | налётчики}, и его призвали к оружию. Говорят, он стоял твёрдо, сплачивая оборону и сразив несчётное множество врагов, прежде чем пасть от смертельных ран. Когда вы посетили деревню, то увидели детей, играющих в драку у статуи, воздвигнутой в образе ополченца."
     }
     // context: militia_background.o.onBuildDescription
     {
         en = "{A militiaman like %name% is only raised in times of need. | Broke and without work, %name% joined %their% local militia. | Caught stealing an apple, %name% was pressed into the militia as a form of punishment. | Although a member of the peasantry, %name% was always willing to join the militia and protect %their% homestead. | War is a hungry beast - militia conscripts like %name% are what feed it.} {While %they% got proper training, there was rarely enough food to go around for the 'second-rate soldiers'. | Even though %they% fought just as hard as the professionals, %they% found %themselves% unable to garner any sort of respect for %their% work. | Being the bottom rung of soldiering, %they% quickly realized that it meant %their% life was expendable. | %Their% weapons were rusted and the armor nonexistent. Unfortunately, enemies were not so kindly under-equipped.} {After a year of traipsing around with shoddy gear, %they% decided to look for something a bit more to %their% liking: sellswords. | When a lord sent %their% entire militia to almost certain doom, %name% realized %they% had better seek something better if %they% wanted to live. %They% took %their% modest skill set to the field of mercenaries. | Years in an outfit where %they% couldn't depend on the man next to %them% drove %name% to find something better. %They're% not the best soldier you've ever seen, but %they% is earnest. | When %their% militia was disbanded, %they% returned home to find %their% town had been burned to the ground. One foot already in the door, it only made sense to join one of the numerous mercenary bands roaming the land. | %name%'s modest military garb belies a %person% who has seen %their% fair share of training and combat.}"
-        ru = ""
+        ru = "{Такого ополченца, как %name%, призывают только в час нужды. | Оставшись без гроша и без работы, %name% записался в местное ополчение. | Пойманный на краже яблока, %name% был насильно зачислен в ополчение в наказание. | Хотя %name% был простолюдином, он всегда охотно шёл в ополчение защищать свой дом. | Война — голодный зверь, и кормят его такие призывники из ополчения, как %name%.} {Хотя его и учили как положено, еды на 'солдат второго сорта' почти никогда не хватало. | Даже сражаясь не хуже профессионалов, он так и не добился никакого уважения к своему труду. | Оказавшись в самом низу солдатской лестницы, он быстро понял, что его жизнь ничего не стоит. | Оружие его было ржавым, а доспехов не было вовсе. К несчастью, враги не были так же скудно экипированы.} {Через год скитаний с никудышным снаряжением он решил поискать занятие себе по вкусу — наёмное дело. | Когда лорд отправил всё ополчение почти на верную погибель, %name% понял: если он хочет жить, надо искать чего получше. Он понёс свои скромные умения в наёмники. | Годы в отряде, где нельзя было положиться на соседа, подтолкнули %name% искать чего получше. Он не лучший солдат из виденных вами, но он старается. | Когда ополчение распустили, он вернулся домой и обнаружил, что город сожжён дотла. Раз уж одна нога уже была за порогом, оставалось лишь присоединиться к одной из многочисленных бродячих наёмных банд. | Скромная военная одежда %name% скрывает человека, повидавшего немало учёбы и сражений.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\miller_background.nut
     // context: miller_background.o.create.m.BackgroundDescription
     {
         en = "A miller is used to physical labor."
-        ru = ""
+        ru = "Мельник привык к физическому труду."
     }
     // context: miller_background.o.create.m.GoodEnding
     {
         en = "%name% the once-miller stayed with the %companyname% for a time, collecting enough crowns to start %their% own bakery. Last you heard, %their% sword-shaped desserts have been a hit with the nobility and %they% makes more money selling to them than %they% ever did with the company."
-        ru = ""
+        ru = "Бывший мельник %name% на какое-то время остался в %companyname%, накопил достаточно крон и открыл собственную пекарню. Последнее, что вы слышали, — его десерты в форме мечей пришлись по вкусу знати, и, продавая их, он зарабатывает больше, чем когда-либо в отряде."
     }
     // context: miller_background.o.create.m.BadEnding
     {
         en = "As the %companyname% fell on hard times, %name% the miller saw fit to go ahead and leave while %they% could still walk. %They% helped a nobleman test out a new way of grinding grains with mules and waterwheels working in tandem. Unfortunately, by 'helping' %they% managed to fall into the contraption and was brutally crushed to death."
-        ru = ""
+        ru = "Когда %companyname% переживал тяжёлые времена, мельник %name% счёл за благо уйти, пока ещё мог ходить. Он помогал одному дворянину испытать новый способ молоть зерно — мулами и водяными колёсами в паре. К несчастью, в процессе 'помощи' он умудрился свалиться в механизм и был жестоко раздавлен насмерть."
     }
     // context: miller_background.o.create.m.Titles
     {
         en = "the Miller"
-        ru = ""
+        ru = "Мельник"
     }
     // context: miller_background.o.setGender.m.Name
     {
         en = "Baker"
-        ru = ""
+        ru = "Пекарь"
     }
     // context: miller_background.o.setGender.m.BackgroundDescription
     {
         en = "A baker is used to working the oven and kneading bread."
-        ru = ""
+        ru = "Пекарь привык работать у печи и месить тесто."
     }
     // context: miller_background.o.onBuildDescription
     {
         en = "{The life as a miller had always been lacking something for %name%, yet the hard work kept her from making any big plans. | Continuing the family tradition, %name% learned the millers trade from her father. | Although just a simple miller, %name% always dreamed about wandering out into the world and bring home tales and pockets full of crowns. | Being a simple lass, %name% did not mind working hard in the mill every day. | %name% always was more ambitious than other people. While her brother was content with running their family's mill, she could not shake the feeling that she was destined for more.} {One night he was awoken by a loud thunderstorm. Rushing outside, %name% realised that her mill had been ignited by a lightning strike. | When she caught her promised husband in bed with another woman, she was furious, battering both of them with a hail of blows. Her fists were bruised, people were shouting at her, but the only thing she felt was emptyness where once was her heart. As if in a dream she quickly packed her belongings and set out, never to return. | When her husband was found dead, torn apart by wild beasts in the woods, she did not say a word. Silently she packed her belongings and set out into the world, to start a new life somewhere far away. | After hearing wild tales from a hedge knight in the tavern of %townname%, her imagination was running wild with all the possibilities out there in the world waiting for her. | A drought meant business was running slow for her. When %name% was not able to pay his debts any more her life was threatened by ruthless money collectors. She had to disappear.} {Remembering her cousin, %randomname%, who has made a decent living in the mercenary business, %name% decided to do the same. | While looking for opportunities she met a mercenary recruiter who promised her fame and fortune. | Although she does not know the next thing about fighting, %name% is eager to sign up with a mercenary company hooked by the promise of adventure. | Whether by lack of alternatives or by her free will, %name% stands before you now, ready to swear fealty.}"
-        ru = ""
+        ru = "{Жизнь на мельнице всегда чего-то не хватало %name%, но тяжёлый труд не оставлял ей времени на большие планы. | Продолжая семейную традицию, %name% переняла ремесло мельника у отца. | Хотя %name% была всего лишь простой мельничихой, она всегда мечтала отправиться по свету и привезти домой истории и полные карманы крон. | Будучи простой девушкой, %name% не тяготилась ежедневным тяжёлым трудом на мельнице. | %name% всегда была честолюбивее других. В то время как её брат был доволен, что управляет семейной мельницей, она не могла избавиться от чувства, что предназначена для большего.} {Однажды ночью её разбудила громкая гроза. Выбежав наружу, %name% поняла, что её мельницу поджёг удар молнии. | Застав своего наречённого мужа в постели с другой женщиной, она пришла в ярость и осыпала обоих градом ударов. Кулаки её были в синяках, люди кричали на неё, но она чувствовала лишь пустоту там, где когда-то было сердце. Словно во сне она быстро собрала вещи и ушла, чтобы никогда не возвращаться. | Когда её мужа нашли мёртвым, растерзанным дикими зверями в лесу, она не сказала ни слова. Молча собрала пожитки и отправилась по миру, чтобы начать новую жизнь где-нибудь далеко отсюда. | После диковинных рассказов бродячего рыцаря в таверне %townname% её воображение разыгралось, рисуя все возможности, которые ждут её в мире. | Засуха привела её дело в упадок. Когда %name% больше не могла расплачиваться с долгами, безжалостные сборщики стали угрожать её жизни. Ей пришлось исчезнуть.} {Вспомнив о своей кузине %randomname%, которая неплохо устроилась в наёмном деле, %name% решила последовать её примеру. | Ища возможности, она встретила вербовщика наёмников, который обещал ей славу и богатство. | Хоть она и не знает о боях ровным счётом ничего, %name% горит желанием записаться в наёмный отряд, прельщённая обещанием приключений. | То ли из-за отсутствия выбора, то ли по собственной воле, %name% теперь стоит перед вами, готовая принести клятву верности.}"
     }
     // context: miller_background.o.onBuildDescription
     {
         en = "{The life as a miller had always been lacking something for %name%, yet the hard work kept him from making any big plans. | Continuing the family tradition, %name% learned the millers trade from his father. | Although just a simple miller, %name% always dreamed about wandering out into the world and bring home tales and pockets full of crowns. | Being a simple fellow, %name% did not mind working hard in the mill every day. | %name% always was more ambitious than other people. While his brother was content with running their family's mill, he could not shake the feeling that he was destined for more.} {One night he was awoken by a loud thunderstorm. Rushing outside, %name% realised that his mill had been ignited by a lightning strike. | When he caught his promised wife in bed with another man, he was furious, battering both of them with a hail of blows. His fists were bruised, people were shouting at him, but the only thing he felt was emptyness where once was his heart. As if in a dream he quickly packed his belongings and set out, never to return. | When his young and lovely wife was found dead, torn apart by wild beasts in the woods, he did not say a word. Silently he packed his belongings and set out into the world, to start a new life somewhere far away. | After hearing wild tales from a hedge knight in the tavern of %townname%, his imagination was running wild with all the possibilities out there in the world waiting for him. | A drought meant business was running slow for him. When %name% was not able to pay his debts any more his life was threatened by ruthless money collectors. He had to disappear.} {Remembering his cousin, %randomname%, who has made a decent living in the mercenary business, %name% decided to do the same. | While looking for opportunities he met a mercenary recruiter who promised him fame and fortune. | Although he does not know the next thing about fighting, %name% is eager to sign up with a mercenary company hooked by the promise of adventure. | Whether by lack of alternatives or by his free will, %name% stands before you now, ready to swear fealty.}"
-        ru = ""
+        ru = "{Жизнь мельника всегда чего-то не хватало %name%, но тяжёлый труд не оставлял ему времени на большие планы. | Продолжая семейную традицию, %name% перенял ремесло мельника у отца. | Хотя %name% был всего лишь простым мельником, он всегда мечтал отправиться по свету и привезти домой истории и полные карманы крон. | Будучи простым парнем, %name% не тяготился ежедневным тяжёлым трудом на мельнице. | %name% всегда был честолюбивее других. В то время как его брат был доволен, что управляет семейной мельницей, он не мог избавиться от чувства, что предназначен для большего.} {Однажды ночью его разбудила громкая гроза. Выбежав наружу, %name% понял, что его мельницу поджёг удар молнии. | Застав свою наречённую жену в постели с другим мужчиной, он пришёл в ярость и осыпал обоих градом ударов. Кулаки его были в синяках, люди кричали на него, но он чувствовал лишь пустоту там, где когда-то было сердце. Словно во сне он быстро собрал вещи и ушёл, чтобы никогда не возвращаться. | Когда его молодую и прекрасную жену нашли мёртвой, растерзанной дикими зверями в лесу, он не сказал ни слова. Молча собрал пожитки и отправился по миру, чтобы начать новую жизнь где-нибудь далеко отсюда. | После диковинных рассказов бродячего рыцаря в таверне %townname% его воображение разыгралось, рисуя все возможности, которые ждут его в мире. | Засуха привела его дело в упадок. Когда %name% больше не мог расплачиваться с долгами, безжалостные сборщики стали угрожать его жизни. Ему пришлось исчезнуть.} {Вспомнив о своём кузене %randomname%, который неплохо устроился в наёмном деле, %name% решил последовать его примеру. | Ища возможности, он встретил вербовщика наёмников, который обещал ему славу и богатство. | Хоть он и не знает о боях ровным счётом ничего, %name% горит желанием записаться в наёмный отряд, прельщённый обещанием приключений. | То ли из-за отсутствия выбора, то ли по собственной воле, %name% теперь стоит перед вами, готовый принести клятву верности.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\miner_background.nut
     // context: miner_background.o.create.m.BackgroundDescription
     {
         en = "A miner will be used to physical labor, but breathing in the dusty air of the mines may have taken a toll on %their% health over the years."
-        ru = ""
+        ru = "Шахтёр привык к тяжёлому физическому труду, но вдыхание пыльного воздуха в шахтах могло с годами подорвать его здоровье."
     }
     // context: miner_background.o.create.m.GoodEnding
     {
         en = "%name% the miner never did return to the mines, thankfully. If there's one life that could be worse than that of fighting for a living, it very well may be digging into mountains for a living! Apparently, the miner built a home by the sea, spending the rest of %their% days peacefully fishing for dinner and enjoying sunrises or some such sappy shite."
-        ru = ""
+        ru = "Шахтёр %name%, к счастью, так и не вернулся в шахты. Если и есть жизнь хуже, чем сражаться за хлеб насущный, так это, пожалуй, рыть землю в горах ради пропитания! По слухам, шахтёр построил дом у моря и остаток дней безмятежно ловит рыбу себе на ужин и любуется рассветами или какой-то там слюнтяйской чепухой."
     }
     // context: miner_background.o.create.m.BadEnding
     {
         // this.m.BadEnding = "If there\'s one life that\'s more rough than that of being a sellsword, it is that of being a miner. Sadly, %name% returned to that life, going back into the mines to dig out metals and ores to fill some rich man\'s pockets. A recent earthquake collapsed many such mines. You\'re not sure if the ol\' %sibling% survived, but it\'s looking pretty grim.";
         mode = "pattern"
         en = "If there's one life that's more rough than that of being a sellsword, it is that of being a miner. Sadly, %name% returned to that life, going back into the mines to dig out metals and ores to fill some rich man's pockets. A recent earthquake collapsed many such mines. You're not sure if the ol' %sibling% survived, but it's looking pretty grim."
-        ru = ""
+        ru = "Если и есть жизнь тяжелее, чем у наёмного меча, так это жизнь шахтёра. К несчастью, %name% вернулся к ней и снова спустился в шахты добывать металлы и руды, набивая карманы какого-то богатея. Недавнее землетрясение обрушило множество таких шахт. Вы не уверены, выжил ли этот бедняга, но дела выглядят довольно мрачно."
     }
     // context: miner_background.o.create.m.Titles
     {
         en = "the Miner"
-        ru = ""
+        ru = "Шахтёр"
     }
     // context: miner_background.o.create.m.Titles
     {
         en = "the Crawler"
-        ru = ""
+        ru = "Ползун"
     }
     // context: miner_background.o.create.m.Titles
     {
         en = "Earthside"
-        ru = ""
+        ru = "Землерой"
     }
     // context: miner_background.o.onBuildDescription
     {
         en = "{To support a fatherless family, %name% went into the mines at a very young age. | An orphan, the only work %name% could find was working the mines of the earth. | Mining is tough work, the sort of job %people% like %name% flock to. | Even though %their% father died in the mines, %name% felt compelled to work in them %themselves%, like most people do where %they% grew up. | %name% worked in the mines as a family tradition spanning many generations. | Whenever wars start up, miners like %name% are more needed than ever, lest an army wishes to go without steel to wield. | A hardhelm and a pickaxe, the tools %name% has been taking deep into the earth for years.} {But, as always, a mine doesn't last forever, and the miner barely escaped the last collapse. | Sadly, %they% proved to be the only survivor of a shaft collapse, and there's no way %they're% digging back in there by %themselves%. | After a tragic mine collapse, the sight of dozens of widows and widowers moved the %person% to think of a different field of work. | Surviving yet another collapse, the %person%'s %partner% demanded %they% seek a new line of work no matter what it was. | Bending over and scuttling about in the dark gets old, though, and so the %person% sought a different vocation. | Working in environments far too dark, the %person% accidentally killed a coworker. The tragedy pushed %them% from the field. | After %their% own son lost %their% life in the mines, the %person% left the job forever. | But suffering from relentless coughs, the %person% felt maybe a career in fresh air would better serve %them%.} {%name% has the stocky frame of a miner. Unfortunately, %they% has the lungs of one, too. | %They're% tough alright, but %name%'s wheezing sounds like rusted blades grinding together.  | You have to wonder if %name%'s lungs have enough metal dust in them to fashion a blade or two. | %name%'s breath could probably ink a chunk of coal. | %name% spent years earning keep for a company store. Now %they% wants to earn some real coin. | %name% looks forward to pocketing some of that gold %they% spent years plucking out of the earth. | Annoyingly, %name% points at half your gear - the metal stuff, mostly - and reminds everyone who's responsible for it being there. | %name% has almost catlike vision in the dark. %They% would have made for a good assassin if it weren't for %their% damned wheezing. | %name% has cheated death a few times, so why not try it a few times more as mercenary? | %name%'s already had the earth itself out for %their% head so a few things above the soil don't scare %them% much. | If darkness truly is death's ambassador, %name%'s already been talking to it for years. | Stupidly brave souls like %name% can definitely find a good register in an outfit such as this. | %name% proudly boasts that, once upon a time, %they% could play cards in the dark. You don't doubt it. | If %name% can swing a sword as well as a pickaxe, then all is well.}"
-        ru = ""
+        ru = "{Чтобы прокормить семью без отца, %name% пошёл в шахты совсем молодым. | Оставшись сиротой, %name% мог найти только работу в шахтах. | Горное дело — тяжёлый труд, и именно за такую работу держатся такие люди, как %name%. | Хотя его отец погиб в шахтах, %name% всё равно чувствовал себя обязанным спуститься туда сам, как поступает большинство в тех краях, где он вырос. | %name% работал в шахтах по семейной традиции, тянувшейся много поколений. | Когда начинается война, такие шахтёры, как %name%, нужны как никогда — иначе армии нечем будет сражаться. | Прочный шлем и кирка — вот инструменты, которые %name% годами уносил вглубь земли.} {Но, как всегда, шахта не вечна, и шахтёр едва спасся при последнем обвале. | К несчастью, он оказался единственным выжившим при обвале ствола, и уж точно не полезет обратно туда один. | После трагического обвала в шахте вид десятков вдов и вдовцов заставил его задуматься о другом ремесле. | Пережив ещё один обвал, его %partner% требует, чтобы он нашёл себе новое занятие, каким бы оно ни было. | Но сгибаться в три погибели и сновать в темноте со временем надоедает, и он стал искать другое призвание. | Работая в кромешной тьме, он случайно убил товарища. Трагедия вынудила его уйти из шахт. | После того как его собственный сын погиб в шахтах, он навсегда оставил работу. | Но, страдая от непрекращающегося кашля, он решил, что карьера на свежем воздухе подойдёт ему больше.} {У %name% коренастое сложение шахтёра. К несчастью, лёгкие у него тоже шахтёрские. | Он и вправду крепок, но его хриплое дыхание звучит так, словно трутся друг о друга ржавые клинки. | Поневоле задумаешься, хватит ли металлической пыли в лёгких %name% на пару клинков. | Дыхание %name%, пожалуй, могло бы замарать кусок угля. | %name% годами работал за паёк у компании. Теперь он хочет заработать настоящие деньги. | %name% предвкушает, как прикарманит часть того золота, которое годами выковыривал из земли. | Назойливо %name% тычет пальцем в половину вашей экипировки — в основном в металлическую — и напоминает всем, кому она обязана своим появлением. | У %name% почти кошачье зрение в темноте. Из него вышел бы отличный убийца, если бы не проклятое хриплое дыхание. | %name% уже несколько раз обманул смерть — почему бы не попробовать ещё несколько раз в качестве наёмника? | У %name% с самой землёй давние счёты, так что несколько тварей на её поверхности его не особо пугают. | Если тьма и вправду посол смерти, %name% беседует с ней уже много лет. | Таким безрассудно смелым душам, как %name%, точно найдётся место в отряде вроде вашего. | %name% с гордостью хвастается, что когда-то мог играть в карты в темноте. Вы в этом не сомневаетесь. | Если %name% машет мечом так же хорошо, как киркой, то всё в порядке.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\minstrel_background.nut
     // context: minstrel_background.o.create.m.BackgroundDescription
     {
         en = "A good minstrel will sing a saga to inspire the men, play the flute to calm them, or entertain them with poetry around the camp fire. A lute is not a weapon, however, and minstrels are often not used to physical labor or bloodshed."
-        ru = ""
+        ru = "Хороший менестрель споёт сагу, чтобы вдохновить людей, сыграет на флейте, чтобы их успокоить, или развлечёт их стихами у походного костра. Однако лютня — не оружие, и менестрели обычно не привыкли ни к тяжёлому труду, ни к кровопролитию."
     }
     // context: minstrel_background.o.create.m.GoodEnding
     {
         en = "Ah, %name%. What an addition to the %companyname%! The minstrel not only became an excellent fighter, but was crucial in keeping the men's spirits high in the toughest of times. A poet and actor at heart, %they% eventually retired from the company and started up a theater company. %They% current performs plays for both the nobility and laymen. The minstrel does not yet realize it, but %their% playful wit and sharp commentary are slowly bringing the classes together."
-        ru = ""
+        ru = "Ах, %name%! Какое приобретение для %companyname%! Менестрель не только стал превосходным бойцом, но и был незаменим, поддерживая высокий боевой дух людей в самые тяжёлые времена. Поэт и актёр в душе, он в конце концов покинул отряд и основал театральную труппу. Теперь он ставит пьесы и для знати, и для простолюдинов. Менестрель ещё не осознаёт этого, но его игривое остроумие и едкие замечания понемногу сближают сословия."
     }
     // context: minstrel_background.o.create.m.BadEnding
     {
         en = "Never a fighter at heart, %name% the minstrel quickly left the declining %companyname%. %They% and a group of musicians and jesters spend their evenings performing for drunken noblemen. You managed to see one of these performances for yourself. %name% spent much of the time being berated by the inebriated and having half-eaten chicken bones thrown at %them%. One of the nobles even thought it'd be funny to set a dog loose on one of the jesters. You could see the minstrel's dreams dying in %their% eyes, but the show went on."
-        ru = ""
+        ru = "Не будучи бойцом в душе, менестрель %name% быстро покинул приходивший в упадок %companyname%. Он вместе с компанией музыкантов и шутов проводит вечера, выступая перед пьяными дворянами. Вам удалось своими глазами увидеть одно из таких представлений. Большую часть времени %name% выслушивал ругань захмелевших зрителей и увертывался от недоеденных куриных косточек, летевших в него. Один из дворян даже решил, что будет забавно спустить собаку на одного из шутов. Вы видели, как в глазах менестреля умирали мечты, но представление продолжалось."
     }
     // context: minstrel_background.o.create.m.Titles
     {
         en = "the Minstrel"
-        ru = ""
+        ru = "Менестрель"
     }
     // context: minstrel_background.o.create.m.Titles
     {
         en = "the Skjald"
-        ru = ""
+        ru = "Скальд"
     }
     // context: minstrel_background.o.create.m.Titles
     {
         en = "the Poet"
-        ru = ""
+        ru = "Поэт"
     }
     // context: minstrel_background.o.create.m.Titles
     {
         en = "Songbird"
-        ru = ""
+        ru = "Певчая Птица"
     }
     // context: minstrel_background.o.create.m.Titles
     {
         en = "the Troubadour"
-        ru = ""
+        ru = "Трубадур"
     }
     // context: minstrel_background.o.create.m.Titles
     {
         en = "the Chorine"
-        ru = ""
+        ru = "Хорист"
     }
     // context: minstrel_background.o.create.m.Titles
     {
         en = "the Lover"
-        ru = ""
+        ru = "Любовник"
     }
     // context: minstrel_background.o.create.m.Titles
     {
         en = "the Bard"
-        ru = ""
+        ru = "Бард"
     }
     // context: minstrel_background.o.setGender.m.Name
     {
         en = "Troubadour"
-        ru = ""
+        ru = "Трубадур"
     }
     // context: minstrel_background.o.setGender.m.BackgroundDescription
     {
         en = "A good troubadour will give a speech to inspire the company, act out a scene to calm them, or entertain them with dancing around the camp fire. The actors tumbles and moves may be repurposed for the real battle, if their nerve holds steady"
-        ru = ""
+        ru = "Хороший трубадур произнесёт речь, чтобы вдохновить отряд, разыграет сцену, чтобы его успокоить, или развлечёт его танцами у походного костра. Акробатические кувырки и движения актёра можно приспособить и для настоящего боя, если нервы выдержат."
     }
     // context: minstrel_background.o.onBuildDescription
     {
         en = "'{I can swing a sword and cleave an axe, | One might ask of me a task, | Right with god, but in the left a flask,} {and I say, 'You question a woman who wears no mask?'. | and so I have to move quick, but not quite fast.} {Stare down the stuffed bears I did, | Into my frayed pantaloons I bid, | Along the muddy roads my boots skid,} {and so of many things I am rid. | truth! My shameful talent is to - ferociously! - knit.} {So take me along your adventure, | Bring me with your men who clatter and clamber, | Hand me your shield and that thing shaped like a member,} {and let us go and bid fear a farewell to remember! | and let's - oh, ow! I have a splinter! | and may we come, one and all, to a healthy next-winter!}'. {The woman speaks gibberish. | It rhymes!}"
-        ru = ""
+        ru = "'{Я и мечом махнуть, и топором сечь мастерица, | Мне могут дать задачу — исполню, коль случится, | С богом я в ладу, а в левой руке — фляжица.} {и я скажу: 'Ты допрашиваешь женщину без маски?' | и потому мне надо мчаться быстро, но без тряски.} {На чучела медведей я глазела, | В свои потрёпанные панталоны лезла, | По грязным дорогам скользила и сопела.} {и так я от многого отделалась. | правда! Мой постыдный талант — это — яростно! — вязать.} {Так возьми меня в своё приключение, | Прихвати мужчин, что гремят в облачении, | Дай мне щит и это — в форме члена — приспособление.} {и пойдём, и скажем страху 'прощай' без слёз и угрозы! | и давай — ой, ай! — у меня заноза! | и пусть все мы, один за другим, доживём до зимы без мороза!}'. {Женщина говорит околесицу. | А ведь рифмуется!}"
     }
     // context: minstrel_background.o.onBuildDescription
     {
         en = "{I can swing a sword and cleave an axe, | One might ask of me a task, | Right with god, but in the left a flask,} {and I say, 'You question a man who wears no mask?'. | and so I have to move quick, but not quite fast.} {Stare down the stuffed bears I did, | Into my frayed pantaloons I bid, | Along the muddy roads my boots skid,} {and so of many things I am rid. | truth! My shameful talent is to - ferociously! - knit.} {So take me along your adventure, | Bring me with your men who clatter and clamber, | Hand me your shield and that thing shaped like my member,} {and let us go and bid fear a farewell to remember! | and let's - oh, ow! I have a splinter! | and may we come, one and all, to a healthy next-winter!}. {The man speaks gibberish. | It rhymes!}"
-        ru = ""
+        ru = "{Я и мечом махнуть, и топором сечь мастак, | Мне могут дать задачу — исполню хоть как, | С богом я в ладу, а в левой руке — фляжка, и это не пустяк.} {и я скажу: 'Ты допрашиваешь мужчину без маски?' | и потому мне надо мчаться быстро, но без тряски.} {На чучела медведей я глазел, | В свои потрёпанные панталоны лез, | По грязным дорогам скользил и сопел.} {и так я от многого отделался. | правда! Мой постыдный талант — это — яростно! — вязать.} {Так возьми меня в своё приключение, | Прихвати мужчин, что гремят в облачении, | Дай мне щит и это — в форме моего члена — приспособление.} {и пойдём, и скажем страху 'прощай' без слёз и угрозы! | и давай — ой, ай! — у меня заноза! | и пусть все мы, один за другим, доживём до зимы без мороза!}. {Мужчина говорит околесицу. | А ведь рифмуется!}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\monk_background.nut
     // context: monk_background.o.create.m.BackgroundDescription
     {
         en = "Monks tend to have a high resolve in what they do, but are not used to hard physical labor or warfare."
-        ru = ""
+        ru = "Монахи обычно отличаются высокой решимостью в своих делах, но не привычны к тяжёлому физическому труду и войне."
     }
     // context: monk_background.o.create.m.GoodEnding
     {
         en = "%name% the monk retired back into calmer spiritual duties. He is currently out in a mountain monastery, enjoying the quiet while reflecting on his time in the mercenary company. The other monks hate him for fighting and killing, but he's penning a world-changing tome on the balance between peace and violence."
-        ru = ""
+        ru = "Монах %name% вернулся к более спокойным духовным обязанностям. Ныне он живёт в горном монастыре, наслаждается тишиной и размышляет о времени, проведённом в отряде наёмников. Другие монахи ненавидят его за то, что он сражался и убивал, но он пишет труд, способный изменить мир, — о равновесии между миром и насилием."
     }
     // context: monk_background.o.create.m.BadEnding
     {
         en = "After having a spiritual breakdown, %name% retired from fighting and found home in a monastery. All his fellow brothers and abbots ostracized him for taking part in such a violent venture. Word has it he was eventually exiled when a sexton caught him stealing an offertory."
-        ru = ""
+        ru = "После духовного срыва %name% отошёл от боёв и обрёл дом в монастыре. Все его собратья-монахи и аббаты отвернулись от него за участие в столь жестоком предприятии. Говорят, в конце концов его изгнали, когда пономарь застал его за кражей пожертвований."
     }
     // context: monk_background.o.create.m.Titles
     {
         en = "the Pious"
-        ru = ""
+        ru = "Набожный"
     }
     // context: monk_background.o.create.m.Titles
     {
         en = "the Scholar"
-        ru = ""
+        ru = "Учёный"
     }
     // context: monk_background.o.create.m.Titles
     {
         en = "the Preacher"
-        ru = ""
+        ru = "Проповедник"
     }
     // context: monk_background.o.create.m.Titles
     {
         en = "the Devoted"
-        ru = ""
+        ru = "Преданный"
     }
     // context: monk_background.o.create.m.Titles
     {
         en = "the Quiet"
-        ru = ""
+        ru = "Тихий"
     }
     // context: monk_background.o.create.m.Titles
     {
         en = "the Calm"
-        ru = ""
+        ru = "Спокойствие"
     }
     // context: monk_background.o.setGender.m.Titles.push()
     {
         en = "the Monk"
-        ru = ""
+        ru = "Монах"
     }
     // context: monk_background.o.setGender.m.Name
     {
         en = "Nun"
-        ru = ""
+        ru = "Монахиня"
     }
     // context: monk_background.o.setGender.m.Titles.push()
     {
         en = "the Nun"
-        ru = ""
+        ru = "Монахиня"
     }
     // context: monk_background.o.setGender.m.BackgroundDescription
     {
         en = "Nuns tend to have a high resolve in what they do, but are not used to hard physical labor or warfare."
-        ru = ""
+        ru = "Монахини обычно отличаются высокой решимостью в своих делах, но не привычны к тяжёлому физическому труду и войне."
     }
     // context: monk_background.o.setGender.m.GoodEnding
     {
         en = "%name% the nun retired back into calmer spiritual duties. She is currently out in a mountain convent, enjoying the quiet while reflecting on her time in the mercenary company. The other nuns hate her for fighting and killing, but she's penning a world-changing tome on the balance between peace and violence."
-        ru = ""
+        ru = "Монахиня %name% вернулась к более спокойным духовным обязанностям. Ныне она живёт в горном женском монастыре, наслаждается тишиной и размышляет о времени, проведённом в отряде наёмников. Другие монахини ненавидят её за то, что она сражалась и убивала, но она пишет способный изменить мир трактат о равновесии между миром и насилием."
     }
     // context: monk_background.o.setGender.m.BadEnding
     {
         en = "After having a spiritual breakdown, %name% retired from fighting and found home in a monastery. All her fellow sisters and abbesses ostracized her for taking part in such a violent venture. Word has it she was eventually exiled when a mother superior caught her stealing an offertory."
-        ru = ""
+        ru = "После духовного срыва %name% отошла от боёв и обрела дом в монастыре. Все её сёстры-монахини и аббатисы отвернулись от неё за участие в столь жестоком предприятии. Говорят, в конце концов её изгнали, когда настоятельница застала её за кражей пожертвований."
     }
     // context: monk_background.o.onBuildDescription
     {
         en = "{After raiders murdered her family, %name% retreated into the comforts of religion and became a nun at a nearby convent. | Often traveling away from her church and fellow nuns, %name% spent years preaching to peasantry in remote villages. | %name%, a quiet nun, has spent untold days worshipping the old gods in %townname%'s monastery. | One nun amongst many, %name% used to wander the steepled temples of %randomtown%. | Abandoned on the steps of a convent, %name% grew up in the company of nuns, and soon took to their lifestyle. | Trying to find peace in a land of ruin, %name% became a nun. | Always an unruly child, %name%'s parents handed her over to the local convent where she was quickly pacified as a nun.} {Unfortunately, her abbess's liking for youth and fleshen things led to a terrible scandal. %name% fled to preserve her life and her faith. | But her faith was irreversibly damaged as a hellacious attack by raiders left men castrated, women raped, and children skewered on spits. | Though a believer in the old gods, the nun could not stand what atrocities her head priest committed in their name. The nun eventually left to seek spirituality on her own terms. | As the world's suffering grew, %name%'s abbess requested that she go out and heal the people of the earth. | Cults of death, beasts of nightmare, and men of cruelty. %name% left the halls of her temple to purify them all. | But when a child asked her a faith-shattering question, %name% abandoned her faith, seeking out spirituality by other means. | Unfortunately, prayer did not spare her sisters from a slaughter. %name% realized that her faith was better invested in looking out for herself than muttering to some so-called god. | Always a fiery woman, %name% left the safety of the monasteries to go out and 'right' the world. | One of the few literate women around, %name% abandoned her ascetic life to learn more of the world and, hopefully, to cure that which sickened it. | But one night a man bedded her. She woke with her faith cratered in the crumpled sheets around her. Ashamed, she never returned to her monastery. | But she used her trusted position for ill-gotten gains, stealing from the temple's treasury. It didn't take long for the scandal to drive her out. | Unfortunately, a child accused her of behavior unbecoming of a nun. Nobody knows the truth behind the story, but %name% did not last much longer at the church. | One night, she discovered an awful truth in an old tome. Not long after, %name% quickly left the church, never quite saying what it was that she discovered.} {The woman hardly knows a thing about fighting, but she carries the mental fortitude of a mountain standing against a storm. | Years of solitude and prayer have left %name% out of shape, but it is her steeled mind that is of most value. | Perhaps never really content with her life, it's difficult to entirely know why someone like %name% would join a band of mercenaries. | Maybe there are too many devils in the world, or too many inside her, but you don't question why %name% wishes to join a band of sellswords. | Faith won't cleave a greenskin, but it won't have a woman like %name% running away from one, either. | %name%'s stated desire to rid the world of 'the unfaithful' is almost scary in its determination. | While %name%'s spirituality is to be commended, the constant mutterings to the old gods are a bit annoying. | While %name%'s hands are better clasped in prayer than around the handle of a sword, few mercenaries have the sense of resolve that she does. | A holy book practically anchored to her wrist, %name% has sought the company of sellswords. | The holy book she carries is thick enough to be used as a shield, but %name% looks absolutely horrified when you say as much out loud. | Perhaps with a romantic view of mercenaries in need of a good spiritual cleansing, %name% seeks to accompany sellswords. | Once having read of warrior priestesses, %name% now wishes to emulate those brave, unwavering soldiers of faith. | You get the feeling %name% wants release from this sinful world. If that's the truth then she has come to the right place.}"
-        ru = ""
+        ru = "{После того как налётчики убили её семью, %name% укрылась в утешении веры и стала монахиней в ближнем женском монастыре. | Часто покидая свою церковь и сестёр-монахинь, %name% годы проповедовала крестьянам в отдалённых деревнях. | %name%, тихая монахиня, провела неисчислимые дни в поклонении старым богам в монастыре %townname%. | Одна из многих монахинь, %name% некогда бродила по храмам со шпилями в %randomtown%. | Брошенная на ступенях женского монастыря, %name% выросла в обществе монахинь и вскоре переняла их образ жизни. | В поисках покоя в земле разорения %name% стала монахиней. | Всегда непослушную, %name% родители отдали в местный женский монастырь, где её быстро усмирили и обратили в монахиню.} {К несчастью, пристрастие её аббатисы к молодости и плотским утехам привело к ужасному скандалу. %name% бежала, чтобы сохранить жизнь и веру. | Но её вера была непоправимо подорвана чудовищным набегом налётчиков: мужчин оскопляли, женщин насиловали, детей насаживали на вертела. | Хотя она и веровала в старых богов, монахиня не могла смириться с теми зверствами, которые её главный жрец творил от их имени. В конце концов монахиня ушла, чтобы искать духовность по-своему. | Когда страдания мира росли, аббатиса %name% попросила её выйти в мир и исцелять людей земли. | Культы смерти, чудовища из кошмаров и жестокие люди. %name% покинула залы своего храма, чтобы очистить их всех. | Но когда ребёнок задал ей вопрос, разрушивший её веру, %name% отреклась от веры и отправилась искать духовность иными путями. | К несчастью, молитва не спасла её сестёр от резни. %name% поняла, что её веру лучше вложить в заботу о себе самой, чем в бормотание каким-то так называемым богам. | Всегда пылкая женщина, %name% покинула безопасность монастырей, чтобы выйти и 'исправить' мир. | Одна из немногих грамотных женщин в округе, %name% оставила аскетичную жизнь, чтобы узнать больше о мире и, будем надеяться, исцелить то, что его поразило. | Но однажды ночью с ней разделил ложе мужчина. Она проснулась с верой, разбитой вдребезги среди смятых простыней. Устыдившись, она так и не вернулась в свой монастырь. | Но она воспользовалась доверенным положением ради неправедной наживы, обкрадывая храмовую казну. Скандал не заставил себя ждать и выгнал её вон. | К несчастью, ребёнок обвинил её в поведении, недостойном монахини. Никто не знает, что было на самом деле, но %name% недолго оставалась в церкви. | Однажды ночью она обнаружила страшную правду в старом фолианте. Вскоре после этого %name% поспешно покинула церковь, так и не рассказав, что именно она нашла.} {Женщина почти ничего не знает о боях, но в ней твёрдость духа, как у горы, что стоит против бури. | Годы уединения и молитв лишили %name% формы, но ценнее всего в ней — её закалённый разум. | Похоже, она никогда по-настоящему не была довольна своей жизнью, и трудно с уверенностью сказать, зачем кому-то вроде %name% понадобилось вступать в отряд наёмников. | Может, в мире слишком много дьяволов или слишком много их внутри неё, но вы не спрашиваете, почему %name% хочет присоединиться к отряду наёмников. | Вера не разрубит зеленокожего, но и не заставит такую женщину, как %name%, бежать от него. | Заявленное желание %name% избавить мир от 'неверных' почти пугает своей решимостью. | Хотя духовность %name% достойна похвалы, постоянное бормотание, обращённое к старым богам, немного раздражает. | Пусть руки %name% лучше смыкаются в молитве, чем на рукояти меча, но мало у кого из наёмников такая же решимость, как у неё. | Со святой книгой, буквально прикованной к запястью, %name% искала общества наёмников. | Святая книга, которую она носит с собой, достаточно толста, чтобы использовать её как щит, но %name% приходит в абсолютный ужас, когда вы говорите это вслух. | Быть может, с романтическим представлением о наёмниках, нуждающихся в хорошем духовном очищении, %name% стремится сопровождать наёмников. | Прочитав однажды о воительницах-жрицах, %name% теперь желает подражать этим смелым, несгибаемым воинам веры. | У вас такое чувство, что %name% хочет избавления от этого грешного мира. Если это правда, она пришла по адресу.}"
     }
     // context: monk_background.o.onBuildDescription
     {
         en = "{After raiders murdered his family, %name% retreated into the comforts of religion and became a monk at a nearby monastery. | Often traveling away from his church and fellow monks, %name% spent years preaching to peasantry in remote villages. | %name%, a quiet monk, has spent untold days worshipping the old gods in %townname%'s monastery. | One monk amongst many, %name% used to wander the steepled temples of %randomtown%. | Abandoned on the steps of a monastery, %name% grew up in the company of monks, and soon took to their lifestyle. | Trying to find peace in a land of ruin, %name% became a monk. | Always an unruly child, %name%'s parents handed him over to the local monastery where he was quickly pacified as a monk.} {Unfortunately, his abbot's liking for youth and fleshen things led to a terrible scandal. %name% fled to preserve his life and his faith. | But his faith was irreversibly damaged as a hellacious attack by raiders left men castrated, women raped, and children skewered on spits. | Though a believer in the old gods, the monk could not stand what atrocities his head priest committed in their name. The monk eventually left to seek spirituality on his own terms. | As the world's suffering grew, %name%'s abbot requested that he go out and heal the people of the earth - or kill those who did them wrong. | Cults of death, beasts of nightmare, and men of cruelty. %name% left the halls of his temple to purify them all. | But when a child asked him a faith-shattering question, %name% abandoned his faith, seeking out spirituality by other means. | Unfortunately, prayer did not spare his brothers from a slaughter. %name% realized that his faith was better invested in looking out for himself than muttering to some so-called god. | Always a fiery man, %name% left the safety of the monasteries to go out and 'right' the world. | One of the few literate men around, %name% abandoned his ascetic life to learn more of the world and, hopefully, to cure that which sickened it. | But one night a woman bedded him. He woke with his faith cratered in the crumpled sheets around him. Ashamed, he never returned to his monastery. | But he used his trusted position for ill-gotten gains, stealing from the temple's treasury. It didn't take long for the scandal to drive him out. | Unfortunately, a child accused him of behavior unbecoming of a monk. Nobody knows the truth behind the story, but %name% did not last much longer at the church. | One night, he discovered an awful truth in an old tome. Not long after, %name% quickly left the church, never quite saying what it was that he discovered.} {The man hardly knows a thing about fighting, but he carries the mental fortitude of a mountain standing against a storm. | Years of solitude and prayer have left %name% out of shape, but it is his steeled mind that is of most value. | Perhaps never really content with his life, it's difficult to entirely know why someone like %name% would join a band of mercenaries. | Maybe there are too many devils in the world, or too many inside him, but you don't question why %name% wishes to join a band of sellswords. | Faith won't cleave a greenskin, but it won't have a man like %name% running away from one, either. | %name%'s stated desire to rid the world of 'the unfaithful' is almost scary in its determination. | While %name%'s spirituality is to be commended, the constant mutterings to the old gods are a bit annoying. | While %name%'s hands are better clasped in prayer than around the handle of a sword, few mercenaries have the sense of resolve that he does. | A holy book practically anchored to his wrist, %name% has sought the company of sellswords. | The holy book he carries is thick enough to be used as a shield, but %name% looks absolutely horrified when you say as much out loud. | Perhaps with a romantic view of mercenaries in need of a good spiritual cleansing, %name% seeks to accompany sellswords. | Once having read of warrior priests, %name% now wishes to emulate those brave, unwavering soldiers of faith. | You get the feeling %name% wants release from this sinful world. If that's the truth then he has come to the right place.}"
-        ru = ""
+        ru = "{После того как налётчики убили его семью, %name% укрылся в утешении веры и стал монахом в ближнем монастыре. | Часто покидая свою церковь и собратьев-монахов, %name% годы проповедовал крестьянам в отдалённых деревнях. | %name%, тихий монах, провёл неисчислимые дни в поклонении старым богам в монастыре %townname%. | Один из многих монахов, %name% некогда бродил по храмам со шпилями в %randomtown%. | Брошенный на ступенях монастыря, %name% вырос в обществе монахов и вскоре перенял их образ жизни. | В поисках покоя в земле разорения %name% стал монахом. | Всегда непослушного, %name% родители отдали в местный монастырь, где его быстро усмирили и сделали монахом.} {К несчастью, пристрастие его аббата к молодости и плотским утехам привело к ужасному скандалу. %name% бежал, чтобы сохранить жизнь и веру. | Но его вера была непоправимо подорвана чудовищным набегом налётчиков: мужчин оскопляли, женщин насиловали, детей насаживали на вертела. | Хотя он и веровал в старых богов, монах не мог смириться с теми зверствами, которые его главный жрец творил от их имени. В конце концов монах ушёл, чтобы искать духовность по-своему. | Когда страдания мира росли, аббат %name% попросил его выйти в мир и исцелять людей земли — или убивать тех, кто причинял им зло. | Культы смерти, чудовища из кошмаров и жестокие люди. %name% покинул залы своего храма, чтобы очистить их всех. | Но когда ребёнок задал ему вопрос, разрушивший его веру, %name% отрёкся от веры и отправился искать духовность иными путями. | К несчастью, молитва не спасла его братьев от резни. %name% понял, что его веру лучше вложить в заботу о себе самом, чем в бормотание каким-то так называемым богам. | Всегда пылкий мужчина, %name% покинул безопасность монастырей, чтобы выйти и 'исправить' мир. | Один из немногих грамотных мужчин в округе, %name% оставил аскетичную жизнь, чтобы узнать больше о мире и, будем надеяться, исцелить то, что его поразило. | Но однажды ночью с ним разделила ложе женщина. Он проснулся с верой, разбитой вдребезги среди смятых простыней. Устыдившись, он так и не вернулся в свой монастырь. | Но он воспользовался доверенным положением ради неправедной наживы, обкрадывая храмовую казну. Скандал не заставил себя ждать и выгнал его вон. | К несчастью, ребёнок обвинил его в поведении, недостойном монаха. Никто не знает, что было на самом деле, но %name% недолго оставался в церкви. | Однажды ночью он обнаружил страшную правду в старом фолианте. Вскоре после этого %name% поспешно покинул церковь, так и не рассказав, что именно он нашёл.} {Мужчина почти ничего не знает о боях, но в нём твёрдость духа, как у горы, что стоит против бури. | Годы уединения и молитв лишили %name% формы, но ценнее всего в нём — его закалённый разум. | Похоже, он никогда по-настоящему не был доволен своей жизнью, и трудно с уверенностью сказать, зачем кому-то вроде %name% понадобилось вступать в отряд наёмников. | Может, в мире слишком много дьяволов или слишком много их внутри него, но вы не спрашиваете, почему %name% хочет присоединиться к отряду наёмников. | Вера не разрубит зеленокожего, но и не заставит такого мужчину, как %name%, бежать от него. | Заявленное желание %name% избавить мир от 'неверных' почти пугает своей решимостью. | Хотя духовность %name% достойна похвалы, постоянное бормотание, обращённое к старым богам, немного раздражает. | Пусть руки %name% лучше смыкаются в молитве, чем на рукояти меча, но мало у кого из наёмников такая же решимость, как у него. | Со святой книгой, буквально прикованной к его запястью, %name% искал общества наёмников. | Святая книга, которую он носит с собой, достаточно толста, чтобы использовать её как щит, но %name% приходит в абсолютный ужас, когда вы говорите это вслух. | Быть может, с романтическим представлением о наёмниках, нуждающихся в хорошем духовном очищении, %name% стремится сопровождать наёмников. | Прочитав однажды о воинах-жрецах, %name% теперь желает подражать этим смелым, несгибаемым воинам веры. | У вас такое чувство, что %name% хочет избавления от этого грешного мира. Если это правда, он пришёл по адресу.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\monk_turned_flagellant_background.nut
     // context: monk_turned_flagellant_background.o.onBuildDescription
     {
         en = "The world was too dark for %name% to continue his ways. A talk with a flagellant showed him that the old gods are not happy with man's pursuits of justice through reasonable means. Now the once-monk can be found whipping himself, bleeding righteousness into the world one strike at a time."
-        ru = ""
+        ru = "Мир оказался слишком тёмен, чтобы %name% продолжал свой путь. Разговор с флагеллантом показал ему, что старые боги недовольны тем, как люди стремятся к справедливости разумными средствами. Теперь бывшего монаха можно встретить за самобичеванием: он впускает праведность в мир кровью, удар за ударом."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\nomad_background.nut
     // context: nomad_background.o.create.m.BackgroundDescription
     {
         en = "Any nomad that survived out in the desert will have some expertise in fighting."
-        ru = ""
+        ru = "Любой кочевник, выживший в пустыне, кое-что смыслит в бою."
     }
     // context: nomad_background.o.create.m.GoodEnding
     {
         en = "The nomad %name% left the %companyname% a few months after yourself. %they% apparently traveled south and now leads what they're calling the 'City on Legs,' a huge band of peoples that roam the deserts. It is apparently so rich and successful a society that the Viziers worry their own people will flock to it."
-        ru = ""
+        ru = "Кочевник %name% покинул %companyname% через несколько месяцев после вас. Похоже, он отправился на юг и теперь возглавляет то, что они называют 'Городом на ногах', — огромную ватагу народов, кочующих по пустыням. Это общество, судя по всему, настолько богато и успешно, что визири боятся, как бы их собственный народ не хлынул туда."
     }
     // context: nomad_background.o.create.m.BadEnding
     {
         en = "You learned that %name% the nomad departed the company with the hope of finding new plains to roam. Apparently, %they% got the idea in %their% head that %they% would travel far to the north and land cozily with the barbarians there. To %their% credit, the barbarians and nomads share a similar lifestyle, culture, language, religion, laws, struggles, conflicts, and general appearances aside. The nomad was butchered almost instantly upon entrance to a barbarian encampment and %their% remains eaten in a warrior ritual."
-        ru = ""
+        ru = "Вы узнали, что кочевник %name% покинул отряд в надежде найти новые равнины для странствий. Похоже, ему взбрело в голову отправиться далеко на север и уютно устроиться среди тамошних варваров. Надо отдать ему должное: у варваров и кочевников схожий образ жизни — если не считать культуры, языка, религии, законов, тягот, конфликтов и внешности. Кочевника зарезали почти сразу, как только он вошёл в лагерь варваров, а его останки съели в ходе воинского ритуала."
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "the Desert Raider"
-        ru = ""
+        ru = "Пустынный Налётчик"
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "of the Desert"
-        ru = ""
+        ru = "из Пустыни"
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "Son of the Desert"
-        ru = ""
+        ru = "Сын Пустыни"
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "the Desert Scourge"
-        ru = ""
+        ru = "Бич Пустыни"
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "the Scorpion"
-        ru = ""
+        ru = "Скорпион"
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "the Nomad"
-        ru = ""
+        ru = "Кочевник"
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "Redsands"
-        ru = ""
+        ru = "Красные Пески"
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "the Hawk"
-        ru = ""
+        ru = "Ястреб"
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "the Serpent"
-        ru = ""
+        ru = "Змей"
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "the Free"
-        ru = ""
+        ru = "Свободный"
     }
     // context: nomad_background.o.create.m.Titles
     {
         en = "the Waylayer"
-        ru = ""
+        ru = "Разбойник"
     }
     // context: nomad_background.o.onBuildDescription
     {
         en = "{Like many southerners, %name% is someone who grew up in the desert, roaming the dunes and waylaying caravans and lost travelers alike. | Born into one of the South's many desert tribes, %name% learned the ways of the sands before they learned anything else. | Nomads pepper the southern deserts and it is in one of these roaming bands that %name% was born. | True nomads are a rare find in the cities of the south and %name% is no different. | You rarely see a nomad outside their element in the dunes of the southern sands, but %name% stands, darkly tanned and gritting %themselves% again.} {However, nomadic politics are a mite complicated. Some event, which the nomad-turned-sellsword refuses to explain, ushered %them% into the cities looking for work. | A rule of %their% tribe is that every third child must travel out to see the world and, if they so wish, return. So, here %name% stands. | Accused of sexual impropriety with a woman not formally gifted to %them%, %name% was faced with execution or exile from the tribe. Their breathing and standing before you hints at which of the two they chose. | Having murdered one of their fellow tribesman over a gambling debt, the nomad was exiled from %their% tribe. | But a disastrous ambush, which they were responsible for planning, saw %them% voted out of their particular tribe. | But the nomad wished to see more of the world, to see %themselves% as more than what %they% could muster within the confines of their tribe, and so they left and ventured to the cities for adventurous work.} {The nomad stands before you every bit of their upbringing: darkly toned, eyes black, hands sanded down. If they's not a warrior already, they presumably could be trained into one with time. | As a %person% of the unbearable sands of the south, it's no surprise that the nomad is physically ready to take on the tasks of sellswording. Whether the skills are there is another matter entirely. | Men who venture the desert wastes are a hardy lot and %name% is no different. | Nomads such as %name% earn most of their combat experience ambushing caravans. It could be of use in a mercenary band, though frontline work is a fair bit different than waylaying poor merchants. | %name% is every bit of the South as you expect: worn down by the sands, yet standing with the constitution of a %person% ready to take on the day and all those to come. | %name% is unlikely to be a trained and skilled fighter quite yet, but as a %person% of the southern wastes there is little doubt that they have the heart and spirit of a warrior.}"
-        ru = ""
+        ru = "{Как и многие южане, %name% родом из пустыни: всю жизнь по дюнам, а заодно — засады на караваны и заблудших путников. | Рождение в одном из многих пустынных племён юга научило %name% повадкам песков раньше всего остального. | Кочевники рассыпаны по южным пустыням, и %name% — из одной из таких бродячих ватаг. | Настоящие кочевники редко встречаются в городах юга, и %name% тому не исключение. | Редко увидишь кочевника вне его стихии, среди дюн южных песков, но %name% стоит перед вами — тёмная кожа, а зубы снова стиснуты.} {Впрочем, кочевая политика — дело запутанное. Некое событие, о котором кочевник, ныне наёмник, отказывается рассказывать, привело в города в поисках работы. | У их племени есть правило: каждый третий ребёнок должен отправиться повидать мир и, если пожелает, вернуться. И вот %name% стоит перед вами. | Обвинение в неподобающей близости с женщиной, формально не подаренной, поставило вопрос: казнь или изгнание из племени. То, что %name% дышит и стоит перед вами, подсказывает, какой из двух вариантов выбран. | Убийство соплеменника из-за игорного долга обернулось для кочевника изгнанием из племени. | Но провальная засада, спланировать которую поручили кочевнику, обернулась тем, что племя проголосовало за изгнание. | Но кочевник желал увидеть больше мира, стать кем-то большим, чем позволяли тесные рамки племени, и потому отправился в города в поисках приключений и работы.} {Кочевник стоит перед вами, и весь облик выдаёт воспитание в песках: тёмная кожа, чёрные глаза, руки, отшлифованные песком. Если этот кочевник ещё не воин, то со временем наверняка сможет им стать. | Неудивительно, что кочевник из невыносимых песков юга физически готов к тяготам наёмной службы. Другое дело — есть ли у него нужные навыки. | Те, кто отваживается выходить в пустынные земли, — народ закалённый, и %name% не исключение. | Такие кочевники, как %name%, добывают большую часть боевого опыта, устраивая засады на караваны. В отряде наёмников это может пригодиться, хотя сражаться в первых рядах — совсем не то же самое, что грабить бедных купцов. | %name% — сам юг, каким вы его себе представляете: пески вымотали тело, но осанка выдаёт человека, готового встретить и этот день, и все грядущие. | %name% вряд ли ещё обученный и умелый боец, но сердце и дух воина видны в нём с первого взгляда.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\orc_slayer_background.nut
     // context: orc_slayer_background.o.onBuildDescription
     {
         en = "%name% doesn't talk much about himself. He just wants to kill orcs and goblins which, given the state of things, makes him a perfect fit for the company. If he's true to his word, he'll leave as soon as the invasion is taken care of."
-        ru = ""
+        ru = "%name% немного рассказывает о себе. Он просто хочет убивать орков и гоблинов, что, учитывая положение дел, делает его идеальным пополнением для отряда. Если он сдержит слово, то уйдёт, как только с нашествием будет покончено."
     }
     // context: orc_slayer_background.o.onAdded.actor.setTitle()
     {
         en = "the Orc Slayer"
-        ru = ""
+        ru = "Оркоубийца"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\pacified_flagellant_background.nut
     // context: pacified_flagellant_background.o.onBuildDescription
     {
         en = "After a long talk with a monk, %name% was converted to a more peaceful means of expressing his faith. Now when he picks up a weapon you can be assured it will only be pointed at someone other than himself."
-        ru = ""
+        ru = "После долгого разговора с монахом %name% обратился к более мирному способу выражать свою веру. Теперь, когда он берётся за оружие, можете не сомневаться: оно будет направлено на кого угодно, только не на него самого."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\paladin_background.nut
     // context: paladin_background.o.create.m.BackgroundDescription
     {
         en = "Oathtakers are brave warriors sworn to uphold a strict code, and are no strangers to combat. The faith in their cause might seem foolhardy for the nonbeliever, but for them it's a driving force which pushes their performance in battle to greater heights."
-        ru = ""
+        ru = "Клятвенники — отважные воины, поклявшиеся соблюдать строгий кодекс, и им не впервой сражаться. Вера в их дело может показаться неверующим безумной, но для них это движущая сила, поднимающая их боевые качества на новые высоты."
     }
     // context: paladin_background.o.create.m.GoodEnding
     {
         en = "%name% the Oathtaker stayed with the %companyname%, wielding Young Anselm's skull to proselytize knightly virtues unto the world. Most see %them% as something of an annoyance, but there is also some charm in a %person% who believes fully in matters of honor and pride and doing good. Last you heard, %they% singlehandedly saved a lord's princess from a gang of alley thieves. In celebration, he was wed to the damsel, though rumors abound that she is unhappy in bed, proclaiming that the Oathtaker insists on Young Anselm's skull watching from the corner. Whatever's going on, you're happy that the %person% is still doing %their% thing to the fullest."
-        ru = ""
+        ru = "Клятвенник %name% остался в %companyname%, потрясая черепом Юного Ансельма и проповедуя миру рыцарские добродетели. Большинство видит в нём скорее зануду, но в человеке, который искренне верит в честь, гордость и творение добра, есть своё обаяние. Последнее, что вы слышали, — он в одиночку спас дочь какого-то лорда от шайки уличных воров. В честь этого сыграли свадьбу с той девицей, хотя ходят упорные слухи, что та несчастлива в постели и заявляет, будто Клятвенник настоял, чтобы череп Юного Ансельма наблюдал из угла. Что бы там ни происходило, вы рады, что этот человек по-прежнему отдаётся своему делу сполна."
     }
     // context: paladin_background.o.create.m.BadEnding
     {
         en = "Once an Oathtaker to the bone, %name% grew disenchanted with %their% fellow believers and one night had a dream that they were, in fact, the true heretics. %They% slew every Oathtaker in reach and then fled out, eventually joining the Oathbringers of all people. Last that was heard of %them%, %they% reclaimed Young Anselm's skull and smashed it with a hammer. Enraged, %their% new Oathbringer brethren promptly slew %them% down. %name%'s corpse was found stabbed over a hundred times, ashy skull fragments powdering a bloodied, madly grinning face."
-        ru = ""
+        ru = "Некогда Клятвенник до мозга костей, %name% разочаровался в своих собратьях по вере и однажды ночью увидел сон, что истинные еретики — как раз они. Он перебил всех Клятвенников, до которых смог дотянуться, а затем бежал и в конце концов примкнул к самим Клятвоносцам. Последнее, что о нём слышали, — он отбил череп Юного Ансельма и разнёс его молотом. Разъярённые новые собратья-Клятвоносцы тут же прикончили %name%. Труп нашли с более чем сотней ножевых ран; пепельные обломки черепа припорошили окровавленное лицо с безумной улыбкой."
     }
     // context: paladin_background.o.create.m.Titles
     {
         en = "the Paladin"
-        ru = ""
+        ru = "Паладин"
     }
     // context: paladin_background.o.create.m.Titles
     {
         en = "the Oathbound"
-        ru = ""
+        ru = "Связанный Клятвой"
     }
     // context: paladin_background.o.create.m.Titles
     {
         en = "the Oathsworn"
-        ru = ""
+        ru = "Поклявшийся"
     }
     // context: paladin_background.o.create.m.Titles
     {
         en = "the Virtuous"
-        ru = ""
+        ru = "Добродетельный"
     }
     // context: paladin_background.o.getTooltip.ret.push().text
     {
         en = "[color=%positive%]%_bonus%[/color] to Hitpoints, Fatigue and Initiative (%_rate%% of base Resolve)"
-        ru = ""
+        ru = "[color=%positive%]%_bonus%[/color] к ОЗ, выносливости и инициативе (%_rate%% от базовой решимости)"
     }
     // context: paladin_background.o.getTooltip.ret.push().text
     {
         en = "Offsets Weight Initiative penalties by the same amount"
-        ru = ""
+        ru = "Компенсирует штраф к инициативе от веса снаряжения на ту же величину"
     }
     // context: paladin_background.o.onBuildDescription
     {
         en = "{Oathbringers. Oathbringers. Oathbringers. Oathbringers. Oathbringers. Oathbringers. Oathbringers. Oathbringers. Oathbringers. Oathbringers. Oathbringers. Oathbringers!\n\nOathbringers Oathbringers Oathbringers Oathbringers Oathbringers Oathbringers!!!\n\nOATHBRINGERS OATHBRINGERS OATHBRINGERS!!! | %name% is a diligent follower of the famed founder of the Oathtakers, Young Anselm. %They% believes %themselves% blessed to be in the company of likeminded warriors who, though not without fault, will try and do right in the world. | Some say %name% was an Oathtaker the moment %they% was born. It is the %person% %themselves% who says this most often, though, which leads to some speculation that %they% was almost assuredly a terrible degenerate and %they%'s just now making up for a horrific past. | When you think of an Oathtaker, %name% is about as clean as they come. Keeps %their% uniform and armor nice and tidy. Respects %their% superiors but is never mawkish. And %they%'s absolutely excellent at directing steel through an Oathbringer's face. An outstanding Oathtaker if there ever was one. | Living in a faraway land, chasing honor and bringing death to Oathbringers, %name% heard of the %companyname%'s prestigious past and just had to find it and join up. %They% is a %person% of incredible resolve and most importantly %they% does not truck with Oathbringers. | Young Anselm's spirit has brought %name% to the %companyname%. Or so %they% says. Whatever brought %them% into the company, %they% is no doubt a talented fighter and will serve the outfit well. | The majesty of Young Anselm's spirit cannot be taken for granted. At least that is what %name% believes. %they% states that %they% fights on behalf of the dead Oathtaker. Young Anselm must have been a spirited fellow indeed for this %person% is a wicked talent with any steel.  | Like many Oathtakers, %name% knows three divine elements: Young Anselm's spirit is to be cherished, Oaths are to be taken seriously, and all Oathbringers must die. Earning some coin on the side is also nice, which is why %they% has made %their% 'fourth' element fighting for outfits like the %companyname%. | It is a little peculiar for an Oathtaker to earn a sellsword's coin fighting, but %name% states that it was never forbidden by Young Anselm's teachings. Instead, it is the personal responsibility of the individual Oathtakers to maintain their oaths, which %they% can readily do cleaving enemies for the %companyname%. | %name% carries a ledger dedicated to only one kind of inventory: how many Oathbringers %they%'s killed. %They% even has a list of when and where %they% did the deed, and of course how. The \"how\" entries even get a little extra dedication, with lines and lines meticulously describing how %they% dispatched %their% hated foes. Frankly, you like the %person%'s enthusiasm. | %name%, a Oathtaker, is of such a singular mind it has you almost worried what %they%'d do without Young Anselm's directives. Now, that said, a part of you is curious how %they%'d fare dedicating %themselves% to another craft. With %their% resolve and drive, %they% could probably weave an unbelievable basket, possibly even do it underwater like those learned experts. | %name% is everything one would want in an honorable %person%: smart, fit, and quite good swinging some steel. %Their% dedication to the Oaths is only matched by %their% ability to absolutely demolish those who stand in %their% way. A perfect fit for the %companyname%, truly. | With the %companyname% gaining renown, it is becoming one of the more notable outfits in the land. Naturally, a talented and honorable %person% like %name% would seek to join up, albeit at a cost. %Their% services to Young Anselm's cause mean %their% attention is no doubt split, but even being consumed by righteousness %they% is still an indefatigable fighter worth having in the %companyname%.}"
-        ru = ""
+        ru = "{Клятвоносцы. Клятвоносцы. Клятвоносцы. Клятвоносцы. Клятвоносцы. Клятвоносцы. Клятвоносцы. Клятвоносцы. Клятвоносцы. Клятвоносцы. Клятвоносцы. Клятвоносцы!\n\nКлятвоносцы Клятвоносцы Клятвоносцы Клятвоносцы Клятвоносцы Клятвоносцы!!!\n\nКЛЯТВОНОСЦЫ КЛЯТВОНОСЦЫ КЛЯТВОНОСЦЫ!!! | %name% — усердный последователь прославленного основателя Клятвенников, Юного Ансельма. Он считает себя благословлённым судьбой, ведь рядом с ним воины близкого духа, которые, хоть и не без недостатков, стараются творить в мире добро. | Некоторые говорят, что %name% был Клятвенником с самого рождения. Чаще всего это повторяет сам %name%, и потому возникают подозрения, что прежде он был ужасным негодяем и теперь пытается загладить кошмарное прошлое. | Если представить себе образцового Клятвенника, %name% — как раз такой. Форму и доспех содержит в чистоте и порядке. Уважает начальство, но без лишнего слюнтяйства. А уж сталь в лицо Клятвоносцу направляет просто превосходно. Выдающийся Клятвенник, каких мало. | Живя в далёких краях, в погоне за честью и сея смерть среди Клятвоносцев, %name% услышал о славном прошлом %companyname% и просто обязан был отыскать отряд и присоединиться. Это человек невероятной решимости и, что важнее всего, с Клятвоносцами не водится. | Дух Юного Ансельма привёл %name% в %companyname%. По крайней мере, так он сам говорит. Что бы ни привело его в отряд, это, без сомнения, талантливый боец, и он сослужит отряду хорошую службу. | Величие духа Юного Ансельма нельзя принимать как должное. По крайней мере, так считает %name%. Он заявляет, что сражается от имени покойного Клятвенника. Должно быть, Юный Ансельм и впрямь был человеком с огнём в душе, ибо этот воин чертовски талантливо управляется с любой сталью. | Как и многие Клятвенники, %name% знает три священных постулата: дух Юного Ансельма должно чтить, к Клятвам следует относиться всерьёз, а все Клятвоносцы должны умереть. Заработать заодно немного крон тоже неплохо, и потому 'четвёртым' постулатом для него стала служба в отрядах вроде %companyname%. | Немного странно, что Клятвенник добывает хлеб наёмника сражениями, но %name% утверждает, что учение Юного Ансельма этого никогда не запрещало. Напротив, поддерживать свои клятвы — личная обязанность каждого Клятвенника, и он с лёгкостью исполняет её, рубя врагов ради %companyname%. | %name% носит с собой книгу учёта, посвящённую лишь одной статье: сколько Клятвоносцев убито. Там даже есть список, когда и где это было сделано, и, разумеется, как. Записи о том, 'как', удостоены особого старания — строки и строки дотошно описывают, как %name% расправлялся с ненавистными врагами. Признаться, вам нравится энтузиазм этого человека. | %name%, Клятвенник, обладает столь одержимым складом ума, что вы почти всерьёз беспокоитесь, что он станет делать без указаний Юного Ансельма. Впрочем, вам любопытно, как он проявил бы себя в другом ремесле. С его решимостью и упорством он наверняка сплёл бы невиданную корзину — возможно, даже под водой, как те учёные знатоки. | %name% — всё, что только можно пожелать в достойном человеке: острый ум, крепкое тело и отличное владение сталью. Преданности Клятвам у %name% не уступает лишь умение в пух и прах разносить тех, кто встал на пути. Поистине идеальное пополнение для %companyname%. | По мере того как %companyname% обретает известность, отряд становится одним из самых заметных в этих краях. Естественно, такой талантливый и благородный человек, как %name%, захотел бы присоединиться — пусть и не без своих условий. Служба делу Юного Ансельма наверняка разрывает его внимание надвое, но даже поглощённый праведностью он остаётся неутомимым бойцом, которого стоит иметь в %companyname%.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\peddler_background.nut
     // context: peddler_background.o.create.m.BackgroundDescription
     {
         en = "Peddlers are not used to hard physical labor or warfare, but they do excel at haggling for good prices."
-        ru = ""
+        ru = "Коробейники не привыкли к тяжёлому физическому труду и войне, но превосходно умеют торговаться, выбивая хорошую цену."
     }
     // context: peddler_background.o.create.m.GoodEnding
     {
         en = "A lover of the sale, %name% the peddler couldn't stay fighting for long. %They% eventually left the %companyname% to go out and start %their% own business. Recently, you got word that %they% was selling trinkets with the company's sigil on them. You specifically told %them% to do whatever they wanted except just this one thing, but apparently your warning merely fostered the idea. When you went to tell %them% to stop, %they% slammed a crown-bulging satchel on a rather ornate table, saying it was your 'cut.' %They% sells those trinkets to this day."
-        ru = ""
+        ru = "Любитель поторговать, %name% из коробейников недолго оставался в строю. В конце концов он ушёл из %companyname% и открыл собственное дело. Недавно до вас дошли вести, что он продаёт безделушки с гербом отряда. Вы особо говорили, что позволите всё что угодно, кроме этой единственной вещи, но, видимо, ваше предостережение лишь подсказало затею. Когда вы пришли велеть ему остановиться, он бухнул на довольно вычурный стол кошель, ломящийся от крон, и сказал, что это ваша 'доля'. Эти безделушки он продаёт и по сей день."
     }
     // context: peddler_background.o.create.m.BadEnding
     {
         // this.m.BadEnding = "With hard times hitting the %companyname%, many %sibling%s saw fit to return to their old lives. %name% the peddler was no different. Last you heard %they% got the tar beaten out of %them% trying to sell stolen wares that \'fell off the wagon\' to the very merchant which they originally belonged.";
         mode = "pattern"
         en = "With hard times hitting the %companyname%, many %sibling%s saw fit to return to their old lives. %name% the peddler was no different. Last you heard %they% got the tar beaten out of %them% trying to sell stolen wares that 'fell off the wagon' to the very merchant which they originally belonged."
-        ru = ""
+        ru = "Когда на %companyname% обрушились тяжёлые времена, многие сочли за благо вернуться к прежней жизни. %name% из коробейников не стал исключением. Последнее, что вы слышали: его до полусмерти отлупили, когда он пытался продать краденый товар, который 'свалился с телеги', тому самому купцу, которому этот товар изначально и принадлежал."
     }
     // context: peddler_background.o.onBuildDescription
     {
         en = "{House to house, | Once a proud merchant, now | An annoyance to most, | In tough times, everyone has to scrape by somehow, hence why | Not a %person% of the trades, but instead of trade itself,} %name% is a mere peddler. {%They%'ll dance, %they%'ll sing, %they%'ll boast and %they%'ll act a king, anything to make that sale. | Pushy and unrelenting, %their% tenacity is admirable. | %They%'ll try to sell off a rusty bucket for a helm once worn by kings. This %person% will sell anything. | This %person% will make you crave things you never knew you wanted. No refunds, though. | %They% used to make a decent living selling {used carts | pots, pans and jars}, until fierce competition drove %them% out of business - by breaking %their% arm.} {Marketing %themselves% is what this frail %person% does best, though few believe %their% pitch about having 'Great swordsmanship and resolute bravery'. | %They% supposedly handed out 'coupons' for %their% services, whatever those are. %They're% chippy, though, and any outfit these days could use a warm body no matter its real value. | If hired, %they% promises, you'll get a special discount on a virility enhancing potion. | The %person% lowers his voice and tells you %they're% got a great deal on rusted arrow tips, just for you. %They% looks disappointed at your lack of interest. | This %person% knows a %person% who knows a %person% who knows a %person%. All three strangers potentially better at fighting than %them%. | A shame a %person% can't fight with %their% words these days. %name% would be unstoppable.}"
-        ru = ""
+        ru = "{Из дома в дом, | Некогда гордый купец, а ныне | Досада для большинства, | В трудные времена всем приходится как-то перебиваться, вот почему | Не человек ремёсел, а скорее уж торговли,} %name% — всего лишь коробейник. {Пускается в пляс, поёт, хвастается и корчит из себя короля — лишь бы продать товар. | Навязчив и неуступчив — упорству этого человека можно позавидовать. | Попробует всучить ржавое ведро как шлем, что когда-то носили короли. Такой человек продаст что угодно. | Этот человек заставит вас хотеть такое, о чём вы и не знали, что хотите. Возврата, впрочем, нет. | Некогда неплохо зарабатывал на жизнь, торгуя {подержанными телегами | горшками, кастрюлями да кувшинами}, пока жестокая конкуренция не вытеснила его с рынка — сломав ему руку.} {Рекламировать себя — вот что этот хилый человек умеет лучше всего, хотя мало кто верит его байкам о 'превосходном владении мечом и непоколебимой храбрости'. | Поговаривают, он раздавал 'купоны' на свои услуги — что это вообще такое, непонятно. Зато он дерзок, а любой отряд в нынешние дни рад хоть какому-то живому телу, каким бы бесполезным оно ни было. | Если наймёте, обещает он, получите особую скидку на зелье для мужской силы. | Человек понижает голос и сообщает, что у него есть отличная сделка на ржавые наконечники стрел — специально для вас. Он разочарован, что вы не проявили интереса. | Этот человек знает человека, который знает человека, который знает ещё одного человека. Все трое незнакомцев, возможно, сражаются лучше него. | Жаль, что в наши дни словами не сражаются. Будь иначе, %name% был бы неудержим.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\poacher_background.nut
     // context: poacher_background.o.create.m.BackgroundDescription
     {
         en = "Poachers tend to have some skill in using bow and arrow to hunt down rabbits and the like."
-        ru = ""
+        ru = "Браконьеры обычно неплохо владеют луком и стрелами и умеют охотиться на кроликов и тому подобную живность."
     }
     // context: poacher_background.o.create.m.GoodEnding
     {
         en = "%name%, former poacher, eventually saved enough money to leave the %companyname%. You learned %they% found a bit of mountain land and works it for a local nobleman. Ironically, %their% job is to hunt down poachers."
-        ru = ""
+        ru = "Бывший браконьер %name% в конце концов накопил достаточно денег, чтобы уйти из %companyname%. Вы узнали, что он нашёл клочок горной земли и возделывает её на местного дворянина. По иронии судьбы, его работа — отлавливать браконьеров."
     }
     // context: poacher_background.o.create.m.BadEnding
     {
         en = "No longer seeing the point in risking %their% life for so few crowns, %name% the former poacher put down the sellsword's life and returned to unlawfully hunting deer in the woods. A nobleman once offered you a good satchel of crowns to specifically hunt the %person% down. You declined the offer, but the writing was on the wall: %their% days are numbered."
-        ru = ""
+        ru = "Не видя больше смысла рисковать жизнью за столь ничтожные кроны, бывший браконьер %name% оставил ремесло наёмника и вернулся к незаконной охоте на оленей в лесах. Однажды один дворянин предлагал вам славный кошель крон за то, чтобы вы выследили этого человека. Вы отказались, но всё было написано на стене: его дни сочтены."
     }
     // context: poacher_background.o.onBuildDescription
     {
         en = "{Interested in the thrill of the hunt, | Looking to support a family, | With a grumbling stomach, | After a long and hard winter without a stock of food,} %name% {set off into the woods in chase of deer | sought wildlife to which, if skittishness is any indication, the hunter may or may not have had proper claim | ate a fill of all manner of woodland creatures, a well-used bow yoked across shoulders indicating the means to the meals | took to the woods to hunt game with bow and spear}. Hailing from %townname%, %name% {was, as a poacher, the hunter and the hunted | needed to feed the children back home | sought to support oneself, one's own hide, and one's ever-growling stomach | was poaching, an act of rebellion against the order of things as much as a means to a full belly}. {Fearful these pursuits would attract bounty hunters or lawmen, decided to settle on life as a bow for hire. | Tired of working so hard just to put food on the table, buying a meal with a sellsword's pay just seemed so much easier. | After a bad hunt led to a long stay in a lord's dungeon, the poacher would rather put neck on the line as a mercenary now than in the noose as a poacher. | Years of lonely hunting wore on. Although life as a mercenary is exceedingly dangerous, it seems better to die with company than alone. | With a mother pleading for a change of ways, lest the whole family pay for the crimes. the poacher stands here now, a testament to who won the argument.}"
-        ru = ""
+        ru = "{Ища азарта охоты, | Желая прокормить семью, | С урчащим желудком, | После долгой и суровой зимы без запасов еды,} %name% {отправился в лес за оленями | искал дичь, на которую, судя по пугливости, охотник имел или не имел законных прав | наелся досыта всякой лесной живности, а видавший виды лук на плечах указывал, чем добыто пропитание | подался в лес охотиться на дичь с луком и копьём}. Родом из %townname%, %name% {был браконьером — и охотником, и добычей | должен был кормить детей дома | стремился прокормить себя, сохранить свою шкуру и утолить вечно урчащий живот | занимался браконьерством — столь же бунтом против заведённого порядка, сколь и способом набить брюхо}. {Опасаясь, что эти занятия привлекут охотников за головами или законников, решил осесть на жизнь наёмным лучником. | Устав так тяжко вкалывать ради куска хлеба, он счёл, что купить еду на жалованье наёмника куда проще. | После неудачной охоты и долгого заключения в темнице лорда браконьер предпочёл теперь рисковать шеей наёмником, а не болтаться в петле как браконьер. | Годы одинокой охоты дали о себе знать. Хотя жизнь наёмника чрезвычайно опасна, умереть в компании, кажется, всё же лучше, чем в одиночку. | Когда мать умоляла его изменить образ жизни, чтобы вся семья не расплачивалась за его преступления, браконьер теперь стоит здесь — доказательство того, кто выиграл спор.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\raider_background.nut
     // context: raider_background.o.create.m.BackgroundDescription
     {
         en = "Any raider that survived so far will have some expertise in fighting."
-        ru = ""
+        ru = "Любой налётчик, доживший до сих пор, уже поднаторел в бою."
     }
     // context: raider_background.o.create.m.GoodEnding
     {
         en = "A former raider, %name% fit in well with the %companyname% and proved %themselves% an excellent fighter. Having saved a veritable mountain of crowns, %they% retired from the company and returned from whence %they% came. %They% was last seen sailing a riverboat toward a small village."
-        ru = ""
+        ru = "Бывший налётчик, %name% отлично вписался в %companyname% и показал себя превосходным бойцом. Накопив целую гору крон, он оставил отряд и вернулся откуда пришёл. В последний раз его видели плывущим на речном судне к небольшой деревушке."
     }
     // context: raider_background.o.create.m.BadEnding
     {
         en = "As the %companyname% speedily declined, %name% the raider departed from the company and went on %their% own way again. %They% returned to raiding, taking %their% greedy violence along the shorelines of river villages. You're not sure if it's true, but word has it that %they% was impaled with a pitchfork by a stable boy. Word has it that the town hoisted %their% body parts along the outer walls as a warning to future would-be raiders."
-        ru = ""
+        ru = "Когда %companyname% стремительно угасал, налётчик %name% покинул отряд и снова пошёл своей дорогой. Он вернулся к разбою, неся свою жадную жестокость на берега речных деревень. Не уверен, правда ли это, но говорят, что его насадил на вилы конюх. Говорят, город вывесил части его тела на внешних стенах как предупреждение будущим налётчикам."
     }
     // context: raider_background.o.create.m.Titles
     {
         en = "the Raider"
-        ru = ""
+        ru = "Налётчик"
     }
     // context: raider_background.o.create.m.Titles
     {
         en = "the Marauder"
-        ru = ""
+        ru = "Мародёр"
     }
     // context: raider_background.o.create.m.Titles
     {
         en = "the Bandit"
-        ru = ""
+        ru = "Бандит"
     }
     // context: raider_background.o.create.m.Titles
     {
         en = "Fourfingers"
-        ru = ""
+        ru = "Четырёхпалый"
     }
     // context: raider_background.o.create.m.Titles
     {
         en = "Ravensblack"
-        ru = ""
+        ru = "Чёрный Ворон"
     }
     // context: raider_background.o.create.m.Titles
     {
         en = "the Defiant"
-        ru = ""
+        ru = "Непокорный"
     }
     // context: raider_background.o.create.m.Titles
     {
         en = "the Pillager"
-        ru = ""
+        ru = "Грабитель"
     }
     // context: raider_background.o.create.m.Titles
     {
         en = "the Menace"
-        ru = ""
+        ru = "Гроза"
     }
     // context: raider_background.o.onBuildDescription.maleOnlyOption
     {
         // local maleOnlyOption = this.getContainer().getActor().getGender() != 1 ? "| But while raping and pillaging, %name% was noticed to have a preference for the husbands over the wives. %Their% taste ostracized %them% from the rest of the warband." : "";
         en = "| But while raping and pillaging, %name% was noticed to have a preference for the husbands over the wives. %Their% taste ostracized %them% from the rest of the warband."
-        ru = ""
+        ru = " | Но пока шли насилия и грабежи, заметили, что %name% предпочитает мужей жёнам. Эти наклонности сделали его изгоем среди остальных в ватаге."
     }
     // context: raider_background.o.onBuildDescription
     {
         // return "{Living by the shore, %name%\'s life was peppered with the spice of sea raiders. As an adult, %they% joined them in the raiding. | When %their% family was slaughtered, newborn %name% was taken in by the very raiders who did it. | Born in a faraway place, %name% traveled to this land looking for towns to pillage. | A strong %person% from a remote part of the land, %name%\'s presence here has been hellacious for local residents. | A raider with a strong oar-arm and an even greater axe-arm, %name% is part of the folklore that keeps kids in bed at night. | Part warrior, part criminal, %name% has made a good life as a raider. | %name% decided many years ago to take by force from the weak and feeble whatever %they% desired, and has made %their% presence known by raiding caravans and villages ever since. | A poor and starved %child% growing up, %name% took to joining robbers and cutthroats out of desperation. For the first time in %their% life %they% didn\'t feel hunger every night, and so %they% continued to take by force from others what %they% needed. %They% learned to fight and to kill without remorse, and before long, %they% was a monster of a %person%. | Wearing a lord\'s boots and a queen\'s torn dress as a shawl, %name%\'s attire reflects %their% years of raiding well. | The threat that stirs lords in their sleep and rushes housewives beneath beds, %name% is a menacing raider. | The strong take from the weak - that is the order of things that %name% lives by.} {%They% and %their% comrades raided caravans and preyed on outlying farms, only to find themselves being attacked for spoils of war one day. A small band of orcs had spotted %name%\'s camp and washed it away like a force of nature, scattering the few survivors into every which direction. %name% ran and didn\'t look behind. | After many years of ill-gotten gains, the %person% gave up the life after a raid on an orphanage ended with an out of control fire and the deaths of those inside. | A devoted believer in the old ways, %name% desires to die a glorious warrior\'s death to take %their% place beside the gods. But slaughtering villagers like cattle won\'t get the attention of the gods, and so %they% now looks for a greater challenge. " + maleOnlyOption + " | It started with a good raid on a merchant caravan. The few guards were quickly cut down and the fleeing merchant didn\'t run fast enough - a javelin to his back attested to it. The spoils were rich, but before long there was heated argument about how they were to be shared. By evening, most of the raiders had killed each other. %name% only barely escaped and had nothing to show for %their% day but a limping leg. | But %they% always had a soft spot for women, and the constant rape and murder by %their% comrades pushed the raider away from this lifestyle. | Caught by a lord\'s guards, the raider barely escaped, instead watching from a hilltop as %their% comrades were executed. | But one village ambushed %their% party on a raid, cutting down everyone but %themselves% as %they% stole a stable horse and escaped certain doom. | While staking out in a forest, the raider\'s party was attacked by vicious beasts. %They% fed %their% own comrade to the foul things just to save %their% own neck. | But as war tears the world asunder, the raider realized there was less and less to actually pillage. | But as conflicts boil, every village %they% ran into was either dirt poor or already armed to face other fiends of the world.} {Now, %name% just wants a fresh start, even in the dour field of sellswords. | %name% can\'t be wholly trusted as a mercenary, but having been in league with brigands and raiders at the very least makes %them% fit for the work. | The %person% is not brotherly in the least, but %they% can wield a weapon like it\'s one of %their% missing fingers. | While %name%\'s past leaves a bad taste in anyone\'s mouth, there are even worse out there. | %name% is adept at killing and looting, just make sure those skills are directed toward your enemies. | While a good fighter, %name% is first and foremost loyal to loot. | %name% is here to kill things and take things. For you, this is a good thing. | %name% wears a necklace of ears about %their% neck, and another necklace adorned with those ears\' earrings. Fancy. | %name% is a strong fighter, but %they're% in good running to be the least-liked individual in your whole party. | The countryside is an alluring, green canvas upon which to build a life. Maybe the raider just wants to settle down. | Wearing clothes tracked with their previous owner\'s blood, %name% looks strikingly ready for duty. | You get the feeling that %name% is wearing clothes that someone was probably murdered in.}";
         mode = "pattern"
-        en = "{Living by the shore, %name%'s life was peppered with the spice of sea raiders. As an adult, %they% joined them in the raiding. | When %their% family was slaughtered, newborn %name% was taken in by the very raiders who did it. | Born in a faraway place, %name% traveled to this land looking for towns to pillage. | A strong %person% from a remote part of the land, %name%'s presence here has been hellacious for local residents. | A raider with a strong oar-arm and an even greater axe-arm, %name% is part of the folklore that keeps kids in bed at night. | Part warrior, part criminal, %name% has made a good life as a raider. | %name% decided many years ago to take by force from the weak and feeble whatever %they% desired, and has made %their% presence known by raiding caravans and villages ever since. | A poor and starved %child% growing up, %name% took to joining robbers and cutthroats out of desperation. For the first time in %their% life %they% didn't feel hunger every night, and so %they% continued to take by force from others what %they% needed. %They% learned to fight and to kill without remorse, and before long, %they% was a monster of a %person%. | Wearing a lord's boots and a queen's torn dress as a shawl, %name%'s attire reflects %their% years of raiding well. | The threat that stirs lords in their sleep and rushes housewives beneath beds, %name% is a menacing raider. | The strong take from the weak - that is the order of things that %name% lives by.} {%They% and %their% comrades raided caravans and preyed on outlying farms, only to find themselves being attacked for spoils of war one day. A small band of orcs had spotted %name%'s camp and washed it away like a force of nature, scattering the few survivors into every which direction. %name% ran and didn't look behind. | After many years of ill-gotten gains, the %person% gave up the life after a raid on an orphanage ended with an out of control fire and the deaths of those inside. | A devoted believer in the old ways, %name% desires to die a glorious warrior's death to take %their% place beside the gods. But slaughtering villagers like cattle won't get the attention of the gods, and so %they% now looks for a greater challenge. <maleOnlyOption> | It started with a good raid on a merchant caravan. The few guards were quickly cut down and the fleeing merchant didn't run fast enough - a javelin to his back attested to it. The spoils were rich, but before long there was heated argument about how they were to be shared. By evening, most of the raiders had killed each other. %name% only barely escaped and had nothing to show for %their% day but a limping leg. | But %they% always had a soft spot for women, and the constant rape and murder by %their% comrades pushed the raider away from this lifestyle. | Caught by a lord's guards, the raider barely escaped, instead watching from a hilltop as %their% comrades were executed. | But one village ambushed %their% party on a raid, cutting down everyone but %themselves% as %they% stole a stable horse and escaped certain doom. | While staking out in a forest, the raider's party was attacked by vicious beasts. %They% fed %their% own comrade to the foul things just to save %their% own neck. | But as war tears the world asunder, the raider realized there was less and less to actually pillage. | But as conflicts boil, every village %they% ran into was either dirt poor or already armed to face other fiends of the world.} {Now, %name% just wants a fresh start, even in the dour field of sellswords. | %name% can't be wholly trusted as a mercenary, but having been in league with brigands and raiders at the very least makes %them% fit for the work. | The %person% is not brotherly in the least, but %they% can wield a weapon like it's one of %their% missing fingers. | While %name%'s past leaves a bad taste in anyone's mouth, there are even worse out there. | %name% is adept at killing and looting, just make sure those skills are directed toward your enemies. | While a good fighter, %name% is first and foremost loyal to loot. | %name% is here to kill things and take things. For you, this is a good thing. | %name% wears a necklace of ears about %their% neck, and another necklace adorned with those ears' earrings. Fancy. | %name% is a strong fighter, but %they're% in good running to be the least-liked individual in your whole party. | The countryside is an alluring, green canvas upon which to build a life. Maybe the raider just wants to settle down. | Wearing clothes tracked with their previous owner's blood, %name% looks strikingly ready for duty. | You get the feeling that %name% is wearing clothes that someone was probably murdered in.}"
-        ru = ""
+        en = "{Living by the shore, %name%'s life was peppered with the spice of sea raiders. As an adult, %they% joined them in the raiding. | When %their% family was slaughtered, newborn %name% was taken in by the very raiders who did it. | Born in a faraway place, %name% traveled to this land looking for towns to pillage. | A strong %person% from a remote part of the land, %name%'s presence here has been hellacious for local residents. | A raider with a strong oar-arm and an even greater axe-arm, %name% is part of the folklore that keeps kids in bed at night. | Part warrior, part criminal, %name% has made a good life as a raider. | %name% decided many years ago to take by force from the weak and feeble whatever %they% desired, and has made %their% presence known by raiding caravans and villages ever since. | A poor and starved %child% growing up, %name% took to joining robbers and cutthroats out of desperation. For the first time in %their% life %they% didn't feel hunger every night, and so %they% continued to take by force from others what %they% needed. %They% learned to fight and to kill without remorse, and before long, %they% was a monster of a %person%. | Wearing a lord's boots and a queen's torn dress as a shawl, %name%'s attire reflects %their% years of raiding well. | The threat that stirs lords in their sleep and rushes housewives beneath beds, %name% is a menacing raider. | The strong take from the weak - that is the order of things that %name% lives by.} {%They% and %their% comrades raided caravans and preyed on outlying farms, only to find themselves being attacked for spoils of war one day. A small band of orcs had spotted %name%'s camp and washed it away like a force of nature, scattering the few survivors into every which direction. %name% ran and didn't look behind. | After many years of ill-gotten gains, the %person% gave up the life after a raid on an orphanage ended with an out of control fire and the deaths of those inside. | A devoted believer in the old ways, %name% desires to die a glorious warrior's death to take %their% place beside the gods. But slaughtering villagers like cattle won't get the attention of the gods, and so %they% now looks for a greater challenge. <maleOnlyOption:str> | It started with a good raid on a merchant caravan. The few guards were quickly cut down and the fleeing merchant didn't run fast enough - a javelin to his back attested to it. The spoils were rich, but before long there was heated argument about how they were to be shared. By evening, most of the raiders had killed each other. %name% only barely escaped and had nothing to show for %their% day but a limping leg. | But %they% always had a soft spot for women, and the constant rape and murder by %their% comrades pushed the raider away from this lifestyle. | Caught by a lord's guards, the raider barely escaped, instead watching from a hilltop as %their% comrades were executed. | But one village ambushed %their% party on a raid, cutting down everyone but %themselves% as %they% stole a stable horse and escaped certain doom. | While staking out in a forest, the raider's party was attacked by vicious beasts. %They% fed %their% own comrade to the foul things just to save %their% own neck. | But as war tears the world asunder, the raider realized there was less and less to actually pillage. | But as conflicts boil, every village %they% ran into was either dirt poor or already armed to face other fiends of the world.} {Now, %name% just wants a fresh start, even in the dour field of sellswords. | %name% can't be wholly trusted as a mercenary, but having been in league with brigands and raiders at the very least makes %them% fit for the work. | The %person% is not brotherly in the least, but %they% can wield a weapon like it's one of %their% missing fingers. | While %name%'s past leaves a bad taste in anyone's mouth, there are even worse out there. | %name% is adept at killing and looting, just make sure those skills are directed toward your enemies. | While a good fighter, %name% is first and foremost loyal to loot. | %name% is here to kill things and take things. For you, this is a good thing. | %name% wears a necklace of ears about %their% neck, and another necklace adorned with those ears' earrings. Fancy. | %name% is a strong fighter, but %they're% in good running to be the least-liked individual in your whole party. | The countryside is an alluring, green canvas upon which to build a life. Maybe the raider just wants to settle down. | Wearing clothes tracked with their previous owner's blood, %name% looks strikingly ready for duty. | You get the feeling that %name% is wearing clothes that someone was probably murdered in.}"
+        ru = "{Живя у моря, %name% с малых лет видел морских налётчиков. Повзрослев, он сам присоединился к ним в набегах. | Когда его семью вырезали, новорождённого %name% подобрали те самые налётчики, что это сделали. | Рождённый в далёких краях, %name% пришёл в эти земли в поисках городов, которые можно разграбить. | Сильный человек из глухих краёв, %name% стал настоящим адом для местных жителей. | Налётчик, сильный в гребле и ещё более сильный в сече топором, %name% — из тех легенд, что заставляют детей не вылезать ночью из постели. | Отчасти воин, отчасти преступник, %name% неплохо устроился в жизни как налётчик. | Много лет назад %name% решил силой отбирать у слабых и немощных всё, чего пожелает, и с тех пор даёт о себе знать, грабя караваны и деревни. | Выросший в бедности и голоде, %name% от отчаяния прибился к грабителям и головорезам. Впервые в жизни он не голодал каждую ночь и потому продолжил силой отбирать у других то, что ему было нужно. Он научился сражаться и убивать без угрызений совести, и вскоре он стал сущим чудовищем. | В сапогах лорда и с рваным платьем королевы на плечах вместо плаща, %name% своим нарядом как нельзя лучше отражает годы разбоя. | Угроза, что тревожит лордов во сне и гонит хозяек под кровать, %name% — грозный налётчик. | Сильный отбирает у слабого — этому порядку вещей %name% и следует в жизни.} {Вместе с товарищами он грабил караваны и разорял отдалённые фермы, пока однажды сам не подвергся нападению ради военной добычи. Небольшая банда орков заметила лагерь, где стоял %name%, и смыла его, словно сила природы, разметав немногих выживших кто куда. %name% бежал, не оглядываясь. | После многих лет награбленного добра он оставил этот промысел, когда налёт на приют обернулся пожаром, вышедшим из-под контроля, и гибелью всех, кто был внутри. | Преданный почитатель старых обычаев, %name% мечтает погибнуть славной смертью воина, чтобы занять своё место подле богов. Но резня над крестьянами, словно над скотом, не привлечёт внимания богов, а потому теперь он ищет испытание посерьёзнее.<maleOnlyOption:t> | Всё началось с удачного налёта на купеческий караван. Немногих охранников быстро перебили, а бегущий купец оказался недостаточно быстр — дротик в спине подтвердил это. Добыча была богатой, но вскоре вспыхнул яростный спор о том, как её делить. К вечеру большинство налётчиков перебили друг друга. %name% едва спасся, и от всего дня ему осталась лишь хромая нога. | Но к женщинам он всегда был мягок, и постоянные насилия и убийства со стороны товарищей отвратили налётчика от такого образа жизни. | Попавшись страже лорда, налётчик чудом сбежал и лишь с вершины холма смотрел, как казнят его товарищей. | Но одна деревня устроила засаду на его отряд во время налёта, перебив всех, кроме него самого: он украл коня из конюшни и спасся от верной гибели. | Пока отряд налётчиков укрывался в лесу, на него напали свирепые твари. Чтобы спасти свою шкуру, он скормил мерзким тварям собственного товарища. | Но война раздирала мир на части, и налётчик понял, что грабить становится всё меньше и меньше. | Но с разгоранием конфликтов каждая деревня, встречавшаяся ему на пути, была либо настолько бедна, что с неё нечего взять, либо уже вооружена для отпора прочим чудовищам этого мира.} {Теперь %name% просто хочет начать всё с чистого листа — пусть даже на унылом поприще наёмников. | %name% нельзя всецело доверять как наёмнику, но годы в шайках разбойников и налётчиков по крайней мере делают его пригодным для этой работы. | Этот человек вовсе не душевен, но оружием владеет так, будто оно — один из его недостающих пальцев. | Пусть %name% и оставил о себе дурной привкус, есть и куда хуже. | %name% искусен в убийстве и грабеже — главное, следите, чтобы эти навыки были направлены на ваших врагов. | Хороший боец, %name% прежде всего верен добыче. | %name% здесь, чтобы убивать и забирать себе. Для вас это хорошо. | %name% носит на шее ожерелье из ушей, а поверх — ещё одно, украшенное серьгами с тех ушей. Шикарно. | %name% — сильный боец, но вполне может стать самым нелюбимым человеком во всём вашем отряде. | Сельская глушь — заманчивый зелёный холст, на котором можно построить жизнь. Может, налётчик просто хочет осесть. | Одежда покрыта кровью прежних владельцев, и %name% выглядит на удивление готовым к службе. | У вас такое чувство, что %name% носит одежду, в которой кого-то, пожалуй, убили.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\ratcatcher_background.nut
     // context: ratcatcher_background.o.create.m.BackgroundDescription
     {
         en = "Ratcatchers need to have quick reflexes to catch their prey."
-        ru = ""
+        ru = "Крысоловам нужны быстрые рефлексы, чтобы ловить свою добычу."
     }
     // context: ratcatcher_background.o.create.m.GoodEnding
     {
         en = "%name% the ratcatcher came from stranger stocks, and to stranger stocks %they% returned. After retiring from the %companyname%, %they% started a ratcatching company. %They% was doing wonderful business until it came out that %they% hadn't been killing any of the rats, but instead stowing thousands of them in a storehouse just outside town. Last you heard, the %person% was quite content with %their% new and numerous friends."
-        ru = ""
+        ru = "Крысолов %name% был странноватой породы, и к странноватой породе в конце концов вернулся. Уйдя из %companyname%, он открыл собственную крысоловную артель. Дела шли прекрасно, пока не выяснилось, что он вовсе не убивал крыс, а прятал тысячи крыс на складе чуть за городом. Последнее, что вы слышали: этот человек вполне доволен своими новыми и многочисленными друзьями."
     }
     // context: ratcatcher_background.o.create.m.BadEnding
     {
         en = "You didn't think %name% would fit in with sellswords, but %they% proved %themselves% capable. Unfortunately, the %companyname% fell apart and %they% returned to ratcatching. You got word that %their% body was found in a sewer utterly covered in nibbling rats. It's said that %they% had a smile on %their% face."
-        ru = ""
+        ru = "Вы не думали, что %name% приживётся среди наёмников, но он доказал свою состоятельность. К несчастью, отряд %companyname% распался, и он вернулся к ловле крыс. До вас дошла весть, что его тело нашли в сточной канаве, сплошь облепленное грызущими крысами. Говорят, на лице у него была улыбка."
     }
     // context: ratcatcher_background.o.onBuildDescription
     {
         en = "{Catcher of rats, that's the title %name% once preferred. | With perhaps misplaced pride, %name% fashions %themselves% as a %person% of the sewers. | Bowlegged and scrawny, %name%'s career of hunting rats has seemingly turned %them% into one.} %They% grew up in %townname%, surviving {in the alleys | on rat, the fruit of the sewers | alongside the furry and scuttling, as well as some rats}. {For cheap entertainment, %their% father taught %them% the ways of snaring tiny rodents | %Their% fallen brother's body was eaten by rats, forging an angry future of rodent-revenge | %Their% mother demanded the finest meats %they% could find, and she didn't mean from the market}. But %townname% wears on people, and it wore on %name% like a giant, nibbling creature. {Hearing of greater rats in the world | Sensing that there must be more to life than rats | Trusting %their% rat-whispering skills}, %name% now seeks to {put %their% shriveled nose, odd gnawing habits, and quick but kind of gross hands to better use. | crush every rat, see them driven before %them%, and to hear the squeals of their kin. %They% has a thousand-yard stare and a clenched fist as %they% tells you this. | perhaps graduate %their% skills from rats to dogs and maybe humans, so %they% says. %They% doesn't appear to know what %they're% in for, but perhaps it is best to not tell %them%. | dish up some rat soup, rat salad, rat kebab, rat bread, rat stew, rat chicken, rat wine... after a while, you just stop listening.}"
-        ru = ""
+        ru = "{Ловец крыс — такое прозвище %name% когда-то предпочитал. | Возможно, с неуместной гордостью %name% мнит себя человеком сточных канав. | Кривоногий и заморыш, %name% за годы ловли крыс, похоже, и сам превратился в крысу.} Он вырос в %townname%, выживая {в переулках | на крысах — плодах сточных канав | среди пушистых и шуршащих созданий, а также крыс}. {Ради дешёвого развлечения отец научил его ставить силки на мелких грызунов | Тело его павшего брата сожрали крысы, и в нём родилась злоба, обратившаяся в месть грызунам | Мать требовала лучшего мяса, какое он только мог раздобыть, и речь шла вовсе не о рынке}. Но %townname% изматывает людей, и %name% он измотал, словно гигантское грызущее создание. {Прослышав о крысах побольше на свете | Почувствовав, что в жизни должно быть нечто большее, чем крысы | Доверившись своему умению заговаривать крыс}, %name% теперь стремится {пустить в дело свой сморщенный нос, странные повадки грызуна и ловкие, хоть и малость мерзкие руки. | раздавить всякую крысу, увидеть, как их гонят прочь, и услышать визг их родичей. У него отсутствующий взгляд и сжатый кулак, когда он рассказывает вам это. | пожалуй, перейти от крыс к собакам, а может, и людям, как он говорит. Похоже, он не понимает, на что подписывается, но, вероятно, лучше ему не рассказывать. | наготовить крысиного супа, крысиного салата, крысиного кебаба, крысиного хлеба, крысиной похлёбки, крысиной курятины, крысиного вина... через какое-то время вы просто перестаёте слушать.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\refugee_background.nut
     // context: refugee_background.o.create.m.BackgroundDescription
     {
         en = "Refugees lack the conviction to fight for their homes, but they are used to long and exhausting travel by now."
-        ru = ""
+        ru = "Беженцам не хватает решимости сражаться за свой дом, но к долгим и изнурительным скитаниям они уже привычны."
     }
     // context: refugee_background.o.create.m.GoodEnding
     {
         en = "%name% the refugee showed %themselves% to be a natural fighter, but %they% eventually retired from the %companyname%. Word has it %they% returned to %their% home and is currently using all %their% crowns to help rebuild it."
-        ru = ""
+        ru = "Беженец %name% показал себя прирождённым бойцом, но в конце концов ушёл из %companyname%. Говорят, он вернулся домой и сейчас тратит все свои кроны на его восстановление."
     }
     // context: refugee_background.o.create.m.BadEnding
     {
         en = "With the downfall of the %companyname% written plainly on the wall, %name% the refugee split with the company. %They% used what scant crowns %they% had left to purchase a set of shoes and returned to %their% destroyed home to try and rebuild it. While walking home, an illiterate wildman murdered %them% and ate the shoes."
-        ru = ""
+        ru = "Когда гибель %companyname% была уже ясно написана на стене, беженец %name% расстался с отрядом. На те скудные кроны, что у него оставались, он купил себе пару башмаков и отправился к разрушенному дому, чтобы попытаться его отстроить. По дороге домой его убил безграмотный дикарь и сожрал башмаки."
     }
     // context: refugee_background.o.create.m.Titles
     {
         en = "the Refugee"
-        ru = ""
+        ru = "Беженец"
     }
     // context: refugee_background.o.create.m.Titles
     {
         en = "the Survivor"
-        ru = ""
+        ru = "Выживший"
     }
     // context: refugee_background.o.create.m.Titles
     {
         en = "Runsfar"
-        ru = ""
+        ru = "Далёкобег"
     }
     // context: refugee_background.o.create.m.Titles
     {
         en = "the Derelict"
-        ru = ""
+        ru = "Пропащий"
     }
     // context: refugee_background.o.create.m.Titles
     {
         en = "the Surbated"
-        ru = ""
+        ru = "Измотанный"
     }
     // context: refugee_background.o.onBuildDescription
     {
         en = "{Catastrophes are cheap. | Disease, the ultimate invisible hand. | Win or lose a war, everything is as it has been.} %name% hails from a tiny village that {is now only remembered by spoken word, a generation away from being forgotten. | was destroyed, to put it succinctly. | now stands as a mere footnote, wasting little of the historian's ink. | suffered the world's wrath.} But %name% is a survivor. {%They% fled the disaster with just the clothes on %their% back. | %Their% home ablaze, %they% saved what %they% could and fled. | After stumbling upon %their% dead family, %they% gathered what %they% could and ran. | War, famine, disease. It's all a blur to %them% now.} {%name% is merely a %person% anxious to look ahead rather than behind. | %name% carries little more than a sense of steeled determination, but that is something worth having. | A horrific history scars %their% body and glazes %their% eyes, but the %person% is easily motivated to never experience that past again. | Whatever befell the %person%'s town didn't get %them% and, judging by the rumors you hear, that's saying something. | The %person% isn't skilled in martial arts, but %they% is for damn sure determined to survive. | Whatever vocation %they% had in the past is now lost. Like many others, %they% seeks mercenary work to get by in this increasingly bloody world. | One of many refugees you've seen, this %person% has decided to stop running and start fighting.}"
-        ru = ""
+        ru = "{Катастрофы стоят дёшево. | Болезнь — незримая рука судьбы. | Выиграешь войну или проиграешь — всё останется как было.} %name% родом из крошечной деревни, которая {ныне живёт лишь в устных преданиях — одно поколение отделяет её от забвения. | была уничтожена, если выражаться кратко. | теперь лишь примечание на полях, почти не тратящее чернил историка. | познала гнев мира.} Но %name% — выживший. {Он бежал от бедствия с одной лишь одеждой на спине. | Когда дом пылал, он спас что смог и убежал. | Наткнувшись на тела погибшей семьи, он собрал что смог и бросился прочь. | Война, голод, болезнь. Теперь для него всё это слилось в одну размытую пелену.} {%name% — просто человек, стремящийся смотреть вперёд, а не назад. | %name% несёт с собой немногое — лишь закалённую решимость, но и это стоит иметь. | Ужасное прошлое оставило шрамы на теле и стеклянный блеск в глазах, но этот человек легко находит мотивацию никогда больше его не пережить. | Что бы ни обрушилось на город этого человека, его самого это не задело, и, судя по слухам, это о многом говорит. | Этот человек не владеет воинским искусством, но в решимости выжить ему не откажешь. | Какое бы ремесло у него ни было в прошлом, оно утрачено. Как и многие другие, он ищет работу наёмника, чтобы выжить в этом всё более кровавом мире. | Один из многих встреченных вами беженцев — этот человек решил перестать бежать и начать сражаться.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\regent_in_absentia_background.nut
     // context: regent_in_absentia_background.o.create.m.BackgroundDescription
     {
         en = "%name% is a Regent in Absentia, choosing to spend their time with a mercenary company as opposed to in court."
-        ru = ""
+        ru = "%name% — регент в отсутствие короля: вместо двора предпочитает проводить время с отрядом наёмников."
     }
     // context: regent_in_absentia_background.o.create.m.GoodEnding
     {
         en = "A noble at heart, the disowned noble%person% %name% returned to %them% family. Word has it %they% kicked in the doors and demanded a royal seat. An usurper challenged %them% in combat and, well, %name% learned a lot in %them% days with the %companyname% and %they% now sits on a very, very comfortable throne."
-        ru = ""
+        ru = "Благородный в душе, лишённый наследства дворянин %name% вернулся в семью. Говорят, он выломал двери и потребовал королевское место. Узурпатор вызвал его на бой, и что ж — %name% многому научился за дни, проведённые в %companyname%, а теперь сидит на очень, очень удобном троне."
     }
     // context: regent_in_absentia_background.o.create.m.BadEnding
     {
         en = "A %person% of nobility at heart, %name% the disowned noble%person% returned to %them% family home. Word has it an usurper arrested %them% at the gates. %Them% head currently rests on a pike with crows for a crown."
-        ru = ""
+        ru = "Благородный в душе, лишённый наследства дворянин %name% вернулся в родительский дом. Говорят, у ворот его арестовал узурпатор. Ныне его голова покоится на пике, а вместо короны — вороны."
     }
     // context: regent_in_absentia_background.o.onBuildDescription
     {
         en = "{%name% is no longer disowned by %their% royal family, yet %their% allegiance is now with the %companyname%. Despite not returning home to %their% lineage, you know that deep down %they% is emboldened by the fact that %they% is back in %their% natural bloodline.}"
-        ru = ""
+        ru = "{%name% больше не изгнан из королевской семьи, но теперь его верность принадлежит %companyname%. Хоть он и не вернулся домой к своему роду, вы знаете: в глубине души его ободряет то, что он снова принадлежит к своей истинной династии.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\retired_soldier_background.nut
     // context: retired_soldier_background.o.create.m.BackgroundDescription
     {
         en = "Retired soldiers tend to have decent experience in warfare, and their resolve is not easily broken. However, their age may have taken a toll on their physical attributes."
-        ru = ""
+        ru = "Отставные солдаты обычно имеют немалый боевой опыт, и их решимость нелегко сломить. Однако возраст мог сказаться на их физических качествах."
     }
     // context: retired_soldier_background.o.create.m.GoodEnding
     {
         en = "%name% retired again, this time from sellswording instead of soldiering. Leaving the %companyname% behind, %they% built a cabin out in the woods and enjoys the peace and quiet, staying as far away from all the fighting as %they% can get."
-        ru = ""
+        ru = "%name% снова вышел в отставку — на сей раз из наёмников, а не из солдат. Оставив %companyname% позади, он построил хижину в лесу и наслаждается тишиной и покоем, держась как можно дальше от любой драки."
     }
     // context: retired_soldier_background.o.create.m.BadEnding
     {
         en = "Tired of all the fighting, %name% left the quickly declining %companyname% and went out and built %themselves% a cabin in the woods. Unfortunately, vagabonds attacked. Word has it %they% was found bleeding out on the floor, surrounded by six dead men and the last man standing, a nervous, broken boy shakily waving a sword at the dying old %person%."
-        ru = ""
+        ru = "Устав от бесконечных боёв, %name% покинул стремительно хиреющий %companyname% и построил себе хижину в лесу. К несчастью, на него напали бродяги. Говорят, его нашли истекающим кровью на полу в окружении шести убитых и последнего оставшегося на ногах — нервного, сломленного паренька, неуверенно размахивающего мечом перед умирающим стариком."
     }
     // context: retired_soldier_background.o.create.m.Titles
     {
         en = "the Oldguard"
-        ru = ""
+        ru = "Старый Гвардеец"
     }
     // context: retired_soldier_background.o.create.m.Titles
     {
         en = "the Sergeant"
-        ru = ""
+        ru = "Сержант"
     }
     // context: retired_soldier_background.o.create.m.Titles
     {
         en = "the Veteran"
-        ru = ""
+        ru = "Ветеран"
     }
     // context: retired_soldier_background.o.create.m.Titles
     {
         en = "the Soldier"
-        ru = ""
+        ru = "Солдат"
     }
     // context: retired_soldier_background.o.onBuildDescription
     {
         en = "Once {a sergeant | a royal guards%person% | a dedicated soldier | a respected arms%person% | a frontliner | a soldier | a foot%person%} in the army of a local lord, %fullname% {retired from service after taking an arrow to the knee | was replaced by an aspiring youngster | was expelled after falling asleep on guard duty | retired after a long and exemplary service | was wounded in combat and forced to retire | grew weary of the battles and bloodbaths, formally ending %their% service before it ruined %their% mind | battled the ferocious orc hordes, the campaigns eventually forcing %them% into retirement}. {He locked %their% equipment in a chest along with the memories of %their% duty, intending to never pick up either one again | %They% shelved both sword and shield in %their% study as merely relics of a military past | %They% hung %their% weapons above the chimney as a silent reminder of the %person% %they% used to be | But a new chapter in %their% life was awaiting %them%, one where %they% would not need a sword to get on with %their% day | With many years of service behind %them%, %they% could finally get some peace and quiet | Absent of a military drill's barking, %their% life never felt so quiet}. {For many years %they% lived a happy life with %their% beloved wife, until she died of old age. With nothing else to turn to | Only when finding out that %their% former comrades were brutally slain in an ambush | Only when hearing rumors of a large invasion about to destroy %their% homeland, | %They% tried to live as a farmer for a while, but every day %they% missed having a good sword in hand and standing in the shieldwall. Finally, | But life outside the army, as it turned out, was not for %them%, for %they% felt idle and useless. Finally, | For a time, %they% felt at ease. But as the land was consumed by warfare, | Time spent away from war was short-lived, as the war soon came to %them%. It wasn't long until | Living out on a farm, boredom crept at %name%'s wits until, finally,} %they% picked up arms once more. Although {%their% best days are long over | not as physically fit as %they% once was | %their% constitution is not that of a young %person% anymore | %they% is not the brash young fighter %they% once was | time away from the service has dampened %their% abilities}, {%their% swordfighting skills are still enough to beat any young braggart | %they% still knows how fighting is done on the battlefield | %their% experience is second to few | %they% can rely on the combat experience of a lifetime | %they% is eager to stand amongst brothers | %they% is eager to find battle again | %their% itch to find battle is mirrored by %their% capabilities to actually fight | %they% still knows a thing or two about holding a shieldwall}."
-        ru = ""
+        ru = "Когда-то {сержант | королевский гвардеец | преданный солдат | уважаемый ратник | боец передовой линии | солдат | пехотинец} в армии местного лорда, %fullname% {ушёл в отставку после того, как стрела угодила в колено | был заменён подающим надежды юнцом | был изгнан, проспав свой караул | вышел в отставку после долгой и примерной службы | получил ранение в бою и был вынужден оставить службу | устал от битв и кровавых побоищ и официально завершил службу, пока она не помутила ему рассудок | сражался с яростными оркскими ордами, пока походы в конце концов не принудили его выйти в отставку}. {Он запер своё снаряжение в сундуке вместе с воспоминаниями о службе, намереваясь никогда больше не брать ни то, ни другое в руки | Он поставил меч и щит на полку в своём кабинете как простые реликвии военного прошлого | Он повесил оружие над очагом как молчаливое напоминание о том, кем был когда-то | Но впереди его ждала новая глава жизни, такая, где меч не понадобится, чтобы прожить день | За плечами были многие годы службы, и теперь он мог наконец обрести покой и тишину | Без лающего голоса муштры жизнь казалась как никогда тихой}. {Много лет он счастливо жил с любимой женой, пока она не умерла от старости. Обратиться было больше не к кому, и тогда | Лишь когда он узнал, что бывших товарищей зверски убили в засаде, | Лишь когда до него дошли слухи о большом вторжении, готовом уничтожить его родину, | Он попробовал пожить фермером, но каждый день ему не хватало хорошего меча в руке и места в стене щитов. Наконец | Но жизнь вне армии, как выяснилось, была не для него: он чувствовал себя праздным и бесполезным. Наконец | Какое-то время он чувствовал покой. Но когда война поглотила земли, | Время вне войны оказалось недолгим: война вскоре пришла к нему сама. Не прошло много времени, как | Живя на ферме, %name% изнывал от скуки, пока наконец} он снова взялся за оружие. Хотя {лучшие его дни давно позади | он уже не так крепок телом, как прежде | его сложение уже не то, что у молодого человека | он уже не тот дерзкий молодой боец, каким был когда-то | время вдали от службы притупило его навыки}, {его искусство владения мечом всё ещё позволяет одолеть любого молодого хвастуна | он всё ещё знает, как сражаются на поле боя | его опыт уступает немногим | он может положиться на боевой опыт целой жизни | он горит желанием снова встать плечом к плечу с братьями по оружию | он снова жаждет найти битву | его зуд по боям под стать его умению сражаться | он всё ещё знает кое-что о том, как держать стену щитов}."
     }
     // FILE: mod_legends\hooks\skills\backgrounds\sellsword_background.nut
     // context: sellsword_background.o.create.m.BackgroundDescription
     {
         en = "Sellswords are expensive, but a life of warfare has forged them into skilled fighters."
-        ru = ""
+        ru = "Наёмники дороги, но жизнь, полная войны, выковала из них умелых бойцов."
     }
     // context: sellsword_background.o.create.m.GoodEnding
     {
         en = "%name% the sellsword left the %companyname% and started %their% own mercenary company. As far as you know, it's a very successful venture and %they% often buddies up with the men of the %companyname% to work together."
-        ru = ""
+        ru = "Наёмник %name% покинул %companyname% и основал собственный наёмный отряд. Насколько вам известно, дело идёт весьма успешно, и он часто объединяется с людьми из %companyname%, чтобы работать вместе."
     }
     // context: sellsword_background.o.create.m.BadEnding
     {
         en = "%name% left the %companyname% and started %their% own competing company. The two companies clashed on opposite sides of a battle between nobles. The sellsword died when a mercenary from the %companyname% stove %their% head in with a hedge knight's helmet."
-        ru = ""
+        ru = "%name% покинул %companyname% и основал собственный конкурирующий отряд. Два отряда сошлись на противоположных сторонах в битве между знатными домами. Наёмник погиб, когда боец из %companyname% проломил ему голову шлемом безземельного рыцаря."
     }
     // context: sellsword_background.o.onBuildDescription
     {
         en = "{%fullname%'s worked as a sellsword since %their% father handed down %their% equipment. | %fullname% can't remember a time when %they% wasn't a sword for hire. | As a mercenary, %fullname% has never had to look long for work. | The literate talk about letting loose the dogs of war. %fullname% is one such hound. | In war, there is death and profit. %fullname% causes the former to earn the latter. | There has never been a better time for mercenaries like %name% to earn a crown or two. | After %their% %partner% ran off with %their% children, an angry %name% made a steady career as a nasty sellsword. | A decade ago %name% lost everything in a fire. %They're% been working as a sellsword ever since. | %name% always had the mind for violence and has pursued a long career as a sellsword. | Once dirt poor, %name% has earned a very tidy sum over the years as a sellsword. | %fullname% prefers to keep for %themselves% whence she came, but %their% reputation as a sword for hire speaks for itself.} {Well experienced, %they% has traveled in the company of many outfits in %their% time. | Military campaigns are but notches in %their% belt. | From work as a lord's bodyguard to being an enforcer for a skeevy merchant, %name% has seen it all. | %They% once made a living off slaying the wild beasts that encroach on human settlements. | With a grim grin, %they% boasts %they% has slain all manner of living creatures. | Through plenty of use, the mercenary has learned a thing or two about weapons you didn't even know existed. | The sellsword is counting how many %they% has slain to this day and %they% appears to not be stopping any time soon. | With a sword and shield in hand, the mercenary appears to do what %they% does best for a living.} {The %person% is no stranger to the fields of battle. | The %person% is no stranger to the cruelties of war. | %They% is used to the harsh realities of mercenary life. | %They% is said to be a reliable cog in any shield wall. | Some say %they% can hold a battle line as well as an oak tree. | Rumors abound that the %person% enjoys the sight of blood. | Without shame, %they% takes an uneasy pleasure in the misery of others on the battlefield. | Strangely, %they% seldom joins others around the campfire, instead keeping to %themselves%. | The %person% loves to tell a good tale about how %they% killed this thing or that. | Given a chance, the %person% is quick to showcase a wide variety of fighting styles.} {As long as you have the coin, %name% is yours to command. | A true mercenary, %name% will fight anyone for the right price. | Displaying some fine sword skills, %name% says %they% can run any man through. | With but a hint of a nod, %name% agrees to join you if you have the crowns. | Excited for an opportunity to earn coin, %name% knocks %their% mug on the table.}"
-        ru = ""
+        ru = "{%fullname% ходит в наёмниках с тех пор, как отец передал ему своё снаряжение. | %fullname% не помнит времени, когда не был наёмным клинком. | Как наёмник, %fullname% никогда подолгу не искал работу. | Грамотеи любят рассуждать о том, как спускают с цепи псов войны. %fullname% — одна из таких гончих. | На войне есть смерть и прибыль. %fullname% причиняет первую, чтобы заработать вторую. | Для таких наёмников, как %name%, ещё никогда не было лучшего времени, чтобы заработать пару крон. | После того как %partner% сбежал с детьми, разгневанный %name% сделал себе прочную карьеру злобного наёмника. | Десять лет назад %name% потерял всё в пожаре. С тех пор он работает наёмником. | %name% всегда тяготел к насилию и сделал долгую карьеру наёмника. | Некогда нищий, %name% за годы наёмной службы сколотил весьма кругленькую сумму. | %fullname% предпочитает не распространяться о своём прошлом, но слава наёмного клинка говорит сама за себя.} {Будучи опытным бойцом, он успел походить с множеством самых разных отрядов. | Военные походы для него — лишь зарубки на ремне. | От службы телохранителем лорда до вышибалы при скользком купце — %name% повидал всё. | Однажды он зарабатывал на жизнь, истребляя диких зверей, что нападают на людские поселения. | С мрачной усмешкой он хвастается, что убивал всяких живых тварей. | На деле наёмник узнал кое-что об оружии, о существовании которого вы даже не подозревали. | Наёмник ведёт счёт тем, кого убил по сей день, и, похоже, останавливаться в ближайшее время не собирается. | С мечом и щитом в руках наёмник, похоже, занимается тем, что умеет лучше всего.} {Этот человек не новичок на полях сражений. | Этот человек не новичок в жестокостях войны. | Он привык к суровым реалиям наёмной жизни. | Говорят, он надёжное звено в любой стене щитов. | Некоторые говорят, что он держит боевую линию не хуже дуба. | Ходят слухи, что этот человек любит вид крови. | Без стыда он находит тревожное удовольствие в страданиях других на поле боя. | Как ни странно, он редко присоединяется к остальным у костра, предпочитая держаться особняком. | Этот человек любит рассказать славную историю о том, как убил то или это. | При случае этот человек не прочь продемонстрировать самые разные стили боя.} {Пока у вас есть монета, %name% в вашем распоряжении. | Истинный наёмник, %name% будет сражаться с кем угодно за подходящую цену. | Показав недурное владение мечом, %name% говорит, что проткнёт любого. | Лишь с лёгким кивком %name% соглашается присоединиться, если у вас найдутся кроны. | Обрадовавшись возможности заработать, %name% стучит кружкой по столу.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\servant_background.nut
     // context: servant_background.o.create.m.BackgroundDescription
     {
         en = "Servants are not used to hard labour, but do have good knowledge of more mundane activities."
-        ru = ""
+        ru = "Слуги не привыкли к тяжёлому труду, зато хорошо знают повседневные обязанности."
     }
     // context: servant_background.o.create.m.GoodEnding
     {
         en = "As it turns out, %name% the servant had been stowing away every last crown he had earned with the %companyname%. When he had enough, he retired and bought himself some land and slowly worked his way up the social ladder. He died in a comfortable bed, surrounded by friends, family, and loyal servants."
-        ru = ""
+        ru = "Как оказалось, слуга %name% откладывал до последней кроны всё, что заработал в %companyname%. Когда сумма набралась, он вышел в отставку, купил себе землю и неспешно взбирался по общественной лестнице. Он умер в уютной постели в окружении друзей, семьи и преданных слуг."
     }
     // context: servant_background.o.create.m.BadEnding
     {
         en = "%name% the servant grew tired of the sellsword life and left the company. He returned to serving nobility. When raiders attacked his liege's castle, the nobleman pushed the servant out the door with only a kitchen knife to defend himself with. He was found headless in a pile of broken chairs, a few dead raiders littered around him."
-        ru = ""
+        ru = "Слуга %name% устал от жизни наёмника и оставил отряд. Он вернулся к службе у знати. Когда налётчики напали на замок его сеньора, дворянин вытолкнул слугу за дверь с одним лишь кухонным ножом для защиты. Его нашли без головы в груде сломанных стульев, а вокруг лежало несколько мёртвых налётчиков."
     }
     // context: servant_background.o.setGender.m.Name
     {
         en = "Housemaid"
-        ru = ""
+        ru = "Горничная"
     }
     // context: servant_background.o.setGender.m.BackgroundDescription
     {
         en = "Housemaids are not used to hard labour, but do have good knowledge of more mundane activities."
-        ru = ""
+        ru = "Горничные не привыкли к тяжёлому труду, зато хорошо знают повседневные обязанности."
     }
     // context: servant_background.o.setGender.m.GoodEnding
     {
         en = "As it turns out, %name% the housemaids had been stowing away every last crown she had earned with the %companyname%. When she had enough, she retired and bought herself some land and slowly worked her way up the social ladder. She died in a comfortable bed, surrounded by friends, family, and loyal servants."
-        ru = ""
+        ru = "Как оказалось, горничная %name% откладывала до последней кроны всё, что заработала в %companyname%. Когда сумма набралась, она вышла в отставку, купила себе землю и неспешно взбиралась по общественной лестнице. Она умерла в уютной постели в окружении друзей, семьи и преданных слуг."
     }
     // context: servant_background.o.setGender.m.BadEnding
     {
         en = "%name% the servant grew tired of the sellsword life and left the company. She returned to serving nobility. When raiders attacked her liege's castle, the nobleman pushed the housemaid out the door with only a kitchen knife to defend herself with. She was found headless in a pile of broken chairs, a few dead raiders littered around her."
-        ru = ""
+        ru = "Горничная %name% устала от жизни наёмницы и оставила отряд. Она вернулась к службе у знати. Когда налётчики напали на замок её сеньора, дворянин вытолкнул горничную за дверь с одним лишь кухонным ножом для защиты. Её нашли без головы в груде сломанных стульев, а вокруг лежало несколько мёртвых налётчиков."
     }
     // context: servant_background.o.onBuildDescription
     {
         en = "{Life is difficult. Moreso for some than others. | Some women can fall from grace. Other women have nowhere to fall to, having been born already on the ground. | If life is a throw of dice, maybe some are fools to be women rather than mice.} %name% {was a servant to a decadent lord. | served an abusive family where the kids played with fire. | was kidnapped by brigands and forced to serve their every. Last. Need. | worked feverishly for mad men who looked far too long at the stars.}  She rarely made a mistake about her place in the world. One day, though, her masters {beat her unconscious. When she awoke, she did so in the bed of a benevolent doctor who refused to return her to her 'employers'. Instead, %name% was free to go and her masters were told she had died. | set her free, no questions asked. Not one to dally on ceremony, %name% left in earnest. | invited her to a party. Believing she was a guest, she showed up in her finest attire - a shirt with hemmed sleeves and a billowy dress that hid her skeletal frame well. Unfortunately, she was but a show for the party - they gave her a wooden shield and sword, threw her into an arena with a wild boar, and took bets as they watched the horrific spectacle. She barely escaped the 'festivities'.} {%name% has since sworn to never 'serve' someone again. | The woman, though now free of her duties, still bears a great deal of humiliation and pain from her long, hard life.}"
-        ru = ""
+        ru = "{Жизнь трудна. Для одних больше, чем для других. | Одни женщины могут пасть с высоты. Другим падать некуда — они родились уже на дне. | Если жизнь — бросок костей, то, может, некоторые дуры уже потому, что родились женщинами, а не мышами.} %name% {была служанкой у развратного лорда. | служила в жестокой семье, где дети играли с огнём. | была похищена разбойниками и вынуждена была исполнять каждую. Последнюю. Прихоть. | работала как одержимая на безумцев, слишком долго глядевших на звёзды.} Она редко ошибалась насчёт своего места в мире. Но однажды её хозяева {избили её до беспамятства. Очнулась она в постели добросердечного врача, который отказался возвращать её 'нанимателям'. Вместо этого %name% вышла на свободу, а хозяевам сказали, что она умерла. | отпустили её на свободу без лишних вопросов. Не любившая церемониться, %name% поспешно ушла. | пригласили её на праздник. Поверив, что она гостья, она явилась в лучшем наряде — рубахе с подшитыми рукавами и пышном платье, хорошо скрывавшем её худобу. К несчастью, она была лишь забавой для гостей: ей дали деревянные щит и меч, бросили на арену к дикому кабану и стали делать ставки, глядя на это ужасное зрелище. Она едва сбежала с 'торжества'.} {%name% с тех пор поклялась больше никогда никому не 'служить'. | Эта женщина, хоть и свободна теперь от обязанностей, всё ещё несёт в себе много унижения и боли от долгой и тяжёлой жизни.}"
     }
     // context: servant_background.o.onBuildDescription
     {
         en = "{Life is difficult. Moreso for some than others. | Some men can fall from grace. Other men have nowhere to fall to, having been born already on the ground. | If life is a throw of dice, maybe some are fools to be men rather than mice.} %name% {was a servant to a decadent lord. | served an abusive family where the kids played with fire. | was kidnapped by brigands and forced to serve their every. Last. Need. | worked feverishly for mad men who looked far too long at the stars.}  He rarely made a mistake about his place in the world. One day, though, his masters {beat him unconscious. When he awoke, he did so in the bed of a benevolent doctor who refused to return him to his 'employers'. Instead, %name% was free to go and his masters were told he had died. | set him free, no questions asked. Not one to dally on ceremony, %name% left in earnest. | invited him to a party. Believing he was a guest, he showed up in his finest attire - a shirt with hemmed sleeves and a billowy set of pantaloons that hid his skeletal frame well. Unfortunately, he was but a show for the party - they gave him a wooden shield and sword, threw him into an arena with a wild boar, and took bets as they watched the horrific spectacle. He barely escaped the 'festivities'.} {%name% has since sworn to never 'serve' someone again. | The man, though now free of his duties, still bears a great deal of humiliation and pain from his long, hard life.}"
-        ru = ""
+        ru = "{Жизнь трудна. Для одних больше, чем для других. | Одни мужчины могут пасть с высоты. Другим падать некуда — они родились уже на дне. | Если жизнь — бросок костей, то, может, некоторые дураки уже потому, что родились мужчинами, а не мышами.} %name% {был слугой у развратного лорда. | служил в жестокой семье, где дети играли с огнём. | был похищен разбойниками и вынужден был исполнять каждую. Последнюю. Прихоть. | работал как одержимый на безумцев, слишком долго глядевших на звёзды.} Он редко ошибался насчёт своего места в мире. Но однажды его хозяева {избили его до беспамятства. Очнулся он в постели добросердечного врача, который отказался возвращать его 'нанимателям'. Вместо этого %name% вышел на свободу, а хозяевам сказали, что он умер. | отпустили его на свободу без лишних вопросов. Не любивший церемониться, %name% поспешно ушёл. | пригласили его на праздник. Поверив, что он гость, он явился в лучшем наряде — рубахе с подшитыми рукавами и пышных штанах-буффах, хорошо скрывавших его худобу. К несчастью, он был лишь забавой для гостей: ему дали деревянные щит и меч, бросили на арену к дикому кабану и стали делать ставки, глядя на это ужасное зрелище. Он едва сбежал с 'торжества'.} {%name% с тех пор поклялся больше никогда никому не 'служить'. | Этот мужчина, хоть и свободен теперь от обязанностей, всё ещё несёт в себе много унижения и боли от долгой и тяжёлой жизни.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\servant_southern_background.nut
     // context: servant_southern_background.o.onBuildDescription
     {
         en = "{Life is difficult. Moreso for some than others. | Some %people% can fall from grace. Other %people% have nowhere to fall to, having been born already on the ground. | If life is a throw of dice, maybe some are fools to be %people% rather than mice.} %name% {was a servant to a decadent vizier. | served an abusive family where the kids played with fire. | was kidnapped by nomads and forced to serve their every. Last. Need. | worked feverishly for mad men who looked far too long at the stars.}  %They% rarely made a mistake about %their% place in the world. One day, though, %their% masters {beat %their% unconscious. When %they% awoke, %they% did so in the bed of a benevolent doctor who refused to return %their% to %their% 'employers'. Instead, %name% was free to go and %their% masters were told %they% had died. | set %them% free, no questions asked. Not one to dally on ceremony, %name% left in earnest. | invited %them% to a party. Believing %they% was a guest, %they% showed up in %their% finest attire - a shirt with hemmed sleeves and a billowy dress that hid her skeletal frame well. Unfortunately, %they% was but a show for the party - they gave %them% a wooden shield and sword, threw %them% into an arena with a wild hyena, and took bets as they watched the horrific spectacle. %They% barely escaped the 'festivities'.} {%name% has since sworn to never 'serve' someone again. | The %person%, though now free of %their% duties, still bears a great deal of humiliation and pain from her long, hard life.}"
-        ru = ""
+        ru = "{Жизнь трудна. Для одних больше, чем для других. | Одни могут пасть с высоты. Другим падать некуда — они родились уже на дне. | Если жизнь — бросок костей, то, может, некоторые глупцы уже потому, что родились людьми, а не мышами.} %name% {был слугой у развратного визиря. | служил в жестокой семье, где дети играли с огнём. | был похищен кочевниками и вынужден был исполнять каждую. Последнюю. Прихоть. | работал как одержимый на безумцев, слишком долго глядевших на звёзды.} Он редко ошибался насчёт своего места в мире. Но однажды его хозяева {избили его до беспамятства. Очнулся он в постели добросердечного врача, который отказался возвращать его 'нанимателям'. Вместо этого %name% вышел на свободу, а хозяевам сказали, что он умер. | отпустили его на свободу без лишних вопросов. Не любивший церемониться, %name% поспешно ушёл. | пригласили его на праздник. Поверив, что он гость, он явился в лучшем наряде — рубахе с подшитыми рукавами и пышном одеянии, хорошо скрывавшем его худобу. К несчастью, он был лишь забавой для гостей: ему дали деревянные щит и меч, бросили на арену к дикой гиене и стали делать ставки, глядя на это ужасное зрелище. Он едва сбежал с 'торжества'.} {%name% с тех пор поклялся больше никогда никому не 'служить'. | Этот человек, хоть и свободен теперь от обязанностей, всё ещё несёт в себе много унижения и боли от долгой и тяжёлой жизни.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\shepherd_background.nut
     // context: shepherd_background.o.create.m.BackgroundDescription
     {
         en = "Shepherds are used to physical labor and known to keep the occasional wolf at bay with a sling."
-        ru = ""
+        ru = "Пастухи привычны к физическому труду и славятся тем, что при случае отгоняют волка пращой."
     }
     // context: shepherd_background.o.create.m.GoodEnding
     {
         en = "It was unusual that a shepherd such as %name% ever found %their% way into a company of sellswords, but %they% did prove himself an able warrior. With injuries mounting, %they% eventually retired, returning to a meadow, staff in hand, and herding sheep until %their% final, peaceful days."
-        ru = ""
+        ru = "Странно было, что такой пастух, как %name%, вообще нашёл дорогу в отряд наёмников, но он и впрямь показал себя умелым воином. Когда раны начали накапливаться, он в конце концов вышел в отставку и вернулся на луг с посохом в руке пасти овец до конца своих мирных дней."
     }
     // context: shepherd_background.o.create.m.BadEnding
     {
         en = "You'd think a shepherd would have no place in the company of sellsword and, eventually, %name% agreed. %They% left the %companyname% not long after you and last you heard %they% was back to tending his sheep. While most men left the company in poor spirits, %name%'s injuries did not bring down %their% docile lifestyle of staring at fluffy white critters about as dangerous as a bad dream."
-        ru = ""
+        ru = "Казалось бы, пастуху нечего делать в отряде наёмников, и в конце концов %name% с этим согласился. Он покинул %companyname% вскоре после вас, и последнее, что вы слышали, — он снова пасёт своих овец. Хотя большинство людей уходили из отряда в унынии, его раны не испортили кроткого уклада жизни — глазеть на пушистых белых созданий, опасных не больше, чем дурной сон."
     }
     // context: shepherd_background.o.create.m.Titles
     {
         en = "the Shepherd"
-        ru = ""
+        ru = "Пастух"
     }
     // context: shepherd_background.o.create.m.Titles
     {
         en = "the Humble"
-        ru = ""
+        ru = "Смиренный"
     }
     // context: shepherd_background.o.create.m.Titles
     {
         en = "the Peaceful"
-        ru = ""
+        ru = "Миролюбивый"
     }
     // context: shepherd_background.o.create.m.Titles
     {
         en = "the Goatman"
-        ru = ""
+        ru = "Козопас"
     }
     // context: shepherd_background.o.create.m.Titles
     {
         en = "Hoofmind"
-        ru = ""
+        ru = "Копытоум"
     }
     // context: shepherd_background.o.create.m.Titles
     {
         en = "the Sheep"
-        ru = ""
+        ru = "Овца"
     }
     // context: shepherd_background.o.onBuildDescription
     {
         en = "{%name% was just a simple shepherd from a simple town, spending many years tending to %their% flock. | A lovely place like %townname% deserved a lovely shepherd like %name%. | %name% inherited %their% flock the same day %they% buried %their% father. | As a child, %name% stumbled upon a dead shepherd and the listless flock beside %them%. The %child% took up the shepherd's staff and continued %their% work for many years. | More colorblind than a dog, %name% always enjoyed the company of color-friendly sheep. | When %name% fell from a tower, a flock of sheep broke %their% fall. %They% vowed to repay their sacrifice by being the safest shepherd in the land. | %name% found profit in bandying sheep about from one town to the next, selling their coats to tailors and skins to tanners. | Tending sheep was the easiest job %name% could find. | As harmless as the sheep %they% tends, %name% took to shepherding to find peace in the cruel world. | Never one to find good company amongst humans, %name% preferred the somber sapience of sheep. | Bullied as a child, %name% found peace in tending flocks of sheep. | The playfully obedient sheep of %name%'s life gave %them% the peace and calm from an otherwise rough upbringing. | Once mistaken for a {prophet | new messiah}, %name% escaped the {religious hordes | angry inquisitors} by disappearing into the vocation of shepherding. | Watching {sheep | white blobs of wool} munch on grass all day sounds boring, but to %name% it was bliss. | Enthralled by a sheep herding competition, %name% took to shepherding as a surprisingly competitive vocation. | Always a soft, kind %child%, shepherding just made sense to the likes of %name%. | Escaping %their% abusive {mother | father | sisters | brothers | uncle | aunt}, %name% took the tranquility of being a shepherd.} {Mixed up in a religious conflict between gods followers and cultists, %their% flock suffered the wrath of those looking for both scapegoats and sacrifices. | Once fending off {brigands | wolves} with %their% walking stick, the shepherd wondered if maybe %they% was more physically capable than %they% once thought. | As time passed, the %person% felt {as though %their% vocation had passed %them% by. | like %their% heart just wasn't in it anymore.} {%They% mournfully retired | %They% hung up %their% shepherding stick} and sought out other work. | Feeling as though %they% was seeing the world's beauty but not experiencing it in full, the %person% decided to abandon shepherding. | When hulking, furry beasts slaughtered %their% flock, the shepherd was left looking for vengeance. | Sadly, the %person%'s sole companion, a shepherding dog, was killed by {brigands | orcs | wolves}, leaving the peaceful %person% looking for revenge. | Caught in a loan shark's schemes, though, the shepherd suddenly needed more coin than %their% flock of sheep could ever provide. | However, the loneliness of %their% life finally got the shepherd. | But long days and nights by %themselves% wore on the shepherd as they would any %person%. | But %they% could not escape the expectations %their% father expected of %them%, and one day put down %their% walking stick to seek out a more demanding vocation. | But one day, textiling while tending, %they% led every last sheep over a cliff. | But on a rainy afternoon %they% took one baaa too many: %they% had to do something beyond just staring at sheep all day. | One morning %they% awoke covered in sheep's blood, entrails, and bloody, entrails-laden wool. Wolves howled merrily in the distance. As it turned out, %they% had counted one too many sheep that night. | Unfortunately, rumors of what %they% did in the privacy of %their% flock were too embarrassing to face and %they% had to flee to greener, more accepting pastures. | Sadly, brigands drunk on violence stumbled upon %their% flock. Bessie, Little Ada, and even the newborn Goatsieg were bloodily dispatched.} {While stopping into town to think things over, %name% stumbled upon a call for mercenaries. With nothing to lose, %they% is ready to sign up. | The land had no place for a peaceful shepherd. It was time to move on to a new life. | A tiny, blood-rusted bell clings below %name%' neck. It is a relic of another life, and perhaps the sign of a new one. | %They% swears to still hear the bleating of %their% flock. For some reason, this does not inspire much confidence in %their% fighting skills. | Although peaceful as could be, without a flock the %person% is lost. | While hardly a fighter, the %person% knows how to keep a tight formation. | %name% knows the stars surprisingly well and can locate a sound in the darkness like a blind dog sniffing a treat. | Walking so much has given %name% sturdy legs, but the most combat experience %they% has is with a stick. | The world doesn't usually turn to shepherds in its time of need, but this is one very needy world at the moment. | Staring at the shepherd, you wonder just how bad things have gotten for such a %person% to be standing where %they% is. | %name% carries almost all weapons like they're walking sticks, and %they% has a bad habit of whacking the legs of others to move them along. | %name%'s humility is a welcome respite from the usual gungho brethren that become sellswords. | %name% looks like %they% wouldn't hurt a fly, but with good training you can see to it that %they%'ll hurt a lot more than that. | %name% doesn't carry the murderous conviction of other sellswords, but like any %person% %they% can be trained up in all the right ways. | Some of the %companyname%'s men are little better than sheep. Maybe %name% has a place here after all.}"
-        ru = ""
+        ru = "{%name% был простым пастухом из простого городка и много лет ухаживал за своим стадом. | Такому милому месту, как %townname%, был нужен такой милый пастух, как %name%. | %name% унаследовал своё стадо в тот самый день, когда похоронил отца. | Ребёнком %name% наткнулся на мёртвого пастуха и понурое стадо рядом с ним. Мальчик подобрал пастуший посох и продолжал его дело много лет. | Слепой на цвета почище собаки, %name% всегда любил общество овец, равнодушных к оттенкам. | Когда %name% упал с башни, стадо овец смягчило его падение. Он поклялся отплатить за их жертву, став самым заботливым пастухом в округе. | %name% нашёл прибыль в том, чтобы гонять овец из города в город, продавая их шерсть портным, а шкуры кожевенникам. | Пасти овец было самым простым занятием, какое сумел найти %name%. | Безобидный, как овцы, которых он пасёт, %name% занялся пастушеством, чтобы обрести покой в жестоком мире. | Никогда не находивший хорошей компании среди людей, %name% предпочитал сумрачную премудрость овец. | Травимый в детстве, %name% обрёл покой, ухаживая за овечьими стадами. | Игриво послушные овцы, окружавшие %name%, дарили ему покой и умиротворение после и без того сурового детства. | Однажды его приняли за {пророка | нового мессию}, и %name% спасся от {религиозных орд | разгневанных инквизиторов}, растворившись в ремесле пастуха. | Смотреть, как {овцы | белые комья шерсти} весь день жуют траву, скучно, но для %name% это было блаженство. | Восхищённый состязанием по пастьбе овец, %name% занялся пастушеством как удивительно азартным ремеслом. | Всегда мягкий и добрый, %name% просто идеально подходил для пастушества. | Сбежав от жестокой {матери | отца | сестёр | братьев | дяди | тёти}, %name% обрёл тишину в жизни пастуха.} {Оказавшись втянутым в религиозный конфликт между почитателями богов и культистами, его стадо пострадало от гнева тех, кто искал и козлов отпущения, и жертв. | Однажды отогнав {разбойников | волков} своим посохом, пастух задумался: а не крепче ли он телом, чем сам о себе думал? | Шло время, и этот человек чувствовал, что {его ремесло его переросло. | душа к нему больше не лежит.} {%Он с горечью оставил дело | Он повесил свой пастуший посох на гвоздь} и отправился искать другую работу. | Чувствуя, что видит красоту мира, но не переживает её сполна, этот человек решил оставить пастушество. | Когда огромные мохнатые твари перебили его стадо, пастух остался с одной лишь жаждой мести. | К несчастью, единственного спутника этого человека, пастушьего пса, убили {разбойники | орки | волки}, и миролюбивый пастух остался искать расплаты. | Но, угодив в сети ростовщика, пастух внезапно стал нуждаться в большем количестве крон, чем могло принести когда-либо его овечье стадо. | Однако одиночество в конце концов доконало пастуха. | Но долгие дни и ночи в одиночестве изматывали пастуха, как измотали бы любого. | Но он не мог избежать надежд, которые возлагал на него отец, и однажды отложил посох, чтобы найти ремесло потяжелее. | Но однажды, за ткачеством во время выпаса, он увёл всех овец до единой с обрыва. | Но одним дождливым днём он услышал на одно 'бе-е' больше, чем следовало: пора было заняться чем-то помимо целодневного разглядывания овец. | Однажды утром он проснулся в овечьей крови, потрохах и пропитанной кровью и внутренностями шерсти. Вдалеке весело выли волки. Как оказалось, в ту ночь он насчитал на одну овцу больше, чем следовало. | К несчастью, слухи о том, что он делал наедине со своим стадом, были слишком постыдными, и ему пришлось бежать туда, где пастбища зеленее и люди терпимее. | К несчастью, разбойники, пьяные от насилия, наткнулись на его стадо. Бесси, Маленькую Аду и даже новорождённого Коззига жестоко прикончили.} {Заглянув в город, чтобы всё обдумать, %name% наткнулся на клич о найме наёмников. Терять ему нечего, и он готов записаться. | В этих краях не нашлось места мирному пастуху. Пришло время начать новую жизнь. | У %name% на шее висит крошечный колокольчик, проржавевший от крови. Это реликвия другой жизни и, быть может, знак новой. | Он клянётся, что до сих пор слышит блеяние своего стада. Почему-то это не внушает большой уверенности в его боевых навыках. | Хоть он и миролюбив, как только возможно, без стада этот человек пропадёт. | Хотя из него едва ли выйдет боец, этот человек умеет держать плотный строй. | %name% на удивление хорошо знает звёзды и умеет определить источник звука в темноте, как слепой пёс, вынюхивающий лакомство. | %name% исходил немало дорог, и ноги у него окрепли, но главный его боевой опыт — это палка. | Мир обычно не обращается к пастухам в час нужды, но сейчас этот мир нуждается в помощи как никогда. | Глядя на пастуха, вы думаете: до чего же всё плохо, если такой человек оказался там, где он сейчас. | %name% держит почти любое оружие, как палку для ходьбы, и имеет скверную привычку бить других по ногам, чтобы те шли быстрее. | %name% скромен, и это приятная передышка после обычных рьяных сорвиголов, что подаются в наёмники. | %name% выглядит так, будто и мухи не обидит, но при хорошей выучке вы позаботитесь о том, чтобы он причинял куда больше вреда. | %name% не несёт в себе убийственной одержимости других наёмников, но, как всякий человек, его можно обучить всему нужному. | Некоторые люди в %companyname% немногим лучше овец. Может, %name% здесь всё-таки не лишний.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\shepherd_southern_background.nut
     // context: shepherd_southern_background.o.onBuildDescription
     {
         en = "{%name% was just a simple shepherd from a simple town, spending many years tending to %their% flock. | A lovely place like %townname% deserved a lovely shepherd like %name%. | %name% inherited %their% flock the same day %they% buried %their% father. | As a child, %name% stumbled upon a dead shepherd and the listless flock beside %them%. The %child% took up the shepherd's staff and continued %their% work for many years. | More colorblind than a dog, %name% always enjoyed the company of color-friendly sheep. | When %name% fell from a tower, a flock of sheep broke %their% fall. %They% vowed to repay their sacrifice by being the safest shepherd in the land. | %name% found profit in bandying sheep about from one town to the next, selling their coats to tailors and skins to tanners. | Tending sheep was the easiest job %name% could find. | As harmless as the sheep %they% tends, %name% took to shepherding to find peace in the cruel world. | Never one to find good company amongst humans, %name% preferred the somber sapience of sheep. | Bullied as a child, %name% found peace in tending flocks of sheep. | The playfully obedient sheep of %name%'s life gave %them% the peace and calm from an otherwise rough upbringing. | Once mistaken for a {prophet | new messiah}, %name% escaped the {religious hordes | angry inquisitors} by disappearing into the vocation of shepherding. | Watching {sheep | white blobs of wool} munch on grass all day sounds boring, but to %name% it was bliss. | Enthralled by a sheep herding competition, %name% took to shepherding as a surprisingly competitive vocation. | Always a soft, kind %child%, shepherding just made sense to the likes of %name%. | Escaping %their% abusive {mother | father | sisters | brothers | uncle | aunt}, %name% took the tranquility of being a shepherd.} {Mixed up in a religious conflict between gods followers and cultists, %their% flock suffered the wrath of those looking for both scapegoats and sacrifices. | Once fending off {nomads | hyenas} with %their% walking stick, the shepherd wondered if maybe %they% was more physically capable than %they% once thought. | As time passed, the %person% felt {as though %their% vocation had passed %them% by. | like %their% heart just wasn't in it anymore.} {%They% mournfully retired | %They% hung up %their% shepherding stick} and sought out other work. | Feeling as though %they% was seeing the world's beauty but not experiencing it in full, the %person% decided to abandon shepherding. | When hulking, furry beasts slaughtered %their% flock, the shepherd was left looking for vengeance. | Sadly, the %person%'s sole companion, a shepherding dog, was killed by {nomads | orcs | hyenas}, leaving the peaceful %person% looking for revenge. | Caught in a loan shark's schemes, though, the shepherd suddenly needed more coin than %their% flock of sheep could ever provide. | However, the loneliness of %their% life finally got the shepherd. | But long days and nights by %themselves% wore on the shepherd as they would any %person%. | But %they% could not escape the expectations %their% father expected of %them%, and one day put down %their% walking stick to seek out a more demanding vocation. | But one day, textiling while tending, %they% led every last sheep over a cliff. | But on a rainy afternoon %they% took one baaa too many: %they% had to do something beyond just staring at sheep all day. | Unfortunately, rumors of what %they% did in the privacy of %their% flock were too embarrassing to face and %they% had to flee to greener, more accepting pastures. | Sadly, nomads drunk on violence stumbled upon %their% flock. Bessie, Little Ada, and even the newborn Goatsieg were bloodily dispatched.} {While stopping into town to think things over, %name% stumbled upon a call for mercenaries. With nothing to lose, %they% is ready to sign up. | The land had no place for a peaceful shepherd. It was time to move on to a new life. | A tiny, blood-rusted bell clings below %name%' neck. It is a relic of another life, and perhaps the sign of a new one. | %They% swears to still hear the bleating of %their% flock. For some reason, this does not inspire much confidence in %their% fighting skills. | Although peaceful as could be, without a flock the %person% is lost. | While hardly a fighter, the %person% knows how to keep a tight formation. | %name% knows the stars surprisingly well and can locate a sound in the darkness like a blind dog sniffing a treat. | Walking so much has given %name% sturdy legs, but the most combat experience %they% has is with a stick. | The world doesn't usually turn to shepherds in its time of need, but this is one very needy world at the moment. | Staring at the shepherd, you wonder just how bad things have gotten for such a %person% to be standing where %they% is. | %name% carries almost all weapons like they're walking sticks, and %they% has a bad habit of whacking the legs of others to move them along. | %name%'s humility is a welcome respite from the usual gungho brethren that become sellswords. | %name% looks like %they% wouldn't hurt a fly, but with good training you can see to it that %they%'ll hurt a lot more than that. | %name% doesn't carry the murderous conviction of other sellswords, but like any %person% %they% can be trained up in all the right ways. | Some of the %companyname%'s men are little better than sheep. Maybe %name% has a place here after all.}"
-        ru = ""
+        ru = "{%name% был просто пастухом из простого городка и долгие годы пас своё стадо. | Такому милому месту, как %townname%, полагался такой же милый пастух, как %name%. | %name% унаследовал своё стадо в тот самый день, когда похоронил отца. | В детстве %name% наткнулся на мёртвого пастуха и лежавшее рядом безучастное стадо. Ребёнок поднял пастуший посох и продолжил его труд на долгие годы. | Будучи дальтоником почище любой собаки, %name% всегда наслаждался обществом овец, которым цвет не важен. | Когда %name% упал с башни, стадо овец смягчило его падение. Он поклялся отплатить за их жертву, став самым осторожным пастухом на свете. | %name% нашёл выгоду в том, чтобы перегонять овец из города в город, продавая их шерсть портным, а шкуры кожевникам. | Пастьба овец была самой лёгкой работой, какую %name% мог найти. | Столь же безобидный, как овцы, которых он пас, %name% занялся пастушеством в поисках покоя в жестоком мире. | Не находя хорошей компании среди людей, %name% предпочитал сумрачную мудрость овец. | Травимый в детстве, %name% находил покой в пастьбе овечьих стад. | Овцы, игриво послушные, дарили %name% покой и утешение, которых недоставало в остальном суровом детстве. | Однажды %name% приняли за {пророка | нового мессию}, и он сбежал от {религиозных орд | разъярённых инквизиторов}, растворившись в пастушеском ремесле. | Смотреть, как {овцы | белые комья шерсти} весь день жуют траву, звучит скучно, но для %name% это было блаженство. | Заворожённый состязанием пастухов, %name% увлёкся пастьбой овец как неожиданно азартным ремеслом. | Будучи всегда мягким и добрым ребёнком, %name% просто не видел иного пути, кроме пастьбы. | Спасаясь от жестокого обращения {матери | отца | сестёр | братьев | дяди | тёти}, %name% обрёл умиротворение в жизни пастуха.} {Втянутый в религиозный конфликт между последователями богов и культистами, пастух лишился стада, пострадавшего от гнева тех, кто искал и козлов отпущения, и жертв. | Однажды отбившись посохом от {кочевников | гиен}, пастух задумался: а что, если он физически способнее, чем сам о себе думал? | Шло время, и пастух чувствовал, {что его призвание осталось в прошлом. | что душа к этому больше не лежит.} {Он с горечью отошёл от дел | Он повесил пастуший посох на гвоздь} и отправился искать другую работу. | Чувствуя, что видит красоту мира, но не переживает её сполна, пастух решил оставить пастьбу. | Когда огромные мохнатые звери вырезали его стадо, пастух остался лишь с жаждой мести. | Увы, единственного спутника пастуха, овчарку, убили {кочевники | орки | гиены}, и миролюбивый пастух остался искать расплаты. | Но, угодив в ловушку ростовщика, пастух внезапно обнаружил, что ему нужно больше монет, чем могло принести его стадо овец. | Однако одиночество в конце концов доконало пастуха. | Но долгие дни и ночи в одиночестве изматывали пастуха, как измотали бы любого человека. | Но он не мог уйти от ожиданий, которые возлагал на него отец, и однажды отложил посох, чтобы найти ремесло потруднее. | Но однажды, задумавшись о шерсти, он согнал всех овец до последней с обрыва. | Но однажды дождливым днём он услышал лишнее 'бе-е': пора было заняться чем-то помимо целодневного разглядывания овец. | К несчастью, слухи о том, что он делал наедине со своим стадом, были слишком постыдными, чтобы с ними жить, и ему пришлось бежать на более зелёные и более понимающие пастбища. | Увы, кочевники, пьяные от насилия, наткнулись на его стадо. Бесси, Маленькую Аду и даже новорождённого Гоутсига жестоко прикончили.} {Заглянув в город, чтобы обдумать всё, %name% наткнулся на объявление о наборе наёмников. Терять ему было нечего, и он готов записаться. | В этой земле не было места мирному пастуху. Пришло время начать новую жизнь. | Крошечный колокольчик, проржавевший от крови, висит у %name% на шее. Это реликвия другой жизни, а может, знамение новой. | Он клянётся, что до сих пор слышит блеяние своего стада. Почему-то это не внушает большой уверенности в его боевых умениях. | Хоть он и миролюбив, как никто, без стада пастух потерян. | Хотя он вряд ли боец, пастух знает, как держать плотный строй. | %name% на удивление хорошо знает звёзды и умеет определить источник звука в темноте, как слепая собака, вынюхивающая лакомство. | Долгие переходы дали %name% крепкие ноги, но весь его боевой опыт — это опыт с палкой. | Мир обычно не обращается к пастухам в час нужды, но сейчас этот мир нуждается очень уж сильно. | Глядя на пастуха, вы размышляете, до чего же всё плохо, если такой человек оказался там, где он сейчас. | %name% носит почти любое оружие, как пастуший посох, и у него скверная привычка стегать по ногам других, чтобы они шли быстрее. | Скромность %name% — приятная передышка среди обычных рьяных собратьев, подавшихся в наёмники. | %name% выглядит так, будто и мухи не обидит, но при хорошей выучке вы позаботитесь о том, чтобы он вредил куда крупнее. | В %name% нет убийственной одержимости других наёмников, но, как и любого человека, его можно натаскать как надо. | Некоторые бойцы %companyname% немногим лучше овец. Может, %name% здесь всё-таки найдётся место.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\slave_background.nut
     // context: slave_background.o.create.m.BackgroundDescription
     {
         en = "The indebted are a caste of de-facto slaves in the city states, and as such are not hired, but bought, and receive no daily wage."
-        ru = ""
+        ru = "Должники — каста фактических рабов в городах-государствах: их не нанимают, а покупают, и дневного жалованья они не получают."
     }
     // context: slave_background.o.create.m.GoodEnding
     {
         en = "%name% the indebted has had a rough life and you've both contributed to that and helped alleviate it in some way. You found %them% as a slave in the south, far from family and home. You 'hired' %them% essentially for free and worked %them% as an enslaved sellsword. After you left the %companyname%, %their% name was removed from the ledger of indebted and %they% was for all intents and purposes a free %person%. %They% stayed with the company and has been rising through its ranks ever since. You stand at an odd relation to the %person%. He's never thanked you, nor has %they% expressed ill."
-        ru = ""
+        ru = "У %name%, должника, была тяжёлая жизнь: вы и сами поспособствовали её тяготам, и в чём-то помогли их облегчить. Вы нашли его рабом на юге, вдали от семьи и дома. Вы 'наняли' его, по сути, даром и использовали как порабощённого наёмника. После того как вы покинули %companyname%, его имя вычеркнули из списка должников, и он стал свободным человеком во всех отношениях. Он остался в отряде и с тех пор поднимался по его рядам. У вас с ним странные отношения. Он ни разу вас не поблагодарил, но и зла не выказал."
     }
     // context: slave_background.o.create.m.BadEnding
     {
         en = "With your retiring from the unsuccessful %companyname%, %name% the indebted from the north carried on with the company for a time. You got wind that the mercenary band ran into financial troubles and was selling off '%person% and material' to make ends meet. It seems %name%'s time with the company presumably ended sometime there, and %their% time as a slave started again."
-        ru = ""
+        ru = "После того как вы ушли из потерпевшего неудачу отряда %companyname%, %name%, должник с севера, ещё некоторое время оставался с ним. До вас дошли слухи, что наёмный отряд столкнулся с денежными трудностями и распродавал 'людей и снаряжение', чтобы свести концы с концами. По-видимому, время %name% в отряде закончилось примерно тогда же, и его жизнь рабом началась заново."
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Enslaved"
-        ru = ""
+        ru = "Порабощённый"
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Captive"
-        ru = ""
+        ru = "Пленник"
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Pale"
-        ru = ""
+        ru = "Бледный"
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Prisoner"
-        ru = ""
+        ru = "Узник"
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Kidnapped"
-        ru = ""
+        ru = "Похищенный"
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Unlucky"
-        ru = ""
+        ru = "Несчастный"
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Indebted"
-        ru = ""
+        ru = "Должник"
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Unfree"
-        ru = ""
+        ru = "Несвободный"
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Restrained"
-        ru = ""
+        ru = "Удерживаемый"
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Shackled"
-        ru = ""
+        ru = "Закованный"
     }
     // context: slave_background.o.create.m.Titles
     {
         en = "the Bound"
-        ru = ""
+        ru = "Связанный"
     }
     // context: slave_background.o.getTooltip.ret.extend().text
     {
         en = "No morale check triggered for non-indebted allies upon dying"
-        ru = ""
+        ru = "При гибели союзников, не являющихся должниками, проверка боевого духа не срабатывает"
     }
     // context: slave_background.o.getTooltip.ret.extend().text
     {
         en = "Will not take part in most events and can not be converted to a cultist"
-        ru = ""
+        ru = "Не участвует в большинстве событий и не может быть обращён в культиста"
     }
     // context: slave_background.o.onBuildDescription
     {
         en = "{You can tell %name% is a northerner simply by appearance. And %their% servitude in the south has come by way of being indebted to the Gilder whom %they% has transgressed with %their% faith in the heretical old gods. | %name% bears the features of a northerner, easily capturing the eye of passing men or women. It also happened to catch the attention of a priest who claimed the northerner was indebted to the Gilder and promptly sold the interloper into servitude. | A northerner, %name% was once a soldier sent south on patrol. Lost in the desert, %their% troop slowly dwindled until %they% was the last survivor. Manhunters caught %them% and brought %them% back from the brink, and of course sold %them% into servitude once %their% healed body was worth something. | Despite being a northerner and thus easily spotted, %name% unwisely sought the criminal life and was caught thieving pomegranates from a Vizier's garden. %they%'s lucky to have %their% head, but now serves as a commodity of labor on the slave markets.}"
-        ru = ""
+        ru = "{О том, что %name% с севера, можно понять уже по внешности. А его неволя на юге началась с долга перед Златоликим, которого он оскорбил верой в еретических старых богов. | %name% носит черты северянина, легко привлекая взгляд прохожих мужчин и женщин. А ещё эти черты привлекли внимание жреца, который объявил северянина должником Златоликого и тут же продал пришельца в неволю. | Северянин %name% когда-то был солдатом, отправленным на юг в дозор. Заблудившийся в пустыне отряд постепенно таял, пока %name% не остался последним выжившим. Охотники за головами поймали его и вернули с края смерти, а конечно же, продали в неволю, как только его залеченное тело стало чего-то стоить. | Несмотря на то что он северянин и потому легко приметен, %name% неразумно ступил на преступный путь и попался на краже гранатов из сада визиря. Ему повезло сохранить голову, но теперь он — рабочий товар на невольничьих рынках.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\slave_barbarian_background.nut
     // context: slave_barbarian_background.o.create.m.Titles
     {
         en = "the Barbarian"
-        ru = ""
+        ru = "Варвар"
     }
     // context: slave_barbarian_background.o.create.m.Titles
     {
         en = "the Northman"
-        ru = ""
+        ru = "Северянин"
     }
     // context: slave_barbarian_background.o.create.m.Titles
     {
         en = "the Unruly"
-        ru = ""
+        ru = "Непокорный"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\slave_southern_background.nut
     // context: slave_southern_background.o.create.m.GoodEnding
     {
         en = "You purchased %name% as an indebted for almost no gold and continued to pay %them% a 'slave's wage' for %their% stay as a sellsword. %They% did make %themselves% an effective fighter, no doubt believing it was better to be paid nothing and fight to stay alive than be paid nothing and give up and rot. After your departure, you heard that the %companyname% traveled south on a campaign and the indebted got a good chance to exact a fair bit of revenge on a number of enemies in %their% past. Thankfully, %they% does not consider you one such person despite having kept %them% enslaved."
-        ru = ""
+        ru = "Вы купили %name% как должника почти за бесценок и продолжали платить ему 'рабское жалованье' за службу наёмником. Он и правда стал умелым бойцом, несомненно полагая, что лучше получать ничего и сражаться за жизнь, чем получать ничего и сдаться, чтобы сгнить. После вашего ухода вы слышали, что %companyname% отправилась на юг в поход, и должник получил хорошую возможность сполна отомстить ряду врагов из своего прошлого. К счастью, вас он таким врагом не считает, несмотря на то что вы держали его в рабстве."
     }
     // context: slave_southern_background.o.create.m.BadEnding
     {
         en = "You purchased %name% as an indebted and after your retiring, %they% went on with the %companyname%. Word of the mercenary band's problems have trickled in, but nothing about the indebted's current situation. Knowing how this world works, %they% has either been put into the vanguard as fodder or perhaps even been sold off to recoup profits. Either way, the world isn't easy on a sellsword, and it isn't easy on an indebted, and the %person% is unfortunately both."
-        ru = ""
+        ru = "Вы купили %name% как должника, а после вашего ухода он остался с %companyname%. До вас доходили слухи о бедах наёмного отряда, но о нынешнем положении должника — ничего. Зная, как устроен этот мир, его либо поставили в авангард как пушечное мясо, либо, возможно, даже продали ради возмещения убытков. Так или иначе, мир неласков к наёмнику и неласков к должнику, а он — увы, и то и другое разом."
     }
     // context: slave_southern_background.o.create.m.Titles
     {
         en = "the Criminal"
-        ru = ""
+        ru = "Преступник"
     }
     // context: slave_southern_background.o.create.m.Titles
     {
         en = "the Obedient"
-        ru = ""
+        ru = "Покорный"
     }
     // context: slave_southern_background.o.onBuildDescription
     {
         en = "{Much of the southern city states float atop the expendable bodies of prisoners of war, criminals, and indebted, throngs of people who have slighted the Gilder or His followers and must 'earn' salvation through hard work. %name% is one such unfortunate soul.} {Like a shocking many, %name% was not always a hunted woman. She worked as a traveling merchant until nomads ambushed her caravan. The nomads took her to a Vizier, pretending the woman a criminal, and sold her as a hunted woman. | Spotted for her beauty, %name% was kidnapped off the streets of %randomcitystate% and sold straight to a manipulative Vizier. She does not speak much of what all happened, but there is a sense manual labor was not her sole duty. | So great the religious transgressions of her predecessors, %name% was born into an indebted family, and it is uncertain how far back into her ancestry you must go before a truly free woman would be found. | Desperate to save her family from generational debt, %name% sold herself into indentured servitude to ensure her children have a life to live for themselves. | %name% swears she is from the north, but the deserts of the south have left her darkly tanned and, frankly, you've not much reason to believe the words of a former prisoner of war no matter where she's from. | A once sea-farer, %name% spent years traveling from harbor to harbor to drive the goods of opulent merchants. Those who gave her to you stated she has a criminal past in piracy. | %name% was accused of ravishing an old man and was given the option of execution or lifelong servitude. | Caught stealing from a fruit stall, %name% was pressed into lifelong servitude. | Fornications with 'non-men' led to %name%'s submission to servitude per the rules of the city-state in which she broke the laws. It was either that or become a eunuch, and you can hardly blame her for choosing the hard labor in this case.} {The hardships of her life, rather quaintly, may serve as an excellent cast from which to mold a proper mercenary. | Her servitude no doubt made the woman formidable in appearance, though it may be hard to say where her mind is at being what is essence an indentured sellsword. | Slaves for warriors are a usual sight in the southern cities and %name% might serve as a useful, albeit enslaved, sellsword yet. | You hope %name% could make a sound sellsword, but you have the feeling her primary allegiance is to that which any woman wishes to taste: freedom.}"
-        ru = ""
+        ru = "{Большая часть южных городов-государств держится на расходных телах военнопленных, преступников и должников — толп людей, оскорбивших Златоликого или Его последователей и обязанных 'заслужить' спасение тяжким трудом. %name% — одна из таких несчастных душ.} {Как и пугающе многие, %name% не всегда была преследуемой женщиной. Она работала странствующей торговкой, пока кочевники не напали на её караван. Кочевники привели её к визирю, выставив преступницей, и продали как преследуемую женщину. | Её красоту заметили, и %name% была похищена с улиц %randomcitystate% и продана прямиком коварному визирю. Она немного рассказывает о том, что случилось, но чувствуется, что ручной труд не был её единственной обязанностью. | Столь велики были религиозные прегрешения её предков, что %name% родилась в семье должников, и неизвестно, как далеко в её родословной нужно копать, чтобы найти по-настоящему свободную женщину. | В отчаянии желая спасти семью от долга, переходящего из поколения в поколение, %name% продала себя в кабалу, чтобы её дети могли жить собственной жизнью. | %name% клянётся, что родом с севера, но пустыни юга сделали её кожу тёмной, и, честно говоря, у вас мало причин верить словам бывшей военнопленной, откуда бы она ни была родом. | Некогда мореплавательница, %name% годами ходила из гавани в гавань, перевозя товары богатых купцов. Те, кто передал её вам, утверждали, что за ней есть преступное прошлое — пиратство. | %name% обвинили в надругательстве над стариком и дали выбор: казнь или пожизненная неволя. | Пойманная на краже с фруктового лотка, %name% была обращена в пожизненную неволю. | Блуд с 'не-мужчинами' привёл %name% к неволе по законам города-государства, в котором она их нарушила. Пришлось выбирать между этим и участью евнуха, и в этом случае её вряд ли можно винить за выбор тяжёлого труда.} {Тяготы её жизни, как ни странно, могут послужить отличной заготовкой, из которой можно вылепить настоящую наёмницу. | Неволя, несомненно, сделала женщину грозной на вид, хотя трудно сказать, что у неё на душе от того, что она, по сути, кабальная наёмница. | Рабы-воины — привычное зрелище в южных городах, и %name% ещё может пригодиться как полезная, пусть и порабощённая, наёмница. | Вы надеетесь, что из %name% выйдет толковая наёмница, но у вас такое чувство, что её главная верность принадлежит тому, что любая женщина мечтает вкусить: свободе.}"
     }
     // context: slave_southern_background.o.onBuildDescription
     {
         en = "{Much of the southern city states float atop the expendable bodies of prisoners of war, criminals, and indebted, throngs of people who have slighted the Gilder or His followers and must 'earn' salvation through hard work. %name% is one such unfortunate soul.} {Like a shocking many, %name% was not always a hunted man. He worked as a traveling merchant until nomads ambushed his caravan. The nomads took him to a Vizier, pretending the man a criminal, and sold him as a hunted man. | Spotted for his handsomeness, %name% was kidnapped off the streets of %randomcitystate% and sold straight to a manipulative Vizier. He does not speak much of what all happened, but there is a sense manual labor was not his sole duty. | So great the religious transgressions of his predecessors, %name% was born into an indebted family, and it is uncertain how far back into his ancestry you must go before a truly free man would be found. | Desperate to save his family from generational debt, %name% sold himself into indentured servitude to ensure his wife and children have a life to live for themselves. | %name% swears he is from the north, but the deserts of the south have left him darkly tanned and, frankly, you've not much reason to believe the words of a former prisoner of war no matter where he's from. | A once sea-farer, %name% spent years as an oarmen traveling from harbor to harbor to drive the goods of opulent merchants. Those who gave him to you stated he has a criminal past in piracy. | %name% was accused of ravishing an old woman and was given the option of execution or lifelong servitude. | Caught stealing from a fruit stall, %name% was pressed into lifelong servitude. | Fornications with 'non-women' led to %name%'s submission to servitude per the rules of the city-state in which he broke the laws. It was either that or become a eunuch, and you can hardly blame him for choosing the hard labor in this case.} {The hardships of his life, rather quaintly, may serve as an excellent cast from which to mold a proper mercenary. | His servitude no doubt made the man formidable in appearance, though it may be hard to say where his mind is at being what is essence an indentured sellsword. | Slaves for warriors are a usual sight in the southern cities and %name% might serve as a useful, albeit enslaved, sellsword yet. | You hope %name% could make a sound sellsword, but you have the feeling his primary allegiance is to that which any man wishes to taste: freedom.}"
-        ru = ""
+        ru = "{Большая часть южных городов-государств держится на расходных телах военнопленных, преступников и должников — толп людей, оскорбивших Златоликого или Его последователей и обязанных 'заслужить' спасение тяжким трудом. %name% — одна из таких несчастных душ.} {Как и пугающе многие, %name% не всегда был преследуемым мужчиной. Он работал странствующим торговцем, пока кочевники не напали на его караван. Кочевники привели его к визирю, выставив преступником, и продали как преследуемого мужчину. | Его красоту заметили, и %name% был похищен с улиц %randomcitystate% и продан прямиком коварному визирю. Он немного рассказывает о том, что случилось, но чувствуется, что ручной труд не был его единственной обязанностью. | Столь велики были религиозные прегрешения его предков, что %name% родился в семье должников, и неизвестно, как далеко в его родословной нужно копать, чтобы найти по-настоящему свободного мужчину. | В отчаянии желая спасти семью от долга, переходящего из поколения в поколение, %name% продал себя в кабалу, чтобы его жена и дети могли жить собственной жизнью. | %name% клянётся, что родом с севера, но пустыни юга сделали его кожу тёмной, и, честно говоря, у вас мало причин верить словам бывшего военнопленного, откуда бы он ни был родом. | Некогда моряк, %name% годами ходил гребцом из гавани в гавань, перевозя товары богатых купцов. Те, кто передал его вам, утверждали, что за ним есть преступное прошлое — пиратство. | %name% обвинили в надругательстве над старухой и дали выбор: казнь или пожизненная неволя. | Пойманный на краже с фруктового лотка, %name% был обращён в пожизненную неволю. | Блуд с 'не-женщинами' привёл %name% к неволе по законам города-государства, в котором он их нарушил. Пришлось выбирать между этим и участью евнуха, и в этом случае его вряд ли можно винить за выбор тяжёлого труда.} {Тяготы его жизни, как ни странно, могут послужить отличной заготовкой, из которой можно вылепить настоящего наёмника. | Неволя, несомненно, сделала мужчину грозным на вид, хотя трудно сказать, что у него на душе от того, что он, по сути, кабальный наёмник. | Рабы-воины — привычное зрелище в южных городах, и %name% ещё может пригодиться как полезный, пусть и порабощённый, наёмник. | Вы надеетесь, что из %name% выйдет толковый наёмник, но у вас такое чувство, что его главная верность принадлежит тому, что любой мужчина мечтает вкусить: свободе.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\squire_background.nut
     // context: squire_background.o.create.m.BackgroundDescription
     {
         en = "Squires usually have received some training in warfare, and often have a high resolve to excel in what they do."
-        ru = ""
+        ru = "Оруженосцы обычно уже имеют некоторую военную подготовку и нередко отличаются высокой решимостью преуспеть в своём деле."
     }
     // context: squire_background.o.create.m.GoodEnding
     {
         en = "%name% the squire eventually left the %companyname%. You've heard that %they're% since been knighted. No doubt %they% is sitting happy as a plum wherever %they% is."
-        ru = ""
+        ru = "%name%, оруженосец, в конце концов покинул %companyname%. Вы слышали, что его с тех пор посвятили в рыцари. Несомненно, он сидит где-то счастливый и довольный жизнью, где бы он ни был."
     }
     // context: squire_background.o.create.m.BadEnding
     {
         en = "The squire, %name%, eventually departed the %companyname%. %They% intended to return home and become knighted, fulfilling %their% lifelong dream. Cruel politics got in the way and not only was %they% not knighted, %they% was stripped of %their% squire duties. Word has it %they% hanged %themselves% from a barn's rafters."
-        ru = ""
+        ru = "Оруженосец %name% в конце концов покинул %companyname%. Он намеревался вернуться домой и получить рыцарское звание, исполнив мечту всей жизни. Жестокая политика встала на пути: его не только не посвятили в рыцари, но и лишили обязанностей оруженосца. Говорят, он повесился на стропилах сарая."
     }
     // context: squire_background.o.onBuildDescription
     {
         en = "{A young squire, %name% dutifully accompanied her knight to many battles. | Squire to a harsh knight, %name% spent her days running errands for her lordship. | Although a squire, %name%'s life largely meant guarding prisoners of war, much to her chagrin. | Squire to a knight, sure, but %name% mostly cleaned latrines, fed dogs, and got far too much use out of a shinebox.} {One night, strange, shuffling men silhouetted the moonlit horizon. Alarm bells met their moans and an hour later half of %townname% lay in ruin. | While traveling, brigands attacked her lordship's wagon-train. Swords were drawn, heads were halved, and when it was all said and done the squire had failed: everyone she was supposed to protect lay dead. | But one evening a horde of ferocious, furred creatures came down upon her lord's keep. In desperation, %name% let a group of prisoners free, hoping they would aid her in combat. Instead, they slew her lordship and ran off into the night. The squire, bravely, managed to survive, a dozen husky corpses at her feet, but the battle left her alone and without purpose. | Angered by a horrible crime in %townname%, she took matters into her own hands, personally slaying the criminal. A just act, but also an improper one. The young squire was banished for her insubordination. | When a devilish red knight came to %townname% for a duel, %name%'s knight proved far too sick to fight. After downing a mug of liquid confidence, %name% donned her lordship's armor and faced the red knight herself. With a sword slash so fast it rang the very air, %name% slew her opponent down.} {Now there was only one task left for her - to attain knighthood. | Now the squire seeks the company of good folk with which to again prove herself worthy of being a knight. | As war ravages the land, there is now plenty of opportunity to put her skills to use. | Though a bit too earnest, there is no doubt the world needs women like %name%.}"
-        ru = ""
+        ru = "{Молодая девушка-оруженосец, %name% добросовестно сопровождала своего рыцаря во многих битвах. | Оруженосец сурового рыцаря, %name% проводила дни, выполняя поручения своего господина. | Хотя она и была оруженосцем, жизнь %name% в основном сводилась к охране военнопленных, к её великой досаде. | Оруженосец рыцаря — да, но %name% в основном чистила отхожие места, кормила собак и слишком уж часто пускала в ход ящик с ваксой для чистки.} {Однажды ночью странные шаркающие силуэты вырисовались на залитом луной горизонте. На их стоны ответили набатные колокола, а час спустя половина %townname% лежала в руинах. | Во время пути разбойники напали на обоз её господина. Мечи обнажили, головы раскроили, и когда всё было кончено, оруженосец потерпела неудачу: все, кого она должна была защищать, лежали мёртвыми. | Но однажды вечером орда свирепых мохнатых тварей обрушилась на замок её господина. В отчаянии %name% выпустила группу пленных, надеясь, что они помогут ей в бою. Вместо этого они убили её господина и скрылись в ночи. Оруженосец мужественно сумела выжить, дюжина крепких трупов лежала у её ног, но битва оставила её одну, без цели. | Разгневанная чудовищным преступлением в %townname%, она взяла правосудие в свои руки и лично убила преступника. Поступок справедливый, но всё же неподобающий. Юного оруженосца изгнали за неповиновение. | Когда дьявольский рыцарь в красном прибыл в %townname% на поединок, рыцарь %name% оказался слишком болен, чтобы сражаться. Осушив кружку жидкой уверенности, %name% облачилась в доспех своего господина и сама вышла против рыцаря в красном. Ударом меча столь быстрым, что сам воздух зазвенел, %name% сразила противника.} {Теперь ей оставалась лишь одна задача — получить рыцарское звание. | Теперь оруженосец ищет общество добрых людей, чтобы вновь доказать, что достойна звания рыцаря. | Пока война опустошает земли, возможностей применить её умения предостаточно. | Пусть она и чересчур усердна, но в мире, несомненно, есть нужда в таких женщинах, как %name%.}"
     }
     // context: squire_background.o.onBuildDescription
     {
         en = "{A young squire, %name% dutifully accompanied his knight to many battles. | Squire to a harsh knight, %name% spent his days running errands for his lordship. | Although a squire, %name%'s life largely meant guarding prisoners of war, much to his chagrin. | Squire to a knight, sure, but %name% mostly cleaned latrines, fed dogs, and got far too much use out of a shinebox.} {One night, strange, shuffling men silhouetted the moonlit horizon. Alarm bells met their moans and an hour later half of %townname% lay in ruin. | While traveling, brigands attacked his lordship's wagon-train. Swords were drawn, heads were halved, and when it was all said and done the squire had failed: everyone he was supposed to protect lay dead. | But one evening a horde of ferocious, furred creatures came down upon his lord's keep. In desperation, %name% let a group of prisoners free, hoping they would aid him in combat. Instead, they slew his lordship and ran off into the night. The squire, bravely, managed to survive, a dozen husky corpses at his feet, but the battle left him alone and without purpose. | Angered by a horrible crime in %townname%, he took matters into his own hands, personally slaying the criminal. A just act, but also an improper one. The young squire was banished for his insubordination. | When a devilish red knight came to %townname% for a duel, %name%'s knight proved far too sick to fight. After downing a mug of liquid confidence, %name% donned his lordship's armor and faced the red knight himself. With a sword slash so fast it rang the very air, %name% slew his opponent down.} {Now there was only one task left for him - to attain knighthood. | Now the squire seeks the company of good folk with which to again prove himself worthy of being a knight. | As war ravages the land, there is now plenty of opportunity to put his skills to use. | Though a bit too earnest, there is no doubt the world needs men like %name%.}"
-        ru = ""
+        ru = "{Молодой оруженосец, %name% добросовестно сопровождал своего рыцаря во многих битвах. | Оруженосец сурового рыцаря, %name% проводил дни, выполняя поручения своего господина. | Хотя он и был оруженосцем, жизнь %name% в основном сводилась к охране военнопленных, к его великой досаде. | Оруженосец рыцаря — да, но %name% в основном чистил отхожие места, кормил собак и слишком уж часто пускал в ход ящик с ваксой для чистки.} {Однажды ночью странные шаркающие силуэты вырисовались на залитом луной горизонте. На их стоны ответили набатные колокола, а час спустя половина %townname% лежала в руинах. | Во время пути разбойники напали на обоз его господина. Мечи обнажили, головы раскроили, и когда всё было кончено, оруженосец потерпел неудачу: все, кого он должен был защищать, лежали мёртвыми. | Но однажды вечером орда свирепых мохнатых тварей обрушилась на замок его господина. В отчаянии %name% выпустил группу пленных, надеясь, что они помогут ему в бою. Вместо этого они убили его господина и скрылись в ночи. Оруженосец мужественно сумел выжить, дюжина крепких трупов лежала у его ног, но битва оставила его одного, без цели. | Разгневанный чудовищным преступлением в %townname%, он взял правосудие в свои руки и лично убил преступника. Поступок справедливый, но всё же неподобающий. Юного оруженосца изгнали за неповиновение. | Когда дьявольский рыцарь в красном прибыл в %townname% на поединок, рыцарь %name% оказался слишком болен, чтобы сражаться. Осушив кружку жидкой уверенности, %name% облачился в доспех своего господина и сам вышел против рыцаря в красном. Ударом меча столь быстрым, что сам воздух зазвенел, %name% сразил противника.} {Теперь ему оставалась лишь одна задача — получить рыцарское звание. | Теперь оруженосец ищет общество добрых людей, чтобы вновь доказать, что достоин звания рыцаря. | Пока война опустошает земли, возможностей применить его умения предостаточно. | Пусть он и чересчур усерден, но в мире, несомненно, есть нужда в таких мужчинах, как %name%.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\swordmaster_background.nut
     // context: swordmaster_background.o.create.m.BackgroundDescription
     {
         en = "A swordmaster excels in melee combat like no other, but may be vulnerable at range. Age may have taken a toll on %their% physical attributes and may continue to do so. Swordmasters fight smart and conserve their strength which allows them to have a reduced impact on initiative due to fatigue."
-        ru = ""
+        ru = "Мастер меча превосходит всех в ближнем бою, но может быть уязвим на расстоянии. Возраст мог уже потрепать его физические данные и, возможно, продолжит это делать. Мастера меча сражаются с умом и берегут силы, поэтому усталость меньше снижает их инициативу."
     }
     // context: swordmaster_background.o.create.m.GoodEnding
     {
         en = "The finest swordsman you'd ever seen, %name% the old swordmaster was a natural addition to the %companyname%. But a %person% can't fight forever. Despite the company's growing success, it was becoming readily obvious that the swordmaster just could not physically do it anymore. %They% retired to a nice plot of land and is enjoying some time to %themselves%. Or so you thought. You went out to go see the %person% and found %them% secretly training a nobleman's daughter. You promised to keep it a secret."
-        ru = ""
+        ru = "Лучший фехтовальщик, какого вы когда-либо видели, старый мастер меча %name% стал естественным пополнением %companyname%. Но человек не может сражаться вечно. Несмотря на растущий успех отряда, становилось очевидно, что мастер меча просто больше не может этого физически. Он ушёл на покой в славный уголок земли и наслаждается отдыхом. Или вы так думали. Вы отправились навестить его и обнаружили, что он тайком обучает дочь дворянина. Вы пообещали хранить это в секрете."
     }
     // context: swordmaster_background.o.create.m.BadEnding
     {
         en = "A shame that %name% the swordmaster had to spend %their% twilight years in a declining mercenary company. %They% retired, stating %they% just could not physically do it anymore. You think %they% was just letting the %companyname% down easy, because a week later %they% slew ten would-be brigands on the side of a road without breaking a sweat. Last you heard, %they% was training ungrateful princes in the art of swordfighting."
-        ru = ""
+        ru = "Жаль, что мастеру меча %name% пришлось провести свои закатные годы в увядающем наёмном отряде. Он ушёл на покой, заявив, что просто больше не может этого физически. Вы полагаете, он просто старался смягчить удар для %companyname%, ведь неделю спустя он без единой капли пота прикончил десять горе-разбойников на обочине дороги. Последнее, что вы слышали, — он учит неблагодарных принцев искусству фехтования."
     }
     // context: swordmaster_background.o.create.m.Titles
     {
         en = "the Legend"
-        ru = ""
+        ru = "Легенда"
     }
     // context: swordmaster_background.o.create.m.Titles
     {
         en = "the Old Guard"
-        ru = ""
+        ru = "Старый гвардеец"
     }
     // context: swordmaster_background.o.getTooltip.ret.push().text
     {
         en = "At all times your Initiative is reduced only by [color=%negative%]50%[/color] of your accumulated Fatigue, instead of all of it. Stacks with [color=%perk%]Relentless[/color]"
-        ru = ""
+        ru = "Ваша инициатива всегда снижается только на [color=%negative%]50%[/color] накопленной усталости, а не на всю её величину. Складывается с [color=%perk%]Неумолимый[/color]"
     }
     // context: swordmaster_background.o.onBuildDescription
     {
         en = "{%name% fights like a fish practices swimming. | %name% isn't just a %person%'s handle, it's a myth. A name used in place of words like war, combat, and death. | To say, 'You move like %name%' is, perhaps, the greatest honor a man can bestow upon a fellow warrior. | %name% is considered to be one of the most dangerous swordsmen to have ever walked the earth.} {Much of %their% life is founded in myth: stories like how %they% dismantled a realm by challenging a king and all %their% guardsmen to a duel - and besting them with one hand. | Supposedly, %they% fought twenty men in %their% own garden, slowly picking and pruning %their% tomatoes with the same blade %they% was using to kill. | Some say %they% was left to sea for three-hundred days and there %they% learned - balancing on a piece of flotsam - how to move, how to fight, and how to survive. | A story goes that %their% family was murdered and %they% knew not by whom. Wanting to be ready if %they% came across those responsible, %they% taught %themselves% to be good enough with a blade to kill anyone. | Raised by a one-armed father, %they% first learned how to fight with limitations. By the time %they% started using both hands %they% could already kill anybody with just one.} {Unfortunately, time and age have withered %name% into a shell of %their% former self. | During the orc invasions, %name% managed to kill a dozen greenskins singlehandedly. Sadly, an impossible feat does not come without a price: %their% sword-hand lost three fingers and %their% lead foot's achilles was severed. | Sadly, a horde of drunks fell upon %their% home, each hoping to become infamous by killing the famous swordsman. %They% slew them all, but not before taking irreversible injuries. | Legend has it that %they% quarreled with a foul beast of monstrous proportions. %They% waves the notion away with a fingerless hand and a scarred wink. | While teaching royalty how to fight, a coup that swept the entire realm had %them% running for %their% life. | Hired to teach noble heirs fighting skills, it wasn't long until %they% was embroiled in a web of intrigue and backstabbing, and had to leave as long as %they% still could.} {Now the old swordsman just looks to spend the rest of %their% fighting knowledge on the field. | While %they%'s lost %their% edge, the %person% is still plenty dangerous and some say %they're% looking to find a student before %they% dies. | A master in the martial arts %they% may be, every movement %they% makes is echoed by the cracking of old bones. | Depressed and without purpose, %name% now finds meaning in simply blending in with the very men %they% used to teach. | The %person% makes it impossible to get through %their% defense, countering everything offered, but %they% no longer has the jump in %their% step to attack back. Admirable, but sad. | Given a sword, the old guard spins and twirls it in an impressive demonstration. When %they% plants it in the ground, %they% leans on the pommel to catch %their% breath. Not so impressive. | The %person% has been robbed of %their% athleticism, but %their% knowledge has turned swordfighting into mathematics.}"
-        ru = ""
+        ru = "{%name% сражается так же естественно, как рыба плавает. | %name% — не просто человеческое имя, это миф. Имя, которое употребляют вместо таких слов, как война, бой и смерть. | Сказать 'Ты двигаешься, как %name%' — пожалуй, величайшая честь, какую воин может оказать собрату по оружию. | %name% считается одним из самых опасных мечников, когда-либо ступавших по земле.} {Большая часть его жизни овеяна мифами: истории вроде того, как он развалил целое королевство, вызвав на поединок короля и всю его стражу — и победив их одной рукой. | Якобы он сражался с двадцатью людьми в собственном саду, неспешно собирая и подрезая свои помидоры тем же клинком, которым убивал. | Говорят, он провёл в море триста дней и там — балансируя на обломке корабля — научился двигаться, сражаться и выживать. | Есть история о том, что его семью убили, а он не знал, кто это сделал. Желая быть готовым, если встретит виновных, он сам научился владеть клинком достаточно хорошо, чтобы убить любого. | Выросший с одноруким отцом, он сначала учился сражаться с ограничениями. К тому времени, как он начал орудовать обеими руками, он уже мог убить любого одной.} {К сожалению, время и возраст иссушили %name% и превратили в тень себя прежнего. | Во время нашествий орков %name% в одиночку умудрился убить дюжину зеленокожих. Увы, невозможный подвиг не обходится без цены: его рука, державшая меч, лишилась трёх пальцев, а ахиллесово сухожилие на передней ноге перерезали. | Увы, орда пьяниц нагрянула в его дом, каждый надеялся прославиться, убив знаменитого мечника. Он перебил их всех, но не без непоправимых ран. | Легенда гласит, что он повздорил с мерзкой тварью чудовищных размеров. Он отмахивается от этой байки рукой без пальцев и подмигивает, сверкая шрамом. | Пока он обучал сражаться королевских особ, переворот, охвативший всё королевство, заставил его бежать, спасая жизнь. | Нанятый обучать наследников знати боевому мастерству, он вскоре оказался втянут в паутину интриг и ударов в спину и был вынужден уйти, пока ещё мог.} {Теперь старый мечник лишь хочет потратить на поле боя остаток своих боевых знаний. | Пусть он и потерял былую остроту, он всё ещё весьма опасен, и некоторые говорят, что он ищет ученика, пока не умрёт. | Пусть он и мастер боевых искусств, каждое его движение отзывается хрустом старых костей. | Подавленный и потерявший цель, %name% теперь находит смысл в том, чтобы просто смешаться с теми самыми людьми, которых он когда-то учил. | Он не даёт пробиться сквозь свою защиту, отвечая на всё, что ему предлагают, но в его шаге уже нет той прыти, чтобы атаковать самому. Похвально, но грустно. | Зажав в руке меч, старый гвардеец вращает и крутит его в впечатляющей демонстрации. Когда он втыкает клинок в землю, то опирается на навершие, чтобы перевести дыхание. Уже не так впечатляюще. | Он лишился былой физической формы, но его знания превратили фехтование в математику.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\tailor_background.nut
     // context: tailor_background.o.create.m.BackgroundDescription
     {
         en = "Tailors are not used to hard physical labor."
-        ru = ""
+        ru = "Портные не привычны к тяжёлому физическому труду."
     }
     // context: tailor_background.o.create.m.GoodEnding
     {
         en = "What was a tailor doing in a mercenary company? A good question, but %name% certainly answered it well by killing so many enemies they could've made an epic tapestry out of story. After a few good years in the company, he eventually left to start up a business creating clothes for nobility. His name is world-renowned, well, the known-world-renowned, and he gets so much business he's making a very different killing these days."
-        ru = ""
+        ru = "Что делал портной в наёмном отряде? Хороший вопрос, но %name% определённо ответил на него достойно, перебив столько врагов, что из этой истории можно было бы соткать эпичный гобелен. Проведя в отряде несколько добрых лет, он в конце концов ушёл, чтобы открыть дело по пошиву одежды для знати. Его имя известно всему миру — ну, известному миру, — и заказов у него столько, что теперь он зашибает совсем другие деньги."
     }
     // context: tailor_background.o.create.m.BadEnding
     {
         en = "A tailor at heart, it didn't take much to compel %name% to bail from the quickly sinking company. He left to go start a business, but was kidnapped along the way by a group of brigands. When they threatened to kill him, he pretended to be a simple and weak tailor and showed his talents in creating clothes. Impressed, the raggedly dressed outlaws took him into their band. A few days later they were all dead and this 'meek' man walked out of their camp with a bit of red on him. He started his business a week later and is doing well to this day."
-        ru = ""
+        ru = "Портной в душе, %name% недолго пришлось уговаривать, чтобы сбежать из стремительно тонущего отряда. Он ушёл, чтобы открыть своё дело, но по дороге его похитила шайка разбойников. Когда ему пригрозили смертью, он притворился простым и слабым портным и показал своё умение шить одежду. Впечатлённые оборванцы приняли его в свою шайку. Несколько дней спустя все они были мертвы, а этот 'кроткий' мужчина вышел из их лагеря с капелькой красного на одежде. Через неделю он открыл своё дело и процветает по сей день."
     }
     // context: tailor_background.o.create.m.Titles
     {
         en = "the Tailor"
-        ru = ""
+        ru = "Портной"
     }
     // context: tailor_background.o.create.m.Titles
     {
         en = "the Particular"
-        ru = ""
+        ru = "Привередливый"
     }
     // context: tailor_background.o.create.m.Titles
     {
         en = "the Fine"
-        ru = ""
+        ru = "Изысканный"
     }
     // context: tailor_background.o.create.m.Titles
     {
         en = "Silkworm"
-        ru = ""
+        ru = "Шелкопряд"
     }
     // context: tailor_background.o.setGender.m.Name
     {
         en = "Seamstress"
-        ru = ""
+        ru = "Швея"
     }
     // context: tailor_background.o.setGender.m.BackgroundDescription
     {
         en = "Seamstresses are not used to hard physical labor."
-        ru = ""
+        ru = "Швеи не привычны к тяжёлому физическому труду."
     }
     // context: tailor_background.o.setGender.m.GoodEnding
     {
         en = "What was a Seamstress doing in a mercenary company? A good question, but %name% certainly answered it well by killing so many enemies they could've made an epic tapestry out of story. After a few good years in the company, she eventually left to start up a business creating clothes for nobility. Her name is world-renowned, well, the known-world-renowned, and she gets so much business she's making a very different killing these days."
-        ru = ""
+        ru = "Что делала швея в наёмном отряде? Хороший вопрос, но %name% определённо ответила на него достойно, перебив столько врагов, что из этой истории можно было бы соткать эпичный гобелен. Проведя в отряде несколько добрых лет, она в конце концов ушла, чтобы открыть дело по пошиву одежды для знати. Её имя известно всему миру — ну, известному миру, — и заказов у неё столько, что теперь она зашибает совсем другие деньги."
     }
     // context: tailor_background.o.setGender.m.BadEnding
     {
         en = "A tailor at heart, it didn't take much to compel %name% to bail from the quickly sinking company. She left to go start a business, but was kidnapped along the way by a group of brigands. When they threatened to kill her, she pretended to be a simple and weak tailor and showed her talents in creating clothes. Impressed, the raggedly dressed outlaws took her into their band. A few days later they were all dead and this 'meek' woman walked out of their camp with a bit of red on her. She started her business a week later and is doing well to this day."
-        ru = ""
+        ru = "Швея в душе, %name% недолго пришлось уговаривать, чтобы сбежать из стремительно тонущего отряда. Она ушла, чтобы открыть своё дело, но по дороге её похитила шайка разбойников. Когда ей пригрозили смертью, она притворилась простой и слабой швеёй и показала своё умение шить одежду. Впечатлённые оборванцы приняли её в свою шайку. Несколько дней спустя все они были мертвы, а эта 'кроткая' женщина вышла из их лагеря с капелькой красного на одежде. Через неделю она открыла своё дело и процветает по сей день."
     }
     // context: tailor_background.o.onBuildDescription
     {
         en = "{%name% was always curious about fabrics, seeing more science in a linen cloth than {a diviner would in the sands of the desert. | a haruspex would in a toad's entrails. | an alchemist would in a mortar and pestle.} | %name% was always an odd girl growing up, fancying a good silk waistcoat instead of the boy beneath it. | Daughter to a {milling mother | fine lady | baroness | farmhand}, %name%'s turn toward fashioning clothes was a surprise to all. | While %name%'s sisters fancied being warriors and heroes, %name% thought of herself as a future dresser of kings. | %name% spent much of her youth in the company of boys, but not for the reasons one might think. | %name% always fancied animals, particularly how they would look as a good coat or scarf. | As tunics and shirts grew popular, %name% turned to seamstressing to make a crown or two. | With a surge in pantaloons popularity, %name% went from being a tanner to a seamstress to make more money. | %name% hails from a faraway land where how a man dresses is more important than how he fights. | Seamstressing is the science of colors and fabrics, by which standards %name% is renowned. | Good with measuring and calculating, %name% turned her mathematical prowess to seamstressing to earn as much as she could. | %name%'s career in seamstressing started when her mother pushed her into the vocation to dodge a passing noble's attentions. | %name% took up seamstressing to honor her father, a tailor who was killed by an unhappy customer. | Widowed by war, %name%'s mother taught her how to put her hands to better use in seamstressing instead of killing.} {When raiders attacked her home, %name% dressed everyone up in clever disguises. The town was destroyed, but not a soul was lost. | She spent many years dressing royalty until a fashion faux pas led her being exiled. | Unfortunately, a woman fancying a good fabric, as %name% is wont to do, left the seamstress ostracized from many a village. | She tried to make her break in the big cities, but sadly she just could not compete with the other seamstresses. | When a lord organized an army, %name% handled the clothes, giving the soldiers proper uniforms. | But a fierce competition between seamstresses led to a linen-wrapped deadman and %name% coincidentally leaving her shop behind. | Sadly, robbers ransacked her shop and, with the wars going on, it would be impossible to restock. | But when she sheared a sheep that did not belong to her, %name% was kicked out of town. | She once choked out a would-be thief with a cord of measuring wire. So she says, anyway. | But dressing unlikeable and unfriendly nobility eventually {bored her. | wore on her.} | Once tasked with making a tunic embroidered with epic feats, %name% wondered what the outside world was really like. | Designing a dress adorned with {epic quests | epic feats}, %name% wondered if maybe she should be the one they wove stories about.} Now the seamstress looks for a new life, no matter where it takes her. {Maybe she can dress the unit well, or something. | She's particular and peculiar, peppering everyone with clothing criticisms. | She's no natural soldier, but she appraises a man's attire as if he's about to go to war with it. | The way she measures and calculates for dressing, it's too bad %name% wasn't a siege engineer. | While hardly a soldier, %name%'s earnest love for seamstressing is to be admired. | %name%'s knowledge of various cloths is seriously impressive. | A bit on the nimby-pimbly side, %name% has the footwork of a swordfighter, but the swordfighting of a soft breeze. | %name% would seem very out of place in a suit of armor, but boy is she going to need one. | As it turns out, %name% can in fact make a silk purse out of a sow's ear. | Don't let her vocation fool you, %name% is more deft with her hands than some {cardsharks | jugglers | pickpockets}. | Seamstresses don't seem fit for combat, but then again neither do most of the men you run across these days. | A seamstress seems ill-fit for combat, yet for some reason you find the finest soldiers in the strangest of places. | With an eye {for calculations | for measuring}, %name% is a lot smarter than she lets on at first glance.}"
-        ru = ""
+        ru = "{%name% всегда интересовалась тканями, видя в льняном полотне больше науки, чем {прорицатель — в песках пустыни. | гаруспик — в жабячьих потрохах. | алхимик — в ступке с пестиком.} | %name% всегда была странной девочкой: ей нравился добротный шёлковый жилет, а не мальчик под ним. | Дочь {мельничихи | знатной дамы | баронессы | батрачки}, %name% удивила всех, обратившись к пошиву одежды. | Пока сёстры %name% мечтали стать воительницами и героинями, %name% видела себя будущей одевальщицей королей. | %name% провела большую часть юности в компании мальчиков, но не по тем причинам, о которых можно подумать. | %name% всегда любила животных, особенно представляя, как они будут смотреться в виде добротного пальто или шарфа. | Когда туники и рубахи вошли в моду, %name% занялась шитьём, чтобы заработать крону-другую. | С ростом популярности панталон %name% из кожевницы подалась в швеи, чтобы зарабатывать больше. | %name% родом из далёких земель, где то, как человек одет, важнее того, как он сражается. | Швейное дело — наука о цветах и тканях, и %name% славится своим мастерством по этим меркам. | Хорошо управляясь с меркой и счётом, %name% направила свои математические способности в шитьё, чтобы заработать как можно больше. | Карьера %name% в шитье началась с того, что мать подтолкнула её к этому ремеслу, чтобы уберечь от внимания проезжающего дворянина. | %name% занялась шитьём в память об отце, портном, которого убил недовольный заказчик. | Овдовев из-за войны, мать %name% научила её лучше применять руки в швейном деле, а не в убийствах.} {Когда налётчики напали на её дом, %name% переодела всех в хитроумные маскировки. Город был разрушен, но ни одна душа не погибла. | Она много лет одевала королевских особ, пока одна модная оплошность не привела её к изгнанию. | К несчастью, любовь женщины к хорошим тканям, которая была свойственна %name%, привела к тому, что швею перестали пускать во многие деревни. | Она пыталась пробиться в больших городах, но, увы, просто не могла тягаться с другими швеями. | Когда один лорд собрал войско, %name% взяла на себя одежду и обеспечила солдат подобающей формой. | Но яростное соперничество между швеями привело к появлению мертвеца, завёрнутого в полотно, а %name% по случайности оставила свою лавку позади. | Увы, грабители разграбили её лавку, а из-за идущих войн пополнить запасы было бы невозможно. | Но когда она остригла овцу, которая ей не принадлежала, %name% выгнали из города. | Однажды она придушила горе-вора шнуром для обмера. Так она, во всяком случае, рассказывает. | Но одевать неприятную и недружелюбную знать со временем ей {наскучило. | осточертело.} | Однажды получив заказ на тунику, расшитую эпическими подвигами, %name% задумалась, каков же на самом деле мир за стенами. | Создавая платье, украшенное {эпическими походами | эпическими подвигами}, %name% думала: а не ей ли самой стоит быть той, о ком слагают истории.} Теперь швея ищет новую жизнь, куда бы та её ни привела. {Может, она сумеет прилично одеть отряд или вроде того. | Она привередлива и чудаковата, осыпая всех замечаниями об их одежде. | Она не прирождённый солдат, но разглядывает мужской наряд так, будто ему с этим нарядом идти на войну. | Судя по тому, как она мерит и высчитывает одежду, жаль, что %name% не стала осадным инженером. | Хотя она вряд ли солдат, искреннюю любовь %name% к шитью нельзя не признать достойной восхищения. | Знания %name% о всевозможных тканях по-настоящему впечатляют. | Немного чопорная и придирчивая, %name% двигается как фехтовальщица, но фехтует как лёгкий ветерок. | %name% казалась бы совсем неуместной в доспехах, но, боже, они ей понадобятся. | Как оказалось, %name% и вправду умеет сшить шёлковый кошель из свиного уха. | Не дайте ремеслу обмануть себя: руки %name% ловчее, чем у иных {картёжников | жонглёров | карманников}. | Швеи, кажется, не созданы для боя, но, с другой стороны, большинство мужчин, которых вы встречаете в эти дни, тоже. | Швея кажется непригодной для боя, но почему-то лучших солдат находишь в самых странных местах. | Обладая чутьём {на расчёты | на мерки}, %name% гораздо умнее, чем хочет показаться на первый взгляд.}"
     }
     // context: tailor_background.o.onBuildDescription
     {
         en = "{%name% was always curious about fabrics, seeing more science in a linen cloth than {a diviner would in the sands of the desert. | a haruspex would in a toad's entrails. | an alchemist would in a mortar and pestle.} | %name% was always an odd boy growing up, fancying a good silk dress instead of the girl beneath it. | Son to a {mining father | squire | knight | farmhand}, %name%'s turn toward fashioning clothes was a surprise to all. | While %name%'s sisters fancied being warriors and heroes, %name% thought of himself as a future dresser of kings. | %name% spent much of his youth in the company of girls, but not for the reasons one might think. | %name% always fancied animals, particularly how they would look as a good coat or scarf. | As tunics and shirts grew popular, %name% turned to tailoring to make a crown or two. | With a surge in pantaloons popularity, %name% went from being a tanner to a tailor to make more money. | %name% hails from a faraway land where how a man dresses is more important than how he fights. | Tailoring is the science of colors and fabrics, by which standards %name% is renowned. | Good with measuring and calculating, %name% turned his mathematical prowess to tailoring to earn as much as he could. | %name%'s career in tailoring started when his mother pushed him into the vocation to dodge a passing noble's conscription. | %name% took up tailoring to honor his father, a tailor who was killed by an unhappy customer. | Widowed by war, %name%'s mother taught him how to put his hands to better use in tailoring instead of killing.} {When raiders attacked his home, %name% dressed everyone up in clever disguises. The town was destroyed, but not a soul was lost. | He spent many years dressing royalty until a fashion faux pas led his being exiled. | Unfortunately, a man fancying a good fabric, as %name% is wont to do, left the tailor ostracized from many a village. | He tried to make his break in the big cities, but sadly he just could not compete with the other tailors. | When a lord organized an army, %name% handled the clothes, giving the soldiers proper uniforms. | But a fierce competition between tailors led to a linen-wrapped deadman and %name% coincidentally leaving his shop behind. | Sadly, robbers ransacked his shop and, with the wars going on, it would be impossible to restock. | But when he sheared a sheep that did not belong to him, %name% was kicked out of town. | He once choked out a would-be thief with a cord of measuring wire. So he says, anyway. | But dressing unlikeable and unfriendly nobility eventually {bored him. | wore on him.} | Once tasked with making a tunic embroidered with epic feats, %name% wondered what the outside world was really like. | Designing a dress adorned with {epic quests | epic feats}, %name% wondered if maybe he should be the one they wove stories about.} Now the tailor looks for a new life, no matter where it takes him. {Maybe he can dress the unit well, or something. | He's particular and peculiar, peppering everyone with clothing criticisms. | He's no natural soldier, but he appraises a man's attire as if he's about to go to war with it. | The way he measures and calculates for dressing, it's too bad %name% wasn't a siege engineer. | While hardly a soldier, %name%'s earnest love for tailoring is to be admired. | %name%'s knowledge of various cloths is seriously impressive. | A bit on the nimby-pimby side, %name% has the footwork of a swordfighter, but the swordfighting of a soft breeze. | %name% would seem very out of place in a suit of armor, but boy is he going to need one. | As it turns out, %name% can in fact make a silk purse out of a sow's ear. | Don't let his vocation fool you, %name% is more deft with his hands than some {cardsharks | jugglers | pickpockets}. | Tailors don't seem fit for combat, but then again neither do most of the men you run across these days. | A tailor seems ill-fit for combat, yet for some reason you find the finest soldiers in the strangest of places. | With an eye {for calculations | for measuring}, %name% is a lot smarter than he lets on at first glance.}"
-        ru = ""
+        ru = "{%name% всегда интересовался тканями, видя в льняном полотне больше науки, чем {прорицатель — в песках пустыни. | гаруспик — в жабячьих потрохах. | алхимик — в ступке с пестиком.} | %name% всегда был странным мальчиком: ему нравилось добротное шёлковое платье, а не девушка под ним. | Сын {рудокопа | оруженосца | рыцаря | батрака}, %name% удивил всех, обратившись к пошиву одежды. | Пока сёстры %name% мечтали стать воительницами и героинями, %name% видел себя будущим одевальщиком королей. | %name% провёл большую часть юности в компании девочек, но не по тем причинам, о которых можно подумать. | %name% всегда любил животных, особенно представляя, как они будут смотреться в виде добротного пальто или шарфа. | Когда туники и рубахи вошли в моду, %name% занялся портновским делом, чтобы заработать крону-другую. | С ростом популярности панталон %name% из кожевника подался в портные, чтобы зарабатывать больше. | %name% родом из далёких земель, где то, как человек одет, важнее того, как он сражается. | Портновское дело — наука о цветах и тканях, и %name% славится своим мастерством по этим меркам. | Хорошо управляясь с меркой и счётом, %name% направил свои математические способности в портновское дело, чтобы заработать как можно больше. | Карьера %name% в портновском деле началась с того, что мать подтолкнула его к этому ремеслу, чтобы уберечь от вербовки проезжающего дворянина. | %name% занялся портновским делом в память об отце, портном, которого убил недовольный заказчик. | Овдовев из-за войны, мать %name% научила его лучше применять руки в портновском деле, а не в убийствах.} {Когда налётчики напали на его дом, %name% переодел всех в хитроумные маскировки. Город был разрушен, но ни одна душа не погибла. | Он много лет одевал королевских особ, пока одна модная оплошность не привела его к изгнанию. | К несчастью, любовь мужчины к хорошим тканям, которая была свойственна %name%, привела к тому, что портного перестали пускать во многие деревни. | Он пытался пробиться в больших городах, но, увы, просто не мог тягаться с другими портными. | Когда один лорд собрал войско, %name% взял на себя одежду и обеспечил солдат подобающей формой. | Но яростное соперничество между портными привело к появлению мертвеца, завёрнутого в полотно, а %name% по случайности оставил свою лавку позади. | Увы, грабители разграбили его лавку, а из-за идущих войн пополнить запасы было бы невозможно. | Но когда он остриг овцу, которая ему не принадлежала, %name% выгнали из города. | Однажды он придушил горе-вора шнуром для обмера. Так он, во всяком случае, рассказывает. | Но одевать неприятную и недружелюбную знать со временем ему {наскучило. | осточертело.} | Однажды получив заказ на тунику, расшитую эпическими подвигами, %name% задумался, каков же на самом деле мир за стенами. | Создавая платье, украшенное {эпическими походами | эпическими подвигами}, %name% думал: а не ему ли самому стоит быть тем, о ком слагают истории.} Теперь портной ищет новую жизнь, куда бы та его ни привела. {Может, он сумеет прилично одеть отряд или вроде того. | Он привередлив и чудаковат, осыпая всех замечаниями об их одежде. | Он не прирождённый солдат, но разглядывает мужской наряд так, будто ему с этим нарядом идти на войну. | Судя по тому, как он мерит и высчитывает одежду, жаль, что %name% не стал осадным инженером. | Хотя он вряд ли солдат, искреннюю любовь %name% к портновскому делу нельзя не признать достойной восхищения. | Знания %name% о всевозможных тканях по-настоящему впечатляют. | Немного чопорный и придирчивый, %name% двигается как фехтовальщик, но фехтует как лёгкий ветерок. | %name% казался бы совсем неуместным в доспехах, но, боже, они ему понадобятся. | Как оказалось, %name% и вправду умеет сшить шёлковый кошель из свиного уха. | Не дайте ремеслу обмануть себя: руки %name% ловчее, чем у иных {картёжников | жонглёров | карманников}. | Портные, кажется, не созданы для боя, но, с другой стороны, большинство мужчин, которых вы встречаете в эти дни, тоже. | Портной кажется непригодным для боя, но почему-то лучших солдат находишь в самых странных местах. | Обладая чутьём {на расчёты | на мерки}, %name% гораздо умнее, чем хочет показаться на первый взгляд.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\tailor_southern_background.nut
     // context: tailor_southern_background.o.setGender.m.GoodEnding
     {
         en = "What was a Seamstress doing in a mercenary company? A good question, but %name% certainly answered it well by killing so many enemies they could've made an epic tapestry out of story. After a few good years in the company, she eventually left to start up a business creating clothes for southern nobility. Her name is world-renowned, well, the known-world-renowned, and she gets so much business she's making a very different killing these days."
-        ru = ""
+        ru = "Что делала Швея в отряде наёмников? Хороший вопрос, но %name% на него сполна ответила: она перебила столько врагов, что из её истории вполне можно было бы соткать эпический гобелен. После нескольких добрых лет в отряде она в конце концов ушла, чтобы открыть дело и шить одежду для южной знати. Имя её известно всему миру — ну, известному миру, — а заказов столько, что теперь она зашибает совсем другие деньги."
     }
     // context: tailor_southern_background.o.setGender.m.BadEnding
     {
         en = "A tailor at heart, it didn't take much to compel %name% to bail from the quickly sinking company. She left to go start a business, but was kidnapped along the way by a group of nomads. When they threatened to kill her, she pretended to be a simple and weak tailor and showed her talents in creating clothes. Impressed, the raggedly dressed outlaws took her into their band. A few days later they were all dead and this 'meek' woman walked out of their camp with a bit of red on her. She started her business a week later and is doing well to this day."
-        ru = ""
+        ru = "Швея в душе, %name% долго не раздумывала и сбежала из стремительно шедшего ко дну отряда. Она ушла, чтобы открыть своё дело, но по дороге её похитила шайка кочевников. Когда ей пригрозили смертью, она прикинулась простой и слабой портнихой и показала свой талант к шитью. Впечатлённые оборванные разбойники приняли её в свою шайку. Несколько дней спустя все они были мертвы, а эта 'робкая' женщина вышла из их лагеря с пятнами крови на себе. Неделю спустя она открыла своё дело и процветает по сей день."
     }
     // context: tailor_southern_background.o.onBuildDescription
     {
         en = "{%name% was always curious about fabrics, seeing more science in a linen cloth than {a diviner would in the sands of the desert. | a haruspex would in a toad's entrails. | an alchemist would in a mortar and pestle.} | %name% was always an odd girl growing up, fancying a good silk waistcoat instead of the boy beneath it. | Daughter to a {butcher | soldier}, %name%'s turn toward fashioning clothes was a surprise to all. | While %name%'s sisters fancied being warriors and heroes, %name% thought of herself as a future dresser of viziers. | %name% spent much of her youth in the company of boys, but not for the reasons one might think. | %name% always fancied animals, particularly how they would look as a good coat or scarf. | As tunics and shirts grew popular, %name% turned to seamstressing to make a crown or two. | With a surge in pantaloons popularity, %name% went from being a tanner to a seamstress to make more money. | Seamstressing is the science of colors and fabrics, by which standards %name% is renowned. | Good with measuring and calculating, %name% turned her mathematical prowess to seamstressing to earn as much as she could. | %name% took up seamstressing to honor her father, a tailor who was killed by an unhappy customer. | Widowed by war, %name%'s mother taught her how to put her hands to better use in seamstressing instead of killing.} {When nomads attacked her home, %name% dressed everyone up in clever disguises. The town was destroyed, but not a soul was lost. | She spent many years dressing royalty until a fashion faux pas led her being exiled. | Unfortunately, a woman fancying a good fabric, as %name% is wont to do, left the seamstress ostracized from many a village. | She tried to make her break in the city, but sadly she just could not compete with the other seamstresses. | When a vizier organized an army, %name% handled the clothes, giving the conscripts proper uniforms. | But a fierce competition between seamstresses led to a linen-wrapped deadman and %name% coincidentally leaving her shop behind. | She once choked out a would-be thief with a cord of measuring wire. So she says, anyway. | Once tasked with making a tunic embroidered with epic feats, %name% wondered what the outside world was really like. | Designing a dress adorned with {epic quests | epic feats}, %name% wondered if maybe she should be the one they wove stories about.} Now the seamstress looks for a new life, no matter where it takes her. {Maybe she can dress the unit well, or something. | She's particular and peculiar, peppering everyone with clothing criticisms. | She's no natural soldier, but she appraises a man's attire as if he's about to go to war with it. | The way she measures and calculates for dressing, it's too bad %name% wasn't a siege engineer. | While hardly a soldier, %name%'s earnest love for seamstressing is to be admired. | %name%'s knowledge of various cloths is seriously impressive. | A bit on the nimby-pimbly side, %name% has the footwork of a swordfighter, but the swordfighting of a soft breeze. | %name% would seem very out of place in a suit of armor, but boy is she going to need one. | As it turns out, %name% can in fact make a silk purse out of a sow's ear. | Don't let her vocation fool you, %name% is more deft with her hands than some {cardsharks | jugglers | pickpockets}. | Seamstresses don't seem fit for combat, but then again neither do most of the men you run across these days. | A seamstress seems ill-fit for combat, yet for some reason you find the finest soldiers in the strangest of places. | With an eye {for calculations | for measuring}, %name% is a lot smarter than she lets on at first glance.}"
-        ru = ""
+        ru = "{%name% всегда интересовалась тканями и видела в льняном полотне больше науки, чем {прорицатель — в песках пустыни. | гаруспик — в жабячьих потрохах. | алхимик — в ступке с пестиком.} | Подрастая, %name% всегда была странной девочкой: ей больше нравился добротный шёлковый жилет, чем мальчик под ним. | Дочь {мясника | солдата}, %name% удивила всех, когда решила шить одежду. | Пока сёстры %name% мечтали стать воительницами и героинями, %name% видела себя будущей портнихой визирей. | Большую часть юности %name% провела в компании мальчишек, но не по тем причинам, о которых можно подумать. | %name% всегда любила животных, особенно представляла, как они будут смотреться в виде добротного пальто или шарфа. | Когда туники и рубахи вошли в моду, %name% занялась шитьём, чтобы подзаработать пару крон. | С ростом популярности панталон %name% перешла с кожевенного дела на шитьё, чтобы больше зарабатывать. | Швейное дело — это наука о цветах и тканях, и в этом искусстве %name% снискала славу. | Хорошо освоив мерки и расчёты, %name% обратила свой математический дар к шитью, чтобы заработать как можно больше. | %name% занялась шитьём в память об отце, портном, которого убил недовольный клиент. | Овдовев из-за войны, мать %name% научила дочь использовать руки не для убийства, а для шитья.} {Когда кочевники напали на её дом, %name% нарядила всех в хитроумные маскировочные одежды. Город был разрушен, но ни одна душа не погибла. | Она много лет одевала знать, пока одна модная оплошность не привела её к изгнанию. | К несчастью, любовь %name% к хорошим тканям, как это с ней и бывает, сделала швею изгоем во многих деревнях. | Она пыталась пробиться в городе, но, увы, просто не могла соперничать с другими швеями. | Когда визирь собрал войско, %name% занялась одеждой и выдала рекрутам подобающие мундиры. | Но жестокая конкуренция между швеями привела к тому, что появился завёрнутый в полотно мертвец, а %name% попутно осталась без своей мастерской. | Однажды она задушила незадачливого воришку шнуром для снятия мерок. Во всяком случае, так она сама говорит. | Когда ей заказали рубаху, вышитую эпическими подвигами, %name% задумалась, каков на самом деле внешний мир. | Создавая платье, украшенное {эпическими странствиями | эпическими подвигами}, %name% задумалась, не ей ли быть той, о ком складывают истории.} Теперь швея ищет новую жизнь, куда бы та её ни вела. {Может, она сумеет приодеть отряд, или что-то в этом духе. | Она придирчива и чудаковата, и все кругом выслушивают её критические замечания насчёт одежды. | Она не рождена для боя, но оценивает наряд мужчины так, будто он собирается идти в нём на войну. | Судя по тому, как она всё вымеряет и рассчитывает, прежде чем одеть человека, жаль, что %name% не стала осадным инженером. | Пусть она и не солдат, искренняя любовь %name% к шитью достойна восхищения. | Познания %name% в разных тканях поистине впечатляют. | Немного жеманница, %name% двигается, как заправская фехтовальщица, а вот мечом владеет, как ласковый ветерок. | %name% выглядела бы весьма неуместно в доспехах, но ох как ей понадобятся доспехи. | Как выясняется, %name% и впрямь умеет сделать шёлковый кошелёк из свиного уха. | Пусть занятие вас не обманет: руки у %name% проворнее, чем у иных {шулеров | жонглёров | карманников}. | Швеи на первый взгляд не годятся для боя, но, положа руку на сердце, большинство мужчин, которые вам встречаются в последнее время, тоже. | Швея кажется непригодной для боя, но почему-то лучших солдат вы находите в самых странных местах. | Обладая чутьём {к расчётам | к меркам}, %name% гораздо умнее, чем кажется на первый взгляд.}"
     }
     // context: tailor_southern_background.o.onBuildDescription
     {
         en = "{%name% was always curious about fabrics, seeing more science in a linen cloth than {a diviner would in the sands of the desert. | a haruspex would in a toad's entrails. | an alchemist would in a mortar and pestle.} | %name% was always an odd boy growing up, fancying a good silk dress instead of the girl beneath it. | Son to a {butcher | soldier}, %name%'s turn toward fashioning clothes was a surprise to all. | While %name%'s brothers fancied being warriors and heroes, %name% thought of himself as a future dresser of viziers. | %name% spent much of his youth in the company of girls, but not for the reasons one might think. | %name% always fancied animals, particularly how they would look as a good coat or scarf. | As tunics and shirts grew popular, %name% turned to tailoring to make a crown or two. | With a surge in pantaloons popularity, %name% went from being a tanner to a tailor to make more money. | Tailoring is the science of colors and fabrics, by which standards %name% is renowned. | Good with measuring and calculating, %name% turned his mathematical prowess to tailoring to earn as much as he could. | %name% took up tailoring to honor his father, a tailor who was killed by an unhappy customer. | Widowed by war, %name%'s mother taught him how to put his hands to better use in tailoring instead of killing.} {When nomads attacked his home, %name% dressed everyone up in clever disguises. The town was destroyed, but not a soul was lost. | He spent many years dressing royalty until a fashion faux pas led his being exiled. | Unfortunately, a man fancying a good fabric, as %name% is wont to do, left the tailor ostracized from many a village. | He tried to make his break in the city, but sadly he just could not compete with the other tailors. | When a vizier organized an army, %name% handled the clothes, giving the conscripts proper uniforms. | But a fierce competition between tailors led to a linen-wrapped deadman and %name% coincidentally leaving his shop behind. | He once choked out a would-be thief with a cord of measuring wire. So he says, anyway. | Once tasked with making a tunic embroidered with epic feats, %name% wondered what the outside world was really like. | Designing a dress adorned with {epic quests | epic feats}, %name% wondered if maybe he should be the one they wove stories about.} Now the tailor looks for a new life, no matter where it takes him. {Maybe he can dress the unit well, or something. | He's particular and peculiar, peppering everyone with clothing criticisms. | He's no natural soldier, but he appraises a man's attire as if he's about to go to war with it. | The way he measures and calculates for dressing, it's too bad %name% wasn't a siege engineer. | While hardly a soldier, %name%'s earnest love for tailoring is to be admired. | %name%'s knowledge of various cloths is seriously impressive. | A bit on the nimby-pimby side, %name% has the footwork of a swordfighter, but the swordfighting of a soft breeze. | %name% would seem very out of place in a suit of armor, but boy is he going to need one. | As it turns out, %name% can in fact make a silk purse out of a sow's ear. | Don't let his vocation fool you, %name% is more deft with his hands than some {cardsharks | jugglers | pickpockets}. | Tailors don't seem fit for combat, but then again neither do most of the men you run across these days. | A tailor seems ill-fit for combat, yet for some reason you find the finest soldiers in the strangest of places. | With an eye {for calculations | for measuring}, %name% is a lot smarter than he lets on at first glance.}"
-        ru = ""
+        ru = "{%name% всегда интересовался тканями и видел в льняном полотне больше науки, чем {прорицатель — в песках пустыни. | гаруспик — в жабячьих потрохах. | алхимик — в ступке с пестиком.} | Подрастая, %name% всегда был странным мальчиком: ему больше нравилось добротное шёлковое платье, чем девочка под ним. | Сын {мясника | солдата}, %name% удивил всех, когда решил шить одежду. | Пока братья %name% мечтали стать воинами и героями, %name% видел себя будущим портным визирей. | Большую часть юности %name% провёл в компании девочек, но не по тем причинам, о которых можно подумать. | %name% всегда любил животных, особенно представлял, как они будут смотреться в виде добротного пальто или шарфа. | Когда туники и рубахи вошли в моду, %name% занялся портняжным делом, чтобы подзаработать пару крон. | С ростом популярности панталон %name% перешёл с кожевенного дела на портняжное, чтобы больше зарабатывать. | Портняжное дело — это наука о цветах и тканях, и в этом искусстве %name% снискал славу. | Хорошо освоив мерки и расчёты, %name% обратил свой математический дар к портняжному делу, чтобы заработать как можно больше. | %name% занялся портняжным делом в память об отце, портном, которого убил недовольный клиент. | Овдовев из-за войны, мать %name% научила сына использовать руки не для убийства, а для портняжного дела.} {Когда кочевники напали на его дом, %name% нарядил всех в хитроумные маскировочные одежды. Город был разрушен, но ни одна душа не погибла. | Он много лет одевал знать, пока одна модная оплошность не привела его к изгнанию. | К несчастью, любовь %name% к хорошим тканям, как это с ним и бывает, сделала портного изгоем во многих деревнях. | Он пытался пробиться в городе, но, увы, просто не мог соперничать с другими портными. | Когда визирь собрал войско, %name% занялся одеждой и выдал рекрутам подобающие мундиры. | Но жестокая конкуренция между портными привела к тому, что появился завёрнутый в полотно мертвец, а %name% попутно остался без своей мастерской. | Однажды он задушил незадачливого воришку шнуром для снятия мерок. Во всяком случае, так он сам говорит. | Когда ему заказали рубаху, вышитую эпическими подвигами, %name% задумался, каков на самом деле внешний мир. | Создавая платье, украшенное {эпическими странствиями | эпическими подвигами}, %name% задумался, не ему ли быть тем, о ком складывают истории.} Теперь портной ищет новую жизнь, куда бы та его ни вела. {Может, он сумеет приодеть отряд, или что-то в этом духе. | Он придирчив и чудаковат, и все кругом выслушивают его критические замечания насчёт одежды. | Он не рождён для боя, но оценивает наряд мужчины так, будто тот собирается идти в нём на войну. | Судя по тому, как он всё вымеряет и рассчитывает, прежде чем одеть человека, жаль, что %name% не стал осадным инженером. | Пусть он и не солдат, искренняя любовь %name% к портняжному делу достойна восхищения. | Познания %name% в разных тканях поистине впечатляют. | Немного жеманник, %name% двигается, как заправский фехтовальщик, а вот мечом владеет, как ласковый ветерок. | %name% выглядел бы весьма неуместно в доспехах, но, боже ж ты мой, доспехи ему понадобятся. | Как выясняется, %name% и впрямь умеет сделать шёлковый кошелёк из свиного уха. | Пусть занятие вас не обманет: руки у %name% проворнее, чем у иных {шулеров | жонглёров | карманников}. | Портные на первый взгляд не годятся для боя, но, положа руку на сердце, большинство мужчин, которые вам встречаются в последнее время, тоже. | Портной кажется непригодным для боя, но почему-то лучших солдат вы находите в самых странных местах. | Обладая чутьём {к расчётам | к меркам}, %name% гораздо умнее, чем кажется на первый взгляд.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\thief_background.nut
     // context: thief_background.o.create.m.BackgroundDescription
     {
         en = "A good thief will have quick reflexes and the ability to evade any captors."
-        ru = ""
+        ru = "Хороший вор обладает быстрой реакцией и способностью ускользать от любых преследователей."
     }
     // context: thief_background.o.create.m.GoodEnding
     {
         en = "%name% the thief retired from fighting and disappeared off the map. You haven't heard word of the %person% since, but there are rumors that a certain nobleman had one of his vaults completely drained in a perfectly executed heist."
-        ru = ""
+        ru = "Вор %name% отошёл от ратных дел и исчез с карты. С тех пор о нём ни слуху ни духу, но ходят слухи, что некий знатный господин лишился всего содержимого одного из своих хранилищ в ходе безупречно проведённого ограбления."
     }
     // context: thief_background.o.create.m.BadEnding
     {
         en = "%name% the thief read the lines being drawn in the sands and retired from the %companyname% while %they% still could. %They% took what money %they% had made and threw together a crew of thieves and brigands. Last you heard, %they% pulled off a perfect heist only for one of %their% partners to stab %them% in the back and take off with all the goods."
-        ru = ""
+        ru = "Вор %name% прочёл знамения на песке и покинул %companyname%, пока ещё мог. Он забрал заработанные деньги и сколотил шайку воров и разбойников. Последнее, что вы слышали: он провернул идеальное ограбление, но один из его сообщников ударил его в спину и сбежал со всей добычей."
     }
     // context: thief_background.o.create.m.Titles
     {
         en = "the Cutpurse"
-        ru = ""
+        ru = "Кошелькорез"
     }
     // context: thief_background.o.create.m.Titles
     {
         en = "the Snake"
-        ru = ""
+        ru = "Змея"
     }
     // context: thief_background.o.create.m.Titles
     {
         en = "the Raven"
-        ru = ""
+        ru = "Ворон"
     }
     // context: thief_background.o.create.m.Titles
     {
         en = "the Burglar"
-        ru = ""
+        ru = "Взломщик"
     }
     // context: thief_background.o.create.m.Titles
     {
         en = "the Snatcher"
-        ru = ""
+        ru = "Щипач"
     }
     // context: thief_background.o.create.m.Titles
     {
         en = "the Black Cat"
-        ru = ""
+        ru = "Чёрный Кот"
     }
     // context: thief_background.o.create.m.Titles
     {
         en = "the Prince"
-        ru = ""
+        ru = "Принц"
     }
     // context: thief_background.o.create.m.Titles
     {
         en = "Quickfingers"
-        ru = ""
+        ru = "Быстрые Пальцы"
     }
     // context: thief_background.o.create.m.Titles
     {
         en = "the Thief"
-        ru = ""
+        ru = "Вор"
     }
     // context: thief_background.o.setGender.m.Name
     {
         en = "Pickpocket"
-        ru = ""
+        ru = "Карманница"
     }
     // context: thief_background.o.setGender.m.BackgroundDescription
     {
         en = "A good pickpocket will have quick reflexes and the ability to evade any captors."
-        ru = ""
+        ru = "Хорошая карманница обладает быстрой реакцией и способностью ускользать от любых преследователей."
     }
     // context: thief_background.o.onBuildDescription
     {
         en = "{Raised by thieves on a diet of honeymilk and stolen gold, %name% started life off on the wrong foot. | Raised by a drunken father and an ill mother, %name% was parented straight into a life of thievery. | Born as the sixth-child of an already impoverished family, the budding thief %name% first learned the craft by stealing the last bits of dinner. | Growing up in a family servant to a rich noble, the eventual-thief %name% spent many years staring at royal opulence - and stealing from it. | Taken in by a local orphanage, it wasn't long for %name% to start taking abuse from the lowly orphans. %They% fell back on thieving to survive. | Orphaned, %name% grew up as a street urchin, %their% days governed by cutting purses and picking pockets. | While never particularly in need of money, %name%'s jealousy over material things led %them% to thieving. | The profligacy of the rich amidst crowds of poor always rubbed %name% the wrong way. So %they% stole from them both and gave to %themselves%. | %name%'s father taught %them% all there was to know about stealing including, unfortunately, how to backstab. | The church steals with a silver plate. The lords do it with the taxman. So %name% figured why can't %they% do it with %their% own two hands? | Impoverished while growing up, %name% took to stealing bread. Well-fed, %they% soon took to stealing crowns.} {After years of successful stealing, one mistake landed %name% in a dungeon. Thankfully, years of stealing also meant years of lockpicking and %they% didn't spend long. | But when %they% was caught trying to steal a temple's chalice, a talk with a priest convinced %name% to perhaps take a different path. | Unfortunately, a smash-and-grab at a local store ended with %name% being caught red-handed. %They% was soon profiled on posters everywhere, making %their% work difficult. | Daring to cut the purse of a fat trader, %name% soon found %themselves% nursing a hand absent of a few fingers. %They% really liked those fingers, too. | %name%'s thievery eventually placed %them% at the head of an entire guild. But after a dozen failed assassination attempts, the thief realized there was nobody to trust in %their% line of work. | Partnering up with a beautiful woman, %name% managed to steal from everybody. Too bad the woman stole from %them%, in the end. | Trying to sell some goods, a trusted fence turned out to be a traitorous informant. One bad pillory experience later and the thief was exiled from %randomtown%. | It was the perfect heist. That's all that is said about it. Now, %name% just needs to lay low. | Tortured by a rival gang, %they% came to miss a number of teeth, fingernails, and any drive to return to thieving. | %Their% time as a thief came to an end when, arrested, %they% spent five days pilloried during tomato season. | Naturally, it wasn't long until %they% went to prison. %They% doesn't speak of %their% time there, but it is obvious %they% wishes to never return. | But one day %they% learned there are much better ways to spin a blade for a coin than petty thievery. | But %their% half-brother was captured by a local gang, forcing the thief to find new ways to pay the hefty ransom. | But life as a brigand is not easy. Arrested for eating a chicken that was not %theirs%, the %person% forfeited two fingers and any will to keep thieving. | After a heist went south, the %person% fingered all %their% former partners to save %their% own hide. Now %they% can never go back to thieving.} {For all you know %name% is just using sellswords to hide behind. Regardless of %their% reasons, %they're% still going to have to earn %their% pay. | You recognize %name% from some posters.  Well, a %person% who has gotten this far without being caught must have some value. | With one hand, %name% twirls a blade between %their% fingers. With the other, %they% snags your purse. Impressive. Now give it back. | Years of thieving have made %name% adept at escaping trouble. | %name% has the skills to be a good mercenary, just be sure to watch your purse while around %them%. | You can't trust a %person% like %name%, but that attribute has plenty of company anyway. | Supposedly, somebody once shot an arrow at %name%. They missed, but the thief kept the feathers. | %name%'s effort to join sellswords better not be a scheme to steal from your coffers. | Wanted posters say %name% is considered 'armed and dangerous'. Perfect. | There are plenty of lawmen looking for %name%. Maybe you can get them to join, too.}"
-        ru = ""
+        ru = "{Воспитанный ворами на медовом молоке и краденом золоте, %name% с первых дней жизни встал не на ту ногу. | Выросший с отцом-пьяницей и больной матерью, %name% с детства ступил на воровскую стезю. | Шестой ребёнок в уже обнищавшей семье, будущий вор %name% освоил ремесло, таская последние куски с ужина. | Выросший в семье, служившей богатому дворянину, будущий вор %name% долгие годы взирал на роскошь знати — и обкрадывал её. | Попав в местный приют, %name% быстро познал побои и издевательства от тамошних оборванцев. Чтобы выжить, он подался в воровство. | Осиротев, %name% вырос уличным оборвышем, и дни его подчинялись одному: срезать кошельки и обчищать карманы. | Хотя в деньгах %name% никогда особенно не нуждался, зависть к чужим вещам привела его к воровству. | Расточительство богачей среди толп нищих всегда раздражало %name%, так что он обкрадывал и тех и других, а нажитое забирал себе. | Отец %name% научил его всему, что нужно знать о воровстве, в том числе, увы, и умению всадить нож в спину. | Церковь обирает под звон серебряной тарелки. Вельможи — руками сборщиков налогов. Так почему бы %name% не делать того же собственными руками? | Нужда в детстве научила %name% воровать хлеб. Наевшись, он вскоре начал воровать кроны.} {После многих лет удачного воровства одна ошибка привела %name% в темницу. К счастью, годы воровства также означали годы возни с замками, и задержался он там недолго. | Но когда его поймали на попытке украсть храмовую чашу, разговор со священником убедил %name%, что, возможно, стоит выбрать другую дорогу. | К несчастью, налёт на местную лавку закончился тем, что %name% взяли с поличным. Вскоре его приметы были на всех розыскных листках, что серьёзно осложнило ему работу. | Осмелившись срезать кошель у толстого торговца, %name% вскоре обнаружил, что из руки исчезло несколько пальцев. А ведь он их так любил. | Воровской талант %name% в конце концов сделал его главой целой гильдии. Но после дюжины неудачных покушений вор понял: в их ремесле доверять нельзя никому. | Взявшись за дело с красавицей, %name% умудрился обокрасть всех на свете. Жаль только, что в итоге сама красавица обокрала его. | При попытке сбыть товар надёжный скупщик оказался коварным осведомителем. После одного печального визита на позорный столб вора изгнали из %randomtown%. | Это было идеальное ограбление. Больше о нём ничего не говорят. Теперь %name% нужно лишь затаиться. | Истязанный соперничающей бандой, он лишился нескольких зубов, ногтей и всякого желания возвращаться к воровству. | Его воровская карьера оборвалась, когда его схватили и он провёл пять дней на позорном столбе в сезон помидоров. | Само собой, вскоре он угодил в тюрьму. О времени, проведённом там, он не рассказывает, но очевидно, что возвращаться туда не желает. | Но однажды он понял, что вращать клинок ради монеты можно куда выгоднее, чем занимаясь мелким воровством. | Но местная шайка схватила его сводного брата, и вору пришлось искать новые способы собрать немалый выкуп. | Но жизнь разбойника нелегка. Попавшись на поедании чужой курицы, этот человек лишился двух пальцев и любой охоты дальше воровать. | После того как ограбление пошло не по плану, этот человек сдал всех бывших сообщников, лишь бы спасти свою шкуру. Теперь ему уже никогда не вернуться к воровству.} {Кто знает, может, %name% просто прячется за спинами наёмников. Каковы бы ни были его причины, плату ему всё равно придётся отрабатывать. | Вы узнаёте %name% по розыскным листкам. Что ж, тот, кто забрался так далеко и не попался, чего-нибудь да стоит. | Одной рукой %name% вертит клинок между пальцами. Другой срезает ваш кошель. Впечатляет. А теперь отдайте его. | Годы воровства научили %name% ловко уходить от беды. | У %name% есть задатки хорошего наёмника, только следите за своим кошелем, когда он рядом. | Такому человеку, как %name%, доверять нельзя, но этим качеством отличается немало других. | Говорят, кто-то однажды пустил в %name% стрелу. Стрелок промахнулся, но вор прихватил перья себе. | Лучше бы стремление %name% вступить в отряд наёмников не оказалось уловкой, чтобы обчистить вашу казну. | В розыскных листках %name% числится как 'вооружён и опасен'. Идеально. | Многие блюстители закона разыскивают %name%. Может, вам удастся заодно завербовать и их.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\thief_southern_background.nut
     // context: thief_southern_background.o.setGender.m.GoodEnding
     {
         en = "The former farmhand, %name%, retired from the %companyname%. The money she made was put toward purchasing a bit of land. she spends the rest of her days happily farming and starting a family with way too many children."
-        ru = ""
+        ru = "Бывшая батрачка %name% покинула %companyname%. На заработанные деньги она купила участок земли и остаток дней счастливо занимается хозяйством и растит семью с непомерно большим числом детей."
     }
     // context: thief_southern_background.o.setGender.m.BadEnding
     {
         en = "The former farmhand, %name%, soon left the %companyname%. She purchased a bit of land out {south | north | east | west} and was doing quite well for herself - until noble soldiers hanged her from a tree for refusing to hand over all her crops."
-        ru = ""
+        ru = "Бывшая батрачка %name% вскоре ушла из %companyname%. Она купила участок земли где-то на {юге | севере | востоке | западе} и вполне процветала, пока солдаты одного вельможи не повесили её на дереве за отказ отдать весь урожай."
     }
     // context: thief_southern_background.o.onBuildDescription
     {
         en = "{Raised by thieves on a diet of honeymilk and stolen gold, %name% started life off on the wrong foot. | Raised by a drunken father and an ill mother, %name% was parented straight into a life of thievery. | Born as the sixth-child of an already impoverished family, the budding thief %name% first learned the craft by stealing the last bits of dinner. | Growing up in a family servant to a rich merchant, the eventual-thief %name% spent many years staring at decadent opulence - and stealing from it. | Taken in by a local orphanage, it wasn't long for %name% to start taking abuse from the lowly orphans. She fell back on thieving to survive. | Orphaned, %name% grew up as a street urchin, his days governed by cutting purses and picking pockets. | While never particularly in need of money, %name%'s jealousy over material things led her to thieving. | The profligacy of the rich amidst crowds of poor always rubbed %name% the wrong way. So she stole from them both and gave to herself. | %name%'s father taught her all there was to know about stealing including, unfortunately, how to backstab. | The church steals with a silver plate. The lords do it with the taxman. So %name% figured why can't she do it with her own two hands? | Impoverished while growing up, %name% took to stealing bread. Well-fed, she soon took to stealing crowns.} {After years of successful stealing, one mistake landed %name% in a dungeon. Thankfully, years of stealing also meant years of lockpicking and she didn't spend long. | But when she was caught trying to steal a temple's chalice, a talk with a monk convinced %name% to perhaps take a different path. | Unfortunately, a smash-and-grab at a local store ended with %name% being caught red-handed. She was soon profiled on posters everywhere, making her work difficult. | Daring to cut the purse of a fat trader, %name% soon found herself nursing a hand absent of a few fingers. She really liked those fingers, too. | %name%'s thievery eventually placed her at the head of an entire guild. But after a dozen failed assassination attempts, the thief realized there was nobody to trust in her line of work. | Partnering up with a beautiful woman, %name% managed to steal from everybody. Too bad the woman stole from her, in the end. | Trying to sell some goods, a trusted fence turned out to be a traitorous informant. One bad pillory experience later and the thief was exiled from %randomtown%. | It was the perfect heist. That's all that is said about it. Now, %name% just needs to lay low. | Tortured by a rival gang, she came to miss a number of teeth, fingernails, and any drive to return to thieving. | Her time as a thief came to an end when, arrested, she spent five days pilloried during tomato season. | Naturally, it wasn't long until she went to prison. She doesn't speak of her time there, but it is obvious she wishes to never return. | But one day she learned there are much better ways to spin a blade for a coin than petty thievery. | But her half-brother was captured by a local gang, forcing the thief to find new ways to pay the hefty ransom. | But life as a brigand is not easy. Arrested for eating a chicken that was not hers, the man forfeited two fingers and any will to keep thieving. | After a heist went south, the woman fingered all her former partners to save her own hide. Now she can never go back to thieving.} {For all you know %name% is just using sellswords to hide behind. Regardless of her reasons, she's still going to have to earn her pay. | You recognize %name% from some posters.  Well, a woman who has gotten this far without being caught must have some value. | With one hand, %name% twirls a blade between her fingers. With the other, she snags your purse. Impressive. Now give it back. | Years of thieving have made %name% adept at escaping trouble. | %name% has the skills to be a good mercenary, just be sure to watch your purse while around her. | You can't trust a woman like %name%, but that attribute has plenty of company anyway. | Supposedly, somebody once shot an arrow at %name%. They missed, but the thief kept the feathers. | %name%'s effort to join sellswords better not be a scheme to steal from your coffers. | Wanted posters say %name% is considered 'armed and dangerous'. Perfect. | There are plenty of lawmen looking for %name%. Maybe you can get them to join, too.}"
-        ru = ""
+        ru = "{Воспитанная ворами на медовом молоке и краденом золоте, %name% с первых дней жизни встала не на ту ногу. | Выросшая с отцом-пьяницей и больной матерью, %name% с детства ступила на воровскую стезю. | Шестой ребёнок в уже обнищавшей семье, будущая воровка %name% освоила ремесло, таская последние куски с ужина. | Выросшая в семье, служившей богатому купцу, будущая воровка %name% долгие годы взирала на вопиющую роскошь — и обкрадывала её. | Попав в местный приют, %name% быстро познала побои и издевательства от тамошних оборванцев. Чтобы выжить, она пустилась в воровство. | Осиротев, %name% выросла уличной оборванкой, и дни её подчинялись одному: срезать кошельки и обчищать карманы. | Хотя в деньгах %name% никогда особенно не нуждалась, зависть к чужим вещам привела её к воровству. | Расточительство богачей среди толп нищих всегда раздражало %name%, так что она обкрадывала и тех и других, а нажитое забирала себе. | Отец %name% научил её всему, что нужно знать о воровстве, в том числе, увы, и умению всадить нож в спину. | Церковь обирает под звон серебряной тарелки. Вельможи — руками сборщиков налогов. Так почему бы %name% не делать того же собственными руками? | Нужда в детстве научила %name% воровать хлеб. Наевшись, она вскоре начала воровать кроны.} {После многих лет удачного воровства одна ошибка привела %name% в темницу. К счастью, годы воровства также означали годы возни с замками, и задержалась она там недолго. | Но когда её поймали на попытке украсть храмовую чашу, разговор с монахом убедил %name%, что, возможно, стоит выбрать другую дорогу. | К несчастью, налёт на местную лавку закончился тем, что %name% взяли с поличным. Вскоре её приметы были на всех розыскных листках, что серьёзно осложнило ей работу. | Осмелившись срезать кошель у толстого торговца, %name% вскоре обнаружила, что из руки исчезло несколько пальцев. А ведь она их так любила. | Воровской талант %name% в конце концов сделал её главой целой гильдии. Но после дюжины неудачных покушений воровка поняла: в их ремесле доверять нельзя никому. | Взявшись за дело с красавицей, %name% умудрилась обокрасть всех на свете. Жаль только, что в итоге сама красавица обокрала её. | При попытке сбыть товар надёжный скупщик оказался коварным осведомителем. После одного печального визита на позорный столб воровку изгнали из %randomtown%. | Это было идеальное ограбление. Больше о нём ничего не говорят. Теперь %name% нужно лишь затаиться. | Истязанная соперничающей бандой, она лишилась нескольких зубов, ногтей и всякого желания возвращаться к воровству. | Её воровская карьера оборвалась, когда её схватили и она провела пять дней на позорном столбе в сезон помидоров. | Само собой, вскоре она угодила в тюрьму. О времени, проведённом там, она не рассказывает, но очевидно, что возвращаться туда не желает. | Но однажды она поняла, что вращать клинок ради монеты можно куда выгоднее, чем занимаясь мелким воровством. | Но местная шайка схватила её сводного брата, и воровке пришлось искать новые способы собрать немалый выкуп. | Но жизнь разбойницы нелегка. Попавшись на поедании чужой курицы, эта женщина лишилась двух пальцев и любой охоты дальше воровать. | После того как ограбление пошло не по плану, эта женщина сдала всех бывших сообщников, лишь бы спасти свою шкуру. Теперь ей уже никогда не вернуться к воровству.} {Кто знает, может, %name% просто прячется за спинами наёмников. Каковы бы ни были её причины, плату ей всё равно придётся отрабатывать. | Вы узнаёте %name% по розыскным листкам. Что ж, женщина, забравшаяся так далеко и не попавшаяся, чего-нибудь да стоит. | Одной рукой %name% вертит клинок между пальцами. Другой срезает ваш кошель. Впечатляет. А теперь отдайте его. | Годы воровства научили %name% ловко уходить от беды. | У %name% есть задатки хорошего наёмника, только следите за своим кошелем, когда она рядом. | Такой женщине, как %name%, доверять нельзя, но этим качеством отличается немало других. | Говорят, кто-то однажды пустил в %name% стрелу. Стрелок промахнулся, но воровка прихватила перья себе. | Лучше бы стремление %name% вступить в отряд наёмников не оказалось уловкой, чтобы обчистить вашу казну. | В розыскных листках %name% числится как 'вооружена и опасна'. Идеально. | Многие блюстители закона разыскивают %name%. Может, вам удастся заодно завербовать и их.}"
     }
     // context: thief_southern_background.o.onBuildDescription
     {
         en = "{Raised by thieves on a diet of honeymilk and stolen gold, %name% started life off on the wrong foot. | Raised by a drunken father and an ill mother, %name% was parented straight into a life of thievery. | Born as the sixth-child of an already impoverished family, the budding thief %name% first learned the craft by stealing the last bits of dinner. | Growing up in a family servant to a rich merchant, the eventual-thief %name% spent many years staring at decadent opulence - and stealing from it. | Taken in by a local orphanage, it wasn't long for %name% to start taking abuse from the lowly orphans. %name% fell back on thieving to survive. | Orphaned, %name% grew up as a street urchin, days governed by cutting purses and picking pockets. | While never particularly in need of money, %name%'s jealousy over material things led him to thieving. | The profligacy of the rich amidst crowds of poor always rubbed %name% the wrong way. So %name% stole from them both and gave to one's self. | %name%'s father taught all there was to know about stealing including, unfortunately, how to backstab. | The church steals with a silver plate. The lords do it with the taxman. So %name% figured why not do it with your own two hands? | Impoverished while growing up, %name% took to stealing bread. Well-fed, he soon took to stealing crowns.} {After years of successful stealing, one mistake landed %name% in a dungeon. Thankfully, years of stealing also meant years of lockpicking and he didn't spend long. | But when he was caught trying to steal a temple's chalice, a talk with a monk convinced %name% to perhaps take a different path. | Unfortunately, a smash-and-grab at a local store ended with %name% being caught red-handed. He was soon profiled on posters everywhere, making his work difficult. | Daring to cut the purse of a fat trader, %name% soon found himself nursing a hand absent of a few fingers. He really liked those fingers, too. | %name%'s thievery eventually placed him at the head of an entire guild. But after a dozen failed assassination attempts, the thief realized there was nobody to trust in his line of work. | Partnering up with a beautiful woman, %name% managed to steal from everybody. Too bad the woman stole from him, in the end. | Trying to sell some goods, a trusted fence turned out to be a traitorous informant. One bad pillory experience later and the thief was exiled from %randomtown%. | It was the perfect heist. That's all that is said about it. Now, %name% just needs to lay low. | Tortured by a rival gang, he came to miss a number of teeth, fingernails, and any drive to return to thieving. | His time as a thief came to an end when, arrested, he spent five days pilloried during tomato season. | Naturally, it wasn't long until he went to prison. He doesn't speak of his time there, but it is obvious he wishes to never return. | But one day he learned there are much better ways to spin a blade for a coin than petty thievery. | But his half-brother was captured by a local gang, forcing the thief to find new ways to pay the hefty ransom. | But life as a brigand is not easy. Arrested for eating a chicken that was not his, the man forfeited two fingers and any will to keep thieving. | After a heist went south, the man fingered all his former partners to save his own hide. Now he can never go back to thieving.} {For all you know %name% is just using sellswords to hide behind. Regardless of his reasons, he's still going to have to earn his pay. | You recognize %name% from some posters.  Well, a man who has gotten this far without being caught must have some value. | With one hand, %name% twirls a blade between his fingers. With the other, he snags your purse. Impressive. Now give it back. | Years of thieving have made %name% adept at escaping trouble. | %name% has the skills to be a good mercenary, just be sure to watch your purse while around him. | You can't trust a man like %name%, but that attribute has plenty of company anyway. | Supposedly, somebody once shot an arrow at %name%. They missed, but the thief kept the feathers. | %name%'s effort to join sellswords better not be a scheme to steal from your coffers. | Wanted posters say %name% is considered 'armed and dangerous'. Perfect. | There are plenty of lawmen looking for %name%. Maybe you can get them to join, too.}"
-        ru = ""
+        ru = "{Воспитанный ворами на медовом молоке и краденом золоте, %name% с первых дней жизни встал не на ту ногу. | Выросший с отцом-пьяницей и больной матерью, %name% с детства ступил на воровскую стезю. | Шестой ребёнок в уже обнищавшей семье, будущий вор %name% освоил ремесло, таская последние куски с ужина. | Выросший в семье, служившей богатому купцу, будущий вор %name% долгие годы взирал на вопиющую роскошь — и обкрадывал её. | Попав в местный приют, %name% быстро познал побои и издевательства от тамошних оборванцев. Чтобы выжить, %name% пустился в воровство. | Осиротев, %name% вырос уличным оборвышем, и дни его подчинялись одному: срезать кошельки и обчищать карманы. | Хотя в деньгах %name% никогда особенно не нуждался, зависть к чужим вещам привела его к воровству. | Расточительство богачей среди толп нищих всегда раздражало %name%, так что %name% обкрадывал и тех и других, а нажитое забирал себе. | Отец %name% научил его всему, что нужно знать о воровстве, в том числе, увы, и умению всадить нож в спину. | Церковь обирает под звон серебряной тарелки. Вельможи — руками сборщиков налогов. Так почему бы %name% не делать того же собственными руками? | Нужда в детстве научила %name% воровать хлеб. Наевшись, он вскоре начал воровать кроны.} {После многих лет удачного воровства одна ошибка привела %name% в темницу. К счастью, годы воровства также означали годы возни с замками, и задержался он там недолго. | Но когда его поймали на попытке украсть храмовую чашу, разговор с монахом убедил %name%, что, возможно, стоит выбрать другую дорогу. | К несчастью, налёт на местную лавку закончился тем, что %name% взяли с поличным. Вскоре его приметы были на всех розыскных листках, что серьёзно осложнило ему работу. | Осмелившись срезать кошель у толстого торговца, %name% вскоре обнаружил, что из руки исчезло несколько пальцев. А ведь он их так любил. | Воровской талант %name% в конце концов сделал его главой целой гильдии. Но после дюжины неудачных покушений вор понял: в их ремесле доверять нельзя никому. | Взявшись за дело с красавицей, %name% умудрился обокрасть всех на свете. Жаль только, что в итоге сама красавица обокрала его. | При попытке сбыть товар надёжный скупщик оказался коварным осведомителем. После одного печального визита на позорный столб вора изгнали из %randomtown%. | Это было идеальное ограбление. Больше о нём ничего не говорят. Теперь %name% нужно лишь затаиться. | Истязанный соперничающей бандой, он лишился нескольких зубов, ногтей и всякого желания возвращаться к воровству. | Его воровская карьера оборвалась, когда его схватили и он провёл пять дней на позорном столбе в сезон помидоров. | Само собой, вскоре он угодил в тюрьму. О времени, проведённом там, он не рассказывает, но очевидно, что возвращаться туда не желает. | Но однажды он понял, что вращать клинок ради монеты можно куда выгоднее, чем занимаясь мелким воровством. | Но местная шайка схватила его сводного брата, и вору пришлось искать новые способы собрать немалый выкуп. | Но жизнь разбойника нелегка. Попавшись на поедании чужой курицы, этот человек лишился двух пальцев и любой охоты дальше воровать. | После того как ограбление пошло не по плану, этот человек сдал всех бывших сообщников, лишь бы спасти свою шкуру. Теперь ему уже никогда не вернуться к воровству.} {Кто знает, может, %name% просто прячется за спинами наёмников. Каковы бы ни были его причины, плату ему всё равно придётся отрабатывать. | Вы узнаёте %name% по розыскным листкам. Что ж, мужчина, забравшийся так далеко и не попавшийся, чего-нибудь да стоит. | Одной рукой %name% вертит клинок между пальцами. Другой срезает ваш кошель. Впечатляет. А теперь отдайте его. | Годы воровства научили %name% ловко уходить от беды. | У %name% есть задатки хорошего наёмника, только следите за своим кошелем, когда он рядом. | Такому мужчине, как %name%, доверять нельзя, но этим качеством отличается немало других. | Говорят, кто-то однажды пустил в %name% стрелу. Стрелок промахнулся, но вор прихватил перья себе. | Лучше бы стремление %name% вступить в отряд наёмников не оказалось уловкой, чтобы обчистить вашу казну. | В розыскных листках %name% числится как 'вооружён и опасен'. Идеально. | Многие блюстители закона разыскивают %name%. Может, вам удастся заодно завербовать и их.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\vagabond_background.nut
     // context: vagabond_background.o.create.m.BackgroundDescription
     {
         en = "Vagabonds are used to long travels, but don't excel in anything in particular."
-        ru = ""
+        ru = "Бродяги привычны к долгим скитаниям, но ни в чём особенном не преуспевают."
     }
     // context: vagabond_background.o.create.m.GoodEnding
     {
         en = "Some %people% were just intended to wander. While %their% time with the %companyname% went well, %name% the vagabond eventually departed with the company and set off on the roads once more. You've no idea where %they're% gone, you just know all %they're% interested in is going."
-        ru = ""
+        ru = "Некоторым просто на роду написано скитаться. Время, проведённое с %companyname%, прошло неплохо, но бродяга %name% в конце концов покинул отряд и снова отправился в путь. Вы понятия не имеете, куда его занесло; знаете лишь, что всё, чего он хочет, — это идти дальше."
     }
     // context: vagabond_background.o.create.m.BadEnding
     {
         en = "As the company fell apart, it's little surprise that a vagabond like %name% chose to leave it behind and return to the roads. Unfortunately, with the world in such a dire state, it did not take long for %them% to find trouble. %Their% body was found hanging outside a small farming village. A sign nailed to his chest read: 'No Free Rangers'."
-        ru = ""
+        ru = "Когда отряд развалился, неудивительно, что такой бродяга, как %name%, решил оставить всё это позади и вернуться на дороги. К несчастью, мир пребывал в таком ужасном состоянии, что неприятности ждать себя не заставили. Его тело нашли висящим возле небольшой крестьянской деревушки. К груди было прибито объявление: 'Вольным рейнджерам здесь не место'."
     }
     // context: vagabond_background.o.create.m.Titles
     {
         en = "the Vagabond"
-        ru = ""
+        ru = "Бродяга"
     }
     // context: vagabond_background.o.create.m.Titles
     {
         en = "Threefeet"
-        ru = ""
+        ru = "Трёхфут"
     }
     // context: vagabond_background.o.create.m.Titles
     {
         en = "Bindlestiff"
-        ru = ""
+        ru = "Котомочник"
     }
     // context: vagabond_background.o.create.m.Titles
     {
         en = "Tatterdemalion"
-        ru = ""
+        ru = "Оборванец"
     }
     // context: vagabond_background.o.create.m.Titles
     {
         en = "the Traveller"
-        ru = ""
+        ru = "Странник"
     }
     // context: vagabond_background.o.onBuildDescription
     {
         // return "{Pushed out of his town by war, %name% wanders the world as a vagabond. | Lazy and unmotivated, %name% one day put all three of his belongings into a knapsack and hit the road. | Never a strong learner in school, %name% dropped out to wander the earth. | %name% did not have the business acumen to protect %their% inheritance from debtors, lawmen, and other maleficent men. Now %they% wanders with the last of %their% crowns jangling in a pocket. | Life on the road has taught %name% to be a jack of all trades, and a master of none - except walking, of course. | Not quite one for the city, and not quite one for the wild, %name% spends %their% purposeless days traveling between both. | During %their% drinking days, %name% managed to gamble away a small fortune. Now homeless, %they% simply wanders. | When %their% %partner% was murdered while %they% was away, %name% refused to sleep in the house. The %person% walks the earth, trying to forget the memory. | %Their% son murdered five others. In shame, %name% abandoned %their% hometown to walk the earth and forget %their% failures as a father.} {But when a gang of thieves took all he had - including %their% shoes - %they% knew %they% needed yet another change. | But when %they% came to a literal fork in the road, the %person% realized %they% hadn\'t eaten in some time. %Their% stomach demanded a change in scenery - and diet. | Sadly, the world is not a pleasant place for those who nobody would miss. %They% was harassed and bullied every day. | After one particularly harsh day trudging through mud, %they% realized there was no life to be had in walking around. | Strangely, one day %they% came across his long-forgotten brother %they%-never-had who said there was plenty of walking to be done for a mercenary outfit - and they\'d pay %them% to do it, too! | Like any good, impulsive %person%, %they% flipped a coin on whether or not to try %their% hand at mercenary work.} {%They're% not particularly good at anything, but %name% has seen and done a lot, and that\'s worth at least something. | Mucking about this violent land and surviving with all %their% limbs is a lot more than some folks can say. | A mercenary band would be but another adventure for a vagabond like %name%. One hopes %they% survives to write about it. | Through %their% travels %their% only weapon was a walking stick. Let\'s see how %they% does with something a smidge sharper. | A thief, a scoundrel, a baker, a tailor, %name%\'s done it all. Too bad %they% was never good at any of those things. Maybe it\'ll be different this time. | The world has been harsh to %name% for many years now. That isn\'t going to change, but at least %they% will be with %sibling%s now.}";
         mode = "pattern"
         en = "{Pushed out of his town by war, %name% wanders the world as a vagabond. | Lazy and unmotivated, %name% one day put all three of his belongings into a knapsack and hit the road. | Never a strong learner in school, %name% dropped out to wander the earth. | %name% did not have the business acumen to protect %their% inheritance from debtors, lawmen, and other maleficent men. Now %they% wanders with the last of %their% crowns jangling in a pocket. | Life on the road has taught %name% to be a jack of all trades, and a master of none - except walking, of course. | Not quite one for the city, and not quite one for the wild, %name% spends %their% purposeless days traveling between both. | During %their% drinking days, %name% managed to gamble away a small fortune. Now homeless, %they% simply wanders. | When %their% %partner% was murdered while %they% was away, %name% refused to sleep in the house. The %person% walks the earth, trying to forget the memory. | %Their% son murdered five others. In shame, %name% abandoned %their% hometown to walk the earth and forget %their% failures as a father.} {But when a gang of thieves took all he had - including %their% shoes - %they% knew %they% needed yet another change. | But when %they% came to a literal fork in the road, the %person% realized %they% hadn't eaten in some time. %Their% stomach demanded a change in scenery - and diet. | Sadly, the world is not a pleasant place for those who nobody would miss. %They% was harassed and bullied every day. | After one particularly harsh day trudging through mud, %they% realized there was no life to be had in walking around. | Strangely, one day %they% came across his long-forgotten brother %they%-never-had who said there was plenty of walking to be done for a mercenary outfit - and they'd pay %them% to do it, too! | Like any good, impulsive %person%, %they% flipped a coin on whether or not to try %their% hand at mercenary work.} {%They're% not particularly good at anything, but %name% has seen and done a lot, and that's worth at least something. | Mucking about this violent land and surviving with all %their% limbs is a lot more than some folks can say. | A mercenary band would be but another adventure for a vagabond like %name%. One hopes %they% survives to write about it. | Through %their% travels %their% only weapon was a walking stick. Let's see how %they% does with something a smidge sharper. | A thief, a scoundrel, a baker, a tailor, %name%'s done it all. Too bad %they% was never good at any of those things. Maybe it'll be different this time. | The world has been harsh to %name% for many years now. That isn't going to change, but at least %they% will be with %sibling%s now.}"
-        ru = ""
+        ru = "{Изгнанный войной из родного города, %name% скитается по свету бродягой. | Ленивый и безынициативный, %name% однажды сложил в котомку все свои пожитки — а их было ровно три — и отправился в путь. | Никогда не отличавшийся прилежанием в учёбе, %name% бросил школу и ушёл скитаться по белу свету. | %name% не хватило деловой хватки, чтобы защитить своё наследство от кредиторов, законников и прочих лихих людей. Теперь он скитается, и последние кроны позвякивают у него в кармане. | Жизнь на дорогах научила %name% быть на все руки мастером — и ни в чём не мастаком, кроме ходьбы, разумеется. | Не созданный ни для города, ни для глуши, %name% проводит бесцельные дни, скитаясь между тем и другим. | В свои пьяные деньки %name% умудрился спустить в азартных играх целое состояние. Теперь, бездомный, он просто скитается. | Когда его %partner% убили, пока он был в отлучке, %name% отказался спать в доме. Этот человек бродит по свету, пытаясь забыть пережитое. | Его сын убил пятерых. От стыда %name% покинул родной город и ушёл бродить по свету, чтобы забыть свои неудачи на отцовском поприще.} {Но когда шайка воров отобрала у него всё, даже башмаки, он понял, что пора снова что-то менять. | Но когда он буквально упёрся в развилку дорог, то понял, что уже давно ничего не ел. Желудок требовал сменить обстановку — и рацион. | Увы, мир не слишком приветлив к тем, кого никто не хватится. Его каждый день задевали и травили. | После одного особенно тяжёлого дня, проведённого в месиве грязи, он понял, что в бесконечной ходьбе жизни нет. | Как ни странно, однажды ему повстречался давно позабытый брат, которого у него никогда не было, и сказал, что для наёмного отряда всегда найдётся работа — ходить пешком, и за это ещё и заплатят! | Как всякий добрый импульсивный человек, он подбросил монетку, чтобы решить, стоит ли пробовать себя в наёмном деле.} {Он не особенно хорош ни в чём, но %name% много повидал и сделал, и это хотя бы чего-то да стоит. | Шляться по этой жестокой земле и сохранить при этом все конечности — уже больше, чем могут сказать о себе иные. | Отряд наёмников станет для такого бродяги, как %name%, всего лишь очередным приключением. Хочется надеяться, он переживёт его и напишет об этом. | В своих странствиях он обходился единственным оружием — посохом. Посмотрим, как справится с чем-нибудь чуть более острым. | Вор, мерзавец, пекарь, портной — %name% перепробовал всё. Жаль только, ни в одном из этих дел он так и не преуспел. Может, на этот раз будет иначе. | Мир уже много лет суров к %name%. Это не изменится, но хотя бы теперь он будет среди родных.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\wildman_background.nut
     // context: wildman_background.o.create.m.BackgroundDescription
     {
         en = "Wildmen are used to the hard life of the wild where only the strong prevail. They are less used to the life of cities, where the astute and deceitful rule."
-        ru = ""
+        ru = "Дикари привычны к тяжёлой жизни в дебрях, где выживают только сильные. К городской жизни, где правят хитрые и лживые, они привычны куда меньше."
     }
     // context: wildman_background.o.create.m.GoodEnding
     {
         en = "While the %companyname% visited a town for rest and recuperation, a local princess took a shine to %name% the wildman. He was 'purchased' for a large sum of gold and given to the noblewoman. You went and visited the man recently. For dinner, he sat at a kingly table, grinning goofily and mimicking the nobles around him as best he could. His new and inexplicable wife adored him, and him her. When you said your goodbyes, he offered you a heavy golden crown off the top of his head. It weighed heavy with traditions and ancient histories. You said it'd be best if he kept it. The wildman shrugged and walked off, spinning the circlet around a finger."
-        ru = ""
+        ru = "Пока %companyname% останавливалась в городе для отдыха и поправки, местная принцесса обратила внимание на дикаря %name%. Его 'купили' за большую сумму золота и отдали знатной женщине. Недавно вы навестили этого мужчину. За ужином он сидел за королевским столом, глупо ухмылялся и как мог подражал знати вокруг. Его новая, необъяснимая жена обожала его, а он — её. Прощаясь, он предложил вам тяжёлую золотую корону со своей головы. Она отягощала традициями и древней историей. Вы сказали, что ему лучше оставить её себе. Дикарь пожал плечами и ушёл, вращая обод на пальце."
     }
     // context: wildman_background.o.create.m.BadEnding
     {
         en = "%name% the wildman stayed with the fragmenting %companyname% for a time and then, just like that, he was gone. The company went out looking for him in a forest, eventually finding some sort of crude note: an enormous pile of crowns next to a dirt-drawing of the %companyname% and some of its members, all of them being hugged by a big, literal stick figure with a goofy smile on its face. There was also an offering of a dead, half-eaten rabbit."
-        ru = ""
+        ru = "Дикарь %name% ещё какое-то время оставался с распадающейся %companyname%, а потом просто исчез. Отряд отправился искать его в лесу и в конце концов нашёл что-то вроде грубой записки: огромную кучу крон рядом с нарисованной на земле %companyname% и несколькими её членами, всех их обнимала большая буквальная палочная фигурка с глупой улыбкой на лице. Там же было подношение — мёртвый, наполовину съеденный кролик."
     }
     // context: wildman_background.o.create.m.Titles
     {
         en = "the Savage"
-        ru = ""
+        ru = "Свирепый"
     }
     // context: wildman_background.o.create.m.Titles
     {
         en = "the Outcast"
-        ru = ""
+        ru = "Изгой"
     }
     // context: wildman_background.o.create.m.Titles
     {
         en = "the Wildman"
-        ru = ""
+        ru = "Дикарь"
     }
     // context: wildman_background.o.create.m.Titles
     {
         en = "the Feral"
-        ru = ""
+        ru = "Одичавший"
     }
     // context: wildman_background.o.create.m.Titles
     {
         en = "the Wild"
-        ru = ""
+        ru = "Дикий"
     }
     // context: wildman_background.o.getTooltip.ret.push().text
     {
         en = "[color=%negative%]-15%[/color] Experience Gain"
-        ru = ""
+        ru = "[color=%negative%]-15%[/color] к получению опыта"
     }
     // context: wildman_background.o.setGender.m.Name
     {
         en = "Wildwoman"
-        ru = ""
+        ru = "Дикарка"
     }
     // context: wildman_background.o.setGender.m.BackgroundDescription
     {
         en = "Wildwomen are used to the hard life of the wild where only the strong prevail. They are less used to the life of cities, where the astute and deceitful rule."
-        ru = ""
+        ru = "Дикарки привычны к тяжёлой жизни в дебрях, где выживают только сильные. К городской жизни, где правят хитрые и лживые, они привычны куда меньше."
     }
     // context: wildman_background.o.setGender.m.GoodEnding
     {
         en = "While the %companyname% visited a town for rest and recuperation, a local prince took a shine to %name% the wildwoman. She was 'purchased' for a large sum of gold and given to the nobleman. You went and visited the woman recently. For dinner, she sat at a kingly table, grinning goofily and mimicking the nobles around her as best she could. Her new and inexplicable husband adored her, and her him. When you said your goodbyes, she offered you a heavy golden crown off the top of her head. It weighed heavy with traditions and ancient histories. You said it'd be best if she kept it. The wildwoman shrugged and walked off, spinning the circlet around a finger."
-        ru = ""
+        ru = "Пока %companyname% останавливалась в городе для отдыха и поправки, местный принц обратил внимание на дикарку %name%. Её 'купили' за большую сумму золота и отдали знатному господину. Недавно вы навестили эту женщину. За ужином она сидела за королевским столом, глупо ухмылялась и как могла подражала знати вокруг. Её новый, необъяснимый муж обожал её, а она — его. Прощаясь, она предложила вам тяжёлую золотую корону со своей головы. Она отягощала традициями и древней историей. Вы сказали, что ей лучше оставить её себе. Дикарка пожала плечами и ушла, вращая обод на пальце."
     }
     // context: wildman_background.o.onBuildDescription
     {
         en = "{For some, the wild is a refuge. | It is said that %person% is born with the wilderness in %them%, and that %they% does wrong by turning %their% back on it. | Civilization is a stain, one prolonged arming of every next-generation to better battle the ultimate enemy: Mother Nature herself. | In a time of war, it's not surprising that many once again seek refuge in the wild. | Some people flee from town to town. Others stop in between, disappearing into the tranquil forests.} {%name% once found a safe register amongst the trees, but that time is over. | Once a mysterious figure to hunters - the famed masskewatsthat - %name% now returns to civilization for reasons unknown. | %name%'s got the hands of a blacksmith, but the hygiene of a pigsty. | Maybe it was spurned love, or maybe just war, but %name% has spent the last decade far from the rest of mankind. | Possibly a poacher who settled where %they% hunted, %name%'s lived amongst the trees for untold years. | With cleverly stitched garb, %name%'s atavistic appearance perhaps belies a past as a tailor or tanner.} {There is an obvious language barrier with the wildman, but for some reason %they% seems very willing to fight. Let's hope %their% newfound 'calling' doesn't have a darker purpose behind it. | Colorful and permanent ritual rites circle about %their% body. When asked why %they% wishes to join a band of mercenaries, %they% hoots and, with a crooked finger, replicates one of %their% fleshen arts across the sky. | Wounds, old and fresh, dot %their% already mottled body. And they are not superficial - this %person% had been fighting something fierce in the wild. | One has to wonder if the calamities which chased %them% into the forests have come to chase %them% back out. | Judging by %their% wild grunting, it's doubtful %they%'s here to rejoin civilization. | Years as a recluse haven't made the %person% forget what a few crowns can get you. The question is, why did %they% come back? | He has the strength to wrestle a boar - and %their% many scars makes you wonder if perhaps %they% did.}"
-        ru = ""
+        ru = "{Для некоторых дикая природа — убежище. | Говорят, что такой человек рождается с дикой природой в душе и поступает дурно, поворачиваясь к ней спиной. | Цивилизация — это пятно, долгая подготовка каждого нового поколения к борьбе с извечным врагом — самой Матерью-Природой. | В пору войны неудивительно, что многие снова ищут убежища в диких землях. | Одни бегут из города в город. Другие застревают на полпути и исчезают в безмятежных лесах.} {Однажды %name% обрёл надёжное укрытие среди деревьев, но это время прошло. | Некогда загадочная для охотников личность — прославленный 'масскьюатстат' — %name% теперь возвращается к цивилизации по неизвестным причинам. | Руки у %name% кузнечные, а вот гигиена — как в свинарнике. | Быть может, виной тому отвергнутая любовь, а может, просто война, но последние десять лет %name% провёл вдали от остальных людей. | Возможно, браконьер, осевший там, где охотился, — %name% прожил среди деревьев несчётные годы. | В хитро сшитом тряпье атавистическая внешность %name% скрывает, быть может, прошлое портного или кожевника.} {С дикарём явная языковая преграда, но почему-то драться он, похоже, весьма не прочь. Будем надеяться, за его новообретённым 'призванием' не кроется нечто более тёмное. | Яркие несмываемые обрядовые знаки покрывают всё его тело. Когда его спрашивают, зачем он хочет вступить в отряд наёмников, он ухает и кривым пальцем повторяет в воздухе один из своих телесных узоров. | Старые и свежие раны усеивают его и без того пятнистое тело. И они не поверхностны: этот человек сражался в дебрях с чем-то свирепым. | Невольно задумаешься: уж не те ли беды, что загнали его в леса, теперь гонят его обратно? | Судя по его дикому ворчанию, вряд ли он здесь, чтобы вернуться к цивилизации. | Годы затворничества не заставили этого человека забыть, что можно купить на пару крон. Вопрос в том, зачем он вернулся. | В нём хватит силы, чтобы побороться с вепрем, а множество шрамов заставляет задуматься: может, он и правда это делал.}"
     }
     // FILE: mod_legends\hooks\skills\backgrounds\witchhunter_background.nut
     // context: witchhunter_background.o.create.m.BackgroundDescription
     {
         en = "Witchhunters tend to have some martial experience, and their resolve often remains unbroken even in the face of unspeakable horror."
-        ru = ""
+        ru = "Охотники на ведьм обычно имеют некоторый боевой опыт, а их решимость нередко остаётся несломленной даже перед лицом невыразимого ужаса."
     }
     // context: witchhunter_background.o.create.m.GoodEnding
     {
         en = "%name% the witchhunter eventually heard word of evil spreading in northern villages. %They% departed the %companyname% and has been burning those horrid witches at the stake ever since."
-        ru = ""
+        ru = "Охотник на ведьм %name% в конце концов прослышал, что на севере в деревнях распространяется зло. Он покинул %companyname% и с тех пор сжигает этих ужасных ведьм на кострах."
     }
     // context: witchhunter_background.o.create.m.BadEnding
     {
         en = "Word of evil spreading in the north drew %name% the witchhunter from the company. %They% departed with stakes, vials of strange liquids, and a lot of kindling. A month later a peasant found %them% wandering the northern wastes with %their% eyes gouged out and %their% mouth sewn shut. %They% had a strange symbol ironed into %their% chest and when the peasant touched it both %people% exploded."
-        ru = ""
+        ru = "Весть о зле, расползающемся по северу, выманила охотника на ведьм %name% из отряда. Он ушёл, прихватив колы, склянки со странными жидкостями и уйму хвороста. Месяц спустя крестьянин нашёл его блуждающим по северным пустошам: глаза выколоты, рот зашит. На груди у него было выжжено странное клеймо, и когда крестьянин коснулся его, оба взорвались."
     }
     // context: witchhunter_background.o.getTooltip.ret.push().text
     {
         en = "[color=%positive%]+20[/color] Resolve at morale checks against fear, panic or mind control effects. Also knows how to craft wooden stakes for use against vampires."
-        ru = ""
+        ru = "[color=%positive%]+20[/color] к решимости при проверках боевого духа против страха, паники или эффектов контроля разума. Ещё умеет мастерить деревянные колы для борьбы с вампирами."
     }
     // context: witchhunter_background.o.onBuildDescription
     {
         en = "{%name% appeared one day in %townname%, some say upon request {of the local council | of a local priest}. | %name% has a reputation of showing up where things out of the ordinary happen and being out and about at the darkest part of the night. | Being a quiet and grim %person%, %name% has the tendency to make other people feel uncomfortable around %them%, even afraid. | The name of %name% is known in many a village, for %they% has travelled the land to wherever %their% talents are needed the most.} {A Witchhunter %they% calls %themselves%. With %their% assortment of exotic tools %they% has a great deal of experience in getting people to confess in agony their sinful liaisons with demons and devils under terrible torture. | %They% refers to %themselves% as a Witchhunter, but only superstitious fools would believe this and fall for %their% preposterous tales. | A Witchhunter %they% calls %randomname%, and %they% claims to have seen horrors from beyond that would drive a lesser mind insane. | After %their% arrival in %townname%, rumors spread that %they% was on the hunt for devil worshippers and creatures of the night, but no one knew what the real purpose of %their% visit was. | In %townname% %they% killed an elderly woman and was thrown into the dungeon. As it turned out, the woman was responsible for the abduction and death of 3 infants, and so %they% was set free again. | For nights on end %they% sat in %townname%'s pub, silently studying every patron like a bird of prey circling above, %their% crossbow never far away. It didn't sit well with the residents but they didn't dare approach %them%.} {By now most of the local folks want %name% to be gone rather sooner than later and would happily see %them% join a travelling mercenary company. | It seems that whatever %their% mission was is now accomplished and so %name% offers %their% service as a mercenary. | It is somewhat obvious that %name% is not easily scared and %they% also knows how to handle a crossbow. Nobody was therefore surprised as %they% approached a mercenary company that was hiring. | Now, a mercenary company would be just the tool %they% needed to fulfill %their% personal quest against the evil from the world beyond. | Most people would be glad to get rid of %them%.}"
-        ru = ""
+        ru = "{%name% однажды объявился в %townname%; по слухам, по просьбе {местного совета | местного священника}. | О %name% идёт слава человека, который появляется там, где творятся вещи необычные, и шатается по свету в самую тёмную пору ночи. | Тихий и мрачный человек, %name% нередко заставляет окружающих чувствовать себя неловко рядом с ним, порой даже бояться. | Имя %name% известно во многих деревнях: он исходил всю землю, чтобы оказаться там, где его таланты нужны больше всего.} {Он называет себя Охотником на ведьм. С его набором диковинных инструментов у него богатый опыт: под ужасными пытками он заставляет людей в муках признаваться в греховных связях с демонами и дьяволами. | Он величает себя Охотником на ведьм, но только суеверные глупцы поверят в это и клюнут на его нелепые байки. | По словам %randomname%, он охотник на ведьм, и он утверждает, что видел потусторонние ужасы, которые свели бы с ума ум послабее. | После его появления в %townname% поползли слухи, что он охотится на поклонников дьявола и ночных тварей, но никто не знал, какова настоящая цель его приезда. | В %townname% он убил пожилую женщину и угодил в темницу. Как выяснилось, эта женщина была виновна в похищении и гибели 3 младенцев, так что его снова выпустили на свободу. | Ночи напролёт он просиживал в трактире %townname%, молча изучая каждого посетителя, словно хищная птица, кружащая в вышине, а арбалет всегда был под рукой. Местным это не нравилось, но подойти к нему они не решались.} {К этому времени большинство местных жителей хотят, чтобы %name% убрался чем скорее, тем лучше, и с радостью проводят его в какую-нибудь заезжую наёмную компанию. | Похоже, каким бы ни было его поручение, оно уже выполнено, и %name% предлагает свои услуги в качестве наёмника. | Довольно очевидно, что %name% не из пугливых и вдобавок умеет обращаться с арбалетом. Поэтому никто не удивился, когда он подошёл к наёмной компании, набиравшей людей. | Что ж, наёмная компания станет как раз тем инструментом, который нужен ему для его личной борьбы со злом из потустороннего мира. | Большинство людей были бы рады от него избавиться.}"
     }
     // FILE: mod_legends\hooks\skills\effects\acid_effect.nut
     // context: acid_effect.o.getDescription
