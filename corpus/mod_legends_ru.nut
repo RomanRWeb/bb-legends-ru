@@ -25426,4002 +25426,4002 @@ local pairs = [
     // context: ::Const.Strings.CharacterNames
     {
         en = "Barral"
-        ru = ""
+        ru = "Барраль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Beneset"
-        ru = ""
+        ru = "Бенесет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bermond"
-        ru = ""
+        ru = "Бермон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bernat"
-        ru = ""
+        ru = "Бернат"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bernat-Aton"
-        ru = ""
+        ru = "Бернат-Атон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bernat-Ezi"
-        ru = ""
+        ru = "Бернат-Эзи"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Blasi"
-        ru = ""
+        ru = "Блази"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Borel"
-        ru = ""
+        ru = "Борель"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Carles"
-        ru = ""
+        ru = "Карлес"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Centolh"
-        ru = ""
+        ru = "Сентоль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dat"
-        ru = ""
+        ru = "Дат"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dodon"
-        ru = ""
+        ru = "Додон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Doumenge"
-        ru = ""
+        ru = "Думанж"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Duran"
-        ru = ""
+        ru = "Дюран"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ebles"
-        ru = ""
+        ru = "Эбль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Enric"
-        ru = ""
+        ru = "Энрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ermengau"
-        ru = ""
+        ru = "Эрменгау"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ferrand"
-        ru = ""
+        ru = "Ферран"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Folquet"
-        ru = ""
+        ru = "Фолькет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Frederi"
-        ru = ""
+        ru = "Фредери"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Garcia"
-        ru = ""
+        ru = "Гарсия"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gaston"
-        ru = ""
+        ru = "Гастон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gautier"
-        ru = ""
+        ru = "Готье"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Girard"
-        ru = ""
+        ru = "Жирар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Girvais"
-        ru = ""
+        ru = "Жерве"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Godafres"
-        ru = ""
+        ru = "Годафрес"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gui"
-        ru = ""
+        ru = "Ги"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guigues"
-        ru = ""
+        ru = "Гиг"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guiraud"
-        ru = ""
+        ru = "Гиро"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guitart"
-        ru = ""
+        ru = "Гитарт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jacme"
-        ru = ""
+        ru = "Жакме"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jaufret"
-        ru = ""
+        ru = "Жоффре"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Joan"
-        ru = ""
+        ru = "Жоан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jorge"
-        ru = ""
+        ru = "Хорхе"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Julian"
-        ru = ""
+        ru = "Юлиан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Leon"
-        ru = ""
+        ru = "Леон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Loui"
-        ru = ""
+        ru = "Луи"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lop"
-        ru = ""
+        ru = "Лоп"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Matfre"
-        ru = ""
+        ru = "Матфре"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Matias"
-        ru = ""
+        ru = "Матиас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Miquel"
-        ru = ""
+        ru = "Микель"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Nicholaus"
-        ru = ""
+        ru = "Николаус"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Odon"
-        ru = ""
+        ru = "Одон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Otton"
-        ru = ""
+        ru = "Оттон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Peranudet"
-        ru = ""
+        ru = "Перанудет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Pol"
-        ru = ""
+        ru = "Поль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Pons"
-        ru = ""
+        ru = "Понс"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raimond"
-        ru = ""
+        ru = "Раймон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rainaut"
-        ru = ""
+        ru = "Рено"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rainer"
-        ru = ""
+        ru = "Райнер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raolf"
-        ru = ""
+        ru = "Раольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ricard"
-        ru = ""
+        ru = "Рикар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rogier"
-        ru = ""
+        ru = "Роже"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sancho"
-        ru = ""
+        ru = "Санчо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Savarics"
-        ru = ""
+        ru = "Саварик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Tibaud"
-        ru = ""
+        ru = "Тибо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Toumas"
-        ru = ""
+        ru = "Томас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ubald"
-        ru = ""
+        ru = "Убальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ubert"
-        ru = ""
+        ru = "Уберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Uc"
-        ru = ""
+        ru = "Юк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ugues"
-        ru = ""
+        ru = "Юг"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Agnethe"
-        ru = ""
+        ru = "Агнета"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Anna"
-        ru = ""
+        ru = "Анна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Asta"
-        ru = ""
+        ru = "Аста"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Benedikte"
-        ru = ""
+        ru = "Бенедикта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Birgitta"
-        ru = ""
+        ru = "Биргитта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Cecilie"
-        ru = ""
+        ru = "Сесили"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Christina"
-        ru = ""
+        ru = "Кристина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Dagmar"
-        ru = ""
+        ru = "Дагмар"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Dorothea"
-        ru = ""
+        ru = "Доротея"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elisabeth"
-        ru = ""
+        ru = "Элизабет"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ellinor"
-        ru = ""
+        ru = "Эллинор"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Emilie"
-        ru = ""
+        ru = "Эмили"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Erika"
-        ru = ""
+        ru = "Эрика"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ester"
-        ru = ""
+        ru = "Эстер"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Frederikke"
-        ru = ""
+        ru = "Фредерика"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Freja"
-        ru = ""
+        ru = "Фрейя"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Grethe"
-        ru = ""
+        ru = "Грете"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gunhild"
-        ru = ""
+        ru = "Гунхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gyda"
-        ru = ""
+        ru = "Гюда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Helena"
-        ru = ""
+        ru = "Елена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ingeborg"
-        ru = ""
+        ru = "Ингеборг"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ingegerd"
-        ru = ""
+        ru = "Ингегерд"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Johanne"
-        ru = ""
+        ru = "Йоханна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Jutta"
-        ru = ""
+        ru = "Ютта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Karin"
-        ru = ""
+        ru = "Карин"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Karoline"
-        ru = ""
+        ru = "Каролина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Katarina"
-        ru = ""
+        ru = "Катарина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Katrine"
-        ru = ""
+        ru = "Катрин"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Kirsten"
-        ru = ""
+        ru = "Кирстен"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Klara"
-        ru = ""
+        ru = "Клара"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Lise"
-        ru = ""
+        ru = "Лиза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Luitgard"
-        ru = ""
+        ru = "Люитгарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Lykke"
-        ru = ""
+        ru = "Люкке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Magdalene"
-        ru = ""
+        ru = "Магдалена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Maren"
-        ru = ""
+        ru = "Марен"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Margrethe"
-        ru = ""
+        ru = "Маргрете"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Martha"
-        ru = ""
+        ru = "Марта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ragnfrid"
-        ru = ""
+        ru = "Рагнфрид"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ragnhild"
-        ru = ""
+        ru = "Рагнхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rikissa"
-        ru = ""
+        ru = "Рикисса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sanna"
-        ru = ""
+        ru = "Санна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Silje"
-        ru = ""
+        ru = "Силье"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sofie"
-        ru = ""
+        ru = "Софи"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Svanhild"
-        ru = ""
+        ru = "Сванхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Thordis"
-        ru = ""
+        ru = "Тордис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Brigida"
-        ru = ""
+        ru = "Бригида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Cecilia"
-        ru = ""
+        ru = "Сесилия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eldrid"
-        ru = ""
+        ru = "Эльдрид"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gjertrud"
-        ru = ""
+        ru = "Гертруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gudrid"
-        ru = ""
+        ru = "Гудрид"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gunnhild"
-        ru = ""
+        ru = "Гуннхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gyrid"
-        ru = ""
+        ru = "Гюрид"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Haldora"
-        ru = ""
+        ru = "Хальдора"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Homlaug"
-        ru = ""
+        ru = "Хомлауг"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ingjerd"
-        ru = ""
+        ru = "Ингьерд"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Kristina"
-        ru = ""
+        ru = "Кристина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Margrete"
-        ru = ""
+        ru = "Маргрете"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rannveig"
-        ru = ""
+        ru = "Раннвейг"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sunniva"
-        ru = ""
+        ru = "Суннива"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Thora"
-        ru = ""
+        ru = "Тора"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Thorborg"
-        ru = ""
+        ru = "Торборг"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aleta"
-        ru = ""
+        ru = "Алета"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alfhild"
-        ru = ""
+        ru = "Альфхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alfridh"
-        ru = ""
+        ru = "Альфрид"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Beata"
-        ru = ""
+        ru = "Беата"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bothild"
-        ru = ""
+        ru = "Ботхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Edla"
-        ru = ""
+        ru = "Эдла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elin"
-        ru = ""
+        ru = "Элин"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elisabet"
-        ru = ""
+        ru = "Элизабет"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gyla"
-        ru = ""
+        ru = "Гюла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gurli"
-        ru = ""
+        ru = "Гурли"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gytha"
-        ru = ""
+        ru = "Гита"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hafrid"
-        ru = ""
+        ru = "Хафрид"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Holmfrid"
-        ru = ""
+        ru = "Хольмфрид"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Iliana"
-        ru = ""
+        ru = "Илиана"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ingfrid"
-        ru = ""
+        ru = "Ингфрид"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Linda"
-        ru = ""
+        ru = "Линда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Maer"
-        ru = ""
+        ru = "Маэр"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Malmfrid"
-        ru = ""
+        ru = "Мальмфрид"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Margareta"
-        ru = ""
+        ru = "Маргарета"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Maerta"
-        ru = ""
+        ru = "Марта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sara"
-        ru = ""
+        ru = "Сара"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sofia"
-        ru = ""
+        ru = "София"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ulvhilde"
-        ru = ""
+        ru = "Ульвхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ylva"
-        ru = ""
+        ru = "Ильва"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alfhildr"
-        ru = ""
+        ru = "Альфхильдр"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Asa"
-        ru = ""
+        ru = "Аса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aslaug"
-        ru = ""
+        ru = "Аслауг"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bothildr"
-        ru = ""
+        ru = "Ботхильдр"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Grima"
-        ru = ""
+        ru = "Грима"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gunnhildr"
-        ru = ""
+        ru = "Гуннхильдр"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Kraka"
-        ru = ""
+        ru = "Крака"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Svanhildr"
-        ru = ""
+        ru = "Сванхильдр"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Vigdis"
-        ru = ""
+        ru = "Вигдис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Addila"
-        ru = ""
+        ru = "Аддила"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adelheid"
-        ru = ""
+        ru = "Аделаида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alof"
-        ru = ""
+        ru = "Алоф"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Agnes"
-        ru = ""
+        ru = "Агнесса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Athela"
-        ru = ""
+        ru = "Атела"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Beatrix"
-        ru = ""
+        ru = "Беатриса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bertha"
-        ru = ""
+        ru = "Берта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bertrada"
-        ru = ""
+        ru = "Бертрада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bia"
-        ru = ""
+        ru = "Биа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bisina"
-        ru = ""
+        ru = "Бизина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bithild"
-        ru = ""
+        ru = "Битхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Diedke"
-        ru = ""
+        ru = "Дидке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eilika"
-        ru = ""
+        ru = "Эйлика"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Enda"
-        ru = ""
+        ru = "Энда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Frederuna"
-        ru = ""
+        ru = "Фредеруна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Geilana"
-        ru = ""
+        ru = "Гейлана"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gerberga"
-        ru = ""
+        ru = "Герберга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gisela"
-        ru = ""
+        ru = "Гизела"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Glismod"
-        ru = ""
+        ru = "Глисмод"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hadwig"
-        ru = ""
+        ru = "Хадвига"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hasala"
-        ru = ""
+        ru = "Хазала"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Heilwig"
-        ru = ""
+        ru = "Хайльвига"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Helene"
-        ru = ""
+        ru = "Елена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hildegard"
-        ru = ""
+        ru = "Хильдегарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hrothwina"
-        ru = ""
+        ru = "Хротвина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Imma"
-        ru = ""
+        ru = "Имма"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Irmgard"
-        ru = ""
+        ru = "Ирмгарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Irminburg"
-        ru = ""
+        ru = "Ирминбург"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Katharina"
-        ru = ""
+        ru = "Катарина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Kunigunde"
-        ru = ""
+        ru = "Кунигунда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Margarete"
-        ru = ""
+        ru = "Маргарете"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mathilde"
-        ru = ""
+        ru = "Матильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mechthild"
-        ru = ""
+        ru = "Мехтильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Othelindis"
-        ru = ""
+        ru = "Отелиндис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Radegund"
-        ru = ""
+        ru = "Радегунда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Reginlint"
-        ru = ""
+        ru = "Регинлинт"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Richardis"
-        ru = ""
+        ru = "Рихардис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sophia"
-        ru = ""
+        ru = "София"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Suanhilde"
-        ru = ""
+        ru = "Сванхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Theodrada"
-        ru = ""
+        ru = "Теодрада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Thiedburga"
-        ru = ""
+        ru = "Тидбурга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wienke"
-        ru = ""
+        ru = "Винке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wiltrud"
-        ru = ""
+        ru = "Вильтруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wulfhild"
-        ru = ""
+        ru = "Вульфхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adalgardis"
-        ru = ""
+        ru = "Адальгардис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adallinda"
-        ru = ""
+        ru = "Адаллинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adaltrude"
-        ru = ""
+        ru = "Адальтруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adaluildis"
-        ru = ""
+        ru = "Адальвильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adelaidis"
-        ru = ""
+        ru = "Аделаида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Airsenda"
-        ru = ""
+        ru = "Айрсенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Albofleda"
-        ru = ""
+        ru = "Альбофледа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Albrada"
-        ru = ""
+        ru = "Альбрада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alda"
-        ru = ""
+        ru = "Альда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aldegonde"
-        ru = ""
+        ru = "Альдегонда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aliberta"
-        ru = ""
+        ru = "Алиберта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alitrudis"
-        ru = ""
+        ru = "Алитруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ansegudis"
-        ru = ""
+        ru = "Ансегуда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ansegundis"
-        ru = ""
+        ru = "Ансегунда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Anstrude"
-        ru = ""
+        ru = "Анструда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Arsindis"
-        ru = ""
+        ru = "Арсинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Audofleda"
-        ru = ""
+        ru = "Аудофледа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Audovera"
-        ru = ""
+        ru = "Аудовера"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Austreberta"
-        ru = ""
+        ru = "Аустреберта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Austrechild"
-        ru = ""
+        ru = "Аустрехильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Balthild"
-        ru = ""
+        ru = "Батильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Begga"
-        ru = ""
+        ru = "Бегга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Beretrude"
-        ru = ""
+        ru = "Беретруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bernegildis"
-        ru = ""
+        ru = "Бернегильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bertenildis"
-        ru = ""
+        ru = "Бертенильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Berthefled"
-        ru = ""
+        ru = "Бертефледа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Berthegund"
-        ru = ""
+        ru = "Бертегунда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Berthildis"
-        ru = ""
+        ru = "Бертильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bertilla"
-        ru = ""
+        ru = "Бертилла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bladovildis"
-        ru = ""
+        ru = "Бладовильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Burgundofara"
-        ru = ""
+        ru = "Бургундофара"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Celsa"
-        ru = ""
+        ru = "Цельса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Celsovildis"
-        ru = ""
+        ru = "Цельсовильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Cesaria"
-        ru = ""
+        ru = "Цезария"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Chlodosind"
-        ru = ""
+        ru = "Хлодозинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Chlothsinda"
-        ru = ""
+        ru = "Хлотсинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Clotild"
-        ru = ""
+        ru = "Клотильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Creada"
-        ru = ""
+        ru = "Креада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Dagena"
-        ru = ""
+        ru = "Дагена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eldesendis"
-        ru = ""
+        ru = "Эльдесенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermengardis"
-        ru = ""
+        ru = "Эрменгарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermengildis"
-        ru = ""
+        ru = "Эрменгильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermensindis"
-        ru = ""
+        ru = "Эрменсинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eustadiola"
-        ru = ""
+        ru = "Евстадиола"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Faileuba"
-        ru = ""
+        ru = "Фалеуба"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Faregildis"
-        ru = ""
+        ru = "Фарегильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Fastrada"
-        ru = ""
+        ru = "Фастрада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Framberta"
-        ru = ""
+        ru = "Фрамберта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Fredegunde"
-        ru = ""
+        ru = "Фредегонда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Frolaica"
-        ru = ""
+        ru = "Фролаика"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Frotberga"
-        ru = ""
+        ru = "Фротберга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Frotlildis"
-        ru = ""
+        ru = "Фротлильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Frotlina"
-        ru = ""
+        ru = "Фротлина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Galswinth"
-        ru = ""
+        ru = "Галсвинта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gaudildis"
-        ru = ""
+        ru = "Гаудильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gautlindis"
-        ru = ""
+        ru = "Гаутлинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Genovefa"
-        ru = ""
+        ru = "Геновефа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gersvinda"
-        ru = ""
+        ru = "Герсвинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gertrude"
-        ru = ""
+        ru = "Гертруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Glodesind"
-        ru = ""
+        ru = "Глодезинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Goiswinth"
-        ru = ""
+        ru = "Гоисвинта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gotberga"
-        ru = ""
+        ru = "Готберга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gundrada"
-        ru = ""
+        ru = "Гундрада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Halderudis"
-        ru = ""
+        ru = "Хальдеруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Harildis"
-        ru = ""
+        ru = "Харильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hildegarde"
-        ru = ""
+        ru = "Хильдегарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hildegardis"
-        ru = ""
+        ru = "Хильдегарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hildesendis"
-        ru = ""
+        ru = "Хильдесенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hiltrude"
-        ru = ""
+        ru = "Хильтруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Illegardis"
-        ru = ""
+        ru = "Иллегарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ingitrude"
-        ru = ""
+        ru = "Ингитруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ingohildis"
-        ru = ""
+        ru = "Ингохильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ingunde"
-        ru = ""
+        ru = "Ингунда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Itta"
-        ru = ""
+        ru = "Итта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Landina"
-        ru = ""
+        ru = "Ландина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Lanthechilde"
-        ru = ""
+        ru = "Лантехильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Lantsida"
-        ru = ""
+        ru = "Лантсида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Leubast"
-        ru = ""
+        ru = "Леубаста"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Leubovera"
-        ru = ""
+        ru = "Леубовера"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Leutberga"
-        ru = ""
+        ru = "Леутберга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Leutgardis"
-        ru = ""
+        ru = "Леутгарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Liutgarde"
-        ru = ""
+        ru = "Лиутгарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Madelgarde"
-        ru = ""
+        ru = "Мадельгарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Magnatrude"
-        ru = ""
+        ru = "Магнатруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Marcatrude"
-        ru = ""
+        ru = "Маркатруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Marcovefa"
-        ru = ""
+        ru = "Марковефа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Martinga"
-        ru = ""
+        ru = "Мартинга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Monegund"
-        ru = ""
+        ru = "Монегунда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Morberga"
-        ru = ""
+        ru = "Морберга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rictrude"
-        ru = ""
+        ru = "Рикструда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rigunth"
-        ru = ""
+        ru = "Ригунта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rosamund"
-        ru = ""
+        ru = "Розамунда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rothaide"
-        ru = ""
+        ru = "Ротаида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rotrude"
-        ru = ""
+        ru = "Ротруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ruothilde"
-        ru = ""
+        ru = "Руотхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rusticula"
-        ru = ""
+        ru = "Рустикула"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sadalberga"
-        ru = ""
+        ru = "Садальберга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Siclehildis"
-        ru = ""
+        ru = "Сиклехильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sigalsis"
-        ru = ""
+        ru = "Сигальса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Theodelinda"
-        ru = ""
+        ru = "Теоделинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Theoderada"
-        ru = ""
+        ru = "Теодерада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ultrogotha"
-        ru = ""
+        ru = "Ультрогота"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Vuldretrada"
-        ru = ""
+        ru = "Вульдретрада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Waltrude"
-        ru = ""
+        ru = "Вальтруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adela"
-        ru = ""
+        ru = "Адела"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adelinde"
-        ru = ""
+        ru = "Аделинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Agathe"
-        ru = ""
+        ru = "Агата"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alberade"
-        ru = ""
+        ru = "Альберада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Amalberga"
-        ru = ""
+        ru = "Амальберга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Amalie"
-        ru = ""
+        ru = "Амалия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Barbara"
-        ru = ""
+        ru = "Барбара"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Benedicta"
-        ru = ""
+        ru = "Бенедикта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Berchte"
-        ru = ""
+        ru = "Берхта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Berta"
-        ru = ""
+        ru = "Берта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Binhilde"
-        ru = ""
+        ru = "Бинхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Brunhilde"
-        ru = ""
+        ru = "Брунхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Christine"
-        ru = ""
+        ru = "Кристина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Cothilda"
-        ru = ""
+        ru = "Котильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Emma"
-        ru = ""
+        ru = "Эмма"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Engeltraud"
-        ru = ""
+        ru = "Энгельтрауда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermengard"
-        ru = ""
+        ru = "Эрменгарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eufemia"
-        ru = ""
+        ru = "Евфимия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Frida"
-        ru = ""
+        ru = "Фрида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Friedrica"
-        ru = ""
+        ru = "Фридерика"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gerhild"
-        ru = ""
+        ru = "Герхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gunhilda"
-        ru = ""
+        ru = "Гунхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hedwig"
-        ru = ""
+        ru = "Гедвига"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Heike"
-        ru = ""
+        ru = "Хайке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Heilwiva"
-        ru = ""
+        ru = "Хайльвива"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hemma"
-        ru = ""
+        ru = "Хемма"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Henrike"
-        ru = ""
+        ru = "Хенрике"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hildeburg"
-        ru = ""
+        ru = "Хильдебурга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ilsa"
-        ru = ""
+        ru = "Ильза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ingeltrude"
-        ru = ""
+        ru = "Ингельтруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Irmele"
-        ru = ""
+        ru = "Ирмеле"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Irmeltrud"
-        ru = ""
+        ru = "Ирмельтруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Isentrude"
-        ru = ""
+        ru = "Изентруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Karlotte"
-        ru = ""
+        ru = "Карлотта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Klementia"
-        ru = ""
+        ru = "Клементия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Konstanze"
-        ru = ""
+        ru = "Констанца"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Kriemhild"
-        ru = ""
+        ru = "Кримхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Osterhild"
-        ru = ""
+        ru = "Остерхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Richara"
-        ru = ""
+        ru = "Рихара"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Richenza"
-        ru = ""
+        ru = "Риченца"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Richwara"
-        ru = ""
+        ru = "Рихвара"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Romilda"
-        ru = ""
+        ru = "Ромильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Serhilda"
-        ru = ""
+        ru = "Серхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sybille"
-        ru = ""
+        ru = "Сибилла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Trude"
-        ru = ""
+        ru = "Труда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ulrike"
-        ru = ""
+        ru = "Ульрика"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ursula"
-        ru = ""
+        ru = "Урсула"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ute"
-        ru = ""
+        ru = "Уте"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Walpurga"
-        ru = ""
+        ru = "Вальпурга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wilhelmina"
-        ru = ""
+        ru = "Вильгельмина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Winfrida"
-        ru = ""
+        ru = "Винфрида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wulfhilde"
-        ru = ""
+        ru = "Вульфхильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aleberna"
-        ru = ""
+        ru = "Алеберна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alena"
-        ru = ""
+        ru = "Алена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aleydis"
-        ru = ""
+        ru = "Алейдис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alretieren"
-        ru = ""
+        ru = "Альретирен"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Amalburga"
-        ru = ""
+        ru = "Амальбурга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Amelgeir"
-        ru = ""
+        ru = "Амельгейр"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Atghardis"
-        ru = ""
+        ru = "Атгардис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aue"
-        ru = ""
+        ru = "Ауэ"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Auesoete"
-        ru = ""
+        ru = "Ауэзуте"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Badeloghen"
-        ru = ""
+        ru = "Баделоген"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Baua"
-        ru = ""
+        ru = "Бауа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bet"
-        ru = ""
+        ru = "Бет"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Breghlent"
-        ru = ""
+        ru = "Бреглент"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Brundonis"
-        ru = ""
+        ru = "Брундонис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Dieuwke"
-        ru = ""
+        ru = "Диуке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Douwen"
-        ru = ""
+        ru = "Даувен"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eingeliadis"
-        ru = ""
+        ru = "Эйнгелиадис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elke"
-        ru = ""
+        ru = "Эльке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Emgelberna"
-        ru = ""
+        ru = "Эмгельберна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Erkenradis"
-        ru = ""
+        ru = "Эркенрадис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermegardis"
-        ru = ""
+        ru = "Эрмегардис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Esa"
-        ru = ""
+        ru = "Эса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Femke"
-        ru = ""
+        ru = "Фемке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Fenna"
-        ru = ""
+        ru = "Фенна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Folqui"
-        ru = ""
+        ru = "Фолькви"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gerburgis"
-        ru = ""
+        ru = "Гербургис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ghela"
-        ru = ""
+        ru = "Гела"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ghodelde"
-        ru = ""
+        ru = "Годельда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hadewigis"
-        ru = ""
+        ru = "Хадевигис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hersewindis"
-        ru = ""
+        ru = "Херсевиндис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hodine"
-        ru = ""
+        ru = "Ходина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Imsoete"
-        ru = ""
+        ru = "Имсуте"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Inka"
-        ru = ""
+        ru = "Инка"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Itsburgis"
-        ru = ""
+        ru = "Итсбургис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Jeltsje"
-        ru = ""
+        ru = "Елтсье"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Lenildis"
-        ru = ""
+        ru = "Ленильдис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Liedelde"
-        ru = ""
+        ru = "Лидельда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Liudburgis"
-        ru = ""
+        ru = "Людбургис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Lutghardis"
-        ru = ""
+        ru = "Лутгардис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Lys"
-        ru = ""
+        ru = "Лис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Maike"
-        ru = ""
+        ru = "Майке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mareike"
-        ru = ""
+        ru = "Марейке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Minke"
-        ru = ""
+        ru = "Минке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Nienke"
-        ru = ""
+        ru = "Ниенке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rengnalda"
-        ru = ""
+        ru = "Ренгнальда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Volcwiif"
-        ru = ""
+        ru = "Волквейф"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wendelmodis"
-        ru = ""
+        ru = "Вендельмодис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wiebke"
-        ru = ""
+        ru = "Вибке"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wobbe"
-        ru = ""
+        ru = "Воббе"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Yda"
-        ru = ""
+        ru = "Ида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ymmekine"
-        ru = ""
+        ru = "Иммекине"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ada"
-        ru = ""
+        ru = "Ада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aechte"
-        ru = ""
+        ru = "Ахте"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Agaete"
-        ru = ""
+        ru = "Агаэте"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aleid"
-        ru = ""
+        ru = "Алейд"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alijse"
-        ru = ""
+        ru = "Алейсе"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aliken"
-        ru = ""
+        ru = "Аликен"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Annelies"
-        ru = ""
+        ru = "Аннелис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Badeloge"
-        ru = ""
+        ru = "Баделожа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bava"
-        ru = ""
+        ru = "Бава"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Beatrijs"
-        ru = ""
+        ru = "Беатрис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Blanca"
-        ru = ""
+        ru = "Бланка"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Blanceflore"
-        ru = ""
+        ru = "Бланшефлор"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Cecily"
-        ru = ""
+        ru = "Сесили"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Cille"
-        ru = ""
+        ru = "Силле"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Clara"
-        ru = ""
+        ru = "Клара"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Clementia"
-        ru = ""
+        ru = "Клементия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ellijnore"
-        ru = ""
+        ru = "Эллинора"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermingarde"
-        ru = ""
+        ru = "Эрмингарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Fenne"
-        ru = ""
+        ru = "Фенне"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Filippa"
-        ru = ""
+        ru = "Филиппа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gheertrude"
-        ru = ""
+        ru = "Гертруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gerda"
-        ru = ""
+        ru = "Герда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Godila"
-        ru = ""
+        ru = "Годила"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Haduwijn"
-        ru = ""
+        ru = "Хадувейн"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Herlinda"
-        ru = ""
+        ru = "Херлинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hilligonda"
-        ru = ""
+        ru = "Хиллигонда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ide"
-        ru = ""
+        ru = "Иде"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Imagina"
-        ru = ""
+        ru = "Имагина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Irene"
-        ru = ""
+        ru = "Ирена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Isabelle"
-        ru = ""
+        ru = "Изабель"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Iudith"
-        ru = ""
+        ru = "Юдифь"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Jacoba"
-        ru = ""
+        ru = "Якоба"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Jaccobijn"
-        ru = ""
+        ru = "Якобейн"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Jasminne"
-        ru = ""
+        ru = "Ясмина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Jolanda"
-        ru = ""
+        ru = "Иоланда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Juliana"
-        ru = ""
+        ru = "Юлиана"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Jutte"
-        ru = ""
+        ru = "Ютте"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Kathrijne"
-        ru = ""
+        ru = "Катрине"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Katrien"
-        ru = ""
+        ru = "Катрин"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Liedwin"
-        ru = ""
+        ru = "Лидвин"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Lisebet"
-        ru = ""
+        ru = "Лизбет"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Machtelt"
-        ru = ""
+        ru = "Махтельт"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Odelt"
-        ru = ""
+        ru = "Одельт"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Olinde"
-        ru = ""
+        ru = "Олинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Onna"
-        ru = ""
+        ru = "Онна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Pieternelle"
-        ru = ""
+        ru = "Питернелла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Reynilde"
-        ru = ""
+        ru = "Рейнильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sanne"
-        ru = ""
+        ru = "Санне"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sigerda"
-        ru = ""
+        ru = "Сигерда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sophie"
-        ru = ""
+        ru = "Софи"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Swanhildis"
-        ru = ""
+        ru = "Сванхильдис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Thetburga"
-        ru = ""
+        ru = "Тетбурга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Waltrud"
-        ru = ""
+        ru = "Вальтруд"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wila"
-        ru = ""
+        ru = "Вила"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wendelmoet"
-        ru = ""
+        ru = "Вендельмут"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wenna"
-        ru = ""
+        ru = "Венна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Willemine"
-        ru = ""
+        ru = "Вильмина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Yonefij"
-        ru = ""
+        ru = "Ионефи"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Yvonne"
-        ru = ""
+        ru = "Ивонна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Zoete"
-        ru = ""
+        ru = "Зуте"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Irma"
-        ru = ""
+        ru = "Ирма"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Birgit"
-        ru = ""
+        ru = "Биргит"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Blanche"
-        ru = ""
+        ru = "Бланш"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Borghild"
-        ru = ""
+        ru = "Боргхильд"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hilda"
-        ru = ""
+        ru = "Хильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Judith"
-        ru = ""
+        ru = "Джудит"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sibyle"
-        ru = ""
+        ru = "Сибила"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Joanna"
-        ru = ""
+        ru = "Джоанна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mathilda"
-        ru = ""
+        ru = "Матильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Agnise"
-        ru = ""
+        ru = "Агниса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Clare"
-        ru = ""
+        ru = "Клэр"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ursular"
-        ru = ""
+        ru = "Урсула"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Vronika"
-        ru = ""
+        ru = "Вероника"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Magrit"
-        ru = ""
+        ru = "Маргит"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eneyde"
-        ru = ""
+        ru = "Энейда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elsa"
-        ru = ""
+        ru = "Эльза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Birgitte"
-        ru = ""
+        ru = "Биргитте"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gissela"
-        ru = ""
+        ru = "Гиссела"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Lena"
-        ru = ""
+        ru = "Лена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Agness"
-        ru = ""
+        ru = "Агнесс"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Athelyna"
-        ru = ""
+        ru = "Ателина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alyna"
-        ru = ""
+        ru = "Алина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Milisant"
-        ru = ""
+        ru = "Милисант"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ade"
-        ru = ""
+        ru = "Аде"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Evett"
-        ru = ""
+        ru = "Эветт"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hawyse"
-        ru = ""
+        ru = "Хавиза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Emilina"
-        ru = ""
+        ru = "Эмилина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elia"
-        ru = ""
+        ru = "Элия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Auberee"
-        ru = ""
+        ru = "Обере"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Jenna"
-        ru = ""
+        ru = "Дженна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adriana"
-        ru = ""
+        ru = "Адриана"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Trina"
-        ru = ""
+        ru = "Трина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Amy"
-        ru = ""
+        ru = "Эми"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Amelia"
-        ru = ""
+        ru = "Амелия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adelaide"
-        ru = ""
+        ru = "Аделаида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Millicent"
-        ru = ""
+        ru = "Миллисент"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hermesent"
-        ru = ""
+        ru = "Гермесент"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Griselda"
-        ru = ""
+        ru = "Гризельда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Giselle"
-        ru = ""
+        ru = "Жизель"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Emmeline"
-        ru = ""
+        ru = "Эммелин"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Clarimonde"
-        ru = ""
+        ru = "Кларимонда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alyson"
-        ru = ""
+        ru = "Алисон"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ricolda"
-        ru = ""
+        ru = "Рикольда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Orielle"
-        ru = ""
+        ru = "Ориэль"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Yennefer"
-        ru = ""
+        ru = "Йеннифэр"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Magdalen"
-        ru = ""
+        ru = "Магдалена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sapphira"
-        ru = ""
+        ru = "Сапфира"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Susannah"
-        ru = ""
+        ru = "Сюзанна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Masota"
-        ru = ""
+        ru = "Масота"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Tamasin"
-        ru = ""
+        ru = "Тамасин"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sulley"
-        ru = ""
+        ru = "Салли"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mollie"
-        ru = ""
+        ru = "Молли"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Jaclyn"
-        ru = ""
+        ru = "Жаклин"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Esobel"
-        ru = ""
+        ru = "Эсобель"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ysabelon"
-        ru = ""
+        ru = "Изабелон"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Osane"
-        ru = ""
+        ru = "Осана"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Tibota"
-        ru = ""
+        ru = "Тибота"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elizabeth"
-        ru = ""
+        ru = "Элизабет"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bess"
-        ru = ""
+        ru = "Бесс"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bershaba"
-        ru = ""
+        ru = "Берсаба"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ismay"
-        ru = ""
+        ru = "Исмей"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Maerwynn"
-        ru = ""
+        ru = "Мейрвинн"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Genevieve"
-        ru = ""
+        ru = "Женевьева"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Brangwyne"
-        ru = ""
+        ru = "Брангвин"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Agas"
-        ru = ""
+        ru = "Агас"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eulalia"
-        ru = ""
+        ru = "Евлалия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Katerin"
-        ru = ""
+        ru = "Катерина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Margot"
-        ru = ""
+        ru = "Марго"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Coleta"
-        ru = ""
+        ru = "Колета"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Filota"
-        ru = ""
+        ru = "Филота"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Siscella"
-        ru = ""
+        ru = "Сиссела"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Clariandra"
-        ru = ""
+        ru = "Клариандра"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Cussata"
-        ru = ""
+        ru = "Куссата"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Emily"
-        ru = ""
+        ru = "Эмили"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Francesse"
-        ru = ""
+        ru = "Франсес"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hilaria"
-        ru = ""
+        ru = "Илария"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Honora"
-        ru = ""
+        ru = "Онора"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Juliane"
-        ru = ""
+        ru = "Юлиана"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Laura"
-        ru = ""
+        ru = "Лаура"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Monday"
-        ru = ""
+        ru = "Мандей"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sabyn"
-        ru = ""
+        ru = "Сабин"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hursell"
-        ru = ""
+        ru = "Хёрселл"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Viola"
-        ru = ""
+        ru = "Виола"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Viviana"
-        ru = ""
+        ru = "Вивиана"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adalsinda"
-        ru = ""
+        ru = "Адальсинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Affra"
-        ru = ""
+        ru = "Аффа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aleseta"
-        ru = ""
+        ru = "Алесета"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Brida"
-        ru = ""
+        ru = "Брида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elsebeth"
-        ru = ""
+        ru = "Эльсебет"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermengontia"
-        ru = ""
+        ru = "Эрменгонтия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Genefe"
-        ru = ""
+        ru = "Генефе"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Genofeva"
-        ru = ""
+        ru = "Геновефа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Kaetherlen"
-        ru = ""
+        ru = "Катерлен"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adalmode"
-        ru = ""
+        ru = "Адальмода"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alice"
-        ru = ""
+        ru = "Алиса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alix"
-        ru = ""
+        ru = "Аликс"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Almodis"
-        ru = ""
+        ru = "Альмодис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Amelie"
-        ru = ""
+        ru = "Амели"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Anne"
-        ru = ""
+        ru = "Анна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Antoinette"
-        ru = ""
+        ru = "Антуанетта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Arsinde"
-        ru = ""
+        ru = "Арсинде"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aude"
-        ru = ""
+        ru = "Од"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aurengarde"
-        ru = ""
+        ru = "Оренгарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Belleassez"
-        ru = ""
+        ru = "Бельассе"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Berthe"
-        ru = ""
+        ru = "Берта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bonne"
-        ru = ""
+        ru = "Бонна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bourgogne"
-        ru = ""
+        ru = "Бургонь"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bourguigne"
-        ru = ""
+        ru = "Бургинь"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Charlotte"
-        ru = ""
+        ru = "Шарлотта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Constance"
-        ru = ""
+        ru = "Констанция"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Denise"
-        ru = ""
+        ru = "Дениза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Douce"
-        ru = ""
+        ru = "Дус"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Echive"
-        ru = ""
+        ru = "Эшива"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eglantine"
-        ru = ""
+        ru = "Эглантина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermengarde"
-        ru = ""
+        ru = "Эрменгарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermessinde"
-        ru = ""
+        ru = "Эрмессинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Esclarmonde"
-        ru = ""
+        ru = "Эсклармонда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Euphrosine"
-        ru = ""
+        ru = "Евфросиния"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eustachie"
-        ru = ""
+        ru = "Евстахия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eve"
-        ru = ""
+        ru = "Ева"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gerberge"
-        ru = ""
+        ru = "Герберга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Guillaumette"
-        ru = ""
+        ru = "Гильометта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Helvis"
-        ru = ""
+        ru = "Эльвис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hodierne"
-        ru = ""
+        ru = "Одьерна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Isabeau"
-        ru = ""
+        ru = "Изабо"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Jeanne"
-        ru = ""
+        ru = "Жанна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Julienne"
-        ru = ""
+        ru = "Жюльенна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mafalda"
-        ru = ""
+        ru = "Мафальда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mahaut"
-        ru = ""
+        ru = "Маго"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Marguerite"
-        ru = ""
+        ru = "Маргарита"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Marie"
-        ru = ""
+        ru = "Мари"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Marthe"
-        ru = ""
+        ru = "Марта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mascarose"
-        ru = ""
+        ru = "Маскароза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Pernelle"
-        ru = ""
+        ru = "Пернелла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Perinne"
-        ru = ""
+        ru = "Перинна"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Pernette"
-        ru = ""
+        ru = "Пернетта"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Plaisance"
-        ru = ""
+        ru = "Плезанс"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Raymonde"
-        ru = ""
+        ru = "Раймонда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sarrazine"
-        ru = ""
+        ru = "Сарразина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Tiburge"
-        ru = ""
+        ru = "Тибурга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Valence"
-        ru = ""
+        ru = "Валенса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Yolande"
-        ru = ""
+        ru = "Иоланда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adeltrudis"
-        ru = ""
+        ru = "Адельтруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ana"
-        ru = ""
+        ru = "Ана"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Arsenda"
-        ru = ""
+        ru = "Арсенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Assalhida"
-        ru = ""
+        ru = "Ассальхида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ava"
-        ru = ""
+        ru = "Ава"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Azelma"
-        ru = ""
+        ru = "Азельма"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Beatritz"
-        ru = ""
+        ru = "Беатрис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Berenguela"
-        ru = ""
+        ru = "Беренгела"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Brandimena"
-        ru = ""
+        ru = "Брандимена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Bregida"
-        ru = ""
+        ru = "Брегида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Brunissenda"
-        ru = ""
+        ru = "Брунисенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Camila"
-        ru = ""
+        ru = "Камила"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Caterina"
-        ru = ""
+        ru = "Катерина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Clarmonda"
-        ru = ""
+        ru = "Клармонда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Cloutilda"
-        ru = ""
+        ru = "Клотильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elisa"
-        ru = ""
+        ru = "Элиза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermengarda"
-        ru = ""
+        ru = "Эрменгарда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermessentz"
-        ru = ""
+        ru = "Эрмессенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Esclarmonda"
-        ru = ""
+        ru = "Эсклармонда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Estefania"
-        ru = ""
+        ru = "Эстефания"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eufrosina"
-        ru = ""
+        ru = "Ефросиния"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Faidida"
-        ru = ""
+        ru = "Фаидида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Filipa"
-        ru = ""
+        ru = "Филипа"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Filomena"
-        ru = ""
+        ru = "Филомена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Francesa"
-        ru = ""
+        ru = "Франсеса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Garcenda"
-        ru = ""
+        ru = "Гарсенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Geneviva"
-        ru = ""
+        ru = "Женевьева"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gersenda"
-        ru = ""
+        ru = "Жерсенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Guigone"
-        ru = ""
+        ru = "Гигона"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Guilheumina"
-        ru = ""
+        ru = "Гильемина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Heloise"
-        ru = ""
+        ru = "Элоиза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ioulanda"
-        ru = ""
+        ru = "Иоланда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Joana"
-        ru = ""
+        ru = "Жуана"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mabila"
-        ru = ""
+        ru = "Мабила"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Madalena"
-        ru = ""
+        ru = "Мадалена"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Margarida"
-        ru = ""
+        ru = "Маргарида"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Marquisa"
-        ru = ""
+        ru = "Маркиза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Matilda"
-        ru = ""
+        ru = "Матильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Navar"
-        ru = ""
+        ru = "Навара"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Patricia"
-        ru = ""
+        ru = "Патриция"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Petronilha"
-        ru = ""
+        ru = "Петронилья"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Puelle"
-        ru = ""
+        ru = "Пуэль"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Raisenda"
-        ru = ""
+        ru = "Райсенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Raimonda"
-        ru = ""
+        ru = "Раймонда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rosa"
-        ru = ""
+        ru = "Роза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sibilla"
-        ru = ""
+        ru = "Сибилла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Tiborg"
-        ru = ""
+        ru = "Тиборга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Verounica"
-        ru = ""
+        ru = "Вероника"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Violent"
-        ru = ""
+        ru = "Виолента"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adele"
-        ru = ""
+        ru = "Адель"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adelin"
-        ru = ""
+        ru = "Аделина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Adelise"
-        ru = ""
+        ru = "Аделиза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alberada"
-        ru = ""
+        ru = "Альберада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alienora"
-        ru = ""
+        ru = "Алиенора"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aline"
-        ru = ""
+        ru = "Алина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alisce"
-        ru = ""
+        ru = "Алиса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Alison"
-        ru = ""
+        ru = "Алисон"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Amburga"
-        ru = ""
+        ru = "Амбурга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Aveis"
-        ru = ""
+        ru = "Эвис"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Avelina"
-        ru = ""
+        ru = "Авелина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Berengaria"
-        ru = ""
+        ru = "Беренгария"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Busilla"
-        ru = ""
+        ru = "Бусилла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Clarimond"
-        ru = ""
+        ru = "Кларимонда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Clemenza"
-        ru = ""
+        ru = "Клеменца"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Cundo"
-        ru = ""
+        ru = "Кунда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Egelina"
-        ru = ""
+        ru = "Эгелина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eleanor"
-        ru = ""
+        ru = "Элеонора"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elise"
-        ru = ""
+        ru = "Элиза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Elysande"
-        ru = ""
+        ru = "Элисанда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Emelenine"
-        ru = ""
+        ru = "Эмеленина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Emonie"
-        ru = ""
+        ru = "Эмония"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Eremberga"
-        ru = ""
+        ru = "Эремберга"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Ermyntrude"
-        ru = ""
+        ru = "Эрминтруда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Felicia"
-        ru = ""
+        ru = "Фелиция"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Flandina"
-        ru = ""
+        ru = "Фландина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Fredesende"
-        ru = ""
+        ru = "Фредесенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Fressenda"
-        ru = ""
+        ru = "Фрессенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Fressende"
-        ru = ""
+        ru = "Фрессенда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Geva"
-        ru = ""
+        ru = "Гева"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gohilde"
-        ru = ""
+        ru = "Гохильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Gundred"
-        ru = ""
+        ru = "Гундреда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hadwis"
-        ru = ""
+        ru = "Хадвиса"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Helewisa"
-        ru = ""
+        ru = "Хелевиза"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Heria"
-        ru = ""
+        ru = "Херия"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Herleve"
-        ru = ""
+        ru = "Херлева"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hermessent"
-        ru = ""
+        ru = "Хермессента"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hermine"
-        ru = ""
+        ru = "Гермина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Hugolina"
-        ru = ""
+        ru = "Хуголина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Judit"
-        ru = ""
+        ru = "Юдита"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Lesceline"
-        ru = ""
+        ru = "Леслина"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mabel"
-        ru = ""
+        ru = "Мейбл"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Matheode"
-        ru = ""
+        ru = "Матеода"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Maud"
-        ru = ""
+        ru = "Мод"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Mautild"
-        ru = ""
+        ru = "Матильда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Maysant"
-        ru = ""
+        ru = "Мейсанда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Muriella"
-        ru = ""
+        ru = "Мюриэлла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Oriel"
-        ru = ""
+        ru = "Ориэль"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Richenda"
-        ru = ""
+        ru = "Риченда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Rosalind"
-        ru = ""
+        ru = "Розалинда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Selova"
-        ru = ""
+        ru = "Селова"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Stephanie"
-        ru = ""
+        ru = "Стефания"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sibyl"
-        ru = ""
+        ru = "Сибилла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Sibylla"
-        ru = ""
+        ru = "Сибилла"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Umfreda"
-        ru = ""
+        ru = "Умфреда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Valdrade"
-        ru = ""
+        ru = "Вальдрада"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Wilmot"
-        ru = ""
+        ru = "Уилмота"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Yolanda"
-        ru = ""
+        ru = "Иоланда"
     }
     // context: ::Const.Strings.CharacterNamesFemale
     {
         en = "Yvon"
-        ru = ""
+        ru = "Ивонна"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jamil"
-        ru = ""
+        ru = "Джамиль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Uthman"
-        ru = ""
+        ru = "Усман"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sayid"
-        ru = ""
+        ru = "Саид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Radwan"
-        ru = ""
+        ru = "Радван"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Yazid"
-        ru = ""
+        ru = "Язид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sahir"
-        ru = ""
+        ru = "Сахир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Wahib"
-        ru = ""
+        ru = "Вахиб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Aslam"
-        ru = ""
+        ru = "Аслам"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Atiq"
-        ru = ""
+        ru = "Атик"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sadan"
-        ru = ""
+        ru = "Садан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ayman"
-        ru = ""
+        ru = "Айман"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hakan"
-        ru = ""
+        ru = "Хакан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hafas"
-        ru = ""
+        ru = "Хафас"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sawar"
-        ru = ""
+        ru = "Савар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Shuyab"
-        ru = ""
+        ru = "Шуайб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Husan"
-        ru = ""
+        ru = "Хусан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hamdun"
-        ru = ""
+        ru = "Хамдун"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jabir"
-        ru = ""
+        ru = "Джабир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Zuhri"
-        ru = ""
+        ru = "Зухри"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jifri"
-        ru = ""
+        ru = "Джифри"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Galib"
-        ru = ""
+        ru = "Галиб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Tamim"
-        ru = ""
+        ru = "Тамим"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jaquba"
-        ru = ""
+        ru = "Джакуба"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Zawahir"
-        ru = ""
+        ru = "Завахир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Shurayd"
-        ru = ""
+        ru = "Шурайд"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Walid"
-        ru = ""
+        ru = "Валид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ubaid"
-        ru = ""
+        ru = "Убайд"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Harad"
-        ru = ""
+        ru = "Харад"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Tariq"
-        ru = ""
+        ru = "Тарик"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Wasi"
-        ru = ""
+        ru = "Васи"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Fariss"
-        ru = ""
+        ru = "Фарис"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mutar"
-        ru = ""
+        ru = "Мутар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Tawid"
-        ru = ""
+        ru = "Тавид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Zahiri"
-        ru = ""
+        ru = "Захири"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Milad"
-        ru = ""
+        ru = "Милад"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Nuh"
-        ru = ""
+        ru = "Нух"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Junaid"
-        ru = ""
+        ru = "Джунайд"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Malik"
-        ru = ""
+        ru = "Малик"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Naser"
-        ru = ""
+        ru = "Насер"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jahaf"
-        ru = ""
+        ru = "Джахаф"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Yazir"
-        ru = ""
+        ru = "Язир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Talha"
-        ru = ""
+        ru = "Тальха"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Harun"
-        ru = ""
+        ru = "Харун"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Rashid"
-        ru = ""
+        ru = "Рашид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hamdin"
-        ru = ""
+        ru = "Хамдин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Rasil"
-        ru = ""
+        ru = "Расиль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hayan"
-        ru = ""
+        ru = "Хайян"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Askari"
-        ru = ""
+        ru = "Аскари"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Barkud"
-        ru = ""
+        ru = "Баркуд"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Omar"
-        ru = ""
+        ru = "Омар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Aarôn"
-        ru = ""
+        ru = "Аарон"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Hazeem"
-        ru = ""
+        ru = "Абдул-Хазим"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mufawwiz"
-        ru = ""
+        ru = "Муфаввиз"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ugwistan"
-        ru = ""
+        ru = "Угвистан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Relip"
-        ru = ""
+        ru = "Релип"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Wilen"
-        ru = ""
+        ru = "Вилен"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abarran"
-        ru = ""
+        ru = "Абарран"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Zorion"
-        ru = ""
+        ru = "Зорион"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abu-Bakr"
-        ru = ""
+        ru = "Абу-Бакр"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Aarif"
-        ru = ""
+        ru = "Ариф"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Gafur"
-        ru = ""
+        ru = "Абдул-Гафур"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Jaleel"
-        ru = ""
+        ru = "Абдул-Джалиль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Qadir"
-        ru = ""
+        ru = "Абдул-Кадир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Wahab"
-        ru = ""
+        ru = "Абдул-Вахаб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul"
-        ru = ""
+        ru = "Абдул"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdullah"
-        ru = ""
+        ru = "Абдулла"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Aghlab"
-        ru = ""
+        ru = "Аглаб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Akin"
-        ru = ""
+        ru = "Акин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ali"
-        ru = ""
+        ru = "Али"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Alim"
-        ru = ""
+        ru = "Алим"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Azam"
-        ru = ""
+        ru = "Азам"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Bahir"
-        ru = ""
+        ru = "Бахир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Burhanaddin"
-        ru = ""
+        ru = "Бурханаддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Fadil"
-        ru = ""
+        ru = "Фадиль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Fadl"
-        ru = ""
+        ru = "Фадль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Faruk"
-        ru = ""
+        ru = "Фарук"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ghalib"
-        ru = ""
+        ru = "Галиб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hafiz"
-        ru = ""
+        ru = "Хафиз"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Halil"
-        ru = ""
+        ru = "Халиль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hasan"
-        ru = ""
+        ru = "Хасан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Husam"
-        ru = ""
+        ru = "Хусам"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hussayn"
-        ru = ""
+        ru = "Хусейн"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ibrahim"
-        ru = ""
+        ru = "Ибрагим"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Idris"
-        ru = ""
+        ru = "Идрис"
     }
     // context: ::Const.Strings.SouthernNames
     {
