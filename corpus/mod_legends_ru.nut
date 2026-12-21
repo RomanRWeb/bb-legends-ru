@@ -13781,143 +13781,143 @@ local pairs = [
     // context: ::Legends.Rune.LegendRsaEndurance.::Legends.Runes.add().Name
     {
         en = "Armor Rune Sigil: Endurance"
-        ru = ""
+        ru = "Рунная печать брони: Стойкость"
     }
     // context: ::Legends.Rune.LegendRsaEndurance.::Legends.Runes.add().Description
     {
         en = "An inscribed rock that can be attached to a character's armor."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к броне персонажа."
     }
     // context: ::Legends.Rune.LegendRsaEndurance.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Endurance:\n[color=%positive%]+%bonus1%[/color] Fatigue recovery per turn.\n[color=%negative%]%bonus2%%[/color] reduced Fatigue cost of all your skills.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Стойкости:\n[color=%positive%]+%bonus1%[/color] к восстановлению выносливости за ход.\n[color=%negative%]%bonus2%%[/color] к снижению затрат выносливости всех ваших умений.\n	"
     }
     // context: ::Legends.Rune.LegendRsaEndurance.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Endurance:\n[color=%positive%]+%min1%[/color] to [color=%positive%]+%max1%[/color] Fatigue recovery per turn.\n[color=%negative%]%min2%%[/color] to [color=%positive%]%max2%%[/color] reduced Fatigue cost of all your skills.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Стойкости:\nот [color=%positive%]+%min1%[/color] до [color=%positive%]+%max1%[/color] к восстановлению выносливости за ход.\nот [color=%negative%]%min2%%[/color] до [color=%positive%]%max2%%[/color] к снижению затрат выносливости всех ваших умений.\n	"
     }
     // context: ::Legends.Rune.LegendRsaEndurance.::Legends.Runes.add().ShortTooltip
     {
         en = "\n[color=%positive%]+%bonus1%[/color] Fatigue recovery per turn\n[color=%negative%]%bonus2%%[/color] reduced Fatigue cost for skills\n	"
-        ru = ""
+        ru = "\n[color=%positive%]+%bonus1%[/color] к восстановлению выносливости за ход\n[color=%negative%]%bonus2%%[/color] к снижению затрат выносливости умений\n	"
     }
     // context: ::Legends.Rune.LegendRsaEndurance.::Legends.Runes.add().CompareTooltip
     {
         en = "%bonus1Diff% Fatigue recovery (%new% vs %old%)"
-        ru = ""
+        ru = "%bonus1Diff% к восстановлению выносливости (%new% вместо %old%)"
     }
     // context: ::Legends.Rune.LegendRsaEndurance.::Legends.Runes.add().CompareTooltip
     {
         en = "%bonus2Diff%% reduced Fatigue cost (%new% vs %old%)"
-        ru = ""
+        ru = "%bonus2Diff%% к снижению затрат выносливости (%new% вместо %old%)"
     }
     // context: ::Legends.Rune.LegendRsaSafety.::Legends.Runes.add().Name
     {
         en = "Armor Rune Sigil: Safety"
-        ru = ""
+        ru = "Рунная печать брони: Безопасность"
     }
     // context: ::Legends.Rune.LegendRsaSafety.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Safety:\n[color=%positive%]+%bonus1%%[/color] Hitpoints.\n[color=%negative%]-%bonus2%%[/color] Damage received.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Безопасности:\n[color=%positive%]+%bonus1%%[/color] к ОЗ.\n[color=%negative%]-%bonus2%%[/color] к получаемому урону.\n	"
     }
     // context: ::Legends.Rune.LegendRsaSafety.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Safety:\n[color=%positive%]+%min1%%[/color] to [color=%positive%]+%max1%%[/color] Hitpoints.\n[color=%negative%]-%min2%%[/color] to [color=%positive%]-%max2%%[/color] Damage received.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Безопасности:\nот [color=%positive%]+%min1%%[/color] до [color=%positive%]+%max1%%[/color] к ОЗ.\nот [color=%negative%]-%min2%%[/color] до [color=%positive%]-%max2%%[/color] к получаемому урону.\n	"
     }
     // context: ::Legends.Rune.LegendRsaSafety.::Legends.Runes.add().ShortTooltip
     {
         en = "\n[color=%positive%]+%bonus1%%[/color] Hitpoints\n[color=%negative%]-%bonus2%%[/color] Damage received\n	"
-        ru = ""
+        ru = "\n[color=%positive%]+%bonus1%%[/color] к ОЗ\n[color=%negative%]-%bonus2%%[/color] к получаемому урону\n	"
     }
     // context: ::Legends.Rune.LegendRsaSafety.::Legends.Runes.add().CompareTooltip
     {
         en = "%bonus1Diff%% Hitpoints (%new% vs %old%)"
-        ru = ""
+        ru = "%bonus1Diff%% к ОЗ (%new% вместо %old%)"
     }
     // context: ::Legends.Rune.LegendRsaSafety.::Legends.Runes.add().CompareTooltip
     {
         en = "%bonus2Diff%% Damage received (%new% vs %old%)"
-        ru = ""
+        ru = "%bonus2Diff%% к получаемому урону (%new% вместо %old%)"
     }
     // context: ::Legends.Rune.LegendRsaResilience.::Legends.Runes.add().Name
     {
         en = "Armor Rune Sigil: Resilience"
-        ru = ""
+        ru = "Рунная печать брони: Упорство"
     }
     // context: ::Legends.Rune.LegendRsaResilience.::Legends.Runes.add().Tooltip
     {
         en = "\n[color=%negative%]This rune is not supposed to drop, if you see this, post bug report.[/color]\n\nThis item has the power of the rune sigil of Resilience:\n[color=%positive%]Immune[/color] to stun, knockback and grab.\n	"
-        ru = ""
+        ru = "\n[color=%negative%]Эта руна не должна выпадать; если вы её видите, сообщите об ошибке.[/color]\n\nЭтот предмет обладает силой рунной печати Упорства:\n[color=%positive%]Иммунитет[/color] к оглушению, отбрасыванию и захвату.\n	"
     }
     // FILE: mod_legends\config\runes_helmet.nut
     // context: ::Legends.Rune.LegendRshClarity.::Legends.Runes.add().Name
     {
         en = "Helmet Rune Sigil: Clarity"
-        ru = ""
+        ru = "Рунная печать шлема: Ясность"
     }
     // context: ::Legends.Rune.LegendRshClarity.::Legends.Runes.add().Description
     {
         en = "An inscribed rock that can be attached to a character's helmet."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к шлему персонажа."
     }
     // context: ::Legends.Rune.LegendRshClarity.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Clarity:\n[color=%positive%]+%bonus1%[/color] Vision.\n[color=%positive%]+%bonus2%%[/color] Experience gain.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Ясности:\n[color=%positive%]+%bonus1%[/color] к обзору.\n[color=%positive%]+%bonus2%%[/color] к получению опыта.\n	"
     }
     // context: ::Legends.Rune.LegendRshClarity.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Clarity:\n[color=%positive%]+%min1%[/color] to [color=%positive%]+%max1%[/color] Vision.\n[color=%positive%]+%min2%%[/color] to [color=%positive%]+%max2%%[/color] Experience gain.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Ясности:\nот [color=%positive%]+%min1%[/color] до [color=%positive%]+%max1%[/color] к обзору.\nот [color=%positive%]+%min2%%[/color] до [color=%positive%]+%max2%%[/color] к получению опыта.\n	"
     }
     // context: ::Legends.Rune.LegendRshBravery.::Legends.Runes.add().Name
     {
         en = "Helmet Rune Sigil: Bravery"
-        ru = ""
+        ru = "Рунная печать шлема: Отвага"
     }
     // context: ::Legends.Rune.LegendRshBravery.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Bravery:\n[color=%positive%]+%bonus1%%[/color] Resolve.\n[color=%positive%]+%bonus2%[/color] Resolve at all morale checks.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Отваги:\n[color=%positive%]+%bonus1%%[/color] к решимости.\n[color=%positive%]+%bonus2%[/color] к решимости при всех проверках боевого духа.\n	"
     }
     // context: ::Legends.Rune.LegendRshBravery.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Bravery:\n[color=%positive%]+%min1%%[/color] to [color=%positive%]+%max1%%[/color] Resolve.\n[color=%positive%]+%min2%[/color] to [color=%positive%]+%max2%[/color] Resolve at all morale checks.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Отваги:\nот [color=%positive%]+%min1%%[/color] до [color=%positive%]+%max1%%[/color] к решимости.\nот [color=%positive%]+%min2%[/color] до [color=%positive%]+%max2%[/color] к решимости при всех проверках боевого духа.\n	"
     }
     // context: ::Legends.Rune.LegendRshLuck.::Legends.Runes.add().Name
     {
         en = "Helmet Rune Sigil: Luck"
-        ru = ""
+        ru = "Рунная печать шлема: Удача"
     }
     // context: ::Legends.Rune.LegendRshLuck.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Luck:\n[color=%positive%]+%bonus1%%[/color] chance to have any attacker require two successful attack rolls in order to hit.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Удачи:\n[color=%positive%]+%bonus1%%[/color] к шансу, что любому атакующему понадобятся два успешных броска атаки, чтобы попасть.\n	"
     }
     // context: ::Legends.Rune.LegendRshLuck.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Luck:\n[color=%positive%]+%min1%%[/color] to [color=%positive%]+%max1%%[/color] chance to have any attacker require two successful attack rolls in order to hit.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Удачи:\nот [color=%positive%]+%min1%%[/color] до [color=%positive%]+%max1%%[/color] к шансу, что любому атакующему понадобятся два успешных броска атаки, чтобы попасть.\n	"
     }
     // context: ::Legends.Rune.LegendRshPatience.::Legends.Runes.add().Name
     {
         en = "Helmet Rune Sigil: Patience"
-        ru = ""
+        ru = "Рунная печать шлема: Терпение"
     }
     // context: ::Legends.Rune.LegendRshPatience.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Patience:\n[color=%positive%]+%bonus1%%[/color] Initiative.\n[color=%positive%]+%bonus2%%[/color] Hit chance to next attack after you wait a turn.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Терпения:\n[color=%positive%]+%bonus1%%[/color] к инициативе.\n[color=%positive%]+%bonus2%%[/color] к шансу попадания при следующей атаке после ожидания хода.\n	"
     }
     // context: ::Legends.Rune.LegendRshPatience.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Patience:\n[color=%positive%]+%min1%%[/color] to [color=%positive%]+%max1%%[/color] Initiative.\n[color=%positive%]+%min2%%[/color] to [color=%positive%]+%max2%%[/color] Hit chance to next attack after you wait a turn.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Терпения:\nот [color=%positive%]+%min1%%[/color] до [color=%positive%]+%max1%%[/color] к инициативе.\nот [color=%positive%]+%min2%%[/color] до [color=%positive%]+%max2%%[/color] к шансу попадания при следующей атаке после ожидания хода.\n	"
     }
     // FILE: mod_legends\config\runes_shield.nut
     // context: ::Legends.Rune.LegendRssDefense.::Legends.Runes.add().Name
@@ -13974,112 +13974,112 @@ local pairs = [
     // context: ::Legends.Rune.LegendRswPower.::Legends.Runes.add().Name
     {
         en = "Weapon Rune Sigil: Power"
-        ru = ""
+        ru = "Рунная печать оружия: Сила"
     }
     // context: ::Legends.Rune.LegendRswPower.::Legends.Runes.add().Description
     {
         en = "An inscribed rock that can be attached to a character's weapon."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к оружию персонажа."
     }
     // context: ::Legends.Rune.LegendRswPower.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Power:\n[color=%positive%]+%bonus1%%[/color] Damage inflicted on attacks with this weapon.\n[color=%positive%]+%bonus2%[/color] Max damage on attacks with this weapon.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Силы:\n[color=%positive%]+%bonus1%%[/color] к наносимому урону при атаках этим оружием.\n[color=%positive%]+%bonus2%[/color] к максимальному урону при атаках этим оружием.\n	"
     }
     // context: ::Legends.Rune.LegendRswPower.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Power:\n[color=%positive%]+%min1%%[/color] to [color=%positive%]+%max1%%[/color] Damage inflicted on attacks with this weapon.\n[color=%positive%]+%min2%[/color] to [color=%positive%]+%max2%[/color] Max damage on attacks with this weapon.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Силы:\nот [color=%positive%]+%min1%%[/color] до [color=%positive%]+%max1%%[/color] к наносимому урону при атаках этим оружием.\nот [color=%positive%]+%min2%[/color] до [color=%positive%]+%max2%[/color] к максимальному урону при атаках этим оружием.\n	"
     }
     // context: ::Legends.Rune.LegendRswAccuracy.::Legends.Runes.add().Name
     {
         en = "Weapon Rune Sigil: Accuracy"
-        ru = ""
+        ru = "Рунная печать оружия: Точность"
     }
     // context: ::Legends.Rune.LegendRswAccuracy.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Accuracy:\n[color=%positive%]+%bonus1%%[/color] Melee skill on attacks with this weapon.\n[color=%positive%]+%bonus2%%[/color] Ranged skill on attacks with this weapon.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Точности:\n[color=%positive%]+%bonus1%%[/color] к навыку ближнего боя при атаках этим оружием.\n[color=%positive%]+%bonus2%%[/color] к навыку дальнего боя при атаках этим оружием.\n	"
     }
     // context: ::Legends.Rune.LegendRswAccuracy.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Accuracy:\n[color=%positive%]+%min1%%[/color] to [color=%positive%]+%max1%%[/color] Melee skill on attacks with the weapon.\n[color=%positive%]+%min2%%[/color] to [color=%positive%]+%max2%%[/color] Ranged skill on attacks with the weapon.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Точности:\nот [color=%positive%]+%min1%%[/color] до [color=%positive%]+%max1%%[/color] к навыку ближнего боя при атаках этим оружием.\nот [color=%positive%]+%min2%%[/color] до [color=%positive%]+%max2%%[/color] к навыку дальнего боя при атаках этим оружием.\n	"
     }
     // context: ::Legends.Rune.LegendRswFeeding.::Legends.Runes.add().Name
     {
         en = "Weapon Rune Sigil: Feeding"
-        ru = ""
+        ru = "Рунная печать оружия: Насыщение"
     }
     // context: ::Legends.Rune.LegendRswFeeding.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Feeding:\n[color=%positive%]%bonus1%%[/color] of inflicted health damage recovers fatigue on attacks with this weapon.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Насыщения:\nПри атаках этим оружием [color=%positive%]%bonus1%%[/color] нанесённого урона по ОЗ восстанавливает выносливость.\n	"
     }
     // context: ::Legends.Rune.LegendRswFeeding.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Feeding:\n[color=%positive%]%min1%%[/color] to [color=%positive%]%max1%%[/color] of inflicted health damage recovers fatigue on attacks with this weapon.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Насыщения:\nПри атаках этим оружием от [color=%positive%]%min1%%[/color] до [color=%positive%]%max1%%[/color] нанесённого урона по ОЗ восстанавливает выносливость.\n	"
     }
     // context: ::Legends.Rune.LegendRswPoison.::Legends.Runes.add().Name
     {
         en = "Weapon Rune Sigil: Poison"
-        ru = ""
+        ru = "Рунная печать оружия: Яд"
     }
     // context: ::Legends.Rune.LegendRswPoison.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Poison:\n[color=%positive%]%bonus1%[/color] turn(s) of poison applied on attacks with this weapon, with a strength of [color=%damage%]%bonus2%[/color]. Lowers action points and initiative.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Яда:\nАтаки этим оружием накладывают яд силой [color=%damage%]%bonus2%[/color] на [color=%positive%]%bonus1%[/color] ход(ов). Снижает очки действий и инициативу.\n	"
     }
     // context: ::Legends.Rune.LegendRswPoison.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Poison:\n[color=%positive%]%min1% to %max1%[/color] turn(s) of poison applied on attacks with this weapon, with a strength of [color=%damage%]%min2% to %max2%[/color]. Lowers action points and initiative.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Яда:\nАтаки этим оружием накладывают яд силой [color=%damage%]%min2% - %max2%[/color] на [color=%positive%]%min1% - %max1%[/color] ход(ов). Снижает очки действий и инициативу.\n	"
     }
     // context: ::Legends.Rune.LegendRswBleeding.::Legends.Runes.add().Name
     {
         en = "Weapon Rune Sigil: Bleeding"
-        ru = ""
+        ru = "Рунная печать оружия: Кровотечение"
     }
     // context: ::Legends.Rune.LegendRswBleeding.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Bleeding:\n[color=%damage%]%bonus1%[/color] bleed damage every turn for [color=%positive%]%bonus2%[/color] turn(s).\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Кровотечения:\n[color=%damage%]%bonus1%[/color] урона кровотечением каждый ход в течение [color=%positive%]%bonus2%[/color] ход(ов).\n	"
     }
     // context: ::Legends.Rune.LegendRswBleeding.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Bleeding:\n[color=%damage%]%min1% to %max1%[/color] bleed damage every turn for [color=%positive%]%min2% to %max2%[/color] turn(s).\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Кровотечения:\n[color=%damage%]%min1% - %max1%[/color] урона кровотечением каждый ход в течение [color=%positive%]%min2% - %max2%[/color] ход(ов).\n	"
     }
     // context: ::Legends.Rune.LegendRswUnbreaking.::Legends.Runes.add().Name
     {
         en = "Weapon Rune Sigil: Unbreaking"
-        ru = ""
+        ru = "Рунная печать оружия: Неразрушимость"
     }
     // context: ::Legends.Rune.LegendRswUnbreaking.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Unbreaking:\n[color=%positive%]%bonus1%[/color] to [color=%positive%]%bonus2%[/color] durability restored on every kill.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Неразрушимости:\nВосстанавливает от [color=%positive%]%bonus1%[/color] до [color=%positive%]%bonus2%[/color] прочности за каждое убийство.\n	"
     }
     // context: ::Legends.Rune.LegendRswUnbreaking.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Unbreaking:\n[color=%positive%]%min1%-%max1%[/color] to [color=%positive%]%min2%-%max2%[/color] durability restored on every kill.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Неразрушимости:\nВосстанавливает от [color=%positive%]%min1%-%max1%[/color] до [color=%positive%]%min2%-%max2%[/color] прочности за каждое убийство.\n	"
     }
     // context: ::Legends.Rune.LegendRswBlazing.::Legends.Runes.add().Name
     {
         en = "Weapon Rune Sigil: Blazing"
-        ru = ""
+        ru = "Рунная печать оружия: Пламя"
     }
     // context: ::Legends.Rune.LegendRswBlazing.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Blazing:\nOn hit sets tile on fire causing [color=%damage%]%bonus1%[/color] Damage for [color=%positive%]%bonus2%[/color] turn(s) to anyone standing on it.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Пламени:\nПри попадании поджигает клетку, нанося [color=%damage%]%bonus1%[/color] урона в течение [color=%positive%]%bonus2%[/color] ход(ов) всем, кто на ней стоит.\n	"
     }
     // context: ::Legends.Rune.LegendRswBlazing.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Blazing:\nOn hit sets tile on fire causing [color=%damage%]%min1%[/color] to [color=%damage%]%max1%[/color] Damage for [color=%positive%]%min2% to %max2%[/color] turn(s) to anyone standing on it.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Пламени:\nПри попадании поджигает клетку, нанося от [color=%damage%]%min1%[/color] до [color=%damage%]%max1%[/color] урона в течение [color=%positive%]%min2% - %max2%[/color] ход(ов) всем, кто на ней стоит.\n	"
     }
     // FILE: mod_legends\config\spawnlist_beasts.nut
     // context: ::Const.World.Spawn.LegendBasiliskLOW.Name
@@ -14148,272 +14148,272 @@ local pairs = [
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].Dates.Name
     {
         en = "Dates"
-        ru = ""
+        ru = "Финики"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].Fruits.Name
     {
         en = "Fruit"
-        ru = ""
+        ru = "Фрукты"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].Grubs.Name
     {
         en = "Grubs"
-        ru = ""
+        ru = "Личинки"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].Milk.Name
     {
         en = "Milk"
-        ru = ""
+        ru = "Молоко"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].Mushrooms.Name
     {
         en = "Mushrooms"
-        ru = ""
+        ru = "Грибы"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].NutsAndSeeds.Name
     {
         en = "Nuts and Seeds"
-        ru = ""
+        ru = "Орехи и семена"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].RootsAndBerries.Name
     {
         en = "Roots and Berries"
-        ru = ""
+        ru = "Коренья и ягоды"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].WildHerbs.Name
     {
         en = "Wild Herbs"
-        ru = ""
+        ru = "Дикие травы"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].Grain.Name
     {
         en = "Grain"
-        ru = ""
+        ru = "Зерно"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].TundraMoss.Name
     {
         en = "Tundra Moss"
-        ru = ""
+        ru = "Тундровый мох"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].DryHerbs.Name
     {
         en = "Dry Herbs"
-        ru = ""
+        ru = "Сухие травы"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].Clams.Name
     {
         en = "Clams"
-        ru = ""
+        ru = "Моллюски"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].Seaweed.Name
     {
         en = "Seaweed"
-        ru = ""
+        ru = "Морские водоросли"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendForaging].CactusStems.Name
     {
         en = "Cactus Stems"
-        ru = ""
+        ru = "Стебли кактуса"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Boar.Name
     {
         en = "Boar"
-        ru = ""
+        ru = "Кабан"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Crab.Name
     {
         en = "Crab"
-        ru = ""
+        ru = "Краб"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Deer.Name
     {
         en = "Deer"
-        ru = ""
+        ru = "Олень"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Direwolf.Name
     {
         en = "Direwolf"
-        ru = ""
+        ru = "Лютоволк"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Fish.Name
     {
         en = "Fish"
-        ru = ""
+        ru = "Рыба"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Ghoul.Name
     {
         en = "Ghoul"
-        ru = ""
+        ru = "Нахцерер"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Goblin.Name
     {
         en = "Goblin"
-        ru = ""
+        ru = "Гоблин"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Hexen.Name
     {
         en = "Hexen"
-        ru = ""
+        ru = "Ведьмы"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Hyena.Name
     {
         en = "Hyena"
-        ru = ""
+        ru = "Гиена"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].MountainGoat.Name
     {
         en = "Mountain Goat"
-        ru = ""
+        ru = "Горный козёл"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Pheasant.Name
     {
         en = "Pheasant"
-        ru = ""
+        ru = "Фазан"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Rabbit.Name
     {
         en = "Rabbit"
-        ru = ""
+        ru = "Кролик"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Serpent.Name
     {
         en = "Serpent"
-        ru = ""
+        ru = "Змей"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Squirrel.Name
     {
         en = "Squirrel"
-        ru = ""
+        ru = "Белка"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Unhold.Name
     {
         en = "Unhold"
-        ru = ""
+        ru = "Тролль"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].FrostUnhold.Name
     {
         en = "Frost Unhold"
-        ru = ""
+        ru = "Ледяной тролль"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Webknecht.Name
     {
         en = "Webknecht"
-        ru = ""
+        ru = "Сетеплёт"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Wicent.Name
     {
         en = "Wicent"
-        ru = ""
+        ru = "Зубр"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendHunting].Rat.Name
     {
         en = "Rat"
-        ru = ""
+        ru = "Крыса"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendWoodcutting].ScrapWood.Name
     {
         en = "Scrap Wood"
-        ru = ""
+        ru = "Щепа"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendWoodcutting].Firewood.Name
     {
         en = "Firewood"
-        ru = ""
+        ru = "Дрова"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendWoodcutting].Driftwood.Name
     {
         en = "Driftwood"
-        ru = ""
+        ru = "Плавник"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendWoodcutting].RottenWood.Name
     {
         en = "Rotten Wood"
-        ru = ""
+        ru = "Гнилая древесина"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendWoodcutting].RawWood.Name
     {
         en = "Raw Wood"
-        ru = ""
+        ru = "Сырая древесина"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendWoodcutting].Hardwood.Name
     {
         en = "Hardwood"
-        ru = ""
+        ru = "Твёрдая древесина"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendWoodcutting].Heartwood.Name
     {
         en = "Schrat Wood"
-        ru = ""
+        ru = "Древесина лешего"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendWoodcutting].PetrifiedWood.Name
     {
         en = "Petrified Wood"
-        ru = ""
+        ru = "Окаменевшее дерево"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].Sandstone.Name
     {
         en = "Sandstone"
-        ru = ""
+        ru = "Песчаник"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].Slate.Name
     {
         en = "Slate"
-        ru = ""
+        ru = "Сланец"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].Stone.Name
     {
         en = "Stone"
-        ru = ""
+        ru = "Камень"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].Granite.Name
     {
         en = "Granite"
-        ru = ""
+        ru = "Гранит"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].Peat.Name
     {
         en = "Peat"
-        ru = ""
+        ru = "Торф"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].Coal.Name
     {
         en = "Coal"
-        ru = ""
+        ru = "Уголь"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].Salt.Name
     {
         en = "Salt"
-        ru = ""
+        ru = "Соль"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].CopperOre.Name
     {
         en = "Copper Ore"
-        ru = ""
+        ru = "Медная руда"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].BogIron.Name
     {
         en = "Bog Iron"
-        ru = ""
+        ru = "Болотное железо"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].IronOre.Name
     {
         en = "Iron Ore"
-        ru = ""
+        ru = "Железная руда"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].SilverOre.Name
     {
         en = "Silver Ore"
-        ru = ""
+        ru = "Серебряная руда"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].GoldOre.Name
     {
         en = "Gold Ore"
-        ru = ""
+        ru = "Золотая руда"
     }
     // context: ::Legends.GatheringLoot.TargetDefs[::Legends.Profession.LegendMining].Gemstones.Name
     {
         en = "Gemstones"
-        ru = ""
+        ru = "Самоцветы"
     }
     // FILE: mod_legends\config\z_legends_fav_enemies.nut
     // context: ::Legends.FavoriteEnemy.Types.Civilization
@@ -14611,2137 +14611,2137 @@ local pairs = [
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Name
     {
         en = "Ambitious"
-        ru = ""
+        ru = "Амбициозный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Description
     {
         en = "This house constantly seeks greater influence, usually at the expense of everyone else."
-        ru = ""
+        ru = "Этот дом постоянно стремится к большему влиянию, обычно за счёт всех остальных."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Mottos
     {
         en = "Fortune favors the bold"
-        ru = ""
+        ru = "Удача любит смелых"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Mottos
     {
         en = "Born to surpass all"
-        ru = ""
+        ru = "Рождены, чтобы превзойти всех"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Mottos
     {
         en = "Greatness demands sacrifice"
-        ru = ""
+        ru = "Величие требует жертв"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Mottos
     {
         en = "Rise beyond those before you"
-        ru = ""
+        ru = "Поднимись выше тех, кто был до тебя"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Mottos
     {
         en = "The world does not suffice"
-        ru = ""
+        ru = "Целого мира недостаточно"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Mottos
     {
         en = "I soar"
-        ru = ""
+        ru = "Я воспаряю"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Mottos
     {
         en = "Among the first"
-        ru = ""
+        ru = "Среди первых"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Mottos
     {
         en = "The heron seeks high places"
-        ru = ""
+        ru = "Цапля ищет высокие места"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ambitious].Mottos
     {
         en = "He stands by his own powers"
-        ru = ""
+        ru = "Он опирается лишь на собственные силы"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Arrogant].Name
     {
         en = "Arrogant"
-        ru = ""
+        ru = "Высокомерный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Arrogant].Description
     {
         en = "This house believes itself superior to all others."
-        ru = ""
+        ru = "Этот дом считает себя выше всех остальных."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Arrogant].Mottos
     {
         en = "Noble in anger"
-        ru = ""
+        ru = "Благороден в гневе"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Arrogant].Mottos
     {
         en = "Witness true nobility"
-        ru = ""
+        ru = "Узрите истинное благородство"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Arrogant].Mottos
     {
         en = "Behold perfection"
-        ru = ""
+        ru = "Узрите совершенство"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Arrogant].Mottos
     {
         en = "By rose, lance and majesty"
-        ru = ""
+        ru = "Розой, копьём и величием"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Arrogant].Mottos
     {
         en = "The eagle catches not flies"
-        ru = ""
+        ru = "Орёл мух не ловит"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Arrogant].Mottos
     {
         en = "Virtue is the only nobility"
-        ru = ""
+        ru = "Добродетель — единственное благородство"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Arrogant].Mottos
     {
         en = "Irritate not the lion"
-        ru = ""
+        ru = "Не дразни льва"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Arrogant].Mottos
     {
         en = "Love thy betters"
-        ru = ""
+        ru = "Люби тех, кто выше тебя"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Name
     {
         en = "Bloodthirsty"
-        ru = ""
+        ru = "Кровожадный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Description
     {
         en = "This house glorifies violence and the power of public executions."
-        ru = ""
+        ru = "Этот дом прославляет насилие и власть публичных казней."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Mottos
     {
         en = "Let the fields run red"
-        ru = ""
+        ru = "Пусть поля обагрятся кровью"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Mottos
     {
         en = "Steel drinks deepest"
-        ru = ""
+        ru = "Сталь пьёт глубже всех"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Mottos
     {
         en = "Mercy is weakness"
-        ru = ""
+        ru = "Милосердие — слабость"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Mottos
     {
         en = "Blood writes our history"
-        ru = ""
+        ru = "Кровь пишет нашу историю"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Mottos
     {
         en = "Blood for blood"
-        ru = ""
+        ru = "Кровь за кровь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Mottos
     {
         en = "No quarter"
-        ru = ""
+        ru = "Без пощады"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Mottos
     {
         en = "For the Duke, kill them all"
-        ru = ""
+        ru = "За герцога — убейте всех"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Mottos
     {
         en = "Sons of hounds come here and get flesh"
-        ru = ""
+        ru = "Сыны псов, идите сюда за плотью"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bloodthirsty].Mottos
     {
         en = "Take heart, and take hearts"
-        ru = ""
+        ru = "Крепись духом и вырывай сердца"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bureaucratic].Name
     {
         en = "Bureaucratic"
-        ru = ""
+        ru = "Бюрократический"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bureaucratic].Description
     {
         en = "Everything this house does is stifled by protocol and process."
-        ru = ""
+        ru = "Всё, что делает этот дом, сковывается протоколом и формальностями."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bureaucratic].Mottos
     {
         en = "Order is law eternal"
-        ru = ""
+        ru = "Порядок — извечный закон"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bureaucratic].Mottos
     {
         en = "Rules define the realm"
-        ru = ""
+        ru = "Правила определяют державу"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bureaucratic].Mottos
     {
         en = "The seal is sovereign"
-        ru = ""
+        ru = "Печать — истинная власть"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bureaucratic].Mottos
     {
         en = "Ink binds stronger than steel"
-        ru = ""
+        ru = "Чернила связывают крепче стали"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bureaucratic].Mottos
     {
         en = "Everything in its place and a place for every thing"
-        ru = ""
+        ru = "Каждой вещи своё место, и каждому месту — своя вещь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Bureaucratic].Mottos
     {
         en = "Gauge and measure"
-        ru = ""
+        ru = "Мерь и измеряй"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Chivalrous].Description
     {
         en = "This house upholds knightly ideals. They always honor their agreements."
-        ru = ""
+        ru = "Этот дом чтит рыцарские идеалы. Он всегда соблюдает договорённости."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Chivalrous].Mottos
     {
         en = "Shield the innocent"
-        ru = ""
+        ru = "Прикрой невинных щитом"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Chivalrous].Mottos
     {
         en = "Courage without cruelty"
-        ru = ""
+        ru = "Отвага без жестокости"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Chivalrous].Mottos
     {
         en = "Deeds prove thy noble heart"
-        ru = ""
+        ru = "Дела доказывают благородство сердца"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Chivalrous].Mottos
     {
         en = "Honor in every action"
-        ru = ""
+        ru = "Честь в каждом поступке"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Chivalrous].Mottos
     {
         en = "Boldly and rightly"
-        ru = ""
+        ru = "Смело и праведно"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Chivalrous].Mottos
     {
         en = "Boldly and honourably"
-        ru = ""
+        ru = "Смело и с честью"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Chivalrous].Mottos
     {
         en = "Strive without reproach"
-        ru = ""
+        ru = "Стремись без упрёка"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Chivalrous].Mottos
     {
         en = "In defence of the distressed"
-        ru = ""
+        ru = "В защиту страждущих"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Name
     {
         en = "Collector"
-        ru = ""
+        ru = "Коллекционер"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Description
     {
         en = "This house lusts for ancient relics and are willing to pay to acquire them."
-        ru = ""
+        ru = "Этот дом жаждет древних реликвий и готов платить за их приобретение."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "Influence rests in lost ages"
-        ru = ""
+        ru = "Влияние скрыто в утраченных веках"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "Beauty belongs to us"
-        ru = ""
+        ru = "Красота принадлежит нам"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "We take what history forgets"
-        ru = ""
+        ru = "Мы забираем то, что забыла история"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "Power lies in forgotten things"
-        ru = ""
+        ru = "Сила — в забытых вещах"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "The thrill of the hunt"
-        ru = ""
+        ru = "Азарт охоты"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "The endless hunt"
-        ru = ""
+        ru = "Бесконечная охота"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "Find it and own it"
-        ru = ""
+        ru = "Найди и завладей"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "All that we see, we own"
-        ru = ""
+        ru = "Всё, что мы видим, — наше"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "Never stop hunting"
-        ru = ""
+        ru = "Никогда не прекращай охоту"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "For the collection"
-        ru = ""
+        ru = "Для коллекции"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "It all comes home"
-        ru = ""
+        ru = "Всё возвращается домой"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "We collect"
-        ru = ""
+        ru = "Мы коллекционируем"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "Things locked up are safe"
-        ru = ""
+        ru = "Под замком всё в сохранности"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Collector].Mottos
     {
         en = "One of everything"
-        ru = ""
+        ru = "Всего по одному"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cosmopolitan].Name
     {
         en = "Cosmopolitan"
-        ru = ""
+        ru = "Космополитичный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cosmopolitan].Description
     {
         en = "This house is open towards other customs and peoples."
-        ru = ""
+        ru = "Этот дом открыт другим обычаям и народам."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cosmopolitan].Mottos
     {
         en = "The world is our court"
-        ru = ""
+        ru = "Весь мир — наш двор"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cosmopolitan].Mottos
     {
         en = "Born of many realms"
-        ru = ""
+        ru = "Рождённый многими землями"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cosmopolitan].Mottos
     {
         en = "Respect opens every gate"
-        ru = ""
+        ru = "Уважение открывает любые ворота"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cosmopolitan].Mottos
     {
         en = "We learn before we judge"
-        ru = ""
+        ru = "Мы учимся, прежде чем судить"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cosmopolitan].Mottos
     {
         en = "The horizon calls"
-        ru = ""
+        ru = "Горизонт зовёт"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cosmopolitan].Mottos
     {
         en = "All things change"
-        ru = ""
+        ru = "Всё меняется"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cosmopolitan].Mottos
     {
         en = "Judge not"
-        ru = ""
+        ru = "Не суди"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cosmopolitan].Mottos
     {
         en = "We neither despise nor fear"
-        ru = ""
+        ru = "Мы не презираем и не боимся"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Courageous].Name
     {
         en = "Courageous"
-        ru = ""
+        ru = "Отважный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Courageous].Description
     {
         en = "Members of this house face danger without hesitation."
-        ru = ""
+        ru = "Представители этого дома встречают опасность без колебаний."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Courageous].Mottos
     {
         en = "We do not falter"
-        ru = ""
+        ru = "Мы не дрогнем"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Courageous].Mottos
     {
         en = "Steel hearts never break"
-        ru = ""
+        ru = "Стальные сердца не сломать"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Courageous].Mottos
     {
         en = "Stand and be counted"
-        ru = ""
+        ru = "Встань и заяви о себе"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Courageous].Mottos
     {
         en = "Fear has no hold"
-        ru = ""
+        ru = "Страх не властен"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Courageous].Mottos
     {
         en = "Nothing resists valour and arms"
-        ru = ""
+        ru = "Ничто не устоит перед доблестью и оружием"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Courageous].Mottos
     {
         en = "No steps backwards"
-        ru = ""
+        ru = "Ни шагу назад"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Courageous].Mottos
     {
         en = "Courage in difficulties"
-        ru = ""
+        ru = "Мужество в невзгодах"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Courageous].Mottos
     {
         en = "He conquers who endures"
-        ru = ""
+        ru = "Побеждает тот, кто выстоит"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cruel].Description
     {
         en = "This house has a dreadful reputation for delivering inhumane fates of their enemies."
-        ru = ""
+        ru = "Этот дом снискал ужасную славу тем, что обрекает своих врагов на бесчеловечную участь."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cruel].Mottos
     {
         en = "Pain reveals truth"
-        ru = ""
+        ru = "Боль открывает истину"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cruel].Mottos
     {
         en = "There is no gentle end"
-        ru = ""
+        ru = "Милосердного конца не бывает"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cruel].Mottos
     {
         en = "The strong deserve fear"
-        ru = ""
+        ru = "Сильный достоин страха"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cruel].Mottos
     {
         en = "We break what resists"
-        ru = ""
+        ru = "Мы ломаем всё, что противится"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cruel].Mottos
     {
         en = "Born to rule, destined for brutality"
-        ru = ""
+        ru = "Рождены править, обречены на жестокость"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cruel].Mottos
     {
         en = "Spare not"
-        ru = ""
+        ru = "Не щадить"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Crusader].Description
     {
         en = "This house defends their faith with sword and zeal."
-        ru = ""
+        ru = "Этот дом защищает свою веру мечом и рвением."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Crusader].Mottos
     {
         en = "Zeal and honour"
-        ru = ""
+        ru = "Рвение и честь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Crusader].Mottos
     {
         en = "Faith is thy blade"
-        ru = ""
+        ru = "Вера — твой клинок"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Crusader].Mottos
     {
         en = "The righteous do not tire"
-        ru = ""
+        ru = "Праведные не ведают усталости"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Crusader].Mottos
     {
         en = "God wills it"
-        ru = ""
+        ru = "На то воля Божья"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Crusader].Mottos
     {
         en = "The heathens shall fall"
-        ru = ""
+        ru = "Язычники падут"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Crusader].Mottos
     {
         en = "Cleansed by the flame"
-        ru = ""
+        ru = "Очищенные пламенем"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Crusader].Mottos
     {
         en = "Under this sign thou shalt conquer"
-        ru = ""
+        ru = "Сим знамением победишь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Crusader].Mottos
     {
         en = "We are the chosen"
-        ru = ""
+        ru = "Мы избранные"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Crusader].Mottos
     {
         en = "We are the flame"
-        ru = ""
+        ru = "Мы — пламя"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cultured].Name
     {
         en = "Cultured"
-        ru = ""
+        ru = "Культурный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cultured].Description
     {
         en = "This house is commonly known as a patron of arts, music, and literature."
-        ru = ""
+        ru = "Этот дом известен как покровитель искусств, музыки и литературы."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cultured].Mottos
     {
         en = "Art outlives all kingdoms"
-        ru = ""
+        ru = "Искусство переживёт все царства"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cultured].Mottos
     {
         en = "Poetry in every deed"
-        ru = ""
+        ru = "Поэзия в каждом деянии"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cultured].Mottos
     {
         en = "Beauty guides our hand"
-        ru = ""
+        ru = "Красота направляет нашу руку"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cultured].Mottos
     {
         en = "Elegance above all things"
-        ru = ""
+        ru = "Изящество превыше всего"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cultured].Mottos
     {
         en = "He lives twice who lives well"
-        ru = ""
+        ru = "Дважды живёт тот, кто живёт хорошо"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cultured].Mottos
     {
         en = "Cruel rumor, be still"
-        ru = ""
+        ru = "Злая молва, умолкни"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cursed].Name
     {
         en = "Cursed"
-        ru = ""
+        ru = "Проклятый"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cursed].Description
     {
         en = "This house is said to be plagued by misfortune, with every success followed by a calamity."
-        ru = ""
+        ru = "Говорят, этот дом преследуют несчастья: за каждым успехом следует беда."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cursed].Mottos
     {
         en = "Fate cannot break us"
-        ru = ""
+        ru = "Судьбе нас не сломить"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cursed].Mottos
     {
         en = "The gods turned away"
-        ru = ""
+        ru = "Боги отвернулись"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cursed].Mottos
     {
         en = "Born under dark omen"
-        ru = ""
+        ru = "Рождённые под тёмным знамением"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cursed].Mottos
     {
         en = "We rise despite all"
-        ru = ""
+        ru = "Мы восстаём вопреки всему"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cursed].Mottos
     {
         en = "Seeing beyond the pain"
-        ru = ""
+        ru = "Прозревая сквозь боль"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Cursed].Mottos
     {
         en = "The sun rises after clouds"
-        ru = ""
+        ru = "За тучами всходит солнце"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Decadent].Name
     {
         en = "Decadent"
-        ru = ""
+        ru = "Упадочный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Decadent].Description
     {
         en = "This house is considered morally lost in excess and luxury."
-        ru = ""
+        ru = "Этот дом погряз в излишествах и роскоши и считается нравственно потерянным."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Decadent].Mottos
     {
         en = "Wine and steel alike"
-        ru = ""
+        ru = "И вино, и сталь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Decadent].Mottos
     {
         en = "The world serves us"
-        ru = ""
+        ru = "Мир служит нам"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Decadent].Mottos
     {
         en = "Pleasure is our duty"
-        ru = ""
+        ru = "Удовольствие — наш долг"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Decadent].Mottos
     {
         en = "Desire governs all deeds"
-        ru = ""
+        ru = "Желание правит всеми делами"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Decadent].Mottos
     {
         en = "Always thirsty"
-        ru = ""
+        ru = "Вечно жаждущие"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Decadent].Mottos
     {
         en = "One for me, and one for me"
-        ru = ""
+        ru = "Один — мне, и ещё один — мне"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Destitute].Name
     {
         en = "Destitute"
-        ru = ""
+        ru = "Нищий"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Destitute].Description
     {
         en = "Ruin has come to this family."
-        ru = ""
+        ru = "Разорение пришло в эту семью."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Destitute].Mottos
     {
         en = "Nothing left but will"
-        ru = ""
+        ru = "Не осталось ничего, кроме воли"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Destitute].Mottos
     {
         en = "Hunger is our tutor"
-        ru = ""
+        ru = "Голод — наш наставник"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Destitute].Mottos
     {
         en = "Even ruin cannot end us"
-        ru = ""
+        ru = "Даже разорение не положит нам конец"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Destitute].Mottos
     {
         en = "Still we do not fall"
-        ru = ""
+        ru = "И всё же мы не падаем"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Destitute].Mottos
     {
         en = "Learn to endure what must be borne"
-        ru = ""
+        ru = "Учись выносить то, что должно вынести"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Destitute].Mottos
     {
         en = "Whatever grows perishes in ashes"
-        ru = ""
+        ru = "Всё, что растёт, обращается в прах"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Diplomatic].Name
     {
         en = "Diplomatic"
-        ru = ""
+        ru = "Дипломатичный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Diplomatic].Description
     {
         en = "This house is skilled at forging alliances and negotiation."
-        ru = ""
+        ru = "Этот дом искусен в заключении союзов и переговорах."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Diplomatic].Mottos
     {
         en = "Words before war"
-        ru = ""
+        ru = "Слова прежде войны"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Diplomatic].Mottos
     {
         en = "The pen commands armies"
-        ru = ""
+        ru = "Перо повелевает армиями"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Diplomatic].Mottos
     {
         en = "Ink prevents bloodshed"
-        ru = ""
+        ru = "Чернила предотвращают кровопролитие"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Diplomatic].Mottos
     {
         en = "The pen is mightier"
-        ru = ""
+        ru = "Перо сильнее меча"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Diplomatic].Mottos
     {
         en = "Firmly in act and gently in manner"
-        ru = ""
+        ru = "Твёрдо в делах и мягко в обхождении"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Diplomatic].Mottos
     {
         en = "Innocent as doves"
-        ru = ""
+        ru = "Невинны, как голуби"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Distrustful].Name
     {
         en = "Distrustful"
-        ru = ""
+        ru = "Недоверчивый"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Distrustful].Description
     {
         en = "This house avoids foreign entanglements and distrusts outsiders."
-        ru = ""
+        ru = "Этот дом сторонится чужеземных связей и не доверяет чужакам."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Distrustful].Mottos
     {
         en = "Faith in none"
-        ru = ""
+        ru = "Никому не верить"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Distrustful].Mottos
     {
         en = "Trust no foreign hand"
-        ru = ""
+        ru = "Не доверяй руке чужака"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Distrustful].Mottos
     {
         en = "Doubt before you believe"
-        ru = ""
+        ru = "Сомневайся, прежде чем поверить"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Distrustful].Mottos
     {
         en = "Claims are not truth alone"
-        ru = ""
+        ru = "Утверждения — ещё не истина"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Distrustful].Mottos
     {
         en = "Loose lips sink ships"
-        ru = ""
+        ru = "Болтливый язык топит корабли"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Distrustful].Mottos
     {
         en = "Need to know only"
-        ru = ""
+        ru = "Лишь тем, кому положено знать"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Distrustful].Mottos
     {
         en = "Our own first"
-        ru = ""
+        ru = "Свои — прежде всего"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Generous].Name
     {
         en = "Generous"
-        ru = ""
+        ru = "Щедрый"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Generous].Description
     {
         en = "This house is known for rewarding allies and subjects with an open hand."
-        ru = ""
+        ru = "Этот дом известен тем, что щедро одаривает союзников и подданных."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Generous].Mottos
     {
         en = "Open hand, open heart"
-        ru = ""
+        ru = "Открытая рука, открытое сердце"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Generous].Mottos
     {
         en = "We give without fear"
-        ru = ""
+        ru = "Мы даём без страха"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Generous].Mottos
     {
         en = "Wealth serves the realm"
-        ru = ""
+        ru = "Богатство служит державе"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Generous].Mottos
     {
         en = "Gold flows where needed"
-        ru = ""
+        ru = "Золото течёт туда, где нужно"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Generous].Mottos
     {
         en = "The brave always show mercy"
-        ru = ""
+        ru = "Храбрые всегда милосердны"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Generous].Mottos
     {
         en = "Each his share"
-        ru = ""
+        ru = "Каждому — своя доля"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Name
     {
         en = "Greedy"
-        ru = ""
+        ru = "Жадный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Description
     {
         en = "This house hoards wealth and power, cheats and extorts others."
-        ru = ""
+        ru = "Этот дом копит богатства и власть, обманывает и вымогает у других."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Mottos
     {
         en = "We take by any means"
-        ru = ""
+        ru = "Мы берём любыми средствами"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Mottos
     {
         en = "Nothing escapes our grasp"
-        ru = ""
+        ru = "Ничто не ускользнёт от нашей хватки"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Mottos
     {
         en = "Every man has a price"
-        ru = ""
+        ru = "У каждого своя цена"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Mottos
     {
         en = "All wealth flows to us"
-        ru = ""
+        ru = "Все богатства стекаются к нам"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Mottos
     {
         en = "Gold is power"
-        ru = ""
+        ru = "Золото — это власть"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Mottos
     {
         en = "Everything has a price"
-        ru = ""
+        ru = "Всё имеет свою цену"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Mottos
     {
         en = "Take it all"
-        ru = ""
+        ru = "Забрать всё"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Mottos
     {
         en = "All belongs to us"
-        ru = ""
+        ru = "Всё принадлежит нам"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Greedy].Mottos
     {
         en = "Not without booty"
-        ru = ""
+        ru = "Не без добычи"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Inbred].Name
     {
         en = "Inbred"
-        ru = ""
+        ru = "Вырожденцы"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Inbred].Description
     {
         en = "This house is declining due to an obsession with blood purity."
-        ru = ""
+        ru = "Этот дом угасает из-за одержимости чистотой крови."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Inbred].Mottos
     {
         en = "Old blood never weakens"
-        ru = ""
+        ru = "Старая кровь не слабеет"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Inbred].Mottos
     {
         en = "Our line remains pure"
-        ru = ""
+        ru = "Наш род остаётся чистым"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Inbred].Mottos
     {
         en = "Lineage above all else"
-        ru = ""
+        ru = "Род превыше всего"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Inbred].Mottos
     {
         en = "Tradition in our veins"
-        ru = ""
+        ru = "Традиция в наших жилах"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Inbred].Mottos
     {
         en = "He dies not whose blood survives"
-        ru = ""
+        ru = "Тот не умрёт, в ком кровь живёт"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Industrious].Name
     {
         en = "Industrious"
-        ru = ""
+        ru = "Трудолюбивый"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Industrious].Description
     {
         en = "This house builds wealth through discipline and labor."
-        ru = ""
+        ru = "Этот дом приумножает богатство дисциплиной и трудом."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Industrious].Mottos
     {
         en = "Work forges greatness"
-        ru = ""
+        ru = "Труд куёт величие"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Industrious].Mottos
     {
         en = "Hands shape destiny"
-        ru = ""
+        ru = "Руки творят судьбу"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Industrious].Mottos
     {
         en = "Toil is virtue"
-        ru = ""
+        ru = "Труд — это добродетель"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Industrious].Mottos
     {
         en = "Never Cease"
-        ru = ""
+        ru = "Не прекращать"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Industrious].Mottos
     {
         en = "Plenty is caused by dilligence"
-        ru = ""
+        ru = "Усердие — источник изобилия"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Industrious].Mottos
     {
         en = "With sail and oars"
-        ru = ""
+        ru = "Под парусом и на вёслах"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Loyal].Name
     {
         en = "Loyal"
-        ru = ""
+        ru = "Верный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Loyal].Description
     {
         en = "This house will stand by allies through hardship."
-        ru = ""
+        ru = "Этот дом не оставит союзников в трудную пору."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Loyal].Mottos
     {
         en = "Faith kept in fire"
-        ru = ""
+        ru = "Верность, проверенная огнём"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Loyal].Mottos
     {
         en = "We hold when others falter"
-        ru = ""
+        ru = "Мы держимся, когда другие дрогнут"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Loyal].Mottos
     {
         en = "Endure together, fall together"
-        ru = ""
+        ru = "Вместе выстоим — вместе падём"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Loyal].Mottos
     {
         en = "Hardship tests, we remain"
-        ru = ""
+        ru = "Невзгоды проверяют нас — мы держимся"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Loyal].Mottos
     {
         en = "One heart, one way"
-        ru = ""
+        ru = "Одно сердце, один путь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Loyal].Mottos
     {
         en = "We scorn to change or to fear"
-        ru = ""
+        ru = "Нам чужды и измена, и страх"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Loyal].Mottos
     {
         en = "Once and always"
-        ru = ""
+        ru = "Раз и навсегда"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Name
     {
         en = "Man of the People"
-        ru = ""
+        ru = "Любимец народа"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Description
     {
         en = "This house is popular among the common-folk and gentry alike."
-        ru = ""
+        ru = "Этот дом любим как простолюдинами, так и знатью."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Mottos
     {
         en = "A friend to a friend"
-        ru = ""
+        ru = "Друг для друга"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Mottos
     {
         en = "Not for ourselves alone"
-        ru = ""
+        ru = "Не только для себя"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Mottos
     {
         en = "Glory to the father"
-        ru = ""
+        ru = "Слава отцу"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Mottos
     {
         en = "With heart and hand"
-        ru = ""
+        ru = "Сердцем и рукой"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Mottos
     {
         en = "For the people"
-        ru = ""
+        ru = "Для народа"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Mottos
     {
         en = "Strength in unity"
-        ru = ""
+        ru = "Сила в единстве"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Mottos
     {
         en = "Together we stand"
-        ru = ""
+        ru = "Вместе мы выстоим"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Mottos
     {
         en = "Friendship without deceit"
-        ru = ""
+        ru = "Дружба без обмана"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Mottos
     {
         en = "Anything for our people"
-        ru = ""
+        ru = "Для нашего народа — всё"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.ManOfThePeople].Mottos
     {
         en = "Our folk are all"
-        ru = ""
+        ru = "Наши люди — это всё"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Name
     {
         en = "Marauder"
-        ru = ""
+        ru = "Мародёр"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Description
     {
         en = "This house is known to repeatedly raid and plunder their neighbors."
-        ru = ""
+        ru = "Этот дом известен тем, что то и дело совершает набеги на соседей и грабит их."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "We do not cease"
-        ru = ""
+        ru = "Мы не прекращаем"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "Unconquered"
-        ru = ""
+        ru = "Непокорённые"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "The gods feed the ravens"
-        ru = ""
+        ru = "Боги кормят воронов"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "Take what you want"
-        ru = ""
+        ru = "Бери, что захочешь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "Pillage and burn"
-        ru = ""
+        ru = "Грабь и жги"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "We trample it under our feet"
-        ru = ""
+        ru = "Мы топчем это ногами"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "For me and for mine"
-        ru = ""
+        ru = "За себя и своих"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "Every man for himself"
-        ru = ""
+        ru = "Каждый сам за себя"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "Beware the wolf"
-        ru = ""
+        ru = "Бойся волка"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "Better us than them"
-        ru = ""
+        ru = "Лучше мы, чем они"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Marauder].Mottos
     {
         en = "Profit is gained by danger"
-        ru = ""
+        ru = "Прибыль рождается из опасности"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Martial].Name
     {
         en = "Martial"
-        ru = ""
+        ru = "Воинственный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Martial].Description
     {
         en = "This house values martial excellence and traditions. Service is seen as a duty."
-        ru = ""
+        ru = "Этот дом ценит воинское мастерство и традиции. Служба считается долгом."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Martial].Mottos
     {
         en = "Honor through service"
-        ru = ""
+        ru = "Честь через службу"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Martial].Mottos
     {
         en = "The sword defines us"
-        ru = ""
+        ru = "Нас определяет меч"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Martial].Mottos
     {
         en = "Excellence is our duty"
-        ru = ""
+        ru = "Совершенство — наш долг"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Martial].Mottos
     {
         en = "Steel shapes destiny"
-        ru = ""
+        ru = "Сталь куёт судьбу"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Martial].Mottos
     {
         en = "War is our trade"
-        ru = ""
+        ru = "Война — наше ремесло"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Martial].Mottos
     {
         en = "Victory through steel"
-        ru = ""
+        ru = "Победа через сталь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Martial].Mottos
     {
         en = "Strength in arms"
-        ru = ""
+        ru = "Сила в оружии"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Martial].Mottos
     {
         en = "And we also have hurled our javelins"
-        ru = ""
+        ru = "И мы уже метнули свои дротики"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mercantile].Name
     {
         en = "Mercantile"
-        ru = ""
+        ru = "Торговый"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mercantile].Description
     {
         en = "This house is focused on commerce and trade."
-        ru = ""
+        ru = "Этот дом сосредоточен на торговле и коммерции."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mercantile].Mottos
     {
         en = "Coin binds all things"
-        ru = ""
+        ru = "Монета связывает всё"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mercantile].Mottos
     {
         en = "Trade is true power"
-        ru = ""
+        ru = "Торговля — истинная власть"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mercantile].Mottos
     {
         en = "Profit guide thy hand"
-        ru = ""
+        ru = "Пусть прибыль ведёт твою руку"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mercantile].Mottos
     {
         en = "Commerce is conquest"
-        ru = ""
+        ru = "Торговля — это завоевание"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mercantile].Mottos
     {
         en = "Hoard and prosper"
-        ru = ""
+        ru = "Копи и процветай"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mercantile].Mottos
     {
         en = "I gain by hazard"
-        ru = ""
+        ru = "Я наживаюсь на риске"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Merciful].Name
     {
         en = "Merciful"
-        ru = ""
+        ru = "Милосердный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Merciful].Description
     {
         en = "This house prefers clemency over cruelty."
-        ru = ""
+        ru = "Этот дом предпочитает снисхождение жестокости."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Merciful].Mottos
     {
         en = "Mercy over vengeance always"
-        ru = ""
+        ru = "Милосердие выше мести — всегда"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Merciful].Mottos
     {
         en = "Justice tempered with grace"
-        ru = ""
+        ru = "Правосудие, смягчённое милостью"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Merciful].Mottos
     {
         en = "Clemency, thy strength true"
-        ru = ""
+        ru = "Снисхождение — истинная твоя сила"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Merciful].Mottos
     {
         en = "Compassion rule thy blade"
-        ru = ""
+        ru = "Пусть сострадание правит твоим клинком"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Merciful].Mottos
     {
         en = "The shepherd sacrifices to save the flock"
-        ru = ""
+        ru = "Пастырь приносит себя в жертву, чтобы спасти стадо"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mystical].Name
     {
         en = "Mystical"
-        ru = ""
+        ru = "Мистический"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mystical].Description
     {
         en = "This house is guided by omens, dreams, and prophecies."
-        ru = ""
+        ru = "Этот дом руководствуется знамениями, снами и пророчествами."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mystical].Mottos
     {
         en = "Prophecy walks among us"
-        ru = ""
+        ru = "Пророчество ходит среди нас"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mystical].Mottos
     {
         en = "Destiny is all"
-        ru = ""
+        ru = "Судьба — это всё"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mystical].Mottos
     {
         en = "Beyond reason lies truth"
-        ru = ""
+        ru = "За пределами разума лежит истина"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mystical].Mottos
     {
         en = "Remember that thou must die"
-        ru = ""
+        ru = "Помни, что умрёшь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mystical].Mottos
     {
         en = "The stars align in hope"
-        ru = ""
+        ru = "Звёзды сходятся в надежде"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mystical].Mottos
     {
         en = "While we have breath we hope"
-        ru = ""
+        ru = "Пока дышим — надеемся"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Mystical].Mottos
     {
         en = "All things are thus unstable"
-        ru = ""
+        ru = "Всё в мире зыбко"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Paranoid].Name
     {
         en = "Paranoid"
-        ru = ""
+        ru = "Параноик"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Paranoid].Description
     {
         en = "This house distrusts everyone. Especially mercenaries."
-        ru = ""
+        ru = "Этот дом никому не доверяет. Особенно наёмникам."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Paranoid].Mottos
     {
         en = "We watch all things"
-        ru = ""
+        ru = "Мы следим за всем"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Paranoid].Mottos
     {
         en = "Trust only thyself"
-        ru = ""
+        ru = "Доверяй только себе"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Paranoid].Mottos
     {
         en = "Every gift hides a knife"
-        ru = ""
+        ru = "В каждом даре спрятан нож"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Paranoid].Mottos
     {
         en = "Trust none and endure"
-        ru = ""
+        ru = "Не доверяй никому и стой"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Paranoid].Mottos
     {
         en = "Total information awareness"
-        ru = ""
+        ru = "Тотальная осведомлённость"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Paranoid].Mottos
     {
         en = "Eyes on all"
-        ru = ""
+        ru = "Глаза на всех"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Paranoid].Mottos
     {
         en = "Security through oversight"
-        ru = ""
+        ru = "Безопасность через надзор"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Parsimonious].Name
     {
         en = "Parsimonious"
-        ru = ""
+        ru = "Прижимистый"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Parsimonious].Description
     {
         en = "This house is careful and restrained with its resources, even as the populace starves."
-        ru = ""
+        ru = "Этот дом бережлив и воздержан в средствах, даже когда народ голодает."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Parsimonious].Mottos
     {
         en = "Frugality is strength"
-        ru = ""
+        ru = "Бережливость — сила"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Parsimonious].Mottos
     {
         en = "Excess leads to ruin"
-        ru = ""
+        ru = "Излишества ведут к разорению"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Parsimonious].Mottos
     {
         en = "Careful hands build empires"
-        ru = ""
+        ru = "Бережливые руки строят империи"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Parsimonious].Mottos
     {
         en = "Every coin must serve"
-        ru = ""
+        ru = "Каждая монета должна служить"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Parsimonious].Mottos
     {
         en = "Wealth to him who knows how to use it"
-        ru = ""
+        ru = "Богатство — тому, кто умеет им пользоваться"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Parsimonious].Mottos
     {
         en = "Sheep, ye bear the wool"
-        ru = ""
+        ru = "Овцы, вы носите шерсть"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Peaceful].Name
     {
         en = "Peaceful"
-        ru = ""
+        ru = "Миролюбивый"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Peaceful].Description
     {
         en = "This house is seen as a kind and benevolent ruler."
-        ru = ""
+        ru = "Этот дом считается добрым и милостивым правителем."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Peaceful].Mottos
     {
         en = "Swords rest in silence"
-        ru = ""
+        ru = "Мечи покоятся в тишине"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Peaceful].Mottos
     {
         en = "Peace nurtures all we sow"
-        ru = ""
+        ru = "Мир взращивает всё, что мы сеем"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Peaceful].Mottos
     {
         en = "Peace prospers all"
-        ru = ""
+        ru = "Мир приносит процветание всем"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Peaceful].Mottos
     {
         en = "Quiet rule brings full harvests"
-        ru = ""
+        ru = "Тихая власть приносит полные урожаи"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Peaceful].Mottos
     {
         en = "Safe on the waves"
-        ru = ""
+        ru = "В безопасности на волнах"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Peaceful].Mottos
     {
         en = "Arms maintain peace"
-        ru = ""
+        ru = "Оружие хранит мир"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pious].Name
     {
         en = "Pious"
-        ru = ""
+        ru = "Набожный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pious].Description
     {
         en = "This house is seen as devout and observant."
-        ru = ""
+        ru = "Этот дом считается набожным и строго соблюдающим обряды."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pious].Mottos
     {
         en = "Humble before gods"
-        ru = ""
+        ru = "Смиренны перед богами"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pious].Mottos
     {
         en = "Sin is always answered"
-        ru = ""
+        ru = "За грех всегда воздастся"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pious].Mottos
     {
         en = "Gods grace thy day"
-        ru = ""
+        ru = "Да благословят боги твой день"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pious].Mottos
     {
         en = "Let faith be your shield"
-        ru = ""
+        ru = "Да будет вера твоим щитом"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pious].Mottos
     {
         en = "Victory is in truth"
-        ru = ""
+        ru = "Победа — в истине"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pious].Mottos
     {
         en = "Light in Darkness"
-        ru = ""
+        ru = "Свет во тьме"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pragmatic].Name
     {
         en = "Pragmatic"
-        ru = ""
+        ru = "Прагматичный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pragmatic].Description
     {
         en = "This house solves problems efficiently with whatever tools are available."
-        ru = ""
+        ru = "Этот дом решает проблемы эффективно, используя любые доступные средства."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pragmatic].Mottos
     {
         en = "We adapt or fall"
-        ru = ""
+        ru = "Мы приспосабливаемся или гибнем"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pragmatic].Mottos
     {
         en = "We choose what succeeds"
-        ru = ""
+        ru = "Мы выбираем то, что работает"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pragmatic].Mottos
     {
         en = "We bend, never break"
-        ru = ""
+        ru = "Мы гнёмся, но не ломаемся"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pragmatic].Mottos
     {
         en = "Means serve the outcome"
-        ru = ""
+        ru = "Средства служат результату"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pragmatic].Mottos
     {
         en = "Separate the honest from the useful"
-        ru = ""
+        ru = "Отделяй честных от полезных"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pragmatic].Mottos
     {
         en = "Prepared in either case"
-        ru = ""
+        ru = "Готовы к любому исходу"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Pragmatic].Mottos
     {
         en = "Deeds not words"
-        ru = ""
+        ru = "Дела, а не слова"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Prosperous].Name
     {
         en = "Prosperous"
-        ru = ""
+        ru = "Процветающий"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Prosperous].Description
     {
         en = "This house is exceptionally wealthy and stable."
-        ru = ""
+        ru = "Этот дом исключительно богат и стабилен."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Prosperous].Mottos
     {
         en = "Fortune favors our house"
-        ru = ""
+        ru = "Фортуна благоволит нашему дому"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Prosperous].Mottos
     {
         en = "Gold flows where we stand"
-        ru = ""
+        ru = "Золото течёт туда, где стоим мы"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Prosperous].Mottos
     {
         en = "Riches follow our rule"
-        ru = ""
+        ru = "Богатство следует за нашей властью"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Prosperous].Mottos
     {
         en = "We prosper without end"
-        ru = ""
+        ru = "Мы процветаем без конца"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Prosperous].Mottos
     {
         en = "Our harvest will also arrive"
-        ru = ""
+        ru = "Придёт и наш урожай"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Prosperous].Mottos
     {
         en = "A harvest sown"
-        ru = ""
+        ru = "Посеянный урожай"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ruthless].Name
     {
         en = "Ruthless"
-        ru = ""
+        ru = "Беспощадный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ruthless].Description
     {
         en = "This house will coldly expend coin and human lives to secure their goals."
-        ru = ""
+        ru = "Этот дом хладнокровно тратит монеты и человеческие жизни ради своих целей."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ruthless].Mottos
     {
         en = "Victory is worth all costs"
-        ru = ""
+        ru = "Победа стоит любой цены"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ruthless].Mottos
     {
         en = "We finish every threat"
-        ru = ""
+        ru = "Мы устраняем любую угрозу"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ruthless].Mottos
     {
         en = "No mercy, no hesitation"
-        ru = ""
+        ru = "Ни жалости, ни колебаний"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ruthless].Mottos
     {
         en = "We pay in blood and coin"
-        ru = ""
+        ru = "Мы платим кровью и монетой"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ruthless].Mottos
     {
         en = "In his name, let none stand"
-        ru = ""
+        ru = "Во имя его да не устоит никто"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ruthless].Mottos
     {
         en = "Hard lines provide good lives"
-        ru = ""
+        ru = "Твёрдая рука — добрая жизнь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Ruthless].Mottos
     {
         en = "The Duke protects with fury"
-        ru = ""
+        ru = "Герцог защищает с яростью"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Name
     {
         en = "Schemer"
-        ru = ""
+        ru = "Интриган"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Description
     {
         en = "This house is well-known for devious tactics and treachery."
-        ru = ""
+        ru = "Этот дом известен коварными тактиками и вероломством."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Mottos
     {
         en = "Nothing is as it seems"
-        ru = ""
+        ru = "Всё не то, чем кажется"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Mottos
     {
         en = "Power is taken quietly"
-        ru = ""
+        ru = "Власть берут тихо"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Mottos
     {
         en = "Every man a pawn"
-        ru = ""
+        ru = "Каждый — пешка"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Mottos
     {
         en = "Plans within plans unfold"
-        ru = ""
+        ru = "Планы в планах зреют"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Mottos
     {
         en = "Words are weapons"
-        ru = ""
+        ru = "Слова — оружие"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Mottos
     {
         en = "A knife in the dark"
-        ru = ""
+        ru = "Нож во тьме"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Mottos
     {
         en = "Shadows guard"
-        ru = ""
+        ru = "Тени стерегут"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Mottos
     {
         en = "The grand plan"
-        ru = ""
+        ru = "Великий замысел"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Mottos
     {
         en = "To live without a wish concealed"
-        ru = ""
+        ru = "Жить без скрытых желаний"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Schemer].Mottos
     {
         en = "Protected by secrecy"
-        ru = ""
+        ru = "Под защитой тайны"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Scholarly].Name
     {
         en = "Scholarly"
-        ru = ""
+        ru = "Учёный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Scholarly].Description
     {
         en = "This house is driven by research and knowledge."
-        ru = ""
+        ru = "Этот дом движим исследованиями и знанием."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Scholarly].Mottos
     {
         en = "Ignorance leads to ruin"
-        ru = ""
+        ru = "Невежество ведёт к погибели"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Scholarly].Mottos
     {
         en = "Knowledge is true power"
-        ru = ""
+        ru = "Знание — истинная сила"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Scholarly].Mottos
     {
         en = "Wisdom outlives all swords"
-        ru = ""
+        ru = "Мудрость переживёт все мечи"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Scholarly].Mottos
     {
         en = "The mind governs all"
-        ru = ""
+        ru = "Разум правит всем"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Scholarly].Mottos
     {
         en = "Knowledge is safety"
-        ru = ""
+        ru = "Знание — безопасность"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Scholarly].Mottos
     {
         en = "Reason is the guide of life"
-        ru = ""
+        ru = "Разум — проводник в жизни"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Sheriff].Name
     {
         en = "Sheriff"
-        ru = ""
+        ru = "Шериф"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Sheriff].Description
     {
         en = "This popular house enforces the rule of law in a manner seen as mostly fair and just."
-        ru = ""
+        ru = "Этот популярный дом блюдёт закон так, что это считают в целом честным и справедливым."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Sheriff].Mottos
     {
         en = "To serve the realm"
-        ru = ""
+        ru = "Служить державе"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Sheriff].Mottos
     {
         en = "Evil meets us in the field"
-        ru = ""
+        ru = "Зло встречает нас на поле"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Sheriff].Mottos
     {
         en = "For the realm and her people"
-        ru = ""
+        ru = "За державу и её народ"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Sheriff].Mottos
     {
         en = "Justice rides with us"
-        ru = ""
+        ru = "Справедливость скачет с нами"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Sheriff].Mottos
     {
         en = "Justice above all"
-        ru = ""
+        ru = "Справедливость превыше всего"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Sheriff].Mottos
     {
         en = "Law and order"
-        ru = ""
+        ru = "Закон и порядок"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Sheriff].Mottos
     {
         en = "Protect the innocent"
-        ru = ""
+        ru = "Защищай невинных"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Sheriff].Mottos
     {
         en = "This hand is hostile to tyrants"
-        ru = ""
+        ru = "Эта рука враждебна тиранам"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Spiteful].Name
     {
         en = "Spiteful"
-        ru = ""
+        ru = "Злопамятный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Spiteful].Description
     {
         en = "Fallen from ancient glory, this house is holds bitter grudges, does not forget insults and does not forgive."
-        ru = ""
+        ru = "Павший с высот древней славы, этот дом таит горькие обиды, не забывает оскорблений и не прощает."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Spiteful].Mottos
     {
         en = "Every slight repaid in kind"
-        ru = ""
+        ru = "За каждую обиду отплатим сполна"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Spiteful].Mottos
     {
         en = "Grudges outlive all kingdoms"
-        ru = ""
+        ru = "Обиды переживут все королевства"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Spiteful].Mottos
     {
         en = "Time does not dull hatred"
-        ru = ""
+        ru = "Время не притупляет ненависть"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Spiteful].Mottos
     {
         en = "We endure through vengeance"
-        ru = ""
+        ru = "Мы держимся на мести"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Spiteful].Mottos
     {
         en = "I despise"
-        ru = ""
+        ru = "Я презираю"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stern].Name
     {
         en = "Stern"
-        ru = ""
+        ru = "Суровый"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stern].Description
     {
         en = "This joyless house is known for its rigid and unforgiving application of law."
-        ru = ""
+        ru = "Этот безрадостный дом известен непреклонным и беспощадным применением закона."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stern].Mottos
     {
         en = "Order through firm hand"
-        ru = ""
+        ru = "Порядок твёрдой рукой"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stern].Mottos
     {
         en = "Severity ensures survival"
-        ru = ""
+        ru = "Строгость гарантирует выживание"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stern].Mottos
     {
         en = "The law is absolute"
-        ru = ""
+        ru = "Закон абсолютен"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stern].Mottos
     {
         en = "Obey"
-        ru = ""
+        ru = "Повинуйся"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stern].Mottos
     {
         en = "By laws and arms"
-        ru = ""
+        ru = "Законом и оружием"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stern].Mottos
     {
         en = "Tough love"
-        ru = ""
+        ru = "Суровая любовь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stern].Mottos
     {
         en = "Cutting causes growth"
-        ru = ""
+        ru = "Обрезка ведёт к росту"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stern].Mottos
     {
         en = "Beg for his mercy, love his justice"
-        ru = ""
+        ru = "Моли его о милости, люби его справедливость"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stewardly].Name
     {
         en = "Stewardly"
-        ru = ""
+        ru = "Рачительный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stewardly].Description
     {
         en = "This house is known for being excellent administrators of land and resources."
-        ru = ""
+        ru = "Этот дом славится тем, что превосходно управляет землями и ресурсами."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stewardly].Mottos
     {
         en = "Stability is built daily"
-        ru = ""
+        ru = "Стабильность строят каждый день"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stewardly].Mottos
     {
         en = "We keep all in balance"
-        ru = ""
+        ru = "Мы всё держим в равновесии"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stewardly].Mottos
     {
         en = "Duty is quiet upkeep"
-        ru = ""
+        ru = "Долг — тихая забота"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stewardly].Mottos
     {
         en = "Care preserves all things"
-        ru = ""
+        ru = "Забота сохраняет всё"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stewardly].Mottos
     {
         en = "Nurture with foresight"
-        ru = ""
+        ru = "Взращивай с предусмотрительностью"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Stewardly].Mottos
     {
         en = "Plan together"
-        ru = ""
+        ru = "Планируйте вместе"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Traditionalist].Name
     {
         en = "Traditionalist"
-        ru = ""
+        ru = "Традиционалист"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Traditionalist].Description
     {
         en = "This house values the old ways. Its members are resistant to change."
-        ru = ""
+        ru = "Этот дом чтит старые устои. Его члены не приемлют перемен."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Traditionalist].Mottos
     {
         en = "The old ways endure"
-        ru = ""
+        ru = "Старые устои нерушимы"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Traditionalist].Mottos
     {
         en = "We preserve what was"
-        ru = ""
+        ru = "Мы храним то, что было"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Traditionalist].Mottos
     {
         en = "Old truths never fade"
-        ru = ""
+        ru = "Древние истины не меркнут"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Traditionalist].Mottos
     {
         en = "The past defines us"
-        ru = ""
+        ru = "Прошлое определяет нас"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Traditionalist].Mottos
     {
         en = "An oak in aged strength"
-        ru = ""
+        ru = "Дуб в вековой мощи"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Name
     {
         en = "Tyrant"
-        ru = ""
+        ru = "Тиран"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Description
     {
         en = "This house exploits peasants and vassals harshly, ruling with an iron fist."
-        ru = ""
+        ru = "Этот дом жестоко эксплуатирует крестьян и вассалов, правя железной рукой."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Mottos
     {
         en = "All kneel or break"
-        ru = ""
+        ru = "Все преклонят колени или сломаются"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Mottos
     {
         en = "Rule without mercy"
-        ru = ""
+        ru = "Править без пощады"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Mottos
     {
         en = "Power is our birthright"
-        ru = ""
+        ru = "Власть — наше право по рождению"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Mottos
     {
         en = "All shall submit"
-        ru = ""
+        ru = "Все покорятся"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Mottos
     {
         en = "Might makes right"
-        ru = ""
+        ru = "Кто силён, тот и прав"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Mottos
     {
         en = "Fear is the best teacher"
-        ru = ""
+        ru = "Страх — лучший учитель"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Mottos
     {
         en = "Bow before us"
-        ru = ""
+        ru = "Склонитесь перед нами"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Mottos
     {
         en = "The wrath of the lion is noble"
-        ru = ""
+        ru = "Гнев льва благороден"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Tyrant].Mottos
     {
         en = "Rest in his iron grip"
-        ru = ""
+        ru = "Упокойся в его железной хватке"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Unstable].Name
     {
         en = "Unstable"
-        ru = ""
+        ru = "Нестабильный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Unstable].Description
     {
         en = "This house is in slow decline, plagued by political infighting or madness."
-        ru = ""
+        ru = "Этот дом медленно клонится к упадку, страдая от политических распрей или безумия."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Unstable].Mottos
     {
         en = "We endure through chaos"
-        ru = ""
+        ru = "Мы выстаиваем в хаосе"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Unstable].Mottos
     {
         en = "Change is our nature"
-        ru = ""
+        ru = "Перемены — наша природа"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Unstable].Mottos
     {
         en = "Strength always turns inward"
-        ru = ""
+        ru = "Сила всегда обращается внутрь"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Unstable].Mottos
     {
         en = "The house consumes itself"
-        ru = ""
+        ru = "Дом пожирает сам себя"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Unstable].Mottos
     {
         en = "Nothing in life is permanent"
-        ru = ""
+        ru = "Ничто в жизни не вечно"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Unstable].Mottos
     {
         en = "Consider the end"
-        ru = ""
+        ru = "Помни о конце"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Vigilant].Name
     {
         en = "Vigilant"
-        ru = ""
+        ru = "Бдительный"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Vigilant].Description
     {
         en = "This house is rarely caught unprepared."
-        ru = ""
+        ru = "Этот дом редко застают врасплох."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Vigilant].Mottos
     {
         en = "Vigilance guards all lands"
-        ru = ""
+        ru = "Бдительность охраняет все земли"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Vigilant].Mottos
     {
         en = "We stand ready always"
-        ru = ""
+        ru = "Мы всегда наготове"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Vigilant].Mottos
     {
         en = "The watch never fails"
-        ru = ""
+        ru = "Стража не подводит"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Vigilant].Mottos
     {
         en = "No threat passes unseen"
-        ru = ""
+        ru = "Ни одна угроза не пройдёт незамеченной"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Vigilant].Mottos
     {
         en = "Always watchful"
-        ru = ""
+        ru = "Всегда начеку"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Vigilant].Mottos
     {
         en = "The sentinel sleeps not"
-        ru = ""
+        ru = "Страж не дремлет"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Vigilant].Mottos
     {
         en = "Always ready"
-        ru = ""
+        ru = "Всегда готовы"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Name
     {
         en = "Visionary"
-        ru = ""
+        ru = "Визионер"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Description
     {
         en = "This house sees opportunities others may miss."
-        ru = ""
+        ru = "Этот дом видит возможности, которые другие могут упустить."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Mottos
     {
         en = "The future is ours"
-        ru = ""
+        ru = "Будущее принадлежит нам"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Mottos
     {
         en = "We shape tomorrow today"
-        ru = ""
+        ru = "Мы создаём завтра уже сегодня"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Mottos
     {
         en = "Open minds seize fortune"
-        ru = ""
+        ru = "Открытые умы ловят удачу"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Mottos
     {
         en = "Destiny bends to vision"
-        ru = ""
+        ru = "Судьба склоняется перед провидением"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Mottos
     {
         en = "Plan for the future"
-        ru = ""
+        ru = "Планируй будущее"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Mottos
     {
         en = "Towards a higher purpose"
-        ru = ""
+        ru = "К высшей цели"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Mottos
     {
         en = "A brighter morning"
-        ru = ""
+        ru = "Утро будет светлее"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Mottos
     {
         en = "Seeds are planted for children"
-        ru = ""
+        ru = "Семена сажают для детей"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Visionary].Mottos
     {
         en = "Building for tomorrow"
-        ru = ""
+        ru = "Строим для завтрашнего дня"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Warmonger].Name
     {
         en = "Warmonger"
-        ru = ""
+        ru = "Поджигатель войны"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Warmonger].Description
     {
         en = "This house has shown repeated desires towards aggressive territorial expansion."
-        ru = ""
+        ru = "Этот дом не раз выказывал стремление к агрессивному расширению своих владений."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Warmonger].Mottos
     {
         en = "Through arrows and enemies"
-        ru = ""
+        ru = "Сквозь стрелы и врагов"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Warmonger].Mottos
     {
         en = "Glory is won by the sword"
-        ru = ""
+        ru = "Слава добывается мечом"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Warmonger].Mottos
     {
         en = "Seize the glory"
-        ru = ""
+        ru = "Завоюй славу"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Warmonger].Mottos
     {
         en = "Peace is obtained by war"
-        ru = ""
+        ru = "Мир добывается войной"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Warmonger].Mottos
     {
         en = "Virtue under strength"
-        ru = ""
+        ru = "Добродетель склоняется перед силой"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Wise].Name
     {
         en = "Wise"
-        ru = ""
+        ru = "Мудрый"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Wise].Description
     {
         en = "This house makes careful long-term decisions and rarely acts impulsively."
-        ru = ""
+        ru = "Этот дом принимает взвешенные долгосрочные решения и редко действует импульсивно."
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Wise].Mottos
     {
         en = "Knowledge tempers all power"
-        ru = ""
+        ru = "Знание умеряет любую власть"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Wise].Mottos
     {
         en = "Dare to be wise"
-        ru = ""
+        ru = "Дерзай быть мудрым"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Wise].Mottos
     {
         en = "Wisdom outlives ambition"
-        ru = ""
+        ru = "Мудрость переживёт честолюбие"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Wise].Mottos
     {
         en = "Let us be viewed by our actions"
-        ru = ""
+        ru = "Пусть о нас судят по делам"
     }
     // context: ::Const.FactionNobleTraitConfig.[::Const.FactionTrait.Wise].Mottos
     {
         en = "Live that you may live"
-        ru = ""
+        ru = "Живи, чтобы жить"
     }
     // FILE: mod_legends\config\z_mods_legends_free_company_themes.nut
     // context: ::Const.FreeCompanyCoordinationList.Description
@@ -16765,247 +16765,247 @@ local pairs = [
     // context: ::Const.Perks.PoisonClassTree.Descriptions
     {
         en = "poisons"
-        ru = ""
+        ru = "яды"
     }
     // context: ::Const.Perks.BeastClassTree.Name
     {
         en = "Nets"
-        ru = ""
+        ru = "Сети"
     }
     // context: ::Const.Perks.BeastClassTree.Descriptions
     {
         en = "catching beasts"
-        ru = ""
+        ru = "ловля зверей"
     }
     // context: ::Const.Perks.TailorClassTree.Name
     {
         en = "Trendy"
-        ru = ""
+        ru = "Модный"
     }
     // context: ::Const.Perks.TailorClassTree.Descriptions
     {
         en = "tailoring"
-        ru = ""
+        ru = "портняжное дело"
     }
     // context: ::Const.Perks.FaithClassTree.Descriptions
     {
         en = "faith"
-        ru = ""
+        ru = "вера"
     }
     // context: ::Const.Perks.KnifeClassTree.Name
     {
         en = "Knives"
-        ru = ""
+        ru = "Ножи"
     }
     // context: ::Const.Perks.KnifeClassTree.Descriptions
     {
         en = "knives"
-        ru = ""
+        ru = "ножи"
     }
     // context: ::Const.Perks.ButcherClassTree.Descriptions
     {
         en = "butchery"
-        ru = ""
+        ru = "мясницкое дело"
     }
     // context: ::Const.Perks.HammerClassTree.Descriptions
     {
         en = "hammers"
-        ru = ""
+        ru = "молоты"
     }
     // context: ::Const.Perks.MilitiaClassTree.Name
     {
         en = "Militia"
-        ru = ""
+        ru = "Ополчение"
     }
     // context: ::Const.Perks.MilitiaClassTree.Descriptions
     {
         en = "militia"
-        ru = ""
+        ru = "ополчение"
     }
     // context: ::Const.Perks.ConArtistTree.Name
     {
         en = "Con Artist"
-        ru = ""
+        ru = "Аферист"
     }
     // context: ::Const.Perks.ConArtistTree.Descriptions
     {
         en = "sleight of hand"
-        ru = ""
+        ru = "ловкость рук"
     }
     // context: ::Const.Perks.PickaxeClassTree.Descriptions
     {
         en = "pickaxes"
-        ru = ""
+        ru = "кирки"
     }
     // context: ::Const.Perks.PitchforkClassTree.Name
     {
         en = "Farmer"
-        ru = ""
+        ru = "Фермер"
     }
     // context: ::Const.Perks.PitchforkClassTree.Descriptions
     {
         en = "pitchforks"
-        ru = ""
+        ru = "вилы"
     }
     // context: ::Const.Perks.ShortbowClassTree.Name
     {
         en = "Shortbow"
-        ru = ""
+        ru = "Короткий лук"
     }
     // context: ::Const.Perks.ShortbowClassTree.Descriptions
     {
         en = "shortbows"
-        ru = ""
+        ru = "короткие луки"
     }
     // context: ::Const.Perks.ShovelClassTree.Name
     {
         en = "Gravedigger"
-        ru = ""
+        ru = "Могильщик"
     }
     // context: ::Const.Perks.ShovelClassTree.Descriptions
     {
         en = "shovels"
-        ru = ""
+        ru = "лопаты"
     }
     // context: ::Const.Perks.WoodaxeClassTree.Name
     {
         en = "Woodsman"
-        ru = ""
+        ru = "Лесник"
     }
     // context: ::Const.Perks.WoodaxeClassTree.Descriptions
     {
         en = "axes"
-        ru = ""
+        ru = "топоры"
     }
     // context: ::Const.Perks.SickleClassTree.Name
     {
         en = "Herbalist"
-        ru = ""
+        ru = "Травник"
     }
     // context: ::Const.Perks.SickleClassTree.Descriptions
     {
         en = "sickles"
-        ru = ""
+        ru = "серпы"
     }
     // context: ::Const.Perks.SlingClassTree.Name
     {
         en = "Sling"
-        ru = ""
+        ru = "Праща"
     }
     // context: ::Const.Perks.SlingClassTree.Descriptions
     {
         en = "slings"
-        ru = ""
+        ru = "пращи"
     }
     // context: ::Const.Perks.StaffClassTree.Name
     {
         en = "Staff Defense"
-        ru = ""
+        ru = "Защита посохом"
     }
     // context: ::Const.Perks.StaffClassTree.Descriptions
     {
         en = "staves"
-        ru = ""
+        ru = "посохи"
     }
     // context: ::Const.Perks.InventorClassTree.Name
     {
         en = "Inventor"
-        ru = ""
+        ru = "Изобретатель"
     }
     // context: ::Const.Perks.InventorClassTree.Descriptions
     {
         en = "firearms"
-        ru = ""
+        ru = "огнестрельное оружие"
     }
     // context: ::Const.Perks.NinetailsClassTree.Name
     {
         en = "Cat O' Nine Tails"
-        ru = ""
+        ru = "Девятихвостая плеть"
     }
     // context: ::Const.Perks.NinetailsClassTree.Descriptions
     {
         en = "ninetails"
-        ru = ""
+        ru = "плети-девятихвостки"
     }
     // context: ::Const.Perks.LongswordClassTree.Descriptions
     {
         en = "swords"
-        ru = ""
+        ru = "мечи"
     }
     // context: ::Const.Perks.InquisitionClassTree.Name
     {
         en = "Inquisition"
-        ru = ""
+        ru = "Инквизиция"
     }
     // context: ::Const.Perks.InquisitionClassTree.Descriptions
     {
         en = "crossbows"
-        ru = ""
+        ru = "арбалеты"
     }
     // context: ::Const.Perks.ClubClassTree.Name
     {
         en = "Browbeater"
-        ru = ""
+        ru = "Запугиватель"
     }
     // context: ::Const.Perks.ClubClassTree.Descriptions
     {
         en = "clubs"
-        ru = ""
+        ru = "дубины"
     }
     // context: ::Const.Perks.JugglerClassTree.Descriptions
     {
         en = "acrobatics"
-        ru = ""
+        ru = "акробатика"
     }
     // context: ::Const.Perks.HoundmasterClassTree.Name
     {
         en = "Hound Master"
-        ru = ""
+        ru = "Псарь"
     }
     // context: ::Const.Perks.HoundmasterClassTree.Descriptions
     {
         en = "training dogs"
-        ru = ""
+        ru = "дрессировке собак"
     }
     // context: ::Const.Perks.ScytheClassTree.Name
     {
         en = "Scythe"
-        ru = ""
+        ru = "Коса"
     }
     // context: ::Const.Perks.ScytheClassTree.Descriptions
     {
         en = "scythes"
-        ru = ""
+        ru = "обращении с косой"
     }
     // context: ::Const.Perks.SharpshooterClassTree.Name
     {
         en = "Sharpshooter"
-        ru = ""
+        ru = "Меткий стрелок"
     }
     // context: ::Const.Perks.SharpshooterClassTree.Descriptions
     {
         en = "longbows"
-        ru = ""
+        ru = "стрельбе из длинных луков"
     }
     // context: ::Const.Perks.RaiderClassTree.Name
     {
         en = "Raider"
-        ru = ""
+        ru = "Налётчик"
     }
     // context: ::Const.Perks.RaiderClassTree.Descriptions
     {
         en = "handaxes and throwing axes"
-        ru = ""
+        ru = "обращении с ручными и метательными топорами"
     }
     // context: ::Const.Perks.SpearfisherClassTree.Name
     {
         en = "Spearfisher"
-        ru = ""
+        ru = "Гарпунщик"
     }
     // context: ::Const.Perks.SpearfisherClassTree.Descriptions
     {
         en = "javelins"
-        ru = ""
+        ru = "метании дротиков"
     }
     // FILE: mod_legends\config\z_perks_tree_defense.nut
     // context: ::Const.Perks.HeavyArmorTree.Name
@@ -17079,824 +17079,824 @@ local pairs = [
     // context: ::Const.Perks.BardMagicTree.Name
     {
         en = "Bard"
-        ru = ""
+        ru = "Бард"
     }
     // context: ::Const.Perks.BardMagicTree.Descriptions
     {
         en = "entertaining"
-        ru = ""
+        ru = "развлечение"
     }
     // context: ::Const.Perks.StavesMagicTree.Name
     {
         en = "Staves"
-        ru = ""
+        ru = "Посохи"
     }
     // context: ::Const.Perks.ImmortalMagicTree.Name
     {
         en = "Immortal"
-        ru = ""
+        ru = "Бессмертный"
     }
     // context: ::Const.Perks.ImmortalMagicTree.Descriptions
     {
         en = "combat"
-        ru = ""
+        ru = "бой"
     }
     // context: ::Const.Perks.ValaChantMagicTree.Name
     {
         en = "Vala Chant"
-        ru = ""
+        ru = "Песнь вёльвы"
     }
     // context: ::Const.Perks.ValaChantMagicTree.Descriptions
     {
         en = "chants"
-        ru = ""
+        ru = "песни"
     }
     // context: ::Const.Perks.ValaTranceMagicTree.Name
     {
         en = "Vala Trance"
-        ru = ""
+        ru = "Транс вёльвы"
     }
     // context: ::Const.Perks.ValaTranceMagicTree.Descriptions
     {
         en = "trances"
-        ru = ""
+        ru = "трансы"
     }
     // context: ::Const.Perks.ValaRuneMagicTree.Name
     {
         en = "Vala Rune"
-        ru = ""
+        ru = "Руна вёльвы"
     }
     // context: ::Const.Perks.ValaRuneMagicTree.Descriptions
     {
         en = "runes"
-        ru = ""
+        ru = "руны"
     }
     // context: ::Const.Perks.ValaSpiritMagicTree.Name
     {
         en = "Vala Spirits"
-        ru = ""
+        ru = "Духи вёльвы"
     }
     // context: ::Const.Perks.ValaSpiritMagicTree.Descriptions
     {
         en = "spirits"
-        ru = ""
+        ru = "духи"
     }
     // context: ::Const.Perks.RangerHuntMagicTree.Descriptions
     {
         en = "hunting big game"
-        ru = ""
+        ru = "охота на крупную дичь"
     }
     // context: ::Const.Perks.ArcherCommandTree.Name
     {
         en = "Archer Command"
-        ru = ""
+        ru = "Командир лучников"
     }
     // context: ::Const.Perks.ArcherCommandTree.Descriptions
     {
         en = "archer command"
-        ru = ""
+        ru = "командование лучниками"
     }
     // context: ::Const.Perks.MasterArcherTree.Name
     {
         en = "Deadeye"
-        ru = ""
+        ru = "Меткий глаз"
     }
     // context: ::Const.Perks.MasterArcherTree.Descriptions
     {
         en = "archery"
-        ru = ""
+        ru = "стрельба из лука"
     }
     // context: ::Const.Perks.AssassinLeftoverTree.Name
     {
         en = "Cutthroat"
-        ru = ""
+        ru = "Головорез"
     }
     // context: ::Const.Perks.AssassinLeftoverTree.Descriptions
     {
         en = "Sneaky"
-        ru = ""
+        ru = "скрытный"
     }
     // context: ::Const.Perks.WarlockMagicTree.Name
     {
         en = "Sorcery"
-        ru = ""
+        ru = "Колдовство"
     }
     // context: ::Const.Perks.WarlockMagicTree.Descriptions
     {
         en = "sorcery"
-        ru = ""
+        ru = "колдовство"
     }
     // context: ::Const.Perks.VampireMagicTree.Name
     {
         en = "Vampire"
-        ru = ""
+        ru = "Вампир"
     }
     // context: ::Const.Perks.VampireMagicTree.Descriptions
     {
         en = "undeath"
-        ru = ""
+        ru = "нежить"
     }
     // context: ::Const.Perks.ZombieMagicTree.Name
     {
         en = "Zombie"
-        ru = ""
+        ru = "Зомби"
     }
     // context: ::Const.Perks.ZombieMagicTree.Descriptions
     {
         en = "weidergangers"
-        ru = ""
+        ru = "восставшие"
     }
     // context: ::Const.Perks.BerserkerMagicTree.Descriptions
     {
         en = "berserking"
-        ru = ""
+        ru = "ярость берсерка"
     }
     // context: ::Const.Perks.CaptainMagicTree.Name
     {
         en = "Leadership"
-        ru = ""
+        ru = "Лидерство"
     }
     // context: ::Const.Perks.CaptainMagicTree.Descriptions
     {
         en = "leading"
-        ru = ""
+        ru = "предводительство"
     }
     // context: ::Const.Perks.IllusionistMagicTree.Name
     {
         en = "Illusion"
-        ru = ""
+        ru = "Иллюзия"
     }
     // context: ::Const.Perks.IllusionistMagicTree.Descriptions
     {
         en = "illusion"
-        ru = ""
+        ru = "иллюзия"
     }
     // context: ::Const.Perks.ConjurationMagicTree.Name
     {
         en = "Conjuration"
-        ru = ""
+        ru = "Заклинание"
     }
     // context: ::Const.Perks.ConjurationMagicTree.Descriptions
     {
         en = "conjuration"
-        ru = ""
+        ru = "заклинание"
     }
     // context: ::Const.Perks.DruidMagicTree.Name
     {
         en = "Druidic Arts"
-        ru = ""
+        ru = "Друидское искусство"
     }
     // context: ::Const.Perks.DruidMagicTree.Descriptions
     {
         en = "druidic arts"
-        ru = ""
+        ru = "друидское искусство"
     }
     // context: ::Const.Perks.EvocationMagicTree.Name
     {
         en = "Evocation"
-        ru = ""
+        ru = "Воплощение"
     }
     // context: ::Const.Perks.EvocationMagicTree.Descriptions
     {
         en = "evocation"
-        ru = ""
+        ru = "воплощение"
     }
     // context: ::Const.Perks.SeerMagicTree.Name
     {
         en = "Seer"
-        ru = ""
+        ru = "Провидец"
     }
     // context: ::Const.Perks.SeerMagicTree.Descriptions
     {
         en = "seer"
-        ru = ""
+        ru = "провидец"
     }
     // context: ::Const.Perks.AssassinMagicTree.Descriptions
     {
         en = "assassination"
-        ru = ""
+        ru = "убийство"
     }
     // FILE: mod_legends\config\z_perks_tree_traits.nut
     // context: ::Const.Perks.AgileTree.Name
     {
         en = "Agile"
-        ru = ""
+        ru = "Ловкий"
     }
     // context: ::Const.Perks.AgileTree.Descriptions
     {
         en = "is agile"
-        ru = ""
+        ru = "отличается ловкостью"
     }
     // context: ::Const.Perks.AgileTree.Descriptions
     {
         en = "moves gracefully"
-        ru = ""
+        ru = "движется с изяществом"
     }
     // context: ::Const.Perks.AgileTree.Descriptions
     {
         en = "carries themself with ease"
-        ru = ""
+        ru = "держится непринуждённо"
     }
     // context: ::Const.Perks.AgileTree.Descriptions
     {
         en = "is impressively agile"
-        ru = ""
+        ru = "обладает поразительной ловкостью"
     }
     // context: ::Const.Perks.AgileTree.Descriptions
     {
         en = "has an athletic physique"
-        ru = ""
+        ru = "обладает атлетическим телосложением"
     }
     // context: ::Const.Perks.AgileTree.Descriptions
     {
         en = "is spry as a fox"
-        ru = ""
+        ru = "движется с проворством лиса"
     }
     // context: ::Const.Perks.AgileTree.Descriptions
     {
         en = "is particularly dexterous"
-        ru = ""
+        ru = "отличается особой сноровкой"
     }
     // context: ::Const.Perks.IndestructibleTree.Name
     {
         en = "Tenacious"
-        ru = ""
+        ru = "Упорный"
     }
     // context: ::Const.Perks.IndestructibleTree.Descriptions
     {
         en = "is practicaly indestructible"
-        ru = ""
+        ru = "практически не поддаётся разрушению"
     }
     // context: ::Const.Perks.IndestructibleTree.Descriptions
     {
         en = "is stubbornly relentless"
-        ru = ""
+        ru = "упорно не сдаётся"
     }
     // context: ::Const.Perks.IndestructibleTree.Descriptions
     {
         en = "is staunchly perserverent"
-        ru = ""
+        ru = "стойко идёт к своей цели"
     }
     // context: ::Const.Perks.IndestructibleTree.Descriptions
     {
         en = "has a strong will"
-        ru = ""
+        ru = "обладает сильной волей"
     }
     // context: ::Const.Perks.IndestructibleTree.Descriptions
     {
         en = "steadfastly persists"
-        ru = ""
+        ru = "неизменно доводит начатое до конца"
     }
     // context: ::Const.Perks.IndestructibleTree.Descriptions
     {
         en = "seems unswervingly firm"
-        ru = ""
+        ru = "поражает несгибаемой твёрдостью"
     }
     // context: ::Const.Perks.IndestructibleTree.Descriptions
     {
         en = "is adamantly resolute"
-        ru = ""
+        ru = "отличается непоколебимой решимостью"
     }
     // context: ::Const.Perks.MartyrTree.Name
     {
         en = "Martyr"
-        ru = ""
+        ru = "Мученик"
     }
     // context: ::Const.Perks.MartyrTree.Descriptions
     {
         en = "has martyr complex"
-        ru = ""
+        ru = "обладает комплексом мученика"
     }
     // context: ::Const.Perks.MartyrTree.Descriptions
     {
         en = "strictly penatant "
-        ru = ""
+        ru = "строго предаётся покаянию"
     }
     // context: ::Const.Perks.MartyrTree.Descriptions
     {
         en = "strives for atonement in hardship"
-        ru = ""
+        ru = "стремится к искуплению через лишения"
     }
     // context: ::Const.Perks.MartyrTree.Descriptions
     {
         en = "sees their own torture as absolution"
-        ru = ""
+        ru = "видит в собственных муках искупление"
     }
     // context: ::Const.Perks.MartyrTree.Descriptions
     {
         en = "seems to revel in self-suffering"
-        ru = ""
+        ru = "словно упивается собственными страданиями"
     }
     // context: ::Const.Perks.MartyrTree.Descriptions
     {
         en = "takes joy in feeling pain"
-        ru = ""
+        ru = "находит радость в ощущении боли"
     }
     // context: ::Const.Perks.MartyrTree.Descriptions
     {
         en = "perversely enjoys to be tormented"
-        ru = ""
+        ru = "извращённо наслаждается мучениями"
     }
     // context: ::Const.Perks.ViciousTree.Name
     {
         en = "Vicious"
-        ru = ""
+        ru = "Жестокий"
     }
     // context: ::Const.Perks.ViciousTree.Descriptions
     {
         en = "is vicious"
-        ru = ""
+        ru = "отличается жестокостью"
     }
     // context: ::Const.Perks.ViciousTree.Descriptions
     {
         en = "seems fiendishly barbarous"
-        ru = ""
+        ru = "поражает бесовским варварством"
     }
     // context: ::Const.Perks.ViciousTree.Descriptions
     {
         en = "is ferociously savage"
-        ru = ""
+        ru = "свирепствует, словно дикий зверь"
     }
     // context: ::Const.Perks.ViciousTree.Descriptions
     {
         en = "is brutally harsh"
-        ru = ""
+        ru = "отличается беспощадной суровостью"
     }
     // context: ::Const.Perks.ViciousTree.Descriptions
     {
         en = "appears diabolically fierce"
-        ru = ""
+        ru = "выглядит воплощением дьявольской ярости"
     }
     // context: ::Const.Perks.ViciousTree.Descriptions
     {
         en = "is beastially dangerous"
-        ru = ""
+        ru = "таит в себе звериную опасность"
     }
     // context: ::Const.Perks.ViciousTree.Descriptions
     {
         en = "enjoys martial butchery"
-        ru = ""
+        ru = "наслаждается кровавой резнёй в бою"
     }
     // context: ::Const.Perks.DeviousTree.Name
     {
         en = "Devious"
-        ru = ""
+        ru = "Коварный"
     }
     // context: ::Const.Perks.DeviousTree.Descriptions
     {
         en = "is devious"
-        ru = ""
+        ru = "отличается коварством"
     }
     // context: ::Const.Perks.DeviousTree.Descriptions
     {
         en = "strikes you as shifty"
-        ru = ""
+        ru = "вызывает подозрение своей изворотливостью"
     }
     // context: ::Const.Perks.DeviousTree.Descriptions
     {
         en = "has a shady appearance"
-        ru = ""
+        ru = "имеет подозрительный вид"
     }
     // context: ::Const.Perks.DeviousTree.Descriptions
     {
         en = "comes across as insincere"
-        ru = ""
+        ru = "производит впечатление неискренности"
     }
     // context: ::Const.Perks.DeviousTree.Descriptions
     {
         en = "is slyly sneaky"
-        ru = ""
+        ru = "отличается хитростью и скрытностью"
     }
     // context: ::Const.Perks.DeviousTree.Descriptions
     {
         en = "responds evasively"
-        ru = ""
+        ru = "отвечает уклончиво"
     }
     // context: ::Const.Perks.DeviousTree.Descriptions
     {
         en = "is shrewdly deceitful"
-        ru = ""
+        ru = "обманывает с хитрым расчётом"
     }
     // context: ::Const.Perks.InspirationalTree.Name
     {
         en = "Inspirational"
-        ru = ""
+        ru = "Вдохновляющий"
     }
     // context: ::Const.Perks.InspirationalTree.Descriptions
     {
         en = "is inspirational"
-        ru = ""
+        ru = "вдохновляет других"
     }
     // context: ::Const.Perks.InspirationalTree.Descriptions
     {
         en = "arouses loyalty in people"
-        ru = ""
+        ru = "пробуждает в людях преданность"
     }
     // context: ::Const.Perks.InspirationalTree.Descriptions
     {
         en = "galvanises trust in others"
-        ru = ""
+        ru = "вселяет доверие в окружающих"
     }
     // context: ::Const.Perks.InspirationalTree.Descriptions
     {
         en = "emboldens people to action"
-        ru = ""
+        ru = "придаёт людям смелости действовать"
     }
     // context: ::Const.Perks.InspirationalTree.Descriptions
     {
         en = "speaks with conviction"
-        ru = ""
+        ru = "говорит с убеждением"
     }
     // context: ::Const.Perks.InspirationalTree.Descriptions
     {
         en = "gives impressive speeches"
-        ru = ""
+        ru = "произносит впечатляющие речи"
     }
     // context: ::Const.Perks.InspirationalTree.Descriptions
     {
         en = "instills motivation through words"
-        ru = ""
+        ru = "словами пробуждает стремление к действию"
     }
     // context: ::Const.Perks.IntelligentTree.Name
     {
         en = "Intelligent"
-        ru = ""
+        ru = "Умный"
     }
     // context: ::Const.Perks.IntelligentTree.Descriptions
     {
         en = "is intelligent"
-        ru = ""
+        ru = "отличается умом"
     }
     // context: ::Const.Perks.IntelligentTree.Descriptions
     {
         en = "is strikingly astute"
-        ru = ""
+        ru = "поражает проницательностью"
     }
     // context: ::Const.Perks.IntelligentTree.Descriptions
     {
         en = "has a creative imagination"
-        ru = ""
+        ru = "обладает творческим воображением"
     }
     // context: ::Const.Perks.IntelligentTree.Descriptions
     {
         en = "seems well informed"
-        ru = ""
+        ru = "кажется, знает обо всём"
     }
     // context: ::Const.Perks.IntelligentTree.Descriptions
     {
         en = "appears knowledgeable of many things"
-        ru = ""
+        ru = "кажется, разбирается во многих вещах"
     }
     // context: ::Const.Perks.IntelligentTree.Descriptions
     {
         en = "approaches problems rationally"
-        ru = ""
+        ru = "подходит к проблемам рационально"
     }
     // context: ::Const.Perks.IntelligentTree.Descriptions
     {
         en = "inventively resolves challenges"
-        ru = ""
+        ru = "изобретательно решает любые задачи"
     }
     // context: ::Const.Perks.CalmTree.Descriptions
     {
         en = "is calm"
-        ru = ""
+        ru = "сохраняет спокойствие"
     }
     // context: ::Const.Perks.CalmTree.Descriptions
     {
         en = "is soothingly relaxed"
-        ru = ""
+        ru = "держится расслабленно и умиротворённо"
     }
     // context: ::Const.Perks.CalmTree.Descriptions
     {
         en = "projects peace of mind"
-        ru = ""
+        ru = "излучает душевное спокойствие"
     }
     // context: ::Const.Perks.CalmTree.Descriptions
     {
         en = "seems unflustered"
-        ru = ""
+        ru = "сохраняет невозмутимость"
     }
     // context: ::Const.Perks.CalmTree.Descriptions
     {
         en = "goes with the flow"
-        ru = ""
+        ru = "плывёт по течению"
     }
     // context: ::Const.Perks.CalmTree.Descriptions
     {
         en = "is unworried"
-        ru = ""
+        ru = "ни о чём не тревожится"
     }
     // context: ::Const.Perks.FastTree.Name
     {
         en = "Fast"
-        ru = ""
+        ru = "Быстрый"
     }
     // context: ::Const.Perks.FastTree.Descriptions
     {
         en = "is fast"
-        ru = ""
+        ru = "отличается быстротой"
     }
     // context: ::Const.Perks.FastTree.Descriptions
     {
         en = "runs quickly"
-        ru = ""
+        ru = "очень проворно бегает"
     }
     // context: ::Const.Perks.FastTree.Descriptions
     {
         en = "is quick as a flash"
-        ru = ""
+        ru = "мелькает, словно молния"
     }
     // context: ::Const.Perks.FastTree.Descriptions
     {
         en = "has fleet feet"
-        ru = ""
+        ru = "обладает лёгкой поступью"
     }
     // context: ::Const.Perks.FastTree.Descriptions
     {
         en = "maneuvers rapidly"
-        ru = ""
+        ru = "быстро маневрирует"
     }
     // context: ::Const.Perks.FastTree.Descriptions
     {
         en = "steps briskly"
-        ru = ""
+        ru = "шагает бодро и энергично"
     }
     // context: ::Const.Perks.FastTree.Descriptions
     {
         en = "is a speedy sprinter"
-        ru = ""
+        ru = "резво бегает на короткие дистанции"
     }
     // context: ::Const.Perks.LargeTree.Name
     {
         en = "Large"
-        ru = ""
+        ru = "Крупный"
     }
     // context: ::Const.Perks.LargeTree.Descriptions
     {
         en = "is large"
-        ru = ""
+        ru = "отличается крупными размерами"
     }
     // context: ::Const.Perks.LargeTree.Descriptions
     {
         en = "has a hulking form"
-        ru = ""
+        ru = "обладает массивным телосложением"
     }
     // context: ::Const.Perks.LargeTree.Descriptions
     {
         en = "has impressively broad shoulders"
-        ru = ""
+        ru = "имеет поразительно широкие плечи"
     }
     // context: ::Const.Perks.LargeTree.Descriptions
     {
         en = "is a hefty sort"
-        ru = ""
+        ru = "отличается дородной комплекцией"
     }
     // context: ::Const.Perks.LargeTree.Descriptions
     {
         en = "looms with immensity"
-        ru = ""
+        ru = "нависает исполинской громадой"
     }
     // context: ::Const.Perks.LargeTree.Descriptions
     {
         en = "is a mountainous figure"
-        ru = ""
+        ru = "выглядит настоящей горой"
     }
     // context: ::Const.Perks.LargeTree.Descriptions
     {
         en = "wields considerable musculature"
-        ru = ""
+        ru = "может похвастаться внушительной мускулатурой"
     }
     // context: ::Const.Perks.SturdyTree.Name
     {
         en = "Sturdy"
-        ru = ""
+        ru = "Прочный"
     }
     // context: ::Const.Perks.SturdyTree.Descriptions
     {
         en = "is sturdy"
-        ru = ""
+        ru = "имеет крепкое сложение"
     }
     // context: ::Const.Perks.SturdyTree.Descriptions
     {
         en = "is built to last"
-        ru = ""
+        ru = "долго не поддаётся износу"
     }
     // context: ::Const.Perks.SturdyTree.Descriptions
     {
         en = "has a rugged countenance"
-        ru = ""
+        ru = "имеет суровый закалённый вид"
     }
     // context: ::Const.Perks.SturdyTree.Descriptions
     {
         en = "is stouthearted"
-        ru = ""
+        ru = "обладает храбрым сердцем"
     }
     // context: ::Const.Perks.SturdyTree.Descriptions
     {
         en = "is quite robust"
-        ru = ""
+        ru = "отличается завидной крепостью"
     }
     // context: ::Const.Perks.SturdyTree.Descriptions
     {
         en = "is well built"
-        ru = ""
+        ru = "обладает ладным телосложением"
     }
     // context: ::Const.Perks.SturdyTree.Descriptions
     {
         en = "seems hardy"
-        ru = ""
+        ru = "кажется, не знает ни хвори, ни усталости"
     }
     // context: ::Const.Perks.FitTree.Name
     {
         en = "Fit"
-        ru = ""
+        ru = "Крепкий"
     }
     // context: ::Const.Perks.FitTree.Descriptions
     {
         en = "can run all day"
-        ru = ""
+        ru = "может бежать весь день"
     }
     // context: ::Const.Perks.FitTree.Descriptions
     {
         en = "lifts weight for hours"
-        ru = ""
+        ru = "часами поднимает тяжести"
     }
     // context: ::Const.Perks.FitTree.Descriptions
     {
         en = "barely breaks a sweat"
-        ru = ""
+        ru = "почти не потеет"
     }
     // context: ::Const.Perks.FitTree.Descriptions
     {
         en = "has extraordinary endurance"
-        ru = ""
+        ru = "обладает необыкновенной выносливостью"
     }
     // context: ::Const.Perks.FitTree.Descriptions
     {
         en = "has superb stamina"
-        ru = ""
+        ru = "располагает огромным запасом сил"
     }
     // context: ::Const.Perks.FitTree.Descriptions
     {
         en = "rarely loses breath"
-        ru = ""
+        ru = "редко сбивается с дыхания"
     }
     // context: ::Const.Perks.TrainedTree.Name
     {
         en = "Trained"
-        ru = ""
+        ru = "Обученный"
     }
     // context: ::Const.Perks.TrainedTree.Descriptions
     {
         en = "is well trained"
-        ru = ""
+        ru = "имеет хорошую выучку"
     }
     // context: ::Const.Perks.TrainedTree.Descriptions
     {
         en = "has great qualifications"
-        ru = ""
+        ru = "обладает отличными навыками"
     }
     // context: ::Const.Perks.TrainedTree.Descriptions
     {
         en = "is well drilled"
-        ru = ""
+        ru = "отличается безупречной строевой подготовкой"
     }
     // context: ::Const.Perks.TrainedTree.Descriptions
     {
         en = "is truly disciplined"
-        ru = ""
+        ru = "строго соблюдает дисциплину"
     }
     // context: ::Const.Perks.TrainedTree.Descriptions
     {
         en = "has practiced a great deal"
-        ru = ""
+        ru = "имеет за плечами долгую практику"
     }
     // context: ::Const.Perks.TrainedTree.Descriptions
     {
         en = "has been instructed by someone skillful"
-        ru = ""
+        ru = "перенимает знания у умелого наставника"
     }
     // context: ::Const.Perks.TrainedTree.Descriptions
     {
         en = "has genuine experience"
-        ru = ""
+        ru = "обладает настоящим опытом"
     }
     // FILE: mod_legends\config\z_perks_tree_weapons.nut
     // context: ::Const.Perks.MaceTree.Name
     {
         en = "Mace"
-        ru = ""
+        ru = "Булава"
     }
     // context: ::Const.Perks.MaceTree.Descriptions
     {
         en = "maces"
-        ru = ""
+        ru = "булавам"
     }
     // context: ::Const.Perks.FlailTree.Name
     {
         en = "Flail"
-        ru = ""
+        ru = "Цеп"
     }
     // context: ::Const.Perks.FlailTree.Descriptions
     {
         en = "flails"
-        ru = ""
+        ru = "цепам"
     }
     // context: ::Const.Perks.HammerTree.Name
     {
         en = "Hammer"
-        ru = ""
+        ru = "Молот"
     }
     // context: ::Const.Perks.AxeTree.Name
     {
         en = "Axe"
-        ru = ""
+        ru = "Топор"
     }
     // context: ::Const.Perks.CleaverTree.Name
     {
         en = "Cleaver"
-        ru = ""
+        ru = "Тесак"
     }
     // context: ::Const.Perks.CleaverTree.Descriptions
     {
         en = "cleavers"
-        ru = ""
+        ru = "тесакам"
     }
     // context: ::Const.Perks.SwordTree.Name
     {
         en = "Sword"
-        ru = ""
+        ru = "Меч"
     }
     // context: ::Const.Perks.DaggerTree.Name
     {
         en = "Dagger"
-        ru = ""
+        ru = "Кинжал"
     }
     // context: ::Const.Perks.DaggerTree.Descriptions
     {
         en = "daggers"
-        ru = ""
+        ru = "кинжалам"
     }
     // context: ::Const.Perks.PolearmTree.Name
     {
         en = "Polearm"
-        ru = ""
+        ru = "Древковое оружие"
     }
     // context: ::Const.Perks.PolearmTree.Descriptions
     {
         en = "polearms"
-        ru = ""
+        ru = "древковому оружию"
     }
     // context: ::Const.Perks.SpearTree.Name
     {
         en = "Spear"
-        ru = ""
+        ru = "Копьё"
     }
     // context: ::Const.Perks.SpearTree.Descriptions
     {
         en = "spears"
-        ru = ""
+        ru = "копьям"
     }
     // context: ::Const.Perks.CrossbowTree.Name
     {
         en = "Crossbow"
-        ru = ""
+        ru = "Арбалет"
     }
     // context: ::Const.Perks.BowTree.Name
     {
         en = "Bow"
-        ru = ""
+        ru = "Лук"
     }
     // context: ::Const.Perks.BowTree.Descriptions
     {
         en = "bows"
-        ru = ""
+        ru = "лукам"
     }
     // context: ::Const.Perks.ThrowingTree.Name
     {
         en = "Throwing"
-        ru = ""
+        ru = "Метание"
     }
     // context: ::Const.Perks.ThrowingTree.Descriptions
     {
         en = "throwing weapons"
-        ru = ""
+        ru = "метательному оружию"
     }
     // context: ::Const.Perks.ShieldTree.Descriptions
     {
         en = "shields"
-        ru = ""
+        ru = "щитам"
     }
     // context: ::Const.Perks.FistsTree.Name
     {
         en = "Unarmed"
-        ru = ""
+        ru = "Без оружия"
     }
     // context: ::Const.Perks.FistsTree.Descriptions
     {
         en = "unarmed combat"
-        ru = ""
+        ru = "бою без оружия"
     }
     // FILE: mod_legends\config\z_professions_exp.nut
     // context: ::Legends.Professions.Exp.Stations.Modifier
