@@ -747,25 +747,50 @@ mod.hook("scripts/ui/screens/world/world_relations_screen", function (q) {
     }
 });
 
-// Заголовок и подзаголовок паузы/лагеря и подсказка на карте.
+// Заголовок и подзаголовок паузы/лагеря. Логику Legends про «PAUSED» и
+// «ENCAMPED» повторяем до перевода: её хук узнаёт английские строки, поэтому
+// переводим уже готовые значения и передаём их дальше (условия Legends на
+// русских строках не сработают и они уйдут в базовый showMessage как есть).
+local function trLineaPausa(_s) {
+    if (typeof _s != "string") return _s;
+    local t = tr(_s);
+    if (t == _s) {
+        if (_s == "(Press Spacebar)") return "(Нажмите пробел)";
+        if (_s == "PAUSED") return "ПАУЗА";
+        if (_s == "ENCAMPED") return "В ЛАГЕРЕ";
+    }
+    return t;
+}
 mod.hook("scripts/ui/screens/world/modules/topbar/world_screen_topbar_daytime_module", function (q) {
     q.showMessage = @(__original) function (_primary, _secondary) {
-        local p = typeof _primary == "string" ? tr(_primary) : _primary;
-        if (p == "PAUSED") p = "ПАУЗА";
-        else if (p == "ENCAMPED") p = "В ЛАГЕРЕ";
-        local s = _secondary;
-        if (typeof s == "string") {
-            s = tr(s);
-            if (s == "(Press Spacebar)") s = "(Нажмите пробел)";
-        } else if (typeof s == "array") {
-            local arr = [];
-            foreach (x in s) {
-                local y = typeof x == "string" ? tr(x) : x;
-                arr.push(y);
-            }
-            s = arr;
+        local p = _primary;
+        if (p == "ENCAMPED" && _secondary.len() == 0) {
+            _secondary = [];
+            p = "В ЛАГЕРЕ";
+            return __original(p, _secondary);
         }
-        return __original(p, s);
+        if (p == "PAUSED" && _secondary == "(Press Spacebar)") {
+            local sec = [];
+            sec.push("(Нажмите пробел)");
+            if (::World.Camp.isCamping()) {
+                local updates = ::World.Camp.getLastCampingUpdateText();
+                if (typeof updates == "array")
+                    foreach (x in updates) sec.push(trLineaPausa(x));
+                p = "В ЛАГЕРЕ\n(ПАУЗА)";
+            } else {
+                p = "ПАУЗА";
+            }
+            return __original(p, sec);
+        }
+        p = trLineaPausa(p);
+        if (typeof _secondary == "string") {
+            _secondary = trLineaPausa(_secondary);
+        } else if (typeof _secondary == "array") {
+            local arr = [];
+            foreach (x in _secondary) arr.push(trLineaPausa(x));
+            _secondary = arr;
+        }
+        return __original(p, _secondary);
     }
 });
 
