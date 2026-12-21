@@ -29426,2937 +29426,2937 @@ local pairs = [
     // context: ::Const.Strings.SouthernNames
     {
         en = "Isa"
-        ru = ""
+        ru = "Иса"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jalil"
-        ru = ""
+        ru = "Джалиль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jibril"
-        ru = ""
+        ru = "Джибриль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Khaireddin"
-        ru = ""
+        ru = "Хайреддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Khalil"
-        ru = ""
+        ru = "Халиль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mahdi"
-        ru = ""
+        ru = "Махди"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mahmud"
-        ru = ""
+        ru = "Махмуд"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mansur"
-        ru = ""
+        ru = "Мансур"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mirza"
-        ru = ""
+        ru = "Мирза"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mubarak"
-        ru = ""
+        ru = "Мубарак"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Muhammad"
-        ru = ""
+        ru = "Мухаммад"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mukhtar"
-        ru = ""
+        ru = "Мухтар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Murad"
-        ru = ""
+        ru = "Мурад"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Muslihiddin"
-        ru = ""
+        ru = "Муслихиддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Muzaffaraddin"
-        ru = ""
+        ru = "Музаффараддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Najib"
-        ru = ""
+        ru = "Наджиб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Nasr"
-        ru = ""
+        ru = "Наср"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Nizam"
-        ru = ""
+        ru = "Низам"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Qawurd"
-        ru = ""
+        ru = "Кавурд"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ramadan"
-        ru = ""
+        ru = "Рамадан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sadiq"
-        ru = ""
+        ru = "Садик"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sami"
-        ru = ""
+        ru = "Сами"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Samir"
-        ru = ""
+        ru = "Самир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Shaiban"
-        ru = ""
+        ru = "Шайбан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Shamir"
-        ru = ""
+        ru = "Шамир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Shujah"
-        ru = ""
+        ru = "Шуджа"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sulayman"
-        ru = ""
+        ru = "Сулайман"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Talib"
-        ru = ""
+        ru = "Талиб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ubayd"
-        ru = ""
+        ru = "Убайд"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Uways"
-        ru = ""
+        ru = "Увайс"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Yahya"
-        ru = ""
+        ru = "Яхья"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Youkhanna"
-        ru = ""
+        ru = "Юханна"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Yusuf"
-        ru = ""
+        ru = "Юсуф"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Zeyd"
-        ru = ""
+        ru = "Зейд"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Azeem"
-        ru = ""
+        ru = "Абдул-Азим"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Hamid"
-        ru = ""
+        ru = "Абдул-Хамид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Lateef"
-        ru = ""
+        ru = "Абдул-Латиф"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Razzaq"
-        ru = ""
+        ru = "Абдул-Раззак"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Wahad"
-        ru = ""
+        ru = "Абдул-Вахад"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Adhid"
-        ru = ""
+        ru = "Адхид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Adil"
-        ru = ""
+        ru = "Адиль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Akab"
-        ru = ""
+        ru = "Акаб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Amir"
-        ru = ""
+        ru = "Амир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Aziz"
-        ru = ""
+        ru = "Азиз"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Bashar"
-        ru = ""
+        ru = "Башар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Boutros"
-        ru = ""
+        ru = "Бутрос"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Faisal"
-        ru = ""
+        ru = "Файсал"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Fayiz"
-        ru = ""
+        ru = "Файиз"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ghazi"
-        ru = ""
+        ru = "Гази"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hakam"
-        ru = ""
+        ru = "Хакам"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hamdan"
-        ru = ""
+        ru = "Хамдан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hashmaddin"
-        ru = ""
+        ru = "Хашмаддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Imamaddin"
-        ru = ""
+        ru = "Имамаддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ismat"
-        ru = ""
+        ru = "Исмат"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jahan"
-        ru = ""
+        ru = "Джахан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Kamran"
-        ru = ""
+        ru = "Камран"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Khudayar"
-        ru = ""
+        ru = "Худаяр"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Majid"
-        ru = ""
+        ru = "Маджид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Muaddam"
-        ru = ""
+        ru = "Муаддам"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Muhsin"
-        ru = ""
+        ru = "Мухсин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Muzaffar"
-        ru = ""
+        ru = "Музаффар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Nasraddin"
-        ru = ""
+        ru = "Насраддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Nuraddin"
-        ru = ""
+        ru = "Нураддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Radhi"
-        ru = ""
+        ru = "Радхи"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Rasul"
-        ru = ""
+        ru = "Расул"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Salahaddin"
-        ru = ""
+        ru = "Салахаддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Seyfullah"
-        ru = ""
+        ru = "Сейфуллах"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sharaf"
-        ru = ""
+        ru = "Шараф"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sirhan"
-        ru = ""
+        ru = "Сирхан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Taimur"
-        ru = ""
+        ru = "Таймур"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Tawfiq"
-        ru = ""
+        ru = "Тауфик"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Wahid"
-        ru = ""
+        ru = "Вахид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Yasar"
-        ru = ""
+        ru = "Ясар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Zahir"
-        ru = ""
+        ru = "Захир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Aaron"
-        ru = ""
+        ru = "Аарон"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abanoub"
-        ru = ""
+        ru = "Абануб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abderahman"
-        ru = ""
+        ru = "Абдеррахман"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Aziz"
-        ru = ""
+        ru = "Абдул-Азиз"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Haq"
-        ru = ""
+        ru = "Абдул-Хакк"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Madjid"
-        ru = ""
+        ru = "Абдул-Маджид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Salaam"
-        ru = ""
+        ru = "Абдул-Салам"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abianos"
-        ru = ""
+        ru = "Абианос"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abisalom"
-        ru = ""
+        ru = "Абисалом"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ablarion"
-        ru = ""
+        ru = "Абларион"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abraam"
-        ru = ""
+        ru = "Абраам"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Adnan"
-        ru = ""
+        ru = "Аднан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Agathon"
-        ru = ""
+        ru = "Агатон"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Agathonikos"
-        ru = ""
+        ru = "Агатоникос"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Agathos"
-        ru = ""
+        ru = "Агатос"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ahmad"
-        ru = ""
+        ru = "Ахмад"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Akbar"
-        ru = ""
+        ru = "Акбар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Amr"
-        ru = ""
+        ru = "Амр"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Androus"
-        ru = ""
+        ru = "Андрус"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Anthinos"
-        ru = ""
+        ru = "Антинос"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Arsenios"
-        ru = ""
+        ru = "Арсениос"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Asim"
-        ru = ""
+        ru = "Асим"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Athanasios"
-        ru = ""
+        ru = "Атанасиос"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Badr"
-        ru = ""
+        ru = "Бадр"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Bashir"
-        ru = ""
+        ru = "Башир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Biktor"
-        ru = ""
+        ru = "Виктор"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Binyamin"
-        ru = ""
+        ru = "Биньямин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Bishoi"
-        ru = ""
+        ru = "Бишой"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Danyal"
-        ru = ""
+        ru = "Даниял"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ezra"
-        ru = ""
+        ru = "Эзра"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Farhan"
-        ru = ""
+        ru = "Фархан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Firuz"
-        ru = ""
+        ru = "Фируз"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Georgios"
-        ru = ""
+        ru = "Георгиос"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ghiyasaddin"
-        ru = ""
+        ru = "Гиясаддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Habil"
-        ru = ""
+        ru = "Хабиль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hammud"
-        ru = ""
+        ru = "Хаммуд"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hanri"
-        ru = ""
+        ru = "Ханри"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Haroun"
-        ru = ""
+        ru = "Харун"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Hisham"
-        ru = ""
+        ru = "Хишам"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ilyas"
-        ru = ""
+        ru = "Ильяс"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Izzaddin"
-        ru = ""
+        ru = "Иззаддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jalaaladdin"
-        ru = ""
+        ru = "Джалаладдин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jerjer"
-        ru = ""
+        ru = "Джерджер"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Kemaladdin"
-        ru = ""
+        ru = "Кемаладдин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Krystafer"
-        ru = ""
+        ru = "Кристафер"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Latif"
-        ru = ""
+        ru = "Латиф"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Lot"
-        ru = ""
+        ru = "Лот"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Matta"
-        ru = ""
+        ru = "Матта"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mehtar"
-        ru = ""
+        ru = "Мехтар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mikail"
-        ru = ""
+        ru = "Микаил"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mikhael"
-        ru = ""
+        ru = "Микаэль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Muammar"
-        ru = ""
+        ru = "Муаммар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Murshid"
-        ru = ""
+        ru = "Муршид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Nabil"
-        ru = ""
+        ru = "Набиль"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Nasir"
-        ru = ""
+        ru = "Насир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Nassib"
-        ru = ""
+        ru = "Нассиб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Pamin"
-        ru = ""
+        ru = "Памин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Qadir"
-        ru = ""
+        ru = "Кадир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Rafiq"
-        ru = ""
+        ru = "Рафик"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ridwan"
-        ru = ""
+        ru = "Ридван"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sabah"
-        ru = ""
+        ru = "Сабах"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Salim"
-        ru = ""
+        ru = "Салим"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Sharif"
-        ru = ""
+        ru = "Шариф"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Suhail"
-        ru = ""
+        ru = "Сухайл"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Tadros"
-        ru = ""
+        ru = "Тадрос"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Tajaddin"
-        ru = ""
+        ru = "Таджаддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Tayyib"
-        ru = ""
+        ru = "Тайиб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Touma"
-        ru = ""
+        ru = "Тума"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Usama"
-        ru = ""
+        ru = "Усама"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Yared"
-        ru = ""
+        ru = "Яред"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Yassir"
-        ru = ""
+        ru = "Яссир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Youssef"
-        ru = ""
+        ru = "Юссеф"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Zakariyah"
-        ru = ""
+        ru = "Закария"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abbad"
-        ru = ""
+        ru = "Аббад"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abbas"
-        ru = ""
+        ru = "Аббас"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdallah"
-        ru = ""
+        ru = "Абдаллах"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Hakam"
-        ru = ""
+        ru = "Абдул-Хакам"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Hasan"
-        ru = ""
+        ru = "Абдул-Хасан"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Hazm"
-        ru = ""
+        ru = "Абдул-Хазм"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abdul-Rahman"
-        ru = ""
+        ru = "Абдул-Рахман"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Abu"
-        ru = ""
+        ru = "Абу"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Adfuns"
-        ru = ""
+        ru = "Адфунс"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Ayyub"
-        ru = ""
+        ru = "Айюб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Balashk"
-        ru = ""
+        ru = "Балашк"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Bilal"
-        ru = ""
+        ru = "Билал"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Fath"
-        ru = ""
+        ru = "Фатх"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Galind"
-        ru = ""
+        ru = "Галинд"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Garsiya"
-        ru = ""
+        ru = "Гарсия"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Jyad"
-        ru = ""
+        ru = "Джиад"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Lubb"
-        ru = ""
+        ru = "Лубб"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mubashir"
-        ru = ""
+        ru = "Мубашир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Mundir"
-        ru = ""
+        ru = "Мундир"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Muyahid"
-        ru = ""
+        ru = "Муджахид"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Raf"
-        ru = ""
+        ru = "Раф"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Rasiq"
-        ru = ""
+        ru = "Расик"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Suleyman"
-        ru = ""
+        ru = "Сулейман"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Umar"
-        ru = ""
+        ru = "Умар"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Utman"
-        ru = ""
+        ru = "Утман"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Wannaqo"
-        ru = ""
+        ru = "Ваннако"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Aden"
-        ru = ""
+        ru = "Аден"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Zainuddin"
-        ru = ""
+        ru = "Зайнуддин"
     }
     // context: ::Const.Strings.SouthernNames
     {
         en = "Zulfiqar"
-        ru = ""
+        ru = "Зульфикар"
     }
     // context: ::Const.Strings.SouthernNamesLast.extend()
     {
         en = "Tel-Contar"
-        ru = ""
+        ru = "Тель-Контар"
     }
     // context: ::Const.Strings.NomadChampionTitles.extend()
     {
         en = "the Gilded"
-        ru = ""
+        ru = "Золочёный"
     }
     // context: ::Const.Strings.ExecutionerChampionTitles.extend()
     {
         en = "The Ikon"
-        ru = ""
+        ru = "Икона"
     }
     // context: ::Const.Strings.NobleTitles.extend()
     {
         en = "Markgraf"
-        ru = ""
+        ru = "Маркграф"
     }
     // context: ::Const.Strings.SellswordTitles.extend()
     {
         en = "Orcbolg"
-        ru = ""
+        ru = "Оркболг"
     }
     // context: ::Const.Strings.HedgeKnightTitles.extend()
     {
         en = "The Jouster"
-        ru = ""
+        ru = "Копьеносец"
     }
     // context: ::Const.Strings.HedgeKnightTitles.extend()
     {
         en = "the Shrubbery"
-        ru = ""
+        ru = "Кустарник"
     }
     // context: ::Const.Strings.HedgeKnightTitles.extend()
     {
         en = "Who Says Ni"
-        ru = ""
+        ru = "Кто говорит 'Ни'"
     }
     // context: ::Const.Strings.HedgeKnightTitles.extend()
     {
         en = "The Cleaver"
-        ru = ""
+        ru = "Тесак"
     }
     // context: ::Const.Strings.HedgeKnightTitles.extend()
     {
         en = "Of The Rule"
-        ru = ""
+        ru = "По Уставу"
     }
     // context: ::Const.Strings.MasterArcherNames.extend()
     {
         en = "The Headhunter"
-        ru = ""
+        ru = "Охотник за Головами"
     }
     // context: ::Const.Strings.MasterArcherNames.extend()
     {
         en = "Farsight"
-        ru = ""
+        ru = "Дальнозоркий"
     }
     // context: ::Const.Strings.MasterArcherNames.extend()
     {
         en = "Oneshot"
-        ru = ""
+        ru = "Один Выстрел"
     }
     // context: ::Const.Strings.MasterArcherNames.extend()
     {
         en = "Trueshot"
-        ru = ""
+        ru = "Верный Выстрел"
     }
     // context: ::Const.Strings.MasterArcherNames.extend()
     {
         en = "Quickdraw"
-        ru = ""
+        ru = "Быстрая Рука"
     }
     // context: ::Const.Strings.MasterArcherNames.extend()
     {
         en = "%randomname% the Eliminator"
-        ru = ""
+        ru = "%randomname% Ликвидатор"
     }
     // context: ::Const.Strings.MasonTitles.extend()
     {
         en = "the Tradesman"
-        ru = ""
+        ru = "Ремесленник"
     }
     // context: ::Const.Strings.MasonTitles.extend()
     {
         en = "the Maker"
-        ru = ""
+        ru = "Творец"
     }
     // context: ::Const.Strings.MasonTitles.extend()
     {
         en = "the Bricked Up"
-        ru = ""
+        ru = "Замурованный"
     }
     // context: ::Const.Strings.MilitiaTitles.extend()
     {
         en = "the Recruit"
-        ru = ""
+        ru = "Новобранец"
     }
     // context: ::Const.Strings.MilitiaTitles.extend()
     {
         en = "the Levyman"
-        ru = ""
+        ru = "Ополченец"
     }
     // context: ::Const.Strings.MilitiaTitles.extend()
     {
         en = "the Trooper"
-        ru = ""
+        ru = "Солдат"
     }
     // context: ::Const.Strings.BrawlerTitles.extend()
     {
         en = "One Punch"
-        ru = ""
+        ru = "Один Удар"
     }
     // context: ::Const.Strings.BrawlerTitles.extend()
     {
         en = "Hammerfist"
-        ru = ""
+        ru = "Молотобоец"
     }
     // context: ::Const.Strings.BrawlerTitles.extend()
     {
         en = "Stonehand"
-        ru = ""
+        ru = "Каменная Рука"
     }
     // context: ::Const.Strings.BrawlerTitles.extend()
     {
         en = "the Hurricane"
-        ru = ""
+        ru = "Ураган"
     }
     // context: ::Const.Strings.BrawlerTitles.extend()
     {
         en = "the Hitman"
-        ru = ""
+        ru = "Наёмный Убийца"
     }
     // context: ::Const.Strings.PeddlerTitles.extend()
     {
         en = "the Mountebank"
-        ru = ""
+        ru = "Шарлатан"
     }
     // context: ::Const.Strings.PeddlerTitles.extend()
     {
         en = "the Broker"
-        ru = ""
+        ru = "Посредник"
     }
     // context: ::Const.Strings.WitchhunterTitles.extend()
     {
         en = "the Saltzpire"
-        ru = ""
+        ru = "Зальцпире"
     }
     // context: ::Const.Strings.WitchhunterTitles.extend()
     {
         en = "the Inquisitor"
-        ru = ""
+        ru = "Инквизитор"
     }
     // context: ::Const.Strings.WitchhunterTitles.extend()
     {
         en = "the Righteous"
-        ru = ""
+        ru = "Праведный"
     }
     // context: ::Const.Strings.WitchhunterTitles.extend()
     {
         en = "the Witchsmeller"
-        ru = ""
+        ru = "Нюхач Ведьм"
     }
     // context: ::Const.Strings.GravediggerTitles.extend()
     {
         en = "the Lonely"
-        ru = ""
+        ru = "Одинокий"
     }
     // context: ::Const.Strings.GravediggerTitles.extend()
     {
         en = "Blackfinger"
-        ru = ""
+        ru = "Чёрный Палец"
     }
     // context: ::Const.Strings.RatcatcherTitles.extend()
     {
         en = "the Fink"
-        ru = ""
+        ru = "Доносчик"
     }
     // context: ::Const.Strings.RatcatcherTitles.extend()
     {
         en = "the Ratter"
-        ru = ""
+        ru = "Крысолов"
     }
     // context: ::Const.Strings.RatcatcherTitles.extend()
     {
         en = "the Trapper"
-        ru = ""
+        ru = "Зверолов"
     }
     // context: ::Const.Strings.RatcatcherTitles.extend()
     {
         en = "the Ratmancer"
-        ru = ""
+        ru = "Крысомант"
     }
     // context: ::Const.Strings.RatcatcherTitles.extend()
     {
         en = "the Beagle"
-        ru = ""
+        ru = "Гончая"
     }
     // context: ::Const.Strings.RatcatcherTitles.extend()
     {
         en = "the Scabby"
-        ru = ""
+        ru = "Паршивый"
     }
     // context: ::Const.Strings.BastardTitles.extend()
     {
         en = "the Spare"
-        ru = ""
+        ru = "Запасной"
     }
     // context: ::Const.Strings.BastardTitles.extend()
     {
         en = "the Secret"
-        ru = ""
+        ru = "Тайный"
     }
     // context: ::Const.Strings.PilgrimTitles.extend()
     {
         en = "the Barefoot"
-        ru = ""
+        ru = "Босоногий"
     }
     // context: ::Const.Strings.PilgrimTitles.extend()
     {
         en = "the Penitent"
-        ru = ""
+        ru = "Кающийся"
     }
     // context: ::Const.Strings.PilgrimTitles.extend()
     {
         en = "the Ascetic"
-        ru = ""
+        ru = "Аскет"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir John"
-        ru = ""
+        ru = "сир Джон"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Fenlock"
-        ru = ""
+        ru = "сир Фенлок"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Andrew"
-        ru = ""
+        ru = "сир Эндрю"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Arthur"
-        ru = ""
+        ru = "сир Артур"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Henry"
-        ru = ""
+        ru = "сир Генри"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Vincent"
-        ru = ""
+        ru = "сир Винсент"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Drake"
-        ru = ""
+        ru = "сир Дрейк"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Edwin"
-        ru = ""
+        ru = "сир Эдвин"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Nelson"
-        ru = ""
+        ru = "сир Нельсон"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Laurel"
-        ru = ""
+        ru = "сир Лорел"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Oscar"
-        ru = ""
+        ru = "сир Оскар"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Gregory"
-        ru = ""
+        ru = "сир Грегори"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Peter"
-        ru = ""
+        ru = "сир Петер"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir David"
-        ru = ""
+        ru = "сир Дэвид"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Geoffrey"
-        ru = ""
+        ru = "сир Джеффри"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir William"
-        ru = ""
+        ru = "сир Уильям"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Randal"
-        ru = ""
+        ru = "сир Рэндал"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Talbot"
-        ru = ""
+        ru = "сир Талбот"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Odo"
-        ru = ""
+        ru = "сир Одо"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Lance"
-        ru = ""
+        ru = "сир Ланс"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Hugh"
-        ru = ""
+        ru = "сир Хью"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Guy"
-        ru = ""
+        ru = "сир Ги"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Diggory"
-        ru = ""
+        ru = "сир Диггори"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Ademar"
-        ru = ""
+        ru = "сир Адемар"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Badrick"
-        ru = ""
+        ru = "сир Бадрик"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Coldwell"
-        ru = ""
+        ru = "сир Колдуэлл"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Kolby"
-        ru = ""
+        ru = "сир Колби"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Yates"
-        ru = ""
+        ru = "сир Йейтс"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Weatherspoon"
-        ru = ""
+        ru = "сир Уэзерспун"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Rudyard"
-        ru = ""
+        ru = "сир Редьярд"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Wallace"
-        ru = ""
+        ru = "сир Уоллес"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Strong"
-        ru = ""
+        ru = "сир Стронг"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Woolsey"
-        ru = ""
+        ru = "сир Вулси"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Sterling"
-        ru = ""
+        ru = "сир Стерлинг"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Quentin"
-        ru = ""
+        ru = "сир Квентин"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Tarquin"
-        ru = ""
+        ru = "сир Тарквин"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Bertie"
-        ru = ""
+        ru = "сир Берти"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Easton"
-        ru = ""
+        ru = "сир Истон"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Godwine"
-        ru = ""
+        ru = "сир Годвин"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Irving"
-        ru = ""
+        ru = "сир Ирвинг"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Kipling"
-        ru = ""
+        ru = "сир Киплинг"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Melville"
-        ru = ""
+        ru = "сир Мелвилл"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Hemingway"
-        ru = ""
+        ru = "сир Хемингуэй"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Kingsley"
-        ru = ""
+        ru = "сир Кингсли"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Mann"
-        ru = ""
+        ru = "сир Манн"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Farrow"
-        ru = ""
+        ru = "сир Фэрроу"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Effingham"
-        ru = ""
+        ru = "сир Эффингем"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Crane"
-        ru = ""
+        ru = "сир Крейн"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Rue"
-        ru = ""
+        ru = "сир Ру"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Luke"
-        ru = ""
+        ru = "сир Люк"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Freykin"
-        ru = ""
+        ru = "сир Фрейкин"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Plouf"
-        ru = ""
+        ru = "сир Плуф"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Teamson"
-        ru = ""
+        ru = "сир Тимсон"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir James"
-        ru = ""
+        ru = "сир Джеймс"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Percy"
-        ru = ""
+        ru = "сир Перси"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Sir Satow"
-        ru = ""
+        ru = "сир Сатоу"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Dan Brock"
-        ru = ""
+        ru = "Дан Брок"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Dan Gorst"
-        ru = ""
+        ru = "Дан Горст"
     }
     // context: ::Const.Strings.KnightNames.extend()
     {
         en = "Dan Glokta"
-        ru = ""
+        ru = "Дан Глокта"
     }
     // context: ::Const.Strings.OrcWarlordNames.extend()
     {
         en = "Arvius"
-        ru = ""
+        ru = "Арвиус"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% the Blade"
-        ru = ""
+        ru = "%randomname% Клинок"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Mad %randomname%"
-        ru = ""
+        ru = "%randomname% Безумный"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Slithering %randomname%"
-        ru = ""
+        ru = "%randomname% Скользящий"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% the Smug"
-        ru = ""
+        ru = "%randomname% Самодовольный"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% the Rat"
-        ru = ""
+        ru = "%randomname% Крыса"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Toothless %randomname%"
-        ru = ""
+        ru = "%randomname% Беззубый"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Cheating %randomname%"
-        ru = ""
+        ru = "%randomname% Жулик"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% the Nightmare"
-        ru = ""
+        ru = "%randomname% Кошмар"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% Three Fingers"
-        ru = ""
+        ru = "%randomname% Три Пальца"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Scarface %randomname%"
-        ru = ""
+        ru = "%randomname% Шраморожий"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Lucky %randomname%"
-        ru = ""
+        ru = "%randomname% Счастливчик"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Poison %randomname%"
-        ru = ""
+        ru = "%randomname% Яд"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Cackling %randomname%"
-        ru = ""
+        ru = "%randomname% Хохотун"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% the Swindler"
-        ru = ""
+        ru = "%randomname% Мошенник"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% the Menace"
-        ru = ""
+        ru = "%randomname% Угроза"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% the Viper"
-        ru = ""
+        ru = "%randomname% Гадюка"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% the King of Thieves"
-        ru = ""
+        ru = "%randomname% Король Воров"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "The Abominable Bastard"
-        ru = ""
+        ru = "Омерзительный Ублюдок"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Lanky Jim"
-        ru = ""
+        ru = "Долговязый Джим"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "The Duke of Destruction"
-        ru = ""
+        ru = "Герцог Разрушения"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Barry Bigsmiles"
-        ru = ""
+        ru = "Барри Улыбака"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Slippery %randomname%"
-        ru = ""
+        ru = "%randomname% Скользкий"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Mad %randomname% of %randomtown%"
-        ru = ""
+        ru = "%randomname% Безумный из %randomtown%"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Rancid Richard"
-        ru = ""
+        ru = "Тухлый Ричард"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "The King of the Lunatics"
-        ru = ""
+        ru = "Король Безумцев"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% the Human Slime"
-        ru = ""
+        ru = "%randomname% Человеческая Слизь"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Boswauld the Maggot"
-        ru = ""
+        ru = "Босвальд Червь"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Small Sam"
-        ru = ""
+        ru = "Малыш Сэм"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Saint %randomname% the Liar"
-        ru = ""
+        ru = "Святой %randomname% Лжец"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "The Tripe King of %randomtown%"
-        ru = ""
+        ru = "Король Потрохов из %randomtown%"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% No Neck"
-        ru = ""
+        ru = "%randomname% Безшеий"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Handsome %randomname%"
-        ru = ""
+        ru = "%randomname% Красавчик"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% the Chopper"
-        ru = ""
+        ru = "%randomname% Рубака"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Despicable Dick"
-        ru = ""
+        ru = "Мерзкий Дик"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Killer %randomname% of %randomtown%"
-        ru = ""
+        ru = "%randomname% Убийца из %randomtown%"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Funny %randomname%"
-        ru = ""
+        ru = "%randomname% Весельчак"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% Priestkiller"
-        ru = ""
+        ru = "%randomname% Убийца Священников"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% Firestarter"
-        ru = ""
+        ru = "%randomname% Поджигатель"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Rude %randomname%"
-        ru = ""
+        ru = "%randomname% Грубиян"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Nasty %randomname%"
-        ru = ""
+        ru = "%randomname% Гнусный"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "The Pig"
-        ru = ""
+        ru = "Свинья"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Prince %randomname% Murderhand"
-        ru = ""
+        ru = "Принц %randomname% Смертельная Рука"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "%randomname% Ubermensch"
-        ru = ""
+        ru = "%randomname% Сверхчеловек"
     }
     // context: ::Const.Strings.BanditLeaderNames.extend()
     {
         en = "Furious %randomname%"
-        ru = ""
+        ru = "%randomname% Неистовый"
     }
     // context: ::Const.Strings.KrakenNames.extend()
     {
         en = "Rap-Stofchri The Deepest One"
-        ru = ""
+        ru = "Рап-Стофчри Глубочайший"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Tibon"
-        ru = ""
+        ru = "Тибон"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Arakus"
-        ru = ""
+        ru = "Аракус"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Tyran"
-        ru = ""
+        ru = "Тиран"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Vitalus"
-        ru = ""
+        ru = "Виталус"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Lefos"
-        ru = ""
+        ru = "Лефос"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Vasilus"
-        ru = ""
+        ru = "Василус"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Kalon"
-        ru = ""
+        ru = "Калон"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Mekason"
-        ru = ""
+        ru = "Мекасон"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Eganus"
-        ru = ""
+        ru = "Эганус"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Baslus"
-        ru = ""
+        ru = "Баслус"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Duranius"
-        ru = ""
+        ru = "Дураниус"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Kyrilepeles"
-        ru = ""
+        ru = "Кирилепелес"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Furonius"
-        ru = ""
+        ru = "Фурониус"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Nykon"
-        ru = ""
+        ru = "Никон"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Dion"
-        ru = ""
+        ru = "Дион"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Tadeus"
-        ru = ""
+        ru = "Тадеус"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Lacadius"
-        ru = ""
+        ru = "Лакадиус"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Dabosa"
-        ru = ""
+        ru = "Дабоса"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Rhemaxus"
-        ru = ""
+        ru = "Ремаксус"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Scorylo"
-        ru = ""
+        ru = "Скорило"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Thiamarcos"
-        ru = ""
+        ru = "Тиамаркос"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Zyraxes"
-        ru = ""
+        ru = "Зиракс"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Dromichaeta"
-        ru = ""
+        ru = "Дромихета"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Bastiza"
-        ru = ""
+        ru = "Бастица"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Istros"
-        ru = ""
+        ru = "Истрос"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Naparis"
-        ru = ""
+        ru = "Напарис"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Dotos"
-        ru = ""
+        ru = "Дотос"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Mucapor"
-        ru = ""
+        ru = "Мукапор"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Oroles"
-        ru = ""
+        ru = "Оролес"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Asteta"
-        ru = ""
+        ru = "Астета"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Marcus"
-        ru = ""
+        ru = "Марк"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Lucius"
-        ru = ""
+        ru = "Луций"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Gaius"
-        ru = ""
+        ru = "Гай"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Julius"
-        ru = ""
+        ru = "Юлий"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Titus"
-        ru = ""
+        ru = "Тит"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Octavius"
-        ru = ""
+        ru = "Октавий"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Quintus"
-        ru = ""
+        ru = "Квинт"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Flavius"
-        ru = ""
+        ru = "Флавий"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Cassius"
-        ru = ""
+        ru = "Кассий"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Severus"
-        ru = ""
+        ru = "Север"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Tiberius"
-        ru = ""
+        ru = "Тиберий"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Valerius"
-        ru = ""
+        ru = "Валерий"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Fabius"
-        ru = ""
+        ru = "Фабий"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Publius"
-        ru = ""
+        ru = "Публий"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Decimus"
-        ru = ""
+        ru = "Децим"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Antonius"
-        ru = ""
+        ru = "Антоний"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Pompeius"
-        ru = ""
+        ru = "Помпей"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Crassus"
-        ru = ""
+        ru = "Красс"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Sulla"
-        ru = ""
+        ru = "Сулла"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Drusus"
-        ru = ""
+        ru = "Друз"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Ignatius"
-        ru = ""
+        ru = "Игнатий"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Brutus"
-        ru = ""
+        ru = "Брут"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Gracchus"
-        ru = ""
+        ru = "Гракх"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Marcellus"
-        ru = ""
+        ru = "Марцелл"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Junius"
-        ru = ""
+        ru = "Юний"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Terentius"
-        ru = ""
+        ru = "Теренций"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Minervius"
-        ru = ""
+        ru = "Минервий"
     }
     // context: ::Const.Strings.AncientDeadNames.extend()
     {
         en = "Flavian"
-        ru = ""
+        ru = "Флавиан"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Julia"
-        ru = ""
+        ru = "Юлия"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Livia"
-        ru = ""
+        ru = "Ливия"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Octavia"
-        ru = ""
+        ru = "Октавия"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Flavia"
-        ru = ""
+        ru = "Флавия"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Fulvia"
-        ru = ""
+        ru = "Фульвия"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Terentia"
-        ru = ""
+        ru = "Теренция"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Sylvanus"
-        ru = ""
+        ru = "Сильвана"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Flora"
-        ru = ""
+        ru = "Флора"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Valeria"
-        ru = ""
+        ru = "Валерия"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Concordia"
-        ru = ""
+        ru = "Конкордия"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Prudentia"
-        ru = ""
+        ru = "Пруденция"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Aurora"
-        ru = ""
+        ru = "Аврора"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Junia"
-        ru = ""
+        ru = "Юния"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Laetitia"
-        ru = ""
+        ru = "Летиция"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Diana"
-        ru = ""
+        ru = "Диана"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Victoria"
-        ru = ""
+        ru = "Виктория"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Honoria"
-        ru = ""
+        ru = "Гонория"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Fortuna"
-        ru = ""
+        ru = "Фортуна"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Juno"
-        ru = ""
+        ru = "Юнона"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Minerva"
-        ru = ""
+        ru = "Минерва"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Flaviana"
-        ru = ""
+        ru = "Флавиана"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Tiberia"
-        ru = ""
+        ru = "Тиберия"
     }
     // context: ::Const.Strings.AncientDeadNamesFemale
     {
         en = "Severa"
-        ru = ""
+        ru = "Севера"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Hanter"
-        ru = ""
+        ru = "Охотник"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Patient"
-        ru = ""
+        ru = "Терпеливый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Blessed"
-        ru = ""
+        ru = "Благословенный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Father"
-        ru = ""
+        ru = "Отец"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Watcher"
-        ru = ""
+        ru = "Наблюдатель"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Unbroken"
-        ru = ""
+        ru = "Несломленный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Pure"
-        ru = ""
+        ru = "Чистый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Consul"
-        ru = ""
+        ru = "Консул"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Tall"
-        ru = ""
+        ru = "Высокий"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Smiling"
-        ru = ""
+        ru = "Улыбчивый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Valiant"
-        ru = ""
+        ru = "Доблестный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Eagle"
-        ru = ""
+        ru = "Орёл"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Bold"
-        ru = ""
+        ru = "Непоколебимый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Wise"
-        ru = ""
+        ru = "Мудрый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Traveler"
-        ru = ""
+        ru = "Странник"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Grateful"
-        ru = ""
+        ru = "Благодарный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Magnificent"
-        ru = ""
+        ru = "Великолепный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Upstart"
-        ru = ""
+        ru = "Выскочка"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Sharp"
-        ru = ""
+        ru = "Проницательный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Merciful"
-        ru = ""
+        ru = "Милосердный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Cold"
-        ru = ""
+        ru = "Холодный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Temperate"
-        ru = ""
+        ru = "Умеренный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Chaste"
-        ru = ""
+        ru = "Целомудренный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Generous"
-        ru = ""
+        ru = "Щедрый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Kind"
-        ru = ""
+        ru = "Добрый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Brave"
-        ru = ""
+        ru = "Храбрый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Old"
-        ru = ""
+        ru = "Старый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Younger"
-        ru = ""
+        ru = "Младший"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Avenging"
-        ru = ""
+        ru = "Мститель"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Faithful"
-        ru = ""
+        ru = "Верный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Incorruptible"
-        ru = ""
+        ru = "Неподкупный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Builder"
-        ru = ""
+        ru = "Строитель"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Strong"
-        ru = ""
+        ru = "Сильный"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Entombed"
-        ru = ""
+        ru = "Погребённый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Founder"
-        ru = ""
+        ru = "Основатель"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Rested"
-        ru = ""
+        ru = "Почивший"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Gladiator"
-        ru = ""
+        ru = "Гладиатор"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Master"
-        ru = ""
+        ru = "Мастер"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Tempted"
-        ru = ""
+        ru = "Искушённый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Speaker"
-        ru = ""
+        ru = "Оратор"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Twisted"
-        ru = ""
+        ru = "Искажённый"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Wanderer"
-        ru = ""
+        ru = "Скиталец"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Master of Ceremonies"
-        ru = ""
+        ru = "Мастер церемоний"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Governor"
-        ru = ""
+        ru = "Наместник"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Seneschal"
-        ru = ""
+        ru = "Сенешаль"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Elder"
-        ru = ""
+        ru = "Старейшина"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Last"
-        ru = ""
+        ru = "Последний"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the High Judge"
-        ru = ""
+        ru = "Верховный судья"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "of the High Command"
-        ru = ""
+        ru = "из Верховного командования"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Master of Horse"
-        ru = ""
+        ru = "Мастер лошадей"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Magistrate"
-        ru = ""
+        ru = "Магистрат"
     }
     // context: ::Const.Strings.AncientDeadTitles.extend()
     {
         en = "the Augur"
-        ru = ""
+        ru = "Авгур"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Snubb"
-        ru = ""
+        ru = "Снабб"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Pix"
-        ru = ""
+        ru = "Пикс"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Zintin"
-        ru = ""
+        ru = "Зинтин"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Shpash"
-        ru = ""
+        ru = "Шпаш"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Skring"
-        ru = ""
+        ru = "Скринг"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Zubbub"
-        ru = ""
+        ru = "Зуббуб"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Grith"
-        ru = ""
+        ru = "Грит"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Trisskuz"
-        ru = ""
+        ru = "Трискуз"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Spixik"
-        ru = ""
+        ru = "Спиксик"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Kradix"
-        ru = ""
+        ru = "Крадикс"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Illip"
-        ru = ""
+        ru = "Иллип"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Mudbung"
-        ru = ""
+        ru = "Мадбанг"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Zirgr"
-        ru = ""
+        ru = "Зиргр"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Aggi"
-        ru = ""
+        ru = "Агги"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Quixzsk"
-        ru = ""
+        ru = "Квиксзск"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Pum"
-        ru = ""
+        ru = "Пум"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Gikgop"
-        ru = ""
+        ru = "Гикгоп"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Dubbzix"
-        ru = ""
+        ru = "Даббзикс"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Malox"
-        ru = ""
+        ru = "Малокс"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Grundr"
-        ru = ""
+        ru = "Грундр"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Zetmob"
-        ru = ""
+        ru = "Зетмоб"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Krippo"
-        ru = ""
+        ru = "Криппо"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Zimnim"
-        ru = ""
+        ru = "Зимним"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Akkik"
-        ru = ""
+        ru = "Аккик"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Blix"
-        ru = ""
+        ru = "Бликс"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Lebzuk"
-        ru = ""
+        ru = "Лебзук"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Flix"
-        ru = ""
+        ru = "Фликс"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Kulu"
-        ru = ""
+        ru = "Кулу"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Dipfit"
-        ru = ""
+        ru = "Дипфит"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Lix"
-        ru = ""
+        ru = "Ликс"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Figgxi"
-        ru = ""
+        ru = "Фиггкси"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Krik"
-        ru = ""
+        ru = "Крик"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Nixmal"
-        ru = ""
+        ru = "Никсмал"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Ziggum"
-        ru = ""
+        ru = "Зиггум"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Grubxhi"
-        ru = ""
+        ru = "Грабкши"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Woo"
-        ru = ""
+        ru = "Ву"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Pezlok"
-        ru = ""
+        ru = "Пезлок"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Xoronik"
-        ru = ""
+        ru = "Ксороник"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Tikspit"
-        ru = ""
+        ru = "Тикспит"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Jorisk"
-        ru = ""
+        ru = "Йориск"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Bogzung"
-        ru = ""
+        ru = "Богзунг"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Ignot"
-        ru = ""
+        ru = "Игнот"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Zinkling"
-        ru = ""
+        ru = "Зинклинг"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Zogrok"
-        ru = ""
+        ru = "Зогрок"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Kulzik"
-        ru = ""
+        ru = "Кулзик"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Xatox"
-        ru = ""
+        ru = "Ксатокс"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Vekuz"
-        ru = ""
+        ru = "Векуз"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Carax"
-        ru = ""
+        ru = "Каракс"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Drukzug"
-        ru = ""
+        ru = "Друкзуг"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Xeegox"
-        ru = ""
+        ru = "Ксигокс"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Sruzuz"
-        ru = ""
+        ru = "Срузуз"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Drutnog"
-        ru = ""
+        ru = "Друтног"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Nogzak"
-        ru = ""
+        ru = "Ногзак"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Wreek"
-        ru = ""
+        ru = "Врик"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Zatush"
-        ru = ""
+        ru = "Затуш"
     }
     // context: ::Const.Strings.GoblinNames.extend()
     {
         en = "Kleklux"
-        ru = ""
+        ru = "Клеклукс"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "the Talon"
-        ru = ""
+        ru = "Коготь"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Crookback"
-        ru = ""
+        ru = "Горбун"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "the Man Mincer"
-        ru = ""
+        ru = "Людомясоруб"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Snaggletooth"
-        ru = ""
+        ru = "Кривозуб"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Heelslasher"
-        ru = ""
+        ru = "Пяткорез"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Skintaker"
-        ru = ""
+        ru = "Шкуродёр"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "the Child Flayer"
-        ru = ""
+        ru = "Свежеватель детей"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Tonguebiter"
-        ru = ""
+        ru = "Языкокус"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Hatemachine"
-        ru = ""
+        ru = "Машина Ненависти"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Dogsoup"
-        ru = ""
+        ru = "Собачий Суп"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Headboiler"
-        ru = ""
+        ru = "Голововар"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Brainroaster"
-        ru = ""
+        ru = "Мозгожар"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "the Hungry"
-        ru = ""
+        ru = "Голодный"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Childsnatcher"
-        ru = ""
+        ru = "Детокрад"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Scalplover"
-        ru = ""
+        ru = "Скальполюб"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Screamdancer"
-        ru = ""
+        ru = "Визгопляс"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Gut Taster"
-        ru = ""
+        ru = "Кишкоед"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Legchewer"
-        ru = ""
+        ru = "Ногогрыз"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "the Sneakthief"
-        ru = ""
+        ru = "Тихокрад"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Mantrap"
-        ru = ""
+        ru = "Капкан"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Wormtooth"
-        ru = ""
+        ru = "Червозуб"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Fat Tongue"
-        ru = ""
+        ru = "Толстый Язык"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "the Boil Burster"
-        ru = ""
+        ru = "Нарыводав"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Bonelicker"
-        ru = ""
+        ru = "Костолиз"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Piglung"
-        ru = ""
+        ru = "Поросячье Лёгкое"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Sharpface"
-        ru = ""
+        ru = "Остролицый"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Stabfoot"
-        ru = ""
+        ru = "Ногокол"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Clawbelly"
-        ru = ""
+        ru = "Когтебрюх"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Hotfork"
-        ru = ""
+        ru = "Горячие Вилы"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Toe Taker"
-        ru = ""
+        ru = "Пальцехват"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "the Man Opener"
-        ru = ""
+        ru = "Людовскрыватель"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Yipjaw"
-        ru = ""
+        ru = "Визгозуб"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Skinmuncher"
-        ru = ""
+        ru = "Кожегрыз"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "the Baby Eater"
-        ru = ""
+        ru = "Детоед"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "the Facewearer"
-        ru = ""
+        ru = "Лиценосец"
     }
     // context: ::Const.Strings.GoblinTitles.extend()
     {
         en = "Catgnasher"
-        ru = ""
+        ru = "Кошкогрыз"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Hollow"
-        ru = ""
+        ru = "Пустотелый"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Black Hand"
-        ru = ""
+        ru = "Чёрная Рука"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Damned"
-        ru = ""
+        ru = "Проклятый"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Awakened"
-        ru = ""
+        ru = "Пробуждённый"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Terrible"
-        ru = ""
+        ru = "Ужасный"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Doom of Man"
-        ru = ""
+        ru = "Погибель людей"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Underlord"
-        ru = ""
+        ru = "Владыка Преисподней"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Soul Reaper"
-        ru = ""
+        ru = "Жнец Душ"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Eviscerator"
-        ru = ""
+        ru = "Потрошитель"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Lord of Bones"
-        ru = ""
+        ru = "Владыка Костей"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Unyielding"
-        ru = ""
+        ru = "Несгибаемый"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Restless"
-        ru = ""
+        ru = "Неупокоенный"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Tomblord"
-        ru = ""
+        ru = "Владыка гробниц"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Gravewalker"
-        ru = ""
+        ru = "Могилоход"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Fleshtaker"
-        ru = ""
+        ru = "Плоторез"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Ravenous"
-        ru = ""
+        ru = "Ненасытный"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Banished"
-        ru = ""
+        ru = "Изгнанный"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Immortal"
-        ru = ""
+        ru = "Бессмертный"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Devourer"
-        ru = ""
+        ru = "Пожиратель"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Blackguard"
-        ru = ""
+        ru = "Мерзавец"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Suffering"
-        ru = ""
+        ru = "Страждущий"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Unforgiving"
-        ru = ""
+        ru = "Непрощающий"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Resurected"
-        ru = ""
+        ru = "Воскрешённый"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Maleficent"
-        ru = ""
+        ru = "Пагубный"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Vengeful"
-        ru = ""
+        ru = "Мстительный"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Doomed"
-        ru = ""
+        ru = "Обречённый"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Blackhearted"
-        ru = ""
+        ru = "Черносердый"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Abyss"
-        ru = ""
+        ru = "Бездна"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "Darkblood"
-        ru = ""
+        ru = "Тёмная Кровь"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Disturbed"
-        ru = ""
+        ru = "Потревоженный"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Hellknight"
-        ru = ""
+        ru = "Адский Рыцарь"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Death Prophet"
-        ru = ""
+        ru = "Пророк Смерти"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Enduring"
-        ru = ""
+        ru = "Неугасимый"
     }
     // context: ::Const.Strings.FallenHeroTitles.extend()
     {
         en = "the Wraith"
-        ru = ""
+        ru = "Призрак"
     }
     // context: ::Const.Strings.NecromancerNames.extend()
     {
         en = "%randomname% Necrofear"
-        ru = ""
+        ru = "%randomname% Некроужас"
     }
     // FILE: mod_legends\hooks\config\faction_traits_archetypes.nut
     // context: ::Const.FactionArchetypes.extend().Description
