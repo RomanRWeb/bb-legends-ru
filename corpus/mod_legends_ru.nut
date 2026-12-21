@@ -18571,290 +18571,266 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\ambitions\ambition.nut
     // context: ambition.o.buildText.vars
-    {
-        en = "companyname"
-        ru = ""
-    }
+    // en = "companyname"  // имя переменной шаблона (не отображается)
     // context: ambition.o.buildText.vars
-    {
-        en = "randombrother"
-        ru = ""
-    }
+    // en = "randombrother"  // имя переменной шаблона (не отображается)
     // context: ambition.o.buildText.vars
     {
         // brothers.len() < 2 ? "unknown" : brothers[brother1].getName()
         en = "unknown"
-        ru = ""
+        ru = "неизвестный"
     }
     // context: ambition.o.buildText.vars
-    {
-        en = "randombrother2"
-        ru = ""
-    }
+    // en = "randombrother2"  // имя переменной шаблона (не отображается)
     // context: ambition.o.buildText.::Const.LegendMod.extendVarsWithPronouns()
     // en = "veteranbrother"  // внутренний ключ
     // context: ambition.o.buildText.::Const.LegendMod.extendVarsWithPronouns()
-    {
-        en = "lowesthp"
-        ru = ""
-    }
+    // en = "lowesthp"  // имя переменной шаблона (не отображается)
     // FILE: mod_legends\hooks\ambitions\ambitions\allied_civilians_ambition.nut
     // context: allied_civilians_ambition.o.onPrepareVariables._vars.push()
-    {
-        en = "friendlytown"
-        ru = ""
-    }
+    // en = "friendlytown"  // имя переменной шаблона (не отображается)
     // context: allied_civilians_ambition.o.onPrepareVariables._vars.push()
-    {
-        en = "brawler"
-        ru = ""
-    }
+    // en = "brawler"  // имя переменной шаблона (не отображается)
     // FILE: mod_legends\hooks\ambitions\ambitions\allied_nobles_ambition.nut
     // context: allied_nobles_ambition.o.onReward.m.SuccessList.push().text
     {
         // text = "You gain " + ::Const.Strings.getArticle(item.getName()) + item.getName()
         mode = "pattern"
-        en = "You gain <::Const.Strings.getArticle(item.getName()) + item.getName()>"
-        ru = ""
+        en = "You gain <art:word> <item:str>"
+        ru = "Вы получаете <item:t>"
     }
     // FILE: mod_legends\hooks\ambitions\ambitions\defeat_orc_location_ambition.nut
     // context: defeat_orc_location_ambition.o.create.m.SuccessText
     {
         en = "[img]gfx/ui/events/event_81.png[/img]With the %recently_destroyed% still smouldering in your wake, a group of people come out from their hiding place in a nearby copse of trees where they had been watching the battle from afar. An old woman approaches you.%SPEECH_ON%Those green-skinned fiends drove us from our farm outside %nearesttown%, but thanks to you stalwart fellows we will prosper again. This is for you.%SPEECH_OFF%She proffers a bag of apples. Though it isn't much of a reward, the sentiment will be repeated again and again as word spreads of the orcs' destruction. %highestexperience_brother% barks out a laugh and bites into one of the juicy apples.%SPEECH_ON%With orcs, the big ones are too slow, and the young ones too stupid. Strategy overcomes brute force every time. The great green beasts depend on fear to do their work for them. Stand fast and they can be beat like anyone else!%SPEECH_OFF%The peasants marvel at %highestexperience_brother%'s speech, and prowess, and strength, clapping their hands, showering %them_veteranbrother% with compliments and patting %them_veteranbrother% on the back. While certainly true words, this is hardly the audience that should put %their_veteranbrother% advice to use. You lay your hand on %highestexperience_brother%'s shoulder, as if to say to drop it a notch, lest any of the peasants think themselves heroes next time they spot a greenskin."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_81.png[/img]Пока %recently_destroyed% ещё дымится позади вас, группа людей выходит из укрытия в соседней рощице, откуда они издалека наблюдали за боем. К вам подходит старуха.%SPEECH_ON%Эти зеленокожие изверги прогнали нас с нашей фермы неподалёку от %nearesttown%, но благодаря вам, стойкие молодцы, мы снова заживём. Это вам.%SPEECH_OFF%Она протягивает вам мешок яблок. Хоть награда и невелика, этот жест будут повторять снова и снова, как только разнесётся молва о разгроме орков. %highestexperience_brother% заливается смехом и впивается зубами в одно из сочных яблок.%SPEECH_ON%У орков здоровенные слишком медлительны, а молодые слишком глупы. Стратегия всегда побеждает грубую силу. Эти огромные зелёные твари рассчитывают, что за них сделает дело страх. Держитесь твёрдо — и их можно побить, как и всех прочих!%SPEECH_OFF%Крестьяне восхищаются речью %highestexperience_brother%, его удалью и силой, рукоплещут, осыпают комплиментами и похлопывают по спине. Пусть слова и верные, но вряд ли эта публика станет следовать таким советам. Вы кладёте руку на плечо %highestexperience_brother%, словно говоря: сбавь обороты, не то кто-нибудь из крестьян вообразит себя героем, в следующий раз завидев зеленокожего."
     }
     // FILE: mod_legends\hooks\ambitions\ambitions\find_and_destroy_location_ambition.nut
     // context: find_and_destroy_location_ambition.o.create.m.SuccessText
     {
         en = "[img]gfx/ui/events/event_65.png[/img]It sounded like a good idea at the time, but tramping around the wilderness without a map or any destination in mind turned out to be quite a strenuous way to find riches, or even a battle. Your footsore band did eventually come upon a worthy target though, and everyone had to agree the venture was worthwhile after all. %farmer% is almost glowing with satisfaction as they survey the few remaining embers of the %recently_destroyed%.%SPEECH_ON%They hadn't the merest clue we were coming. Like wheat before our scythes, brothers!%SPEECH_OFF%%notfarmer% raises an eyebrow.%SPEECH_ON%Speak for yourself. I'm no farmer.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_65.png[/img]Сначала это казалось хорошей идеей, но слоняться по диким землям без карты и цели оказалось весьма утомительным способом искать богатства — или хотя бы сражение. Ваш отряд со стёртыми в кровь ногами всё же наткнулся на достойную цель, и всем пришлось согласиться, что предприятие всё-таки себя оправдало. %farmer% прямо светится от удовлетворения, разглядывая немногочисленные тлеющие угли, оставшиеся от %recently_destroyed%.%SPEECH_ON%Они и понятия не имели, что мы идём. Как пшеница под нашими косами, братья!%SPEECH_OFF%%notfarmer% приподнимает бровь.%SPEECH_ON%Говори за себя. Я не крестьянин.%SPEECH_OFF%"
     }
     // FILE: mod_legends\hooks\ambitions\ambitions\hammer_mastery_ambition.nut
     // context: hammer_mastery_ambition.o.onPrepareVariables._vars.push()
-    {
-        en = "hammerbrother"
-        ru = ""
-    }
+    // en = "hammerbrother"  // имя переменной шаблона (не отображается)
     // context: hammer_mastery_ambition.o.onPrepareVariables._vars.push()
-    {
-        en = "nothammerbrother"
-        ru = ""
-    }
+    // en = "nothammerbrother"  // имя переменной шаблона (не отображается)
     // FILE: mod_legends\hooks\ambitions\ambitions\have_all_provisions_ambition.nut
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // local ret = this.m.TooltipText + "\n\nYou\'re currently lacking some provisions.\n";
         mode = "pattern"
-        en = "<this.m.TooltipText>\n\nYou're currently lacking some provisions.\n"
-        ru = ""
+        en = "<prev:str>\n\nYou're currently lacking some provisions.\n"
+        ru = "<prev:t>\n\nСейчас вам не хватает некоторых припасов.\n"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Beer";
         mode = "pattern"
-        en = "<ret>\n- Beer"
-        ru = ""
+        en = "<prev:str>\n- Beer"
+        ru = "<prev:t>\n- Пиво"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Bread";
         mode = "pattern"
-        en = "<ret>\n- Bread"
-        ru = ""
+        en = "<prev:str>\n- Bread"
+        ru = "<prev:t>\n- Хлеб"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Cured Venison";
         mode = "pattern"
-        en = "<ret>\n- Cured Venison"
-        ru = ""
+        en = "<prev:str>\n- Cured Venison"
+        ru = "<prev:t>\n- Вяленая оленина"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Dried Fish";
         mode = "pattern"
-        en = "<ret>\n- Dried Fish"
-        ru = ""
+        en = "<prev:str>\n- Dried Fish"
+        ru = "<prev:t>\n- Вяленая рыба"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Dried Fruits";
         mode = "pattern"
-        en = "<ret>\n- Dried Fruits"
-        ru = ""
+        en = "<prev:str>\n- Dried Fruits"
+        ru = "<prev:t>\n- Сушёные фрукты"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Ground Grains";
         mode = "pattern"
-        en = "<ret>\n- Ground Grains"
-        ru = ""
+        en = "<prev:str>\n- Ground Grains"
+        ru = "<prev:t>\n- Молотое зерно"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Goat Cheese";
         mode = "pattern"
-        en = "<ret>\n- Goat Cheese"
-        ru = ""
+        en = "<prev:str>\n- Goat Cheese"
+        ru = "<prev:t>\n- Козий сыр"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Mead";
         mode = "pattern"
-        en = "<ret>\n- Mead"
-        ru = ""
+        en = "<prev:str>\n- Mead"
+        ru = "<prev:t>\n- Медовуха"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Mushrooms";
         mode = "pattern"
-        en = "<ret>\n- Mushrooms"
-        ru = ""
+        en = "<prev:str>\n- Mushrooms"
+        ru = "<prev:t>\n- Грибы"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Roots and Berries";
         mode = "pattern"
-        en = "<ret>\n- Roots and Berries"
-        ru = ""
+        en = "<prev:str>\n- Roots and Berries"
+        ru = "<prev:t>\n- Коренья и ягоды"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Smoked Ham";
         mode = "pattern"
-        en = "<ret>\n- Smoked Ham"
-        ru = ""
+        en = "<prev:str>\n- Smoked Ham"
+        ru = "<prev:t>\n- Копчёный окорок"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Wine";
         mode = "pattern"
-        en = "<ret>\n- Wine"
-        ru = ""
+        en = "<prev:str>\n- Wine"
+        ru = "<prev:t>\n- Вино"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Cured Rations";
         mode = "pattern"
-        en = "<ret>\n- Cured Rations"
-        ru = ""
+        en = "<prev:str>\n- Cured Rations"
+        ru = "<prev:t>\n- Заготовленные припасы"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Fresh Fruit";
         mode = "pattern"
-        en = "<ret>\n- Fresh Fruit"
-        ru = ""
+        en = "<prev:str>\n- Fresh Fruit"
+        ru = "<prev:t>\n- Свежие фрукты"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Fresh Meat";
         mode = "pattern"
-        en = "<ret>\n- Fresh Meat"
-        ru = ""
+        en = "<prev:str>\n- Fresh Meat"
+        ru = "<prev:t>\n- Свежее мясо"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Pie";
         mode = "pattern"
-        en = "<ret>\n- Pie"
-        ru = ""
+        en = "<prev:str>\n- Pie"
+        ru = "<prev:t>\n- Пирог"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Porridge";
         mode = "pattern"
-        en = "<ret>\n- Porridge"
-        ru = ""
+        en = "<prev:str>\n- Porridge"
+        ru = "<prev:t>\n- Каша"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Pudding";
         mode = "pattern"
-        en = "<ret>\n- Pudding"
-        ru = ""
+        en = "<prev:str>\n- Pudding"
+        ru = "<prev:t>\n- Пудинг"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Dates";
         mode = "pattern"
-        en = "<ret>\n- Dates"
-        ru = ""
+        en = "<prev:str>\n- Dates"
+        ru = "<prev:t>\n- Финики"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Rice";
         mode = "pattern"
-        en = "<ret>\n- Rice"
-        ru = ""
+        en = "<prev:str>\n- Rice"
+        ru = "<prev:t>\n- Рис"
     }
     // context: have_all_provisions_ambition.o.getTooltipText.ret
     {
         // ret = ret + "\n- Dried Lamb";
         mode = "pattern"
-        en = "<ret>\n- Dried Lamb"
-        ru = ""
+        en = "<prev:str>\n- Dried Lamb"
+        ru = "<prev:t>\n- Вяленая баранина"
     }
     // FILE: mod_legends\hooks\ambitions\ambitions\have_talent_ambition.nut
     // context: have_talent_ambition.o.create.m.TooltipText
     {
         en = "Have a character in your roster with a three stars talent at three different attributes. Travel the land and seek the best of the best. Consider buying the 'Pre signed contracts' equipment for your retinue."
-        ru = ""
+        ru = "Имейте в отряде персонажа с тремя звёздами таланта в трёх разных характеристиках. Странствуйте по землям и ищите лучших из лучших. Подумайте о покупке снаряжения 'Заполненные контракты' для вашей свиты."
     }
     // FILE: mod_legends\hooks\ambitions\ambitions\hire_follower_ambition.nut
     // context: hire_follower_ambition.o.create.m.ButtonText
     {
         en = "There are cauldrons, maps and many more things that can support us off the battlefield.\nWe'll buy tools that suit our needs best!"
-        ru = ""
+        ru = "Котлы, карты и многое другое может помочь нам вне поля боя.\nКупим инструменты, которые лучше всего подойдут нашим нуждам!"
     }
     // context: hire_follower_ambition.o.create.m.UIText
     {
         en = "Buy an upgrade for your camp"
-        ru = ""
+        ru = "Купите улучшение для вашего лагеря"
     }
     // context: hire_follower_ambition.o.create.m.TooltipText
     {
         en = "Gain a renown of at least 'Recognized' (250). You can increase your renown by completing contracts and winning battles. Then, purchase a camp upgrade in the camp upgrade screen."
-        ru = ""
+        ru = "Наберите славу как минимум 'Признанный' (250). Вы можете повышать славу, выполняя контракты и выигрывая бои. Затем купите улучшение лагеря на экране улучшений лагеря."
     }
     // context: hire_follower_ambition.o.create.m.SuccessText
     {
         en = "[img]gfx/ui/events/event_82.png[/img]%SPEECH_ON%So these are not for fighting?%SPEECH_OFF%One of the sellswords asks. You shake your head, and they scratch theirs.%SPEECH_ON%But they're for the company's use anyway?%SPEECH_OFF%You nod. The sellsword purses their lips for a second then clarifies.%SPEECH_ON%And absolutely not for fighting?%SPEECH_OFF%Not for fighting.%SPEECH_ON%None? So just for farting around doing whatever task here and there?%SPEECH_OFF%You explain that not every important role in a mercenary band needs to be one of fighting. After you've laid out all the jobs others could help out around here, the sellsword thinks for a time.%SPEECH_ON%Can it take up inventory counting, then? Cause I'm real tired of that.%SPEECH_OFF%No. Of course not. You'll never let your secret punishment go to someone else."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_82.png[/img]%SPEECH_ON%Значит, это не для боя?%SPEECH_OFF% — спрашивает один из наёмников. Вы качаете головой, и он чешет затылок.%SPEECH_ON%Но ведь они всё равно для нужд отряда?%SPEECH_OFF%Вы киваете. Наёмник на секунду поджимает губы, затем уточняет.%SPEECH_ON%И совершенно точно не для боя?%SPEECH_OFF%Не для боя.%SPEECH_ON%Совсем? То есть он будет просто слоняться туда-сюда и делать что придётся?%SPEECH_OFF%Вы объясняете, что не всякая важная роль в наёмном отряде должна быть боевой. Когда вы перечисляете, чем ещё другие могли бы помочь по хозяйству, наёмник некоторое время размышляет.%SPEECH_ON%А пересчитывать припасы он может? А то мне это уже порядком осточертело.%SPEECH_OFF%Нет. Конечно нет. Вы ни за что не уступите своё тайное наказание кому-то другому."
     }
     // FILE: mod_legends\hooks\ambitions\ambitions\named_item_set_ambition.nut
     // context: named_item_set_ambition.o.create.m.SuccessText
     {
         en = "[img]gfx/ui/events/event_82.png[/img]After weeks spent listening for rumors, buying pints of beer for decrepit old veterans, and negotiating with wheedling crones, you were able to ferret out the locations of a prestigious weapon, shield, armor and helmet. Having learned where to find the pieces, all that remained was the minor matter of defeating the various horrors and cutthroats guarding it. Now soon to be worn by the men of your company, the pieces form a set fearsome to behold. %SPEECH_ON%The man who dons this armament on the battlefield will see the fiercest enemy hobble away shaking a load down the leg of his pants!%SPEECH_OFF%%randombrother% exclaims proudly and to the laughing approval of his brothers in arms. You only hope their joy and excitement doesn't turn into envy once you announce which man will get to wear the pieces."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_82.png[/img]После недель, потраченных на расспросы о слухах, покупку кружек пива для дряхлых ветеранов и торг со сварливыми старухами, вам удалось выведать, где находятся прославленные оружие, щит, доспех и шлем. Узнав, где искать эти вещи, оставалось лишь пустяковое дело — одолеть всевозможных чудовищ и головорезов, которые их охраняли. Теперь, когда их скоро будут носить бойцы вашего отряда, эти предметы составляют по-настоящему грозный на вид комплект. %SPEECH_ON%Тот, кто наденет это вооружение на поле боя, увидит, как самый свирепый враг уковыляет, обделавшись в штаны!%SPEECH_OFF%%randombrother% гордо восклицает под одобрительный смех своих боевых товарищей. Вы лишь надеетесь, что их радость и восторг не превратятся в зависть, когда вы объявите, кому из них достанется носить эти вещи."
     }
     // FILE: mod_legends\hooks\ambitions\ambitions\ranged_mastery_ambition.nut
     // context: ranged_mastery_ambition.o.create.m.ButtonText
     {
         en = "The company lacks competent archers, limiting our tactical options.\nWe shall train three men to master bow, crossbow or sling and be deadly from afar!"
-        ru = ""
+        ru = "Отряду не хватает умелых лучников, что ограничивает наши тактические возможности.\nМы обучим трёх бойцов мастерству лука, арбалета или пращи, и они будут смертоносны на расстоянии!"
     }
     // context: ranged_mastery_ambition.o.create.m.UIText
     {
         en = "Have 3 men with the bow, sling, or crossbow mastery perk"
-        ru = ""
+        ru = "Имейте 3 бойцов с навыком мастерства лука, пращи или арбалета"
     }
     // context: ranged_mastery_ambition.o.create.m.TooltipText
     {
         en = "Have 3 men with the bow, crossbow or sling mastery perk."
-        ru = ""
+        ru = "Имейте 3 бойцов с навыком мастерства лука, арбалета или пращи."
     }
     // FILE: mod_legends\hooks\ambitions\ambitions\roster_of_12_ambition.nut
     // context: roster_of_12_ambition.o.create.m.SuccessText
     {
         en = "[img]gfx/ui/events/event_80.png[/img]Having finally gathered the coin and equipment, you manage to assemble a full complement of twelve able fighters. When next you walk down %currenttown%'s main street, the men break into a full-throated marching song. A few of the townsfolk mutter under their breath about dirty mercenaries taking over the town, but others walk alongside and shout the words with you. %SPEECH_ON%Stand tall, brothers. People can see this is a real mercenary company now, and not a handful of wandering vagabonds.%SPEECH_OFF%%highestexperience_brother% declares.%SPEECH_ON%We trade in strength, and now that our numbers have gone up, so will our price.%SPEECH_OFF%It appears %they_veteranbrother% has the right of it. You notice one particularly fat nobleman sizing up the company as if he already has a task in mind. The %companyname% are now a force to be reckoned with. Once the men have settled in for a celebratory drink, perhaps you should take another stroll through town to see if any more lucrative contracts may be available."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_80.png[/img]Собрав наконец достаточно монет и снаряжения, вы укомплектовали полный отряд из двенадцати боеспособных бойцов. Когда вы в следующий раз идёте по главной улице %currenttown%, бойцы во весь голос затягивают походную песню. Некоторые горожане ворчат себе под нос о грязных наёмниках, захвативших город, но другие шагают рядом и выкрикивают слова вместе с вами. %SPEECH_ON%Держите голову высоко, братья. Теперь люди видят, что это настоящая наёмная компания, а не горстка бродяг.%SPEECH_OFF% — заявляет %highestexperience_brother%.%SPEECH_ON%Мы торгуем силой, а раз наших стало больше, вырастет и цена.%SPEECH_OFF%Похоже, ветеран прав. Вы замечаете особенно толстого дворянина, оценивающего отряд взглядом, словно у него уже есть на примете задание. Теперь %companyname% — сила, с которой приходится считаться. Когда бойцы усядутся за праздничную выпивку, вам, пожалуй, стоит ещё раз прогуляться по городу и посмотреть, не найдётся ли контрактов повыгоднее."
     }
     // FILE: mod_legends\hooks\ambitions\ambitions\roster_of_16_ambition.nut
     // context: roster_of_16_ambition.o.create.m.SuccessText
     {
         en = "[img]gfx/ui/events/event_80.png[/img]Having finally gathered the coin and equipment, you manage to assemble a full complement of sixteen able-bodied men. When next you walk down %currenttown%'s main street, the men break into a full-throated marching song. A few of the townsfolk mutter under their breath about dirty mercenaries taking over the town, but others walk alongside and shout the words with you. %SPEECH_ON%Stand tall, brothers. People can see this is a real mercenary company now, and not a handful of rabble.%SPEECH_OFF%%highestexperience_brother% declares.%SPEECH_ON%We trade in strength, and now that our numbers have gone up, so will our price.%SPEECH_OFF%It appears %they_veteranbrother% has the right of it. You notice one particularly fat merchant sizing up the company as if he already has a task in mind. The %companyname% are now a force to be reckoned with. Once the men have settled in for a celebratory drink, perhaps you should take another stroll through town to see if any more lucrative contracts may be available."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_80.png[/img]Собрав наконец достаточно монет и снаряжения, вы укомплектовали полный отряд из шестнадцати боеспособных бойцов. Когда вы в следующий раз идёте по главной улице %currenttown%, бойцы во весь голос затягивают походную песню. Некоторые горожане ворчат себе под нос о грязных наёмниках, захватывающих город, но другие шагают рядом и выкрикивают слова вместе с вами. %SPEECH_ON%Держите голову высоко, братья. Теперь люди видят, что это настоящая наёмная компания, а не горстка сброда.%SPEECH_OFF% — заявляет %highestexperience_brother%.%SPEECH_ON%Мы торгуем силой, а раз наших стало больше, вырастет и цена.%SPEECH_OFF%Похоже, ветеран прав. Вы замечаете особенно толстого купца, оценивающего отряд взглядом, словно у него уже есть на примете задание. Теперь %companyname% — сила, с которой приходится считаться. Когда бойцы усядутся за праздничную выпивку, вам, пожалуй, стоит ещё раз прогуляться по городу и посмотреть, не найдётся ли контрактов повыгоднее."
     }
     // FILE: mod_legends\hooks\ambitions\ambitions\sergeant_ambition.nut
     // context: sergeant_ambition.o.create.m.SuccessText
@@ -18862,23 +18838,17 @@ local pairs = [
         // this.m.SuccessText = "[img]gfx/ui/events/event_64.png[/img]You were unsure at first about assigning %sergeantbrother% to this important task, for %they_sergeant% was as committed to revelry and carousing as any other %person_sergeant%. But %sergeantbrother% takes to %their_sergeant% duties with a zeal that is at first admirable, and later worrying.\n\nScoffing at dawn as the rising hour of the cowardly and infirm, %sergeantbrother% decides that everyone must start the day much earlier. %They_sergeant% runs the men through the usual sparring routines and checks their equipment for splits and wear, but to such light work %they_sergeant% adds strict rules about setting up and breaking camp, formation drills, lessons on flanking, forced marches with stones in their packs, and a detailed punishment regime for anyone who dares fall behind.\n\nWords such as \'back-breaking\', \'cruel\', \'flint-hearted\' and \'merciless\', as well as dozens of saltier epithets, ring in the air whenever %sergeantbrother% is safely out of earshot, though never when %they_sergeant% is sleeping. For the brothers have learned that %sergeantbrotherfull% never truly sleeps.";
         mode = "pattern"
         en = "[img]gfx/ui/events/event_64.png[/img]You were unsure at first about assigning %sergeantbrother% to this important task, for %they_sergeant% was as committed to revelry and carousing as any other %person_sergeant%. But %sergeantbrother% takes to %their_sergeant% duties with a zeal that is at first admirable, and later worrying.\n\nScoffing at dawn as the rising hour of the cowardly and infirm, %sergeantbrother% decides that everyone must start the day much earlier. %They_sergeant% runs the men through the usual sparring routines and checks their equipment for splits and wear, but to such light work %they_sergeant% adds strict rules about setting up and breaking camp, formation drills, lessons on flanking, forced marches with stones in their packs, and a detailed punishment regime for anyone who dares fall behind.\n\nWords such as 'back-breaking', 'cruel', 'flint-hearted' and 'merciless', as well as dozens of saltier epithets, ring in the air whenever %sergeantbrother% is safely out of earshot, though never when %they_sergeant% is sleeping. For the brothers have learned that %sergeantbrotherfull% never truly sleeps."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_64.png[/img]Сначала вы сомневались, стоит ли поручать %sergeantbrother% это важное дело: ведь он был так же падок на кутежи и попойки, как и все прочие. Но %sergeantbrother% берётся за свои обязанности с рвением, поначалу восхищающим, а после — тревожащим.\n\nОтмахиваясь от рассвета как от часа, когда встают одни трусы да немощные, %sergeantbrother% решает, что все должны начинать день гораздо раньше. Он прогоняет бойцов через обычные спарринги и проверяет их снаряжение на трещины и износ, но к такой лёгкой работе добавляет строгие правила разбивки и сворачивания лагеря, строевые упражнения, уроки обхода с фланга, форсированные марши с камнями в заплечных мешках и подробный режим наказаний для всякого, кто посмеет отстать.\n\nСлова вроде 'изнурительный', 'жестокий', 'жестокосердый' и 'беспощадный', а также десятки выражений покрепче звучат в воздухе всякий раз, когда %sergeantbrother% находится достаточно далеко, чтобы не слышать, но никогда — когда он спит. Ибо братья усвоили: %sergeantbrotherfull% никогда по-настоящему не спит."
     }
     // context: sergeant_ambition.o.onPrepareVariables._vars.push()
-    {
-        en = "sergeantbrother"
-        ru = ""
-    }
+    // en = "sergeantbrother"  // имя переменной шаблона (не отображается)
     // context: sergeant_ambition.o.onPrepareVariables._vars.push()
-    {
-        en = "sergeantbrotherfull"
-        ru = ""
-    }
+    // en = "sergeantbrotherfull"  // имя переменной шаблона (не отображается)
     // FILE: mod_legends\hooks\ambitions\ambitions\win_against_y_ambition.nut
     // context: win_against_y_ambition.o.create.m.SuccessText
     {
         en = "[img]gfx/ui/events/event_22.png[/img]After the fight, %lowesthp_brother% sits gazing at %their_lowesthp% feet, looking completely knackered, as do the others. %SPEECH_ON%That was the battle I was born to fight! Now if I die, it will be alongside the bravest and deadliest bunch of men I've ever known, and I'm proud to call them my brothers!%SPEECH_OFF%This is met with a chorus of weary assent all round.%SPEECH_ON%Peasants talk of sweat, blood and tears but the men of the %companyname% have walked through fire and prevailed!%SPEECH_OFF%Three times the men shout the company name, tired but victorious.\n\nIn the days to come you find that wherever civilized people gather, they point you out and whisper, whether in fear or admiration you do not know. Everywhere you go, word of your mighty victory has traveled the land before you."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]После боя %lowesthp_brother% сидит и смотрит на свои ноги, вымотанный вконец, как и остальные. %SPEECH_ON%Вот это был бой, для которого я родился! Если я теперь умру, то рядом с самыми храбрыми и смертоносными людьми, каких я только знал, и я горжусь тем, что могу назвать их своими братьями!%SPEECH_OFF%Это встречают усталым согласием со всех сторон.%SPEECH_ON%Крестьяне говорят о поте, крови и слезах, но бойцы из %companyname% прошли сквозь огонь и победили!%SPEECH_OFF%Трижды бойцы выкрикивают название отряда, усталые, но победоносные.\n\nВ последующие дни вы обнаруживаете, что где бы ни собирались цивилизованные люди, они указывают на вас и шепчутся — от страха или от восхищения, вы не знаете. Везде, куда вы идёте, молва о вашей могучей победе долетает до места раньше вас."
     }
     // FILE: mod_legends\hooks\config\character_names.nut
     // context: ::Const.Strings.CharacterNames
@@ -55927,531 +55897,530 @@ local pairs = [
     // context: agent_follower.o.create.m.Name
     {
         en = "Messenger's Rest"
-        ru = ""
+        ru = "Пристанище гонца"
     }
     // context: agent_follower.o.create.m.Description
     {
         en = "Through setting up a network of messengers, skilled agents can be employed to deliver information that you may find of use...after a short rest, of course."
-        ru = ""
+        ru = "Создав сеть гонцов, можно нанять умелых агентов, которые доставят сведения, что могут вам пригодиться... разумеется, после короткого отдыха."
     }
     // context: agent_follower.o.create.m.Effects
     {
         en = "Reveals available contracts and active situations in the tooltip of settlements no matter where you are"
-        ru = ""
+        ru = "Показывает доступные контракты и действующие ситуации в подсказке поселений, где бы вы ни находились"
     }
     // context: agent_follower.o.create.addRequirement()
     {
         en = "Have allied relations with a noble house or city state"
-        ru = ""
+        ru = "Имейте союзные отношения со знатным домом или городом-государством"
     }
     // context: agent_follower.o.create.addSkillRequirement()
     {
         en = "Have at least one of the following backgrounds: Eunuch, Messenger, Assassin (Southern or Northern)"
-        ru = ""
+        ru = "Имейте хотя бы одну из следующих предысторий: Евнух, Гонец, Убийца (южный или северный)"
     }
     // FILE: mod_legends\hooks\retinue\followers\alchemist_follower.nut
     // context: alchemist_follower.o.create.m.Name
     {
         en = "Alchemy Tools"
-        ru = ""
+        ru = "Алхимические инструменты"
     }
     // context: alchemist_follower.o.create.m.Description
     {
         en = "An Alchemist is knowledgeable in crafting all kinds of mysterious contraptions and concoctions from exotic ingredients when given access to taxidermist equipment, and uses less material to do so."
-        ru = ""
+        ru = "Алхимик сведущ в изготовлении всевозможных таинственных устройств и варев из экзотических ингредиентов, если у него есть доступ к снаряжению таксидермиста, и расходует при этом меньше материалов."
     }
     // context: alchemist_follower.o.create.m.Effects
     {
         en = "Has a 25% chance of not consuming any crafting component used by you"
-        ru = ""
+        ru = "Даёт 25% шанс не потратить ни один компонент, используемый вами при изготовлении"
     }
     // context: alchemist_follower.o.create.m.Effects
     {
         en = "Unlocks 'Snake Oil' recipe to earn money by crafting from various low tier components"
-        ru = ""
+        ru = "Открывает рецепт 'Змеиное масло', позволяющий зарабатывать изготовлением из различных низкоуровневых компонентов"
     }
     // context: alchemist_follower.o.create.m.Effects
     {
         en = "Allows you to refill bombs and flasks with ammunition"
-        ru = ""
+        ru = "Позволяет пополнять бомбы и колбы боеприпасами"
     }
     // context: alchemist_follower.o.create.addRequirement()
     {
         en = "Crafted 10 items"
-        ru = ""
+        ru = "Изготовлено 10 предметов"
     }
     // context: alchemist_follower.o.create.addRequirement()._r.UpdateText.Text
     {
         // this.Text = "Crafted " + ::Math.min(this.Count, ::World.Statistics.getFlags().getAsInt("ItemsCrafted")) + "/" + this.Count + " items";
         mode = "pattern"
-        en = "Crafted <::Math.min(this.Count, ::World.Statistics.getFlags().getAsInt(ItemsCrafted))>/<this.Count> items"
-        ru = ""
+        en = "Crafted <done:int>/<total:int> items"
+        ru = "Изготовлено предметов: <done>/<total>"
     }
     // context: alchemist_follower.o.create.addSkillRequirement()
     {
         en = "Have at least one of the following backgrounds: Herbalist, Taxidermist, Druid, Alchemist"
-        ru = ""
+        ru = "Имейте хотя бы одну из следующих предысторий: Травник, Таксидермист, Друид, Алхимик"
     }
     // FILE: mod_legends\hooks\retinue\followers\blacksmith_follower.nut
     // context: blacksmith_follower.o.create.m.Name
     {
         en = "Blacksmith's Tools"
-        ru = ""
+        ru = "Инструменты кузнеца"
     }
     // context: blacksmith_follower.o.create.m.Description
     {
         en = "Mercenaries are good at getting arms and armor destroyed, but not at maintaining them. Promoting someone to the Blacksmith role and buying them the needed equipment will take care of this tedious task quickly and efficiently, and can mend even equipment otherwise thought lost."
-        ru = ""
+        ru = "Наёмники хорошо умеют ломать оружие и доспехи, а вот содержать их в порядке — не очень. Если назначить кого-нибудь на роль кузнеца и купить ему нужное снаряжение, эта утомительная задача станет решаться быстро и эффективно, а починить можно будет даже то, что уже считалось безвозвратно утраченным."
     }
     // context: blacksmith_follower.o.create.m.Effects
     {
         en = "Repairs all armor, helmets, weapons and shields worn by your men even if they're broken or lost because your man died"
-        ru = ""
+        ru = "Починка всех доспехов, шлемов, оружия и щитов ваших бойцов, даже если они сломаны или утрачены из-за гибели бойца"
     }
     // context: blacksmith_follower.o.create.m.Effects
     {
         en = "Increases repair speed by 33%"
-        ru = ""
+        ru = "Повышает скорость ремонта на 33%"
     }
     // context: blacksmith_follower.o.create.addSkillRequirement()
     {
         en = "Have a mercenary who has taken the Field Repairs perk. Guaranteed on Blacksmiths, Ironmongers, and Crusaders"
-        ru = ""
+        ru = "Имейте наёмника, взявшего навык 'Полевая починка'. Гарантируется у Кузнецов, Торговцев железом и Крестоносцев"
     }
     // FILE: mod_legends\hooks\retinue\followers\bounty_hunter_follower.nut
     // context: bounty_hunter_follower.o.create.m.Name
     {
         en = "Bounty Board"
-        ru = ""
+        ru = "Доска наград"
     }
     // context: bounty_hunter_follower.o.create.m.Description
     {
         en = "A well maintained bounty board can keep everyone up to date on which heads they should be taking after a battle."
-        ru = ""
+        ru = "Хорошо содержимая доска наград помогает всем быть в курсе, какие головы стоит забрать после боя."
     }
     // context: bounty_hunter_follower.o.create.m.Effects
     {
         en = "Significantly increases the chance of encountering champions"
-        ru = ""
+        ru = "Значительно повышает шанс встретить чемпионов"
     }
     // context: bounty_hunter_follower.o.create.m.Effects
     {
         en = "Pays between 300 and 750 crowns for every champion slain"
-        ru = ""
+        ru = "Платит от 300 до 750 крон за каждого убитого чемпиона"
     }
     // context: bounty_hunter_follower.o.create.addRequirement()
     {
         en = "Have at least a named or a legendary items in your possession "
-        ru = ""
+        ru = "Имейте в своём распоряжении хотя бы один именной или легендарный предмет"
     }
     // context: bounty_hunter_follower.o.create.addSkillRequirement()
     {
         en = "Have at least one of the following backgrounds: Manhunter, Witch Hunter, Beast Slayer, Bounty Hunter"
-        ru = ""
+        ru = "Имейте хотя бы одну из следующих предысторий: Охотник за головами, Охотник на ведьм, Истребитель чудовищ, Охотник за наградой"
     }
     // FILE: mod_legends\hooks\retinue\followers\brigand_follower.nut
     // context: brigand_follower.o.create.m.Name
     {
         en = "Stolen Documents"
-        ru = ""
+        ru = "Украденные документы"
     }
     // context: brigand_follower.o.create.m.Description
     {
         en = "The nobles and merchants are sloppy with their security and their underlings are easily intimidated. A well placed bribe, brawl or a set of light fingers can keep you informed on who is taking what where."
-        ru = ""
+        ru = "Знать и купцы небрежно относятся к своей охране, а их подчинённых легко запугать. Удачно подсунутая взятка, потасовка или ловкие пальцы помогут вам всегда знать, кто что куда переправляет."
     }
     // context: brigand_follower.o.create.m.Effects
     {
         en = "Makes you see the position of some caravans at all times and even if outside your sight radius"
-        ru = ""
+        ru = "Позволяет всегда видеть положение некоторых караванов, даже за пределами вашего радиуса обзора"
     }
     // context: brigand_follower.o.create.m.Effects
     {
         en = "Allows you to see up to 3 of the most valuable items that are being transporting by caravans"
-        ru = ""
+        ru = "Позволяет видеть до 3 самых ценных предметов, которые перевозят караваны"
     }
     // context: brigand_follower.o.create.addRequirement()
     {
         en = "Raided at least 3 caravans"
-        ru = ""
+        ru = "Разграблено не менее 3 караванов"
     }
     // context: brigand_follower.o.create.addRequirement()._r.UpdateText.Text
     {
         // this.Text = "Raided " + ::Math.min(this.Count, ::World.Statistics.getFlags().getAsInt("CaravansRaided")) + "/" + this.Count + " caravans";
         mode = "pattern"
-        en = "Raided <::Math.min(this.Count, ::World.Statistics.getFlags().getAsInt(CaravansRaided))>/<this.Count> caravans"
-        ru = ""
+        en = "Raided <done:int>/<total:int> caravans"
+        ru = "Разграблено караванов: <done>/<total>"
     }
     // context: brigand_follower.o.create.addSkillRequirement()
     {
         en = "Have at least one of the following backgrounds: Raider, Barbarian, Deserter"
-        ru = ""
+        ru = "Имейте хотя бы одну из следующих предысторий: Налётчик, Варвар, Дезертир"
     }
     // FILE: mod_legends\hooks\retinue\followers\cartographer_follower.nut
     // context: cartographer_follower.o.create.m.Name
     {
         en = "Mapping Supplies"
-        ru = ""
+        ru = "Картографические принадлежности"
     }
     // context: cartographer_follower.o.create.m.Description
     {
         en = "Learning to read is a rare skill and can take some a lifetime to master. Reading maps on the other head can be a little less taxing on the average mercenary. Giving the best and brightest of the company what they need to draw could prove useful."
-        ru = ""
+        ru = "Умение читать — редкий навык, и у некоторых на то, чтобы им овладеть, уходит целая жизнь. А вот читать карты среднему наёмнику всё же несколько проще. Если дать лучшим и самым светлым головам отряда всё необходимое для рисования, это может оказаться полезным."
     }
     // context: cartographer_follower.o.create.m.Effects
     {
         en = "Pays you between 100 and 400 crowns for every location you discover on your own. The further away from civilization, the more you're paid. Legendary locations pay double."
-        ru = ""
+        ru = "Платит вам от 100 до 400 крон за каждое самостоятельно обнаруженное место. Чем дальше от цивилизации, тем больше плата. За легендарные места платят вдвое больше."
     }
     // context: cartographer_follower.o.create.addRequirement()
     {
         en = "Discovered a legendary location"
-        ru = ""
+        ru = "Обнаружено легендарное место"
     }
     // context: cartographer_follower.o.create.addSkillRequirement()
     {
         en = "Have at least one of the following backgrounds: Adventurous Noble/Lady, Noble Commander, Philosopher, Historian"
-        ru = ""
+        ru = "Имейте хотя бы одну из следующих предысторий: Дворянин-авантюрист/Искательница приключений, Знатный командир, Философ, Летописец"
     }
     // FILE: mod_legends\hooks\retinue\followers\cook_follower.nut
     // context: cook_follower.o.create.m.Name
     {
         en = "Cooking Equipment"
-        ru = ""
+        ru = "Кухонное снаряжение"
     }
     // context: cook_follower.o.create.m.Description
     {
         en = "A good warm meal goes a long way towards healing body and mind. A cook can only do so much with whatever there is to hand in the wilderness, Having the proper equipment to prepare meals makes sure that no provisions go to waste."
-        ru = ""
+        ru = "Хорошая тёплая еда немало способствует исцелению тела и души. Повар может сделать лишь немногое из того, что попадётся под руку в дикой местности. А надлежащее снаряжение для приготовления пищи гарантирует, что ни один припас не пропадёт зря."
     }
     // context: cook_follower.o.create.m.Effects
     {
         en = "Makes all provisions last 4 extra days"
-        ru = ""
+        ru = "Продлевает срок хранения всех припасов на 4 дня"
     }
     // context: cook_follower.o.create.addSkillRequirement()
     {
         en = "Have someone who's learned the Camp Cook perk. Guaranteed on Bakers, Fishwives, Cannibals and Butchers, may be rarely found on many others"
-        ru = ""
+        ru = "Имейте кого-нибудь, выучившего навык 'Походный повар'. Гарантируется у Пекарей, Торговок рыбой, Каннибалов и Мясников; изредка встречается у многих других"
     }
     // FILE: mod_legends\hooks\retinue\followers\drill_sergeant_follower.nut
     // context: drill_sergeant_follower.o.create.m.Name
     {
         en = "Training Dummies"
-        ru = ""
+        ru = "Тренировочные чучела"
     }
     // context: drill_sergeant_follower.o.create.m.Description
     {
         en = "Some are born to kill, but others need a little more encouragement and less risk to fully reach their potential, with supervision of course."
-        ru = ""
+        ru = "Некоторые рождены убивать, а другим нужно чуть больше ободрения и чуть меньше риска, чтобы полностью раскрыть свой потенциал, — разумеется, под присмотром."
     }
     // context: drill_sergeant_follower.o.create.m.Effects
     {
         en = "Makes your mercenaries gain 20% more experience if they are under level 12"
-        ru = ""
+        ru = "Наёмники получают на 20% больше опыта, пока их уровень ниже 12"
     }
     // context: drill_sergeant_follower.o.create.m.Effects
     {
         en = "Makes mercenaries in reserve never lose mood from not taking part in battles"
-        ru = ""
+        ru = "Наёмники в резерве никогда не теряют настроение из-за неучастия в боях"
     }
     // context: drill_sergeant_follower.o.create.addRequirement()
     {
         en = "Won 50 battles"
-        ru = ""
+        ru = "Выиграно 50 сражений"
     }
     // context: drill_sergeant_follower.o.create.addRequirement()._r.UpdateText.Text
     {
         // this.Text = "Won at least " + ::Math.min(this.Count, ::World.Statistics.getFlags().getAsInt("BattlesWon")) + "/" + this.Count + " battles";
         mode = "pattern"
-        en = "Won at least <::Math.min(this.Count, ::World.Statistics.getFlags().getAsInt(BattlesWon))>/<this.Count> battles"
-        ru = ""
+        en = "Won at least <done:int>/<total:int> battles"
+        ru = "Выиграно сражений: не менее <done>/<total>"
     }
     // context: drill_sergeant_follower.o.create.addSkillRequirement()
     {
         en = "Have at least one of the following backgrounds: Retired Soldier, Swordmaster, Sellsword, or Gladiator"
-        ru = ""
+        ru = "Имейте хотя бы одну из следующих предысторий: Отставной солдат, Мастер меча, Наёмник или Гладиатор"
     }
     // FILE: mod_legends\hooks\retinue\followers\lookout_follower.nut
     // context: lookout_follower.o.create.m.Name
     {
         en = "Outrider's Post"
-        ru = ""
+        ru = "Аванпост разведчика"
     }
     // context: lookout_follower.o.create.m.Description
     {
         en = "Having a quick Lookout with sharp eyes travel in advance of the company can prove invaluable in being aware of dangers and points of interests before others become aware of the company."
-        ru = ""
+        ru = "Если впереди отряда идёт зоркий и расторопный дозорный, это бесценно: об опасностях и интересных местах вы узнаете раньше, чем кто-либо ещё узнает о вашем отряде."
     }
     // context: lookout_follower.o.create.m.Effects
     {
         en = "Increases your sight radius by 25%"
-        ru = ""
+        ru = "Увеличивает радиус обзора на 25%"
     }
     // context: lookout_follower.o.create.m.Effects
     {
         en = "Reveals extended information about footprints"
-        ru = ""
+        ru = "Даёт расширенные сведения о следах"
     }
     // context: lookout_follower.o.create.addSkillRequirement()
     {
         en = "Have someone with the Lookout perk. Guaranteed on Thief, Poacher, Nomad and many others"
-        ru = ""
+        ru = "Имейте кого-нибудь с навыком 'Дозорный'. Гарантируется у Воров, Браконьеров, Кочевников и многих других"
     }
     // FILE: mod_legends\hooks\retinue\followers\minstrel_follower.nut
     // context: minstrel_follower.o.create.m.Name
     {
         en = "Minstrel's Tent"
-        ru = ""
+        ru = "Шатёр менестреля"
     }
     // context: minstrel_follower.o.create.m.Description
     {
         en = "A good song and story play a large part in creating the reputation of a company. A place to practice and reflect on these crafts will help to spread the word about your deeds to all ears - willing to hear them or not."
-        ru = ""
+        ru = "Хорошая песня и история играют большую роль в создании репутации отряда. Место, где можно упражняться в этом ремесле и размышлять о нём, поможет разнести молву о ваших деяниях до всех ушей — желающих их услышать или нет."
     }
     // context: minstrel_follower.o.create.m.Effects
     {
         en = "Makes you earn 15% more renown with every action"
-        ru = ""
+        ru = "Повышает получаемую славу за каждое действие на 15%"
     }
     // context: minstrel_follower.o.create.m.Effects
     {
         en = "Makes tavern rumors more likely to contain useful information"
-        ru = ""
+        ru = "Повышает вероятность того, что слухи в тавернах окажутся полезными"
     }
     // context: minstrel_follower.o.create.addSkillRequirement()
     {
         en = "Have someone with the Entice perk. Guaranteed on Minstrels and Troubadours"
-        ru = ""
+        ru = "Имейте кого-нибудь с навыком 'Приманить'. Гарантируется у Менестрелей и Трубадуров"
     }
     // FILE: mod_legends\hooks\retinue\followers\negotiator_follower.nut
     // context: negotiator_follower.o.create.m.Name
     {
         en = "Meeting Point"
-        ru = ""
+        ru = "Место встречи"
     }
     // context: negotiator_follower.o.create.m.Description
     {
         en = "Having a dedicated meeting place where negotiators can talk, barter and trade insults with prominent figures or their lackeys can help in finding work."
-        ru = ""
+        ru = "Наличие специального места для встреч, где переговорщики могут беседовать, торговаться и обмениваться колкостями с влиятельными особами или их прислужниками, может помочь в поиске работы."
     }
     // context: negotiator_follower.o.create.m.Effects
     {
         en = "Allows for more rounds of contract negotiations and greater payment with your potential employers before they abort, and with only a 10% chance on a hit to relations. Bad relations recover faster"
-        ru = ""
+        ru = "Позволяет провести больше раундов переговоров по контракту и выторговать более высокую плату у возможных нанимателей, прежде чем они прервут переговоры, причём отношения портятся лишь с 10% шансом. Плохие отношения восстанавливаются быстрее"
     }
     // context: negotiator_follower.o.create.addRequirement()
     {
         en = "Negotiated for the payment of contracts x times"
-        ru = ""
+        ru = "Договаривались об оплате контрактов x раз"
     }
     // context: negotiator_follower.o.create.addRequirement()._r.UpdateText.Text
     {
         // this.Text = "Negotiated for the payment of contracts " + ::Math.min(this.Count, ::World.Statistics.getFlags().getAsInt("NegotiatingTries")) + "/" + this.Count + " times (attempts only be counted after accepting the contract)";
         mode = "pattern"
-        en = "Negotiated for the payment of contracts <::Math.min(this.Count, ::World.Statistics.getFlags().getAsInt(NegotiatingTries))>/<this.Count> times (attempts only be counted after accepting the contract)"
-        ru = ""
+        en = "Negotiated for the payment of contracts <done:int>/<total:int> times (attempts only be counted after accepting the contract)"
+        ru = "Договаривались об оплате контрактов <done>/<total> раз (попытки засчитываются только после принятия контракта)"
     }
     // context: negotiator_follower.o.create.addSkillRequirement()
     {
         en = "Have someone with the Pacifist perk. Guaranteed on Widow, Inventor, Tailor and many others"
-        ru = ""
+        ru = "Имейте кого-нибудь с навыком 'Пацифист'. Гарантируется у Вдов, Изобретателей, Портных и многих других"
     }
     // FILE: mod_legends\hooks\retinue\followers\paymaster_follower.nut
     // context: paymaster_follower.o.create.m.Name
     {
         en = "Pennypincher's Tools"
-        ru = ""
+        ru = "Инструменты скряги"
     }
     // context: paymaster_follower.o.create.m.Description
     {
         en = "Few have the patience to count and fewer still the willpower to weigh and count coins as part of their contract. But the Paymaster is a figure of respect to all those around them."
-        ru = ""
+        ru = "У немногих хватает терпения считать, а уж тем более — силы воли взвешивать и пересчитывать монеты по условиям контракта. Но казначей — фигура, внушающая уважение всем окружающим."
     }
     // context: paymaster_follower.o.create.m.Effects.format()
     {
         // format("Reduces the daily wage of each man by %s%%", ((1.0 - this.m.Multiplier) * 100).tostring()),
         mode = "pattern"
-        en = "Reduces the daily wage of each man by <1.0-this.m.Multiplier*100.tostring()>%%"
-        ru = ""
+        en = "Reduces the daily wage of each man by <percent:str>%%"
+        ru = "Снижает ежедневное жалованье каждого бойца на <percent>%"
     }
     // context: paymaster_follower.o.create.m.Effects
     {
         en = "Reduces the chance of desertion by 50%"
-        ru = ""
+        ru = "Снижает шанс дезертирства на 50%"
     }
     // context: paymaster_follower.o.create.m.Effects
     {
         en = "Prevents men demanding more pay in events"
-        ru = ""
+        ru = "Не даёт бойцам требовать прибавку в событиях"
     }
     // context: paymaster_follower.o.create.addSkillRequirement()
     {
         en = "Have a mercenary who has taken the Paymaster perk. Guaranteed on Peddlers, Eunuchs and Servants"
-        ru = ""
+        ru = "Имейте наёмника, взявшего навык 'Казначей'. Гарантируется у Коробейников, Евнухов и Слуг"
     }
     // FILE: mod_legends\hooks\retinue\followers\quartermaster_follower.nut
     // context: quartermaster_follower.o.create.m.Name
     {
         en = "Ordered Inventory"
-        ru = ""
+        ru = "Упорядоченный инвентарь"
     }
     // context: quartermaster_follower.o.create.m.Description
     {
         en = "With years of experience from traveling with caravans, the Quartermaster is able to squeeze and rotate any piece of gear, luggage or armor into the perfect spot to use space as efficiently as possible."
-        ru = ""
+        ru = "За годы странствий с караванами квартирмейстер научился втискивать и разворачивать любую часть снаряжения, поклажи или брони в идеальное место, чтобы использовать пространство максимально эффективно."
     }
     // context: quartermaster_follower.o.create.m.Effects
     {
         en = "Increases the amount of you can carry of ammunition by 100, medical supplies and tools by 50"
-        ru = ""
+        ru = "Увеличивает переносимый запас боеприпасов на 100, медицинских припасов и инструментов — на 50"
     }
     // context: quartermaster_follower.o.create.m.Effects
     {
         en = "Increases stash size by 27"
-        ru = ""
+        ru = "Увеличивает размер тайника на 27"
     }
     // context: quartermaster_follower.o.create.addSkillRequirement()
     {
         en = "Have someone with the Skillful Stacking perk. Guaranteed on Vagabonds, Millers, Donkeys and many others"
-        ru = ""
+        ru = "Имейте кого-нибудь с навыком 'Умелая укладка'. Гарантируется у Бродяг, Мельников, Ослов и многих других"
     }
     // FILE: mod_legends\hooks\retinue\followers\recruiter_follower.nut
     // context: recruiter_follower.o.create.m.Name
     {
         en = "Pre-filled Contracts"
-        ru = ""
+        ru = "Заполненные контракты"
     }
     // context: recruiter_follower.o.create.m.Description
     {
         en = "The deviousness of a pre-filled contract that needs a single signature can make the labours of arguing about pay a thing of the past. Just simply sign on the line and you are ready to go! Just don't let them read the small print."
-        ru = ""
+        ru = "Коварство заранее заполненного контракта, которому нужна всего одна подпись, способно превратить препирательства о плате в дело прошлого. Просто поставьте подпись на строке — и вы готовы отправляться! Главное — не позволяйте им читать мелкий шрифт."
     }
     // context: recruiter_follower.o.create.m.Effects
     {
         en = "Makes you pay 10% less up front for hiring new men, and 50% less for tryouts"
-        ru = ""
+        ru = "Позволяет платить на 10% меньше при найме новых людей и на 50% меньше за проверку"
     }
     // context: recruiter_follower.o.create.m.Effects
     {
         en = "Makes between 2 and 4 additional men available to recruit in every settlement"
-        ru = ""
+        ru = "В каждом поселении становится доступно для найма на 2-4 человека больше"
     }
     // context: recruiter_follower.o.create.addSkillRequirement()
     {
         en = "Have a mercenary who has taken the Inspiring Presence perk. Guaranteed on Cultists, Pimps, Retired Soldiers and many others."
-        ru = ""
+        ru = "Есть наёмник, выбравший навык 'Воодушевляющее присутствие'. Гарантированно у культистов, сводников, отставных солдат и многих других."
     }
     // FILE: mod_legends\hooks\retinue\followers\scavenger_follower.nut
     // context: scavenger_follower.o.create.m.Name
     {
         en = "Scavenger's Cart"
-        ru = ""
+        ru = "Телега мусорщика"
     }
     // context: scavenger_follower.o.create.m.Description
     {
         en = "While mundane, the act of taking everything not nailed down after a battle can save a lot of money later down the road. Comes with pliars to open deathgrips."
-        ru = ""
+        ru = "Пусть это и прозаично, но привычка утаскивать после боя всё, что плохо лежит, может позже сберечь немало денег. В комплекте — клещи, чтобы разжимать мёртвую хватку."
     }
     // context: scavenger_follower.o.create.m.Effects
     {
         en = "Recovers a part of all ammo you use during battle"
-        ru = ""
+        ru = "Возвращает часть боеприпасов, использованных вами в бою"
     }
     // context: scavenger_follower.o.create.m.Effects
     {
         en = "Recovers tools and supplies from every armor destroyed by you during battle"
-        ru = ""
+        ru = "Возвращает инструменты и припасы с каждого доспеха, уничтоженного вами в бою"
     }
     // context: scavenger_follower.o.create.addSkillRequirement()
     {
         en = "Have at least one of the following backgrounds: Beggar, Cripple, Refugee, Indebted"
-        ru = ""
+        ru = "Есть хотя бы одна из предысторий: Нищий, Калека, Беженец, Должник"
     }
     // FILE: mod_legends\hooks\retinue\followers\scout_follower.nut
     // context: scout_follower.o.create.m.Name
     {
         en = "Watcher's Totem"
-        ru = ""
+        ru = "Тотем наблюдателя"
     }
     // context: scout_follower.o.create.m.Description
     {
         en = "The people of the woods and hinterlands swear that the presence of this totem grants good fortune to those around it, somehow preventing sickness and accidents as long as it is in the camp. Sounds like farking nonsense but if it keeps them happy..."
-        ru = ""
+        ru = "Лесные жители и обитатели глуши клянутся, что присутствие этого тотема приносит удачу всем вокруг и каким-то образом предотвращает болезни и несчастные случаи, пока он стоит в лагере. Звучит как полнейшая чушь, но если так они остаются довольны..."
     }
     // context: scout_follower.o.create.m.Effects
     {
         en = "Reduces the movement penalty of difficult terrain by 15%"
-        ru = ""
+        ru = "Снижает штраф к передвижению по труднопроходимой местности на 15%"
     }
     // context: scout_follower.o.create.m.Effects
     {
         en = "Prevents sickness and accidents due to terrain"
-        ru = ""
+        ru = "Предотвращает болезни и несчастные случаи, вызванные местностью"
     }
     // context: scout_follower.o.create.addSkillRequirement()
     {
         en = "Have at least one of the following backgrounds: Wildman/Wildwoman, Hunter, Lumberjack, Ranger, Master Archer"
-        ru = ""
+        ru = "Есть хотя бы одна из предысторий: Дикарь/Дикарка, Охотник, Лесоруб, Рейнджер, Мастер-лучник"
     }
     // FILE: mod_legends\hooks\retinue\followers\surgeon_follower.nut
     // context: surgeon_follower.o.create.m.Name
     {
         en = "Triage Table"
-        ru = ""
+        ru = "Сортировочный стол"
     }
     // context: surgeon_follower.o.create.m.Description
     {
         en = "Having an area set up and ready to treat the worst injuries could be the hair between life and death for the company. Maybe even yourself...one day."
-        ru = ""
+        ru = "Оборудованное место, готовое принять самые тяжёлые раны, может стать для отряда тем волоском, что отделяет жизнь от смерти. Возможно, однажды — даже для вас..."
     }
     // context: surgeon_follower.o.create.m.Effects
     {
         en = "Makes every man without a permanent injury guaranteed to survive an otherwise fatal blow"
-        ru = ""
+        ru = "Гарантирует, что каждый боец без постоянной травмы выживет после смертельного удара"
     }
     // context: surgeon_follower.o.create.m.Effects
     {
         en = "Makes every injury take one less day to heal"
-        ru = ""
+        ru = "Сокращает срок заживления каждой травмы на один день"
     }
     // context: surgeon_follower.o.create.addSkillRequirement()
     {
         en = "Have someone with the Field Triage perk. Guaranteed on Monks and Nuns"
-        ru = ""
+        ru = "Есть кто-то с навыком 'Полевая сортировка'. Гарантированно у монахов и монахинь"
     }
     // FILE: mod_legends\hooks\retinue\followers\trader_follower.nut
     // context: trader_follower.o.create.m.Name
     {
         en = "Secure Chests"
-        ru = ""
+        ru = "Надёжные сундуки"
     }
     // context: trader_follower.o.create.m.Description
     {
         en = "While not common, some companies have special goods stashed away to tell on the road to travelers. These goods are always kept in the most fortified chests the company has to offer, to prevent prying fingers from outside and inside the camp."
-        ru = ""
+        ru = "Хоть это и не частое дело, некоторые отряды возят с собой особые товары, чтобы продавать их в пути путникам. Такие товары всегда хранятся в самых надёжных сундуках, какие только может позволить себе отряд, чтобы уберечь их от любопытных пальцев как снаружи, так и внутри лагеря."
     }
     // context: trader_follower.o.create.m.Effects
     {
         en = "Increases the amount of trade goods for sale by 1 for each location that produces them, like salt near salt mines, allowing you to trade at higher volumes"
-        ru = ""
+        ru = "Увеличивает количество торговых товаров в продаже на 1 за каждое место, где их производят, например соль у соляных шахт, что позволяет торговать в больших объёмах"
     }
     // context: trader_follower.o.create.addRequirement()
     {
         en = "Sold 25 trade goods"
-        ru = ""
+        ru = "Продано 25 торговых товаров"
     }
     // context: trader_follower.o.create.addRequirement()._r.UpdateText.Text
     {
-        // this.Text = "Sold " + ::Math.min(this.Count, ::World.Statistics.getFlags().getAsInt("TradeGoodsSold")) + "/" + this.Count + " trade goods";
         mode = "pattern"
-        en = "Sold <::Math.min(this.Count, ::World.Statistics.getFlags().getAsInt(TradeGoodsSold))>/<this.Count> trade goods"
-        ru = ""
+        en = "Sold <sold:int>/<total:int> trade goods"
+        ru = "Продано <sold>/<total> торговых товаров"
     }
     // context: trader_follower.o.create.addSkillRequirement()
     {
         en = "Have at least one of the following backgrounds: Caravan Hand, Peddler, Trader, Donkey"
-        ru = ""
+        ru = "Есть хотя бы одна из предысторий: Караванщик, Коробейник, Торговец, Осёл"
     }
     // FILE: mod_legends\hooks\retinue\retinue_manager.nut
     // context: retinue_manager.o.getCurrentFollowersForUI.ret[i].ID
@@ -70542,131 +70511,127 @@ local pairs = [
     // context: legend_allied_city_states_ambition.create.m.ButtonText
     {
         en = "We shall earn the trust of a southern city state and become their ally. Surely they will\nshare the fruits of their well-stocked armories with good friends."
-        ru = ""
+        ru = "Мы завоюем доверие южного города-государства и станем его союзником. Уж они-то наверняка\nподелятся богатствами своих туго набитых арсеналов с добрыми друзьями."
     }
     // context: legend_allied_city_states_ambition.create.m.RewardTooltip
     {
         en = "You'll be awarded equipment unique to the city state with which you ally"
-        ru = ""
+        ru = "В награду вы получите снаряжение, уникальное для города-государства, с которым заключите союз"
     }
     // context: legend_allied_city_states_ambition.create.m.UIText
     {
         en = "Get to 'Allied' relations with a southern city state"
-        ru = ""
+        ru = "Достичь отношений 'Союз' с южным городом-государством"
     }
     // context: legend_allied_city_states_ambition.create.m.TooltipText
     {
         en = "Increase the relation with any city state to 'Allied' by fulfilling contracts given by members of the faction. Failing contracts or betraying their trust will lower your relations."
-        ru = ""
+        ru = "Повышайте отношения с любым городом-государством до 'Союза', выполняя контракты его представителей. Проваленные контракты или предательство их доверия ухудшат отношения."
     }
     // context: legend_allied_city_states_ambition.create.m.SuccessText
     {
         en = "[img]gfx/ui/events/event_163.png[/img]The southern city states truly dwarf the wealth of the north, and are not afraid to show it. It had been a long, hard road to get their attention, but now you have you can expect much greater riches from %citystate% than the nobles could ever muster!"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_163.png[/img]Южные города-государства поистине затмевают богатство Севера и не боятся этого показывать. Привлечь их внимание было долго и трудно, но теперь вы можете рассчитывать на куда большие богатства от %citystate%, чем когда-либо могли бы предложить дворяне!"
     }
     // context: legend_allied_city_states_ambition.create.m.SuccessButtonText
     {
         en = "Excellent."
-        ru = ""
+        ru = "Превосходно."
     }
     // context: legend_allied_city_states_ambition.onPrepareVariables._vars.push()
-    {
-        en = "citystate"
-        ru = ""
-    }
+    // en = "citystate"  // имя переменной шаблона
     // FILE: scripts\ambitions\ambitions\legend_have_all_camp_activities_ambition.nut
     // context: legend_have_all_camp_activities_ambition.create.m.ButtonText
     {
         en = "We need to enhance our camping skills. Visit the local towns and learn what you can."
-        ru = ""
+        ru = "Нам нужно подтянуть лагерные навыки. Заглядывайте в местные города и учитесь всему, чему сможете."
     }
     // context: legend_have_all_camp_activities_ambition.create.m.UIText
     {
         en = "Learn all camping skills"
-        ru = ""
+        ru = "Освоить все лагерные навыки"
     }
     // context: legend_have_all_camp_activities_ambition.create.m.TooltipText
     {
         en = "Discover all camping skills. Visit settlements across the lands to find buildings that perform the required skills. Having learned all camp skills, you will be able to sustain and maintain the company for longer periods without having to visit settlements."
-        ru = ""
+        ru = "Откройте все лагерные навыки. Посещайте поселения по всем землям, чтобы найти здания, где можно обучиться нужным навыкам. Когда вы освоите все лагерные навыки, то сможете дольше содержать и снабжать отряд, не заглядывая в поселения."
     }
     // context: legend_have_all_camp_activities_ambition.create.m.SuccessText
     {
         en = "[img]gfx/ui/events/event_80.png[/img]Having finally learned all the skills required to properly run your company while camped, you feel confident that you will be able to venture further into the wilderness and keep the company running smoothly."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_80.png[/img]Теперь, когда вы наконец освоили все навыки, нужные для того, чтобы как следует управляться с отрядом в лагере, вы чувствуете уверенность, что сможете забираться дальше в дикие земли и без сбоев вести дела отряда."
     }
     // context: legend_have_all_camp_activities_ambition.create.m.SuccessButtonText
     {
         en = "Lets go camping!"
-        ru = ""
+        ru = "Пора разбивать лагерь!"
     }
     // context: legend_have_all_camp_activities_ambition.getTooltipText.ret
     {
-        // local ret = this.m.TooltipText + "\n\nSkills we still need to learn.\n";
         mode = "pattern"
-        en = "<this.m.TooltipText>\n\nSkills we still need to learn.\n"
-        ru = ""
+        en = "<tooltip:str>\n\nSkills we still need to learn.\n"
+        ru = "<tooltip>\n\nНавыки, которые нам ещё предстоит освоить.\n"
     }
     // context: legend_have_all_camp_activities_ambition.getTooltipText
     {
         en = "\n- Crafting"
-        ru = ""
+        ru = "\n- Ремесло"
     }
     // context: legend_have_all_camp_activities_ambition.getTooltipText
     {
         en = "\n- Fletching"
-        ru = ""
+        ru = "\n- Изготовление боеприпасов"
     }
     // context: legend_have_all_camp_activities_ambition.getTooltipText
     {
         en = "\n- Gathering"
-        ru = ""
+        ru = "\n- Сбор"
     }
     // context: legend_have_all_camp_activities_ambition.getTooltipText
     {
         en = "\n- Cooking"
-        ru = ""
+        ru = "\n- Готовка"
     }
     // context: legend_have_all_camp_activities_ambition.getTooltipText
     {
         en = "\n- Patrolling"
-        ru = ""
+        ru = "\n- Патрулирование"
     }
     // context: legend_have_all_camp_activities_ambition.getTooltipText
     {
         en = "\n- Scrapping"
-        ru = ""
+        ru = "\n- Разборка"
     }
     // context: legend_have_all_camp_activities_ambition.getTooltipText
     {
         en = "\n- Training"
-        ru = ""
+        ru = "\n- Тренировка"
     }
     // FILE: scripts\ambitions\ambitions\legend_roster_of_6_ambition.nut
     // context: legend_roster_of_6_ambition.create.m.ButtonText
     {
         en = "We shall get the company strength back to a half dozen men! It will make us\na formidable force again and will allow us to take on more profitable work."
-        ru = ""
+        ru = "Вернём отряду былую численность — полдюжины бойцов! Это снова превратит нас\nв грозную силу и позволит браться за более выгодные дела."
     }
     // context: legend_roster_of_6_ambition.create.m.UIText
     {
         en = "Have a roster of at least 6 men"
-        ru = ""
+        ru = "В отряде не менее 6 бойцов"
     }
     // context: legend_roster_of_6_ambition.create.m.TooltipText
     {
         en = "Hire enough men to have a crew roster of at least 6 men. Visit settlements across the lands to find recruits that suit your needs. Having a fuller roster will allow you to take on more dangerous and better paying contracts."
-        ru = ""
+        ru = "Наймите достаточно людей, чтобы в отряде было не менее 6 бойцов. Посещайте поселения по всем землям в поисках подходящих новобранцев. Чем полнее состав, тем более опасные и выгодные контракты вы сможете брать."
     }
     // context: legend_roster_of_6_ambition.create.m.SuccessText
     {
         en = "[img]gfx/ui/events/event_80.png[/img]Having finally gathered the coin and equipment, you manage to assemble a full complement of six able fighters. When next you walk down %currenttown%'s main street, the men break into a full-throated marching song. A few of the townsfolk mutter under their breath about dirty mercenaries taking over the town, but others walk alongside and shout the words with you. %SPEECH_ON%Stand tall, brothers. People can see this is a real mercenary company now, and not a handful of wandering vagabonds.%SPEECH_OFF%%highestexperience_brother% declares.%SPEECH_ON%We trade in strength, and now that our numbers have gone up, so will our price.%SPEECH_OFF%It appears %they_veteranbrother% has the right of it. You notice one particularly fat nobleman sizing up the company as if he already has a task in mind. The %companyname% are now a more formidable force. Once the men have settled in for a celebratory drink, perhaps you should take another stroll through town to see if any more lucrative contracts may be available."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_80.png[/img]Собрав наконец достаточно монет и снаряжения, вам удаётся собрать полный отряд из шести умелых бойцов. Когда вы в следующий раз идёте по главной улице %currenttown%, люди затягивают строевую песню во весь голос. Несколько горожан ворчат себе под нос о грязных наёмниках, захвативших город, но другие шагают рядом и выкрикивают слова вместе с вами. %SPEECH_ON%Расправьте плечи, братья. Теперь всякий видит: мы настоящий наёмный отряд, а не горстка бродяг.%SPEECH_OFF% — заявляет %highestexperience_brother%. %SPEECH_ON%Мы торгуем силой, и раз уж наших стало больше, цена тоже вырастет.%SPEECH_OFF%Похоже, он прав. Вы замечаете одного особенно толстого дворянина, который оценивает отряд взглядом, словно уже придумал для вас дело. Теперь %companyname% — куда более грозная сила. Когда бойцы усядутся за праздничные кружки, пожалуй, стоит ещё раз пройтись по городу и посмотреть, не найдётся ли контрактов повыгоднее."
     }
     // context: legend_roster_of_6_ambition.create.m.SuccessButtonText
     {
         en = "We're getting there."
-        ru = ""
+        ru = "Мы на верном пути."
     }
     // FILE: scripts\arena\compositions\legend_barbarians_high_arena_composition.nut
     // context: legend_barbarians_high_arena_composition.create.m.DisplayText
@@ -74527,17 +74492,17 @@ local pairs = [
     // context: _legend_tips_encounter.create.m.Name
     {
         en = "Tips"
-        ru = ""
+        ru = "Советы"
     }
     // context: _legend_tips_encounter.createScreens.text
     {
         en = "Here are some tips for you:"
-        ru = ""
+        ru = "Вот вам несколько советов:"
     }
     // context: _legend_tips_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "Nice"
-        ru = ""
+        ru = "Отлично"
     }
     // FILE: scripts\encounters\camp\legend_belly_dancer_dances_encounter.nut
     // context: legend_belly_dancer_dances_encounter.createScreens.m.Screens.push().ID
@@ -74545,205 +74510,198 @@ local pairs = [
     // context: legend_belly_dancer_dances_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_39.png[/img]Sitting around the campfire with the rest of the company, your thoughts almost melt with the licking flames as you stare into the heap of glowing logs and bramble. Much of the company is equally transfixed as a quiet contemplation enthralls them to the flame and the thoughts of recent days. Suddenly, a shadow sucks you out of your trance and you look up to see %belly_dancer%, the company belly dancer circling the flame, foot sweeping the ground between the company and the object of their focus. By design perhaps, most of the company has turned their focus to the southern woman, who with delicate yet deliberate movements is clearing a circle around the fire, kicking loose stones and outstretched legs to form a clear patch of earth. Sufficiently intrigued, the company obliges, pulling back and making space for the mysterious singer-dancer.\n\nHer stage now cleared and a suitably receptive audience acquired, the belly dancer begins her show, leading with a low chant and a slow, rhythmic dance. She methodically circles the flame, casting shadows that creep onto and past each member of the company as her chant becomes a gentle song you can't understand, although it stirs a sense of loss and longing within you. After a few moments of this, you think the belly dancer is almost done, but a sudden explosion in energy dispels such thoughts: her gentle circling of the flame has erupted into movements you can only describe as leaps as she repeatedly clears the flame in single, graceful movements. The awe of the company is clear- equal part impressed by her musical cadence and concerned that one wrong step would plunge her into the flames. As though playing into the fears of her crowd, %belly_dancer% edges closer to the flame, twirling and spinning in such elegant twists that she appeared as one with the flame itself, bursting forth from it to plaster shadows across the company, now thoroughly rapt by her dangerous and haunting performance. \n\nJust as you thought the dancer had in fact become the very flames she courted, a sudden wave of dust cakes the flame and tempers the raging storm within. A single movement signalled both the end of her dance and the flame's dominant presence before the company. With a simple bow and smile, the resplendent dancer thanks you for the company, and wishes everyone a good night. The crackling of the now subdued flame captures the mood well, with much of the company slack-jawed at the touching performance they just witnessed. Some take it as a good cue to leave for sleep, others remain by the fire, stunned into a new contemplation. Beside them, embers crack, and the fire begins to whisper back to life."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_39.png[/img]Сидя у костра вместе с остальным отрядом, вы вглядываетесь в груду светящихся поленьев и хвороста, и мысли ваши почти плавятся в языках пламени. Большая часть отряда тоже словно заворожена: тихие раздумья уносят их к огню и думам о минувших днях. Внезапно тень вырывает вас из забытья, и, подняв взгляд, вы видите %belly_dancer% — танцовщицу живота из отряда, — которая кружит вокруг костра, заметая ногой землю между бойцами и тем, на чём они сосредоточили взгляд. Возможно, намеренно, но почти все уже смотрят на южную женщину, которая изящными и в то же время решительными движениями расчищает круг у огня, откидывая в стороны камни и вытянутые ноги, чтобы освободить ровный клочок земли. Заинтригованный отряд поддаётся ей — люди отодвигаются и дают место таинственной певице и танцовщице.\n\nТеперь, когда сцена расчищена и достаточно восприимчивые зрители собраны, танцовщица начинает представление: сначала тихий распев, затем медленный ритмичный танец. Она размеренно обходит костёр, отбрасывая тени, что наползают на каждого бойца и скользят мимо, а её распев превращается в нежную песню, слов которой вы не понимаете, хотя она будит в вас чувство утраты и тоски. Через несколько мгновений вам кажется, что танцовщица почти закончила, но внезапный всплеск энергии развеивает эти мысли: её плавный обход костра взрывается движениями, которые можно назвать только прыжками, — она снова и снова перелетает через пламя одним изящным движением. Восхищение отряда очевидно: все разом пленены её музыкальным ритмом и встревожены тем, что один неверный шаг мог бы бросить её в огонь. Словно играя на страхах своих зрителей, %belly_dancer% подбирается ближе к пламени, кружась и вращаясь в столь изящных поворотах, что кажется единой с самим огнём, вырываясь из него и расстилая тени по всему отряду, теперь целиком захваченному её опасным и чарующим представлением. \n\nНо вот вы уже думаете, что танцовщица и впрямь стала тем самым пламенем, с которым играла, как внезапная волна пыли накрывает огонь и усмиряет бушующую внутри бурю. Одно движение знаменует и конец её танца, и торжество пламени перед отрядом. С простым поклоном и улыбкой сияющая танцовщица благодарит вас за компанию и желает всем доброй ночи. Потрескивание теперь усмиренного огня точно передаёт настроение: многие в отряде сидят с разинутым ртом, потрясённые только что увиденным трогательным представлением. Кто-то решает, что пора идти спать, другие остаются у костра, оглушённые новыми мыслями. Рядом с ними трещат угли, и огонь начинает снова шептать, оживая."
     }
     // context: legend_belly_dancer_dances_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "I'm sure I could dance like that, back in my day..."
-        ru = ""
+        ru = "В мои годы и не такое выделывали..."
     }
     // context: legend_belly_dancer_dances_encounter.createScreens.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Pleased by her impressive performance for the company."
-        ru = ""
+        ru = "В восторге от её впечатляющего выступления для отряда."
     }
     // context: legend_belly_dancer_dances_encounter.createScreens.m.Screens.push().start.entry.::Legends.EventList.changeMood()
     {
         en = "Amazed by the belly dancer's mesmerising performance!"
-        ru = ""
+        ru = "Потрясён гипнотическим выступлением танцовщицы живота!"
     }
     // FILE: scripts\encounters\camp\legend_bros_cure_traumatized_encounter.nut
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Title
     {
         en = "In camp..."
-        ru = ""
+        ru = "В лагере..."
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_12.png[/img]{%traumatized% is hesitant in combat with a violent outburst each time someone points it out. It's quickly becoming impossible to talk to %them_traumatized% without walking on eggshells. | Feet always pointing towards the exit and a weak point in the shield wall, %traumatized% is becoming a liability in a fight. | The sellswords pretend not to hear, but %traumatized% is often found quietly sobbing in a far off corner in camp. Daily life becoming a burden for the damaged mercenary. | %traumatized% can barely hold a weapon, the shakes appearing each time %their_traumatized% sword arm needs to strike. Your mercenaries quickly fill the gaps, but you can tell they're becoming annoyed. | Skipping meals and waning physically, %traumatized% is a shell of the %person_traumatized% %they_traumatized% used to be.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_12.png[/img]{%traumatized% робеет в бою и каждый раз взрывается яростью, стоит кому-то указать на это. Разговаривать с %traumatized% становится всё труднее — приходится буквально ходить на цыпочках. | Носки всегда развёрнуты к выходу, а в стене щитов — брешь: %traumatized% становится обузой в бою. | Наёмники делают вид, что ничего не слышат, но %traumatized% часто застают в дальнем углу лагеря за тихими рыданиями. Повседневность стала тяжким бременем для надломленной души. | %traumatized% едва может держать оружие: руки начинают дрожать всякий раз, когда нужно нанести удар мечом. Ваши наёмники быстро затыкают бреши, но вы видите, что это начинает их раздражать. | Пропуская трапезы и угасая телом, %traumatized% — лишь тень прежнего себя.}"
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "There is nothing I could do for %them_traumatized%"
-        ru = ""
+        ru = "Я ничем не могу помочь."
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().start.Options.push().Text
     {
         en = "%drunkard%, I need you to fix this issue."
-        ru = ""
+        ru = "%drunkard%, разберись с этой проблемой."
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().start.Options.push().getResult
-    {
-        en = "Drunkard"
-        ru = ""
-    }
+    // en = "Drunkard"  // идентификатор результата выбора (не отображается)
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().start.Options.push().Text
     {
         en = "%monk%, talk to %them_traumatized%."
-        ru = ""
+        ru = "%monk%, поговори с этим бойцом."
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().start.Options.push().Text
     {
         en = "Care to share some of that inner peace, %dervish%?"
-        ru = ""
+        ru = "Не поделишься ли частичкой своего внутреннего покоя, %dervish%?"
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_23.png[/img]The drunkard gives a thumbs up, then with a sheepish smile aproaches %traumatized% to plant a firm arm over %their_traumatized%'s shoulder. %traumatized% looks assaulted by the slurring and the friendliness, but also has nowhere to run. %They_traumatized% gives you a pleading look before being dragged away.\n\nYou hear little of them for days. What you do notice is that %traumatized% seems always drunk now. Not just drunk — utterly wasted, shadowing %drunkard%'s every step like a confused apprentice."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_23.png[/img]Пьянчуга показывает большой палец, затем с виноватой улыбкой подходит к %traumatized% и решительно кладёт руку на плечо. На лице %traumatized% читается ошарашенность от пьяного бормотания и такого дружелюбия, но бежать некуда. Бедолага бросает на вас умоляющий взгляд, прежде чем его утаскивают прочь.\n\nНесколько дней вы почти ничего о них не слышите. Замечаете вы только одно: %traumatized% теперь, похоже, не просыхает. И не просто пьянствует — напивается до полной отключки, шагая за %drunkard% след в след, словно потерянный ученик."
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "{Great, there's more of them. | I wonder what'll happen when the ale runs dry.}"
-        ru = ""
+        ru = "{Отлично, теперь их стало больше. | Интересно, что будет, когда эль закончится.}"
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().start._event.m.Drunkard.improveMood()
     {
         en = "Got a new drinking buddy"
-        ru = ""
+        ru = "Появился новый собутыльник"
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_40.png[/img]You leave to tend to your tasks while the holy %person_monk% talks to %traumatized%. When you return to check on them the camp fire is already ablaze and the two are deep in conversation. Well more like a monologue because it's just %monk% listening with sympathy and fear. The crackle of the fire masks the whispered words while %person_monk%'s tired eyes keep intently on the victim. Your curiosity almost gets the better of you and you want to listen in, but ultimately decide it's better to not interfere. Over the next few days %traumatized% is looking chipper, a spring to their step that was there before the incident. On the other hand the holy %person_monk% seems drained and devoid of life. It's almost as if the positions are exchanged."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_40.png[/img]Вы уходите по своим делам, а священнослужитель тем временем беседует с %traumatized%. Когда вы возвращаетесь проверить, как они, костёр в лагере уже вовсю пылает, а оба погружены в разговор. Впрочем, скорее в монолог, потому что %monk% лишь слушает с сочувствием и страхом. Треск огня заглушает произносимые шёпотом слова, а усталые глаза священнослужителя неотрывно смотрят на жертву. Любопытство едва не берёт верх, и вам хочется подслушать, но в конце концов вы решаете не вмешиваться. В следующие дни на лице %traumatized% появляется бодрость, а в походке — та же пружинистость, что была до происшествия. Зато священнослужитель кажется опустошённым и безжизненным. Словно они поменялись местами."
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "The old gods still offer guidance, but at what price?"
-        ru = ""
+        ru = "Старые боги всё ещё наставляют нас, но какой ценой?"
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().start._event.m.Traumatized.improveMood()
     {
         en = "Is no longer traumatized"
-        ru = ""
+        ru = "Больше не страдает от травмы"
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().start._event.m.Monk.worsenMood()
     {
         en = "Has heard terrible things and left with shaken faith"
-        ru = ""
+        ru = "После услышанных ужасов вера пошатнулась"
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().start.List.push().text
     {
-        // text = _event.m.Monk.getName() + " is afraid"
         mode = "pattern"
-        en = "<_event.m.Monk.getName()> is afraid"
-        ru = ""
+        en = "<monk:str> is afraid"
+        ru = "<monk> напуган"
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_40.png[/img]The Dervish aproaches the broken %person_traumatized% and the two spend some time talking. From a distance the conversation is difficult, %traumatized% constantly looking for a way out. But then %they_traumatized% stops %themselves_traumatized% and looks %dervish% dead in the eyes hearing something that you can't make out from this distance.\n\nThe next day as you exit your quarters you see the two sitting crosslegged on the ground with closed eyes. The day after you see them practicing a foreign dance. And as the days pass you see %traumatized%, not looking normal or happy, but rather content, but also found begging around camp, despite %their_traumatized%'s wages. Furious you aproach the Dervish for answers.%SPEECH_ON%%They_traumatized% has taken a vow of austerity to achieve salvation. It is a necessary sacrifice.%SPEECH_OFF%You ask how much money do they have to beg to achieve this salvation and the southerner just shrugs."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_40.png[/img]Дервиш подходит к %traumatized%, и они некоторое время беседуют. Издалека разговор даётся тяжело: %traumatized% то и дело ищет способ улизнуть. Но потом %traumatized% внезапно замирает и смотрит прямо в глаза %dervish% — так, словно слышит нечто, чего вам с такого расстояния не разобрать.\n\nНа следующий день, выходя из своих покоев, вы видите, как оба сидят на земле со скрещёнными ногами и закрытыми глазами. Ещё через день — как они разучивают чужеземный танец. А с течением дней вы замечаете, что на лице %traumatized% нет ни привычной угрюмости, ни радости — только умиротворение, и при этом %traumatized% то и дело просит милостыню по лагерю, несмотря на жалованье. В ярости вы подходите к дервишу за объяснениями.%SPEECH_ON%Этот боец дал обет аскезы ради спасения. Это необходимая жертва.%SPEECH_OFF%Вы спрашиваете, сколько же денег нужно выпросить ради такого спасения, и южанин лишь пожимает плечами."
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "I wonder what they teach them in that desert."
-        ru = ""
+        ru = "Интересно, чему их учат в этой пустыне."
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().start.dude.getBackground().m.RawDescription
     {
         en = "%name% has taken a vow of austerity and become a beggar willingly."
-        ru = ""
+        ru = "%name% даёт обет аскезы и добровольно становится нищим."
     }
     // context: legend_bros_cure_traumatized_encounter.onPrepareVariables._vars.push()
-    {
-        en = "monk"
-        ru = ""
-    }
+    // en = "monk"  // имя переменной шаблона
     // context: legend_bros_cure_traumatized_encounter.onPrepareVariables._vars.push()
     // en = "traumatized"  // внутренний ключ
     // FILE: scripts\encounters\camp\legend_ironmonger_offends_blacksmith_encounter.nut
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_82.png[/img]{The singing of an anvil's steel within camp is nothing new, but its sudden stop, followed by shouting and sounds of a commotion steals your attention away from your maps and ledgers. Joined together like a fine piece of chain mail, %blacksmith% and %ironmonger% grapple and struggle amidst the camp's makeshift smithy. A few ineffective jabs and the occasional good hook later, %blacksmith% leaves %their_blacksmith% quarry in the dirt and lurches to %their_blacksmith% feet in such an awkward movement you half expect them to crash back down. A tinge of shame makes itself known as they notice you and the rest of the company judging their handiwork.%SPEECH_ON%They - %they_ironmonger% - look at what they've done, captain!%SPEECH_OFF%They gesture to the now thoroughly wrecked workshop: anvil overturned, equipment strewn across the floor, bags of tools now empty and strewn about this corpse of a smithy. It's apparently only the latter which concerns %blacksmith%, as they limply grab and thrust a bag before the company, seemingly pleading to the impromptu court before them. They stammer: %SPEECH_ON%These were full not even an hour ago! This, this BUTCHER has broken tongs, shredded steel, dented hammers, and for what? I've had one of those pliers for years!%SPEECH_OFF%. You cast your eyes to the littered remains of metal strewn across the floor, in %blacksmith%'s defence, you cant tell the remains apart, whether they used to belong to tong or chisel. Spitting and rising with a groan, %ironmonger% defends the metal massacre around %them_ironmonger%. %SPEECH_ON%You had already written these pieces off as junk! You didn't listen when I told you there were viable pieces in here, just insisted they'd make scrap and slag. But look, look at what your stubbornness couldn't see-%SPEECH_OFF%They invite the crowd to look upon the assortment of gear they'd mended. Indeed, you remember recording some of these items as nothing more than mangled junk when you first acquired them- now they looked sturdy enough to save a life, and sharp enough to take one. The company's apparent bewilderment at the state of the armaments swings some of the men in the ironmonger's favour, and %blacksmith% looks as though they're ready to begin their fight anew before %ironmonger% continues. %SPEECH_ON%Your tools are made to be used, you old fool. Not hoarded like some dragon of old.%SPEECH_OFF%Murmurs amongst the company, and eventual eyes upon you force your hand as the final judge of this bizarre tool trial.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_82.png[/img]{Звон стали по наковальне в лагере — дело привычное, но его внезапная тишина, сменившаяся криками и шумом потасовки, отвлекает вас от карт и приходных книг. Сцепившись, словно звенья доброй кольчуги, %blacksmith% и %ironmonger% борются и возятся посреди лагерной кузницы. После нескольких неуклюжих тычков и пары метких ударов %blacksmith% вбивает противника в землю и поднимается на ноги таким неловким рывком, что вы уже готовы увидеть, как тот снова рухнет. Тень стыда мелькает на лице, когда он замечает, что вы и весь остальной отряд оцениваете плоды его трудов.%SPEECH_ON%Он — посмотрите, что он натворил, капитан!%SPEECH_OFF%Он указывает на разгромленную мастерскую: наковальня перевёрнута, снаряжение разбросано по полу, сумки с инструментами пусты и валяются среди этого трупа кузницы. Похоже, %blacksmith% тревожит только последнее: он вяло хватает сумку и суёт её под нос отряду, словно взывая к импровизированному суду. Он запинается: %SPEECH_ON%Ещё час назад они были полны! Этот... этот МЯСНИК сломал клещи, искромсал сталь, помял молотки — и ради чего? Одни из этих щипцов служили мне годами!%SPEECH_OFF%Вы переводите взгляд на разбросанные по полу обломки металла, и, честно говоря, в защиту %blacksmith%: не разобрать, где тут были клещи, а где долото. Сплюнув и поднимаясь с кряхтением, %ironmonger% защищает учинённую вокруг себя резню металла.%SPEECH_ON%Ты сам уже списал эти обломки в металлолом! Ты и слушать не стал, когда я говорил, что среди них есть годные детали, — твердил только, что из них выйдет лишь скрап и шлак. А теперь посмотри, посмотри, чего не видело твоё упрямство...%SPEECH_OFF%Он приглашает толпу взглянуть на разложенное по местам снаряжение, которое он починил. И впрямь: вы вспоминаете, что при первой покупке записали часть этих вещей как безнадёжный хлам — теперь же они выглядят достаточно крепкими, чтобы спасти жизнь, и достаточно острыми, чтобы её отнять. Явное изумление отряда видом оружия склоняет некоторых бойцов на сторону торговца железом, и %blacksmith%, кажется, уже готов снова броситься в драку, но тут %ironmonger% продолжает.%SPEECH_ON%Инструменты затем и делают, чтобы ими пользовались, старый ты дурак. А не копили, как какой-нибудь дракон из древних сказок.%SPEECH_OFF%Ропот в рядах отряда и наконец обращённые к вам взгляды вынуждают вас вынести окончательный приговор этому странному суду над инструментами.}"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Our blacksmith is right, your overzealous use of our tools has gone too far."
-        ru = ""
+        ru = "Наш кузнец прав: твоё чрезмерное рвение в использовании наших инструментов зашло слишком далеко."
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "The ironmonger's method may be messy, but the results speak for themself."
-        ru = ""
+        ru = "Метод торговца железом, может, и грязен, но результаты говорят сами за себя."
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Clean up this mess, both of you! And let me hear no more of this nonsense!"
-        ru = ""
+        ru = "Оба быстро уберите этот бардак! И чтобы я больше не слышал этой чуши!"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_82.png[/img]{While the pieces are impressive, and you cant help but respect the tenacity of the company ironmonger, the barren tool stores speak for themself. Such excessive use of the company's limited resources is negligent and only puts needless strain on the company coffers. You wonder out loud if it would be fair to have %ironmonger% pay for the destroyed tools, but figure they have paid enough in blood and bruised ego before the others. You order the two clean themselves up, and the ironmonger's restored equipment properly catalogued and added to the wagon. After all - steel is steel.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_82.png[/img]{Хоть изготовленные детали и впечатляют, и вы невольно проникаетесь уважением к упорству торговца железом, пустые кладовые с инструментами говорят сами за себя. Столь чрезмерное расходование ограниченных ресурсов отряда — преступная небрежность, лишь напрасно обременяющая казну. Вы вслух размышляете, справедливо ли будет заставить %ironmonger% заплатить за испорченные инструменты, но решаете, что он уже сполна заплатил кровью и уязвлённой гордостью перед остальными. Вы приказываете обоим привести себя в порядок, а восстановленное снаряжение торговца железом — как следует описать и погрузить в обоз. В конце концов, сталь есть сталь.}"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "{They really put the hammer to %ironmonger%'s anvil...}"
-        ru = ""
+        ru = "{Знатно же молот прошёлся по наковальне %ironmonger%...}"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Was supported in their fight with the ironmonger"
-        ru = ""
+        ru = "Капитан поддержал его в стычке с торговцем железом"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Was beaten and humiliated in front of the company"
-        ru = ""
+        ru = "Побои и унижение на глазах у отряда"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_82.png[/img]{The company ironmonger has a point, and by admiring a piece of their restored work, you make your favour known. Tools are but a means to an end of keeping the company ready for action; if %ironmonger% can see what the trained blacksmith cannot, then perhaps it's better to have them look over more of our stores. %blacksmith% protests, but your word is final, and you order %them_blacksmith% to clean up the mess left in the wake of their fight. The rest of the company disperses, and you can almost see a spring in %ironmonger%'s step, although that might just be a fresh limp.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_82.png[/img]{У торговца железом есть резон, и, с восхищением разглядывая одну из восстановленных вещей, вы ясно даёте понять, на чьей вы стороне. Инструменты — лишь средство поддерживать отряд в боевой готовности; если %ironmonger% видит то, чего не видит обученный кузнец, то, возможно, стоит поручить ему осмотреть и остальные наши запасы. %blacksmith% протестует, но ваше слово — закон, и вы приказываете убрать беспорядок, оставшийся после драки. Остальные расходятся, и в походке %ironmonger% почти заметна прыть, хотя, может быть, это просто свежая хромота.}"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "The old make way for the new…"
-        ru = ""
+        ru = "Старое уступает место новому…"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Was humiliated in their fight with the ironmonger"
-        ru = ""
+        ru = "Унижение в стычке с торговцем железом"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Was supported in their fight against the blacksmith"
-        ru = ""
+        ru = "Капитан поддержал его в стычке с кузнецом"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_82.png[/img]{Such a display of hotheadedness and waste puts us all at risk, and you cannot stand for it. You make your disappointment in both parties known, and demand they clean up the battlefield they made of the camp workshop. The company's tools are not to be used so brazenly, and the ironmonger is not to be treated as an anvil for the blacksmith's wrath. While an uneasy peace has been restored, the scowls and muttered curses reiterate that no one won this day; though they may be angry for a while, you trust that such a repeat of today's drama is unlikely. With an exasperated sigh, you return to your ledgers to record the newly repaired armaments and the loss of several good tools.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_82.png[/img]{Подобное проявление горячности и расточительства ставит под удар всех нас, и вы не можете этого терпеть. Вы открыто выказываете недовольство обеими сторонами и требуете, чтобы они разобрали поле боя, в которое превратили лагерную мастерскую. Инструментами отряда нельзя пользоваться столь нагло, а торговца железом негоже превращать в наковальню для гнева кузнеца. Хоть и восстановился шаткий мир, хмурые взгляды и пробурённые проклятия ясно говорят: победителей сегодня нет. Пусть злость ещё поутихнет, вы уверены, что повторение сегодняшнего представления маловероятно. С раздражённым вздохом вы возвращаетесь к приходным книгам, чтобы записать вновь починенное оружие и пропажу нескольких добрых инструментов.}"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Who would have thought smiths could have such animosity for their peers?"
-        ru = ""
+        ru = "Кто бы мог подумать, что кузнецы могут так ненавидеть друг друга?"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.createScreens.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Unsatisfied with the captain's decision"
-        ru = ""
+        ru = "Недовольство решением капитана"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.repairItems._screen.List.push().text.::format()
     {
         // text = ::format("You spend [color=" + ::Const.UI.Color.NegativeEventValue + "]%d[/color] Tools and Supplies", toolsSpent)
         mode = "pattern"
-        en = "<::format(You spend [color= + ::Const.UI.Color.NegativeEventValue + ]%d[/color] Tools and Supplies, toolsSpent)>"
-        ru = ""
+        en = "You spend [color=<color:word>]<amount:int>[/color] Tools and Supplies"
+        ru = "Вы тратите [color=<color>]<amount>[/color] инструментов и припасов"
     }
     // context: legend_ironmonger_offends_blacksmith_encounter.onPrepareVariables._vars.push()
     // en = "blacksmith"  // внутренний ключ
@@ -74753,78 +74711,73 @@ local pairs = [
     // context: legend_killer_scares_noble_encounter.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_33.png[/img]Leaving your tent, you spy %noble% making a poor attempt of hiding by the wagon. You meet %their_noble% gaze and are about to call out to %them_noble%, when %they_noble% gasps, spins on %their_noble% heels, and bolts. Amused at the sight, you hardly hear %killer% approach until %they_killer%'s firmly clasped %their_killer% hand on your shoulder.%SPEECH_ON%%They're_noble% an imaginative sort, that one.%SPEECH_OFF%%They_killer% gestures, the blue-blooded mercenary now a scrambling mess, slipping on a patch of mud in some vain attempt to flee.%SPEECH_ON%Has it in %their_noble% head I'm some dangerous assassin' out to get them { as revenge for some misdeed in %their_noble% past. | as part of some long contract for one noble house or other. }%SPEECH_OFF%You detect the faintest smirk slipping through the careful facade before %they_killer% continues.%SPEECH_ON%But I'm not, captain, don't you worry. I kill on your word only, but it doesn't hurt to keep up one's professional reputation amongst the highborn, does it?%SPEECH_OFF%You shrug and tell %them_killer% not to scare the noble too bad. %SPEECH_ON%Of course, captain.%SPEECH_OFF%%They_killer% pats your shoulder again as %they_killer% follows the fresh and frantic footsteps of a %person_noble% marked.%SPEECH_ON%Come here, little rabbit.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_33.png[/img]Выйдя из шатра, вы замечаете %noble%, который пытается — и не слишком удачно — спрятаться у обоза. Вы встречаетесь с ним взглядом и уже собираетесь окликнуть, как он судорожно вздыхает, разворачивается на каблуках и бросается прочь. Забавляясь зрелищем, вы почти не замечаете, как к вам подходит %killer%, пока на вашем плече не смыкается твёрдая рука.%SPEECH_ON%С выдумкой у него всё в порядке, у этого голубой крови.%SPEECH_OFF%Следует жест в сторону наёмника благородной крови, который теперь в панике мечется, поскальзываясь на грязной луже в тщетной попытке убежать.%SPEECH_ON%Он вбил себе в голову, что я какой-то опасный убийца, который охотится за ним { в отместку за некий проступок из его прошлого. | по условиям долгого контракта для того или иного знатного дома. }%SPEECH_OFF%Вы замечаете, как сквозь тщательно выстроенную маску проскальзывает едва заметная усмешка, и %killer% продолжает:%SPEECH_ON%Но это не так, капитан, не волнуйтесь. Я убиваю только по вашему слову, а поддерживать профессиональную репутацию среди высокородных лишним не бывает, верно?%SPEECH_OFF%Вы пожимаете плечами и просите не слишком пугать дворянина. %SPEECH_ON%Разумеется, капитан.%SPEECH_OFF%Ещё одна хлопота по плечу — и %killer% устремляется по свежим отчаянным следам меченого дворянина.%SPEECH_ON%Иди сюда, маленький зайчик.%SPEECH_OFF%"
     }
     // context: legend_killer_scares_noble_encounter.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "{Enjoy yourself, I guess | I'm glad they're getting along}"
-        ru = ""
+        ru = "{Развлекайся, что ли | Рад, что они нашли общий язык}"
     }
     // context: legend_killer_scares_noble_encounter.::inherit().createScreens.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Scared noble"
-        ru = ""
+        ru = "Напугал дворянина"
     }
     // context: legend_killer_scares_noble_encounter.::inherit().createScreens.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
-        // this.List.push(::Legends.EventList.changeMood(_event.m.Noble, -0.5, "Was scared by " + _event.m.Killer.getName()));
         mode = "pattern"
-        en = "Was scared by <_event.m.Killer.getName()>"
-        ru = ""
+        en = "Was scared by <killer:str>"
+        ru = "Напуган убийцей: <killer>"
     }
     // context: legend_killer_scares_noble_encounter.::inherit().createScreens.m.Screens.push().start.List.push().text
     {
-        // text = _event.m.Noble.getName() + " is afraid"
         mode = "pattern"
-        en = "<_event.m.Noble.getName()> is afraid"
-        ru = ""
+        en = "<noble:str> is afraid"
+        ru = "<noble> напуган"
     }
     // context: legend_killer_scares_noble_encounter.::inherit().onPrepareVariables._vars.push()
-    {
-        en = "killer"
-        ru = ""
-    }
+    // en = "killer"  // имя переменной шаблона
     // FILE: scripts\encounters\camp\legend_monk_admires_dervish_encounter.nut
     // context: legend_monk_admires_dervish_encounter.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_80.png[/img]{As you move through camp, you notice the resident holy %person_monk% and the southern ascetic sat together away from the rest of the company, their legs crossed and open palms resting on their laps. The northern %person_monk% is studying the dervish's posture and expression as though it was one of %their_monk% many holy tomes, scribbling mental notes whilst trying to emulate %their_dervish% peer's technique. %SPEECH_ON%I don't know how %they_dervish% does it, captain.%SPEECH_OFF% %monk% whispers. %SPEECH_ON%I've been watching this ritual of %their_dervish% for a while now, and it's completely unlike anything from my monastery's archives.%SPEECH_OFF% %monk% squirms uncomfortably, as though %they_monk%'re sat on an ant hill or thorn bush. Across from %them_monk%, the statue of a %person_dervish% sat stoic yet firm, eyes and ears gently sealed against the increasing disturbance across from %them_dervish%, while a fist sized spider creeps its way up %their_dervish% leg.\n\nWith a grimace, %monk% stumbles to %their_monk% feet and backs away, dusting their legs down of loose earth and twigs, but no spindly stowaways, much to %their_monk% apparent relief. %They_monk% approaches you, clearly impressed by the dervish's resolve. %SPEECH_ON%Every day, captain. Every day %they_dervish% does this, for hours at a time. I've seen %them_dervish% do it in rain and snow, in blistering heat and, uh, crippling cold. If %they_dervish% can withstand such torments in the name of %their_dervish% Gilder, then surely I can suffer what the Gods have deigned necessary for me to endure.%SPEECH_OFF%You nod, though suspect there's something much more personal at play you could never truly understand. With a faint smile and hopeful strut, %they_monk% returns to camp, %their_monk% day a little brighter.\n\nAs you glance back at the dervish deep in trance, the spider clambers across %their_dervish% face, then crawls out of view onto %their_dervish% back.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_80.png[/img]{Проходя по лагерю, вы замечаете здешнего святого служителя и южного аскета, сидящих вместе в стороне от остального отряда: ноги скрещены, раскрытые ладони покоятся на коленях. Святой служитель с севера изучает позу и выражение лица дервиша так, словно перед ним один из многих священных томов, делая мысленные заметки и пытаясь повторить технику соседа. %SPEECH_ON%Не понимаю, как у него это получается, капитан.%SPEECH_OFF% шепчет %monk%. %SPEECH_ON%Я уже давно наблюдаю за этим его обрядом, и он совершенно не похож ни на что из архивов моего монастыря.%SPEECH_OFF% %monk% ёрзает, словно сидит на муравейнике или в колючем кусте. А напротив — точно каменное изваяние — неподвижно и стоически сидит дервиш; глаза и уши мягко затворены от растущего смятения по другую сторону, а паук размером с кулак ползёт вверх по его ноге.\n\nС гримасой %monk% вскакивает на ноги и отступает, отряхивая с них комья земли и веточки — к великому облегчению, без длинноногих пассажиров. %monk% подходит к вам, явно под впечатлением от стойкости дервиша. %SPEECH_ON%Каждый день, капитан. Каждый день он делает это часами. Я видел, как он проделывает это под дождём и снегом, в палящую жару и, э-э, в лютый холод. Если он может выдержать такие мучения во имя своего Златоликого, то уж мне-то под силу вытерпеть то, что боги сочли нужным для меня испытать.%SPEECH_OFF%Вы киваете, хотя подозреваете, что здесь замешано нечто куда более личное, чего вам никогда не понять. С робкой улыбкой и исполненной надежды поступью %monk% возвращается в лагерь, и день словно становится чуть светлее.\n\nОглянувшись на погружённого в транс дервиша, вы видите, как паук переползает через его лицо и скрывается из виду на его спине.}"
     }
     // context: legend_monk_admires_dervish_encounter.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "A stronger man than I, that's for sure."
-        ru = ""
+        ru = "Сильнее меня, это уж точно."
     }
     // context: legend_monk_admires_dervish_encounter.::inherit().createScreens.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Is pleased to be a paragon for others!"
-        ru = ""
+        ru = "Приятно быть примером для других!"
     }
     // context: legend_monk_admires_dervish_encounter.::inherit().createScreens.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Was inspired by the dervish's iron will!"
-        ru = ""
+        ru = "Железная воля дервиша вдохновила!"
     }
     // FILE: scripts\encounters\camp\legend_nomad_remembers_past_encounter.nut
     // context: legend_nomad_remembers_past_encounter.::inherit().createScreens.m.Screens.push().Title
     {
         en = "Amongst the sands..."
-        ru = ""
+        ru = "Среди песков..."
     }
     // context: legend_nomad_remembers_past_encounter.::inherit().createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_157.png[/img]{As you begin to strike camp, you notice %nomad% kneeling in the sand a ways off into the endless expanse of the desert. Approaching %them_nomad%, you see they're carefully stacking rocks atop each other, building a small yet formidably constructed cairn of sand and stone. Sensing your presence, %nomad% speaks, ever fixed on their golden monument.%SPEECH_ON%I killed my first man here, captain. Well, not far from here.%SPEECH_OFF%You look around but see only a never-ending sea of gleaming sands, hardly a notable feature or striking landmark to be made from the immensity of the desert. You figure you could live a lifetime here and be unable to recognise this spot from another, but know the nomads have spent countless lifetimes here mastering these lands, so trust %nomad%'s intuition. Looking back, you see %nomad% has completed their cairn, tearing a piece of fabric from their person to sign it.%SPEECH_ON%A group from the city tracked us, manhunters and muladis in tow otherwise they'd have been swallowed by the sands trying to find us. They attacked in the night whilst most of us slept or hunted. I was young enough to be amongst those at the camp when it happened, what feels like a lifetime ago…%SPEECH_OFF%They begin on another cairn, this one packed with malice and frustration. It almost crumbles twice before they continue.%SPEECH_ON%A conscript, barely older than myself found me, blood on their spear, hatred in his eyes. The fight was messy and slow, but by the time it was done, my tribe burned. Either scattered to the wind, slain, or carried off in chains to serve a cruel debt to the Gilder. I ran.%SPEECH_OFF%They finish the second cairn and rise to their feet. In a measured movement, they sweep the second cairn back into the sands it rose from leaving only their first cairn standing, fabric slowly dancing in the desert breeze. In their hand they hold a fistful of sand which they kiss and then pocket under their newly torn cloak.%SPEECH_ON%But they didn't get us all, captain. They didn't get me.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_157.png[/img]{Начиная сворачивать лагерь, вы замечаете, что %nomad% стоит на коленях в песке поодаль, в бескрайних просторах пустыни. Подойдя ближе, вы видите, как %nomad% бережно складывает камни один на другой, возводя небольшую, но на удивление крепкую пирамиду из песка и камня. Почувствовав ваше присутствие, %nomad% говорит, не сводя глаз с золотистого памятника.%SPEECH_ON%Здесь я убил своего первого человека, капитан. Ну, недалеко отсюда.%SPEECH_OFF%Вы оглядываетесь, но видите лишь бесконечное море сверкающего песка — в этой пустыне не найти ни приметной черты, ни яркого ориентира. Вы понимаете, что могли бы прожить здесь всю жизнь и всё равно не отличили бы это место от любого другого, но знаете, что кочевники веками осваивали эти земли, и доверяете этому чутью. Обернувшись, вы видите, что пирамида готова, а %nomad% отрывает от одежды кусок ткани, чтобы отметить её.%SPEECH_ON%Группа из города шла по нашему следу — с охотниками за головами и мулади, иначе пески проглотили бы их, пока они нас искали. Они напали ночью, когда почти все мы спали или были на охоте. Я был достаточно молод, чтобы оказаться в лагере, когда это случилось, — кажется, целую жизнь назад…%SPEECH_OFF%%nomad% берётся за вторую пирамиду, на этот раз полную злобы и досады. Она почти рассыпается дважды, прежде чем %nomad% продолжает.%SPEECH_ON%Призывник, едва старше меня, нашёл меня — кровь на копье, ненависть в глазах. Бой был грязным и долгим, но к его концу моё племя горело. Кого-то развеяло по ветру, кого-то убили, кого-то угнали в цепях отрабатывать жестокий долг перед Златоликим. Я бежал.%SPEECH_OFF%%nomad% заканчивает вторую пирамиду и поднимается на ноги. Размеренным движением %nomad% сметает её обратно в песок, из которого она возникла, оставляя стоять только первую, чья ткань медленно танцует на пустынном ветру. В руке %nomad% держит горсть песка, целует её, а затем прячет в карман под только что надорванным плащом.%SPEECH_ON%Но всех нас взять не смогли, капитан. Меня не смогли.%SPEECH_OFF%}"
     }
     // context: legend_nomad_remembers_past_encounter.::inherit().createScreens.m.Screens.push().Options.Text
     {
         en = "How much sand do you keep in those pockets?"
-        ru = ""
+        ru = "Сколько песка ты держишь в этих карманах?"
     }
     // context: legend_nomad_remembers_past_encounter.::inherit().createScreens.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Reflected on %their_nomad% survival against the city states"
-        ru = ""
+        ru = "Размышления о том, как удалось уцелеть в борьбе с городами-государствами"
     }
     // context: legend_nomad_remembers_past_encounter.::inherit().onPrepareVariables._vars.push()
     // en = "nomad"  // внутренний ключ
@@ -74832,198 +74785,189 @@ local pairs = [
     // context: legend_recruitment_druid_camp_encounter.createScreens.m.Screens.push().Title
     {
         en = "The forest burns..."
-        ru = ""
+        ru = "Лес горит..."
     }
     // context: legend_recruitment_druid_camp_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_forest_burns.png[/img]{From a distance, you see a great blaze, the size of a small mountain, over a section of the old woods. You reckon it's perhaps a little under an hour's trek, but you feel oddly compelled to pay tribute to the death of something that has spanned so many centuries.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_forest_burns.png[/img]{Издалека вы видите огромное пламя размером с небольшую гору, бушующее над частью старого леса. Вы прикидываете, что до него чуть меньше часа пути, но почему-то чувствуете странное влечение отдать дань уважения гибели того, что существовало столько столетий.}"
     }
     // context: legend_recruitment_druid_camp_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Let us pay our respects."
-        ru = ""
+        ru = "Отдадим дань уважения."
     }
     // context: legend_recruitment_druid_camp_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "A frivolous whim, nothing more."
-        ru = ""
+        ru = "Пустая прихоть, не более того."
     }
     // context: legend_recruitment_druid_camp_encounter.createScreens.m.Screens.push().Title
     {
         en = "Paying Respects"
-        ru = ""
+        ru = "Дань уважения"
     }
     // context: legend_recruitment_druid_camp_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]{The flames are truly blinding. So blinding you barely can see the spectre approaching from a small copse of not-yet-burned wood. The spectre lowers %their_druid% hood, revealing an ashen face slick with tears. In a croaky voice, as if unused to the difficulty of the task, the %person_druid% speaks. %SPEECH_ON%More witnesses to my failure.%SPEECH_OFF% You frown, and ask if the inferno is %their_druid% fault. The sentence is hardly finished before a snap of vines lurch towards you before falling drunkenly to the ground. A poor display of magic, but still a display. Drawing your sword, you approach the mysterious figure. %SPEECH_ON%I started this?! How dare you, you... you-%SPEECH_OFF% The witch collapses and begins to heave %their_druid% stomach onto the ground. Having finished, %they_druid% rises into a kneeling position and stare at the flames. %SPEECH_ON%I am a druid. For generations, we have protected this sacred wood. Until me. A band of raiders were passing through, trying to hide from pursuers, and demanded I conceal them. When I refused, they torched my cabin. One thing led to another...%SPEECH_OFF%%They_druid% gives a weak gesture towards the conflagration before you. %SPEECH_ON%I have failed the cause of centuries. All but a trickle of my magic has deserted me, the space it once resided now nigh consumed by irrational, all-consuming hate. I am nothing now. I have a request, warrior with steel. Kill me. Let me be one with the forest I have so grossly failed, one final time.%SPEECH_OFF% You shake your head slowly. This is a broken soul before you. Frankly, you're not sure if %they_druid% won't just kill %themselves_druid% right here and now. Perhaps a druid could be useful to a mercenary company? Or perhaps it would be better to leave someone so well attuned to nature to take their calling up once again.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]{Пламя поистине слепит. До того слепит, что вы едва различаете призрак, приближающийся из небольшой рощицы ещё не тронутых огнём деревьев. Призрак опускает капюшон, открывая пепельно-серое лицо, мокрое от слёз. Хриплым голосом, словно отвыкшим от такого усилия, друид начинает говорить. %SPEECH_ON%Ещё свидетели моего провала.%SPEECH_OFF% Вы хмуритесь и спрашиваете, не по вине ли друида случился этот пожар. Не успеваете вы договорить, как с треском взметнувшиеся лозы бросаются к вам, но пьяно оседают на землю. Жалкая демонстрация магии, но всё же демонстрация. Обнажив меч, вы приближаетесь к загадочной фигуре. %SPEECH_ON%Я это начал?! Как ты смеешь, ты... ты...%SPEECH_OFF% Друид падает и начинает извергать содержимое желудка на землю. Закончив, он поднимается на колени и смотрит на пламя. %SPEECH_ON%Я друид. Поколениями мы охраняли этот священный лес. Пока не пришёл я. Через эти места проходила шайка налётчиков, пытавшаяся укрыться от преследователей, и потребовала спрятать их. Когда я отказался, они подожгли мою хижину. Одно цепляло другое...%SPEECH_OFF% Друид делает слабый жест в сторону бушующего перед вами пожарища. %SPEECH_ON%Я предал дело многих веков. От моей магии осталась лишь жалкая струйка, а место, где она прежде обитала, почти целиком поглотила иррациональная, всепоглощающая ненависть. Теперь я ничто. У меня к тебе просьба, воин со сталью. Убей меня. Позволь мне в последний раз стать единым с лесом, которому я так чудовищно изменил.%SPEECH_OFF% Вы медленно качаете головой. Перед вами сломленная душа. Честно говоря, вы не уверены, что друид не покончит с собой прямо здесь и сейчас. Быть может, друид пригодился бы наёмному отряду? Или, возможно, лучше оставить того, кто так тонко чувствует природу, вновь вернуться к своему призванию.}"
     }
     // context: legend_recruitment_druid_camp_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "How would you like to turn that hate into something useful?"
-        ru = ""
+        ru = "Как насчёт того, чтобы обратить эту ненависть во что-то полезное?"
     }
     // context: legend_recruitment_druid_camp_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Forests can regrow. You will regain your stewardship in time."
-        ru = ""
+        ru = "Леса могут возродиться. Со временем ты вновь обретёшь своё попечительство."
     }
     // FILE: scripts\encounters\camp\legend_vala_crafts_staff_encounter.nut
     // context: legend_vala_crafts_staff_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_vala_recruitment.png[/img]{The sounds of a heated argument draw you from your tent. You step outside to see %vala% rummaging through the inventory, frantically looking for something, while %randombrother% and %randombrother2% try to talk her out of it.%SPEECH_ON%Ye, daft witch! I spent hours organizing these!%SPEECH_OFF%%vala% doesn't even look their way and keeps at her task, while the two watch helplessly, clearly afraid of the wisewoman's growing powers. You shake your head and begin to step forward to interfere, just as the vala finally pulls a gnarled staff from the mess. You decide to remain in the shadows a while longer as she plants the staff into the earth and retrieves a runestone from her tunic. You feel your curiosity swelling as she works on securing the stone to the staff's tip. Suddenly, she turns her head towards you.%SPEECH_ON%Is it nice to creep up on a lady in the dark, captain?%SPEECH_OFF%She smiles and you walk out of the shadows, slightly embarrassed, even though you are sure you have made nary a sound. She shifts her focus back to the staff and starts chanting. Slowly, the dead wood sprouts and elongates, taking hold of the gemstone. The staff shifts like wet, unnatural flesh and you find your hand grasping your sword's handle firmly. \n\n The movement ends as abruptly as it had began, the roots twisting and coiling one last time until it looks as if the stone had always been a part of the weapon. It looks like it is not yet done, however. %Their_vala% eyes roll back, exposing only the whites, but even in her trance, you cannot help but be impressed by the practiced grace of an artisan spinning an invisible thread.\n\nAt least a minute passes in tense silence, your men watching the proceedings intently, when finally Vala's eyes return to normal and she exhales, clearly exhausted. Where the gnarled roots once twisted, the staff is now long and slender, etched with an ornate, pulsating pattern. It hums with latent power as %vala% shifts it in her grip. After a moment, she speaks.%SPEECH_ON%It is done. The enchantment is complete. You cannot sell this, captain. You simply can't.%SPEECH_OFF%You nod and turn around, feeling her gaze lingering on your back as you walk to your tent.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_vala_recruitment.png[/img]{Звуки жаркого спора выводят вас из шатра. Вы выходите наружу и видите, как %vala% роется в припасах и обозе, лихорадочно что-то разыскивая, а %randombrother% и %randombrother2% пытаются её от этого отговорить.%SPEECH_ON%Да, безумная ведьма! Я часами всё это раскладывал!%SPEECH_OFF%%vala% даже не смотрит в их сторону и продолжает своё дело, а оба беспомощно наблюдают, явно побаиваясь растущей силы ведуньи. Вы качаете головой и уже собираетесь вмешаться, как вдруг вёльва наконец вытаскивает из груды вещей корявый посох. Вы решаете ещё немного остаться в тени, пока она втыкает посох в землю и достаёт из-под туники рунный камень. Вы чувствуете, как растёт любопытство, пока она укрепляет камень на конце посоха. Внезапно она поворачивает голову в вашу сторону.%SPEECH_ON%Приятно подкрадываться к даме в темноте, капитан?%SPEECH_OFF%Она улыбается, и вы выходите из тени, слегка смущаясь, хоть и уверены, что не издали ни звука. Она вновь переводит взгляд на посох и начинает напевать. Мёртвое дерево медленно пускает побеги и вытягивается, обхватывая самоцвет. Посох меняется, словно влажная противоестественная плоть, и вы ловите себя на том, что крепко сжимаете рукоять меча. \n\n Движение обрывается так же внезапно, как и началось: корни в последний раз скручиваются и переплетаются, пока не начинает казаться, что камень всегда был частью оружия. Но, похоже, это ещё не всё. Глаза вёльвы закатываются, оставляя только белки, и даже в этом трансе вас не может не поразить выверенная грация мастерицы, прядущей невидимую нить.\n\nВ напряжённой тишине проходит по меньшей мере минута — ваши люди пристально наблюдают за происходящим, — и наконец взгляд вёльвы становится прежним, а она выдыхает, явно вымотанная. Там, где прежде вились узловатые корни, посох теперь долог и строен, украшен затейливым пульсирующим узором. Он гудит скрытой силой, пока %vala% перехватывает его в руке. Спустя мгновение она говорит.%SPEECH_ON%Готово. Чары завершены. Вы не можете это продать, капитан. Просто не можете.%SPEECH_OFF%Вы киваете и поворачиваетесь, чувствуя, как её взгляд сверлит вам спину, пока вы идёте к шатру.}"
     }
     // context: legend_vala_crafts_staff_encounter.createScreens.m.Screens.push().start.item.m.Name
     {
-        // item.m.Name = _event.m.Vala.getNameOnly() + "\'s " + item.m.Name;
         mode = "pattern"
-        en = "<_event.m.Vala.getNameOnly()>'s <item.m.Name>"
-        ru = ""
+        en = "<vala:str>'s <item:str>"
+        ru = "<item:t> (<vala>)"
     }
     // context: legend_vala_crafts_staff_encounter.createScreens.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Forged a staff of legend"
-        ru = ""
+        ru = "Выковала посох легенды"
     }
     // context: legend_vala_crafts_staff_encounter.createScreens.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Witnessed a miracle"
-        ru = ""
+        ru = "Стал свидетелем чуда"
     }
     // context: legend_vala_crafts_staff_encounter.onPrepareVariables._vars.push()
     // en = "vala"  // внутренний ключ
     // FILE: scripts\encounters\encounter.nut
     // context: encounter.buildText.vars
-    {
-        en = "settlement"
-        ru = ""
-    }
+    // en = "settlement"  // имя переменной шаблона
     // FILE: scripts\encounters\events\legend_arena_tournament_encounter.nut
     // context: legend_arena_tournament_encounter.createScreens.m.Screens.push().Title
     {
         en = "Strolling around the city..."
-        ru = ""
+        ru = "Прогулка по городу..."
     }
     // context: legend_arena_tournament_encounter.createScreens.m.Screens.push().Text
     {
         en = "{[img]gfx/ui/events/event_97.png[/img]A couple of children dash across your path, one holding up a toy shield, the other staking into it with a very real pitchfork. You grab the farm equipment and yank it away to which the child cries out that they're only having fun. The older of the two explains that they're merely excited for the coming gladiator tournament. They say that %town% is hosting a series of arena matches and the reward is something big. Very interesting. Using the pitchfork, you scoot the children off the road and then hurl the tool to the other side. | [img]gfx/ui/events/event_97.png[/img]You find two boys trying to wrangle a dog into a net. The dog playfully jukes left to right, but eventually they ensnare it. The mutt, almost immediately resigned to its fate, lays down. You think they'll butcher and eat the animal, but the boys merely let it go to start the game again. When asked, they explain that some gladiators in %town% use nets in combat. But more interestingly, they also state a large series of gladiator games are going on and that apparently there's a big prize for the winner of it. | [img]gfx/ui/events/event_92.png[/img]A messenger wearing buskin boots comes down the road and throws you a scroll and breathlessly sprints by all in the span of seconds. You unfurl the paper to find an announcement: %town% is hosting a tournament of gladiator games. The winner of a series of combats will earn a prize, alongside adoration and fame, of course. | [img]gfx/ui/events/event_34.png[/img]You find a man squatting beside the road. He's half-naked and, judging by the here-and-there state of his clothes, he did not undress himself. He explains that he was traveling to %town% to partake in the gladiator games, but a group of rogues robbed him. Not interested in his woes, you inquire about these games. He explains that it's a series of fights like a tournament and the winner gets a big prize. The man shakes his head.%SPEECH_ON%Suppose the only prize I got was getting my arse kicked. Hey, you look like you could use some help, what say I...%SPEECH_OFF%You walk off, mulling over whether or not to seek out %town% and its festive arena.}"
-        ru = ""
+        ru = "{[img]gfx/ui/events/event_97.png[/img]Двое детей перебегают вам дорогу: один держит игрушечный щит, другой тычет в него вполне настоящими вилами. Вы выхватываете сельскохозяйственный инвентарь и отбираете его, на что ребёнок кричит, что они всего лишь играют. Старший из двоих объясняет, что они просто предвкушают грядущий турнир гладиаторов. Они говорят, что %town% принимает серию аренных боёв, а награда там — нечто крупное. Весьма интересно. Вилами вы сгоняете детей с дороги и швыряете инструмент на другую сторону. | [img]gfx/ui/events/event_97.png[/img]Вы находите двух мальчишек, пытающихся загнать собаку в сеть. Пёс игриво виляет то влево, то вправо, но в конце концов они его опутывают. Дворняга, почти тут же смирившись с судьбой, ложится. Вы думаете, что они зарежут и съедят животное, но мальчики просто отпускают его и начинают игру заново. На ваш вопрос они объясняют, что некоторые гладиаторы в %town% используют в бою сети. Но ещё интереснее то, что они рассказывают о большой серии гладиаторских игр, где победителю, по-видимому, достаётся крупный приз. | [img]gfx/ui/events/event_92.png[/img]По дороге идёт гонец в ботинках на шнуровке, швыряет вам свиток и, не переводя духа, за несколько секунд проносится мимо. Вы разворачиваете бумагу и видите объявление: %town% проводит турнир гладиаторских игр. Победитель серии боёв получит приз, а вместе с ним — обожание и славу, разумеется. | [img]gfx/ui/events/event_34.png[/img]Вы находите у обочины сидящего на корточках мужчину. Он полуголый и, судя по тому, в каком виде его одежда, раздевался не сам. Он объясняет, что шёл в %town% поучаствовать в гладиаторских играх, но шайка разбойников его обобрала. Не интересуясь его бедами, вы расспрашиваете об играх. Он объясняет, что это серия боёв вроде турнира, а победитель получает крупный приз. Мужчина качает головой.%SPEECH_ON%Похоже, единственный приз, который я получил, — это пинок под зад. Эй, а ты, похоже, не прочь подзаработать — как насчёт того, чтобы я...%SPEECH_OFF%Вы уходите прочь, размышляя, стоит ли искать %town% и его праздничную арену.}"
     }
     // context: legend_arena_tournament_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Interesting."
-        ru = ""
+        ru = "Интересно."
     }
     // context: legend_arena_tournament_encounter.onPrepareVariables._vars.push()
-    {
-        en = "town"
-        ru = ""
-    }
+    // en = "town"  // имя переменной шаблона
     // FILE: scripts\encounters\events\legend_belly_dancer_encounter.nut
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Title
     {
         en = "A Dancing Woman"
-        ru = ""
+        ru = "Танцующая женщина"
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/event_163.png[/img]{A belly dancer magnetizes %settlement%\'s center plaza. Rhythmic movements on their own can coerce a beggar to donating a crown, but with the stage of the whole plaza it is enough to draw crowds and with it heaps of gold. Masked by green silk, nearly see through, and clothed in thin silks with the whole midriff exposed, the dancer is no doubt an expert in her field. She whirls, hips hypnotic, elbows bowed, hands clapping little cymbals, her feet tiptoeing as she spins a spot so tight there very well may be an invisible god above holding her in place as she razzles and dazzles.\n\n Someone throws an apple through the air and the dancer spins around and shoots a tiny dagger through it, plugging it dead center and dropping the fruit to the ground. Another apple soars in and this time a large saber is produced and slashes the stem off and she catches the rest and takes a bite. The crowd claps gently to this.}",
         mode = "pattern"
         en = "[img]gfx/ui/events/event_163.png[/img]{A belly dancer magnetizes %settlement%'s center plaza. Rhythmic movements on their own can coerce a beggar to donating a crown, but with the stage of the whole plaza it is enough to draw crowds and with it heaps of gold. Masked by green silk, nearly see through, and clothed in thin silks with the whole midriff exposed, the dancer is no doubt an expert in her field. She whirls, hips hypnotic, elbows bowed, hands clapping little cymbals, her feet tiptoeing as she spins a spot so tight there very well may be an invisible god above holding her in place as she razzles and dazzles.\n\n Someone throws an apple through the air and the dancer spins around and shoots a tiny dagger through it, plugging it dead center and dropping the fruit to the ground. Another apple soars in and this time a large saber is produced and slashes the stem off and she catches the rest and takes a bite. The crowd claps gently to this.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_163.png[/img]{Танцовщица живота завораживает центральную площадь %settlement%. Ритмичные движения сами по себе могут уговорить нищего пожертвовать крону, но сценой размером со всю площадь она собирает толпы, а с ними — груды золота. Лицо скрыто зелёным, почти прозрачным шёлком, на ней тонкие одежды, обнажающие весь живот, и танцовщица, несомненно, знает своё дело. Она кружится: бёдра гипнотичны, локти изогнуты, руки отбивают дробь на маленьких тарелках, а ноги на цыпочках вертятся на таком пятачке, что над ней, чего доброго, стоит невидимый бог и удерживает её на месте, пока она ослепляет и чарует.\n\nКто-то швыряет в воздух яблоко, и танцовщица оборачивается и метает сквозь него крошечный кинжал, пронзая точно в середину и роняя плод на землю. Другое яблоко взлетает следом, и на этот раз в ход идёт большая сабля: она срезает черенок, ловит остальное и откусывает кусок. Толпа тихо хлопает.}"
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Well done, have a crown."
-        ru = ""
+        ru = "Отлично, вот тебе крона."
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Time to leave."
-        ru = ""
+        ru = "Пора уходить."
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Title
     {
         en = "The Dance Continues"
-        ru = ""
+        ru = "Танец продолжается"
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().start.List.text
     {
-        // text = "You spend [color=" + ::Const.UI.Color.NegativeEventValue + "]1[/color] Crown"
         mode = "pattern"
-        en = "You spend [color=<::Const.UI.Color.NegativeEventValue>]1[/color] Crown"
-        ru = ""
+        en = "You spend [color=<color:word>]1[/color] Crown"
+        ru = "Вы тратите [color=<color>]1[/color] крону"
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Title
     {
         en = "A Talent Recognized"
-        ru = ""
+        ru = "Признанный талант"
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "You've talent with the blade like I've never seen before."
-        ru = ""
+        ru = "У тебя талант к клинку, какого я прежде не встречал."
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "I'll pay you 1000 crowns right now if you join us."
-        ru = ""
+        ru = "Я заплачу тебе 1000 крон прямо сейчас, если присоединишься к нам."
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().start._event.m.Dude.getBackground().m.RawDescription
     {
-        // _event.m.Dude.getBackground().m.RawDescription = "You found %name% in " + ::Legends.S.getClosestSettlement().getName() + ", masked by green silk and drawing crowds with rhythmic movements and impressively precise fruit slicing. The latter skill is a boon to any mercenary company, and so you didn\'t hesitate to recruit them .";
         mode = "pattern"
-        en = "You found %name% in <::Legends.S.getClosestSettlement().getName()>, masked by green silk and drawing crowds with rhythmic movements and impressively precise fruit slicing. The latter skill is a boon to any mercenary company, and so you didn't hesitate to recruit them	."
-        ru = ""
+        en = "You found %name% in <settlement:str>, masked by green silk and drawing crowds with rhythmic movements and impressively precise fruit slicing. The latter skill is a boon to any mercenary company, and so you didn't hesitate to recruit them\t."
+        ru = "Вы нашли %name% в <settlement>. Лицо её было скрыто зелёным шёлком, а толпы она собирала ритмичными движениями и поразительно точным метанием по фруктам. Последнее умение — настоящее сокровище для любого отряда наёмников, и вы, не колеблясь, завербовали её."
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Title
     {
         en = "The Dancing Woman"
-        ru = ""
+        ru = "Танцовщица"
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "I had to ask."
-        ru = ""
+        ru = "Пришлось спросить."
     }
     // context: legend_belly_dancer_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_163.png[/img]{You offer a thousand crowns to the dancer. She keeps picking up the coins from her performance- one at a time - and putting them in her clay pot. It is almost a silent affair, coins clapping loudly as they fall into a nearly empty barrel of clay. She looks up, looks down. She puts in one more crown then gets to her feet. She strips off her clothes and holds out her hand.%SPEECH_ON%The Gilded One must be gleaming upon us both, for you to have earned such keep, and no doubt He has guided your purse here to bring it to me.%SPEECH_OFF%You nod and shake her hand. The dancer asks that she take a look at your inventory.%SPEECH_ON%A body like mine, anything will fit, inside or out, I'll make it work.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_163.png[/img]{Вы предлагаете танцовщице тысячу крон. Она продолжает подбирать монеты после выступления — одну за другой — и складывать в глиняный горшок. Всё происходит почти в тишине, лишь монеты громко стучат, падая в почти пустую глиняную кадку. Она поднимает взгляд, опускает. Кладёт ещё одну крону и встаёт на ноги. Она сбрасывает одежду и протягивает руку.%SPEECH_ON%Должно быть, Златоликий сияет нам обоим, раз вы сумели заработать такое состояние, и, без сомнения, Он направил ваш кошель сюда, чтобы принести его мне.%SPEECH_OFF%Вы киваете и пожимаете ей руку. Танцовщица просит позволения заглянуть в ваш обоз.%SPEECH_ON%С таким телом, как моё, подойдёт всё что угодно — внутрь или наружу, уж я приспособлюсь.%SPEECH_OFF%}"
     }
     // FILE: scripts\encounters\events\legend_recruitment_nomad_encounter.nut
     // context: legend_recruitment_nomad_encounter.createScreens.m.Screens.extend().Title
     {
         en = "On the outskirts..."
-        ru = ""
+        ru = "На окраине..."
     }
     // context: legend_recruitment_nomad_encounter.createScreens.m.Screens.extend().Text
     {
         en = "[img]gfx/ui/events/event_161.png[/img]The sun blisters and cracks what little is not covered by the sand. The tribe is doing well despite the heat, but all are silent, fearing to lose the remaining moisture in the mouths. \n\nDistantly, a figure crests dune — daubed in ragged silks and trailing themselves desperately. \nEventually you meet, they are the sole survivor of their nomad tribe, cut down to the last."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_161.png[/img]Солнце обжигает и раскалывает всё, что ещё не погребено под песком. Племя живёт неплохо, несмотря на зной, но все молчат, боясь растерять последнюю влагу во рту. \n\nВдали фигура появляется на гребне дюны — в изодранных шелках, отчаянно волоча себя вперёд. \nНаконец вы встречаетесь: перед вами единственный выживший из кочевого племени, вырезанного до последнего."
     }
     // context: legend_recruitment_nomad_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "We always need more like us."
-        ru = ""
+        ru = "Нам всегда нужны такие, как мы."
     }
     // context: legend_recruitment_nomad_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "Keep walking stranger."
-        ru = ""
+        ru = "Иди дальше, чужак."
     }
     // FILE: scripts\encounters\events\legend_recruitment_vala_encounter.nut
     // context: legend_recruitment_vala_encounter.createScreens.m.Screens.extend().Text
     {
         en = "[img]gfx/ui/events/legend_vala_recruitment.png[/img]The forests of the north are a primeval place, the span of a life is measured in months and the climate is a perpetual state of autumn or winter where the wildlife is as deadly as the weather. Leaving the town to walk through these forests is humbling — the trees here have outlived but the gods themselves, or so some would say.\nYour thoughts begin to wander further as the bridle path begins to feel endless and the trees curl inwards. The pressure builds in your head as you fall to the ground.\n The brush parts for a woman clad in furs holding a staff, focusing intently on you as you try to regain your balance. The noise stops and your mind clears. The woman speaks.%SPEECH_ON%Why are you here, outsider?%SPEECH_OFF%Her brow furrows and she hums, but her lips part again.%SPEECH_ON%I know what you are, and I know what you have done. Not just in this life — but the ones that have come before.%SPEECH_OFF%Her gaze lifts as she loses focus with you and looks down the path, deep in contemplation. The weight in your mind begins to lift as a tide ebbs before it comes crashing back. However, as she fixes her gaze with yours, the wave doesn't come crashing back. It is still there, at the back of your head — restrained like a warhound on a chain.%SPEECH_ON%Something is changing outsider — something is coming that we can't stand alone and face. I do not care for your work, your motivations or hardships. I care about stopping the cataclysm of what is to come.%SPEECH_OFF% She purses her lips %SPEECH_ON%Shall we begin?%SPEECH_OFF%The humming stops — the pain lifts as fast as it came. Despite what the people of the south say, the grip of the old gods remains firm here."
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_vala_recruitment.png[/img]Леса севера — место первобытное: срок жизни здесь измеряют месяцами, а климат — вечная осень или зима, где зверь так же смертоносен, как и погода. Покинуть город и пройтись по этим лесам — значит смирить гордыню: здешние деревья пережили всех, кроме самих богов, — так, во всяком случае, говорят.\nВаши мысли начинают уплывать всё дальше, пока верховая тропа не начинает казаться бесконечной, а деревья не смыкаются над головой. Голова наливается тяжестью, и вы падаете наземь.\n Кустарник расступается перед женщиной в мехах с посохом в руках; она пристально смотрит на вас, пока вы пытаетесь вновь обрести равновесие. Шум стихает, и в голове проясняется. Женщина говорит.%SPEECH_ON%Зачем ты здесь, чужак?%SPEECH_OFF%Она хмурит брови и что-то бормочет себе под нос, но снова размыкает губы.%SPEECH_ON%Я знаю, кто ты, и знаю, что ты сделал. Не только в этой жизни — но и в тех, что были прежде.%SPEECH_OFF%Её взгляд поднимается: она отводит глаза от вас и смотрит вдоль тропы, погрузившись в раздумья. Тяжесть в вашей голове начинает отступать, как отлив перед тем, как снова с грохотом нахлынуть. Однако когда она вновь встречается с вами взглядом, волна не накатывает. Она всё ещё там, на задворках сознания, — сдержанная, точно боевой пёс на цепи.%SPEECH_ON%Что-то меняется, чужак, — грядёт нечто такое, с чем нам не совладать в одиночку. Мне нет дела до твоего ремесла, твоих побуждений и тягот. Мне важно остановить грядущий катаклизм.%SPEECH_OFF% Она поджимает губы. %SPEECH_ON%Начнём?%SPEECH_OFF%Бормотание стихает — боль уходит так же быстро, как и пришла. Что бы ни говорили южане, хватка старых богов здесь по-прежнему крепка."
     }
     // context: legend_recruitment_vala_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "Keep your distance!"
-        ru = ""
+        ru = "Держись подальше!"
     }
     // FILE: scripts\encounters\generic\legend_camp_unlock_barber_encounter.nut
     // context: legend_camp_unlock_barber_encounter.createScreens.m.Screens.push().Text
@@ -75031,17 +74975,17 @@ local pairs = [
         // Text = "[img]gfx/ui/events/legend_camp_barber.png[/img]As you stroll around %settlement%, all thoughts turn to the barber. Life on the road makes it hard to keep beard and hair in check and everyone is looking forward to a trim. As you walk by %randombrother% says,%SPEECH_ON%Barbering ain\'t so hard, we chop up more difficult things every day. I was asking the barber about it last time and he showed me some tricks. I bet with a chair and some scissors I could at least keep the hair from matting together.%SPEECH_OFF%\n\n%description%",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_camp_barber.png[/img]As you stroll around %settlement%, all thoughts turn to the barber. Life on the road makes it hard to keep beard and hair in check and everyone is looking forward to a trim. As you walk by %randombrother% says,%SPEECH_ON%Barbering ain't so hard, we chop up more difficult things every day. I was asking the barber about it last time and he showed me some tricks. I bet with a chair and some scissors I could at least keep the hair from matting together.%SPEECH_OFF%\n\n%description%"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_barber.png[/img]Прогуливаясь по %settlement%, вы только и слышите разговоры о цирюльнике. В дороге непросто следить за бородой и волосами, и все с нетерпением ждут стрижки. Проходя мимо, %randombrother% говорит:%SPEECH_ON%Цирюльничать — нехитрое дело, мы каждый день кромсаем штуки посложнее. В прошлый раз я расспросил цирюльника, и он показал мне пару приёмов. Спорю, с табуретом и ножницами я хотя бы не дам волосам сваляться в колтуны.%SPEECH_OFF%\n\n%description%"
     }
     // context: legend_camp_unlock_barber_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Sure thing"
-        ru = ""
+        ru = "Конечно"
     }
     // context: legend_camp_unlock_barber_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         en = "Barbering unlocked in camp"
-        ru = ""
+        ru = "Цирюльня открыта в лагере"
     }
     // FILE: scripts\encounters\generic\legend_camp_unlock_crafting_encounter.nut
     // context: legend_camp_unlock_crafting_encounter.createScreens.m.Screens.push().Text
@@ -75049,17 +74993,17 @@ local pairs = [
         // Text = "[img]gfx/ui/events/legend_camp_crafting.png[/img]While you explore %settlement%, talk turns to the taxidermist. A mercenary murmurs %SPEECH_ON%Taxidermists are strange ones, talking to them puts me on edge. Do we have to go there?%SPEECH_OFF%The others point out the goods provided make the transactions worthwhile, but the mercenary continues %SPEECH_ON%It\'s just stitching dead things, right? I bet I could do that, my mother showed me how to darn my socks, and stuffing dead things ain\'t so different. %SPEECH_OFF%\n\n%description%",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_camp_crafting.png[/img]While you explore %settlement%, talk turns to the taxidermist. A mercenary murmurs %SPEECH_ON%Taxidermists are strange ones, talking to them puts me on edge. Do we have to go there?%SPEECH_OFF%The others point out the goods provided make the transactions worthwhile, but the mercenary continues %SPEECH_ON%It's just stitching dead things, right? I bet I could do that, my mother showed me how to darn my socks, and stuffing dead things ain't so different. %SPEECH_OFF%\n\n%description%"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_crafting.png[/img]Пока вы бродите по %settlement%, разговор заходит о чучельнике. Один наёмник бормочет:%SPEECH_ON%Чучельники — народ странный, от разговоров с ними мне не по себе. Неужели туда обязательно идти?%SPEECH_OFF% Остальные замечают, что здешние товары стоят того, чтобы потерпеть, но наёмник не унимается:%SPEECH_ON%Подумаешь, сшивать мёртвых тварей. Я и сам так смогу — мать научила меня штопать носки, а набивать мертвяков — почти то же самое.%SPEECH_OFF%\n\n%description%"
     }
     // context: legend_camp_unlock_crafting_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "This will come handy"
-        ru = ""
+        ru = "Это нам пригодится"
     }
     // context: legend_camp_unlock_crafting_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         en = "Crafting unlocked in camp"
-        ru = ""
+        ru = "Ремесло открыто в лагере"
     }
     // FILE: scripts\encounters\generic\legend_camp_unlock_fletching_encounter.nut
     // context: legend_camp_unlock_fletching_encounter.createScreens.m.Screens.push().Text
@@ -75067,81 +75011,81 @@ local pairs = [
         // Text = "[img]gfx/ui/events/legend_camp_fletcher.png[/img]Lolling around %settlement% in a bored stupor, you find yourself at the fletcher\'s shack. A few of the fletchers are toiling away at some dozen arrows and bolts, their movements almost hypnotic. One of them notices your staring and takes an opportunity to begin a conversation. You nod your head like a trained animal as he prattles on and on, your focus soley on his work. This too, he notices, and the droll chat turns to an impromptu lesson. Before you know it, he\'s finished his work and your head is full to bursting with facts about feathers and shafts.\n\n%description%",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_camp_fletcher.png[/img]Lolling around %settlement% in a bored stupor, you find yourself at the fletcher's shack. A few of the fletchers are toiling away at some dozen arrows and bolts, their movements almost hypnotic. One of them notices your staring and takes an opportunity to begin a conversation. You nod your head like a trained animal as he prattles on and on, your focus soley on his work. This too, he notices, and the droll chat turns to an impromptu lesson. Before you know it, he's finished his work and your head is full to bursting with facts about feathers and shafts.\n\n%description%"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_fletcher.png[/img]Слоняясь по %settlement% в тоскливом оцепенении, вы оказываетесь у лачуги стрелодела. Несколько мастеров возятся над десятком стрел и болтов, и движения их почти гипнотичны. Один из них замечает ваш пристальный взгляд и пользуется случаем, чтобы завести разговор. Вы киваете, точно обученный зверёк, пока он без умолку тараторит, а сами не отрываете глаз от его работы. Он замечает и это, и пустая болтовня превращается в импровизированный урок. Не успеваете оглянуться, как работа окончена, а голова у вас пухнет от знаний о перьях и древках.\n\n%description%"
     }
     // context: legend_camp_unlock_fletching_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Seems easy enough"
-        ru = ""
+        ru = "Кажется, это несложно"
     }
     // context: legend_camp_unlock_fletching_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         en = "Fletching unlocked in camp"
-        ru = ""
+        ru = "Изготовление боеприпасов открыто в лагере"
     }
     // FILE: scripts\encounters\generic\legend_camp_unlock_gather_encounter.nut
     // context: legend_camp_unlock_gather_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_camp_gather.png[/img]On your way around the town premises, you pass by the herbalist's grove. An impressive expanse of colorful flowers and herbs lay before you, the surrounding air made almost oppresively antiseptic. You recognize some of the plants, a few of them grow wild on the countryside. You pause to make firm mental notes of the various herbs; the smells, the colors, the sheen of the leaves in the sunlight. Even if you remember a select few, it would be enough to concoct a couple amateur curatives.\n\n%description%"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_gather.png[/img]Проходя по окрестностям городка, вы минуете рощу травника. Перед вами расстилается внушительное море разноцветных цветов и трав, а в воздухе стоит почти удушающий запах лекарств. Некоторые растения вам знакомы — кое-какие растут и в диком поле. Вы останавливаетесь, чтобы хорошенько запомнить увиденное: запахи, цвета, блеск листьев на солнце. Даже если запомните лишь несколько, этого хватит, чтобы сварить пару простеньких снадобий.\n\n%description%"
     }
     // context: legend_camp_unlock_gather_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "This might help us in the wild"
-        ru = ""
+        ru = "Это может пригодиться нам в походах"
     }
     // context: legend_camp_unlock_gather_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         en = "Gathering unlocked in camp"
-        ru = ""
+        ru = "Сбор трав открыт в лагере"
     }
     // FILE: scripts\encounters\generic\legend_camp_unlock_heal_encounter.nut
     // context: legend_camp_unlock_heal_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_camp_heal.png[/img]There you were, minding your own business in the marketplace, shopping for supplies when two shop patrons started throwing fists over the last melon. One of the local monks was in the shop as well and took an unlucky elbow to the face. You picked up the monk and carried him to the local temple. In gratitude for your help, the monks showed you some basic skills for treating wounds that could come in handy!\n\n%description%"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_heal.png[/img]Стояли вы, значит, на базаре, занимались своими делами и закупали припасы, как вдруг двое покупателей сцепились кулаками из-за последней дыни. В лавке находился и один из местных монахов, которому не повезло получить локтем в лицо. Вы подхватили монаха и отнесли его в местный храм. В благодарность за помощь монахи показали вам пару простых приёмов лечения ран — они ещё ох как пригодятся!\n\n%description%"
     }
     // context: legend_camp_unlock_heal_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Essential survival skill for sure"
-        ru = ""
+        ru = "Для выживания это точно необходимо"
     }
     // context: legend_camp_unlock_heal_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         en = "Healing unlocked in camp"
-        ru = ""
+        ru = "Лечение открыто в лагере"
     }
     // FILE: scripts\encounters\generic\legend_camp_unlock_kitchen_encounter.nut
     // context: legend_camp_unlock_kitchen_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_camp_hunt.png[/img]Passing by the local kitchen, you suddenly remember that the alcohol stocks are running low, perhaps it is time to get some ingredients for the camp's kitchen?\n\n%description%"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_hunt.png[/img]Проходя мимо местной кухни, вы вдруг вспоминаете, что запасы спиртного на исходе. Не пора ли раздобыть припасов для лагерной кухни?\n\n%description%"
     }
     // context: legend_camp_unlock_kitchen_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "This is the way"
-        ru = ""
+        ru = "Вот это по-нашему"
     }
     // context: legend_camp_unlock_kitchen_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         en = "Cooking unlocked in camp"
-        ru = ""
+        ru = "Готовка открыта в лагере"
     }
     // FILE: scripts\encounters\generic\legend_camp_unlock_painter_encounter.nut
     // context: legend_camp_unlock_painter_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_camp_barber.png[/img]You're conversing with %randombrother% about some logistics when you see a small gaggle of young women pretending not to be looking at you and giggling. %randombrother% — in perhaps the least sexy looking manner you've ever seen — starts to stride over when %they_randombrother% get in ear shot. %SPEECH_ON%Have you seen what they're wearing!? Looks like my granny rolled out of bed and grabbed a sword! %SPEECH_OFF%As a miserable looking %randombrother% trudges back to you, you contemplate the local workshop. Maybe it's time to get the %companyname% a makeover?\n\n%description%"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_barber.png[/img]Вы обсуждаете с %randombrother% кое-какие дела по снабжению, как вдруг замечаете стайку молодых женщин, которые делают вид, что не смотрят в вашу сторону, и хихикают. %randombrother% — самым несексуальным образом из всех, что вы видели, — широкими шагами направляется к ним и, едва войдя в пределы слышимости, изрекает:%SPEECH_ON%Вы видели, во что они вырядились!? Будто бабка моя встала с постели и схватила меч!%SPEECH_OFF% Провожая взглядом понуро бредущего обратно %randombrother%, вы размышляете о местной мастерской. Может, пора устроить %companyname% смену имиджа?\n\n%description%"
     }
     // context: legend_camp_unlock_painter_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "We will roll in style!"
-        ru = ""
+        ru = "Заявимся с шиком!"
     }
     // context: legend_camp_unlock_painter_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         en = "Armor painting unlocked in camp"
-        ru = ""
+        ru = "Роспись доспехов открыта в лагере"
     }
     // FILE: scripts\encounters\generic\legend_camp_unlock_scouting_encounter.nut
     // context: legend_camp_unlock_scouting_encounter.createScreens.m.Screens.push().Text
@@ -75149,33 +75093,33 @@ local pairs = [
         // Text = "[img]gfx/ui/events/legend_camp_scout.png[/img]On the outskirts of %settlement%, you pass a local guard force on patrol. You over hear them talking about a camp they came upon where they found everyone slaughtered... Something about how they were all caught unaware because they had no one on patrol.\n\n%description%",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_camp_scout.png[/img]On the outskirts of %settlement%, you pass a local guard force on patrol. You over hear them talking about a camp they came upon where they found everyone slaughtered... Something about how they were all caught unaware because they had no one on patrol.\n\n%description%"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_scout.png[/img]На окраине %settlement% вы проходите мимо местной стражи, вышедшей в дозор. Вы невольно слышите, как они обсуждают лагерь, на который наткнулись: всех-то и вырезали... Мол, их застали врасплох, потому что никто не нёс караула.\n\n%description%"
     }
     // context: legend_camp_unlock_scouting_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Good to know what's going on around"
-        ru = ""
+        ru = "Полезно знать, что творится вокруг"
     }
     // context: legend_camp_unlock_scouting_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         en = "Patrol unlocked in camp"
-        ru = ""
+        ru = "Дозор открыт в лагере"
     }
     // FILE: scripts\encounters\generic\legend_camp_unlock_scrap_encounter.nut
     // context: legend_camp_unlock_scrap_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_camp_scrap.png[/img]While perusing some equipment you could only hope to afford in your dreams, the smith enters the room carrying a large crate. He lugs it to the counter and drops it with a heavy wooden thud and a cacophony of metal clatters. You wonder aloud about what is inside and the smith, seemingly taken aback by your curiosity, explains that the market was trying to pass off a bunch of junk as weapons and armor. He goes on to say that he bought it with intent to salvage so he could use the scraps to repair some equipment brought in by another patron. With your curiosity sated, you leave with new ideas in your head.\n\n%description%"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_scrap.png[/img]Вы разглядываете снаряжение, которое позволить себе могли бы разве что в мечтах, когда в комнату входит кузнец с большим ящиком. Он волочит его к прилавку и роняет с глухим деревянным стуком и лязгом железа. Вы вслух спрашиваете, что внутри, и кузнец, озадаченный вашим любопытством, поясняет: на рынке пытались выдать кучу хлама за оружие и броню. Он купил всё это, чтобы пустить в переработку — обломки пойдут на починку снаряжения, которое принёс другой заказчик. Утолив любопытство, вы уходите с новыми мыслями в голове.\n\n%description%"
     }
     // context: legend_camp_unlock_scrap_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Terrific"
-        ru = ""
+        ru = "Чудесно"
     }
     // context: legend_camp_unlock_scrap_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         en = "Scrapping unlocked in camp"
-        ru = ""
+        ru = "Разборка снаряжения открыта в лагере"
     }
     // FILE: scripts\encounters\generic\legend_camp_unlock_training_encounter.nut
     // context: legend_camp_unlock_training_encounter.createScreens.m.Screens.push().Text
@@ -75183,105 +75127,98 @@ local pairs = [
         // Text = "[img]gfx/ui/events/legend_camp_train.png[/img]As you leave %settlement% the talk is of the training hall. Each mercenary claims they are more skilled than the next, and will prove it in the training hall. Some claim they are more skilled than the trainer himself. As you walk %randombrother% says %SPEECH_ON%Each time we come here I talk to the trainer. It don\'t take much to train, the weight of your body and some sticks is enough. I bet we could train ourselves and save some coin.%SPEECH_OFF%\n\n%description%",
         mode = "pattern"
         en = "[img]gfx/ui/events/legend_camp_train.png[/img]As you leave %settlement% the talk is of the training hall. Each mercenary claims they are more skilled than the next, and will prove it in the training hall. Some claim they are more skilled than the trainer himself. As you walk %randombrother% says %SPEECH_ON%Each time we come here I talk to the trainer. It don't take much to train, the weight of your body and some sticks is enough. I bet we could train ourselves and save some coin.%SPEECH_OFF%\n\n%description%"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_camp_train.png[/img]Покидая %settlement%, вы только и слышите разговоры о тренировочном зале. Каждый наёмник уверяет, что искуснее соседа, и обещает доказать это в зале. Некоторые говорят, что превзошли самого наставника. Пока вы идёте, %randombrother% замечает:%SPEECH_ON%Каждый раз, когда мы сюда приезжаем, я болтаю с наставником. Для тренировки много не надо — собственный вес да пара палок. Спорю, мы и сами можем упражняться и сберечь монету-другую.%SPEECH_OFF%\n\n%description%"
     }
     // context: legend_camp_unlock_training_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "This will help in the long run"
-        ru = ""
+        ru = "Со временем это себя окупит"
     }
     // context: legend_camp_unlock_training_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         en = "Training unlocked in camp"
-        ru = ""
+        ru = "Тренировки открыты в лагере"
     }
     // FILE: scripts\encounters\generic\legend_minstrel_performs_at_tavern_encounter.nut
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Text
     {
         en = "[img]gfx/ui/events/event_20.png[/img]Wandering around the town you spot your company gathered around a crackling fire. The familiar sounds of your company - laughing, drinking, and sharpening blades. %minstrel% spots you, gets up from strumming %their_minstrel% lute by the fire's edge and approaches hesitantly. %SPEECH_ON%Tonight, I'd like to perform.%SPEECH_OFF% You look up, raising an eyebrow. %SPEECH_ON%Perform? For whom?%SPEECH_OFF% The minstrel smiles at you. %SPEECH_ON%The tavern, who else, the locals and our boys and whoever's gonna have me! Everyone could use some cheering up. And the coin's always good.%SPEECH_OFF%At least the last part has some merit."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_20.png[/img]Бродя по городку, вы замечаете, что отряд собрался у потрескивающего костра. Знакомые звуки вашей компании — смех, звон кружек и скрежет точимых клинков. %minstrel% замечает вас, отрывается от перебора струн лютни у костра и нерешительно подходит.%SPEECH_ON%Сегодня вечером я хотел бы выступить.%SPEECH_OFF% Вы поднимаете глаза и изумлённо выгибаете бровь.%SPEECH_ON%Выступить? И перед кем?%SPEECH_OFF% Менестрель улыбается вам.%SPEECH_ON%Перед таверной, перед кем же ещё: перед местными, нашими ребятами и всеми, кто согласится меня слушать! Всем не помешает немного развлечений. Да и платят там всегда хорошо.%SPEECH_OFF% По крайней мере, последний довод звучит здраво."
     }
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "A little merriment has never hurt anybody."
-        ru = ""
+        ru = "Немного веселья ещё никому не вредило."
     }
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Options.getResult
-    {
-        // getResult = @(_event) ::Math.rand(0, 3) != 0 ? "Succeeded": "Failed"
-        en = "Succeeded"
-        ru = ""
-    }
+    // en = "Succeeded"  // идентификатор результата выбора
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Options.getResult
     // en = "Failed"  // идентификатор экрана
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "No, I want everyone on their best behavior tonight."
-        ru = ""
+        ru = "Нет, я хочу, чтобы сегодня вечером все держали себя в руках."
     }
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Title
     {
         en = "At the tavern"
-        ru = ""
+        ru = "В таверне"
     }
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Text
     {
         en = "[img]gfx/ui/events/event_92.png[/img]The tavern is packed with locals, the air thick with the smell of roasted meat and spilled ale. You stand near the door, watching as %minstrel% steps onto the makeshift stage, lute in hand. The chatter dies down, and with a few practiced strums, the minstrel begins. The song fills the room - rich, smooth, and powerful—telling tales of heroic deeds of your company. The crowd listens, some swaying to the melody, others caught in the enchantment of %their_minstrel% words. By the time the last note rings out, the room erupts into applause. The barkeep, a burly man with a wide grin, slaps a coin on the table, nodding at you. %SPEECH_ON%That was worth more than a tankard of ale!%SPEECH_OFF% %minstrel% smiles, accepting the praise with humility, and you watch as the tavern fills with laughter and cheer, the energy of the crowd lighter than it had been all day."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]Таверна забита местными, воздух густо пахнет жареным мясом и пролитым элем. Вы стоите у двери и смотрите, как %minstrel% выходит на самодельную сцену с лютней в руке. Гомон стихает, и после нескольких уверенных переборов менестрель начинает. Песня наполняет зал — сочная, плавная, мощная — и рассказывает о славных деяниях вашего отряда. Толпа слушает: одни покачиваются в такт, других околдовали слова. Когда стихает последняя нота, зал взрывается аплодисментами. Хозяин таверны, дюжий мужик с широкой ухмылкой, хлопает монетой по столу и кивает вам.%SPEECH_ON%Да это стоило больше, чем кружка эля!%SPEECH_OFF% %minstrel% улыбается и скромно принимает похвалу, а вы смотрите, как таверна наполняется смехом и весельем — сегодня народ бодрее, чем за весь день."
     }
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "Well done, %minstrel%!"
-        ru = ""
+        ru = "Браво, %minstrel%!"
     }
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]%minstrel%'s lighthearted tune fills the tavern, but only to be quickly interrupted by a drunken patron. %SPEECH_ON%Is this a tavern or a bloody oper-uh?%SPEECH_OFF%Laughter erupts from his table, and soon other insults start flying. The minstrel decides to keep playing, but the jeers rapidly escalate.\nThen, a man gets up and shoves another.%SPEECH_ON%Shut it!%SPEECH_OFF%He bellows drunkenly and sure as the sun comes up, a full-blown brawl erupts. Mugs and chairs shatter on heads of neighbors and chaos ensues. You ready your knuckles to end it, signaling the men to do the same, while %minstrel% slinks out the back, shaking %their_minstrel% head with a grin. %SPEECH_ON%Next time, I'll sing quieter.%SPEECH_OFF%You and your men move in to break it up."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]Весёлая мелодия %minstrel% наполняет таверну, но её быстро прерывает подвыпивший завсегдатай.%SPEECH_ON%Это таверна или, к чёрту, опер-у-у?%SPEECH_OFF% За его столом разражается хохот, и вскоре в воздух летят новые оскорбления. Менестрель решает играть дальше, но насмешки быстро набирают силу.\nЗатем один человек встаёт и толкает другого.%SPEECH_ON%Заткнись!%SPEECH_OFF% Пьяно рявкает он, и уж будьте уверены: завязывается настоящая потасовка. Кружки и стулья разбиваются о головы соседей, и начинается хаос. Вы сжимаете кулаки, готовясь это прекратить, и подаёте бойцам знак делать то же самое, а %minstrel% тем временем ускользает через заднюю дверь, качая головой с ухмылкой.%SPEECH_ON%В следующий раз буду петь тише.%SPEECH_OFF% Вы с бойцами идёте разнимать драку."
     }
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "A tough crowd..."
-        ru = ""
+        ru = "Суровая публика..."
     }
     // context: legend_minstrel_performs_at_tavern_encounter.createScreens.m.Screens.extend().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Had a good brawl"
-        ru = ""
+        ru = "Славно подрались"
     }
     // context: legend_minstrel_performs_at_tavern_encounter.onPrepareVariables._vars.push()
-    {
-        en = "minstrel"
-        ru = ""
-    }
+    // en = "minstrel"  // имя переменной шаблона
     // FILE: scripts\encounters\generic\legend_undead_scourge_encounter.nut
     // context: legend_undead_scourge_encounter.createScreens.m.Screens.extend().Text
     {
         en = "[img]gfx/ui/events/event_77.png[/img]{While on the prowl for contracts, you hear a local priest- or perhaps resident hysterical old man, who's to say- shouting about how the end times have come,%SPEECH_ON%The old gods have forsaken us, have allowed the long dead to slip back into our realm. The high houses have failed you, so now you turn to the gods - and yet you do not plead!? The dead are the whip of the gods, chastisement for our sins!%SPEECH_OFF% You see several in the crowd nodding along to his statements %SPEECH_ON%It's true! Please, deliver us from this hell!%SPEECH_OFF% wails one woman. She, almost desperately, flings her purse at the man's feet. Others quickly pile offerings at his feet. You even see someone place their child at his boots. All the while you see a satisfied glint in the man's eyes.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_77.png[/img]{Рыская в поисках контрактов, вы слышите, как местный священник — или, может, городской помешанный старик, кто его разберёт — вопит о том, что настали последние времена:%SPEECH_ON%Старые боги покинули нас, позволили давно умершим вновь пробраться в наш мир. Знатные дома вас предали, и вот вы обратились к богам — а молить их даже не думаете!? Мёртвые — бич богов, кара за наши грехи!%SPEECH_OFF% Вы видите, как несколько человек в толпе согласно кивают его словам.%SPEECH_ON%Это правда! Молю, избавь нас от этого ада!%SPEECH_OFF% — причитает одна женщина. Почти в отчаянии она швыряет свой кошель к ногам старика. Другие торопливо складывают подношения у его ног. Вы даже видите, как кто-то кладёт к его сапогам собственного ребёнка. А в глазах старика всё это время поблёскивает самодовольство.}"
     }
     // context: legend_undead_scourge_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "Nigh is the time of madness and disdain. "
-        ru = ""
+        ru = "Близок час безумия и презрения."
     }
     // FILE: scripts\encounters\situation\legend_ambushed_trade_routes_situation_encounter.nut
     // context: legend_ambushed_trade_routes_situation_encounter.createScreens.m.Screens.extend().Title
     {
         en = "Walking through the market..."
-        ru = ""
+        ru = "Прогулка по рынку..."
     }
     // context: legend_ambushed_trade_routes_situation_encounter.createScreens.m.Screens.extend().Text
     {
         // Text = "[img]gfx/ui/events/event_92.png[/img]{As you walk through %settlement%\'s market square, you can\'t help but notice how empty it is. Several spaces reserved for traveling caravans lie empty, and stalls for locals to peddle their wares are uninhabited. You approach a particularly fat looking merchant who gives you a sleazy smile %SPEECH_ON%Ah, come to do some trading, mercenary? I have the best stock, by no small part due to the oh-so-terrible woes of %settlement%.%SPEECH_OFF% You frown, and ask the man to elaborate. %SPEECH_ON%Well the writing\'s on the wall isn\'t it? For a few days now, few caravans have been able to make it here unplundered. Why, I lost my brother on one of those caravans. Great for business, wouldn\'t you agree? Why are you looking at me like that? Oh, right, my brother. Well you see, sellsword, it\'s elementary economics. Less merchants in one town means we can charge more, isn\'t it splendid?%SPEECH_OFF%}",
         mode = "pattern"
         en = "[img]gfx/ui/events/event_92.png[/img]{As you walk through %settlement%'s market square, you can't help but notice how empty it is. Several spaces reserved for traveling caravans lie empty, and stalls for locals to peddle their wares are uninhabited. You approach a particularly fat looking merchant who gives you a sleazy smile %SPEECH_ON%Ah, come to do some trading, mercenary? I have the best stock, by no small part due to the oh-so-terrible woes of %settlement%.%SPEECH_OFF% You frown, and ask the man to elaborate. %SPEECH_ON%Well the writing's on the wall isn't it? For a few days now, few caravans have been able to make it here unplundered. Why, I lost my brother on one of those caravans. Great for business, wouldn't you agree? Why are you looking at me like that? Oh, right, my brother. Well you see, sellsword, it's elementary economics. Less merchants in one town means we can charge more, isn't it splendid?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]{Проходя по рыночной площади %settlement%, вы не можете не заметить, как она пуста. Несколько мест, отведённых под приезжие караваны, зияют пустотой, а прилавки, где местные торгуют своим товаром, стоят брошены. Вы подходите к особенно тучному купцу, который одаряет вас масленой улыбкой.%SPEECH_ON%А, пришли поторговать, наёмник? У меня лучший товар, и немалая тому причина — те самые ужасные беды %settlement%.%SPEECH_OFF% Вы хмуритесь и просите объясниться.%SPEECH_ON%Ну, всё же на виду, разве нет? Вот уже несколько дней ни один караван не добирается сюда неразграбленным. Да я сам потерял брата в одном из таких караванов. Отличный бизнес, не правда ли? Что вы так на меня смотрите? А, точно, брат. Понимаете ли, продажный клинок, это же основы экономики. Меньше торговцев в городе — можно брать больше. Разве не прекрасно?%SPEECH_OFF%}"
     }
     // context: legend_ambushed_trade_routes_situation_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "And they say mercenaries are cutthroat."
-        ru = ""
+        ru = "А ещё говорят, что наёмники — душегубы."
     }
     // FILE: scripts\encounters\situation\legend_disbanded_troops_situation_encounter.nut
     // context: legend_disbanded_troops_situation_encounter.createScreens.m.Screens.extend().Text
@@ -75289,356 +75226,342 @@ local pairs = [
         // Text = "[img]gfx/ui/events/event_80.png[/img]{Walking through %settlement% you see a herald dressed in house colours standing on a crate shouting over a throng of disgruntled soldiers. %SPEECH_ON%By ducal decree, all mustered soldiers are to be disbanded and to return to their respective settlements at once.%SPEECH_OFF% Some of the former soldiers within earshot grumble to themselves, %SPEECH_ON%Take us from our families midway through the harvest season, gives a paltry sum, then return to starve with loved ones. Lovely.%SPEECH_OFF% All you hear however, is that a host of trained murderers are now looking for employment- with a hint of desperation, no less! Lesser minds than yours have recognized the opportunity here.}",
         mode = "pattern"
         en = "[img]gfx/ui/events/event_80.png[/img]{Walking through %settlement% you see a herald dressed in house colours standing on a crate shouting over a throng of disgruntled soldiers. %SPEECH_ON%By ducal decree, all mustered soldiers are to be disbanded and to return to their respective settlements at once.%SPEECH_OFF% Some of the former soldiers within earshot grumble to themselves, %SPEECH_ON%Take us from our families midway through the harvest season, gives a paltry sum, then return to starve with loved ones. Lovely.%SPEECH_OFF% All you hear however, is that a host of trained murderers are now looking for employment- with a hint of desperation, no less! Lesser minds than yours have recognized the opportunity here.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_80.png[/img]{Проходя через %settlement%, вы видите герольда в цветах знатного дома: он стоит на ящике и перекрикивает толпу недовольных солдат.%SPEECH_ON%Герцогским указом всех призванных солдат распустить и немедленно вернуть в их поселения.%SPEECH_OFF% Некоторые из бывших солдат поблизости ворчат себе под нос:%SPEECH_ON%Нас оторвали от семей посреди жатвы, дали жалкие гроши, а теперь — возвращайтесь голодать к родным. Прелестно.%SPEECH_OFF% Вы же слышите лишь одно: теперь целая толпа обученных убийц ищет работу — да ещё и с ноткой отчаяния! Умы и попроще вашего уже смекнули, какая тут возможность.}"
     }
     // context: legend_disbanded_troops_situation_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "One man's refuse is another's treasure."
-        ru = ""
+        ru = "Что для одного отбросы, для другого — сокровище."
     }
     // FILE: scripts\encounters\situation\legend_greenskins_situation_encounter.nut
     // context: legend_greenskins_situation_encounter.createScreens.m.Screens.extend().Text
     {
         en = "[img]gfx/ui/events/event_77.png[/img]{The market buzzes around you, when a woman's voice breaks through the noise. You overhear her speaking to a vendor, her words heavy with grief.%SPEECH_ON%My husband was a guard at the north gate%SPEECH_OFF%She says, her voice trembling.%SPEECH_ON%Orcs ambushed him at dawn. They... they took him down before he could even fight back. He never stood a chance%SPEECH_OFF%She adds quietly, wiping away a tear. You move on, the weight of her sorrow lingering in the air, a grim reminder of how quickly fate can strike.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_77.png[/img]{Рынок гудит вокруг вас, как вдруг сквозь шум прорывается женский голос. Вы невольно слышите, как она говорит с торговцем, и слова её полны горя.%SPEECH_ON%Мой муж был стражником у северных ворот%SPEECH_OFF% — говорит она дрожащим голосом.%SPEECH_ON%Орки напали на него на рассвете. Они... они сразили его, даже не дав толком дать сдачи. У него не было ни единого шанса%SPEECH_OFF% — тихо добавляет она, утирая слезу. Вы идёте дальше, а тяжесть её скорби всё висит в воздухе — мрачное напоминание о том, как быстро может ударить судьба.}"
     }
     // context: legend_greenskins_situation_encounter.createScreens.m.Screens.extend().Options.Text
     {
         en = "Damn."
-        ru = ""
+        ru = "Проклятье."
     }
     // FILE: scripts\encounters\situation\legend_shuckster_encounter.nut
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "A Desperate Time"
-        ru = ""
+        ru = "Отчаянные времена"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         // Text = "[img]gfx/ui/events/event_92.png[/img]{The drought has turned %settlement% into a withered husk of itself. Crops have curled into ash and the peasantry looks like gaunt specters shuffling through the dust, their faces caved with hunger. As you try to come to a decision whether to make a stop or to simply push on forward, a sudden commotion in the town square draws your attention.\n\nA %person_dude% draped in bizarre clothing, laden with clinking talismans and tattered silks is hollering promises of salvation.%SPEECH_ON%The sky weeps, but it has forgotten how to shed its tears! I, the great %dude%, shall bring rain forth!%SPEECH_OFF%%They_dude% shakes %their_dude% wooden bowl and the desperate locals bring whatever coppers and family heirlooms they own.\n\nTaking the offerings, %they_dude% begins a frenzied, erratic dance, chanting in a language that sounds suspiciously like gibberish mixed with coughing. %They_dude% throws handfuls of sparkling dust into the dry air and drops to %their_dude% knees, throwing %their_dude% arms toward the cloudless sky.}",
         mode = "pattern"
         en = "[img]gfx/ui/events/event_92.png[/img]{The drought has turned %settlement% into a withered husk of itself. Crops have curled into ash and the peasantry looks like gaunt specters shuffling through the dust, their faces caved with hunger. As you try to come to a decision whether to make a stop or to simply push on forward, a sudden commotion in the town square draws your attention.\n\nA %person_dude% draped in bizarre clothing, laden with clinking talismans and tattered silks is hollering promises of salvation.%SPEECH_ON%The sky weeps, but it has forgotten how to shed its tears! I, the great %dude%, shall bring rain forth!%SPEECH_OFF%%They_dude% shakes %their_dude% wooden bowl and the desperate locals bring whatever coppers and family heirlooms they own.\n\nTaking the offerings, %they_dude% begins a frenzied, erratic dance, chanting in a language that sounds suspiciously like gibberish mixed with coughing. %They_dude% throws handfuls of sparkling dust into the dry air and drops to %their_dude% knees, throwing %their_dude% arms toward the cloudless sky.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]{Засуха превратила %settlement% в высохшую шелуху. Посевы обратились в пепел, а крестьяне бредут сквозь пыль, точно измождённые призраки с впалыми от голода лицами. Вы решаете, остановиться ли здесь или идти дальше, как вдруг внимание ваше привлекает суета на городской площади.\n\nРаскрашенный в невиданные одежды человек, увешанный звенящими амулетами и истрёпанными шелками, выкрикивает обещания спасения.%SPEECH_ON%Небо плачет, но позабыло, как лить слёзы! Я, великий %dude%, призову дождь!%SPEECH_OFF% Он трясёт деревянной чашей, и отчаявшиеся местные несут ему всё, что у них есть: медяки и фамильные реликвии.\n\nСобрав подношения, он пускается в бешеную беспорядочную пляску и затягивает песнопение на языке, подозрительно похожем на бессвязный набор звуков с кашлем. Он швыряет в сухой воздух пригоршни сверкающей пыли, падает на колени и вскидывает руки к безоблачному небу.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Let's see if this buffoonery actually works."
-        ru = ""
+        ru = "Посмотрим, сработает ли эта шутовская выходка."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.getResult
-    {
-        // getResult = @(_event) ::Math.rand(1, 100) <= 10 ? "Rain" : "Drought"
-        en = "Rain"
-        ru = ""
-    }
+    // en = "Rain"  // идентификатор экрана результата
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.getResult
-    {
-        // getResult = @(_event) ::Math.rand(1, 100) <= 10 ? "Rain" : "Drought"
-        en = "Drought"
-        ru = ""
-    }
+    // en = "Drought"  // идентификатор экрана результата
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "I can already see where this goes. Time to leave."
-        ru = ""
+        ru = "Я уже вижу, чем это кончится. Пора уходить."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "A Miracle?"
-        ru = ""
+        ru = "Чудо?"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_36.png[/img]{For a long, agonizing moment nothing happens and the crowd begins to murmur, their desperate hope slowly turning into anger. But then... a shadow falls over the plaza.\n\nA sudden, booming crack of thunder catches everyone unawares. Fat, heavy drops of water begin to smack against the parched earth, turning the dust into mud. Within moments, a torrential downpour washes over the settlement. The peasants erupt into cheers, weeping and dancing in the mud. The rainmaker looks just as surprised as you are, staring at %their_dude% own hands in utter disbelief before quickly puffing his chest out and taking a deep bow.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_36.png[/img]{Долгое мучительное мгновение ничего не происходит, и толпа начинает роптать — отчаянная надежда в ней понемногу сменяется злостью. Но тут... на площадь падает тень.\n\nВнезапный раскатистый удар грома застаёт всех врасплох. Тяжёлые крупные капли начинают стучать по иссохшей земле, превращая пыль в грязь. В считаные мгновения поселение накрывает ливень. Крестьяне взрываются радостными криками, плачут и пляшут в грязи. Вызыватель дождя удивлён не меньше вашего: он таращится на собственные руки в полном неверии, но быстро выпячивает грудь и отвешивает глубокий поклон.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Well, I'll be damned."
-        ru = ""
+        ru = "Чёрт меня побери."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         // text = "The drought in " + town.getName() + " has ended"
         mode = "pattern"
-        en = "The drought in <town.getName()> has ended"
-        ru = ""
+        en = "The drought in <town:str> has ended"
+        ru = "Засуха в <town> закончилась"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_41.png[/img]{The sky remains a harsh, unyielding blue. The sun beats down with mocking intensity.\n\nThe rainmaker stands up, dusts %their_dude% knees and resumes the dance, a nervous sweat breaking out across %their_dude% brow.%SPEECH_ON%Ah, the spirits are... stubborn today. Give them time!%SPEECH_OFF%%They_dude% stammers, slowly inching toward an alleyway. The crowd's murmurs turn into a low, dangerous growl. Hoes and pitchforks are gripped with intensity. The shuckster realizes %their_dude% luck has run dry, clutches %their_dude% heavy bowl of coppers tightly, and makes a mad dash for %their_dude% life.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_41.png[/img]{Небо остаётся всё тем же жёстким, непреклонно-синим. Солнце палит с издевательской силой.\n\nВызыватель дождя встаёт, отряхивает колени и возобновляет пляску; по лбу его градом катится нервный пот.%SPEECH_ON%А, духи сегодня... упрямые. Дайте им время!%SPEECH_OFF% Он заикается и понемногу пядится к переулку. Ропот толпы перерастает в низкое, опасное рычание. Мотыги и вилы сжимают всё крепче. Шарлатан понимает, что удача ему изменила, покрепче прижимает к себе тяжёлую чашу с медяками и бросается наутёк, спасая свою шкуру.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "After %them_dude%!"
-        ru = ""
+        ru = "За ним!"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Let's see how the locals handle this."
-        ru = ""
+        ru = "Посмотрим, как с этим справятся местные."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Not our problem. Time to leave."
-        ru = ""
+        ru = "Не наша забота. Пора уходить."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().start.Options.push().Text
     {
         en = "%catcher% has a way with fleeing prey..."
-        ru = ""
+        ru = "%catcher% знает толк в беглой добыче..."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "A Hurried Retreat"
-        ru = ""
+        ru = "Поспешное отступление"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_75.png[/img]{You decide a starving, furious mob is not something the company needs today. You quietly signal the men to back away into the side streets. You are almost in the clear when several of the peasants turn their furious glares toward your company. They spit at their feet, hurling insults and shaking their makeshift weapons at you. Clearly they won't be particularly happy to deal with outsiders for a while. You leave the settlement, leaving them to their misery.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_75.png[/img]{Вы решаете, что голодная разъярённая толпа сегодня отряду ни к чему. Вы тихо подаёте бойцам знак отступить в боковые улочки. Вы уже почти выбрались, когда несколько крестьян оборачивают на ваш отряд яростные взгляды. Они плюют себе под ноги, осыпают вас проклятиями и потрясают самодельным оружием. Ясно, что с чужаками они ещё какое-то время мириться не будут. Вы покидаете поселение, оставляя их наедине со своими бедами.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Let's get out of here."
-        ru = ""
+        ru = "Убираемся отсюда."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().start.::Legends.S.getClosestSettlement().getFactionOfType(::Const.FactionType.Settlement).addPlayerRelation()
     {
         en = "Blamed their woes during a drought on you"
-        ru = ""
+        ru = "Обвинили вас в своих бедах во время засухи"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "Mob Justice"
-        ru = ""
+        ru = "Самосуд"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_14.png[/img]{The rainmaker doesn't make it far. %Their_dude% elaborate robes snag on a broken cart, and the mob descends upon %them_dude% like a pack of starved hounds. You watch with grim detachment as the furious peasants exact their toll. It is not a clean or quiet affair. By the time they step back, panting and covered in blood, there is little more left of the shuckster than a broken pile of rags and meat.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_14.png[/img]{Вызыватель дождя далеко не убегает. Его вычурные одежды цепляются за сломанную телегу, и толпа набрасывается на него, точно стая голодных псов. Вы мрачно и отстранённо наблюдаете, как разъярённые крестьяне вершат свой суд. Зрелище выходит нечистым и не тихим. Когда они наконец отступают, тяжело дыша и перемазанные кровью, от шарлатана остаётся немногое — лишь изломанная куча тряпья и мяса.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "A harsh world."
-        ru = ""
+        ru = "Суровый мир."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "Blood in the Valley"
-        ru = ""
+        ru = "Кровь в долине"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_36.png[/img]{As the mob slowly walks away from the ruined corpse, a shadow falls over the village.\n\nA violent thunderclap shakes the earth, and heavy drops of rain begin to pour from the sky, washing the blood from the cobblestones, soaking the peasants and your company alike. The mob falls silent, their fury replaced by superstitious feelings of awe dread. Several drop to their knees in the mud, staring at the sky.\n\nPerhaps the gods didn't want a dance. They wanted a sacrifice.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_36.png[/img]{Толпа медленно отходит от изувеченного трупа, и на деревню падает тень.\n\nГромовой удар сотрясает землю, и с неба начинают хлестать тяжёлые капли дождя, смывая кровь с булыжников и промочивая до нитки и крестьян, и ваш отряд. Толпа смолкает; ярость сменяется суеверным ужасом и трепетом. Несколько человек падают на колени в грязь и смотрят в небо.\n\nБыть может, богам была нужна не пляска. Им нужна была жертва.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Uncanny."
-        ru = ""
+        ru = "Жутко."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "Misplaced Anger"
-        ru = ""
+        ru = "Гнев не по адресу"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{The %person_dude% is dead, but the sky remains an unyielding blue. The mob's bloodlust however, has been stoked rather than sated. A gaunt man with a rusted sickle points a bloody finger directly at your company.%SPEECH_ON%They rode into town just as %they_dude% did! They're in on it! They came to laugh at our suffering!%SPEECH_OFF%The accusation hangs heavily in the air and the starving mob doesn't need much rousing. The crowd starts forward, makeshift weapons raised.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{Шарлатан мёртв, но небо остаётся всё тем же непреклонно-синим. А вот жажда крови в толпе не утолена — напротив, она разгорелась сильнее. Измождённый мужчина с ржавым серпом тычет окровавленным пальцем прямо в ваш отряд.%SPEECH_ON%Они въехали в город точно так же, как и он! Они заодно! Пришли посмеяться над нашими муками!%SPEECH_OFF% Обвинение тяжело повисает в воздухе, а голодной толпе не нужно долго подогревать ярость. Люди идут вперёд, подняв самодельное оружие.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Fall back! We're leaving!"
-        ru = ""
+        ru = "Отходим! Убираемся отсюда!"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Let's give the rabble a lesson."
-        ru = ""
+        ru = "Проучим этот сброд."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_75.png[/img]{You decide a starving, furious mob is not something the company needs today. You hurriedly signal the men to back away. The peasants spit at their feet, hurling insults and shaking their makeshift weapons at you. Clearly they won't be particularly happy to deal with outsiders for a while. You leave the settlement, leaving them to their misery.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_75.png[/img]{Вы решаете, что голодная разъярённая толпа сегодня отряду ни к чему. Вы торопливо подаёте бойцам знак отступить. Крестьяне плюют себе под ноги, осыпают вас проклятиями и потрясают самодельным оружием. Ясно, что с чужаками они ещё какое-то время мириться не будут. Вы покидаете поселение, оставляя их наедине со своими бедами.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_43.png[/img]{What the rainmaker lacked in %their_dude% supposed craft, %they_dude% certainly doesn't in nimbleness and flight of feet. %They_dude% dodges grabbing hands and vaults a fence to disappear between the buildings. The mob howls in frustration. Denied their victim, the starving, furious crowd searches for anyone to vent their frustrations upon.%SPEECH_ON%Outsiders! They're all the same! Bleeding us dry!%SPEECH_OFF%One voice shrieks. Suddenly, stones and crude farming tools are being brandished in the direction of the company.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_43.png[/img]{Чего вызывателю дождя было не занимать, так это ловкости и резвости. Он уворачивается от тянущихся к нему рук, перемахивает через забор и исчезает меж домов. Толпа разочарованно воет. Лишившись жертвы, голодная разъярённая публика ищет, на ком бы сорвать злость.%SPEECH_ON%Чужаки! Все они одинаковы! Выжимают из нас все соки!%SPEECH_OFF% — визжит чей-то голос. Внезапно в сторону отряда взлетают камни и заносятся грубые крестьянские орудия.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "A Bloody Lesson"
-        ru = ""
+        ru = "Кровавый урок"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_141.png[/img]{You refuse to be chased off by a pack of half-starved peasants. You order the men into formation, and the resulting brawl is short and brutal. You don't use the edges of your blades, mostly relying on fists and the flat of your weapons, but the peasants give back almost as good as they take.\n\n Eventually, they break, groaning, leaving with bruised ribs. The men gather whatever crude implements they dropped in their haste to flee. You spit a curse at the town and order your battered men to march on.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_141.png[/img]{Вы не позволите какой-то шайке полуголодных крестьян выгнать себя из города. Вы строите бойцов, и завязавшаяся драка получается короткой и жестокой. Клинки вы в ход не пускаете — больше работаете кулаками и плашмя, — но крестьяне огрызаются едва ли не так же яростно, как получают.\n\n В конце концов они сдаются, стонут и уходят с ушибленными рёбрами. Бойцы подбирают грубый скарб, который те побросали в спешке бегства. Вы плюёте в сторону городка с проклятием и приказываете побитым бойцам идти дальше.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "I knew it would end up like this."
-        ru = ""
+        ru = "Я так и знал, что этим кончится."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().start.::Legends.S.getClosestSettlement().getFactionOfType(::Const.FactionType.Settlement).addPlayerRelation()
     {
         en = "Brawled with the local peasantry"
-        ru = ""
+        ru = "Подрались с местными крестьянами"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_70.png[/img]{The rainmaker darts into an alley, but finds %themselves_dude% staring down the cold steel of %randombrother%. %dude% crashes to %their_dude% knees, throwing up %their_dude% hands in surrender as the roar of the angry mob can be heard from behind.%SPEECH_ON%Mercy! Please! I'm just trying to survive! I'm just a %person_dude% with a hungry belly!%SPEECH_OFF%%They_dude% pleads, trembling violently.\n\nThe mob is just around the corner. You have mere seconds to decide what to do with the scammer.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_70.png[/img]{Вызыватель дождя ныряет в переулок, но утыкается взглядом в холодную сталь %randombrother%. %dude% падает на колени и вскидывает руки в знак сдачи, а позади уже слышен рёв разъярённой толпы.%SPEECH_ON%Пощады! Прошу! Я просто хочу выжить! Я простой человек с пустым брюхом!%SPEECH_OFF% Он умоляет, дрожа всем телом.\n\nТолпа уже за углом. У вас считаные секунды, чтобы решить, что делать с мошенником.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Hand %them_dude% over to the peasants."
-        ru = ""
+        ru = "Выдать его крестьянам."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Stand your ground. We're keeping %them_dude%."
-        ru = ""
+        ru = "Стоять на своём. Он остаётся у нас."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "A Slippery Fish"
-        ru = ""
+        ru = "Скользкая рыба"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_20.png[/img]{You order your men to fan out and cut off the rainmaker's escape, but %they're_dude% like a greased pig. %They_dude% slips through a gap in a rotting fence, scrambles over a low rooftop, and completely vanishes into the parched countryside. The mob howls in frustration behind you, but there is noone to vent their rage upon. The drought remains, as does the misery.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_20.png[/img]{Вы приказываете бойцам рассыпаться и отрезать вызывателю дождя путь к отступлению, но он скользкий, как намазанная жиром свинья. Он проскальзывает в щель в прогнившем заборе, перемахивает через низкую крышу и окончательно исчезает в иссохших окрестностях. Позади вас толпа воет от досады, но излить ярость больше не на кого. Засуха остаётся — как и нищета.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "%They're_dude% gone."
-        ru = ""
+        ru = "Ускользнул."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "The Death of a Shuckster"
-        ru = ""
+        ru = "Смерть шарлатана"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_14.png[/img]{You step aside and shove the weeping %person_dude% toward the angry crowd. The seeming leader of the mob, grateful for your assistance in dispensing justice, offers a nod before falling upon the charlatan. It is a gruesome, bloody spectacle as they tear the false rainmaker limb from limb.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_14.png[/img]{Вы отступаете в сторону и толкаете рыдающего шарлатана в объятия разъярённой толпы. Мнимый главарь сброда, благодарный за помощь в отправлении правосудия, кивает вам, прежде чем наброситься на обманщика. Зрелище выходит отвратительное и кровавое: лжеца-вызывателя дождя рвут на части.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "%They_dude% earned that."
-        ru = ""
+        ru = "Он это заслужил."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().start.::Legends.S.getClosestSettlement().getFactionOfType(::Const.FactionType.Settlement).addPlayerRelation()
     {
         en = "Helped the mob catch a scammer"
-        ru = ""
+        ru = "Помогли толпе поймать мошенника"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "Justice?"
-        ru = ""
+        ru = "Правосудие?"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]{The %person_dude% is dead, and the sky remains clear. The mob's bloodlust has been entirely quenched on the charlatan. They disperse slowly back to their homes, dragging what family heirlooms they were able to recover with them. You gather your men and depart the town.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_79.png[/img]{Шарлатан мёртв, а небо остаётся ясным. Жажда крови в толпе полностью утолена на обманщике. Люди неспешно расходятся по домам, унося с собой те фамильные реликвии, которые сумели вернуть. Вы собираете бойцов и покидаете город.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Time to move on."
-        ru = ""
+        ru = "Пора идти дальше."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "A Life for a Life"
-        ru = ""
+        ru = "Жизнь за жизнь"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_141.png[/img]{You order your men into formation. When the peasants realize you intend to deny them their justice, a fight breaks out.\n\nThe resulting brawl is ugly. Your men use the flat of their blades and fists against farming tools and stones. Eventually, the battered mob breaks and scatters, but even as they retreat, they don't spare you their words.\n\nYou grab the trembling rainmaker by the scruff of %their_dude% neck.%SPEECH_ON%You owe us your life. The question is, how are you going to pay for it?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_141.png[/img]{Вы строите бойцов. Когда крестьяне понимают, что вы не намерены отдавать им правосудие, вспыхивает драка.\n\nПотасовка выходит безобразной. Ваши бойцы работают плашмя клинками и кулаками против крестьянских орудий и камней. В конце концов избитая толпа ломается и рассеивается, но даже отступая, люди не скупятся на проклятия.\n\nВы хватаете дрожащего вызывателя дождя за шиворот.%SPEECH_ON%Ты обязан нам жизнью. Вопрос лишь в том, как ты за неё расплатишься?%SPEECH_OFF%}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         // Text = "We might yet make a %sibling_dude% out of you.",
         mode = "pattern"
         en = "We might yet make a %sibling_dude% out of you."
-        ru = ""
+        ru = "Мы ещё можем сделать из тебя брата по оружию."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.getResult._event.m.Dude.getBackground().m.RawDescription
     {
         en = "You saved %name% from a lynching. With nowhere else to go, the charlatan decided to put %their% talents to use as a mercenary."
-        ru = ""
+        ru = "Вы спасли %name% от расправы толпы. Шарлатану больше было некуда податься, и он решил применить свои таланты на ниве наёмничества."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "Get out of here before I change my mind."
-        ru = ""
+        ru = "Убирайся отсюда, пока я не передумал."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().start.Options.Text[0]
     {
         // this.Options.Text[0] = ::World.Assets.getOrigin().getID() == "scenario.manhunters" ? "Keep %them_dude% chained, lest %they_dude% tries running again." : "We might yet make a %sibling_dude% out of you.";
         en = "Keep %them_dude% chained, lest %they_dude% tries running again."
-        ru = ""
+        ru = "Держите его на цепи, не то снова попробует сбежать."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().start.::Legends.S.getClosestSettlement().getFactionOfType(::Const.FactionType.Settlement).addPlayerRelation()
     {
         en = "You brawled with the local peasantry to protect a scammer"
-        ru = ""
+        ru = "Подрались с местными крестьянами, защищая мошенника"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "New Blood"
-        ru = ""
+        ru = "Новая кровь"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_92.png[/img]{%dude% vigorously nods, not realizing the grim fate that may be awaiting %them_dude%.%SPEECH_ON%Yes! Yes, a thousand times yes! My life is yours, captain! I promise you won't regret your decision!%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]{%dude% энергично кивает, не подозревая, какая мрачная участь может его ждать.%SPEECH_ON%Да! Да, тысячу раз да! Моя жизнь принадлежит вам, капитан! Обещаю, вы не пожалеете о своём решении!%SPEECH_OFF%}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "We'll see about that."
-        ru = ""
+        ru = "Это мы ещё увидим."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Title
     {
         en = "A Grateful Charlatan"
-        ru = ""
+        ru = "Благодарный шарлатан"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{The %person_dude% looks at you, stunned. %They_dude% drops to %their_dude% knees and presses a frantic kiss to your gauntlet.%SPEECH_ON%Thank you! The gods truly bless you, sir! I will sing praises of your company from here to the furthest corners of the world!%SPEECH_OFF%%They_dude% presses a small pouch of crowns into your hand before scrambling off into the dust.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Он смотрит на вас остолбенело, падает на колени и в исступлении целует вашу латную перчатку.%SPEECH_ON%Спасибо! Сами боги благословляют вас, сударь! Я буду славить ваш отряд от этих мест до самых дальних краёв света!%SPEECH_OFF% Он вкладывает вам в руку небольшой кошель с кронами и торопливо уносится прочь, поднимая пыль.}"
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().Options.Text
     {
         en = "What a curious day."
-        ru = ""
+        ru = "Что за странный день."
     }
     // context: legend_shuckster_encounter.createScreens.m.Screens.push().start.List.push().text
     {
         // text = "You gain [color=" + ::Const.UI.Color.PositiveEventValue + "]" + money + "[/color] Crowns"
         mode = "pattern"
-        en = "You gain [color=<::Const.UI.Color.PositiveEventValue>]<money>[/color] Crowns"
-        ru = ""
+        en = "You gain [color=<color:str>]<money:int>[/color] Crowns"
+        ru = "Вы получаете [color=<color>]<money>[/color] крон"
     }
     // context: legend_shuckster_encounter.onPrepareVariables._vars.push()
-    {
-        en = "catcher"
-        ru = ""
-    }
+    // en = "catcher"  // имя переменной шаблона
     // context: legend_shuckster_encounter.onPrepareVariables._vars.push()
-    {
-        en = "dude"
-        ru = ""
-    }
+    // en = "dude"  // имя переменной шаблона
     // FILE: scripts\entity\tactical\enemies\legend_bandit_outrider.nut
     // context: legend_bandit_outrider.create.m.ShakeLayers
     {
@@ -75919,25 +75842,25 @@ local pairs = [
     // context: barber_building.create.m.Description
     {
         en = "Customize the appearance of the mercenaries in the company."
-        ru = ""
+        ru = "Изменить внешность наёмников отряда."
     }
     // FILE: scripts\entity\world\camp\buildings\commander_building.nut
     // context: commander_building.create.m.Name
     {
         en = "Commanders Tent"
-        ru = ""
+        ru = "Шатёр командира"
     }
     // context: commander_building.create.m.Description
     {
         en = "Assign mercenaries to different tasks while encamped. Tasks that require leaving the camp are restricted while escorting."
-        ru = ""
+        ru = "Распределять наёмников по разным занятиям, пока отряд стоит лагерем. Занятия, требующие покинуть лагерь, недоступны во время сопровождения."
     }
     // context: commander_building.getLevel
     // en = "full"  // внутренняя строка (v19)
     // context: commander_building.getDescription
     {
         en = "Take care of your company needs while campaigning. Assign brothers to work in tents. Every tent action requires time and is only performed while camping unless stated otherwise. Tents can be upgraded in the retinue screen."
-        ru = ""
+        ru = "Решайте нужды отряда в походе. Назначайте бойцов работать в шатрах. Каждое действие в шатре требует времени и выполняется только в лагере, если не сказано иное. Шатры можно улучшить на экране свиты."
     }
     // FILE: scripts\entity\world\camp\buildings\crafting_building.nut
     // context: crafting_building.create.m.Slot
@@ -75945,35 +75868,32 @@ local pairs = [
     // context: crafting_building.create.m.Description
     {
         en = "Craft items"
-        ru = ""
+        ru = "Изготавливать предметы"
     }
     // context: crafting_building.create.sounds.getCampSounds()
-    {
-        en = "taxidermist"
-        ru = ""
-    }
+    // en = "taxidermist"  // идентификатор звуков лагеря
     // context: crafting_building.getDescription
     {
         en = "Craft items in selected order when encamped. Partial progress is kept."
-        ru = ""
+        ru = "Изготавливать выбранные предметы в лагере. Незавершённая работа сохраняется."
     }
     // FILE: scripts\entity\world\camp\buildings\enchanter_building.nut
     // context: enchanter_building.m.ActivityName
     {
         en = "Enchant"
-        ru = ""
+        ru = "Зачаровать"
     }
     // context: enchanter_building.create.m.Slot
     // en = "enchant"  // внутренний ключ
     // context: enchanter_building.create.m.Description
     {
         en = "Oooo.. Pretty glowing things..."
-        ru = ""
+        ru = "О-о-о... Красивые светящиеся штучки..."
     }
     // context: enchanter_building.getDescription
     {
         en = "Inscribe runes in selected order when encamped. Partial progress is kept. Only the Vala can work here."
-        ru = ""
+        ru = "Наносить выбранные руны в лагере. Незавершённая работа сохраняется. Здесь может работать только вёльва."
     }
     // FILE: scripts\entity\world\camp\buildings\fletcher_building.nut
     // context: fletcher_building.create.m.Slot
@@ -75981,90 +75901,71 @@ local pairs = [
     // context: fletcher_building.create.m.Description
     {
         en = "Make some ammo"
-        ru = ""
+        ru = "Делать боеприпасы"
     }
     // context: fletcher_building.create.sounds.getCampSounds()
+    // en = "fletcher"  // идентификатор звуков лагеря
+    // context: fletcher_building.getTitle
     {
-        en = "fletcher"
-        ru = ""
+        // return this.m.Name + (this.getUpgraded() ? " *Upgraded*" : " *Not Upgraded*");
+        mode = "pattern"
+        en = "<name:str> *Upgraded*"
+        ru = "<name:t> *Улучшено*"
     }
     // context: fletcher_building.getTitle
     {
         // return this.m.Name + (this.getUpgraded() ? " *Upgraded*" : " *Not Upgraded*");
         mode = "pattern"
-        en = "<this.m.Name> *Upgraded*"
-        ru = ""
-    }
-    // context: fletcher_building.getTitle
-    {
-        // return this.m.Name + (this.getUpgraded() ? " *Upgraded*" : " *Not Upgraded*");
-        mode = "pattern"
-        en = "<this.m.Name> *Not Upgraded*"
-        ru = ""
+        en = "<name:str> *Not Upgraded*"
+        ru = "<name:t> *Не улучшено*"
     }
     // context: fletcher_building.getDescription
     {
         en = "Craft ammunition while encamped."
-        ru = ""
+        ru = "Изготавливать боеприпасы, пока отряд стоит лагерем."
     }
     // context: fletcher_building.getModifierTooltip.ret.text
     {
         // text = "Produces " + ::Legends.Text.colorizeAndPluralize(mod.Craft / 2.0, "positive", "unit") + " of ammo per hour."
         mode = "pattern"
-        en = "Produces <::Legends.Text.colorizeAndPluralize(mod.Craft/2.0, positive, unit)> of ammo per hour."
-        ru = ""
+        en = "Produces <amount:str_tag> <units:word> of ammo per hour."
+        ru = "Выпуск боеприпасов: <amount> в час."
     }
     // context: fletcher_building.getModifierTooltip.ret.push().text.::Legends.Text.colorizeAndPluralize()
     {
         // text = ::Legends.Text.colorizeAndPluralize(bro[0] / 2.0, "positive", "unit") + " / hour " + bro[1] + " (" + bro[2] + ")"
         mode = "pattern"
-        en = "<::Legends.Text.colorizeAndPluralize(bro[0]/2.0, positive, unit)> / hour <bro[1]> (<bro[2]>)"
-        ru = ""
+        en = "<amount:str_tag> <units:word> / hour <name:str> (<background:str>)"
+        ru = "<amount> в час <name> (<background>)"
     }
     // context: fletcher_building.getLevel
-    {
-        // return (this.getUpgraded() ? "tent" : "dude") + "_" + (this.getAssignedBros() > 0 ? "full" : "empty");
-        en = "tent_full"
-        ru = ""
-    }
+    // en = "tent_full"  // идентификатор уровня здания
     // context: fletcher_building.getLevel
-    {
-        // return (this.getUpgraded() ? "tent" : "dude") + "_" + (this.getAssignedBros() > 0 ? "full" : "empty");
-        en = "tent_empty"
-        ru = ""
-    }
+    // en = "tent_empty"  // идентификатор уровня здания
     // context: fletcher_building.getLevel
-    {
-        // return (this.getUpgraded() ? "tent" : "dude") + "_" + (this.getAssignedBros() > 0 ? "full" : "empty");
-        en = "dude_full"
-        ru = ""
-    }
+    // en = "dude_full"  // идентификатор уровня здания
     // context: fletcher_building.getLevel
-    {
-        // return (this.getUpgraded() ? "tent" : "dude") + "_" + (this.getAssignedBros() > 0 ? "full" : "empty");
-        en = "dude_empty"
-        ru = ""
-    }
+    // en = "dude_empty"  // идентификатор уровня здания
     // context: fletcher_building.getResults.res.push().text
     {
         // text = "You created " + ::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.AmmoAdded), "positiveEvent", "unit") + " of ammunition."
         mode = "pattern"
-        en = "You created <::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.AmmoAdded), positiveEvent, unit)> of ammunition."
-        ru = ""
+        en = "You created <amount:str_tag> <units:word> of ammunition."
+        ru = "Создано боеприпасов: <amount>."
     }
     // context: fletcher_building.getResults.res.push().text
     {
         // text = "You gained " + ::Legends.Text.colorizeAndPluralize(item.getName(), "positiveEvent", "unit") + "."
         mode = "pattern"
-        en = "You gained <::Legends.Text.colorizeAndPluralize(item.getName(), positiveEvent, unit)>."
-        ru = ""
+        en = "You gained <item:str_tag> <units:word>."
+        ru = "Вы получили <item>."
     }
     // context: fletcher_building.update
     {
         // return "Fletched ... " + ::Math.floor(this.m.AmmoAdded) + " " + ::Legends.Text.pluralize(::Math.floor(this.m.AmmoAdded), "unit") + " of ammunition";
         mode = "pattern"
-        en = "Fletched ... <::Math.floor(this.m.AmmoAdded)> <::Legends.Text.pluralize(::Math.floor(this.m.AmmoAdded), unit)> of ammunition"
-        ru = ""
+        en = "Fletched ... <n:int> <units:word> of ammunition"
+        ru = "Изготовлено ... <n> боеприпасов"
     }
     // FILE: scripts\entity\world\camp\buildings\gatherer_building.nut
     // context: gatherer_building.create.m.Slot
@@ -76072,111 +75973,120 @@ local pairs = [
     // context: gatherer_building.create.m.Name
     {
         en = "Supply Tent"
-        ru = ""
+        ru = "Шатёр снабжения"
     }
     // context: gatherer_building.create.m.Description
     {
         en = "Send mercenaries out to gather supplies - meat, herbs, plants, skins, wood and ore. Mining and Woodcutting require some knowledge."
-        ru = ""
+        ru = "Отправляйте наёмников за припасами — мясом, травами, растениями, шкурами, древесиной и рудой. Для добычи и лесозаготовки нужны некоторые знания."
     }
     // context: gatherer_building.create.sounds.getCampSounds()
-    {
-        en = "gatherer"
-        ru = ""
-    }
+    // en = "gatherer"  // ключ звуковой дорожки лагеря (не отображается)
     // context: gatherer_building.getDescription
     {
         en = "Hunt for supplies - meat, herbs, plants, skins, wood and ore. Scrounging for supplies carries a risk of exhaustion and injury."
-        ru = ""
+        ru = "Добывайте припасы — мясо, травы, растения, шкуры, древесину и руду. Поиск припасов связан с риском истощения и травм."
     }
     // context: gatherer_building.getResults.res.push().text
     {
         // text = "The gatherers brought " + ::Legends.Text.colorizeAndPluralize(item.getName(), "positiveEvent") + "."
         mode = "pattern"
-        en = "The gatherers brought <::Legends.Text.colorizeAndPluralize(item.getName(), positiveEvent)>."
-        ru = ""
+        en = "The gatherers brought <item:str_tag>."
+        ru = "Сборщики принесли <item>."
     }
     // context: gatherer_building.getUpdateText.text
     {
         // local text = ["Gathered ... " + this.m.Items.len() + " items"];
         mode = "pattern"
-        en = "Gathered ... <this.m.Items.len()> items"
-        ru = ""
+        en = "Gathered ... <count:int> items"
+        plural = "count"
+        n1 = "Собрано ... <count> предмет"
+        n2 = "Собрано ... <count> предмета"
+        n5 = "Собрано ... <count> предметов"
     }
     // context: gatherer_building.getUpdateText
     {
         // return [text[0] + " (Inventory is full!)"];
         mode = "pattern"
-        en = "<text[0]> (Inventory is full!)"
-        ru = ""
+        en = "<text:str> (Inventory is full!)"
+        ru = "<text:t> (Обоз переполнен!)"
     }
     // context: gatherer_building.getUpdateText.text.push().::Legends.Text.pluralize()
     {
         // text.push((::Legends.Professions.ProfessionDefObjects[this.m.CurrentTarget.Profession].Name + " " + this.m.CurrentTarget.Name) + " ... " + hours + " " + ::Legends.Text.pluralize(hours, "hour"));
         mode = "pattern"
-        en = "<::Legends.Professions.ProfessionDefObjects[this.m.CurrentTarget.Profession].Name> <this.m.CurrentTarget.Name> ... <hours> <::Legends.Text.pluralize(hours, hour)>"
-        ru = ""
+        en = "<prof:word> <target:str> ... <hours:int> <hourword:word>"
+        plural = "hours"
+        n1 = "<prof:t>: <target:t> ... <hours> час"
+        n2 = "<prof:t>: <target:t> ... <hours> часа"
+        n5 = "<prof:t>: <target:t> ... <hours> часов"
     }
     // context: gatherer_building.getUpdateText.text.push().::String.replace()
     {
         // text.push((::String.replace(::Legends.Professions.ProfessionDefObjects[this.m.PreviousTarget.Profession].Name, "ing", "ed ") + this.m.PreviousTarget.Name + "!") + " ... " + hours + " " + ::Legends.Text.pluralize(hours, "hour"));
         mode = "pattern"
-        en = "<::String.replace(::Legends.Professions.ProfessionDefObjects[this.m.PreviousTarget.Profession].Name, ing, ed ) + this.m.PreviousTarget.Name>! ... <hours> <::Legends.Text.pluralize(hours, hour)>"
-        ru = ""
+        en = "<verb:word> <target:str>! ... <hours:int> <hourword:word>"
+        plural = "hours"
+        n1 = "Добыто: <target:t>! ... <hours> час"
+        n2 = "Добыто: <target:t>! ... <hours> часа"
+        n5 = "Добыто: <target:t>! ... <hours> часов"
     }
     // context: gatherer_building.getInfo.ret
     {
         // local ret = ["Gathering points per hour: " + (::Math.floor(mod.Craft * 100) / 100.0)];
         mode = "pattern"
-        en = "Gathering points per hour: <::Math.floor(mod.Craft*100)/100.0>"
-        ru = ""
+        en = "Gathering points per hour: <points:val>"
+        ru = "Очков сбора в час: <points>"
     }
     // context: gatherer_building.getInfo.ret.push()
     {
         // ret.push("Hunting Tier: " + (huntLevel != null ? (::Math.min(3, ::Math.floor(huntLevel / 7))) : 0));
         mode = "pattern"
-        en = "Hunting Tier: <::Math.min(3, ::Math.floor(huntLevel/7))>"
-        ru = ""
+        en = "Hunting Tier: <tier:int>"
+        ru = "Уровень охоты: <tier>"
     }
     // context: gatherer_building.getInfo.ret.push()
     {
         // ret.push("Hunting Tier: " + (huntLevel != null ? (::Math.min(3, ::Math.floor(huntLevel / 7))) : 0));
         mode = "pattern"
-        en = "Hunting Tier: <0>"
-        ru = ""
+        en = "Hunting Tier: <tier:word>"
+        ru = "Уровень охоты: <tier>"
     }
     // context: gatherer_building.getInfo.ret.push()
     {
         // ret.push("Current biome: <span style=\"color:" + ::Const.UI.Color.getHighlightLightBackgroundValue() + ";\">" + ::Const.World.TerrainLocation[biome] + "</span>");
         mode = "pattern"
-        en = "Current biome: <span style=\"color:<::Const.UI.Color.getHighlightLightBackgroundValue()>;\"><::Const.World.TerrainLocation[biome]></span>"
-        ru = ""
+        en = "Current biome: <open:str>;\"><biome:line>"
+        ru = "Текущий биом: <open>;\"><biome>"
     }
     // context: gatherer_building.getInfo.ret.push()
     {
         en = "No resources available in this location."
-        ru = ""
+        ru = "В этом месте нет доступных ресурсов."
     }
     // context: gatherer_building.getInfo.text
     {
         // local text = "- " + target.Name + (hours != null ? " (around " + hours + " " + ::Legends.Text.pluralize(hours, "hour") + ")" : "");
         mode = "pattern"
-        en = "- <target.Name> (around <hours> <::Legends.Text.pluralize(hours, hour)>)"
-        ru = ""
+        en = "- <target:str> (around <hours:int> <hourword:word>)"
+        plural = "hours"
+        n1 = "- <target:t> (примерно <hours> час)"
+        n2 = "- <target:t> (примерно <hours> часа)"
+        n5 = "- <target:t> (примерно <hours> часов)"
     }
     // context: gatherer_building.getInfo.text
     {
         // local text = "- " + target.Name + (hours != null ? " (around " + hours + " " + ::Legends.Text.pluralize(hours, "hour") + ")" : "");
         mode = "pattern"
-        en = "- <target.Name + >"
-        ru = ""
+        en = "- <target:str>"
+        ru = "- <target:t>"
     }
     // context: gatherer_building.getInfo.ret.push()
     {
         // ret.push("<span style=\"color:%negative%; display: inline-block; padding-left: 2rem;\">Requires Hunting Tier " + target.Tier + "</span>");
         mode = "pattern"
-        en = "<span style=\"color:%negative%; display: inline-block; padding-left: 2rem;\">Requires Hunting Tier <target.Tier></span>"
-        ru = ""
+        en = "<open:str>Requires Hunting Tier <tier:int><close:word>"
+        ru = "<open>Требуется уровень охоты <tier><close>"
     }
     // FILE: scripts\entity\world\camp\buildings\healer_building.nut
     // context: healer_building.create.m.Slot
@@ -76184,140 +76094,146 @@ local pairs = [
     // context: healer_building.create.m.Description
     {
         en = "Place brothers in reserves in order to heal from wounds."
-        ru = ""
+        ru = "Отправьте братьев в резерв, чтобы они залечивали раны."
     }
     // context: healer_building.create.sounds.getCampSounds()
-    {
-        en = "healer"
-        ru = ""
-    }
+    // en = "healer"  // ключ звуковой дорожки лагеря (не отображается)
     // context: healer_building.getDescription
     {
         en = "Injuries are a daily occurrence in a life of a mercenary. Assign brothers to patch up injuries and recover wounds of anyone in the company. Treating an injury costs extra medicine."
-        ru = ""
+        ru = "Травмы — обычное дело в жизни наёмника. Назначайте братьев залечивать травмы и раны любого члена отряда. Лечение травмы требует дополнительной медицины."
     }
     // context: healer_building.getModifierTooltip.ret.text
     {
         // text = "There are " + ::Legends.Text.colorizeAndPluralize(this.m.Queue.len(), "positive", "injury") + " queued to be treated."
         mode = "pattern"
-        en = "There are <::Legends.Text.colorizeAndPluralize(this.m.Queue.len(), positive, injury)> queued to be treated."
-        ru = ""
+        en = "There are <count:int_tag> <injuries:word> queued to be treated."
+        plural = "count"
+        n1 = "Ждёт лечения <count> травма."
+        n2 = "Ждут лечения <count> травмы."
+        n5 = "Ждут лечения <count> травм."
     }
     // context: healer_building.getModifierTooltip.ret.text
     {
         // text = "It will take " + ::Legends.Text.colorizeAndPluralize(this.getRequiredTime(), "positive", "hour") + " to treat all queued injuries."
         mode = "pattern"
-        en = "It will take <::Legends.Text.colorizeAndPluralize(this.getRequiredTime(), positive, hour)> to treat all queued injuries."
-        ru = ""
+        en = "It will take <hours:int_tag> <hoursw:word> to treat all queued injuries."
+        plural = "hours"
+        n1 = "Лечение всех травм в очереди займёт <hours> час."
+        n2 = "Лечение всех травм в очереди займёт <hours> часа."
+        n5 = "Лечение всех травм в очереди займёт <hours> часов."
     }
     // context: healer_building.getModifierTooltip.ret.text
     {
         // text = "It will take " + ::Legends.Text.colorizeAndPluralize(::Math.ceil(this.m.PointsNeeded / this.getRate()), "positive", "hour") + " to heal all HP."
         mode = "pattern"
-        en = "It will take <::Legends.Text.colorizeAndPluralize(::Math.ceil(this.m.PointsNeeded/this.getRate()), positive, hour)> to heal all HP."
-        ru = ""
+        en = "It will take <hours:int_tag> <hoursw:word> to heal all HP."
+        plural = "hours"
+        n1 = "Восстановление всех ОЗ займёт <hours> час."
+        n2 = "Восстановление всех ОЗ займёт <hours> часа."
+        n5 = "Восстановление всех ОЗ займёт <hours> часов."
     }
     // context: healer_building.getModifierTooltip.ret.text
     {
         // text = "Total healing modifier is " + ::Legends.Text.colorizeAndPluralize(this.m.Rate * 100.0, "positive", "", true) + "."
         mode = "pattern"
-        en = "Total healing modifier is <::Legends.Text.colorizeAndPluralize(this.m.Rate*100.0, positive, , true)>."
-        ru = ""
+        en = "Total healing modifier is <rate:val_tag>."
+        ru = "Суммарный модификатор лечения равен <rate>."
     }
     // context: healer_building.getModifierTooltip.ret.push().text.::Legends.Text.colorizeAndPluralize()
     {
         // text = ::Legends.Text.colorizeAndPluralize(bro[0] * 100.0, "positive", "", true) + " " + bro[1] + " (" + bro[2] + ")"
         mode = "pattern"
-        en = "<::Legends.Text.colorizeAndPluralize(bro[0]*100.0, positive, , true)> <bro[1]> (<bro[2]>)"
-        ru = ""
+        en = "<rate:val_tag> <bro:str> (<bg:str>)"
+        ru = "<rate> <bro> (<bg>)"
     }
     // context: healer_building.getResults.res.push().text
     {
         // text = "You used " + ::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.MedsUsedInjury), "negativeEvent", "unit") + " of medicine and treated " + ::Legends.Text.colorizeAndPluralize(this.m.InjuriesHealed.len(), "positiveEvent", "injury") + "."
         mode = "pattern"
-        en = "You used <::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.MedsUsedInjury), negativeEvent, unit)> of medicine and treated <::Legends.Text.colorizeAndPluralize(this.m.InjuriesHealed.len(), positiveEvent, injury)>."
-        ru = ""
+        en = "You used <meds:int_tag> <units:word> of medicine and treated <treated:int_tag> <injuries:word>."
+        plural = "treated"
+        n1 = "Израсходовано медицины: <meds>, вылечена <treated> травма."
+        n2 = "Израсходовано медицины: <meds>, вылечено <treated> травмы."
+        n5 = "Израсходовано медицины: <meds>, вылечено <treated> травм."
     }
     // context: healer_building.getResults.res.push().text
     {
         // text = "You used " + ::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.MedsUsedHP), "negativeEvent", "unit") + " of medicine and healed " + ::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.IntensiveHPHealed), "positiveEvent") + "."
         mode = "pattern"
-        en = "You used <::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.MedsUsedHP), negativeEvent, unit)> of medicine and healed <::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.IntensiveHPHealed), positiveEvent)>."
-        ru = ""
+        en = "You used <meds:int_tag> <units:word> of medicine and healed <hp:int_tag>."
+        ru = "Израсходовано медицины: <meds>, восстановлено <hp> ОЗ."
     }
     // context: healer_building.getResults.res.push().text
     {
         // text = i.BroName + " had " + ::String.replace(i.InjuryName, "(Treated)", "treated.")
         mode = "pattern"
-        en = "<i.BroName> had <::String.replace(i.InjuryName, (Treated), treated.)>"
-        ru = ""
+        en = "<bro:str> had <inj:line>"
+        ru = "<bro> получил травму: <inj>."
     }
     // context: healer_building.getResults.res.push().text
     {
         // text = bro.getName() + " healed " + ::Legends.Text.colorizeAndPluralize(::Math.floor(bro.getCampHealing()), "positiveEvent", "point") + "."
         mode = "pattern"
-        en = "<bro.getName()> healed <::Legends.Text.colorizeAndPluralize(::Math.floor(bro.getCampHealing()), positiveEvent, point)>."
-        ru = ""
+        en = "<bro:str> healed <points:int_tag> <ptword:word>."
+        ru = "<bro> восстановил <points> ОЗ."
     }
     // context: healer_building.getUpdateText
     {
         en = "No injuries being treated (Out of medicine!)"
-        ru = ""
+        ru = "Ни одна травма не лечится (Нет медицины!)"
     }
     // context: healer_building.getUpdateText.ret
     {
         // local ret = "Injuries Treated ... " + healedTotal + " of " + injTotal;
         mode = "pattern"
-        en = "Injuries Treated ... <healedTotal> of <injTotal>"
-        ru = ""
+        en = "Injuries Treated ... <healed:int> of <total:int>"
+        ru = "Вылечено травм ... <healed> из <total>"
     }
     // context: healer_building.getUpdateText
     {
         // ret += "\n" + ::Math.floor(activeInjury.Injury.getTreatedPercentage() * 10000) / 100.0 + "% of " + activeInjury.Injury.getName() + " healed";
         mode = "pattern"
-        en = "\n<::Math.floor(activeInjury.Injury.getTreatedPercentage()*10000)/100.0>% of <activeInjury.Injury.getName()> healed"
-        ru = ""
+        en = "\n<percent:str>% of <injury:str> healed"
+        ru = "\nЛечение травмы '<injury>': <percent>%"
     }
     // context: healer_building.update.healText
     {
         en = "Health points ... "
-        ru = ""
+        ru = "ОЗ ... "
     }
     // context: healer_building.queryConfigureSettings.Title
     {
         en = "Auto Intensive Care"
-        ru = ""
+        ru = "Автоинтенсивное лечение"
     }
     // context: healer_building.queryConfigureSettings.Buttons
     {
         en = "Manual"
-        ru = ""
+        ru = "Вручную"
     }
     // context: healer_building.queryConfigureSettings.Buttons
     {
         en = "Auto"
-        ru = ""
+        ru = "Авто"
     }
     // FILE: scripts\entity\world\camp\buildings\kitchen_building.nut
     // context: kitchen_building.m.ActivityName
     {
         en = "Cook"
-        ru = ""
+        ru = "Готовка"
     }
     // context: kitchen_building.create.m.Slot
-    {
-        en = "cook"
-        ru = ""
-    }
+    // en = "cook"  // ключ слота здания (не отображается)
     // context: kitchen_building.create.m.Name
     {
         en = "Kitchen"
-        ru = ""
+        ru = "Кухня"
     }
     // context: kitchen_building.getDescription
     {
         en = "Cook food in selected order when encamped. Partial progress is kept. Only brothers that know how to cook can work here."
-        ru = ""
+        ru = "Готовьте еду в выбранном порядке, пока отряд стоит лагерем. Достигнутый прогресс сохраняется. Работать здесь могут только братья, умеющие готовить."
     }
     // FILE: scripts\entity\world\camp\buildings\painter_building.nut
     // context: painter_building.create.m.Slot
@@ -76325,104 +76241,104 @@ local pairs = [
     // context: painter_building.create.m.Name
     {
         en = "Painting Tent"
-        ru = ""
+        ru = "Шатёр живописца"
     }
     // context: painter_building.create.m.Description
     {
         en = "Here you can repaint your armor."
-        ru = ""
+        ru = "Здесь можно перекрасить доспехи."
     }
     // context: painter_building.create.sounds.getCampSounds()
-    {
-        en = "scrap"
-        ru = ""
-    }
+    // en = "scrap"  // ключ звуковой дорожки лагеря (не отображается)
     // context: painter_building.getDescription
     {
         en = "Customize the appearance of weapons and armor in the company."
-        ru = ""
+        ru = "Изменяйте внешний вид оружия и доспехов отряда."
     }
     // context: painter_building.getLevel
-    {
-        en = "empty"
-        ru = ""
-    }
+    // en = "empty"  // ключ уровня здания для пути к изображению (не отображается)
     // FILE: scripts\entity\world\camp\buildings\repair_building.nut
     // context: repair_building.create.m.Slot
     // en = "repair"  // внутренний ключ
     // context: repair_building.create.m.Name
     {
         en = "Repair Tent"
-        ru = ""
+        ru = "Ремонтный шатёр"
     }
     // context: repair_building.create.m.Description
     {
         en = "Manage the repair of company items"
-        ru = ""
+        ru = "Управляйте ремонтом снаряжения отряда"
     }
     // context: repair_building.getDescription
     {
         en = "Repair damaged items in selected order. Equipped items are added automatically to the front of the queue at the end of the battle.\n\nRepair speed increases considerably when encamped. Default repair speed is based on game combat difficulty."
-        ru = ""
+        ru = "Ремонтируйте повреждённые предметы в выбранном порядке. Экипированные предметы автоматически добавляются в начало очереди в конце боя.\n\nВ лагере скорость ремонта значительно возрастает. Базовая скорость ремонта зависит от сложности боёв в игре."
     }
     // context: repair_building.getModifierTooltip.ret.text
     {
         // text = "There are " + ::Legends.Text.colorizeAndPluralize(nonNullEntries, "positive", "item") + " in the repair queue."
         mode = "pattern"
-        en = "There are <::Legends.Text.colorizeAndPluralize(nonNullEntries, positive, item)> in the repair queue."
-        ru = ""
+        en = "There are <count:int_tag> <items:word> in the repair queue."
+        plural = "count"
+        n1 = "В очереди на ремонт <count> предмет."
+        n2 = "В очереди на ремонт <count> предмета."
+        n5 = "В очереди на ремонт <count> предметов."
     }
     // context: repair_building.getModifierTooltip.ret.text
     {
         // text = "It will take " + ::Legends.Text.colorizeAndPluralize(this.getRequiredTime(), "positive", "hour") + " to repair all items in the queue."
         mode = "pattern"
-        en = "It will take <::Legends.Text.colorizeAndPluralize(this.getRequiredTime(), positive, hour)> to repair all items in the queue."
-        ru = ""
+        en = "It will take <hours:int_tag> <hoursw:word> to repair all items in the queue."
+        plural = "hours"
+        n1 = "Ремонт всех предметов в очереди займёт <hours> час."
+        n2 = "Ремонт всех предметов в очереди займёт <hours> часа."
+        n5 = "Ремонт всех предметов в очереди займёт <hours> часов."
     }
     // context: repair_building.getModifierTooltip.ret.text
     {
         // text = "Total repair modifier is " + ::Legends.Text.colorizeAndPluralize(mod.Craft, "positive", "unit") + " per hour."
         mode = "pattern"
-        en = "Total repair modifier is <::Legends.Text.colorizeAndPluralize(mod.Craft, positive, unit)> per hour."
-        ru = ""
+        en = "Total repair modifier is <rate:val_tag> <unit:word> per hour."
+        ru = "Суммарный модификатор ремонта равен <rate> ед. в час."
     }
     // context: repair_building.getModifierTooltip.ret.push().text.::Legends.Text.colorizeAndPluralize()
     {
         // text = ::Legends.Text.colorizeAndPluralize(bro[0], "positive", "unit") + " / hour " + bro[1] + " (" + bro[2] + ")"
         mode = "pattern"
-        en = "<::Legends.Text.colorizeAndPluralize(bro[0], positive, unit)> / hour <bro[1]> (<bro[2]>)"
-        ru = ""
+        en = "<rate:val_tag> <unit:word> / hour <bro:str> (<bg:str>)"
+        ru = "<rate> ед./ч <bro> (<bg>)"
     }
     // context: repair_building.getResults.text
     {
         // text = "You used " + ::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.ToolsUsed), "negativeEvent", "unit") + " of tools and repaired " + ::Legends.Text.colorizeAndPluralize(this.m.ItemsRepaired, "positiveEvent", "piece") + " of equipment."
         mode = "pattern"
-        en = "You used <::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.ToolsUsed), negativeEvent, unit)> of tools and repaired <::Legends.Text.colorizeAndPluralize(this.m.ItemsRepaired, positiveEvent, piece)> of equipment."
-        ru = ""
+        en = "You used <tools:int_tag> <units:word> of tools and repaired <repaired:int_tag> <pieces:word> of equipment."
+        ru = "Израсходовано инструментов: <tools>, отремонтировано предметов снаряжения: <repaired>."
     }
     // context: repair_building.getUpdateText
     {
         en = "No repairs queued"
-        ru = ""
+        ru = "Очередь ремонта пуста"
     }
     // context: repair_building.getUpdateText
     {
         en = "Repaired ... 100%"
-        ru = ""
+        ru = "Отремонтировано ... 100%"
     }
     // context: repair_building.getUpdateText
     {
         // return "Repaired ... " + (::Math.floor((this.m.PointsRepaired / this.m.PointsNeeded) * 10000) / 100.0) + "%" + (::World.Assets.getArmorParts() == 0 ? "(No tools left!)" : "");
         mode = "pattern"
-        en = "Repaired ... <::Math.floor(this.m.PointsRepaired/this.m.PointsNeeded*10000)/100.0>%(No tools left!)"
-        ru = ""
+        en = "Repaired ... <percent:str>%(No tools left!)"
+        ru = "Отремонтировано ... <percent>% (Нет инструментов!)"
     }
     // context: repair_building.getUpdateText
     {
         // return "Repaired ... " + (::Math.floor((this.m.PointsRepaired / this.m.PointsNeeded) * 10000) / 100.0) + "%" + (::World.Assets.getArmorParts() == 0 ? "(No tools left!)" : "");
         mode = "pattern"
-        en = "Repaired ... <::Math.floor(this.m.PointsRepaired/this.m.PointsNeeded*10000)/100.0>%"
-        ru = ""
+        en = "Repaired ... <percent:str>%"
+        ru = "Отремонтировано ... <percent>%"
     }
     // FILE: scripts\entity\world\camp\buildings\rest_building.nut
     // context: rest_building.create.m.Slot
@@ -76430,190 +76346,190 @@ local pairs = [
     // context: rest_building.create.m.Name
     {
         en = "Rest"
-        ru = ""
+        ru = "Отдых"
     }
     // context: rest_building.create.m.Description
     {
         en = "Company personnel who have not been assigned a task will rest and relax here."
-        ru = ""
+        ru = "Члены отряда, которым не назначено задание, будут отдыхать и расслабляться здесь."
     }
     // context: rest_building.getDescription
     {
         en = "Set your mercenaries to rest here. Prolonged rest can improve mood of even the grumpiest mercenary."
-        ru = ""
+        ru = "Отправляйте наёмников отдыхать сюда. Продолжительный отдых может улучшить настроение даже самого ворчливого наёмника."
     }
     // context: rest_building.completed.bro.improveMood()
     {
         en = "Was able to rest in camp"
-        ru = ""
+        ru = "Смог отдохнуть в лагере"
     }
     // context: rest_building.getRested.activities
     {
         // "While resting at camp, " + bro.getName() + " has a liquid lunch or three",
         mode = "pattern"
-        en = "While resting at camp, <bro.getName()> has a liquid lunch or three"
-        ru = ""
+        en = "While resting at camp, <bro:str> has a liquid lunch or three"
+        ru = "Отдыхая в лагере, <bro> пропускает за обедом рюмку-другую, а то и третью"
     }
     // context: rest_building.getRested.activities
     {
         // bro.getName() + " makes shadow puppets by the fire",
         mode = "pattern"
-        en = "<bro.getName()> makes shadow puppets by the fire"
-        ru = ""
+        en = "<bro:str> makes shadow puppets by the fire"
+        ru = "<bro> делает теневых кукол у костра"
     }
     // context: rest_building.getRested.activities
     {
         // bro.getName() + " naps through the day",
         mode = "pattern"
-        en = "<bro.getName()> naps through the day"
-        ru = ""
+        en = "<bro:str> naps through the day"
+        ru = "<bro> дремлет весь день"
     }
     // context: rest_building.getRested.activities
     {
         // bro.getName() + " yells unconstructive criticism at the rest of the camp",
         mode = "pattern"
-        en = "<bro.getName()> yells unconstructive criticism at the rest of the camp"
-        ru = ""
+        en = "<bro:str> yells unconstructive criticism at the rest of the camp"
+        ru = "<bro> выкрикивает остальным в лагере неконструктивную критику"
     }
     // context: rest_building.getRested.activities
     {
         // bro.getName() + " frolics through a nearby flower patch",
         mode = "pattern"
-        en = "<bro.getName()> frolics through a nearby flower patch"
-        ru = ""
+        en = "<bro:str> frolics through a nearby flower patch"
+        ru = "<bro> резвится на ближайшей цветочной поляне"
     }
     // context: rest_building.getRested.activities
     {
         // bro.getName() + " draws generously proportioned figures with a stick",
         mode = "pattern"
-        en = "<bro.getName()> draws generously proportioned figures with a stick"
-        ru = ""
+        en = "<bro:str> draws generously proportioned figures with a stick"
+        ru = "<bro> рисует палкой фигуры щедрых пропорций"
     }
     // context: rest_building.getRested.activities
     {
         // bro.getName() + " talks about putting a handgonne on an axe",
         mode = "pattern"
-        en = "<bro.getName()> talks about putting a handgonne on an axe"
-        ru = ""
+        en = "<bro:str> talks about putting a handgonne on an axe"
+        ru = "<bro> рассуждает о том, как приделать ручницу к топору"
     }
     // context: rest_building.getRested.activities
     {
-        // bro.getName() + " makes a makeshift flail with a stick and some onions"
+        // bro.getName() + " makes a makeshift flail with a stick and some onions",
         mode = "pattern"
-        en = "<bro.getName()> makes a makeshift flail with a stick and some onions"
-        ru = ""
+        en = "<bro:str> makes a makeshift flail with a stick and some onions"
+        ru = "<bro> мастерит самодельный цеп из палки и нескольких луковиц"
     }
     // context: rest_building.getRested.activities.push()
     {
         // activities.push(bro.getName() + " enthusiastically lectured the camp on the importance of living a holy life");
         mode = "pattern"
-        en = "<bro.getName()> enthusiastically lectured the camp on the importance of living a holy life"
-        ru = ""
+        en = "<bro:str> enthusiastically lectured the camp on the importance of living a holy life"
+        ru = "<bro> с воодушевлением прочёл лагерю проповедь о важности праведной жизни"
     }
     // context: rest_building.getRested.activities.push()
     {
         // activities.push(bro.getName() + " spends their time in front of an idol of the Old Gods, slowly offering a flesh sacrifice");
         mode = "pattern"
-        en = "<bro.getName()> spends their time in front of an idol of the Old Gods, slowly offering a flesh sacrifice"
-        ru = ""
+        en = "<bro:str> spends their time in front of an idol of the Old Gods, slowly offering a flesh sacrifice"
+        ru = "<bro> проводит время перед идолом Старых Богов, медленно принося в жертву собственную плоть"
     }
     // context: rest_building.getRested.activities.push()
     {
         // activities.push(bro.getName() + " enthusiastically spends their free time raving to the camp about the glories of Davkul");
         mode = "pattern"
-        en = "<bro.getName()> enthusiastically spends their free time raving to the camp about the glories of Davkul"
-        ru = ""
+        en = "<bro:str> enthusiastically spends their free time raving to the camp about the glories of Davkul"
+        ru = "<bro> с воодушевлением проводит свободное время, восторженно вещая лагерю о величии Давкула"
     }
     // context: rest_building.getRested.activities.push()
     {
         // activities.push(bro.getName() + " decides the best use of free time is to flex freshly oiled muscles");
         mode = "pattern"
-        en = "<bro.getName()> decides the best use of free time is to flex freshly oiled muscles"
-        ru = ""
+        en = "<bro:str> decides the best use of free time is to flex freshly oiled muscles"
+        ru = "<bro> решает, что лучшее применение свободного времени — играть свежевымасленными мышцами"
     }
     // context: rest_building.getRested.activities.push()
     {
         // activities.push(bro.getName() + " plays with a captured rat");
         mode = "pattern"
-        en = "<bro.getName()> plays with a captured rat"
-        ru = ""
+        en = "<bro:str> plays with a captured rat"
+        ru = "<bro> играет с пойманной крысой"
     }
     // context: rest_building.getRested.activities.push()
     {
         // activities.push(bro.getName() + " spends their time filling their pockets with sand");
         mode = "pattern"
-        en = "<bro.getName()> spends their time filling their pockets with sand"
-        ru = ""
+        en = "<bro:str> spends their time filling their pockets with sand"
+        ru = "<bro> проводит время, наполняя карманы песком"
     }
     // context: rest_building.getRested.activities.push()
     {
         // activities.push(bro.getName() + " sings and dances, to the entertainment of the entire camp");
         mode = "pattern"
-        en = "<bro.getName()> sings and dances, to the entertainment of the entire camp"
-        ru = ""
+        en = "<bro:str> sings and dances, to the entertainment of the entire camp"
+        ru = "<bro> поёт и пляшет на потеху всему лагерю"
     }
     // context: rest_building.getRested.activities.extend()
     {
         // bro.getName() + " blew some happy powder to take away from the pain",
         mode = "pattern"
-        en = "<bro.getName()> blew some happy powder to take away from the pain"
-        ru = ""
+        en = "<bro:str> blew some happy powder to take away from the pain"
+        ru = "<bro> вдохнул немного порошка радости, чтобы забыть о боли"
     }
     // context: rest_building.getRested.activities.extend()
     {
         // bro.getName() + " lied in a bedroll moaning in pain",
         mode = "pattern"
-        en = "<bro.getName()> lied in a bedroll moaning in pain"
-        ru = ""
+        en = "<bro:str> lied in a bedroll moaning in pain"
+        ru = "<bro> лежал в спальнике и стонал от боли"
     }
     // context: rest_building.getRested.activities.extend()
     {
         // bro.getName() + " spent time tending to fresh wounds",
         mode = "pattern"
-        en = "<bro.getName()> spent time tending to fresh wounds"
-        ru = ""
+        en = "<bro:str> spent time tending to fresh wounds"
+        ru = "<bro> провёл время, ухаживая за свежими ранами"
     }
     // context: rest_building.getRested.activities.extend()
     {
         // bro.getName() + " creatively cursed at anything and everything to distract from the pain"
         mode = "pattern"
-        en = "<bro.getName()> creatively cursed at anything and everything to distract from the pain"
-        ru = ""
+        en = "<bro:str> creatively cursed at anything and everything to distract from the pain"
+        ru = "<bro> изобретательно ругал всё на свете, отвлекаясь от боли"
     }
     // context: rest_building.getRested.activities.extend()
     {
         // bro.getName() + " organized a growing poison collection",
         mode = "pattern"
-        en = "<bro.getName()> organized a growing poison collection"
-        ru = ""
+        en = "<bro:str> organized a growing poison collection"
+        ru = "<bro> привёл в порядок растущую коллекцию ядов"
     }
     // context: rest_building.getRested.activities.extend()
     {
         // bro.getName() + " practiced standing menacingly on doorways",
         mode = "pattern"
-        en = "<bro.getName()> practiced standing menacingly on doorways"
-        ru = ""
+        en = "<bro:str> practiced standing menacingly on doorways"
+        ru = "<bro> тренировался угрожающе стоять в дверных проёмах"
     }
     // context: rest_building.getRested.activities.extend()
     {
         // bro.getName() + " menacingly cleaned dirt under fingernails with a knife",
         mode = "pattern"
-        en = "<bro.getName()> menacingly cleaned dirt under fingernails with a knife"
-        ru = ""
+        en = "<bro:str> menacingly cleaned dirt under fingernails with a knife"
+        ru = "<bro> угрожающе чистил грязь под ногтями ножом"
     }
     // context: rest_building.getRested.activities.extend()
     {
         // bro.getName() + " sharpened a dagger with an intense purpose"
         mode = "pattern"
-        en = "<bro.getName()> sharpened a dagger with an intense purpose"
-        ru = ""
+        en = "<bro:str> sharpened a dagger with an intense purpose"
+        ru = "<bro> точил кинжал с полной решимостью"
     }
     // context: rest_building.getRested.m.Results.push().text
     {
         // text = activities[::Math.rand(0, activities.len() - 1)] + " and " + ::Const.MoodStateEvent[bro.getMoodState()]
         mode = "pattern"
-        en = "<activities[::Math.rand(0, activities.len()-1)]> and <::Const.MoodStateEvent[bro.getMoodState()]>"
-        ru = ""
+        en = "<activities:str> and  <m1:word> <m2:str>"
+        ru = "<activities:t> и <m1> <m2>"
     }
     // FILE: scripts\entity\world\camp\buildings\scout_building.nut
     // context: scout_building.create.m.Slot
@@ -76621,589 +76537,551 @@ local pairs = [
     // context: scout_building.create.m.Name
     {
         en = "Patrol Station"
-        ru = ""
+        ru = "Патрульный пост"
     }
     // context: scout_building.create.m.Description
     {
         en = "Send out a patrol to keep an eye on the surrounding terrain"
-        ru = ""
+        ru = "Отправляйте патруль наблюдать за окрестностями"
     }
     // context: scout_building.getDescription
     {
         en = "Assign men to scout around and reveal information about the surroundings. Scouting carries a risk of exhaustion and injury."
-        ru = ""
+        ru = "Назначайте людей в разведку, чтобы получать сведения об окрестностях. Разведка сопряжена с риском истощения и травм."
     }
     // context: scout_building.getModifierTooltip.ret.text
     {
         // text = "Total patrol modifier is " + ::Legends.Text.colorizeAndPluralize(mod.Craft * 100.0, "positive", "", true) + "."
         mode = "pattern"
-        en = "Total patrol modifier is <::Legends.Text.colorizeAndPluralize(mod.Craft*100.0, positive, , true)>."
-        ru = ""
+        en = "Total patrol modifier is <rate:val_tag>."
+        ru = "Суммарный модификатор патруля равен <rate>."
     }
     // context: scout_building.completed.m.Results.push().Text
     {
         // Text = "Scouts covered the radius of " + ::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.Radius), "positiveEvent") + " around the camp."
         mode = "pattern"
-        en = "Scouts covered the radius of <::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.Radius), positiveEvent)> around the camp."
-        ru = ""
+        en = "Scouts covered the radius of <radius:int_tag> around the camp."
+        ru = "Разведчики охватили радиус <radius> вокруг лагеря."
     }
     // context: scout_building.completed.m.Results.push().Text
     {
         // Text = "While on patrol, " + mod.Modifiers[::Math.rand(0, mod.Modifiers.len() - 1)][1] + " discovered " + location.getName() + " has " + location.getDefenderCount() + " defenders."
         mode = "pattern"
-        en = "While on patrol, <mod.Modifiers[::Math.rand(0, mod.Modifiers.len()-1)][1]> discovered <location.getName()> has <location.getDefenderCount()> defenders."
-        ru = ""
+        en = "While on patrol, <bro:str> discovered <place:str> has <count:int> defenders."
+        plural = "count"
+        n1 = "Патрулируя окрестности, <bro> обнаружил, что <place> охраняет <count> защитник."
+        n2 = "Патрулируя окрестности, <bro> обнаружил, что <place> охраняют <count> защитника."
+        n5 = "Патрулируя окрестности, <bro> обнаружил, что <place> охраняют <count> защитников."
     }
     // context: scout_building.completed.tracks
     {
         en = "Orc"
-        ru = ""
+        ru = "Орк"
     }
     // context: scout_building.completed.tracks
     {
         en = "Human"
-        ru = ""
+        ru = "Человек"
     }
     // context: scout_building.completed.m.Results.push().Text
     {
         // Text = "While on patrol, " + mod.Modifiers[::Math.rand(0, mod.Modifiers.len() - 1)][1] + " came across some " + tracks + " tracks and followed them towards the " + ::Legends.Text.colorizeAndPluralize(location.getName(), "negativeEvent") + ". It is " + (::Const.Strings.Distance[::Math.min(::Const.Strings.Distance.len() - 1, playerTile.getDistanceTo(location.getTile()) / 30.0 * (::Const.Strings.Distance.len() - 1))]) + " to the " + ::Const.Strings.Direction8[playerTile.getDirection8To(location.getTile())] + "."
         mode = "pattern"
-        en = "While on patrol, <mod.Modifiers[::Math.rand(0, mod.Modifiers.len()-1)][1]> came across some <tracks> tracks and followed them towards the <::Legends.Text.colorizeAndPluralize(location.getName(), negativeEvent)>. It is <::Const.Strings.Distance[::Math.min(::Const.Strings.Distance.len()-1, playerTile.getDistanceTo(location.getTile())/30.0*::Const.Strings.Distance.len()-1)]> to the <::Const.Strings.Direction8[playerTile.getDirection8To(location.getTile())]>."
-        ru = ""
+        en = "While on patrol, <bro:str> came across some <tracks:str> tracks and followed them towards the <place:str_tag>. It is <distance:str> to the <direction:str>."
+        ru = "Во время патрулирования <bro> наткнулся на следы (<tracks:t>) и пошёл по ним к <place>. Это <distance> к <direction>."
     }
     // context: scout_building.getUpdateText
     {
         // return this.m.NumBros == 0 ? "No one on patrol!" : ("Patrol radius ... " + this.m.Radius);
         en = "No one on patrol!"
-        ru = ""
+        ru = "Никто не патрулирует!"
     }
     // context: scout_building.getUpdateText
     {
         // return this.m.NumBros == 0 ? "No one on patrol!" : ("Patrol radius ... " + this.m.Radius);
         mode = "pattern"
-        en = "Patrol radius ... <this.m.Radius>"
-        ru = ""
+        en = "Patrol radius ... <radius:val>"
+        ru = "Радиус патруля ... <radius>"
     }
     // FILE: scripts\entity\world\camp\buildings\training_building.nut
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "Short Guard "
-        ru = ""
+        ru = "короткой стойки "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "Upper Snake Guard "
-        ru = ""
+        ru = "верхней змеиной стойки "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "Bastard Cross "
-        ru = ""
+        ru = "креста бастарда "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "The Middle Iron Door "
-        ru = ""
+        ru = "средней железной двери "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "thrusts "
-        ru = ""
+        ru = "выпадов "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "trips "
-        ru = ""
+        ru = "подсечек "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "grapples "
-        ru = ""
+        ru = "захватов "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "foot passing "
-        ru = ""
+        ru = "работы ног "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "striking "
-        ru = ""
+        ru = "ударов "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "vambrace traps "
-        ru = ""
+        ru = "захватов наручей "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "a pommel bash "
-        ru = ""
+        ru = "удара навершием "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "half sword "
-        ru = ""
+        ru = "полумеча "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "The Thumb Scissor "
-        ru = ""
+        ru = "ножниц большого пальца "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "jabs "
-        ru = ""
+        ru = "тычков "
     }
     // context: training_building.m.TrainingDescriptors.M
     {
         en = "hand to hand combat "
-        ru = ""
+        ru = "рукопашного боя "
     }
     // context: training_building.m.TrainingDescriptors.T
     {
         en = "for hours, "
-        ru = ""
+        ru = "часами, "
     }
     // context: training_building.m.TrainingDescriptors.T
     {
         en = "all day, "
-        ru = ""
+        ru = "целый день, "
     }
     // context: training_building.m.TrainingDescriptors.T
     {
         en = "for several hours, "
-        ru = ""
+        ru = "несколько часов, "
     }
     // context: training_building.m.TrainingDescriptors.T
     {
         en = "until exhaustion, "
-        ru = ""
+        ru = "до изнеможения, "
     }
     // context: training_building.m.TrainingDescriptors.T
     {
         en = "as long as possible, "
-        ru = ""
+        ru = "как можно дольше, "
     }
     // context: training_building.m.TrainingDescriptors.A
     {
         en = " feels ready for a fight"
-        ru = ""
+        ru = " чувствует, что готов к бою"
     }
     // context: training_building.m.TrainingDescriptors.A
     {
         en = " needs a real opponent"
-        ru = ""
+        ru = " нуждается в настоящем противнике"
     }
     // context: training_building.m.TrainingDescriptors.A
     {
         en = " is prepared for battle"
-        ru = ""
+        ru = " подготовлен к битве"
     }
     // context: training_building.m.TrainingDescriptors.A
     {
         en = " is keen to try it out"
-        ru = ""
+        ru = " горит желанием испытать это на деле"
     }
     // context: training_building.m.TrainingDescriptors.A
     {
         en = " is ready for a scrap"
-        ru = ""
+        ru = " готов к драке"
     }
     // context: training_building.create.m.Slot
     // en = "train"  // внутренний ключ
     // context: training_building.create.m.Name
     {
         en = "Training Grounds"
-        ru = ""
+        ru = "Тренировочный плац"
     }
     // context: training_building.create.sounds.getCampSounds()
     {
         en = "training"
-        ru = ""
+        ru = "тренировка"
     }
     // context: training_building.getDescription
     {
         en = "Brothers will train here, gaining experience while camping. Every training session carries a risk of exhaustion and injury."
-        ru = ""
+        ru = "Братья будут тренироваться здесь, получая опыт во время привала. Каждая тренировка несёт риск истощения и травмы."
     }
     // context: training_building.getModifierTooltip.ret.text
     {
-        // text = "Total training modifier is " + ::Legends.Text.colorizeAndPluralize(mod.Craft * 100.0, "positive", "", true)
         mode = "pattern"
-        en = "Total training modifier is <::Legends.Text.colorizeAndPluralize(mod.Craft*100.0, positive, , true)>"
-        ru = ""
+        en = "Total training modifier is <mod:str_tag>"
+        ru = "Общий модификатор тренировки: <mod>"
     }
     // context: training_building.getModifierTooltip.ret.push().text.::Legends.Text.colorizeAndPluralize()
     {
-        // text = ::Legends.Text.colorizeAndPluralize(bro[0] * 100.0, "positive", "", true) + " " + bro[1] + " (" + bro[2] + ")" + (bro[3] ? " [color=%negative%]Training fulfilled[/color]" : "")
         mode = "pattern"
-        en = "<::Legends.Text.colorizeAndPluralize(bro[0]*100.0, positive, , true)> <bro[1]> (<bro[2]>) [color=%negative%]Training fulfilled[/color]"
-        ru = ""
+        en = "<mod:str_tag> <name:str> (<bg:str>) [color=%negative%]Training fulfilled[/color]"
+        ru = "<mod> <name> (<bg>) [color=%negative%]Обучение завершено[/color]"
     }
     // context: training_building.getDescriptors
     {
-        // return "After practicing " + this.m.TrainingDescriptors.M[(r / (this.m.TrainingDescriptors.A.len() * this.m.TrainingDescriptors.T.len())) % this.m.TrainingDescriptors.M.len()] + this.m.TrainingDescriptors.T[(r / this.m.TrainingDescriptors.A.len()) % this.m.TrainingDescriptors.T.len()] + bro.getName() + this.m.TrainingDescriptors.A[r % this.m.TrainingDescriptors.A.len()];
         mode = "pattern"
-        en = "After practicing <this.m.TrainingDescriptors.M>"
-        ru = ""
+        en = "After practicing <desc:line>"
+        ru = "После отработки <desc>"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " learned a new move"
-        ru = ""
+        ru = " выучил новый приём"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " finally nails the fancy parry they have been been practicing"
-        ru = ""
+        ru = " наконец-то освоил мудрёное парирование, которое так долго отрабатывал"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " invents an overly showy move"
-        ru = ""
+        ru = " придумал чрезмерно эффектный приём"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " finds a stance that feels more natural"
-        ru = ""
+        ru = " нашёл стойку, которая ощущается естественнее"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " learns how to adjust the new armor so it fits better"
-        ru = ""
+        ru = " научился подгонять новый доспех, чтобы он сидел лучше"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " has perfected a new skill in practice"
-        ru = ""
+        ru = " довёл на тренировке до совершенства новый приём"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " had their ego bruised and wants an outlet for frustration"
-        ru = ""
+        ru = " был задет за живое и ищет, куда выместить досаду"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " left the training dummy as nothing more than a pile of splinters"
-        ru = ""
+        ru = " оставил от тренировочного чучела лишь груду щепок"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " has practiced a skill so much it has become second nature"
-        ru = ""
+        ru = " так упорно отрабатывал приём, что тот стал для него второй натурой"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " feels more comfortable with their weapon"
-        ru = ""
+        ru = " стал увереннее чувствовать себя с оружием"
     }
     // context: training_building.getTrained.extraTrainingDescriptors
     {
         en = " sets a new personal best in training"
-        ru = ""
+        ru = " установил новый личный рекорд на тренировке"
     }
     // context: training_building.getTrained.extraTrainingDescriptors.push()
     {
         en = " figures out what end of the weapon to hold"
-        ru = ""
+        ru = " сообразил, за какой конец держать оружие"
     }
     // context: training_building.getTrained.extraTrainingDescriptors.push()
     {
         en = " remembers that you can move your legs as well as your arms"
-        ru = ""
+        ru = " вспомнил, что двигать можно не только руками, но и ногами"
     }
     // context: training_building.getTrained.m.Results.push().Text
     {
-        // Text = this.getDescriptors(bro, extraTrainingDescriptors) + " and gains " + ::Legends.Text.colorizeAndPluralize(bro.m.XP - originalXP, "positiveEvent") + " XP."
         mode = "pattern"
-        en = "<this.getDescriptors(bro, extraTrainingDescriptors)> and gains <::Legends.Text.colorizeAndPluralize(bro.m.XP-originalXP, positiveEvent)> XP."
-        ru = ""
+        en = "<desc:str> and gains <xp:int_tag> XP."
+        ru = "<desc> и получает <xp> опыта."
     }
     // context: training_building.getTrainedAfter11.extraTrainingDescriptors
     {
         en = " learned how to get most of the next battle"
-        ru = ""
+        ru = " научился получать максимум пользы от следующего боя"
     }
     // context: training_building.getTrainedAfter11.extraTrainingDescriptors
     {
         en = " finds a stance that can improve his experience in the next battle"
-        ru = ""
+        ru = " нашёл стойку, которая поможет ему лучше проявить себя в следующем бою"
     }
     // context: training_building.getTrainedAfter11.extraTrainingDescriptors
     {
         en = " is ready to learn more in the next battle"
-        ru = ""
+        ru = " готов узнать больше в следующем бою"
     }
     // context: training_building.getTrainedAfter11.m.Results.push().Text
     {
-        // Text = this.getDescriptors(bro, extraTrainingDescriptors) + " and gains a [color=%positiveEvent%]10%[/color] XP increase for the next battle."
         mode = "pattern"
-        en = "<this.getDescriptors(bro, extraTrainingDescriptors)> and gains a [color=%positiveEvent%]10%[/color] XP increase for the next battle."
-        ru = ""
+        en = "<desc:str> and gains a [color=%positiveEvent%]10%[/color] XP increase for the next battle."
+        ru = "<desc> и получает прибавку [color=%positiveEvent%]10%[/color] к опыту в следующем бою."
     }
     // context: training_building.getFailed.m.Results.push().Text
     {
-        // Text = _bro.getName() + " didn't learn anything useful."
         mode = "pattern"
-        en = "<_bro.getName()> didn't learn anything useful."
-        ru = ""
+        en = "<name:str> didn't learn anything useful."
+        ru = "<name> не узнал ничего полезного."
     }
     // context: training_building.getBonus.text
     {
         en = "Hitpoint"
-        ru = ""
+        ru = "ОЗ"
     }
     // context: training_building.getBonus.::logDebug()
     // en = "Intensive training attribute selection bug, please report it."  // отладочный лог
     // context: training_building.getBonus.m.Results.push().Text
     {
-        // Text = bro.getName() + " completed the training course and gained [color=%positiveEvent%]1[/color] " + text + ", Perk Point and " + ::Legends.Text.colorizeAndPluralize(::Legends.Traits.get(bro, traitConst).getName(), "positiveEvent")
         mode = "pattern"
-        en = "<bro.getName()> completed the training course and gained [color=%positiveEvent%]1[/color] <text>, Perk Point and <::Legends.Text.colorizeAndPluralize(::Legends.Traits.get(bro, , , traitConst).getName(), positiveEvent)>"
-        ru = ""
+        en = "<name:str> completed the training course and gained [color=%positiveEvent%]1[/color] <stat:str>, Perk Point and <trait:str_tag>"
+        ru = "<name> прошёл курс обучения и получил +[color=%positiveEvent%]1[/color] <stat:t>, очко навыка и черту <trait>"
     }
     // context: training_building.getBonus.m.Results.push().Text
     {
-        // Text = bro.getName() + " had a breakthrough training session and gains [color=%positiveEvent%]1[/color] " + text
         mode = "pattern"
-        en = "<bro.getName()> had a breakthrough training session and gains [color=%positiveEvent%]1[/color] <text>"
-        ru = ""
+        en = "<name:str> had a breakthrough training session and gains [color=%positiveEvent%]1[/color] <stat:str>"
+        ru = "<name> добился прорыва на тренировке и получает +[color=%positiveEvent%]1[/color] <stat:t>"
     }
     // context: training_building.getUpdateText
     {
-        // return "Training ... " + (this.getUpgraded() ? this.m.NumBros : (this.m.Untrained + " / " + this.m.NumBros)) + " brothers";
         mode = "pattern"
-        en = "Training ... <this.m.NumBros> brothers"
-        ru = ""
+        plural = "n"
+        en = "Training ... <n:int> brothers"
+        n1 = "Тренировка... <n> брат"
+        n2 = "Тренировка... <n> брата"
+        n5 = "Тренировка... <n> братьев"
     }
     // context: training_building.getUpdateText
     {
-        // return "Training ... " + (this.getUpgraded() ? this.m.NumBros : (this.m.Untrained + " / " + this.m.NumBros)) + " brothers";
         mode = "pattern"
-        en = "Training ... <this.m.Untrained> / <this.m.NumBros> brothers"
-        ru = ""
+        plural = "n"
+        en = "Training ... <u:int> / <n:int> brothers"
+        n1 = "Тренировка... <u> / <n> брат"
+        n2 = "Тренировка... <u> / <n> брата"
+        n5 = "Тренировка... <u> / <n> братьев"
     }
     // FILE: scripts\entity\world\camp\buildings\workshop_building.nut
     // context: workshop_building.create.m.Name
     {
         en = "Salvage Tent"
-        ru = ""
+        ru = "Шатёр разборки"
     }
     // context: workshop_building.create.m.Description
     {
         en = "Turn scrap into useable parts"
-        ru = ""
+        ru = "Превращение хлама в пригодные детали"
     }
     // context: workshop_building.getDescription
     {
         en = "Break down equipment into tools in selected order. Once an item reaches zero durability, it will be destroyed. Broken equipment that is set to autosalvage is scrapped for 1 tool each."
-        ru = ""
+        ru = "Разбирайте снаряжение на инструменты в выбранном порядке. Как только прочность предмета достигнет нуля, он будет уничтожен. Сломанное снаряжение, помеченное для авторазборки, разбирается на 1 инструмент за штуку."
     }
     // context: workshop_building.getModifierTooltip.ret.text
     {
-        // text = "There are " + ::Legends.Text.colorizeAndPluralize(nonNullEntries, "positive", "item") + " in the salvage queue."
         mode = "pattern"
-        en = "There are <::Legends.Text.colorizeAndPluralize(nonNullEntries, positive, item)> in the salvage queue."
-        ru = ""
+        plural = "count"
+        en = "There are <count:int_tag> <suffix:word> in the salvage queue."
+        n1 = "В очереди на разборку: <count> предмет."
+        n2 = "В очереди на разборку: <count> предмета."
+        n5 = "В очереди на разборку: <count> предметов."
     }
     // context: workshop_building.getModifierTooltip.ret.text
     {
-        // text = "It will take " + ::Legends.Text.colorizeAndPluralize(this.getRequiredTime(), "positive", "hour") + " to salvage all items in the queue."
         mode = "pattern"
-        en = "It will take <::Legends.Text.colorizeAndPluralize(this.getRequiredTime(), positive, hour)> to salvage all items in the queue."
-        ru = ""
+        plural = "hours"
+        en = "It will take <hours:int_tag> <unit:word> to salvage all items in the queue."
+        n1 = "Чтобы разобрать все предметы в очереди, потребуется <hours> час."
+        n2 = "Чтобы разобрать все предметы в очереди, потребуется <hours> часа."
+        n5 = "Чтобы разобрать все предметы в очереди, потребуется <hours> часов."
     }
     // context: workshop_building.getModifierTooltip.ret.text
     {
-        // text = "Total salvage modifier is " + ::Legends.Text.colorizeAndPluralize(mod.Craft, "positive", "unit") + " per hour."
         mode = "pattern"
-        en = "Total salvage modifier is <::Legends.Text.colorizeAndPluralize(mod.Craft, positive, unit)> per hour."
-        ru = ""
+        en = "Total salvage modifier is <mod:str_tag> <unit:word> per hour."
+        ru = "Общий модификатор разборки: <mod> ед. в час."
     }
     // context: workshop_building.getModifierTooltip.ret.push().text.::Legends.Text.colorizeAndPluralize()
     {
-        // text = ::Legends.Text.colorizeAndPluralize(broken, "positive", "broken item") + " set to auto salvage or sell will be scrapped."
         mode = "pattern"
-        en = "<::Legends.Text.colorizeAndPluralize(broken, positive, broken item)> set to auto salvage or sell will be scrapped."
-        ru = ""
+        plural = "count"
+        en = "<count:int_tag> <b:word> <unit:word> set to auto salvage or sell will be scrapped."
+        n1 = "<count> сломанный предмет, помеченный для авторазборки или продажи, будет разобран."
+        n2 = "<count> сломанных предмета, помеченных для авторазборки или продажи, будут разобраны."
+        n5 = "<count> сломанных предметов, помеченных для авторазборки или продажи, будут разобраны."
     }
     // context: workshop_building.getResults.text
     {
-        // text = "You created " + ::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.ToolsCreated), "positiveEvent", "unit") + " of tools and salvaged " + ::Legends.Text.colorizeAndPluralize(this.m.ItemsDestroyed, "negativeEvent", "piece") + " of equipment."
         mode = "pattern"
-        en = "You created <::Legends.Text.colorizeAndPluralize(::Math.floor(this.m.ToolsCreated), positiveEvent, unit)> of tools and salvaged <::Legends.Text.colorizeAndPluralize(this.m.ItemsDestroyed, negativeEvent, piece)> of equipment."
-        ru = ""
+        en = "You created <tools:int_tag> <toolsUnit:word> of tools and salvaged <pieces:int_tag> <piecesUnit:word> of equipment."
+        ru = "Вы создали <tools> ед. инструментов и разобрали <pieces> ед. снаряжения."
     }
     // context: workshop_building.getUpdateText
     {
-        // return this.m.ItemsDestroyed == 0 ? "No salvage queued" : "Salvaged ... 100%";
         en = "No salvage queued"
-        ru = ""
+        ru = "Очередь разборки пуста"
     }
     // context: workshop_building.getUpdateText
     {
-        // return this.m.ItemsDestroyed == 0 ? "No salvage queued" : "Salvaged ... 100%";
         en = "Salvaged ... 100%"
-        ru = ""
+        ru = "Разобрано... 100%"
     }
     // context: workshop_building.getUpdateText
     {
-        // return "Salvaged ... " + (::Math.floor((this.m.PointsSalvaged / this.m.PointsNeeded) * 10000) / 100.0) + "%" + (::World.Assets.getArmorPartsF() == ::World.Assets.getMaxArmorParts() ? "(At max tools!)" : "");
         mode = "pattern"
-        en = "Salvaged ... <::Math.floor(this.m.PointsSalvaged/this.m.PointsNeeded*10000)/100.0>%(At max tools!)"
-        ru = ""
+        en = "Salvaged ... <progress:str>%(At max tools!)"
+        ru = "Разобрано... <progress>%(Достигнут максимум инструментов!)"
     }
     // context: workshop_building.getUpdateText
     {
-        // return "Salvaged ... " + (::Math.floor((this.m.PointsSalvaged / this.m.PointsNeeded) * 10000) / 100.0) + "%" + (::World.Assets.getArmorPartsF() == ::World.Assets.getMaxArmorParts() ? "(At max tools!)" : "");
         mode = "pattern"
-        en = "Salvaged ... <::Math.floor(this.m.PointsSalvaged/this.m.PointsNeeded*10000)/100.0>%"
-        ru = ""
+        en = "Salvaged ... <progress:str>%"
+        ru = "Разобрано... <progress>%"
     }
     // FILE: scripts\entity\world\camp\camp_building.nut
     // context: camp_building.getUIImage
-    {
-        // return "ui/settlements/" + (this.m.TerrainLabel != "" ? this.m.TerrainLabel : (_terrain < 10 ? "0" + _terrain : _terrain)) + "_" + this.getSlot() + "_" + this.getLevel() + "_" + (::World.getTime().IsDaytime ? "day" : "night");
-        mode = "pattern"
-        en = "ui/settlements/<this.m.TerrainLabel>_<this.getSlot()>_<this.getLevel()>_day"
-        ru = ""
-    }
+    // en = "ui/settlements/<this.m.TerrainLabel>_<this.getSlot()>_<this.getLevel()>_day"  // путь к изображению (не отображается игроку)
     // context: camp_building.getUIImage
-    {
-        // return "ui/settlements/" + (this.m.TerrainLabel != "" ? this.m.TerrainLabel : (_terrain < 10 ? "0" + _terrain : _terrain)) + "_" + this.getSlot() + "_" + this.getLevel() + "_" + (::World.getTime().IsDaytime ? "day" : "night");
-        mode = "pattern"
-        en = "ui/settlements/<this.m.TerrainLabel>_<this.getSlot()>_<this.getLevel()>_night"
-        ru = ""
-    }
+    // en = "ui/settlements/<this.m.TerrainLabel>_<this.getSlot()>_<this.getLevel()>_night"  // путь к изображению (не отображается игроку)
     // context: camp_building.getUIImage
-    {
-        // return "ui/settlements/" + (this.m.TerrainLabel != "" ? this.m.TerrainLabel : (_terrain < 10 ? "0" + _terrain : _terrain)) + "_" + this.getSlot() + "_" + this.getLevel() + "_" + (::World.getTime().IsDaytime ? "day" : "night");
-        mode = "pattern"
-        en = "ui/settlements/0<_terrain>_<this.getSlot()>_<this.getLevel()>_day"
-        ru = ""
-    }
+    // en = "ui/settlements/0<_terrain>_<this.getSlot()>_<this.getLevel()>_day"  // путь к изображению (не отображается игроку)
     // context: camp_building.getUIImage
-    {
-        // return "ui/settlements/" + (this.m.TerrainLabel != "" ? this.m.TerrainLabel : (_terrain < 10 ? "0" + _terrain : _terrain)) + "_" + this.getSlot() + "_" + this.getLevel() + "_" + (::World.getTime().IsDaytime ? "day" : "night");
-        mode = "pattern"
-        en = "ui/settlements/0<_terrain>_<this.getSlot()>_<this.getLevel()>_night"
-        ru = ""
-    }
+    // en = "ui/settlements/0<_terrain>_<this.getSlot()>_<this.getLevel()>_night"  // путь к изображению (не отображается игроку)
     // context: camp_building.getUIImage
-    {
-        // return "ui/settlements/" + (this.m.TerrainLabel != "" ? this.m.TerrainLabel : (_terrain < 10 ? "0" + _terrain : _terrain)) + "_" + this.getSlot() + "_" + this.getLevel() + "_" + (::World.getTime().IsDaytime ? "day" : "night");
-        mode = "pattern"
-        en = "ui/settlements/<_terrain>_<this.getSlot()>_<this.getLevel()>_day"
-        ru = ""
-    }
+    // en = "ui/settlements/<_terrain>_<this.getSlot()>_<this.getLevel()>_day"  // путь к изображению (не отображается игроку)
     // context: camp_building.getUIImage
-    {
-        // return "ui/settlements/" + (this.m.TerrainLabel != "" ? this.m.TerrainLabel : (_terrain < 10 ? "0" + _terrain : _terrain)) + "_" + this.getSlot() + "_" + this.getLevel() + "_" + (::World.getTime().IsDaytime ? "day" : "night");
-        mode = "pattern"
-        en = "ui/settlements/<_terrain>_<this.getSlot()>_<this.getLevel()>_night"
-        ru = ""
-    }
+    // en = "ui/settlements/<_terrain>_<this.getSlot()>_<this.getLevel()>_night"  // путь к изображению (не отображается игроку)
     // context: camp_building.getTooltip.res.push().text
     {
         en = "Open Tent Dialog"
-        ru = ""
+        ru = "Открыть диалог шатра"
     }
     // context: camp_building.getTooltip.res.push().text
     {
         en = "Open Tent Menu in Commander Dialog"
-        ru = ""
+        ru = "Открыть меню шатра в диалоге командира"
     }
     // context: camp_building.isRecovering.addRecoveryReasonToResults()
     {
-        // this.addRecoveryReasonToResults(_bro, injuries ? "recovering from an injury" : skills.getAllSkillsOfType(::Const.SkillType.SemiInjury)[0].getName().tolower());
         en = "recovering from an injury"
-        ru = ""
+        ru = "восстановление после травмы"
     }
     // context: camp_building.addRecoveryReasonToResults.m.Results.push().Text
     {
-        // Text = _bro.getName() + " was " + cause + ", working at " + ::Math.round(::Legends.Camp.InjuredWorkMult * 100) + "% efficiency while " + this.m.ActivityName.tolower() + "."
         mode = "pattern"
-        en = "<_bro.getName()> was <cause>, working at <::Math.round(::Legends.Camp.InjuredWorkMult*100)>% efficiency while <this.m.ActivityName.tolower()>."
-        ru = ""
+        en = "<name:str> was <cause:str>, working at <eff:int>% efficiency while <activity:str>."
+        ru = "<name> работал с эффективностью <eff>% (<cause:t>)."
     }
     // context: camp_building.addNegativeSideEffects.addSideEffectToResults()
     {
-        // this.addSideEffectToResults("ui/icons/days_wounded.png", _bro.getName() + " suffers light wounds while " + this.m.ActivityName.tolower() + ".");
         mode = "pattern"
-        en = "<_bro.getName()> suffers light wounds while <this.m.ActivityName.tolower()>."
-        ru = ""
+        en = "<name:str> suffers light wounds while <activity:str>."
+        ru = "<name> получает лёгкие раны во время работы."
     }
     // context: camp_building.addNegativeSideEffects.addSideEffectToResults()
     {
-        // this.addSideEffectToResults(injury.getIcon(), _bro.getName() + " suffers " + injury.getNameOnly() + " while " + this.m.ActivityName.tolower() + ".");
         mode = "pattern"
-        en = "<_bro.getName()> suffers <injury.getNameOnly()> while <this.m.ActivityName.tolower()>."
-        ru = ""
+        en = "<name:str> suffers <injury:str> while <activity:str>."
+        ru = "<name> получает травму: <injury> во время работы."
     }
     // context: camp_building.addNegativeSideEffects.addSideEffectToResults()
     {
-        // this.addSideEffectToResults(effect.getIcon(), "Hard work during " + this.m.ActivityName + " left " + _bro.getName() + " Exhausted.");
         mode = "pattern"
-        en = "Hard work during <this.m.ActivityName> left <_bro.getName()> Exhausted."
-        ru = ""
+        en = "Hard work during <activity:word> left <name:str> Exhausted."
+        ru = "Тяжёлая работа измотала <name>."
     }
     // FILE: scripts\entity\world\camp\item_crafting_building.nut
     // context: item_crafting_building.getModifierTooltip.ret.text
     {
-        // text = "There are " + ::Legends.Text.colorizeAndPluralize(this.m.Queue.len(), "positive", "item") + " in the queue."
         mode = "pattern"
-        en = "There are <::Legends.Text.colorizeAndPluralize(this.m.Queue.len(), positive, item)> in the queue."
-        ru = ""
+        plural = "count"
+        en = "There are <count:int_tag> <suffix:word> in the queue."
+        n1 = "В очереди: <count> предмет."
+        n2 = "В очереди: <count> предмета."
+        n5 = "В очереди: <count> предметов."
     }
     // context: item_crafting_building.getModifierTooltip.ret.text
     {
-        // text = "It will take " + ::Legends.Text.colorizeAndPluralize(this.getRequiredTime(), "positive", "hour") + " to finish."
         mode = "pattern"
-        en = "It will take <::Legends.Text.colorizeAndPluralize(this.getRequiredTime(), positive, hour)> to finish."
-        ru = ""
+        plural = "hours"
+        en = "It will take <hours:int_tag> <unit:word> to finish."
+        n1 = "На завершение уйдёт <hours> час."
+        n2 = "На завершение уйдёт <hours> часа."
+        n5 = "На завершение уйдёт <hours> часов."
     }
     // context: item_crafting_building.getModifierTooltip.ret.text
     {
-        // text = "Total " + this.m.ActivityName.tolower() + "ing modifier is " + ::Legends.Text.colorizeAndPluralize(mod.Craft, "positive", "unit") + " per hour."
         mode = "pattern"
-        en = "Total <this.m.ActivityName.tolower()>ing modifier is <::Legends.Text.colorizeAndPluralize(mod.Craft, positive, unit)> per hour."
-        ru = ""
+        en = "Total <act:word>ing modifier is <mod:str_tag> <unit:word> per hour."
+        ru = "Общий модификатор работы: <mod> ед. в час."
     }
     // context: item_crafting_building.getResults.res.push().text
     {
-        // text = "Crafting completed: " + ::Legends.Text.colorizeAndPluralize(b.getName(), "positiveEvent") + "."
         mode = "pattern"
-        en = "Crafting completed: <::Legends.Text.colorizeAndPluralize(b.getName(), positiveEvent)>."
-        ru = ""
+        en = "Crafting completed: <item:str_tag>."
+        ru = "Изготовление завершено: <item>."
     }
     // context: item_crafting_building.getUpdateText
     {
-        // return "No one assigned to " + this.m.ActivityName.tolower();
         mode = "pattern"
-        en = "No one assigned to <this.m.ActivityName.tolower()>"
-        ru = ""
+        en = "No one assigned to <activity:word>"
+        ru = "Никто не назначен на работу."
     }
     // context: item_crafting_building.getUpdateText.ret
     {
-        // local ret = this.m.ActivityName + "ed ... " + crafted + " / ";
         mode = "pattern"
-        en = "<this.m.ActivityName>ed ... <crafted> / "
-        ru = ""
+        en = "<activity:str>ed ... <crafted:int> / <num:int>"
+        ru = "Готово... <crafted> / <num>"
     }
     // context: item_crafting_building.getUpdateText
     {
-        // return ret + numToCraft + " ... " + progress + "%" + (this.m.CurrentCraft != null ? " of " + this.m.CurrentCraft : "");
         mode = "pattern"
-        en = "<ret + numToCraft> ... <progress>% of <this.m.CurrentCraft>"
-        ru = ""
+        en = "<ret:str> ... <progress:str>% of <craft:str>"
+        ru = "Готово... <progress>% от <craft>."
     }
     // context: item_crafting_building.getUpdateText
     {
-        // return ret + numToCraft + " ... " + progress + "%" + (this.m.CurrentCraft != null ? " of " + this.m.CurrentCraft : "");
         mode = "pattern"
-        en = "<ret + numToCraft> ... <progress>%"
-        ru = ""
+        en = "<ret:str> ... <progress:str>%"
+        ru = "Готово... <progress>%."
     }
     // FILE: scripts\entity\world\locations\legend_beast_den_location.nut
     // context: legend_beast_den_location.onSpawned.m.Name
@@ -95267,232 +95145,232 @@ local pairs = [
     // context: arena_follower.create.m.Name
     {
         en = "Gladiator's Tools"
-        ru = ""
+        ru = "Снаряжение гладиатора"
     }
     // context: arena_follower.create.m.Description
     {
         en = "Winning fights in the arena can be tough, however with these tools one can entertain the croud for many more hours."
-        ru = ""
+        ru = "Побеждать в боях на арене бывает непросто, но с этим снаряжением можно ещё долгие часы развлекать публику."
     }
     // context: arena_follower.create.m.Effects
     {
         en = "Increase winnings from the arena by 25%"
-        ru = ""
+        ru = "Увеличивает выигрыши на арене на 25%"
     }
     // context: arena_follower.create.m.Effects
     {
         en = "Fight up to 3 arena matches per day"
-        ru = ""
+        ru = "Позволяет проводить до 3 боёв на арене в день"
     }
     // context: arena_follower.create.addRequirement()
     {
         en = "Triumph in 5 arena fights "
-        ru = ""
+        ru = "Одержать победу в 5 боях на арене "
     }
     // FILE: scripts\retinue\followers\crafting_upgrade.nut
     // context: crafting_upgrade.create.m.Name
     {
         en = "Organized Inventory"
-        ru = ""
+        ru = "Организованный инвентарь"
     }
     // context: crafting_upgrade.create.m.Description
     {
         en = "Boxes, vials and racks - all organized well, so the craftsman always knows where to look."
-        ru = ""
+        ru = "Ящики, склянки и стойки — всё разложено как надо, поэтому ремесленник всегда знает, куда смотреть."
     }
     // context: crafting_upgrade.create.m.Effects
     {
         en = "Increase crafting speed by 15%"
-        ru = ""
+        ru = "Увеличивает скорость изготовления на 15%"
     }
     // FILE: scripts\retinue\followers\enchanter_upgrade.nut
     // context: enchanter_upgrade.create.m.Name
     {
         en = "Enchanter's Abode"
-        ru = ""
+        ru = "Обитель зачарователя"
     }
     // context: enchanter_upgrade.create.m.Description
     {
         en = "The right tools, incense and a generous amount of candles all serve to create the proper setting for runecrafting."
-        ru = ""
+        ru = "Подходящие инструменты, благовония и щедрый запас свечей создают надлежащую обстановку для создания рун."
     }
     // context: enchanter_upgrade.create.m.Effects
     {
         en = "Increase enchanting speed by 15%"
-        ru = ""
+        ru = "Увеличивает скорость зачарования на 15%"
     }
     // context: enchanter_upgrade.create.m.Effects
     {
         en = "Produced runes have 50% increased potential"
-        ru = ""
+        ru = "Потенциал создаваемых рун увеличен на 50%"
     }
     // FILE: scripts\retinue\followers\fletcher_upgrade.nut
     // context: fletcher_upgrade.create.m.Name
     {
         en = "Ammunition Stores"
-        ru = ""
+        ru = "Запасы боеприпасов"
     }
     // context: fletcher_upgrade.create.m.Description
     {
         en = "Nothing warms a fighters heart like a full stockpile of ammunition."
-        ru = ""
+        ru = "Ничто так не греет сердце бойца, как полный запас боеприпасов."
     }
     // context: fletcher_upgrade.create.m.Effects
     {
         en = "Increase fletching speed by 15%"
-        ru = ""
+        ru = "Увеличивает скорость изготовления стрел на 15%"
     }
     // FILE: scripts\retinue\followers\gatherer_upgrade.nut
     // context: gatherer_upgrade.create.m.Name
     {
         en = "Gatherer's Tools"
-        ru = ""
+        ru = "Инструменты собирателя"
     }
     // context: gatherer_upgrade.create.m.Description
     {
         en = "Long treks into the wilds require being able to take care of oneself. And to carry the supplies."
-        ru = ""
+        ru = "Долгие походы в дикие земли требуют умения позаботиться о себе. И нести с собой припасы."
     }
     // context: gatherer_upgrade.create.m.Effects
     {
         en = "Increase gathering speed by 15%"
-        ru = ""
+        ru = "Увеличивает скорость сбора на 15%"
     }
     // context: gatherer_upgrade.create.m.Effects
     {
         en = "Reduces the chance of getting injured while gathering"
-        ru = ""
+        ru = "Снижает шанс получить травму во время сбора"
     }
     // context: gatherer_upgrade.create.m.Effects
     {
         en = "Reduces the search time for new gathering targets"
-        ru = ""
+        ru = "Сокращает время поиска новых мест для сбора"
     }
     // FILE: scripts\retinue\followers\healer_upgrade.nut
     // context: healer_upgrade.create.m.Name
     {
         en = "Surgeon's Table"
-        ru = ""
+        ru = "Стол хирурга"
     }
     // context: healer_upgrade.create.m.Description
     {
         en = "A sturdy table and all the instruments needed to stich flesh and set limbs. Or to saw them off if needs be."
-        ru = ""
+        ru = "Крепкий стол и все инструменты, необходимые, чтобы сшивать плоть и вправлять конечности. Или отпиливать их, если придётся."
     }
     // context: healer_upgrade.create.m.Effects
     {
         en = "Increase health regeneration speed by 15%"
-        ru = ""
+        ru = "Увеличивает скорость восстановления ОЗ на 15%"
     }
     // context: healer_upgrade.create.m.Effects
     {
         en = "Decreases the medicine cost of treating injuries by 25% and time by 33%"
-        ru = ""
+        ru = "Снижает расход медицины на лечение травм на 25%, а время — на 33%"
     }
     // context: healer_upgrade.create.m.Effects
     {
         en = "Enables intensive treatment - healing hitpoints faster at the cost of medicine"
-        ru = ""
+        ru = "Позволяет проводить интенсивное лечение — быстрее восстанавливать ОЗ за счёт медицины"
     }
     // FILE: scripts\retinue\followers\kitchen_upgrade.nut
     // context: kitchen_upgrade.create.m.Name
     {
         en = "Cook's Cauldron"
-        ru = ""
+        ru = "Котёл повара"
     }
     // context: kitchen_upgrade.create.m.Description
     {
         en = "A heavy iron pot in which stew is boiled. Proper grub for weary mercenaries."
-        ru = ""
+        ru = "Тяжёлый железный котёл, в котором варится похлёбка. Добротная жратва для усталых наёмников."
     }
     // context: kitchen_upgrade.create.m.Effects
     {
         en = "Increase cooking speed by 15%"
-        ru = ""
+        ru = "Увеличивает скорость готовки на 15%"
     }
     // context: kitchen_upgrade.create.m.Effects
     {
         en = "Lower the amount of provisions used by the company by 20%"
-        ru = ""
+        ru = "Снижает расход припасов компании на 20%"
     }
     // FILE: scripts\retinue\followers\repair_upgrade.nut
     // context: repair_upgrade.create.m.Description
     {
         en = "No forge can function without an anvil or a hammer. And no company can function for long without a blacksmith."
-        ru = ""
+        ru = "Ни одна кузница не обходится без наковальни и молота. И ни одна компания долго не протянет без кузнеца."
     }
     // context: repair_upgrade.create.m.Effects
     {
         en = "Increases repairing speed by 33%"
-        ru = ""
+        ru = "Увеличивает скорость ремонта на 33%"
     }
     // context: repair_upgrade.create.m.Effects
     {
         en = "Increases tool efficiency while repairing by 33%"
-        ru = ""
+        ru = "Повышает эффективность инструментов при ремонте на 33%"
     }
     // FILE: scripts\retinue\followers\scout_upgrade.nut
     // context: scout_upgrade.create.m.Name
     {
         en = "Mapping Stand"
-        ru = ""
+        ru = "Стол картографа"
     }
     // context: scout_upgrade.create.m.Description
     {
         en = "Maps, documents and scouting reports. Necessary equipment of every serious commander."
-        ru = ""
+        ru = "Карты, документы и донесения разведки. Необходимое снаряжение каждого серьёзного командира."
     }
     // context: scout_upgrade.create.m.Effects
     {
         en = "Increase scouting speed by 15%"
-        ru = ""
+        ru = "Увеличивает скорость разведки на 15%"
     }
     // context: scout_upgrade.create.m.Effects
     {
         en = "Reduces the chance of getting injured while scouting"
-        ru = ""
+        ru = "Снижает шанс получить травму во время разведки"
     }
     // context: scout_upgrade.create.m.Effects
     {
         en = "Scout distant locations and reveal them on the map"
-        ru = ""
+        ru = "Позволяет разведывать далёкие места и открывать их на карте"
     }
     // FILE: scripts\retinue\followers\training_upgrade.nut
     // context: training_upgrade.create.m.Description
     {
         en = "Dull swords, heavy weights and a training dummy - tools which can turn a farmer into a mercenary."
-        ru = ""
+        ru = "Тупые мечи, тяжёлые гири и тренировочное чучело — всё, что нужно, чтобы превратить крестьянина в наёмника."
     }
     // context: training_upgrade.create.m.Effects
     {
         en = "Allows brothers to train more intensively and permanently increase their stats"
-        ru = ""
+        ru = "Позволяет братьям тренироваться интенсивнее и навсегда повышать свои характеристики"
     }
     // context: training_upgrade.create.m.Effects
     {
         en = "Reduces the chance of getting injured while training"
-        ru = ""
+        ru = "Снижает шанс получить травму во время тренировки"
     }
     // FILE: scripts\retinue\followers\workshop_upgrade.nut
     // context: workshop_upgrade.create.m.Name
     {
         en = "Salvage Racks"
-        ru = ""
+        ru = "Разборочные стойки"
     }
     // context: workshop_upgrade.create.m.Description
     {
         en = "Material oft goes to waste when there isn't enough space to take full stock of the inventory."
-        ru = ""
+        ru = "Материал нередко пропадает зря, когда не хватает места, чтобы полностью перебрать инвентарь."
     }
     // context: workshop_upgrade.create.m.Effects
     {
         en = "Increases salvage speed by 15%"
-        ru = ""
+        ru = "Увеличивает скорость разборки на 15%"
     }
     // context: workshop_upgrade.create.m.Effects
     {
         en = "Increases tool efficiency while salvaging by 40%"
-        ru = ""
+        ru = "Повышает эффективность инструментов при разборке на 40%"
     }
     // FILE: scripts\scenarios\tactical\legend_scenario_basilisks.nut
     // context: legend_scenario_basilisks.generate.logDebug()
