@@ -77336,188 +77336,185 @@ local pairs = [
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Black Market"
-        ru = ""
+        ru = "Чёрный рынок"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Shadow Trade"
-        ru = ""
+        ru = "Теневая торговля"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Dusk Traders"
-        ru = ""
+        ru = "Сумеречные торговцы"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Smuggler's Den"
-        ru = ""
+        ru = "Логово контрабандиста"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Rogues's Harbor"
-        ru = ""
+        ru = "Гавань негодяев"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Highwayman's Haunt"
-        ru = ""
+        ru = "Притон трактового разбойника"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "Thieves Kitchen"
-        ru = ""
+        ru = "Воровская кухня"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "Doxy's Dive"
-        ru = ""
+        ru = "Притон потаскухи"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "Wraith's Cache"
-        ru = ""
+        ru = "Тайник призрака"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Gorgon Galley"
-        ru = ""
+        ru = "Галера горгоны"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Den"
-        ru = ""
+        ru = "Логово"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Underground"
-        ru = ""
+        ru = "Подполье"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Hidden Warehouse"
-        ru = ""
+        ru = "Скрытый склад"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "Slayer's Stash"
-        ru = ""
+        ru = "Тайник душегуба"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Schleichhandel"
-        ru = ""
+        ru = "Шляйххандель"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Undercroft"
-        ru = ""
+        ru = "Подклеть"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Rookery"
-        ru = ""
+        ru = "Грачевник"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Bagman"
-        ru = ""
+        ru = "Сборщик"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Collector"
-        ru = ""
+        ru = "Коллекционер"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Trinketry"
-        ru = ""
+        ru = "Безделушки"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Requistionary"
-        ru = ""
+        ru = "Реквизиторская"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "Scavenger's Finds"
-        ru = ""
+        ru = "Находки мусорщика"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "Shadow Peddler"
-        ru = ""
+        ru = "Теневой коробейник"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "Nightfall's Nook"
-        ru = ""
+        ru = "Закоулок сумерек"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "Nightfang Exchange"
-        ru = ""
+        ru = "Биржа Ночного клыка"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "Darkblood Reliquary"
-        ru = ""
+        ru = "Реликварий тёмной крови"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "Twilight Treasure"
-        ru = ""
+        ru = "Сокровища сумерек"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Warren"
-        ru = ""
+        ru = "Норы"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Undermarket"
-        ru = ""
+        ru = "Подпольный рынок"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Secret Supplier"
-        ru = ""
+        ru = "Тайный поставщик"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Dark Butcher"
-        ru = ""
+        ru = "Тёмный мясник"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Veiled Exchange"
-        ru = ""
+        ru = "Скрытая биржа"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Monster's End"
-        ru = ""
+        ru = "Конец чудовища"
     }
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
     {
         en = "The Schwarzmarkt"
-        ru = ""
+        ru = "Шварцмаркт"
     }
     // context: blackmarket_building.create.m.Description
     {
         en = "Psssst! Over 'ere!"
-        ru = ""
+        ru = "Пссст! Сюда!"
     }
     // context: blackmarket_building.create.m.Stash.setID()
-    {
-        en = "shop"
-        ru = ""
-    }
+    // en = "shop"  // внутренний идентификатор
     // FILE: scripts\entity\world\settlements\buildings\stables_building.nut
     // context: stables_building.create.m.Description
     {
         en = "Stables for horses"
-        ru = ""
+        ru = "Конюшни для лошадей"
     }
     // FILE: scripts\entity\world\settlements\legends_coast_fort.nut
     // context: legends_coast_fort.create.m.Names
@@ -77964,818 +77961,818 @@ local pairs = [
     // context: legends_farm_fort.create.m.Names
     {
         en = "Gardendorf"
-        ru = ""
+        ru = "Гардендорф"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Walldorf"
-        ru = ""
+        ru = "Вальдорф"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Hageturm"
-        ru = ""
+        ru = "Хагетурм"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Starkort"
-        ru = ""
+        ru = "Штаркорт"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Todesmauer"
-        ru = ""
+        ru = "Тодесмауэр"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Grimmigwand"
-        ru = ""
+        ru = "Гриммигванд"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Hochturm"
-        ru = ""
+        ru = "Хохтурм"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Wiesenwacht"
-        ru = ""
+        ru = "Визенвахт"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Markwall"
-        ru = ""
+        ru = "Маркваль"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Hornwall"
-        ru = ""
+        ru = "Хорнваль"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Hemmelswacht"
-        ru = ""
+        ru = "Хеммельсвахт"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Grafenturm"
-        ru = ""
+        ru = "Графентурм"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Grafenwacht"
-        ru = ""
+        ru = "Графенвахт"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Wagenwall"
-        ru = ""
+        ru = "Вагенваль"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Herrmanswacht"
-        ru = ""
+        ru = "Херрмансвахт"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Wallheim"
-        ru = ""
+        ru = "Вальхайм"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Schanzdorf"
-        ru = ""
+        ru = "Шанцдорф"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Koppelwacht"
-        ru = ""
+        ru = "Коппельвахт"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Grafenschanze"
-        ru = ""
+        ru = "Графеншанце"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Hammerturm"
-        ru = ""
+        ru = "Хаммертурм"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Speerheim"
-        ru = ""
+        ru = "Шпеерхайм"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Grunwacht"
-        ru = ""
+        ru = "Грюнвахт"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Schonwall"
-        ru = ""
+        ru = "Шёнваль"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Auwall"
-        ru = ""
+        ru = "Ауваль"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Graswacht"
-        ru = ""
+        ru = "Грасвахт"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Hainwall"
-        ru = ""
+        ru = "Хайнваль"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Krugwall"
-        ru = ""
+        ru = "Кругваль"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Grafenburg"
-        ru = ""
+        ru = "Графенбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Furstenwall"
-        ru = ""
+        ru = "Фюрстенваль"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Thalwacht"
-        ru = ""
+        ru = "Тальвахт"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Weiherwacht"
-        ru = ""
+        ru = "Вайервахт"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Haselburg"
-        ru = ""
+        ru = "Хазельбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Hageburg"
-        ru = ""
+        ru = "Хагебург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Marksburg"
-        ru = ""
+        ru = "Марксбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Wehrburg"
-        ru = ""
+        ru = "Вербург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Hemmelsburg"
-        ru = ""
+        ru = "Хеммельсбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Weissenburg"
-        ru = ""
+        ru = "Вайсенбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Tiefenburg"
-        ru = ""
+        ru = "Тифенбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Wallburg"
-        ru = ""
+        ru = "Вальбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Koppelburg"
-        ru = ""
+        ru = "Коппельбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Weideburg"
-        ru = ""
+        ru = "Вайдебург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Auenburg"
-        ru = ""
+        ru = "Ауэнбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Gardeburg"
-        ru = ""
+        ru = "Гардебург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Friedland"
-        ru = ""
+        ru = "Фридланд"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Kroonsburg"
-        ru = ""
+        ru = "Кроонсбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Grasburg"
-        ru = ""
+        ru = "Грасбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Thalburg"
-        ru = ""
+        ru = "Тальбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Weihersburg"
-        ru = ""
+        ru = "Вайерсбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Sommerburg"
-        ru = ""
+        ru = "Соммербург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Freudburg"
-        ru = ""
+        ru = "Фройдбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Feldburg"
-        ru = ""
+        ru = "Фельдбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Langenburg"
-        ru = ""
+        ru = "Лангенбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Heuburg"
-        ru = ""
+        ru = "Хойбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Muhlburg"
-        ru = ""
+        ru = "Мюльбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Weisenburg"
-        ru = ""
+        ru = "Вайзенбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Weinburg"
-        ru = ""
+        ru = "Вайнбург"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Haselfeste"
-        ru = ""
+        ru = "Хазельфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Reiherfeste"
-        ru = ""
+        ru = "Райерфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Wehrfeste"
-        ru = ""
+        ru = "Верфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Konigsfeste"
-        ru = ""
+        ru = "Кёнигсфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Weissenfeste"
-        ru = ""
+        ru = "Вайсенфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Koppelfeste"
-        ru = ""
+        ru = "Коппельфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Weidefeste"
-        ru = ""
+        ru = "Вайдефесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Auenfeste"
-        ru = ""
+        ru = "Ауэнфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Gardefeste"
-        ru = ""
+        ru = "Гардефесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Kroonsfeste"
-        ru = ""
+        ru = "Кроонсфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Grunfeste"
-        ru = ""
+        ru = "Грюнфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Hoberfeste"
-        ru = ""
+        ru = "Хоберфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Grunlandfeste"
-        ru = ""
+        ru = "Грюнландфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Freilandfeste"
-        ru = ""
+        ru = "Фрайландфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Lowenschanze"
-        ru = ""
+        ru = "Лёвеншанце"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Weidenfeste"
-        ru = ""
+        ru = "Вайденфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Feldfeste"
-        ru = ""
+        ru = "Фельдфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Aulenfeste"
-        ru = ""
+        ru = "Ауленфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Gerstenfeste"
-        ru = ""
+        ru = "Герстенфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Brunnenfeste"
-        ru = ""
+        ru = "Брунненфесте"
     }
     // context: legends_farm_fort.create.m.Names
     {
         en = "Tauschanze"
-        ru = ""
+        ru = "Таушанце"
     }
     // context: legends_farm_fort.getDescription
     {
         en = "A wooden motte with a bailey overlooking the surrounding fields."
-        ru = ""
+        ru = "Деревянная башня на насыпи с нижним двором, возвышающаяся над окрестными полями."
     }
     // context: legends_farm_fort.getDescription
     {
         en = "A stone keep surrounded by fertile lands and acting as a strongpoint and base of operations in the region."
-        ru = ""
+        ru = "Каменная твердыня, окружённая плодородными землями, служит опорным пунктом и базой для действий в этом краю."
     }
     // context: legends_farm_fort.getDescription
     {
         en = "A massive citadel towering over the open plains surrounding it. A seat of power to nobles, and housing large armed forces for a firm grip on the region."
-        ru = ""
+        ru = "Огромная цитадель, возвышающаяся над открытыми равнинами вокруг. Оплот власти знати и место расквартирования крупных войск, прочно удерживающих этот край в руках."
     }
     // context: legends_farm_fort.getUIDescription
     {
         en = "A wooden motte with a bailey overlooking the surrounding fields"
-        ru = ""
+        ru = "Деревянная башня на насыпи с нижним двором, возвышающаяся над окрестными полями"
     }
     // context: legends_farm_fort.getUIDescription
     {
         en = "A stone keep surrounded by fertile lands"
-        ru = ""
+        ru = "Каменная твердыня, окружённая плодородными землями"
     }
     // context: legends_farm_fort.getUIDescription
     {
         en = "A massive citadel towering over the open plains"
-        ru = ""
+        ru = "Огромная цитадель, возвышающаяся над открытыми равнинами"
     }
     // FILE: scripts\entity\world\settlements\legends_farming_village.nut
     // context: legends_farming_village.create.m.Names
     {
         en = "Weidefeld"
-        ru = ""
+        ru = "Вайдефельд"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Hemmeln"
-        ru = ""
+        ru = "Хеммельн"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Saxdorf"
-        ru = ""
+        ru = "Заксдорф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Kochendorf"
-        ru = ""
+        ru = "Кохендорф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Altenhof"
-        ru = ""
+        ru = "Альтенхоф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Weidenau"
-        ru = ""
+        ru = "Вайденау"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Schnellen"
-        ru = ""
+        ru = "Шнеллен"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Neudorf"
-        ru = ""
+        ru = "Нойдорф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Freidorf"
-        ru = ""
+        ru = "Фрайдорф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Weissenhaus"
-        ru = ""
+        ru = "Вайсенхаус"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Muhlenheim"
-        ru = ""
+        ru = "Мюленхайм"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Grunfelde"
-        ru = ""
+        ru = "Грюнфельде"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Ivendorf"
-        ru = ""
+        ru = "Ивендорф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Ohnemenschen"
-        ru = ""
+        ru = "Онеменшен"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Kornstadt"
-        ru = ""
+        ru = "Корнштадт"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Ausbeute"
-        ru = ""
+        ru = "Аусбойте"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Feldgehen"
-        ru = ""
+        ru = "Фельдгеен"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Tierbauernhof"
-        ru = ""
+        ru = "Тирбауэрнхоф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Grafenheide"
-        ru = ""
+        ru = "Графенхайде"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Hermannshof"
-        ru = ""
+        ru = "Херрманнсхоф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Koppeldorf"
-        ru = ""
+        ru = "Коппельдорф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Meiding"
-        ru = ""
+        ru = "Майдинг"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Varel"
-        ru = ""
+        ru = "Фарель"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Durbach"
-        ru = ""
+        ru = "Дурбах"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Dreifelden"
-        ru = ""
+        ru = "Драйфельден"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Bockhorn"
-        ru = ""
+        ru = "Бокхорн"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Hufschlag"
-        ru = ""
+        ru = "Хуфшлаг"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Hage"
-        ru = ""
+        ru = "Хаге"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Wagenheim"
-        ru = ""
+        ru = "Вагенхайм"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Harlingen"
-        ru = ""
+        ru = "Харлинген"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Wiese"
-        ru = ""
+        ru = "Визе"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Wiesendorf"
-        ru = ""
+        ru = "Визендорф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Markdorf"
-        ru = ""
+        ru = "Маркдорф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Heuweiler"
-        ru = ""
+        ru = "Хойвайлер"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Bitterfeld"
-        ru = ""
+        ru = "Биттерфельд"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Neuenried"
-        ru = ""
+        ru = "Нойенрид"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Auenbach"
-        ru = ""
+        ru = "Ауэнбах"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Adelshofen"
-        ru = ""
+        ru = "Адельсхофен"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Allersdorf"
-        ru = ""
+        ru = "Аллерсдорф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Brunnendorf"
-        ru = ""
+        ru = "Бруннендорф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Ochsenhausen"
-        ru = ""
+        ru = "Оксенхаузен"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Weingarten"
-        ru = ""
+        ru = "Вайнгартен"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Konigsfeld"
-        ru = ""
+        ru = "Кёнигсфельд"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Rosenhof"
-        ru = ""
+        ru = "Розенхоф"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Weidenbach"
-        ru = ""
+        ru = "Вайденбах"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Weidemark"
-        ru = ""
+        ru = "Вайдемарк"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Hemmelmark"
-        ru = ""
+        ru = "Хеммельмарк"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Kochenland"
-        ru = ""
+        ru = "Кохенланд"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Altenstadt"
-        ru = ""
+        ru = "Альтенштадт"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Schnellmark"
-        ru = ""
+        ru = "Шнелльмарк"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Freistadt"
-        ru = ""
+        ru = "Фрайштадт"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Weissenstadt"
-        ru = ""
+        ru = "Вайсенштадт"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Muhlstadt"
-        ru = ""
+        ru = "Мюльштадт"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Grunmark"
-        ru = ""
+        ru = "Грюнмарк"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Ivenstadt"
-        ru = ""
+        ru = "Ивенштадт"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Grafenstadt"
-        ru = ""
+        ru = "Графенштадт"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Konigsland"
-        ru = ""
+        ru = "Кёнигсланд"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Dreigrafen"
-        ru = ""
+        ru = "Драйграфен"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Koppelstadt"
-        ru = ""
+        ru = "Коппельштадт"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Varelmark"
-        ru = ""
+        ru = "Фарельмарк"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Hageland"
-        ru = ""
+        ru = "Хагеланд"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Dulmen"
-        ru = ""
+        ru = "Дюльмен"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Wiesenmark"
-        ru = ""
+        ru = "Визенмарк"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Heuland"
-        ru = ""
+        ru = "Хойланд"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Auenmark"
-        ru = ""
+        ru = "Ауэнмарк"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Konigsheim"
-        ru = ""
+        ru = "Кёнигсхайм"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Wedelmark"
-        ru = ""
+        ru = "Ведельмарк"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Albstadt"
-        ru = ""
+        ru = "Альбштадт"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Kammersmark"
-        ru = ""
+        ru = "Каммерсмарк"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Adelsland"
-        ru = ""
+        ru = "Адельсланд"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Heldenland"
-        ru = ""
+        ru = "Хельденланд"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Dinkelsmark"
-        ru = ""
+        ru = "Динкельсмарк"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Schwanstadt"
-        ru = ""
+        ru = "Шванштадт"
     }
     // context: legends_farming_village.create.m.Names
     {
         en = "Grunhain"
-        ru = ""
+        ru = "Грюнхайн"
     }
     // context: legends_farming_village.getDescription
     {
         en = "A small farming village living mostly off of the surrounding fertile lands."
-        ru = ""
+        ru = "Небольшая земледельческая деревня, живущая в основном за счёт окрестных плодородных земель."
     }
     // context: legends_farming_village.getDescription
     {
         en = "A prospering village surrounded by fertile land. The market is usually filled with all kinds of fresh food."
-        ru = ""
+        ru = "Процветающая деревня, окружённая плодородными землями. Рынок обычно ломится от всевозможной свежей снеди."
     }
     // context: legends_farming_village.getDescription
     {
         en = "A large city surrounded by lush green meadows, orchards and fields. Food stocks are usually filled to the brim."
-        ru = ""
+        ru = "Большой город, окружённый пышными зелёными лугами, садами и полями. Запасы провизии обычно полны до краёв."
     }
     // context: legends_farming_village.getUIDescription
     {
         en = "A small farming village living mostly off of the surrounding fertile lands"
-        ru = ""
+        ru = "Небольшая земледельческая деревня, живущая в основном за счёт окрестных плодородных земель"
     }
     // context: legends_farming_village.getUIDescription
     {
         en = "A prospering village surrounded by fertile land"
-        ru = ""
+        ru = "Процветающая деревня, окружённая плодородными землями"
     }
     // context: legends_farming_village.getUIDescription
     {
         en = "A large city thriving on trade and agriculture"
-        ru = ""
+        ru = "Большой город, процветающий за счёт торговли и земледелия"
     }
     // FILE: scripts\entity\world\settlements\legends_fishing_village.nut
     // context: legends_fishing_village.create.m.Names
@@ -79683,1109 +79680,1109 @@ local pairs = [
     // context: legends_lumber_village.create.m.Names
     {
         en = "Westerholz"
-        ru = ""
+        ru = "Вестерхольц"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Langholz"
-        ru = ""
+        ru = "Лангхольц"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Grossholz"
-        ru = ""
+        ru = "Гроссхольц"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Tanndorf"
-        ru = ""
+        ru = "Танндорф"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Waldhain"
-        ru = ""
+        ru = "Вальдхайн"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Elkshorn"
-        ru = ""
+        ru = "Эльксхорн"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Dunkeltal"
-        ru = ""
+        ru = "Дункельталь"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Eichholz"
-        ru = ""
+        ru = "Айххольц"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Eulenkrug"
-        ru = ""
+        ru = "Ойленкрук"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Nordholz"
-        ru = ""
+        ru = "Нордхольц"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Finsterwalde"
-        ru = ""
+        ru = "Финстервальде"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Damwald"
-        ru = ""
+        ru = "Дамвальд"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Tannheim"
-        ru = ""
+        ru = "Таннхайм"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Filzmoos"
-        ru = ""
+        ru = "Фильцмоос"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Dunkelwald"
-        ru = ""
+        ru = "Дункельвальд"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Hagermoos"
-        ru = ""
+        ru = "Хагермоос"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Neufarn"
-        ru = ""
+        ru = "Нойфарн"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Taubenmoos"
-        ru = ""
+        ru = "Таубенмоос"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Waidhof"
-        ru = ""
+        ru = "Вайдхоф"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Waidtal"
-        ru = ""
+        ru = "Вайдталь"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Eichendorf"
-        ru = ""
+        ru = "Айхендорф"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Holzschlag"
-        ru = ""
+        ru = "Хольцшлаг"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Hirschbach"
-        ru = ""
+        ru = "Хиршбах"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Friedewald"
-        ru = ""
+        ru = "Фридевальд"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Talbach"
-        ru = ""
+        ru = "Тальбах"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Finsterweiler"
-        ru = ""
+        ru = "Финстервайлер"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Tannenweiler"
-        ru = ""
+        ru = "Танненвайлер"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Weilersheim"
-        ru = ""
+        ru = "Вайлерсхайм"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Grunforst"
-        ru = ""
+        ru = "Грюнфорст"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Tiefenforst"
-        ru = ""
+        ru = "Тифенфорст"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Eschbach"
-        ru = ""
+        ru = "Эшбах"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Grunenbach"
-        ru = ""
+        ru = "Грюненбах"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Nesselwald"
-        ru = ""
+        ru = "Нессельвальд"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Kleinholz"
-        ru = ""
+        ru = "Кляйнхольц"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Jungholz"
-        ru = ""
+        ru = "Юнгхольц"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Eisenholz"
-        ru = ""
+        ru = "Айзенхольц"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Ehrwalden"
-        ru = ""
+        ru = "Эрвальден"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Ettelwald"
-        ru = ""
+        ru = "Эттельвальд"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Schwarzforst"
-        ru = ""
+        ru = "Шварцфорст"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Holzmark"
-        ru = ""
+        ru = "Хольцмарк"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Dustermark"
-        ru = ""
+        ru = "Дюстермарк"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Tannstadt"
-        ru = ""
+        ru = "Таннштадт"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Waldland"
-        ru = ""
+        ru = "Вальдланд"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Finsterstadt"
-        ru = ""
+        ru = "Финстерштадт"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Dunkelmark"
-        ru = ""
+        ru = "Дункельмарк"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Eichstadt"
-        ru = ""
+        ru = "Айхштадт"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Eulenmark"
-        ru = ""
+        ru = "Ойленмарк"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Waidstadt"
-        ru = ""
+        ru = "Вайдштадт"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Fahrnstadt"
-        ru = ""
+        ru = "Фарнштадт"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Hirschmark"
-        ru = ""
+        ru = "Хиршмарк"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Weilerstadt"
-        ru = ""
+        ru = "Вайлерштадт"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Forstland"
-        ru = ""
+        ru = "Форстланд"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Tiefenmark"
-        ru = ""
+        ru = "Тифенмарк"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Grunstadt"
-        ru = ""
+        ru = "Грюнштадт"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Thalstadt"
-        ru = ""
+        ru = "Тальштадт"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Grunland"
-        ru = ""
+        ru = "Грюнланд"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Waldmark"
-        ru = ""
+        ru = "Вальдмарк"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Finstermark"
-        ru = ""
+        ru = "Финстермарк"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Konigswald"
-        ru = ""
+        ru = "Кёнигсвальд"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Grafenhain"
-        ru = ""
+        ru = "Графенхайн"
     }
     // context: legends_lumber_village.create.m.Names
     {
         en = "Konigshain"
-        ru = ""
+        ru = "Кёнигсхайн"
     }
     // context: legends_lumber_village.create.m.ProduceString
     {
         en = "wood"
-        ru = ""
+        ru = "древесина"
     }
     // context: legends_lumber_village.getDescription
     {
         en = "A village living off of lumber and everything the forest offers."
-        ru = ""
+        ru = "Деревня, живущая за счёт древесины и всех даров леса."
     }
     // context: legends_lumber_village.getDescription
     {
         en = "An established village close to the forest living mainly from lumber cutting and game."
-        ru = ""
+        ru = "Обжитая деревня близ леса, живущая в основном заготовкой древесины и охотой на дичь."
     }
     // context: legends_lumber_village.getDescription
     {
         en = "A prospering city located close to the forest with its main produce being valuable timber and venison."
-        ru = ""
+        ru = "Процветающий город у леса, чьи основные товары — ценный строевой лес и оленина."
     }
     // context: legends_lumber_village.getUIDescription
     {
         en = "A village living off of lumber and everything the forest offers"
-        ru = ""
+        ru = "Деревня, живущая за счёт древесины и всех даров леса"
     }
     // context: legends_lumber_village.getUIDescription
     {
         en = "A developed village thriving on lumber and game"
-        ru = ""
+        ru = "Развитая деревня, процветающая за счёт древесины и дичи"
     }
     // context: legends_lumber_village.getUIDescription
     {
         en = "A prospering city with its main produce being valuable timber and venison"
-        ru = ""
+        ru = "Процветающий город, чьи основные товары — ценный строевой лес и оленина"
     }
     // FILE: scripts\entity\world\settlements\legends_mining_village.nut
     // context: legends_mining_village.create.m.Names
     {
         en = "Goldhoft"
-        ru = ""
+        ru = "Гольдхофт"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Ellenberg"
-        ru = ""
+        ru = "Элленберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Kahlenberg"
-        ru = ""
+        ru = "Каленберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Bokenberg"
-        ru = ""
+        ru = "Бокенберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Gronenberg"
-        ru = ""
+        ru = "Гроненберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Fuchsberg"
-        ru = ""
+        ru = "Фуксберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Dunkelspitzen"
-        ru = ""
+        ru = "Дункельшпицен"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Hochland"
-        ru = ""
+        ru = "Хохланд"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Felsig"
-        ru = ""
+        ru = "Фельзиг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Reinberg"
-        ru = ""
+        ru = "Райнберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Kaltenhof"
-        ru = ""
+        ru = "Кальтенхоф"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Jaderberg"
-        ru = ""
+        ru = "Ядерберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Steinhausen"
-        ru = ""
+        ru = "Штайнхаузен"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Eichenberg"
-        ru = ""
+        ru = "Айхенберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Thal"
-        ru = ""
+        ru = "Таль"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Wolfhaiden"
-        ru = ""
+        ru = "Вольфхайден"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Trogen"
-        ru = ""
+        ru = "Троген"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Sattel"
-        ru = ""
+        ru = "Заттель"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Koppingen"
-        ru = ""
+        ru = "Коппинген"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Schweikhof"
-        ru = ""
+        ru = "Швайкхоф"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Hochdorf"
-        ru = ""
+        ru = "Хохдорф"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Bergau"
-        ru = ""
+        ru = "Бергау"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Nasenfels"
-        ru = ""
+        ru = "Назенфельс"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Adlerstein"
-        ru = ""
+        ru = "Адлерштайн"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Felsheim"
-        ru = ""
+        ru = "Фельсхайм"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Mitterfels"
-        ru = ""
+        ru = "Миттерфельс"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Hohenau"
-        ru = ""
+        ru = "Хоэнау"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Pfeilstein"
-        ru = ""
+        ru = "Пфайльштайн"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Schneeberg"
-        ru = ""
+        ru = "Шнееберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Weissenfels"
-        ru = ""
+        ru = "Вайсенфельс"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Senftenberg"
-        ru = ""
+        ru = "Зенфтенберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Eisengrab"
-        ru = ""
+        ru = "Айзенграб"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Weitblick"
-        ru = ""
+        ru = "Вайтблик"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Erdfall"
-        ru = ""
+        ru = "Эрдфаль"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Helfenstein"
-        ru = ""
+        ru = "Хельфенштайн"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Hammererden"
-        ru = ""
+        ru = "Хаммерэрден"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Hochgrube"
-        ru = ""
+        ru = "Хохгрубе"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Erzgrube"
-        ru = ""
+        ru = "Эрцгрубе"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Schachtheim"
-        ru = ""
+        ru = "Шахтхайм"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Erzheim"
-        ru = ""
+        ru = "Эрцхайм"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Schmelzheim"
-        ru = ""
+        ru = "Шмельцхайм"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Erzfels"
-        ru = ""
+        ru = "Эрцфельс"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Gemmenschacht"
-        ru = ""
+        ru = "Гемменшахт"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Salzbruch"
-        ru = ""
+        ru = "Зальцбрух"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Salzfels"
-        ru = ""
+        ru = "Зальцфельс"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Erzbruch"
-        ru = ""
+        ru = "Эрцбрух"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Hohenbruch"
-        ru = ""
+        ru = "Хоэнбрух"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Eisenheim"
-        ru = ""
+        ru = "Айзенхайм"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Grubenheim"
-        ru = ""
+        ru = "Грубенхайм"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Eisenberg"
-        ru = ""
+        ru = "Айзенберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Erzberg"
-        ru = ""
+        ru = "Эрцберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Havelberg"
-        ru = ""
+        ru = "Хафельберг"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Goldbruch"
-        ru = ""
+        ru = "Гольдбрух"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Wolkenstein"
-        ru = ""
+        ru = "Волькенштайн"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Goldstein"
-        ru = ""
+        ru = "Гольдштайн"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Gemmenstein"
-        ru = ""
+        ru = "Гемменштайн"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Grafenschacht"
-        ru = ""
+        ru = "Графеншахт"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Kahlengrube"
-        ru = ""
+        ru = "Каленгрубе"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Trogenschacht"
-        ru = ""
+        ru = "Трогеншахт"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Adlerstollen"
-        ru = ""
+        ru = "Адлерштоллен"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Reinbruch"
-        ru = ""
+        ru = "Райнбрух"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Schneefels"
-        ru = ""
+        ru = "Шнеефельс"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Weissenschacht"
-        ru = ""
+        ru = "Вайсеншахт"
     }
     // context: legends_mining_village.create.m.Names
     {
         en = "Ellengrube"
-        ru = ""
+        ru = "Элленгрубе"
     }
     // context: legends_mining_village.create.m.ProduceString
     {
         en = "ore"
-        ru = ""
+        ru = "руда"
     }
     // context: legends_mining_village.getDescription
     {
         en = "Some huts and small buildings housing workers for the nearby mines."
-        ru = ""
+        ru = "Несколько хижин и небольших построек, приютивших работников соседних рудников."
     }
     // context: legends_mining_village.getDescription
     {
         en = "A stretched out settlement nestled into the surrounding mountains. The hammering of pickaxes against stone can be heard from a distance."
-        ru = ""
+        ru = "Растянувшееся поселение, приютившееся среди окрестных гор. Стук кирок о камень слышен издалека."
     }
     // context: legends_mining_village.getDescription
     {
         en = "A large mining camp sprawled across the surrounding hills and mountains."
-        ru = ""
+        ru = "Большой шахтёрский лагерь, раскинувшийся по окрестным холмам и горам."
     }
     // context: legends_mining_village.getUIDescription
     {
         en = "Some huts and small buildings housing workers for the nearby mines"
-        ru = ""
+        ru = "Несколько хижин и небольших построек, приютивших работников соседних рудников"
     }
     // context: legends_mining_village.getUIDescription
     {
         en = "A stretched out settlement nestled into the surrounding mountains"
-        ru = ""
+        ru = "Растянувшееся поселение, приютившееся среди окрестных гор"
     }
     // context: legends_mining_village.getUIDescription
     {
         en = "A large mining camp sprawled across the surrounding hills and mountains"
-        ru = ""
+        ru = "Большой шахтёрский лагерь, раскинувшийся по окрестным холмам и горам"
     }
     // FILE: scripts\entity\world\settlements\legends_mountains_fort.nut
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Wallstein"
-        ru = ""
+        ru = "Валльштайн"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Hohenwacht"
-        ru = ""
+        ru = "Хоэнвахт"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Steinberg"
-        ru = ""
+        ru = "Штайнберг"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Wolfswall"
-        ru = ""
+        ru = "Вольфсваль"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Felswall"
-        ru = ""
+        ru = "Фельсваль"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Steinwacht"
-        ru = ""
+        ru = "Штайнвахт"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Eisenwall"
-        ru = ""
+        ru = "Айзенваль"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Jaderwall"
-        ru = ""
+        ru = "Ядерваль"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Hohenschanze"
-        ru = ""
+        ru = "Хоэншанце"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Gronenwall"
-        ru = ""
+        ru = "Гроненваль"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Schanzberg"
-        ru = ""
+        ru = "Шанцберг"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Turmwacht"
-        ru = ""
+        ru = "Турмвахт"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Felswacht"
-        ru = ""
+        ru = "Фельсвахт"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Hohenturm"
-        ru = ""
+        ru = "Хоэнтурм"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Adlerwacht"
-        ru = ""
+        ru = "Адлервахт"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Scharfenstein"
-        ru = ""
+        ru = "Шарфенштайн"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Oberwallheim"
-        ru = ""
+        ru = "Обервальхайм"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Hochwall"
-        ru = ""
+        ru = "Хохваль"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Bergwall"
-        ru = ""
+        ru = "Бергваль"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Finkenwacht"
-        ru = ""
+        ru = "Финкенвахт"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Greifenwall"
-        ru = ""
+        ru = "Грайфенваль"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Himmelswacht"
-        ru = ""
+        ru = "Химмельсвахт"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Hohenburg"
-        ru = ""
+        ru = "Хоэнбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Wolfenburg"
-        ru = ""
+        ru = "Вольфенбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Felsburg"
-        ru = ""
+        ru = "Фельсбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Eisenburg"
-        ru = ""
+        ru = "Айзенбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Jadeburg"
-        ru = ""
+        ru = "Ядебург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Gronenburg"
-        ru = ""
+        ru = "Гроненбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Sattelburg"
-        ru = ""
+        ru = "Заттельбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Windburg"
-        ru = ""
+        ru = "Виндбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Turmburg"
-        ru = ""
+        ru = "Турмбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Adlerburg"
-        ru = ""
+        ru = "Адлербург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Scharfenburg"
-        ru = ""
+        ru = "Шарфенбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Wolfenstein"
-        ru = ""
+        ru = "Вольфенштайн"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Brunwald"
-        ru = ""
+        ru = "Брунвальд"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Heldenburg"
-        ru = ""
+        ru = "Хельденбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Wurmburg"
-        ru = ""
+        ru = "Вурмбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Schwertburg"
-        ru = ""
+        ru = "Швертбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Lanzenburg"
-        ru = ""
+        ru = "Ланценбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Himmelsburg"
-        ru = ""
+        ru = "Химмельсбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Granitschanze"
-        ru = ""
+        ru = "Гранитшанце"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Erzburg"
-        ru = ""
+        ru = "Эрцбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Wolkenburg"
-        ru = ""
+        ru = "Волькенбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Hochburg"
-        ru = ""
+        ru = "Хохбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Windfall"
-        ru = ""
+        ru = "Виндфаль"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Gemmenburg"
-        ru = ""
+        ru = "Гемменбург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Hohenstein"
-        ru = ""
+        ru = "Хоэнштайн"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Oberburg"
-        ru = ""
+        ru = "Обербург"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Hohenfeste"
-        ru = ""
+        ru = "Хоэнфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Wolfenfeste"
-        ru = ""
+        ru = "Вольфенфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Felsfeste"
-        ru = ""
+        ru = "Фельсфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Eisenfeste"
-        ru = ""
+        ru = "Айзенфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Grollfeste"
-        ru = ""
+        ru = "Гролльфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Grubenfeste"
-        ru = ""
+        ru = "Грубенфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Donnerfeste"
-        ru = ""
+        ru = "Доннерфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Erzfeste"
-        ru = ""
+        ru = "Эрцфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Gronenfeste"
-        ru = ""
+        ru = "Гроненфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Sattelfeste"
-        ru = ""
+        ru = "Заттельфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Kammfeste"
-        ru = ""
+        ru = "Каммфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Turmfeste"
-        ru = ""
+        ru = "Турмфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Adlerfeste"
-        ru = ""
+        ru = "Адлерфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Heldenfeste"
-        ru = ""
+        ru = "Хельденфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Wurmfeste"
-        ru = ""
+        ru = "Вурмфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Schwertfeste"
-        ru = ""
+        ru = "Швертфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Lanzenfeste"
-        ru = ""
+        ru = "Ланценфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Falkenstein"
-        ru = ""
+        ru = "Фалькенштайн"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Flechtenstein"
-        ru = ""
+        ru = "Флехтенштайн"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Himmelsfeste"
-        ru = ""
+        ru = "Химмельсфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Steinturm"
-        ru = ""
+        ru = "Штайнтурм"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Gipfelfeste"
-        ru = ""
+        ru = "Гипфельфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Zugfeste"
-        ru = ""
+        ru = "Цугфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Granitfeste"
-        ru = ""
+        ru = "Гранитфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Zinnenfeste"
-        ru = ""
+        ru = "Цинненфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Wackersfeste"
-        ru = ""
+        ru = "Вакерсфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Fernsichtfeste"
-        ru = ""
+        ru = "Фернзихтфесте"
     }
     // context: legends_mountains_fort.create.m.Names
     {
         en = "Wildbergfeste"
-        ru = ""
+        ru = "Вильдбергфесте"
     }
     // context: legends_mountains_fort.getDescription
     {
         en = "A small fortification has been built in this mountainous region to act as a base of operations and control the surrounding lands."
-        ru = ""
+        ru = "В этом гористом краю построено небольшое укрепление, служащее опорным пунктом и контролирующее окрестные земли."
     }
     // context: legends_mountains_fort.getDescription
     {
         en = "A stone keep that is towering high over the surrounding mountains. Lookouts on the towers can see approaching troops from miles away."
-        ru = ""
+        ru = "Каменный донжон, высоко возвышающийся над окрестными горами. Дозорные на башнях видят приближающиеся войска за много миль."
     }
     // context: legends_mountains_fort.getDescription
     {
         en = "This massive stone citadel is built into the steep mountains. A large number of men are stationed here to hold a firm grip on the land."
-        ru = ""
+        ru = "Эта массивная каменная цитадель возведена среди крутых гор. Здесь расквартировано множество воинов, крепко удерживающих эти земли."
     }
     // context: legends_mountains_fort.getUIDescription
     {
         en = "A small fortification built in the mountains"
-        ru = ""
+        ru = "Небольшое укрепление, построенное в горах"
     }
     // context: legends_mountains_fort.getUIDescription
     {
         en = "A stone keep that is towering high over the surrounding mountains"
-        ru = ""
+        ru = "Каменный донжон, высоко возвышающийся над окрестными горами"
     }
     // context: legends_mountains_fort.getUIDescription
     {
         en = "A massive stone citadel built into the steep mountains"
-        ru = ""
+        ru = "Массивная каменная цитадель, возведённая среди крутых гор"
     }
     // FILE: scripts\entity\world\settlements\legends_snow_fort.nut
     // context: legends_snow_fort.create.m.Names
@@ -81307,1074 +81304,1074 @@ local pairs = [
     // context: legends_snow_village.create.m.Names
     {
         en = "Tonder"
-        ru = ""
+        ru = "Тондер"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Lydersholm"
-        ru = ""
+        ru = "Людерсхольм"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Kravlund"
-        ru = ""
+        ru = "Кравлунд"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Bola"
-        ru = ""
+        ru = "Бола"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Ravestad"
-        ru = ""
+        ru = "Равестад"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Gammeljord"
-        ru = ""
+        ru = "Гаммельйорд"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Tabtmennesker"
-        ru = ""
+        ru = "Табтменнескер"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Morktoppe"
-        ru = ""
+        ru = "Морктоппе"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Lysdal"
-        ru = ""
+        ru = "Лисдаль"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Narredod"
-        ru = ""
+        ru = "Нарредод"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Forsvinde"
-        ru = ""
+        ru = "Форсвинне"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Alsliv"
-        ru = ""
+        ru = "Альслив"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Hellevad"
-        ru = ""
+        ru = "Хеллевад"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Heimstad"
-        ru = ""
+        ru = "Хаймстад"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Hornheim"
-        ru = ""
+        ru = "Хорнхайм"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Jerstal"
-        ru = ""
+        ru = "Ерсталь"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Hejsager"
-        ru = ""
+        ru = "Хейсагер"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Kalk"
-        ru = ""
+        ru = "Кальк"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Sommerstad"
-        ru = ""
+        ru = "Соммерстад"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Bramming"
-        ru = ""
+        ru = "Брамминг"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Varde"
-        ru = ""
+        ru = "Варде"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Norre"
-        ru = ""
+        ru = "Норре"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Vistadt"
-        ru = ""
+        ru = "Вистадт"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Olbing"
-        ru = ""
+        ru = "Ольбинг"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Grimstad"
-        ru = ""
+        ru = "Гримстад"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Birkeland"
-        ru = ""
+        ru = "Биркеланд"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Donnerstad"
-        ru = ""
+        ru = "Доннерстад"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Tangvall"
-        ru = ""
+        ru = "Тангвалль"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Helvik"
-        ru = ""
+        ru = "Хельвик"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Ogna"
-        ru = ""
+        ru = "Огна"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Norheim"
-        ru = ""
+        ru = "Норхайм"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Undheim"
-        ru = ""
+        ru = "Ундхайм"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Torvastad"
-        ru = ""
+        ru = "Торвастад"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Skjold"
-        ru = ""
+        ru = "Скьольд"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Eidsvik"
-        ru = ""
+        ru = "Эйдсвик"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Halheim"
-        ru = ""
+        ru = "Хальхайм"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Gerheim"
-        ru = ""
+        ru = "Герхайм"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Asenstad"
-        ru = ""
+        ru = "Асенстад"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Gunnheim"
-        ru = ""
+        ru = "Гуннхайм"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Hammar"
-        ru = ""
+        ru = "Хаммар"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Bullarsby"
-        ru = ""
+        ru = "Булларсбю"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Lonneberg"
-        ru = ""
+        ru = "Лоннеберг"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Tondersted"
-        ru = ""
+        ru = "Тондерстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Jarlsted"
-        ru = ""
+        ru = "Ярлстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Lydersted"
-        ru = ""
+        ru = "Людерстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Bolasted"
-        ru = ""
+        ru = "Боластед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Ravested"
-        ru = ""
+        ru = "Равестед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Hellested"
-        ru = ""
+        ru = "Хеллестед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Hornsted"
-        ru = ""
+        ru = "Хорнстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Hejsted"
-        ru = ""
+        ru = "Хейстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Sommersted"
-        ru = ""
+        ru = "Соммерстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Brammingsted"
-        ru = ""
+        ru = "Браммингстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Vardested"
-        ru = ""
+        ru = "Вардестед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Norrested"
-        ru = ""
+        ru = "Норрестед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Grimsted"
-        ru = ""
+        ru = "Гримстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Ognasted"
-        ru = ""
+        ru = "Огнастед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Eidsted"
-        ru = ""
+        ru = "Эйдстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Gersted"
-        ru = ""
+        ru = "Герстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Asested"
-        ru = ""
+        ru = "Асестед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Gunnsted"
-        ru = ""
+        ru = "Гуннстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Hammarsted"
-        ru = ""
+        ru = "Хаммарстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Arsasted"
-        ru = ""
+        ru = "Арсастед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Rollarsted"
-        ru = ""
+        ru = "Ролларстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Skagensted"
-        ru = ""
+        ru = "Скагенстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Harkensted"
-        ru = ""
+        ru = "Харкенстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Agersted"
-        ru = ""
+        ru = "Агерстед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Svarrested"
-        ru = ""
+        ru = "Сваррестед"
     }
     // context: legends_snow_village.create.m.Names
     {
         en = "Ovarsted"
-        ru = ""
+        ru = "Оварстед"
     }
     // context: legends_snow_village.getDescription
     {
         en = "A small group of huts huddled together, defying the harsh snowy winds of the north."
-        ru = ""
+        ru = "Горстка хижин, сбившихся вместе наперекор суровым снежным ветрам севера."
     }
     // context: legends_snow_village.getDescription
     {
         en = "A medium sized village covered in snow throughout most of the year."
-        ru = ""
+        ru = "Деревня средних размеров, большую часть года укрытая снегом."
     }
     // context: legends_snow_village.getDescription
     {
         en = "A large city far up north. Traders, travelers and adventurers come here for shelter from snow and storms."
-        ru = ""
+        ru = "Большой город далеко на севере. Торговцы, путники и искатели приключений стекаются сюда, чтобы укрыться от снега и бурь."
     }
     // context: legends_snow_village.getUIDescription
     {
         en = "Some huts huddled together"
-        ru = ""
+        ru = "Несколько хижин, сбившихся в кучу"
     }
     // context: legends_snow_village.getUIDescription
     {
         en = "A medium sized village covered in snow throughout most of the year"
-        ru = ""
+        ru = "Деревня средних размеров, большую часть года укрытая снегом"
     }
     // context: legends_snow_village.getUIDescription
     {
         en = "A large city sheltering travelers and traders from snow and cold"
-        ru = ""
+        ru = "Большой город, дающий путникам и торговцам укрытие от снега и холода"
     }
     // FILE: scripts\entity\world\settlements\legends_steppe_fort.nut
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Wohlenwacht"
-        ru = ""
+        ru = "Воленвахт"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Krauchwall"
-        ru = ""
+        ru = "Краухваль"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Erlachwall"
-        ru = ""
+        ru = "Эрлахваль"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Treitenwacht"
-        ru = ""
+        ru = "Трайтенвахт"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Thurnwall"
-        ru = ""
+        ru = "Турнваль"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Rothenwall"
-        ru = ""
+        ru = "Ротенваль"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Sonnwehr"
-        ru = ""
+        ru = "Зоннвер"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Siegwacht"
-        ru = ""
+        ru = "Зигвахт"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Schanzthal"
-        ru = ""
+        ru = "Шанцталь"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Sudschanze"
-        ru = ""
+        ru = "Зюдшанце"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Strauchwacht"
-        ru = ""
+        ru = "Штраухвахт"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Kargwall"
-        ru = ""
+        ru = "Каргваль"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Dornturm"
-        ru = ""
+        ru = "Дорнтурм"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Gelbwall"
-        ru = ""
+        ru = "Гельбваль"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Suderwacht"
-        ru = ""
+        ru = "Зюдервахт"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Dorngard"
-        ru = ""
+        ru = "Дорнгард"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Dornwacht"
-        ru = ""
+        ru = "Дорнвахт"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Goldwall"
-        ru = ""
+        ru = "Гольдваль"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Wurmwacht"
-        ru = ""
+        ru = "Вурмвахт"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Brunnwall"
-        ru = ""
+        ru = "Бруннваль"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Unterwall"
-        ru = ""
+        ru = "Унтерваль"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Brackenwacht"
-        ru = ""
+        ru = "Бракенвахт"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Steppwall"
-        ru = ""
+        ru = "Штеппваль"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Wohlenburg"
-        ru = ""
+        ru = "Воленбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Krauchburg"
-        ru = ""
+        ru = "Краухбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Erlachburg"
-        ru = ""
+        ru = "Эрлахбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Treitenburg"
-        ru = ""
+        ru = "Трайтенбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Thunburg"
-        ru = ""
+        ru = "Тунбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Rothburg"
-        ru = ""
+        ru = "Ротбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Sonnenburg"
-        ru = ""
+        ru = "Зонненбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Siegburg"
-        ru = ""
+        ru = "Зигбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Sudburg"
-        ru = ""
+        ru = "Зюдбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Strauchburg"
-        ru = ""
+        ru = "Штраухбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Maderburg"
-        ru = ""
+        ru = "Мадербург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Kargburg"
-        ru = ""
+        ru = "Каргбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Gelbburg"
-        ru = ""
+        ru = "Гельббург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Suderburg"
-        ru = ""
+        ru = "Зюдербург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Lichtburg"
-        ru = ""
+        ru = "Лихтбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Hellenburg"
-        ru = ""
+        ru = "Хелленбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Glanzburg"
-        ru = ""
+        ru = "Гланцбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Strahlenburg"
-        ru = ""
+        ru = "Штраленбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Trockenburg"
-        ru = ""
+        ru = "Троккенбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Schattenburg"
-        ru = ""
+        ru = "Шаттенбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Schimmerburg"
-        ru = ""
+        ru = "Шиммербург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Splitterburg"
-        ru = ""
+        ru = "Шплиттербург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Staubburg"
-        ru = ""
+        ru = "Штауббург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Lehmburg"
-        ru = ""
+        ru = "Лембург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Wustenburg"
-        ru = ""
+        ru = "Вюстенбург"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Wohlenfeste"
-        ru = ""
+        ru = "Воленфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Krauchfeste"
-        ru = ""
+        ru = "Краухфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Erlachfeste"
-        ru = ""
+        ru = "Эрлахфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Treitenfeste"
-        ru = ""
+        ru = "Трайтенфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Thunfeste"
-        ru = ""
+        ru = "Тунфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Rothenfeste"
-        ru = ""
+        ru = "Ротенфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Sonnenfeste"
-        ru = ""
+        ru = "Зонненфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Siegfeste"
-        ru = ""
+        ru = "Зигфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Sudfeste"
-        ru = ""
+        ru = "Зюдфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Suderfeste"
-        ru = ""
+        ru = "Зюдерфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Strauchfeste"
-        ru = ""
+        ru = "Штраухфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Maderfeste"
-        ru = ""
+        ru = "Мадерфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Kargfeste"
-        ru = ""
+        ru = "Каргфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Dornenfeste"
-        ru = ""
+        ru = "Дорненфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Gelbfeste"
-        ru = ""
+        ru = "Гельбфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Lichtfeste"
-        ru = ""
+        ru = "Лихтфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Hellenfeste"
-        ru = ""
+        ru = "Хелленфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Glanzfeste"
-        ru = ""
+        ru = "Гланцфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Strahlfeste"
-        ru = ""
+        ru = "Штральфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Knochenfeste"
-        ru = ""
+        ru = "Кнохенфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Durrfeste"
-        ru = ""
+        ru = "Дюррфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Sandsturmfeste"
-        ru = ""
+        ru = "Зандштурмфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Gelbfelsfeste"
-        ru = ""
+        ru = "Гельбфельсфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Rothsteinfeste"
-        ru = ""
+        ru = "Ротштайнфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Goldfeste"
-        ru = ""
+        ru = "Гольдфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Scharfzahnfeste"
-        ru = ""
+        ru = "Шарфцанфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Brandfeste"
-        ru = ""
+        ru = "Брандфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Staubfeste"
-        ru = ""
+        ru = "Штаубфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Odfeste"
-        ru = ""
+        ru = "Эдфесте"
     }
     // context: legends_steppe_fort.create.m.Names
     {
         en = "Habichtfeste"
-        ru = ""
+        ru = "Хабихтфесте"
     }
     // context: legends_steppe_fort.getDescription
     {
         en = "This small wooden keep looks wide over the dry steppe and offers shade for weary soldiers."
-        ru = ""
+        ru = "Эта небольшая деревянная крепость возвышается над сухой степью и дарит тень усталым воинам."
     }
     // context: legends_steppe_fort.getDescription
     {
         en = "This stone keep is a strongpoint in the area and grants a good view of the surrounding flat and dry lands."
-        ru = ""
+        ru = "Этот каменный донжон служит опорным пунктом в округе, и с него открывается хороший вид на окрестные ровные и засушливые земли."
     }
     // context: legends_steppe_fort.getDescription
     {
         en = "This mighty citadel towers high above the surrounding steppe and is the seat of power in the region. It houses a large garrison and offers all kinds of services valuable to travellers and mercenaries."
-        ru = ""
+        ru = "Эта могучая цитадель высоко возвышается над окрестной степью и является средоточием власти в регионе. В ней размещён большой гарнизон, а также предлагаются всевозможные услуги, полезные путникам и наёмникам."
     }
     // context: legends_steppe_fort.getUIDescription
     {
         en = "A small wooden keep in the dry steppe"
-        ru = ""
+        ru = "Небольшая деревянная крепость в сухой степи"
     }
     // context: legends_steppe_fort.getUIDescription
     {
         en = "A stone keep projecting power over the flat steppe"
-        ru = ""
+        ru = "Каменный донжон, господствующий над ровной степью"
     }
     // context: legends_steppe_fort.getUIDescription
     {
         en = "A mighty citadel towering above the surrounding steppe"
-        ru = ""
+        ru = "Могучая цитадель, возвышающаяся над окрестной степью"
     }
     // FILE: scripts\entity\world\settlements\legends_steppe_village.nut
     // context: legends_steppe_village.create.m.Names
     {
         en = "Wohlen"
-        ru = ""
+        ru = "Волен"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Krauchthal"
-        ru = ""
+        ru = "Краухталь"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Brunnenthal"
-        ru = ""
+        ru = "Брунненталь"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Erlach"
-        ru = ""
+        ru = "Эрлах"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Treiten"
-        ru = ""
+        ru = "Трайтен"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Pilgerort"
-        ru = ""
+        ru = "Паломничий край"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Heiligort"
-        ru = ""
+        ru = "Святой край"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Trocken"
-        ru = ""
+        ru = "Засуха"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Barbarisch"
-        ru = ""
+        ru = "Варварщина"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Dunkelhautig"
-        ru = ""
+        ru = "Дункельхаутиг"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Tentlingen"
-        ru = ""
+        ru = "Тентлинген"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Himmelsdorf"
-        ru = ""
+        ru = "Химмельсдорф"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Thurn"
-        ru = ""
+        ru = "Турн"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Subingen"
-        ru = ""
+        ru = "Зубинген"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Thunstetten"
-        ru = ""
+        ru = "Тунштеттен"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Rothenbach"
-        ru = ""
+        ru = "Ротенбах"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Sandheim"
-        ru = ""
+        ru = "Зандхайм"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Sonstedt"
-        ru = ""
+        ru = "Зонштедт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Siegau"
-        ru = ""
+        ru = "Зигау"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Strohdorf"
-        ru = ""
+        ru = "Штродорф"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Sonnheim"
-        ru = ""
+        ru = "Зоннхайм"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Sandfels"
-        ru = ""
+        ru = "Зандфельс"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Sonnfels"
-        ru = ""
+        ru = "Зоннфельс"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Attendorn"
-        ru = ""
+        ru = "Аттендорн"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Strauchdorf"
-        ru = ""
+        ru = "Штраухдорф"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Kargau"
-        ru = ""
+        ru = "Каргау"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Sudheim"
-        ru = ""
+        ru = "Зюдхайм"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Krauchdorf"
-        ru = ""
+        ru = "Краухдорф"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Dornen"
-        ru = ""
+        ru = "Дорнен"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Dornthal"
-        ru = ""
+        ru = "Дорнталь"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Dornheim"
-        ru = ""
+        ru = "Дорнхайм"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Wunderstadt"
-        ru = ""
+        ru = "Вундерштадт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Wohlstadt"
-        ru = ""
+        ru = "Вольштадт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Brunnstadt"
-        ru = ""
+        ru = "Бруннштадт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Erlstadt"
-        ru = ""
+        ru = "Эрльштадт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Sandstadt"
-        ru = ""
+        ru = "Зандштадт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Rothstadt"
-        ru = ""
+        ru = "Ротштадт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Gelbstadt"
-        ru = ""
+        ru = "Гельбштадт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Krautmark"
-        ru = ""
+        ru = "Краутмарк"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Suderstadt"
-        ru = ""
+        ru = "Зюдерштадт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Sonstadt"
-        ru = ""
+        ru = "Зонштадт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Strohmark"
-        ru = ""
+        ru = "Штромарк"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Sandmark"
-        ru = ""
+        ru = "Зандмарк"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Sonnmark"
-        ru = ""
+        ru = "Зоннмарк"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Grafenschein"
-        ru = ""
+        ru = "Графеншайн"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Hellstadt"
-        ru = ""
+        ru = "Хелльштадт"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Lichtmark"
-        ru = ""
+        ru = "Лихтмарк"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Dornland"
-        ru = ""
+        ru = "Дорнланд"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Rothenmark"
-        ru = ""
+        ru = "Ротенмарк"
     }
     // context: legends_steppe_village.create.m.Names
     {
         en = "Brunnenland"
-        ru = ""
+        ru = "Брунненланд"
     }
     // context: legends_steppe_village.getDescription
     {
         en = "A small village in the steppe living mainly off of modest trading."
-        ru = ""
+        ru = "Небольшая деревня в степи, живущая в основном скромной торговлей."
     }
     // context: legends_steppe_village.getDescription
     {
         en = "An established settlement surrounded by the dry and flat lands of the steppe."
-        ru = ""
+        ru = "Устоявшееся поселение в окружении сухих и ровных степных земель."
     }
     // context: legends_steppe_village.getDescription
     {
         en = "A large city thriving in the southern steppe by trading and producing valuable goods and fine arts."
-        ru = ""
+        ru = "Большой город, процветающий в южной степи за счёт торговли, производства ценных товаров и изящных искусств."
     }
     // context: legends_steppe_village.getUIDescription
     {
         en = "A small village in the steppe living mainly off of modest trading"
-        ru = ""
+        ru = "Небольшая деревня в степи, живущая в основном скромной торговлей"
     }
     // context: legends_steppe_village.getUIDescription
     {
         en = "An established and thriving settlement in the steppe"
-        ru = ""
+        ru = "Устоявшееся и процветающее поселение в степи"
     }
     // context: legends_steppe_village.getUIDescription
     {
         en = "A large city thriving on trade and fine arts"
-        ru = ""
+        ru = "Большой город, процветающий благодаря торговле и изящным искусствам"
     }
     // FILE: scripts\entity\world\settlements\legends_swamp_fort.nut
     // context: legends_swamp_fort.create.m.Names
@@ -82706,795 +82703,795 @@ local pairs = [
     // context: legends_swamp_village.create.m.Names
     {
         en = "Stakendorf"
-        ru = ""
+        ru = "Штакендорф"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schwartbuck"
-        ru = ""
+        ru = "Швартбук"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Monkamp"
-        ru = ""
+        ru = "Монкамп"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Sehlendorf"
-        ru = ""
+        ru = "Зелендорф"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schwarzpfuhl"
-        ru = ""
+        ru = "Шварцпфуль"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Ehlerstorf"
-        ru = ""
+        ru = "Элерсторф"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Torfbruck"
-        ru = ""
+        ru = "Торфбрук"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Mohrdorf"
-        ru = ""
+        ru = "Мордорф"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Streekmoor"
-        ru = ""
+        ru = "Штрекмор"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Kolkdorf"
-        ru = ""
+        ru = "Колькдорф"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schwarzwasser"
-        ru = ""
+        ru = "Шварцвассер"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Lauenbruck"
-        ru = ""
+        ru = "Лауэнбрук"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Farnheim"
-        ru = ""
+        ru = "Фарнхайм"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Birkhain"
-        ru = ""
+        ru = "Биркхайн"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Rankestadt"
-        ru = ""
+        ru = "Ранкештадт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Trubewasser"
-        ru = ""
+        ru = "Трубевассер"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Sumpfschritt"
-        ru = ""
+        ru = "Зумпфшритт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Verschwunden"
-        ru = ""
+        ru = "Сгинувший"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Ahlen"
-        ru = ""
+        ru = "Ален"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Suderbusch"
-        ru = ""
+        ru = "Зюдербуш"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Altenfurth"
-        ru = ""
+        ru = "Альтенфурт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Breitenbrunn"
-        ru = ""
+        ru = "Брайтенбрунн"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Grunbach"
-        ru = ""
+        ru = "Грюнбах"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Grunwasser"
-        ru = ""
+        ru = "Грюнвассер"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schmalfurth"
-        ru = ""
+        ru = "Шмальфурт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Grossfurth"
-        ru = ""
+        ru = "Гроссфурт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Grunkraut"
-        ru = ""
+        ru = "Грюнкраут"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schattenfluth"
-        ru = ""
+        ru = "Шаттенфлут"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Weissenbach"
-        ru = ""
+        ru = "Вайсенбах"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Kaltenbach"
-        ru = ""
+        ru = "Кальтенбах"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Tarsdorf"
-        ru = ""
+        ru = "Тарсдорф"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Tiefenbach"
-        ru = ""
+        ru = "Тифенбах"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Julbach"
-        ru = ""
+        ru = "Юльбах"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Auengrund"
-        ru = ""
+        ru = "Ауэнгрунд"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schwarzbrook"
-        ru = ""
+        ru = "Шварцбрук"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Brookdorf"
-        ru = ""
+        ru = "Брукдорф"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Brookheim"
-        ru = ""
+        ru = "Брукхайм"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Stakenland"
-        ru = ""
+        ru = "Штакенланд"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Sehlenstadt"
-        ru = ""
+        ru = "Зеленштадт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schwarzland"
-        ru = ""
+        ru = "Шварцланд"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Ehelerstadt"
-        ru = ""
+        ru = "Элерштадт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Streekland"
-        ru = ""
+        ru = "Штрекланд"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Grafenwasser"
-        ru = ""
+        ru = "Графенвассер"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Lauenstadt"
-        ru = ""
+        ru = "Лауэнштадт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Ahlenstadt"
-        ru = ""
+        ru = "Аленштадт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Austadt"
-        ru = ""
+        ru = "Ауштадт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Muckenland"
-        ru = ""
+        ru = "Мюкенланд"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Brookstadt"
-        ru = ""
+        ru = "Брукштадт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Pfuhlstadt"
-        ru = ""
+        ru = "Пфульштадт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schwarzmark"
-        ru = ""
+        ru = "Шварцмарк"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Muckenmark"
-        ru = ""
+        ru = "Мюкенмарк"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Torfmark"
-        ru = ""
+        ru = "Торфмарк"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Fuhrtmark"
-        ru = ""
+        ru = "Фуртмарк"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schwartmark"
-        ru = ""
+        ru = "Швартмарк"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schwanenwasser"
-        ru = ""
+        ru = "Шваненвассер"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Fletland"
-        ru = ""
+        ru = "Флетланд"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Fennstedt"
-        ru = ""
+        ru = "Феннштедт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Auenhausen"
-        ru = ""
+        ru = "Ауэнхаузен"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Moorland"
-        ru = ""
+        ru = "Морланд"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Riedland"
-        ru = ""
+        ru = "Ридланд"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Drakenstadt"
-        ru = ""
+        ru = "Дракенштадт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Schwarmstadt"
-        ru = ""
+        ru = "Швармштадт"
     }
     // context: legends_swamp_village.create.m.Names
     {
         en = "Niedermark"
-        ru = ""
+        ru = "Нидермарк"
     }
     // context: legends_swamp_village.create.m.ProduceString
     {
         en = "mushrooms"
-        ru = ""
+        ru = "грибы"
     }
     // context: legends_swamp_village.getDescription
     {
         en = "A small settlement in a swampy area. The people living here sure know hardship."
-        ru = ""
+        ru = "Небольшое поселение в болотистой местности. Здешние люди уж точно знают, почём фунт лиха."
     }
     // context: legends_swamp_village.getDescription
     {
         en = "A somewhat larger settlement spread out across various dry and firm spots in the swamp."
-        ru = ""
+        ru = "Поселение покрупнее, раскинувшееся по разным сухим и твёрдым островкам среди болота."
     }
     // context: legends_swamp_village.getDescription
     {
         en = "A collection of many smaller settlements spread out over dry spots in the swampy area to form one modestly sized city."
-        ru = ""
+        ru = "Скопление множества мелких поселений, разбросанных по сухим островкам болотистой местности и вместе составляющих один городок скромных размеров."
     }
     // context: legends_swamp_village.getUIDescription
     {
         en = "A small and crude settlement in a swampy area"
-        ru = ""
+        ru = "Небольшое и неказистое поселение в болотистой местности"
     }
     // context: legends_swamp_village.getUIDescription
     {
         en = "A larger settlement surrounded by foul swamps"
-        ru = ""
+        ru = "Поселение покрупнее, окружённое зловонными болотами"
     }
     // context: legends_swamp_village.getUIDescription
     {
         en = "A modest city spread out over dry spots in the swampy area"
-        ru = ""
+        ru = "Скромный город, раскинувшийся по сухим островкам среди болотистой местности"
     }
     // FILE: scripts\entity\world\settlements\legends_tundra_fort.nut
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Holmwold"
-        ru = ""
+        ru = "Хольмвольд"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Eidarswold"
-        ru = ""
+        ru = "Эйдарсвольд"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Skallewold"
-        ru = ""
+        ru = "Скаллевольд"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Knorrespira"
-        ru = ""
+        ru = "Кнорреспира"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Linderstorn"
-        ru = ""
+        ru = "Линдерсторн"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Neidspira"
-        ru = ""
+        ru = "Нейдспира"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Bredaswold"
-        ru = ""
+        ru = "Бредасвольд"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Skallegard"
-        ru = ""
+        ru = "Скаллегард"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Varehaug"
-        ru = ""
+        ru = "Варехауг"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Gufirsgard"
-        ru = ""
+        ru = "Гуфирсгард"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Hafnarsholm"
-        ru = ""
+        ru = "Хафнарсхольм"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Ragnhaug"
-        ru = ""
+        ru = "Рагнхауг"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Torgeirsholm"
-        ru = ""
+        ru = "Торгейрсхольм"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Heersgard"
-        ru = ""
+        ru = "Хеерсгард"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Holmhaug"
-        ru = ""
+        ru = "Хольмхауг"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Lundirsholm"
-        ru = ""
+        ru = "Лундирсхольм"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Skagaborg"
-        ru = ""
+        ru = "Скагаборг"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Selasborg"
-        ru = ""
+        ru = "Селасборг"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Haellborg"
-        ru = ""
+        ru = "Хелльборг"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Kampaborg"
-        ru = ""
+        ru = "Кампаборг"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Gufarsborg"
-        ru = ""
+        ru = "Гуфарсборг"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Husnarborg"
-        ru = ""
+        ru = "Хуснарборг"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Reistarborg"
-        ru = ""
+        ru = "Рейстарборг"
     }
     // context: legends_tundra_fort.create.m.Names
     {
         en = "Geirborg"
-        ru = ""
+        ru = "Гейрборг"
     }
     // context: legends_tundra_fort.getDescription
     {
         en = "In the flat lands of the tundra, this small fortification can be spotted from quite a distance."
-        ru = ""
+        ru = "На ровных просторах тундры это небольшое укрепление видно издалека."
     }
     // context: legends_tundra_fort.getDescription
     {
         en = "A stone keep that is the seat of power in the surrounding tundra. It acts as a base of operations for a decently sized garrison."
-        ru = ""
+        ru = "Каменный донжон — средоточие власти в окрестной тундре. Он служит опорной базой для довольно крупного гарнизона."
     }
     // context: legends_tundra_fort.getDescription
     {
         en = "A large citadel towering high over the surrounding tundra and securing the large and open region. Many come here to resupply, make repairs and rest until venturing on."
-        ru = ""
+        ru = "Большая цитадель, высоко возвышающаяся над окрестной тундрой и оберегающая этот обширный открытый край. Многие приходят сюда, чтобы пополнить припасы, починить снаряжение и отдохнуть перед дальней дорогой."
     }
     // context: legends_tundra_fort.getUIDescription
     {
         en = "A wooden motte towering above the tundra"
-        ru = ""
+        ru = "Деревянная башня на насыпи, возвышающаяся над тундрой"
     }
     // context: legends_tundra_fort.getUIDescription
     {
         en = "A stone keep securing the surrounding tundra"
-        ru = ""
+        ru = "Каменный донжон, оберегающий окрестную тундру"
     }
     // context: legends_tundra_fort.getUIDescription
     {
         en = "A large citadel towering high over the surrounding tundra"
-        ru = ""
+        ru = "Большая цитадель, высоко возвышающаяся над окрестной тундрой"
     }
     // FILE: scripts\entity\world\settlements\legends_tundra_village.nut
     // context: legends_tundra_village.create.m.Names
     {
         en = "Plyndring"
-        ru = ""
+        ru = "Плюндринг"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Koldjord"
-        ru = ""
+        ru = "Кольдйорд"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Naturlegeme"
-        ru = ""
+        ru = "Натурлегеме"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Klogflygte"
-        ru = ""
+        ru = "Клогфлюгте"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Kallesheim"
-        ru = ""
+        ru = "Каллесхайм"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Einarsted"
-        ru = ""
+        ru = "Эйнарстед"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Skallested"
-        ru = ""
+        ru = "Скаллестед"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Halfdansted"
-        ru = ""
+        ru = "Хальфданстед"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Ratarsted"
-        ru = ""
+        ru = "Ратарстед"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Lugnisted"
-        ru = ""
+        ru = "Лугнистед"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Leifsted"
-        ru = ""
+        ru = "Лейфстед"
     }
     // context: legends_tundra_village.create.m.Names
     {
         en = "Lorrested"
-        ru = ""
+        ru = "Лоррестед"
     }
     // context: legends_tundra_village.create.m.ProduceString
     {
         en = "pelts"
-        ru = ""
+        ru = "шкуры"
     }
     // context: legends_tundra_village.getDescription
     {
         en = "A humble village that managed to survive in the sparse tundra."
-        ru = ""
+        ru = "Скромная деревушка, сумевшая выжить в скудной тундре."
     }
     // context: legends_tundra_village.getDescription
     {
         en = "An established village in the rough tundra that is a meeting point for the area."
-        ru = ""
+        ru = "Устоявшаяся деревня в суровой тундре, служащая местом встречи для всей округи."
     }
     // context: legends_tundra_village.getDescription
     {
         en = "Surrounded by barren tundra, this large city has lasted as an important trading hub and home to thinkers and fine arts."
-        ru = ""
+        ru = "Этот большой город, окружённый бесплодной тундрой, устоял и поныне остаётся важным торговым узлом и пристанищем для мыслителей и изящных искусств."
     }
     // context: legends_tundra_village.getUIDescription
     {
         en = "A humble village that managed to survive in the sparse tundra"
-        ru = ""
+        ru = "Скромная деревушка, сумевшая выжить в скудной тундре"
     }
     // context: legends_tundra_village.getUIDescription
     {
         en = "An established village in the rough tundra"
-        ru = ""
+        ru = "Устоявшаяся деревня в суровой тундре"
     }
     // context: legends_tundra_village.getUIDescription
     {
         en = "A large city and trading hub surrounded by barren tundra"
-        ru = ""
+        ru = "Большой город и торговый узел, окружённый бесплодной тундрой"
     }
     // FILE: scripts\entity\world\settlements\situations\legend_building_effort_situation.nut
     // context: legend_building_effort_situation.create.m.Name
     {
         en = "Building Effort"
-        ru = ""
+        ru = "Строительные работы"
     }
     // context: legend_building_effort_situation.create.m.Description
     {
         en = "This settlement is expanding with a new location, building materials are in high demand and low supply."
-        ru = ""
+        ru = "Поселение расширяется и осваивает новое место: строительные материалы пользуются большим спросом, а подвоз их скуден."
     }
     // context: legend_building_effort_situation.create.m.Rumors
     {
         en = "Been seein' lots of materials coming through 'ere to the %direction%..."
-        ru = ""
+        ru = "Видал я, как через наши края в сторону %direction% везут прорву стройматериалов..."
     }
     // context: legend_building_effort_situation.getDescription
     {
         // return "In an effort to build the new " + this.m.Target.tolower() + ", building materials are in high demand and low supply.";
         mode = "pattern"
-        en = "In an effort to build the new <this.m.Target.tolower()>, building materials are in high demand and low supply."
-        ru = ""
+        en = "In an effort to build the new <target:str>, building materials are in high demand and low supply."
+        ru = "Ради постройки нового объекта — <target> — поселению остро нужны строительные материалы: спрос на них велик, а подвоз скуден."
     }
     // FILE: scripts\entity\world\settlements\situations\legend_degrading_effort_situation.nut
     // context: legend_degrading_effort_situation.create.m.Name
     {
         en = "Town "
-        ru = ""
+        ru = "Город "
     }
     // context: legend_degrading_effort_situation.create.m.Description
     {
         en = "This settlement can no longer sustain its current size and is undergoing efforts to still remain productive during these difficult times."
-        ru = ""
+        ru = "Это поселение больше не может поддерживать нынешние размеры и прилагает усилия, чтобы оставаться продуктивным в эти трудные времена."
     }
     // context: legend_degrading_effort_situation.create.m.Rumors
     {
         en = "'Lots of people comin' out from %direction% lately..."
-        ru = ""
+        ru = "Что-то много народу в последнее время идёт к нам со стороны %direction%..."
     }
     // FILE: scripts\entity\world\settlements\situations\legend_merc_company_disbands_situation.nut
     // context: legend_merc_company_disbands_situation.create.m.Name
     {
         en = "Mercenaries For Hire"
-        ru = ""
+        ru = "Наёмники ищут работу"
     }
     // context: legend_merc_company_disbands_situation.create.m.Description
     {
         en = "A mercenary company has recently disbanded, leaving their highly trained fighters to fend for themselves."
-        ru = ""
+        ru = "Недавно одна наёмная рота распалась, и её отлично обученные бойцы остались предоставлены сами себе."
     }
     // context: legend_merc_company_disbands_situation.create.m.Rumors
     {
         // "The battle at %settlement%? Gods, what a massacre! I heard a group \' sellswords got themselves in a tight place with somthin\' fierce. Company commander quit on the spot before the battle was even over! Lots \'o them lookin\' fer work now...",
         mode = "pattern"
         en = "The battle at %settlement%? Gods, what a massacre! I heard a group ' sellswords got themselves in a tight place with somthin' fierce. Company commander quit on the spot before the battle was even over! Lots 'o them lookin' fer work now..."
-        ru = ""
+        ru = "Битва у %settlement%? Боги, что за резня! Говорят, ватага наёмников угодила в переделку с какой-то лютой тварью. Командир роты бросил их прямо на месте, ещё до окончания боя! Теперь многие из них ищут работу..."
     }
     // context: legend_merc_company_disbands_situation.create.m.Rumors
     {
         // "There\'s a bunch of good fighters over at %settlement%, company comman\'r couldn't pay \'em so they sit all day in the square pickin\' their boots and spittin\' at people.",
         mode = "pattern"
         en = "There's a bunch of good fighters over at %settlement%, company comman'r couldn't pay 'em so they sit all day in the square pickin' their boots and spittin' at people."
-        ru = ""
+        ru = "В %settlement% есть куча хороших бойцов: командир роты не смог им заплатить, вот они и сидят целыми днями на площади, ковыряются в сапогах и плюются в людей."
     }
     // context: legend_merc_company_disbands_situation.create.m.Rumors
     {
         // "I hear there\'s a large group of sellswords over at %settlement% without a banner to stand under. If you get there quick you might pick up a few good fighters before the Militia or Nobles do!"
         mode = "pattern"
         en = "I hear there's a large group of sellswords over at %settlement% without a banner to stand under. If you get there quick you might pick up a few good fighters before the Militia or Nobles do!"
-        ru = ""
+        ru = "Слышал, в %settlement% большая ватага наёмников без знамени, под которое можно встать. Если поспешишь, можешь набрать несколько добрых бойцов, пока их не перехватили ополчение или знать!"
     }
     // FILE: scripts\entity\world\settlements\situations\legend_militant_townsfolk_situation.nut
     // context: legend_militant_townsfolk_situation.create.m.Name
     {
         en = "Militant Townsfolk"
-        ru = ""
+        ru = "Воинственные горожане"
     }
     // context: legend_militant_townsfolk_situation.create.m.Description
     {
         en = "The local townsfolk have had enough of the constant attacks on their village. They are setting aside their livelihoods, turning their tools into weapons, and banding together to fight back."
-        ru = ""
+        ru = "Местным жителям надоели постоянные нападения на их деревню. Они забрасывают свои промыслы, превращают орудия труда в оружие и объединяются, чтобы дать отпор."
     }
     // context: legend_militant_townsfolk_situation.create.m.Rumors
     {
         // "My sister-in-law in %settlement% told me that they\'ve had enough of being beaten around. They\'re all up in arms now and spoiling for a fight!",
         mode = "pattern"
         en = "My sister-in-law in %settlement% told me that they've had enough of being beaten around. They're all up in arms now and spoiling for a fight!"
-        ru = ""
+        ru = "Моя свояченица из %settlement% рассказала, что им осточертело терпеть побои. Теперь они все схватились за оружие и рвутся в драку!"
     }
     // context: legend_militant_townsfolk_situation.create.m.Rumors
     {
         // "If you\'re looking to hire more mercenaries, you should visit %settlement%. I heard many of them are eager to take the fight back to their enemies.",
         mode = "pattern"
         en = "If you're looking to hire more mercenaries, you should visit %settlement%. I heard many of them are eager to take the fight back to their enemies."
-        ru = ""
+        ru = "Если ищешь, где нанять побольше наёмников, загляни в %settlement%. Говорят, многие из них горят желанием нанести ответный удар своим врагам."
     }
     // context: legend_militant_townsfolk_situation.create.m.Rumors
     {
         // "Be careful if you\'re passing through %settlement%. I hear the locals there are ready to go to war against anyone who crosses them!"
         mode = "pattern"
         en = "Be careful if you're passing through %settlement%. I hear the locals there are ready to go to war against anyone who crosses them!"
-        ru = ""
+        ru = "Осторожнее, если путь ваш лежит через %settlement%. Говорят, тамошние жители готовы идти войной на каждого, кто перейдёт им дорогу!"
     }
     // context: legend_militant_townsfolk_situation.getAddedString
     {
         // return _s + " now has " + this.m.Name;
         mode = "pattern"
-        en = "<_s> now has <this.m.Name>"
-        ru = ""
+        en = "<settlement:str> now has <situation:str>"
+        ru = "В поселении <settlement> теперь действует ситуация '<situation>'"
     }
     // context: legend_militant_townsfolk_situation.getRemovedString
     {
         // return _s + " no longer has " + this.m.Name;
         mode = "pattern"
-        en = "<_s> no longer has <this.m.Name>"
-        ru = ""
+        en = "<settlement:str> no longer has <situation:str>"
+        ru = "В поселении <settlement> больше не действует ситуация '<situation>'"
     }
     // FILE: scripts\entity\world\settlements\situations\legend_rallied_militia_situation.nut
     // context: legend_rallied_militia_situation.create.m.Name
     {
         en = "Rallied Militia"
-        ru = ""
+        ru = "Сплочённое ополчение"
     }
     // context: legend_rallied_militia_situation.create.m.Description
     {
         en = "The local militia has banded togeather with new recruits to deal with some of the local problems themselves. At a great cost."
-        ru = ""
+        ru = "Местное ополчение объединилось с новобранцами, чтобы своими силами разобраться с некоторыми местными проблемами. И заплатило за это высокую цену."
     }
     // context: legend_rallied_militia_situation.create.m.Rumors
     {
         // "I recently got out of the militia at %settlement%. Big battle. Lots of blood. No problems there now but it still drags on my mind...",
         mode = "pattern"
         en = "I recently got out of the militia at %settlement%. Big battle. Lots of blood. No problems there now but it still drags on my mind..."
-        ru = ""
+        ru = "Я недавно ушёл из ополчения в %settlement%. Большой бой. Много крови. Теперь там проблем нет, но до сих пор не идёт из головы..."
     }
     // context: legend_rallied_militia_situation.create.m.Rumors
     {
         // "You headed to %settlement%? Don\'t bother. The locals got tired of waitin\' for you lot to appear and took matters into their own \'ands.",
         mode = "pattern"
         en = "You headed to %settlement%? Don't bother. The locals got tired of waitin' for you lot to appear and took matters into their own 'ands."
-        ru = ""
+        ru = "Направляешься в %settlement%? Зря. Местные устали ждать, пока явитесь вы, и взяли дело в свои руки."
     }
     // context: legend_rallied_militia_situation.create.m.Rumors
     {
         // "Word is %settlement% cobbled togeather enough crowns to solve their problems. Shame you weren\'t there to find the easy work. A lot of folks died in those fights."
         mode = "pattern"
         en = "Word is %settlement% cobbled togeather enough crowns to solve their problems. Shame you weren't there to find the easy work. A lot of folks died in those fights."
-        ru = ""
+        ru = "Говорят, у %settlement% нашлось довольно крон, чтобы решить свои проблемы. Жаль, тебя там не было, когда подвернулась лёгкая работёнка. Немало народу полегло в тех стычках."
     }
     // FILE: scripts\entity\world\settlements\situations\legend_upgrading_effort_situation.nut
     // context: legend_upgrading_effort_situation.create.m.Name
     {
         en = "Upgrading Effort"
-        ru = ""
+        ru = "Работы по улучшению"
     }
     // context: legend_upgrading_effort_situation.create.m.Description
     {
         en = "This settlement is in the process of upgrading, building materials are in high demand and low supply."
-        ru = ""
+        ru = "Это поселение сейчас улучшается: строительные материалы пользуются большим спросом, а подвоз их скуден."
     }
     // context: legend_upgrading_effort_situation.getDescription
     {
         en = "In an effort to expand and upgrade the settlement, building materials are in high demand and low supply."
-        ru = ""
+        ru = "Поселение стремится расшириться и улучшиться, поэтому строительные материалы пользуются большим спросом, а подвоз их скуден."
     }
     // FILE: scripts\entity\world\settlements\situations\legend_upgrading_locations_effort_situation.nut
     // context: legend_upgrading_locations_effort_situation.create.m.Name
     {
         en = "Upgrading Max Locations Effort"
-        ru = ""
+        ru = "Работы по расширению"
     }
     // FILE: scripts\entity\world\settlements\situations\legend_word_of_mouth_situation.nut
     // context: legend_word_of_mouth_situation.create.m.Name
     {
         en = "Word of Mouth"
-        ru = ""
+        ru = "Молва"
     }
     // context: legend_word_of_mouth_situation.create.m.Description
     {
         en = "Locals witnessed your recent exploits and are singing your praises. Merchants are eager to give you a discount, and some starry-eyed locals are hoping to join your company."
-        ru = ""
+        ru = "Местные жители стали свидетелями ваших недавних подвигов и вовсю вас расхваливают. Торговцы рады дать вам скидку, а некоторые восторженные местные жители надеются вступить в вашу компанию."
     }
     // context: legend_word_of_mouth_situation.create.m.Rumors
     {
         // "Say, aren\'t you one of the %companyname%? I heard about the things you lot did for %settlement% recently. Would be nice if you could do the same for our town too.",
         mode = "pattern"
         en = "Say, aren't you one of the %companyname%? I heard about the things you lot did for %settlement% recently. Would be nice if you could do the same for our town too."
-        ru = ""
+        ru = "Слушай, ты никак из %companyname%? Я слышал о том, что вы, ребята, недавно сделали для %settlement%. Хорошо бы вы и для нашего городка сделали то же самое."
     }
     // context: legend_word_of_mouth_situation.create.m.Rumors
     {
         // "A couple of young \'uns passed by on their way to %settlement% recently. Said they\'d heard the %companyname% had done some good work there, and wanted to join up."
         mode = "pattern"
         en = "A couple of young 'uns passed by on their way to %settlement% recently. Said they'd heard the %companyname% had done some good work there, and wanted to join up."
-        ru = ""
+        ru = "На днях мимо проходили двое юнцов по пути в %settlement%. Сказали, что слышали, будто у %companyname% там хорошо пошли дела, и захотели к вам присоединиться."
     }
     // FILE: scripts\events\events\legends\legend_alchemist_crafts_thing_event.nut
     // context: legend_alchemist_crafts_thing_event.create.m.Screens.push().Text
