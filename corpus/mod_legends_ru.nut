@@ -41881,1732 +41881,1732 @@ local pairs = [
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Lieske"
-        ru = ""
+        ru = "Лиске"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Grenzstadt"
-        ru = ""
+        ru = "Гренцштадт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Loningbruck"
-        ru = ""
+        ru = "Лонингбрук"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Streissen"
-        ru = ""
+        ru = "Штрайсен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Heideck"
-        ru = ""
+        ru = "Хайдек"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Carroburg"
-        ru = ""
+        ru = "Карробург"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Delberz"
-        ru = ""
+        ru = "Дельберц"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Untergard"
-        ru = ""
+        ru = "Унтергард"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Grimmenhagen"
-        ru = ""
+        ru = "Гримменхаген"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Drakenburg"
-        ru = ""
+        ru = "Дракенбург"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Dietershafen"
-        ru = ""
+        ru = "Дитерсхафен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Norden"
-        ru = ""
+        ru = "Норден"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Beelen"
-        ru = ""
+        ru = "Белен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Gelting"
-        ru = ""
+        ru = "Гельтинг"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Ockholm"
-        ru = ""
+        ru = "Окхольм"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Fortenhaf"
-        ru = ""
+        ru = "Фортенхаф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Elbing"
-        ru = ""
+        ru = "Эльбинг"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Durben"
-        ru = ""
+        ru = "Дурбен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Ziesholz"
-        ru = ""
+        ru = "Цисхольц"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Brunfahre"
-        ru = ""
+        ru = "Брунфаре"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Heffengen"
-        ru = ""
+        ru = "Хеффенген"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Hermsdorf"
-        ru = ""
+        ru = "Хермсдорф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Remer"
-        ru = ""
+        ru = "Ремер"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Reitwein"
-        ru = ""
+        ru = "Райтвайн"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Gerdouen"
-        ru = ""
+        ru = "Гердуэн"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Dorna"
-        ru = ""
+        ru = "Дорна"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Burgenhof"
-        ru = ""
+        ru = "Бургенхоф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Fichetal"
-        ru = ""
+        ru = "Фихеталь"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Eisental"
-        ru = ""
+        ru = "Айзенталь"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Weiler"
-        ru = ""
+        ru = "Вайлер"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Rheden"
-        ru = ""
+        ru = "Реден"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Grunackeren"
-        ru = ""
+        ru = "Грюнаккерен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Wendorf"
-        ru = ""
+        ru = "Вендорф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Felde"
-        ru = ""
+        ru = "Фельде"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Limshof"
-        ru = ""
+        ru = "Лимсхоф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Rossin"
-        ru = ""
+        ru = "Россин"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Lowitz"
-        ru = ""
+        ru = "Ловиц"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Schonfeld"
-        ru = ""
+        ru = "Шёнфельд"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Birkewiese"
-        ru = ""
+        ru = "Биркевизе"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Bohsenfels"
-        ru = ""
+        ru = "Бозенфельс"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Boven"
-        ru = ""
+        ru = "Бовен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Grenzburg"
-        ru = ""
+        ru = "Гренцбург"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Vandengart"
-        ru = ""
+        ru = "Ванденгарт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Lubrecht"
-        ru = ""
+        ru = "Лубрехт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Trillheim"
-        ru = ""
+        ru = "Трильхайм"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Roezfels"
-        ru = ""
+        ru = "Рёцфельс"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Gipfel"
-        ru = ""
+        ru = "Гипфель"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Birnbaum"
-        ru = ""
+        ru = "Бирнбаум"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Dietfurt"
-        ru = ""
+        ru = "Дитфурт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Hutten"
-        ru = ""
+        ru = "Хуттен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Haukern"
-        ru = ""
+        ru = "Хаукерн"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Eicheschatten"
-        ru = ""
+        ru = "Айхешаттен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Grunhugel"
-        ru = ""
+        ru = "Грюнхюгель"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Wuppertal"
-        ru = ""
+        ru = "Вупперталь"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Merfeld"
-        ru = ""
+        ru = "Мерфельд"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Hochsleben"
-        ru = ""
+        ru = "Хохслебен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Pfungzig"
-        ru = ""
+        ru = "Пфунгциг"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Auerswald"
-        ru = ""
+        ru = "Ауэрсвальд"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Diesdorf"
-        ru = ""
+        ru = "Дисдорф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Dunkelberg"
-        ru = ""
+        ru = "Дункельберг"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Eilhart"
-        ru = ""
+        ru = "Айльхарт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Frederheim"
-        ru = ""
+        ru = "Фредерхайм"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Glukshalt"
-        ru = ""
+        ru = "Глюксхальт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Glumund"
-        ru = ""
+        ru = "Глумунд"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Grunburg"
-        ru = ""
+        ru = "Грюнбург"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Holthusen"
-        ru = ""
+        ru = "Хольтхузен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Weissbruck"
-        ru = ""
+        ru = "Вайсбрук"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Wheburg"
-        ru = ""
+        ru = "Вебург"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Worlin"
-        ru = ""
+        ru = "Ворлин"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Zhanstadt"
-        ru = ""
+        ru = "Жанштадт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Ubersreik"
-        ru = ""
+        ru = "Уберсрайк"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Tallerhof"
-        ru = ""
+        ru = "Таллерхоф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Stromdorf"
-        ru = ""
+        ru = "Штромдорф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Stimmigen"
-        ru = ""
+        ru = "Штиммиген"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Schadelheim"
-        ru = ""
+        ru = "Шедельхайм"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Schilderheim"
-        ru = ""
+        ru = "Шильдерхайм"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Rottfurt"
-        ru = ""
+        ru = "Роттфурт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Kemperbad"
-        ru = ""
+        ru = "Кемпербад"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Maselhof"
-        ru = ""
+        ru = "Мазельхоф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Roherhausen"
-        ru = ""
+        ru = "Роэрхаузен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Weningen"
-        ru = ""
+        ru = "Венинген"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Halgerbach"
-        ru = ""
+        ru = "Хальгербах"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Durbheim"
-        ru = ""
+        ru = "Дурбхайм"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Pfieldorf"
-        ru = ""
+        ru = "Пфильдорф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Elzach"
-        ru = ""
+        ru = "Эльцах"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Hinkend"
-        ru = ""
+        ru = "Хинкенд"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Mauchen"
-        ru = ""
+        ru = "Маухен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Hausern"
-        ru = ""
+        ru = "Хойзерн"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Owingen"
-        ru = ""
+        ru = "Овинген"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Meissen"
-        ru = ""
+        ru = "Майсен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Heisenberg"
-        ru = ""
+        ru = "Хайзенберг"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Kelgard"
-        ru = ""
+        ru = "Кельгард"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Nehren"
-        ru = ""
+        ru = "Нерен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Trulben"
-        ru = ""
+        ru = "Трульбен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Salmfahre"
-        ru = ""
+        ru = "Зальмфаре"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Rohrhof"
-        ru = ""
+        ru = "Рорхоф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Geschburg"
-        ru = ""
+        ru = "Гешбург"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Althausen"
-        ru = ""
+        ru = "Альтхаузен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Hurlach"
-        ru = ""
+        ru = "Хурлах"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Moasach"
-        ru = ""
+        ru = "Моазах"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Pforzen"
-        ru = ""
+        ru = "Пфорцен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Bernau"
-        ru = ""
+        ru = "Бернау"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Staig"
-        ru = ""
+        ru = "Штайг"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Ellwangen"
-        ru = ""
+        ru = "Эльванген"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Ballenhof"
-        ru = ""
+        ru = "Балленхоф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Waldbach"
-        ru = ""
+        ru = "Вальдбах"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Steingart"
-        ru = ""
+        ru = "Штайнгарт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Pahl"
-        ru = ""
+        ru = "Паль"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Eppiswald"
-        ru = ""
+        ru = "Эпписвальд"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Eigenhof"
-        ru = ""
+        ru = "Айгенхоф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Wusterburg"
-        ru = ""
+        ru = "Вустербург"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Kell"
-        ru = ""
+        ru = "Келль"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Sonnefurt"
-        ru = ""
+        ru = "Зоннефурт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Serrig"
-        ru = ""
+        ru = "Зерриг"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Weilerburg"
-        ru = ""
+        ru = "Вайлербург"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Kreutzhofen"
-        ru = ""
+        ru = "Кройцхофен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Oshaussen"
-        ru = ""
+        ru = "Осхаусен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Ummenbach"
-        ru = ""
+        ru = "Умменбах"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Mendlehof"
-        ru = ""
+        ru = "Мендлехоф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Jengen"
-        ru = ""
+        ru = "Йенген"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Osterzell"
-        ru = ""
+        ru = "Остерцелль"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Krudenwald"
-        ru = ""
+        ru = "Круденвальд"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Selmigerholz"
-        ru = ""
+        ru = "Зельмигерхольц"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Holzbeck"
-        ru = ""
+        ru = "Хольцбек"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Hovelhof"
-        ru = ""
+        ru = "Ховельхоф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Wahnsinningen"
-        ru = ""
+        ru = "Ванзиннинген"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Esk"
-        ru = ""
+        ru = "Эск"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Ahresdorf"
-        ru = ""
+        ru = "Аресдорф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Bergsburg"
-        ru = ""
+        ru = "Бергсбург"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Koerin"
-        ru = ""
+        ru = "Кёрин"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Breder"
-        ru = ""
+        ru = "Бредер"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Bergendorf"
-        ru = ""
+        ru = "Бергендорф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Heedendorf"
-        ru = ""
+        ru = "Хедендорф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Flaschfurt"
-        ru = ""
+        ru = "Флашфурт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Barwedel"
-        ru = ""
+        ru = "Барведель"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Euthorst"
-        ru = ""
+        ru = "Ойтхорст"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Tussenhof"
-        ru = ""
+        ru = "Туссенхоф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Langweise"
-        ru = ""
+        ru = "Лангвайзе"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Gruyden"
-        ru = ""
+        ru = "Груйден"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Estorf"
-        ru = ""
+        ru = "Эсторф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Stockse"
-        ru = ""
+        ru = "Штокзе"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Muden"
-        ru = ""
+        ru = "Муден"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Vodf"
-        ru = ""
+        ru = "Водф"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Dunstigfurt"
-        ru = ""
+        ru = "Дунстигфурт"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Eichewaldchen"
-        ru = ""
+        ru = "Айхевальдхен"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Wolkensang"
-        ru = ""
+        ru = "Волькензанг"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Morgenfels"
-        ru = ""
+        ru = "Моргенфельс"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Feenquelle"
-        ru = ""
+        ru = "Феенквелле"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Fafner"
-        ru = ""
+        ru = "Фафнер"
     }
     // context: ::Const.World.LocationNames.VillageWestern.extend()
     {
         en = "Falkenhorst"
-        ru = ""
+        ru = "Фалькенхорст"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Altdorf"
-        ru = ""
+        ru = "Альтдорф"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Averheim"
-        ru = ""
+        ru = "Аверхайм"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Mordheim"
-        ru = ""
+        ru = "Мордхайм"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Wolfenberg"
-        ru = ""
+        ru = "Вольфенберг"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Talabheim"
-        ru = ""
+        ru = "Талабхайм"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Bechafen"
-        ru = ""
+        ru = "Бехафен"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Middenheim"
-        ru = ""
+        ru = "Мидденхайм"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Nuln"
-        ru = ""
+        ru = "Нульн"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Wurtbad"
-        ru = ""
+        ru = "Вуртбад"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Hergig"
-        ru = ""
+        ru = "Хергиг"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Wissenberg"
-        ru = ""
+        ru = "Виссенберг"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Wallstadt"
-        ru = ""
+        ru = "Валльштадт"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Beagleburg"
-        ru = ""
+        ru = "Биглбург"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Zauberdorf"
-        ru = ""
+        ru = "Колдовской дол"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Zwergenburg"
-        ru = ""
+        ru = "Гномья крепость"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Donnerstadt"
-        ru = ""
+        ru = "Громоград"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Eichenheim"
-        ru = ""
+        ru = "Дубоград"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Rabenspitz"
-        ru = ""
+        ru = "Вороний пик"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Falkenruh"
-        ru = ""
+        ru = "Соколиный покой"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Sagenstein"
-        ru = ""
+        ru = "Камень сказаний"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Zwergenhold"
-        ru = ""
+        ru = "Гномий оплот"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Elfenstadt"
-        ru = ""
+        ru = "Эльфоград"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Runentor"
-        ru = ""
+        ru = "Рунные врата"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Wolkendom"
-        ru = ""
+        ru = "Облачный собор"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Silberfluss"
-        ru = ""
+        ru = "Серебряная река"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Hexenkreis"
-        ru = ""
+        ru = "Ведьмин круг"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Eiswacht"
-        ru = ""
+        ru = "Ледяной дозор"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Sturmheim"
-        ru = ""
+        ru = "Буреград"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Götterturm"
-        ru = ""
+        ru = "Башня богов"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Drachenhafen"
-        ru = ""
+        ru = "Драконья гавань"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Frieren"
-        ru = ""
+        ru = "Стужа"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Nebelsteg"
-        ru = ""
+        ru = "Туманный мост"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Himmelstadt"
-        ru = ""
+        ru = "Небесград"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Sonnenwacht"
-        ru = ""
+        ru = "Солнечный дозор"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Eichenherz"
-        ru = ""
+        ru = "Дубовое сердце"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Geisterstadt"
-        ru = ""
+        ru = "Призрачный град"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Wolkensee"
-        ru = ""
+        ru = "Облачное озеро"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Feuerberg"
-        ru = ""
+        ru = "Огненная гора"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Elfenwarte"
-        ru = ""
+        ru = "Эльфийская башня"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Frostheim"
-        ru = ""
+        ru = "Морозоград"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Rabenstadt"
-        ru = ""
+        ru = "Вороний град"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Feuerschmiede"
-        ru = ""
+        ru = "Огненная кузница"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Steinkreuz"
-        ru = ""
+        ru = "Каменный крест"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Falkenhorde"
-        ru = ""
+        ru = "Соколиная орда"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Sonnensturm"
-        ru = ""
+        ru = "Солнечная буря"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Nebelschloss"
-        ru = ""
+        ru = "Туманный замок"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Rabenwacht"
-        ru = ""
+        ru = "Вороний дозор"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Felsenheim"
-        ru = ""
+        ru = "Скалоград"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Sturmfels"
-        ru = ""
+        ru = "Штормовая скала"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Falkenhof"
-        ru = ""
+        ru = "Соколиный двор"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Drachenfurt"
-        ru = ""
+        ru = "Драконий брод"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Goldbach"
-        ru = ""
+        ru = "Золотой ручей"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Rosenheim"
-        ru = ""
+        ru = "Розоград"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Wolkenruhe"
-        ru = ""
+        ru = "Облачный покой"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Silberquelle"
-        ru = ""
+        ru = "Серебряный источник"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Nebelgrund"
-        ru = ""
+        ru = "Туманная лощина"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Traumstadt"
-        ru = ""
+        ru = "Град снов"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Feuerstein"
-        ru = ""
+        ru = "Кремень"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Rabenschatten"
-        ru = ""
+        ru = "Воронья тень"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Goldfels"
-        ru = ""
+        ru = "Золотая скала"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Teufelswarte"
-        ru = ""
+        ru = "Чёртова башня"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Bachstadt"
-        ru = ""
+        ru = "Ручейный град"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Lindental"
-        ru = ""
+        ru = "Липовая долина"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Kristallstadt"
-        ru = ""
+        ru = "Хрустальный град"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Ahornstadt"
-        ru = ""
+        ru = "Клёновый град"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Klingenstadt"
-        ru = ""
+        ru = "Град клинков"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Steinadler"
-        ru = ""
+        ru = "Беркут"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Schatzstadt"
-        ru = ""
+        ru = "Град сокровищ"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Kieselstein"
-        ru = ""
+        ru = "Каменка"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Schmiedetal"
-        ru = ""
+        ru = "Кузнечная долина"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Felsgrund"
-        ru = ""
+        ru = "Скалистая лощина"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Wolfschlucht"
-        ru = ""
+        ru = "Волчье ущелье"
     }
     // context: ::Const.World.LocationNames.CityWestern.extend()
     {
         en = "Himmelsruhe"
-        ru = ""
+        ru = "Небесный покой"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Blackstone Tower"
-        ru = ""
+        ru = "Башня чёрного камня"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Keeper's Watch"
-        ru = ""
+        ru = "Дозор хранителя"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "The Stone"
-        ru = ""
+        ru = "Камень"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Atonement Tower"
-        ru = ""
+        ru = "Башня искупления"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Black Watch"
-        ru = ""
+        ru = "Чёрная стража"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Dawnguard Lookout"
-        ru = ""
+        ru = "Пост рассветной стражи"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "The Watch"
-        ru = ""
+        ru = "Стража"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Warden's Keep"
-        ru = ""
+        ru = "Твердыня хранителя"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Watchman's Eyrie"
-        ru = ""
+        ru = "Гнездо дозорного"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Watchman's Regret"
-        ru = ""
+        ru = "Сожаление дозорного"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Watchman's Haunt"
-        ru = ""
+        ru = "Пристанище дозорного"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Defender's Roost"
-        ru = ""
+        ru = "Обитель защитника"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Night Watch"
-        ru = ""
+        ru = "Ночная стража"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Rampart Sentinel"
-        ru = ""
+        ru = "Страж вала"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Watchful Bastion"
-        ru = ""
+        ru = "Бдительный бастион"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Nobby's Tower"
-        ru = ""
+        ru = "Башня Нобби"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Shieldmaiden Tower"
-        ru = ""
+        ru = "Башня девы щита"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Justice Pillar"
-        ru = ""
+        ru = "Столп правосудия"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Tithing Tower"
-        ru = ""
+        ru = "Башня десятины"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "The Old Sentry"
-        ru = ""
+        ru = "Старый страж"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "The Creaking Vigil"
-        ru = ""
+        ru = "Скрипучий дозор"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Goldcloak Lookout"
-        ru = ""
+        ru = "Дозор золотого плаща"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Silverblood Sentry"
-        ru = ""
+        ru = "Сереброкровый часовой"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Bronze Bell Tower"
-        ru = ""
+        ru = "Башня бронзового колокола"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Firewatch Tower"
-        ru = ""
+        ru = "Башня огненного дозора"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Greenskin Lookout"
-        ru = ""
+        ru = "Дозор зеленокожих"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Paladin Watch"
-        ru = ""
+        ru = "Дозор паладинов"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Burnt Tower"
-        ru = ""
+        ru = "Сгоревшая башня"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Lavender Tower"
-        ru = ""
+        ru = "Лавандовая башня"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Haunted Lookout"
-        ru = ""
+        ru = "Призрачный дозор"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Hangman's Watch"
-        ru = ""
+        ru = "Дозор палача"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "Grim Lookout"
-        ru = ""
+        ru = "Мрачный дозор"
     }
     // context: ::Const.World.LocationNames.GuardTower.extend()
     {
         en = "The Old Watchtower"
-        ru = ""
+        ru = "Старая сторожевая башня"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Bohsenfels Castle"
-        ru = ""
+        ru = "Замок Бозенфельс"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Kreiglitz"
-        ru = ""
+        ru = "Замок Крейглиц"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Lenkster"
-        ru = ""
+        ru = "Замок Ленкстер"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Reikguard"
-        ru = ""
+        ru = "Замок Рейкгард"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Woodcroft Tower"
-        ru = ""
+        ru = "Башня Вудкрофт"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Middenstag Castle"
-        ru = ""
+        ru = "Замок Мидденстаг"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Helmgart Castle"
-        ru = ""
+        ru = "Замок Хельмгарт"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Heldenhame Keep"
-        ru = ""
+        ru = "Твердыня Хельденхаме"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Drachenstein Castle"
-        ru = ""
+        ru = "Замок Драхенштайн"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Falkenschild Keep"
-        ru = ""
+        ru = "Твердыня Фалькеншильд"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Nebelstein Keep"
-        ru = ""
+        ru = "Твердыня Небельштайн"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Silberfeste Citadel"
-        ru = ""
+        ru = "Цитадель Зильберфесте"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Wolkenspitz Castle"
-        ru = ""
+        ru = "Замок Волькеншпиц"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Rabenfels Keep"
-        ru = ""
+        ru = "Твердыня Рабенфельс"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Runenherz Bastion"
-        ru = ""
+        ru = "Бастион Руненхерц"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Runenfeste Keep"
-        ru = ""
+        ru = "Твердыня Руненфесте"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Eichenwacht Castle"
-        ru = ""
+        ru = "Замок Айхенвахт"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Geisterhalle Keep"
-        ru = ""
+        ru = "Твердыня Гайстерхалле"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Bergkron Citadel"
-        ru = ""
+        ru = "Цитадель Бергкрон"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Kristallturm Keep"
-        ru = ""
+        ru = "Твердыня Кристалльтурм"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Wolkenzahn Citadel"
-        ru = ""
+        ru = "Цитадель Волькенцан"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Frostklippe Bastion"
-        ru = ""
+        ru = "Бастион Фростклиппе"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Mondlicht"
-        ru = ""
+        ru = "Замок Мондлихт"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Segensstein Keep"
-        ru = ""
+        ru = "Твердыня Зегенсштайн"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Hoffnungs"
-        ru = ""
+        ru = "Замок надежды"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Sternen Castle"
-        ru = ""
+        ru = "Замок Штернен"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Gotteshof Castle"
-        ru = ""
+        ru = "Замок Готтесхоф"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Himmelshafen Keep"
-        ru = ""
+        ru = "Твердыня Химмельсхафен"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Engelstal Castle"
-        ru = ""
+        ru = "Замок Энгельсталь"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Geistertal Keep"
-        ru = ""
+        ru = "Твердыня Гайстерталь"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Steinwall Castle"
-        ru = ""
+        ru = "Замок Штайнваль"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Eisenbach Keep"
-        ru = ""
+        ru = "Твердыня Айзенбах"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Steinbrücke Keep"
-        ru = ""
+        ru = "Твердыня Штайнбрюкке"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Wolfsfluch"
-        ru = ""
+        ru = "Замок Вольфсфлух"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Hexenfluch Citadel"
-        ru = ""
+        ru = "Цитадель Хексенфлух"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Sturmfaust Bastion"
-        ru = ""
+        ru = "Бастион Штурмфауст"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Blut Keep"
-        ru = ""
+        ru = "Кровавая твердыня"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Rot Keep"
-        ru = ""
+        ru = "Красная твердыня"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Eisenblut Keep"
-        ru = ""
+        ru = "Твердыня железной крови"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Morgenwache"
-        ru = ""
+        ru = "Замок Моргенвахе"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Goldspire Bastion"
-        ru = ""
+        ru = "Бастион золотого шпиля"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Sonnen Castle"
-        ru = ""
+        ru = "Замок Зоннен"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Hirschberg Keep"
-        ru = ""
+        ru = "Твердыня Хиршберг"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Sturmwacht Keep"
-        ru = ""
+        ru = "Твердыня Штурмвахт"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Dunkelmoor Castle"
-        ru = ""
+        ru = "Замок Дункельмор"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Grim"
-        ru = ""
+        ru = "Мрачный замок"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Leichenfeld"
-        ru = ""
+        ru = "Замок Лайхенфельд"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Finsterwalde Keep"
-        ru = ""
+        ru = "Твердыня Финстервальде"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Amber Bastion"
-        ru = ""
+        ru = "Янтарный бастион"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Seelengrab Citadel"
-        ru = ""
+        ru = "Цитадель Зееленграб"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Fluchbrücke Keep"
-        ru = ""
+        ru = "Твердыня Флухбрюкке"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Blutgrube Bastion"
-        ru = ""
+        ru = "Бастион кровавой ямы"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Grabfeld"
-        ru = ""
+        ru = "Замок Грабфельд"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Kristallsee Keep"
-        ru = ""
+        ru = "Твердыня Кристальзе"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Geisternebel Keep"
-        ru = ""
+        ru = "Твердыня Гайстернебель"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Sturmruine Keep"
-        ru = ""
+        ru = "Твердыня штормовых руин"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Trübsalstein Castle"
-        ru = ""
+        ru = "Замок Трюбзальштайн"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Blutstein Keep"
-        ru = ""
+        ru = "Твердыня кровавого камня"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Darkwater Citadel"
-        ru = ""
+        ru = "Цитадель тёмных вод"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Phönix Castle"
-        ru = ""
+        ru = "Замок феникса"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Ehrengarde Bastion"
-        ru = ""
+        ru = "Бастион почётной стражи"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Tugend Castle"
-        ru = ""
+        ru = "Замок добродетели"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Ehren Castle"
-        ru = ""
+        ru = "Замок чести"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Schand"
-        ru = ""
+        ru = "Замок позора"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Hangman's Keep"
-        ru = ""
+        ru = "Твердыня палача"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Castle Finster"
-        ru = ""
+        ru = "Замок Финстер"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Verdammniss Bastion"
-        ru = ""
+        ru = "Бастион проклятия"
     }
     // context: ::Const.World.LocationNames.Castle.extend()
     {
         en = "Drachenflügel Keep"
-        ru = ""
+        ru = "Твердыня Драхенфлюгель"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Black Crag"
-        ru = ""
+        ru = "Чёрная скала"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Massif Orcal"
-        ru = ""
+        ru = "Массив Оркал"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Gorgoth"
-        ru = ""
+        ru = "Горгот"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "The Pit"
-        ru = ""
+        ru = "Яма"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Bloodmaw Camp"
-        ru = ""
+        ru = "Лагерь кровавой пасти"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Skullcrush Encampment"
-        ru = ""
+        ru = "Стан череполома"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Gorehide Camp"
-        ru = ""
+        ru = "Лагерь багровой шкуры"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Broken Axe Camp"
-        ru = ""
+        ru = "Лагерь сломанного топора"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Savage Pike"
-        ru = ""
+        ru = "Дикая пика"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Bonepile"
-        ru = ""
+        ru = "Груда костей"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Doomscar"
-        ru = ""
+        ru = "Шрам погибели"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Redtusk Warcamp"
-        ru = ""
+        ru = "Боевой лагерь красного клыка"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Warlord's Maw"
-        ru = ""
+        ru = "Пасть воеводы"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Ashfang Pit"
-        ru = ""
+        ru = "Яма пепельного клыка"
     }
     // context: ::Const.World.LocationNames.OrcCamp.extend()
     {
         en = "Grimhorn Warcamp"
-        ru = ""
+        ru = "Боевой лагерь мрачного рога"
     }
     // context: ::Const.World.LocationNames.GoblinBase.extend()
     {
         en = "Eight Peaks"
-        ru = ""
+        ru = "Восемь пиков"
     }
     // context: ::Const.World.LocationNames.GoblinBase.extend()
     {
         en = "Darkmaw Nest"
-        ru = ""
+        ru = "Гнездо тёмной пасти"
     }
     // context: ::Const.World.LocationNames.GoblinBase.extend()
     {
         en = "Dreadclaw Encampment"
-        ru = ""
+        ru = "Стан ужасного когтя"
     }
     // context: ::Const.World.LocationNames.GoblinBase.extend()
     {
         en = "Blighted Warrens"
-        ru = ""
+        ru = "Заражённые норы"
     }
     // context: ::Const.World.LocationNames.GoblinBase.extend()
     {
         en = "Blackscar Tangle"
-        ru = ""
+        ru = "Заросли чёрного шрама"
     }
     // context: ::Const.World.LocationNames.VampireCoven.extend()
     {
         en = "Castle Drakenhof"
-        ru = ""
+        ru = "Замок Дракенхоф"
     }
     // context: ::Const.World.LocationNames.VampireCoven.extend()
     {
         en = "Castle Sangfroid"
-        ru = ""
+        ru = "Замок Сангфруа"
     }
     // FILE: mod_legends\hooks\contracts\contract.nut
     // context: contract.o.getPaymentItems.list.push().text.::format()
@@ -77523,442 +77523,442 @@ local pairs = [
     // context: legends_coast_fort.create.m.Names
     {
         en = "Seefeste"
-        ru = ""
+        ru = "Зеефесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Kleifeste"
-        ru = ""
+        ru = "Клайфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Otterfeste"
-        ru = ""
+        ru = "Оттерфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Blankenfeste"
-        ru = ""
+        ru = "Бланкенфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Kampfeste"
-        ru = ""
+        ru = "Кампфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Stohlfeste"
-        ru = ""
+        ru = "Штольфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Krakenfeste"
-        ru = ""
+        ru = "Кракенфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sandfeste"
-        ru = ""
+        ru = "Зандфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Aalfeste"
-        ru = ""
+        ru = "Альфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sturmfeste"
-        ru = ""
+        ru = "Штурмфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Wesefeste"
-        ru = ""
+        ru = "Везефесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Dunenfeste"
-        ru = ""
+        ru = "Дюненфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Horizont"
-        ru = ""
+        ru = "Горизонт"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Ertrunkenort"
-        ru = ""
+        ru = "Утонувший край"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Diekante"
-        ru = ""
+        ru = "Край дамбы"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Dasende"
-        ru = ""
+        ru = "Конец"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Wasserkante"
-        ru = ""
+        ru = "Кромка воды"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Seemarkfeste"
-        ru = ""
+        ru = "Зеемаркфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Seelandfeste"
-        ru = ""
+        ru = "Зееландфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Regenfeste"
-        ru = ""
+        ru = "Регенфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Segelfeste"
-        ru = ""
+        ru = "Зегельфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Kranichfeste"
-        ru = ""
+        ru = "Кранихфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Schwalbenfeste"
-        ru = ""
+        ru = "Швальбенфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Dunstfeste"
-        ru = ""
+        ru = "Дунстфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Windfeste"
-        ru = ""
+        ru = "Виндфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Reedfeste"
-        ru = ""
+        ru = "Редфесте"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Seeburg"
-        ru = ""
+        ru = "Зеебург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Kielburg"
-        ru = ""
+        ru = "Кильбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Otternburg"
-        ru = ""
+        ru = "Оттернбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Blankenburg"
-        ru = ""
+        ru = "Бланкенбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Kampburg"
-        ru = ""
+        ru = "Кампбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Stohlburg"
-        ru = ""
+        ru = "Штольбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Wikburg"
-        ru = ""
+        ru = "Викбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Krakenburg"
-        ru = ""
+        ru = "Кракенбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Krumburg"
-        ru = ""
+        ru = "Крумбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sandeburg"
-        ru = ""
+        ru = "Зандебург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Meerburg"
-        ru = ""
+        ru = "Меербург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Aalburg"
-        ru = ""
+        ru = "Альбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Dunenburg"
-        ru = ""
+        ru = "Дюненбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sturmburg"
-        ru = ""
+        ru = "Штурмбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Weseburg"
-        ru = ""
+        ru = "Везебург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Gischtburg"
-        ru = ""
+        ru = "Гиштбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Mowenburg"
-        ru = ""
+        ru = "Мовенбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Beltburg"
-        ru = ""
+        ru = "Бельтбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sundburg"
-        ru = ""
+        ru = "Зундбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Salzburg"
-        ru = ""
+        ru = "Зальцбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Blauburg"
-        ru = ""
+        ru = "Блаубург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sichelburg"
-        ru = ""
+        ru = "Зихельбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Heringsburg"
-        ru = ""
+        ru = "Херингсбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Schollburg"
-        ru = ""
+        ru = "Шолльбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Seeturm"
-        ru = ""
+        ru = "Зеетурм"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sandwacht"
-        ru = ""
+        ru = "Зандвахт"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Seewall"
-        ru = ""
+        ru = "Зееваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Kielwall"
-        ru = ""
+        ru = "Кильваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Strandwall"
-        ru = ""
+        ru = "Штрандваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Otternwacht"
-        ru = ""
+        ru = "Оттернвахт"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Kampwacht"
-        ru = ""
+        ru = "Кампвахт"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Stohlwall"
-        ru = ""
+        ru = "Штольваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Seeschanz"
-        ru = ""
+        ru = "Зеешанц"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Wikwall"
-        ru = ""
+        ru = "Викваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sandturm"
-        ru = ""
+        ru = "Зандтурм"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Krakenwacht"
-        ru = ""
+        ru = "Кракенвахт"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Strandwehr"
-        ru = ""
+        ru = "Штрандвер"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Seewehr"
-        ru = ""
+        ru = "Зеевер"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Blankwehr"
-        ru = ""
+        ru = "Бланквер"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Krumwehr"
-        ru = ""
+        ru = "Крумвер"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Wallsande"
-        ru = ""
+        ru = "Валльзанде"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Salzwacht"
-        ru = ""
+        ru = "Зальцвахт"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sturmwall"
-        ru = ""
+        ru = "Штурмваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Seewacht"
-        ru = ""
+        ru = "Зеевахт"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Fernwall"
-        ru = ""
+        ru = "Фернваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Wesselburg"
-        ru = ""
+        ru = "Вессельбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Dagewall"
-        ru = ""
+        ru = "Дагеваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Windwacht"
-        ru = ""
+        ru = "Виндвахт"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Weissenwacht"
-        ru = ""
+        ru = "Вайсенвахт"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Fishburg"
-        ru = ""
+        ru = "Фишбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Stindwall"
-        ru = ""
+        ru = "Штиндваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Tidenwall"
-        ru = ""
+        ru = "Тиденваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Ebbenwacht"
-        ru = ""
+        ru = "Эббенвахт"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Prielburg"
-        ru = ""
+        ru = "Прильбург"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sundwall"
-        ru = ""
+        ru = "Зундваль"
     }
     // context: legends_coast_fort.create.m.Names
     {
         en = "Sielburg"
-        ru = ""
+        ru = "Зильбург"
     }
     // context: legends_coast_fort.getDescription
     {
         en = "A wooden motte with a bailey towering high over the nearby coastline."
-        ru = ""
+        ru = "Деревянная башня на насыпи с внешним двором, высоко вздымающаяся над окрестным побережьем."
     }
     // context: legends_coast_fort.getDescription
     {
         en = "This stone keep controls a strategically important sea access and protects nearby trading routes."
-        ru = ""
+        ru = "Эта каменная твердыня контролирует стратегически важный выход к морю и защищает окрестные торговые пути."
     }
     // context: legends_coast_fort.getDescription
     {
         en = "This massive citadel guards a warport and the surrounding trade routes. It is a seat of power for nobility and home to a large garrison."
-        ru = ""
+        ru = "Эта огромная цитадель охраняет военную гавань и окрестные торговые пути. Она служит резиденцией знати, и в ней размещён большой гарнизон."
     }
     // context: legends_coast_fort.getUIDescription
     {
         en = "A wooden motte with a bailey towering high over the nearby coastline"
-        ru = ""
+        ru = "Деревянная башня на насыпи с внешним двором, высоко вздымающаяся над окрестным побережьем"
     }
     // context: legends_coast_fort.getUIDescription
     {
         en = "A stone keep that controls a strategically important port and protects nearby trading routes"
-        ru = ""
+        ru = "Каменная твердыня, контролирующая стратегически важный порт и защищающая окрестные торговые пути"
     }
     // context: legends_coast_fort.getUIDescription
     {
         en = "This massive citadel guards a warport and the surrounding trade routes"
-        ru = ""
+        ru = "Эта огромная цитадель охраняет военную гавань и окрестные торговые пути"
     }
     // FILE: scripts\entity\world\settlements\legends_farm_fort.nut
     // context: legends_farm_fort.create.m.Names
@@ -78781,903 +78781,903 @@ local pairs = [
     // context: legends_fishing_village.create.m.Names
     {
         en = "Seedorf"
-        ru = ""
+        ru = "Зеедорф"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Kielseng"
-        ru = ""
+        ru = "Кильзенг"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Meierwik"
-        ru = ""
+        ru = "Майервик"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Fischschlachten"
-        ru = ""
+        ru = "Фишшлахтен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Schiffdrucken"
-        ru = ""
+        ru = "Шиффдрукен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Schiffbauen"
-        ru = ""
+        ru = "Шиффбауэн"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Nassort"
-        ru = ""
+        ru = "Нассорт"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sanddorf"
-        ru = ""
+        ru = "Занддорф"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sandwik"
-        ru = ""
+        ru = "Зандвик"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Holnis"
-        ru = ""
+        ru = "Хольнис"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Holmwik"
-        ru = ""
+        ru = "Хольмвик"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Niewik"
-        ru = ""
+        ru = "Нивик"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Hattlund"
-        ru = ""
+        ru = "Хаттлунд"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Stohl"
-        ru = ""
+        ru = "Штоль"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Strande"
-        ru = ""
+        ru = "Штранде"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sandkamp"
-        ru = ""
+        ru = "Зандкамп"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sandberg"
-        ru = ""
+        ru = "Зандберг"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Birkenstrand"
-        ru = ""
+        ru = "Биркенштранд"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sundheim"
-        ru = ""
+        ru = "Зундхайм"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Seekamp"
-        ru = ""
+        ru = "Зеекамп"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Krakendorf"
-        ru = ""
+        ru = "Кракендорф"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Blankwasser"
-        ru = ""
+        ru = "Бланквассер"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Harkensee"
-        ru = ""
+        ru = "Харкензее"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Otterndorf"
-        ru = ""
+        ru = "Оттерндорф"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Seefeld"
-        ru = ""
+        ru = "Зеефельд"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Horum"
-        ru = ""
+        ru = "Хорум"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Krumhorn"
-        ru = ""
+        ru = "Крумхорн"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Gothmund"
-        ru = ""
+        ru = "Готмунд"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Angeln"
-        ru = ""
+        ru = "Ангельн"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sandholm"
-        ru = ""
+        ru = "Зандхольм"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Jadensee"
-        ru = ""
+        ru = "Ядензее"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Egernsande"
-        ru = ""
+        ru = "Эгернзанде"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Nebelheim"
-        ru = ""
+        ru = "Небельхайм"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sudersande"
-        ru = ""
+        ru = "Зюдерзанде"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Grossenkoog"
-        ru = ""
+        ru = "Гроссенкоог"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Aalbek"
-        ru = ""
+        ru = "Альбек"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Seedeich"
-        ru = ""
+        ru = "Зеедайх"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Seedock"
-        ru = ""
+        ru = "Зеедок"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Wikhavn"
-        ru = ""
+        ru = "Викхавн"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sandhoom"
-        ru = ""
+        ru = "Зандхоом"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sandkai"
-        ru = ""
+        ru = "Зандкай"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Holnishovn"
-        ru = ""
+        ru = "Хольнисховн"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Holmwader"
-        ru = ""
+        ru = "Хольмвадер"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Niewekai"
-        ru = ""
+        ru = "Нивекай"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Stohlhoven"
-        ru = ""
+        ru = "Штольхофен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Strandekai"
-        ru = ""
+        ru = "Штрандекай"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Kampwader"
-        ru = ""
+        ru = "Кампвадер"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Birkhaven"
-        ru = ""
+        ru = "Биркхафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sundkajung"
-        ru = ""
+        ru = "Зундкаюнг"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Seehoben"
-        ru = ""
+        ru = "Зеехобен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Krakenwader"
-        ru = ""
+        ru = "Кракенвадер"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Blankhoom"
-        ru = ""
+        ru = "Бланкхоом"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Harkendock"
-        ru = ""
+        ru = "Харкендок"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Krumwader"
-        ru = ""
+        ru = "Крумвадер"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Saltkai"
-        ru = ""
+        ru = "Зальткай"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Salthaven"
-        ru = ""
+        ru = "Зальтхафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Grotenhoom"
-        ru = ""
+        ru = "Гротенхоом"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Lutendock"
-        ru = ""
+        ru = "Лутендок"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Kaiwader"
-        ru = ""
+        ru = "Кайвадер"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Singhoben"
-        ru = ""
+        ru = "Зингхобен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Weissenhaven"
-        ru = ""
+        ru = "Вайсенхафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Tiefenhaven"
-        ru = ""
+        ru = "Тифенхафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Wasserkoog"
-        ru = ""
+        ru = "Вассеркоог"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Osterstrande"
-        ru = ""
+        ru = "Остерштранде"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Steinhaven"
-        ru = ""
+        ru = "Штайнхафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Duhnenhaven"
-        ru = ""
+        ru = "Дуненхафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Neudeich"
-        ru = ""
+        ru = "Нойдайх"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Sandehaven"
-        ru = ""
+        ru = "Зандехафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Seestadt"
-        ru = ""
+        ru = "Зеештадт"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Wikstadt"
-        ru = ""
+        ru = "Викштадт"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Konigshaven"
-        ru = ""
+        ru = "Кёнигсхафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Grafenhaven"
-        ru = ""
+        ru = "Графенхафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Holnisland"
-        ru = ""
+        ru = "Хольнисланд"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Nieweland"
-        ru = ""
+        ru = "Нивеланд"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Kampstadt"
-        ru = ""
+        ru = "Кампштадт"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Krakenland"
-        ru = ""
+        ru = "Кракенланд"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Blankenstadt"
-        ru = ""
+        ru = "Бланкенштадт"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Harkenstadt"
-        ru = ""
+        ru = "Харкенштадт"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Tiefenstadt"
-        ru = ""
+        ru = "Тифенштадт"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Kobmanhaven"
-        ru = ""
+        ru = "Кобманхафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Grotenhaven"
-        ru = ""
+        ru = "Гротенхафен"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Konigswasser"
-        ru = ""
+        ru = "Кёнигсвассер"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Konigsmunde"
-        ru = ""
+        ru = "Кёнигсмюнде"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Kronenkoog"
-        ru = ""
+        ru = "Кроненкоог"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Steinkai"
-        ru = ""
+        ru = "Штайнкай"
     }
     // context: legends_fishing_village.create.m.Names
     {
         en = "Deichstadt"
-        ru = ""
+        ru = "Дайхштадт"
     }
     // context: legends_fishing_village.create.m.ProduceString
     {
         en = "fish"
-        ru = ""
+        ru = "рыба"
     }
     // context: legends_fishing_village.getDescription
     {
         en = "A small fishing village made up of a few humble huts."
-        ru = ""
+        ru = "Небольшая рыбацкая деревушка, состоящая из нескольких скромных хижин."
     }
     // context: legends_fishing_village.getDescription
     {
         en = "A larger spread out village relying on fishing and a little trade."
-        ru = ""
+        ru = "Более крупная раскинувшаяся деревня, живущая рыбной ловлей и небольшой торговлей."
     }
     // context: legends_fishing_village.getDescription
     {
         en = "A big harbor city relying on trade and fishing, and an important hub for travellers arriving or leaving by ship."
-        ru = ""
+        ru = "Большой портовый город, живущий торговлей и рыбной ловлей, и важный узел для путешественников, прибывающих или отбывающих на кораблях."
     }
     // context: legends_fishing_village.getUIDescription
     {
         en = "A small fishing village made up of a few humble huts"
-        ru = ""
+        ru = "Небольшая рыбацкая деревушка, состоящая из нескольких скромных хижин"
     }
     // context: legends_fishing_village.getUIDescription
     {
         en = "A larger spread out village relying on fishing and a little trade"
-        ru = ""
+        ru = "Более крупная раскинувшаяся деревня, живущая рыбной ловлей и небольшой торговлей"
     }
     // context: legends_fishing_village.getUIDescription
     {
         en = "A large coastal city and trading hub"
-        ru = ""
+        ru = "Крупный прибрежный город и торговый центр"
     }
     // FILE: scripts\entity\world\settlements\legends_forest_fort.nut
     // context: legends_forest_fort.create.m.Names
     {
         en = "Holzwacht"
-        ru = ""
+        ru = "Хольцвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Tannwall"
-        ru = ""
+        ru = "Таннваль"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Waldwacht"
-        ru = ""
+        ru = "Вальдвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Hainturm"
-        ru = ""
+        ru = "Хайнтурм"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Dunkelwacht"
-        ru = ""
+        ru = "Дункельвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eichwacht"
-        ru = ""
+        ru = "Айхвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Waidschanze"
-        ru = ""
+        ru = "Вайдшанце"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Fahrnwacht"
-        ru = ""
+        ru = "Фарнвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Mooswehr"
-        ru = ""
+        ru = "Моосвер"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Forstwehr"
-        ru = ""
+        ru = "Форствер"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eulenwacht"
-        ru = ""
+        ru = "Ойленвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Fuchsturm"
-        ru = ""
+        ru = "Фукстурм"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Finsterwall"
-        ru = ""
+        ru = "Финстерваль"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Dusterschanze"
-        ru = ""
+        ru = "Дюстершанце"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Finsterwehr"
-        ru = ""
+        ru = "Финстервер"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Dornwall"
-        ru = ""
+        ru = "Дорнваль"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Farnwacht"
-        ru = ""
+        ru = "Фарнвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Grunwall"
-        ru = ""
+        ru = "Грюнваль"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eulenturm"
-        ru = ""
+        ru = "Ойлентурм"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Wildwacht"
-        ru = ""
+        ru = "Вильдвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Steinforst"
-        ru = ""
+        ru = "Штайнфорст"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Haselwacht"
-        ru = ""
+        ru = "Хазельвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Nebelwacht"
-        ru = ""
+        ru = "Небельвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Hirschturm"
-        ru = ""
+        ru = "Хирштурм"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Schwarzwacht"
-        ru = ""
+        ru = "Шварцвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Steinweiler"
-        ru = ""
+        ru = "Штайнвайлер"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Erlenwall"
-        ru = ""
+        ru = "Эрленваль"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eibenwacht"
-        ru = ""
+        ru = "Айбенвахт"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Haselwehr"
-        ru = ""
+        ru = "Хазельвер"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Waldenwehr"
-        ru = ""
+        ru = "Вальденвер"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Holzburg"
-        ru = ""
+        ru = "Хольцбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Tannburg"
-        ru = ""
+        ru = "Таннбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Waldburg"
-        ru = ""
+        ru = "Вальдбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Hainburg"
-        ru = ""
+        ru = "Хайнбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Dunkelburg"
-        ru = ""
+        ru = "Дункельбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Finsterburg"
-        ru = ""
+        ru = "Финстербург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eichburg"
-        ru = ""
+        ru = "Айхбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Waidburg"
-        ru = ""
+        ru = "Вайдбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Fahrnburg"
-        ru = ""
+        ru = "Фарнбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Moosburg"
-        ru = ""
+        ru = "Моосбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Forstburg"
-        ru = ""
+        ru = "Форстбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eulenburg"
-        ru = ""
+        ru = "Ойленбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Fuchsburg"
-        ru = ""
+        ru = "Фуксбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Dusterburg"
-        ru = ""
+        ru = "Дюстербург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Dornburg"
-        ru = ""
+        ru = "Дорнбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Buchenburg"
-        ru = ""
+        ru = "Бухенбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Breitenburg"
-        ru = ""
+        ru = "Брайтенбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Nesselburg"
-        ru = ""
+        ru = "Нессельбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Wurzelburg"
-        ru = ""
+        ru = "Вурцельбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Bieberburg"
-        ru = ""
+        ru = "Бибербург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Katzenburg"
-        ru = ""
+        ru = "Катценбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Wolfsburg"
-        ru = ""
+        ru = "Вольфсбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Natternburg"
-        ru = ""
+        ru = "Наттернбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Findelsburg"
-        ru = ""
+        ru = "Финдельсбург"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Waldfeste"
-        ru = ""
+        ru = "Вальдфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Tannenfeste"
-        ru = ""
+        ru = "Танненфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Schlangenfeste"
-        ru = ""
+        ru = "Шлангенфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Hainfeste"
-        ru = ""
+        ru = "Хайнфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Dunkelfeste"
-        ru = ""
+        ru = "Дункельфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Finsterfeste"
-        ru = ""
+        ru = "Финстерфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eichfeste"
-        ru = ""
+        ru = "Айхфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eibenfeste"
-        ru = ""
+        ru = "Айбенфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Waidfeste"
-        ru = ""
+        ru = "Вайдфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eulenfeste"
-        ru = ""
+        ru = "Ойленфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eberfeste"
-        ru = ""
+        ru = "Эберфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Fahrnfeste"
-        ru = ""
+        ru = "Фарнфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Moosfeste"
-        ru = ""
+        ru = "Моосфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Forstfeste"
-        ru = ""
+        ru = "Форстфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Dusterfeste"
-        ru = ""
+        ru = "Дюстерфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Dornfeste"
-        ru = ""
+        ru = "Дорнфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Falkenfeste"
-        ru = ""
+        ru = "Фалькенфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Salamanderfeste"
-        ru = ""
+        ru = "Саламандерфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Lerchenfeste"
-        ru = ""
+        ru = "Лерхенфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Laubfeste"
-        ru = ""
+        ru = "Лаубфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Erlenfeste"
-        ru = ""
+        ru = "Эрленфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Nadelfeste"
-        ru = ""
+        ru = "Надельфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Waldachfeste"
-        ru = ""
+        ru = "Вальдахфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Hornfeste"
-        ru = ""
+        ru = "Хорнфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Klarbachfeste"
-        ru = ""
+        ru = "Кларбахфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Eisbachfeste"
-        ru = ""
+        ru = "Айсбахфесте"
     }
     // context: legends_forest_fort.create.m.Names
     {
         en = "Fichtenwall"
-        ru = ""
+        ru = "Фихтенваль"
     }
     // context: legends_forest_fort.getDescription
     {
         en = "Surrounded by forest, this small wooden keep controls the surrounding woodlands."
-        ru = ""
+        ru = "Окружённая лесом небольшая деревянная крепость держит под контролем окрестные лесные угодья."
     }
     // context: legends_forest_fort.getDescription
     {
         en = "This mighty stone keep surrounded by forest acts as a base of operations in the area."
-        ru = ""
+        ru = "Эта могучая каменная крепость, окружённая лесом, служит опорным пунктом в этих краях."
     }
     // context: legends_forest_fort.getDescription
     {
         en = "This citadel towers high over the surrounding forests and dominates the region."
-        ru = ""
+        ru = "Эта цитадель высоко возвышается над окрестными лесами и господствует над всей округой."
     }
     // context: legends_forest_fort.getUIDescription
     {
         en = "A military strongpoint surrounded by woods"
-        ru = ""
+        ru = "Военный опорный пункт, окружённый лесами"
     }
     // context: legends_forest_fort.getUIDescription
     {
         en = "A mighty stone keep surrounded by woods."
-        ru = ""
+        ru = "Могучая каменная крепость, окружённая лесами."
     }
     // context: legends_forest_fort.getUIDescription
     {
         en = "A citadel towering high over the surrounding woods"
-        ru = ""
+        ru = "Цитадель, высоко возвышающаяся над окрестными лесами"
     }
     // FILE: scripts\entity\world\settlements\legends_lumber_village.nut
     // context: legends_lumber_village.create.m.Names
@@ -80791,517 +80791,517 @@ local pairs = [
     // context: legends_snow_fort.create.m.Names
     {
         en = "Tonderwold"
-        ru = ""
+        ru = "Тондервольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hornwold"
-        ru = ""
+        ru = "Хорнвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Grimtorn"
-        ru = ""
+        ru = "Гримторн"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Helleweir"
-        ru = ""
+        ru = "Хеллевейр"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Kalkweir"
-        ru = ""
+        ru = "Кальквейр"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Lyderswold"
-        ru = ""
+        ru = "Людерсвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hornspira"
-        ru = ""
+        ru = "Хорнспира"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Sommerspira"
-        ru = ""
+        ru = "Соммерспира"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Brammingwold"
-        ru = ""
+        ru = "Браммингвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Vardegard"
-        ru = ""
+        ru = "Вардегард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Norrewold"
-        ru = ""
+        ru = "Норревольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Birketorn"
-        ru = ""
+        ru = "Биркеторн"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Donnerswold"
-        ru = ""
+        ru = "Доннерсвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Tangweir"
-        ru = ""
+        ru = "Тангвейр"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Helviktorn"
-        ru = ""
+        ru = "Хельвикторн"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Torvastorn"
-        ru = ""
+        ru = "Торвасторн"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Skjoldwold"
-        ru = ""
+        ru = "Скьольдвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Eidsviktorn"
-        ru = ""
+        ru = "Эйдсвикторн"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Halspira"
-        ru = ""
+        ru = "Хальспира"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Gerwold"
-        ru = ""
+        ru = "Гервольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Gunnspira"
-        ru = ""
+        ru = "Гуннспира"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Asentorn"
-        ru = ""
+        ru = "Асенторн"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hammarwold"
-        ru = ""
+        ru = "Хаммарвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Holmgard"
-        ru = ""
+        ru = "Хольмгард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Vallgard"
-        ru = ""
+        ru = "Вальгард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Falkenholm"
-        ru = ""
+        ru = "Фалькенхольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Glommenwold"
-        ru = ""
+        ru = "Гломменвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Gunnweir"
-        ru = ""
+        ru = "Гуннвейр"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Asatorn"
-        ru = ""
+        ru = "Асаторн"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Kungswold"
-        ru = ""
+        ru = "Кунгсвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hagenswold"
-        ru = ""
+        ru = "Хагенсвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Lindweir"
-        ru = ""
+        ru = "Линдвейр"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hindaswolt"
-        ru = ""
+        ru = "Хиндасвольт"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Lokewold"
-        ru = ""
+        ru = "Локевольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Ringwold"
-        ru = ""
+        ru = "Рингвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hakonswold"
-        ru = ""
+        ru = "Хаконсвольд"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Tonderhovel"
-        ru = ""
+        ru = "Тондерховель"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Horngard"
-        ru = ""
+        ru = "Хорнгард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Grimhaug"
-        ru = ""
+        ru = "Гримхауг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hellehovel"
-        ru = ""
+        ru = "Хеллеховель"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Kalkhovel"
-        ru = ""
+        ru = "Калькховель"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Lydersgard"
-        ru = ""
+        ru = "Людерсгард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Homsgard"
-        ru = ""
+        ru = "Хомсгард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Sommersholm"
-        ru = ""
+        ru = "Соммерсхольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Brammingholm"
-        ru = ""
+        ru = "Браммингхольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Norreholm"
-        ru = ""
+        ru = "Норрехольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Birkehovel"
-        ru = ""
+        ru = "Биркеховель"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Donnersgard"
-        ru = ""
+        ru = "Доннерсгард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Tanghaug"
-        ru = ""
+        ru = "Тангхауг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Helvikholm"
-        ru = ""
+        ru = "Хельвикхольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Torvaholm"
-        ru = ""
+        ru = "Торвахольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Skjoldgard"
-        ru = ""
+        ru = "Скьольдгард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Eidsvikholm"
-        ru = ""
+        ru = "Эйдсвикхольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Halshovel"
-        ru = ""
+        ru = "Хальсховель"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Gerholm"
-        ru = ""
+        ru = "Герхольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Gunnholm"
-        ru = ""
+        ru = "Гуннхольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Asengard"
-        ru = ""
+        ru = "Асенгард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hammargard"
-        ru = ""
+        ru = "Хаммаргард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Vikeholm"
-        ru = ""
+        ru = "Викехольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Skandergard"
-        ru = ""
+        ru = "Скандергард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Gunhall"
-        ru = ""
+        ru = "Гунхалл"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Asaholm"
-        ru = ""
+        ru = "Асахольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Grimmarsholm"
-        ru = ""
+        ru = "Гриммарсхольм"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hjalsgard"
-        ru = ""
+        ru = "Хьяльсгард"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Kungenshovel"
-        ru = ""
+        ru = "Кунгенсховель"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Wallhovel"
-        ru = ""
+        ru = "Вальховель"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Tonderborg"
-        ru = ""
+        ru = "Тондерборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hornborg"
-        ru = ""
+        ru = "Хорнборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Grimborg"
-        ru = ""
+        ru = "Гримборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Helleborg"
-        ru = ""
+        ru = "Хеллеборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Kalkborg"
-        ru = ""
+        ru = "Калькборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Lydersborg"
-        ru = ""
+        ru = "Людерсборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Homsborg"
-        ru = ""
+        ru = "Хомсборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Sommersborg"
-        ru = ""
+        ru = "Соммерсборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Brammingborg"
-        ru = ""
+        ru = "Браммингборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Vardeborg"
-        ru = ""
+        ru = "Вардеборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Norreborg"
-        ru = ""
+        ru = "Норреборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Birkeborg"
-        ru = ""
+        ru = "Биркеборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Donnersborg"
-        ru = ""
+        ru = "Доннерсборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Tangborg"
-        ru = ""
+        ru = "Тангборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Helvikborg"
-        ru = ""
+        ru = "Хельвикборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Torvaborg"
-        ru = ""
+        ru = "Торваборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Skjoldborg"
-        ru = ""
+        ru = "Скьольдборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Eidsvikborg"
-        ru = ""
+        ru = "Эйдсвикборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Halsborg"
-        ru = ""
+        ru = "Хальсборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Gerborg"
-        ru = ""
+        ru = "Герборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Gunnborg"
-        ru = ""
+        ru = "Гуннборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Asenborg"
-        ru = ""
+        ru = "Асенборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hammarborg"
-        ru = ""
+        ru = "Хаммарборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Snekkborg"
-        ru = ""
+        ru = "Снеккборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Groneborg"
-        ru = ""
+        ru = "Гронеборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Ramborg"
-        ru = ""
+        ru = "Рамборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Vineborg"
-        ru = ""
+        ru = "Винеборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Hunneborg"
-        ru = ""
+        ru = "Хуннеборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Varborg"
-        ru = ""
+        ru = "Варборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Kungsborg"
-        ru = ""
+        ru = "Кунгсборг"
     }
     // context: legends_snow_fort.create.m.Names
     {
         en = "Jarlsborg"
-        ru = ""
+        ru = "Ярлсборг"
     }
     // context: legends_snow_fort.getDescription
     {
         en = "This motte with bailey looks wide over the endless snow, and offers shelter from the cold and warm food to the garrison stationed here."
-        ru = ""
+        ru = "Этот замок на насыпи с нижним двором возвышается над бескрайними снегами и даёт размещённому здесь гарнизону укрытие от холода и горячую пищу."
     }
     // context: legends_snow_fort.getDescription
     {
         en = "This stone-built keep offers protection both from the cold and any invaders."
-        ru = ""
+        ru = "Этот каменный донжон защищает и от холода, и от любых захватчиков."
     }
     // context: legends_snow_fort.getDescription
     {
         en = "This large citadel looks wide over the endless snow and is a stronghold against anything that may come down from the far north. As people flocked to its protection over the years, the many houses and workshops in its vicinity now also grant shelter and supply to travelers, mercenaries and adventurers in the area."
-        ru = ""
+        ru = "Эта большая цитадель возвышается над бескрайними снегами и служит оплотом против всего, что может спуститься с далёкого севера. С годами под её защиту стекалось всё больше людей, и теперь многочисленные дома и мастерские в её окрестностях также дают кров и припасы путникам, наёмникам и искателям приключений в округе."
     }
     // context: legends_snow_fort.getUIDescription
     {
         en = "This motte with bailey looks wide over the endless snow"
-        ru = ""
+        ru = "Этот замок на насыпи с нижним двором возвышается над бескрайними снегами"
     }
     // context: legends_snow_fort.getUIDescription
     {
         en = "This stone keep shelters a garrison from the snow"
-        ru = ""
+        ru = "Этот каменный донжон укрывает гарнизон от снега"
     }
     // context: legends_snow_fort.getUIDescription
     {
         en = "This large citadel looks wide over the endless snow"
-        ru = ""
+        ru = "Эта большая цитадель возвышается над бескрайними снегами"
     }
     // FILE: scripts\entity\world\settlements\legends_snow_village.nut
     // context: legends_snow_village.create.m.Names
@@ -82380,327 +82380,327 @@ local pairs = [
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Mooswall"
-        ru = ""
+        ru = "Моосваль"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Pfuhlwall"
-        ru = ""
+        ru = "Пфульваль"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Moorwacht"
-        ru = ""
+        ru = "Морвахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Furthwacht"
-        ru = ""
+        ru = "Фуртвахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Stakenwall"
-        ru = ""
+        ru = "Штакенваль"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Kolkwacht"
-        ru = ""
+        ru = "Кольквахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Auenturm"
-        ru = ""
+        ru = "Ауэнтурм"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Torfwall"
-        ru = ""
+        ru = "Торфваль"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Pfuhlwacht"
-        ru = ""
+        ru = "Пфульвахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Krautwacht"
-        ru = ""
+        ru = "Краутвахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Birkwall"
-        ru = ""
+        ru = "Биркваль"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Birkturm"
-        ru = ""
+        ru = "Бирктурм"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Kaltenwacht"
-        ru = ""
+        ru = "Кальтенвахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Grunenturm"
-        ru = ""
+        ru = "Грюнентурм"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Suhlwacht"
-        ru = ""
+        ru = "Зульвахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Schwarzgard"
-        ru = ""
+        ru = "Шварцгард"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Moorgard"
-        ru = ""
+        ru = "Моргард"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Wehrturm"
-        ru = ""
+        ru = "Вертурм"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Furthwehr"
-        ru = ""
+        ru = "Фуртвер"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Schanzmoor"
-        ru = ""
+        ru = "Шанцмор"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Wallpfuhl"
-        ru = ""
+        ru = "Вальпфуль"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Wallfurt"
-        ru = ""
+        ru = "Вальфурт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Auenwacht"
-        ru = ""
+        ru = "Ауэнвахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Brookwall"
-        ru = ""
+        ru = "Брукваль"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Fennwacht"
-        ru = ""
+        ru = "Феннвахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Fackelwacht"
-        ru = ""
+        ru = "Факельвахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Bruchwacht"
-        ru = ""
+        ru = "Брухвахт"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Riedwehr"
-        ru = ""
+        ru = "Ридвер"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Rohrwall"
-        ru = ""
+        ru = "Рорваль"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Dusterwall"
-        ru = ""
+        ru = "Дюстерваль"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Pfuhlburg"
-        ru = ""
+        ru = "Пфульбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Moorburg"
-        ru = ""
+        ru = "Морбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Furthburg"
-        ru = ""
+        ru = "Фуртбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Stakenburg"
-        ru = ""
+        ru = "Штакенбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Kolkburg"
-        ru = ""
+        ru = "Колькбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Torfburg"
-        ru = ""
+        ru = "Торфбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Krautburg"
-        ru = ""
+        ru = "Краутбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Birkenburg"
-        ru = ""
+        ru = "Биркенбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Brunnburg"
-        ru = ""
+        ru = "Бруннбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Kaltenburg"
-        ru = ""
+        ru = "Кальтенбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Suhlburg"
-        ru = ""
+        ru = "Зульбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Brookburg"
-        ru = ""
+        ru = "Брукбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Muckenburg"
-        ru = ""
+        ru = "Мюкенбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Egelburg"
-        ru = ""
+        ru = "Эгельбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Nebelburg"
-        ru = ""
+        ru = "Небельбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Bruchburg"
-        ru = ""
+        ru = "Брухбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Morastburg"
-        ru = ""
+        ru = "Морастбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Froschburg"
-        ru = ""
+        ru = "Фрошбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Schlammburg"
-        ru = ""
+        ru = "Шламмбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Brackenburg"
-        ru = ""
+        ru = "Бракенбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Molchburg"
-        ru = ""
+        ru = "Мольхбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Teichburg"
-        ru = ""
+        ru = "Тайхбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Fennburg"
-        ru = ""
+        ru = "Феннбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Riedburg"
-        ru = ""
+        ru = "Ридбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Schlickburg"
-        ru = ""
+        ru = "Шликбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Senkburg"
-        ru = ""
+        ru = "Зенкбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Rohrburg"
-        ru = ""
+        ru = "Рорбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Marschburg"
-        ru = ""
+        ru = "Маршбург"
     }
     // context: legends_swamp_fort.create.m.Names
     {
         en = "Schilfburg"
-        ru = ""
+        ru = "Шильфбург"
     }
     // context: legends_swamp_fort.getDescription
     {
         en = "Placed on a small bit of solid ground, this motte and baily controls the surrounding lands."
-        ru = ""
+        ru = "Расположенный на небольшом клочке твёрдой земли, этот замок на насыпи с нижним двором контролирует окрестные земли."
     }
     // context: legends_swamp_fort.getDescription
     {
         en = "A stone keep controlling routes through and access to the surrounding swamps and marshes."
-        ru = ""
+        ru = "Каменный донжон, контролирующий пути через окрестные болота и топи и доступ к ним."
     }
     // context: legends_swamp_fort.getDescription
     {
         en = "A large stone keep that commands a wide view of the surrounding swamps and marshes."
-        ru = ""
+        ru = "Большой каменный донжон, с высоты которого открывается широкий вид на окрестные болота и топи."
     }
     // context: legends_swamp_fort.getUIDescription
     {
         en = "A motte with bailey built on a spot of dry ground"
-        ru = ""
+        ru = "Замок на насыпи с нижним двором, построенный на клочке сухой земли"
     }
     // context: legends_swamp_fort.getUIDescription
     {
         en = "A stone keep controlling routes through the swamps"
-        ru = ""
+        ru = "Каменный донжон, контролирующий пути через болота"
     }
     // context: legends_swamp_fort.getUIDescription
     {
         en = "A large stone keep that keeps a watch on the routes through the swamps"
-        ru = ""
+        ru = "Большой каменный донжон, следящий за путями через болота"
     }
     // FILE: scripts\entity\world\settlements\legends_swamp_village.nut
     // context: legends_swamp_village.create.m.Names
