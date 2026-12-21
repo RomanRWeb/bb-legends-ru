@@ -92,7 +92,7 @@ python tools/bbru.py build --install               # собрать zip и по�
 
 - Сделано: окружение, корпус (20476 пар → 19892 активных + 584 внутренних `// en = "..."`),
   глоссарий — **переведены все 1426 терминов**, каркас пака (загружается в игре, Rosetta
-  активна), переведено **17291 пара**: `tip_of_the_day.nut` (281), `rumors.nut` (241),
+  активна), переведено **18034 пары**: `tip_of_the_day.nut` (281), `rumors.nut` (241),
   `obituary.nut` (197), `register/modsettings.nut` (129 + 7 внутренних),
   `hooks/config/strings.nut` (1236: регионы 682, дома 289, компании 106, города-государства 59,
   корабли 57, описания местности 18, короткие названия местности 13+6+6),
@@ -205,6 +205,10 @@ python tools/bbru.py build --install               # собрать zip и по�
   дополнительные/южные/альтернативные предыстории и `character_background.nut`): 37 партий,
   626 пар + 10 внутренних (ключи внешности `Faces`/`Hairs`/`Beards`, ID `Haggle`,
   переменные шаблонов `randomcity`, `randomvizier`, `fullname`, `Bodies`, `1h`, `ranged`).
+- Категория «Хуки навыков Legends» (`mod_legends/hooks/skills`: `skill.nut`, `actives`,
+  `effects`, `traits`, `perks`, `injury`, `injury_permanent`, `terrain`, `special`,
+  `effects_world`): 27 партий, 743 пары + 1 внутренняя (`uproot` — идентификатор
+  `spawnAttackEffect`). `mod_legends/hooks/skills` завершены.
 - Триаж `triage --apply` пометил 577 внутренних строк (ключи, экранные ID, отладочные логи,
   таблицы местоимений и т. п.) по вердиктам испанского v19 (тот же файл) и эвристикам v20;
   ещё 7 внутренних идентификаторов помечены при переводе modsettings, 12 — в происхождениях,
@@ -226,12 +230,12 @@ python tools/bbru.py build --install               # собрать zip и по�
   (имена переменных шаблона, идентификаторы черт, ключи), 1 — в топонимах
   (внутренний идентификатор `shop`), 11 — в defs и конфигах Legends (ID модов/типов,
   имена переменных, служебные пути), 10 — в фоновых хуках предысторий (ключи внешности, ID,
-  имена переменных шаблонов).
+  имена переменных шаблонов), 1 — в хуках навыков (`uproot` — идентификатор
+  `spawnAttackEffect`).
 - `merge` допускает дробление подсказки на несколько захватов, если литеральный текст
   сохраняется (например, `You gain <article:word> <item:str>` вместо одного `<...>`).
-- Дальше: оставшиеся хуки навыков Legends (`mod_legends/hooks/skills`: `skill.nut`, actives,
-  effects, traits, perks, injury, terrain — 744 пары), затем лагеря/здания и встречи
-  (`scripts/entity/world/camp`, `scripts/encounters`), фоновые хуки/состояния; разбор
-  омонимов (`build/homonyms.tsv`); хуки под Legends (тултипы, родовые токены, JS).
+- Дальше: лагеря/здания и встречи (`scripts/entity/world/camp`, `scripts/encounters`),
+  фоновые хуки/состояния, UI/подсказки и патчи; разбор омонимов (`build/homonyms.tsv`);
+  хуки под Legends (тултипы, родовые токены, JS).
 - Из испанского корпуса в шапки партий подставляется `// es: "…"` как подсказка
   (путь `BB_ES_CORPUS`, по умолчанию `backup\ref\…\mod_legends_es.nut`).
