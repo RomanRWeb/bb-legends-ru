@@ -69,6 +69,10 @@ python tools/bbru.py build --install               # собрать zip и по�
 
 - `en` не менять (исключение — превращение подсказки `<...>` в валидный паттерн
   `mode = "pattern"`).
+- В pattern-правилах НЕ ставить захват `:str` вплотную перед другим захватом
+  (`<a:str><b:int>`, `<a:str><b:str_tag>`): в Rosetta 0.6.0 (`matchParts`) ветка с `assert`
+  падает с `wrong number of parameters`. Разделяй литералом либо используй `:line`/`:word`/
+  `:tag`/`:str_tag`.
 - Токены `%name%`, `%SPEECH_ON%`, `%employer%`, `[color=...]` — как в `en`; английские
   местоимения-токены Legends (`%they%`, `%their%`, `%them%`, `%They%`, `%person%`,
   `%themselves%`, с суффиксами `_employer`, `_dude`, …) в `ru` можно опускать.

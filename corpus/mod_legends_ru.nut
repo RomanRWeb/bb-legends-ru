@@ -12702,7 +12702,7 @@ local pairs = [
     {
         // text = _prefix + (entry.count > 1 ? ::format("%dx ", entry.count) : ::Const.Strings.getArticle(entry.item.makeName())) + entry.item.makeName()
         mode = "pattern"
-        en = "<prefix:str><count:int>x <item:str>"
+        en = "You gain <count:int>x <item:str>"
         ru = "Вы получаете <count>x <item>"
     }
     // context: ::Legends.EventList.addItems.list.push().text.::format()
@@ -98232,14 +98232,14 @@ local pairs = [
     {
         // ::Tactical.EventLog.log(logString + ::Const.UI.getColorizedEntityName(target) + " falls into a magical sleep.");
         mode = "pattern"
-        en = "<log:str><target:str_tag> falls into a magical sleep."
+        en = "<log:line><target:str_tag> falls into a magical sleep."
         ru = "<log:t><target> погружается в магический сон."
     }
     // context: legend_slumber_skill.onDelayedEffect.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(logString + ::Const.UI.getColorizedEntityName(target) + " resists the urge to fall asleep.");
         mode = "pattern"
-        en = "<log:str><target:str_tag> resists the urge to fall asleep."
+        en = "<log:line><target:str_tag> resists the urge to fall asleep."
         ru = "<log:t><target> сопротивляется желанию уснуть."
     }
     // FILE: scripts\skills\actives\legend_song_of_life_skill.nut
@@ -98388,7 +98388,7 @@ local pairs = [
     {
         // ::Tactical.EventLog.log(logString + ::Const.UI.getColorizedEntityName(_user) + " stupefied " + ::Const.UI.getColorizedEntityName(targetEntity) + ".");
         mode = "pattern"
-        en = "<log:str><user:str_tag> stupefied <target:str_tag>."
+        en = "<log:line><user:str_tag> stupefied <target:str_tag>."
         ru = "<log:t><user> ошеломляет <target>."
     }
     // FILE: scripts\skills\actives\legend_summon_familiar_skill.nut
