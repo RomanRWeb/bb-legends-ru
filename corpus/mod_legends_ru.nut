@@ -1720,25 +1720,13 @@ local pairs = [
     // en = "zombie"  // внутренний ключ
     // FILE: mod_legends\!!config\character_heads.nut
     // context: ::Const.Hair.BarberFemale
-    {
-        en = "shaved"
-        ru = ""
-    }
+    // en = "shaved"  // имя причёски-спрайта (hair_shaved), внутренний идентификатор
     // context: ::Const.HairColors.African
-    {
-        en = "black"
-        ru = ""
-    }
+    // en = "black"  // имя цвета волос для спрайта, внутренний идентификатор
     // context: ::Const.HairColors.African
-    {
-        en = "brown"
-        ru = ""
-    }
+    // en = "brown"  // имя цвета волос для спрайта, внутренний идентификатор
     // context: ::Const.HairColors.African
-    {
-        en = "grey"
-        ru = ""
-    }
+    // en = "grey"  // имя цвета волос для спрайта, внутренний идентификатор
     // FILE: mod_legends\!!config\character_names.nut
     // context: ::Const.Strings.AncientSouthernNames
     {
@@ -6772,60 +6760,27 @@ local pairs = [
     }
     // FILE: mod_legends\!!config\character_sprites.nut
     // context: ::Const.CharacterSprites.Armor
-    {
-        en = "armor"
-        ru = ""
-    }
+    // en = "armor"  // имя слоя спрайта персонажа, внутренний идентификатор
     // context: ::Const.CharacterSprites.Armor
-    {
-        en = "helmet"
-        ru = ""
-    }
+    // en = "helmet"  // имя слоя спрайта персонажа, внутренний идентификатор
     // context: ::Const.CharacterSprites.Human
-    {
-        en = "body"
-        ru = ""
-    }
+    // en = "body"  // имя слоя спрайта персонажа, внутренний идентификатор
     // context: ::Const.CharacterSprites.Human
-    {
-        en = "surcoat"
-        ru = ""
-    }
+    // en = "surcoat"  // имя слоя спрайта персонажа, внутренний идентификатор
     // context: ::Const.CharacterSprites.Human
-    {
-        en = "shaft"
-        ru = ""
-    }
+    // en = "shaft"  // имя слоя спрайта персонажа, внутренний идентификатор
     // context: ::Const.CharacterSprites.Human
-    {
-        en = "head"
-        ru = ""
-    }
+    // en = "head"  // имя слоя спрайта персонажа, внутренний идентификатор
     // context: ::Const.CharacterSprites.Human
-    {
-        en = "injury"
-        ru = ""
-    }
+    // en = "injury"  // имя слоя спрайта персонажа, внутренний идентификатор
     // context: ::Const.CharacterSprites.Human
-    {
-        en = "beard"
-        ru = ""
-    }
+    // en = "beard"  // имя слоя спрайта персонажа, внутренний идентификатор
     // context: ::Const.CharacterSprites.Human
-    {
-        en = "hair"
-        ru = ""
-    }
+    // en = "hair"  // имя слоя спрайта персонажа, внутренний идентификатор
     // context: ::Const.CharacterSprites.Human
-    {
-        en = "accessory"
-        ru = ""
-    }
+    // en = "accessory"  // имя слоя спрайта персонажа, внутренний идентификатор
     // context: ::Const.CharacterSprites.Human
-    {
-        en = "dirt"
-        ru = ""
-    }
+    // en = "dirt"  // имя слоя спрайта персонажа, внутренний идентификатор
     // FILE: mod_legends\!!config\contract_template__flavors_items.nut
     // context: ::Legends.ContractTemplate.Items.FlavorCampHuman.AcceptButton
     {
@@ -9323,52 +9278,52 @@ local pairs = [
     // context: ::Const.LegendMod.AlignmentNames
     {
         en = "Dreaded"
-        ru = ""
+        ru = "Грозный"
     }
     // context: ::Const.LegendMod.AlignmentNames
     {
         en = "Cruel"
-        ru = ""
+        ru = "Жестокий"
     }
     // context: ::Const.LegendMod.AlignmentNames
     {
         en = "Merciless"
-        ru = ""
+        ru = "Безжалостный"
     }
     // context: ::Const.LegendMod.AlignmentNames
     {
         en = "Notorious"
-        ru = ""
+        ru = "Печально известный"
     }
     // context: ::Const.LegendMod.AlignmentNames
     {
         en = "Neutral Grumpy"
-        ru = ""
+        ru = "Нейтральный брюзга"
     }
     // context: ::Const.LegendMod.AlignmentNames
     {
         en = "Neutral Good"
-        ru = ""
+        ru = "Нейтрально добрый"
     }
     // context: ::Const.LegendMod.AlignmentNames
     {
         en = "Kind"
-        ru = ""
+        ru = "Добросердечный"
     }
     // context: ::Const.LegendMod.AlignmentNames
     {
         en = "Good"
-        ru = ""
+        ru = "Добрый"
     }
     // context: ::Const.LegendMod.AlignmentNames
     {
         en = "Chivalrous"
-        ru = ""
+        ru = "Рыцарственный"
     }
     // context: ::Const.LegendMod.AlignmentNames
     {
         en = "Saintly"
-        ru = ""
+        ru = "Святой"
     }
     // FILE: mod_legends\!!config\maps_defs.nut
     // context: ::Legends.Map.AncientStatue.::Legends.Maps.add()
@@ -11356,47 +11311,47 @@ local pairs = [
     // context: ::Legends.Profession.LegendEnchantersAssistant.Name
     {
         en = "Enchanter's Assistant"
-        ru = ""
+        ru = "Помощник зачарователя"
     }
     // context: ::Legends.Profession.LegendFavouredEnemyBeast.Name
     {
         en = "Favoured Enemy - Beasts"
-        ru = ""
+        ru = "Заклятый враг - Звери"
     }
     // context: ::Legends.Profession.LegendFavouredEnemyCivilization.Name
     {
         en = "Favoured Enemy - Civilization"
-        ru = ""
+        ru = "Заклятый враг - Цивилизация"
     }
     // context: ::Legends.Profession.LegendFavouredEnemyGreenskin.Name
     {
         en = "Favoured Enemy - Greenskin"
-        ru = ""
+        ru = "Заклятый враг - Зеленокожие"
     }
     // context: ::Legends.Profession.LegendFavouredEnemyOccult.Name
     {
         en = "Favoured Enemy - Occult"
-        ru = ""
+        ru = "Заклятый враг - Оккультизм"
     }
     // context: ::Legends.Profession.LegendFavouredEnemyOutlaw.Name
     {
         en = "Favoured Enemy - Outlaw"
-        ru = ""
+        ru = "Заклятый враг - Разбойники"
     }
     // context: ::Legends.Profession.LegendFavouredEnemySwordmaster.Name
     {
         en = "Favoured Enemy - Sword Master"
-        ru = ""
+        ru = "Заклятый враг - Мастер меча"
     }
     // context: ::Legends.Profession.LegendFavouredEnemyUndead.Name
     {
         en = "Favoured Enemy - Undead"
-        ru = ""
+        ru = "Заклятый враг - Нежить"
     }
     // context: ::Legends.Profession.LegendScrapEfficiency.Name
     {
         en = "One Man's Trash"
-        ru = ""
+        ru = "Из мусора — сокровище"
     }
     // FILE: mod_legends\!!config\trait_defs.nut
     // context: ::Legends.Traits.defaultDef.type
@@ -11550,7 +11505,7 @@ local pairs = [
     // context: ::Const.AI.Behavior.Name.extend()
     {
         en = "Haftstrike"
-        ru = ""
+        ru = "Удар древком"
     }
     // FILE: mod_legends\!config\contract_category.nut
     // context: ::Const.Contracts.Categories.Economy
@@ -11773,107 +11728,107 @@ local pairs = [
     // context: ::Const.World.TerrainLocation
     {
         en = "at an impassable location"
-        ru = ""
+        ru = "в непроходимом месте"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "at sea"
-        ru = ""
+        ru = "в море"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "on the plains"
-        ru = ""
+        ru = "на равнинах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the swamps"
-        ru = ""
+        ru = "в болотах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "on the hills"
-        ru = ""
+        ru = "на холмах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the forests"
-        ru = ""
+        ru = "в лесах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the snowy forests"
-        ru = ""
+        ru = "в заснеженных лесах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the leafy forests"
-        ru = ""
+        ru = "в лиственных лесах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the autumn forests"
-        ru = ""
+        ru = "в осенних лесах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the mountains"
-        ru = ""
+        ru = "в горах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in an urban location"
-        ru = ""
+        ru = "в городской местности"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the farmlands"
-        ru = ""
+        ru = "на фермерских землях"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the snow"
-        ru = ""
+        ru = "в снегах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the badlands"
-        ru = ""
+        ru = "в пустошах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the tundra"
-        ru = ""
+        ru = "в тундре"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the steppes"
-        ru = ""
+        ru = "в степях"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "by the shore"
-        ru = ""
+        ru = "у берега"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the desert"
-        ru = ""
+        ru = "в пустыне"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the oasis"
-        ru = ""
+        ru = "в оазисе"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the green swamps"
-        ru = ""
+        ru = "в зелёных болотах"
     }
     // context: ::Const.World.TerrainLocation
     {
         en = "in the forested swamps"
-        ru = ""
+        ru = "в лесистых болотах"
     }
     // FILE: mod_legends\afterHooks\contracts\templates\intro_templates.nut
     // context: ::Const.Contracts.IntroNobleHouseNeutral[0].Text
@@ -12057,42 +12012,42 @@ local pairs = [
     // context: ::Legends.Perks.PerkGroupCategoriesOrder
     {
         en = "Weapon"
-        ru = ""
+        ru = "Оружие"
     }
     // context: ::Legends.Perks.PerkGroupCategoriesOrder
     {
         en = "Defense"
-        ru = ""
+        ru = "Защита"
     }
     // context: ::Legends.Perks.PerkGroupCategoriesOrder
     {
         en = "Traits"
-        ru = ""
+        ru = "Черты"
     }
     // context: ::Legends.Perks.PerkGroupCategoriesOrder
     {
         en = "Enemy"
-        ru = ""
+        ru = "Враги"
     }
     // context: ::Legends.Perks.PerkGroupCategoriesOrder
     {
         en = "Class"
-        ru = ""
+        ru = "Класс"
     }
     // context: ::Legends.Perks.PerkGroupCategoriesOrder
     {
         en = "Profession"
-        ru = ""
+        ru = "Профессия"
     }
     // context: ::Legends.Perks.PerkGroupCategoriesOrder
     {
         en = "Magic"
-        ru = ""
+        ru = "Магия"
     }
     // context: ::Legends.Perks.PerkGroupCategoriesOrder
     {
         en = "Other"
-        ru = ""
+        ru = "Прочее"
     }
     // FILE: mod_legends\afterHooks\perk_tooltips.nut
     // context: ::Legends.updatePerkGroupTooltips.pre
@@ -12103,8 +12058,8 @@ local pairs = [
     {
         // mid += array[array.len() - 2] + " or ";
         mode = "pattern"
-        en = "<array[array.len()-2]> or "
-        ru = ""
+        en = "<group:str> or "
+        ru = "<group:t> или "
     }
     // context: ::Legends.updatePerkGroupTooltips.ap
     // en = "perk groups[/color]"  // внутренняя строка (v19)
@@ -12114,90 +12069,84 @@ local pairs = [
     // context: trees.push().Name
     {
         en = "Core"
-        ru = ""
+        ru = "Ядро"
     }
     // context: treeName
     {
         // local treeName = "Name" in treeDefinition ? treeDefinition.Name : "Default";
         en = "Default"
-        ru = ""
+        ru = "По умолчанию"
     }
     // context: ap
     {
         en = "profession tree[/color]"
-        ru = ""
+        ru = "дерево профессий[/color]"
     }
     // context: 
     {
         // mid += treeNames[treeNames.len() - 2] + " or ";
         mode = "pattern"
-        en = "<treeNames[treeNames.len()-2]> or "
-        ru = ""
+        en = "<tree:str> or "
+        ru = "<tree:t> или "
     }
     // context: ap
     {
         en = "profession trees[/color]"
-        ru = ""
+        ru = "деревья профессий[/color]"
     }
     // FILE: mod_legends\afterHooks\update_spawnlist.nut
     // context: ignoredKeys
-    {
-        en = "Troops"
-        ru = ""
-    }
+    // en = "Troops"  // служебный ключ ignoredKeys в ::Const.World.Spawn (не отображается)
     // context: ignoredKeys
-    {
-        en = "Unit"
-        ru = ""
-    }
+    // en = "Unit"  // служебный ключ ignoredKeys в ::Const.World.Spawn (не отображается)
     // FILE: mod_legends\compat.nut
     // context: text.::format()
     {
         // local text = ::format("%s(%s)<br>is NOT compatible and will crash your game.", name, mod.ID);
         mode = "pattern"
-        en = "<name>(<mod.ID>)<br>is NOT compatible and will crash your game."
-        ru = ""
+        en = "<name:str>(<modid:str>)<br:str>is NOT compatible and will crash your game.<rest:str>"
+        ru = "<name> (<modid>)<br>НЕ совместим и приведёт к вылету игры.<rest>"
     }
     // context: 
     {
         // text += "<br>However, your version is newer than one we confirmed not working, it might work, but there's no guarantee."
         en = "<br>However, your version is newer than one we confirmed not working, it might work, but there's no guarantee."
-        ru = ""
+        ru = "<br>Однако ваша версия новее той, что мы подтвердили как нерабочую; возможно, она заработает, но без гарантий."
     }
     // context: text.::format()
     {
         // local text = ::format("%s<br>is NOT compatible and will crash your game.", name);
         mode = "pattern"
-        en = "<name><br>is NOT compatible and will crash your game."
-        ru = ""
+        en = "<name:str>is NOT compatible and will crash your game.<rest:str>"
+        ru = "<name>НЕ совместим и приведёт к вылету игры.<rest>"
     }
     // context: text.::format()
     {
         // local text = ::format("%s(%s)<br>is compatible but might cause weird issues, use at your own risk.", name, mod.ID);
         mode = "pattern"
-        en = "<name>(<mod.ID>)<br>is compatible but might cause weird issues, use at your own risk."
-        ru = ""
+        en = "<name:str>(<modid:str>)<br:str>is compatible but might cause weird issues, use at your own risk.<rest:str>"
+        ru = "<name> (<modid>)<br>совместим, но может вызвать странные проблемы; используйте на свой страх и риск.<rest>"
     }
     // context: text.::format()
     {
         // local text = ::format("%s(%s)<br>is NOT compatible, but has patch %s", name, mod.ID, mod.Patch);
         mode = "pattern"
-        en = "<name>(<mod.ID>)<br>is NOT compatible, but has patch <mod.Patch>"
-        ru = ""
+        en = "<name:str>(<modid:str>)<br:str>is NOT compatible, but has patch <patch:str>"
+        ru = "<name> (<modid>)<br>НЕ совместим, но есть патч <patch>"
     }
     // context: text.::format()
     {
         // local text = ::format("%s(%s)<br>is NOT compatible, but has different version(s) that might work, check ", name, mod.ID);
         mode = "pattern"
-        en = "<name>(<mod.ID>)<br>is NOT compatible, but has different version(s) that might work, check "
-        ru = ""
+        en = "<name:str>(<modid:str>)<br:str>is NOT compatible, but has different version(s) that might work, check <versions:str>"
+        ru = "<name> (<modid>)<br>НЕ совместим, но есть другие версии, которые могут подойти; проверьте <versions>"
     }
     // context: ::Legends.Mod.Debug.addPopupMessage().::format()
     {
         // ::Legends.Mod.Debug.addPopupMessage(::format("%s is integrated into Legends, please remove it.", mod), ::MSU.Popup.State.Full);
         mode = "pattern"
-        en = "<mod> is integrated into Legends, please remove it."
-        ru = ""
+        en = "<mod:str> is integrated into Legends, please remove it."
+        ru = "Мод <mod> уже встроен в Legends, пожалуйста, удалите его."
     }
     // FILE: mod_legends\compat_defs.nut
     // context: ::Legends.Compat.HardIncompat.add()
@@ -12478,47 +12427,47 @@ local pairs = [
     // context: ::Const.Items.AmmoTypeName
     {
         en = "No Ammunition"
-        ru = ""
+        ru = "Нет боеприпасов"
     }
     // context: ::Const.Items.AmmoTypeName
     {
         en = "Arrows"
-        ru = ""
+        ru = "Стрелы"
     }
     // context: ::Const.Items.AmmoTypeName
     {
         en = "Bolts"
-        ru = ""
+        ru = "Болты"
     }
     // context: ::Const.Items.AmmoTypeName
     {
         en = "Spears"
-        ru = ""
+        ru = "Копья"
     }
     // context: ::Const.Items.AmmoTypeName
     {
         en = "Powder"
-        ru = ""
+        ru = "Порох"
     }
     // context: ::Const.Items.addNewAmmoType()
     {
         en = "Pebbles"
-        ru = ""
+        ru = "Камешки"
     }
     // context: ::Const.Items.addNewAmmoType()
     {
         en = "Rocks"
-        ru = ""
+        ru = "Камни"
     }
     // context: ::Const.Items.addNewAmmoType()
     {
         en = "Darts"
-        ru = ""
+        ru = "Дротики"
     }
     // context: ::Const.Items.addNewAmmoType()
     {
         en = "Heart"
-        ru = ""
+        ru = "Сердце"
     }
     // FILE: mod_legends\config\blueprint_defs.nut
     // context: ::Legends.Blueprints.defaultDef.ID.::format()
@@ -12526,17 +12475,17 @@ local pairs = [
     // context: ::Legends.Blueprints.defaultDef.BlueprintType
     {
         en = "Crafting"
-        ru = ""
+        ru = "Ремесло"
     }
     // context: ::Legends.Blueprint.LegendBeer.BlueprintType
     {
         en = "Cooking"
-        ru = ""
+        ru = "Готовка"
     }
     // context: ::Legends.Blueprint.LegendRsaEndurance.BlueprintType
     {
         en = "Enchanting"
-        ru = ""
+        ru = "Зачарование"
     }
     // FILE: mod_legends\config\event_list.nut
     // context: ::Legends.EventList.StatGain
@@ -13695,46 +13644,19 @@ local pairs = [
     }
     // FILE: mod_legends\config\runes.nut
     // context: ::Legends.Runes.getTooltip.ret.extend()
-    {
-        // ["bonus" + (i + 1), _item.getRuneBonus1()]
-        mode = "pattern"
-        en = "bonus<i + 1>"
-        ru = ""
-    }
+    // en = "bonus<i + 1>"  // ключ подстановки подсказки (склейка bonus + номер), не отображается
     // context: ::Legends.Runes.getRuneTooltip.ret.extend()
-    {
-        // ["min" + (i + 1), minValue],
-        mode = "pattern"
-        en = "min<i + 1>"
-        ru = ""
-    }
+    // en = "min<i + 1>"  // ключ подстановки подсказки (склейка min + номер), не отображается
     // context: ::Legends.Runes.getRuneTooltip.ret.extend()
-    {
-        // ["max" + (i + 1), maxValue]
-        mode = "pattern"
-        en = "max<i + 1>"
-        ru = ""
-    }
+    // en = "max<i + 1>"  // ключ подстановки подсказки (склейка max + номер), не отображается
     // context: ::Legends.Runes.applyCompareHints._tooltipList.push().param
-    {
-        en = "bonus1Diff"
-        ru = ""
-    }
+    // en = "bonus1Diff"  // ключ параметра подсказки сравнения, не отображается
     // context: ::Legends.Runes.applyCompareHints._tooltipList.push().param
-    {
-        en = "new"
-        ru = ""
-    }
+    // en = "new"  // ключ параметра подсказки сравнения, не отображается
     // context: ::Legends.Runes.applyCompareHints._tooltipList.push().param
-    {
-        en = "old"
-        ru = ""
-    }
+    // en = "old"  // ключ параметра подсказки сравнения, не отображается
     // context: ::Legends.Runes.applyCompareHints._tooltipList.push().param
-    {
-        en = "bonus2Diff"
-        ru = ""
-    }
+    // en = "bonus2Diff"  // ключ параметра подсказки сравнения, не отображается
     // FILE: mod_legends\config\runes_armor.nut
     // context: ::Legends.Rune.LegendRsaEndurance.::Legends.Runes.add().Name
     {
@@ -13881,52 +13803,52 @@ local pairs = [
     // context: ::Legends.Rune.LegendRssDefense.::Legends.Runes.add().Name
     {
         en = "Shield Rune Sigil: Defense"
-        ru = ""
+        ru = "Рунная печать щита: Защита"
     }
     // context: ::Legends.Rune.LegendRssDefense.::Legends.Runes.add().Description
     {
         en = "An inscribed rock that can be attached to a character's shield."
-        ru = ""
+        ru = "Камень с рунической резьбой, который можно прикрепить к щиту персонажа."
     }
     // context: ::Legends.Rune.LegendRssDefense.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Defense:\n[color=%positive%]+%bonus1%%[/color] Melee defense.\n[color=%positive%]+%bonus2%%[/color] Ranged defense.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Защиты:\n[color=%positive%]+%bonus1%%[/color] к защите в ближнем бою.\n[color=%positive%]+%bonus2%%[/color] к защите в дальнем бою.\n	"
     }
     // context: ::Legends.Rune.LegendRssDefense.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Defense:\n[color=%positive%]+%min1%%[/color] to [color=%positive%]+%max1%%[/color] to Melee defense.\n[color=%positive%]+%min2%%[/color] to [color=%positive%]+%max2%%[/color] to Ranged defense.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Защиты:\nот [color=%positive%]+%min1%%[/color] до [color=%positive%]+%max1%%[/color] к защите в ближнем бою.\nот [color=%positive%]+%min2%%[/color] до [color=%positive%]+%max2%%[/color] к защите в дальнем бою.\n	"
     }
     // context: ::Legends.Rune.LegendRssRadiance.::Legends.Runes.add().Name
     {
         en = "Shield Rune Sigil: Radiance"
-        ru = ""
+        ru = "Рунная печать щита: Сияние"
     }
     // context: ::Legends.Rune.LegendRssRadiance.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Radiance:\n[color=%negative%]-%bonus1%%[/color] to all adjacent enemies' Melee skill.\n[color=%negative%]-%bonus2%%[/color] to all adjacent enemies' Melee defense.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Сияния:\n[color=%negative%]-%bonus1%%[/color] к навыку ближнего боя всех соседних врагов.\n[color=%negative%]-%bonus2%%[/color] к защите в ближнем бою всех соседних врагов.\n	"
     }
     // context: ::Legends.Rune.LegendRssRadiance.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Radiance:\n[color=%negative%]-%min1%%[/color] to [color=%negative%]-%max1%%[/color] to all adjacent enemies' Melee skill.\n[color=%negative%]-%min2%%[/color] to [color=%negative%]-%max2%%[/color] to all adjacent enemies' Melee defense.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Сияния:\nот [color=%negative%]-%min1%%[/color] до [color=%negative%]-%max1%%[/color] к навыку ближнего боя всех соседних врагов.\nот [color=%negative%]-%min2%%[/color] до [color=%negative%]-%max2%%[/color] к защите в ближнем бою всех соседних врагов.\n	"
     }
     // context: ::Legends.Rune.LegendRssDurability.::Legends.Runes.add().Name
     {
         en = "Shield Rune Sigil: Durability"
-        ru = ""
+        ru = "Рунная печать щита: Прочность"
     }
     // context: ::Legends.Rune.LegendRssDurability.::Legends.Runes.add().Tooltip
     {
         en = "\nThis item has the power of the rune sigil of Durability:\n[color=%positive%]+%bonus1%[/color] additional Durability added to shield.\nHas [color=%positive%]%bonus2%%[/color] chance to ignore damage to shield.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Прочности:\nДобавляет щиту [color=%positive%]+%bonus1%[/color] дополнительной прочности.\nДаёт [color=%positive%]%bonus2%%[/color] шанс игнорировать урон по щиту.\n	"
     }
     // context: ::Legends.Rune.LegendRssDurability.::Legends.Runes.add().RuneTooltip
     {
         en = "\nThis item has the power of the rune sigil of Durability:\n[color=%positive%]+%min1%[/color] to [color=%positive%]+%max1%[/color] additional Durability added to shield.\nHas [color=%positive%]%min2%%[/color] to [color=%positive%]%max2%%[/color] chance to ignore damage to shield.\n	"
-        ru = ""
+        ru = "\nЭтот предмет обладает силой рунной печати Прочности:\nДобавляет щиту от [color=%positive%]+%min1%[/color] до [color=%positive%]+%max1%[/color] дополнительной прочности.\nДаёт шанс от [color=%positive%]%min2%%[/color] до [color=%positive%]%max2%%[/color] игнорировать урон по щиту.\n	"
     }
     // FILE: mod_legends\config\runes_weapon.nut
     // context: ::Legends.Rune.LegendRswPower.::Legends.Runes.add().Name
@@ -14043,61 +13965,61 @@ local pairs = [
     // context: ::Const.World.Spawn.LegendBasiliskLOW.Name
     {
         en = "Basilisks"
-        ru = ""
+        ru = "Василиски"
     }
     // FILE: mod_legends\config\spawnlist_tournament.nut
     // context: ::Const.World.Spawn.GrandGauntlet.Name
     {
         en = "Tournament competitors"
-        ru = ""
+        ru = "Участники турнира"
     }
     // context: ::Const.World.Spawn.GrandMelee.Name
     {
         en = "Tournament partipants"
-        ru = ""
+        ru = "Участники турнира"
     }
     // FILE: mod_legends\config\spawnlist_undead.nut
     // context: ::Const.World.Spawn.Mummies.Name
     {
         en = "Mummies"
-        ru = ""
+        ru = "Мумии"
     }
     // FILE: mod_legends\config\weapon_types.nut
     // context: ::Const.Items.addNewWeaponType()
     {
         en = "Mystic Staff"
-        ru = ""
+        ru = "Мистический посох"
     }
     // FILE: mod_legends\config\world_economy.nut
     // context: ::Const.World.Common.WorldEconomy.Trade.Decisions.Name
     {
         en = "Foods"
-        ru = ""
+        ru = "Еда"
     }
     // context: ::Const.World.Common.WorldEconomy.Trade.Decisions.Name
     {
         en = "Supplies"
-        ru = ""
+        ru = "Припасы"
     }
     // context: ::Const.World.Common.WorldEconomy.Trade.Decisions.Name
     {
         en = "Weapons"
-        ru = ""
+        ru = "Оружие"
     }
     // context: ::Const.World.Common.WorldEconomy.Trade.Decisions.Name
     {
         en = "Armors"
-        ru = ""
+        ru = "Доспехи"
     }
     // context: ::Const.World.Common.WorldEconomy.Trade.Decisions.Name
     {
         en = "Exotic"
-        ru = ""
+        ru = "Диковинки"
     }
     // context: ::Const.World.Common.WorldEconomy.Trade.Decisions.Name
     {
         en = "Misc"
-        ru = ""
+        ru = "Разное"
     }
     // FILE: mod_legends\config\world_entity_common.nut
     // context: ::Const.World.Common.DynamicTroops.Templates
@@ -14377,41 +14299,35 @@ local pairs = [
     // context: ::Legends.FavoriteEnemy.Types.Civilization
     {
         en = "Civilization"
-        ru = ""
+        ru = "Цивилизация"
     }
     // context: ::Legends.FavoriteEnemy.Types.Greenskin
     {
         en = "Greenskin"
-        ru = ""
+        ru = "Зеленокожие"
     }
     // context: ::Legends.FavoriteEnemy.Types.Occult
     {
         en = "Occult"
-        ru = ""
+        ru = "Оккультизм"
     }
     // context: ::Legends.FavoriteEnemy.Types.Swordmaster
     {
         en = "Swordmaster"
-        ru = ""
+        ru = "Мастер меча"
     }
     // context: ::Legends.FavoriteEnemy.Types.Undead
     {
         en = "Undead"
-        ru = ""
+        ru = "Нежить"
     }
     // FILE: mod_legends\config\z_legends_hex.nut
     // context: ::Const.LegendMod.Hex.getCoordsWithinRadius
     // en = "R<i>"  // внутренний ключ
     // context: ::Const.LegendMod.Hex.getCoordsWithinRadius
-    {
-        en = "MinR"
-        ru = ""
-    }
+    // en = "MinR"  // внутренний ключ (не отображается)
     // context: ::Const.LegendMod.Hex.getCoordsWithinRadius
-    {
-        en = "MaxR"
-        ru = ""
-    }
+    // en = "MaxR"  // внутренний ключ (не отображается)
     // FILE: mod_legends\config\z_legends_language.nut
     // context: ::Const.LegendMod.Pronouns
     // en = "They"  // внутренний ключ
@@ -16705,19 +16621,19 @@ local pairs = [
     // context: ::Const.FreeCompanyCoordinationList.Description
     {
         en = "An ordinary mercenary company, out for their own crowns."
-        ru = ""
+        ru = "Обычная наёмная компания, думающая лишь о собственных кронах."
     }
     // context: ::Const.FreeCompanyCoordinationList.FootprintsType
     {
         en = "Mercenaries"
-        ru = ""
+        ru = "Наёмники"
     }
     // context: ::Const.FreeCompanyOneTimeList.ID
     // en = "Gilded"  // внутренний идентификатор
     // context: ::Const.FreeCompanyOneTimeList.Names
     {
         en = "Gilded Wraiths"
-        ru = ""
+        ru = "Золочёные призраки"
     }
     // FILE: mod_legends\config\z_perks_tree_class.nut
     // context: ::Const.Perks.PoisonClassTree.Descriptions
@@ -16969,69 +16885,69 @@ local pairs = [
     // context: ::Const.Perks.HeavyArmorTree.Name
     {
         en = "Heavy Armor"
-        ru = ""
+        ru = "Тяжёлая броня"
     }
     // context: ::Const.Perks.HeavyArmorTree.Descriptions
     {
         en = "heavy armor"
-        ru = ""
+        ru = "тяжёлая броня"
     }
     // context: ::Const.Perks.MediumArmorTree.Name
     {
         en = "Medium Armor"
-        ru = ""
+        ru = "Средняя броня"
     }
     // context: ::Const.Perks.MediumArmorTree.Descriptions
     {
         en = "medium armor"
-        ru = ""
+        ru = "средняя броня"
     }
     // context: ::Const.Perks.LightArmorTree.Name
     {
         en = "Light Armor"
-        ru = ""
+        ru = "Лёгкая броня"
     }
     // context: ::Const.Perks.LightArmorTree.Descriptions
     {
         en = "light armor"
-        ru = ""
+        ru = "лёгкая броня"
     }
     // context: ::Const.Perks.ClothArmorTree.Name
     {
         en = "Cloth Armor"
-        ru = ""
+        ru = "Тканевая броня"
     }
     // context: ::Const.Perks.ClothArmorTree.Descriptions
     {
         en = "cloth armor"
-        ru = ""
+        ru = "тканевая броня"
     }
     // FILE: mod_legends\config\z_perks_tree_enemy_armor.nut
     // context: ::Const.Perks.ForcefulTree.Name
     {
         en = "Forceful"
-        ru = ""
+        ru = "Напористый"
     }
     // FILE: mod_legends\config\z_perks_tree_enemy_traits.nut
     // context: ::Const.Perks.ShadyTree.Name
     {
         en = "Shady"
-        ru = ""
+        ru = "Подозрительный"
     }
     // context: ::Const.Perks.AggressiveTree.Name
     {
         en = "Aggressive"
-        ru = ""
+        ru = "Агрессивный"
     }
     // context: ::Const.Perks.SparringTree.Name
     {
         en = "Sparring"
-        ru = ""
+        ru = "Спарринг"
     }
     // context: ::Const.Perks.GiantTree.Name
     {
         en = "Giant"
-        ru = ""
+        ru = "Гигант"
     }
     // FILE: mod_legends\config\z_perks_tree_magic.nut
     // context: ::Const.Perks.BardMagicTree.Name
@@ -17860,52 +17776,52 @@ local pairs = [
     // context: ::Legends.Professions.Exp.Stations.Modifier
     {
         en = "Healing"
-        ru = ""
+        ru = "Лечение"
     }
     // context: ::Legends.Professions.Exp.Stations.Modifier
     {
         en = "Repair"
-        ru = ""
+        ru = "Ремонт"
     }
     // context: ::Legends.Professions.Exp.Stations.Name
     {
         en = "Repairing"
-        ru = ""
+        ru = "Ремонт"
     }
     // context: ::Legends.Professions.Exp.Stations.Modifier
     {
         en = "Salvage"
-        ru = ""
+        ru = "Разборка"
     }
     // context: ::Legends.Professions.Exp.Stations.Name
     {
         en = "Salvaging"
-        ru = ""
+        ru = "Разборка"
     }
     // context: ::Legends.Professions.Exp.Stations.Modifier
     {
         en = "Scout"
-        ru = ""
+        ru = "Разведка"
     }
     // context: ::Legends.Professions.Exp.Stations.Name
     {
         en = "Scouting"
-        ru = ""
+        ru = "Разведка"
     }
     // context: ::Legends.Professions.Exp.Stations.Modifier
     {
         en = "Training"
-        ru = ""
+        ru = "Тренировка"
     }
     // context: ::Legends.Professions.Exp.Stations.Modifier
     {
         en = "Fletching"
-        ru = ""
+        ru = "Изготовление боеприпасов"
     }
     // context: ::Legends.Professions.Exp.Stations.Modifier
     {
         en = "Gathering"
-        ru = ""
+        ru = "Сбор"
     }
     // FILE: mod_legends\config\z_randomized_perk_tiers.nut
     // context: ::Const.RandomizedCharacterInfo["Default"].WeaponsAndTrees
@@ -17953,306 +17869,217 @@ local pairs = [
     {
         // text = "You gain a " + _item.getName()
         mode = "pattern"
-        en = "You gain a <_item.getName()>"
-        ru = ""
+        en = "You gain a <reward:str>"
+        ru = "Вы получаете <reward>"
     }
     // context: ::Legends.Arena.updateTraits.::Legends.Traits.grant()._list.push().text
     {
         // text = _bro.getName() + " is now " + ::Const.Strings.getArticle(skill.getName()) + skill.getName()
         mode = "pattern"
-        en = "<_bro.getName()> is now <::Const.Strings.getArticle(skill.getName()) + skill.getName()>"
-        ru = ""
+        en = "<bro:str> is now <article:word> <trait:str>"
+        ru = "<bro> теперь — <trait>"
     }
     // FILE: mod_legends\helper\inventory\inventory.nut
     // context: ::Legends.Inventory.onUpgradeInventoryItem.error
     {
         en = "Failed to acquire stash."
-        ru = ""
+        ru = "Не удалось получить доступ к обозу."
     }
     // context: ::Legends.Inventory.removeAllUpgradesFromItem.error
     {
         en = "Not enough stash space."
-        ru = ""
+        ru = "Недостаточно места в обозе."
     }
     // context: ::Legends.Inventory.queryStashItemDataByIndex.error
     {
         en = "Failed to equip stash item."
-        ru = ""
+        ru = "Не удалось экипировать предмет из обоза."
     }
     // FILE: mod_legends\helper\inventory\items.nut
     // context: ::Legends.Items.logArmor.clothText
-    {
-        // local clothText = "\"cloth/" + split(_armor.getID(), ".")[2] + "\", " + _armor.getVariant();
-        mode = "pattern"
-        en = "\"cloth/<split(_armor.getID(), .)[2]>\", <_armor.getVariant()>"
-        ru = ""
-    }
+    // en = "\"cloth/<split(_armor.getID(), .)[2]>\", <_armor.getVariant()>"  // отладочный лог
     // context: ::Legends.Items.logArmor.upgText.push()
-    {
-        // upgText.push(upgrade[0] == null ? "\"\"" : "\"chain/" + split(upgrade[0], ".")[2] + "\", " + _armor.getUpgradeVariant(0));
-        en = "\"\""
-        ru = ""
-    }
+    // en = "\"\""  // отладочный лог
     // context: ::Legends.Items.logArmor.upgText.push()
-    {
-        // upgText.push(upgrade[0] == null ? "\"\"" : "\"chain/" + split(upgrade[0], ".")[2] + "\", " + _armor.getUpgradeVariant(0));
-        mode = "pattern"
-        en = "\"chain/<split(upgrade[0], .)[2]>\", <_armor.getUpgradeVariant(0)>"
-        ru = ""
-    }
+    // en = "\"chain/<split(upgrade[0], .)[2]>\", <_armor.getUpgradeVariant(0)>"  // отладочный лог
     // context: ::Legends.Items.logArmor.upgText.push()
-    {
-        // upgText.push(upgrade[1] == null ? "\"\"" : "\"plate/" + split(upgrade[1], ".")[2] + "\", " + _armor.getUpgradeVariant(1));
-        mode = "pattern"
-        en = "\"plate/<split(upgrade[1], .)[2]>\", <_armor.getUpgradeVariant(1)>"
-        ru = ""
-    }
+    // en = "\"plate/<split(upgrade[1], .)[2]>\", <_armor.getUpgradeVariant(1)>"  // отладочный лог
     // context: ::Legends.Items.logArmor.upgText.push()
-    {
-        // upgText.push(upgrade[3] == null ? "\"\"" : "\"cloak/" + split(upgrade[3], ".")[2] + "\", " + _armor.getUpgradeVariant(3));
-        mode = "pattern"
-        en = "\"cloak/<split(upgrade[3], .)[2]>\", <_armor.getUpgradeVariant(3)>"
-        ru = ""
-    }
+    // en = "\"cloak/<split(upgrade[3], .)[2]>\", <_armor.getUpgradeVariant(3)>"  // отладочный лог
     // context: ::Legends.Items.logArmor.upgText.push()
-    {
-        // upgText.push(upgrade[2] == null ? "\"\"" : "\"tabard/" + split(upgrade[2], ".")[2] + "\", " + _armor.getUpgradeVariant(2));
-        mode = "pattern"
-        en = "\"tabard/<split(upgrade[2], .)[2]>\", <_armor.getUpgradeVariant(2)>"
-        ru = ""
-    }
+    // en = "\"tabard/<split(upgrade[2], .)[2]>\", <_armor.getUpgradeVariant(2)>"  // отладочный лог
     // context: ::Legends.Items.logArmor.upgText.push()
-    {
-        // upgText.push(upgrade[4] == null ? "\"\"" : "\"armor_upgrades/" + split(upgrade[4], ".")[2] + "\", " + _armor.getUpgradeVariant(4));
-        mode = "pattern"
-        en = "\"armor_upgrades/<split(upgrade[4], .)[2]>\", <_armor.getUpgradeVariant(4)>"
-        ru = ""
-    }
+    // en = "\"armor_upgrades/<split(upgrade[4], .)[2]>\", <_armor.getUpgradeVariant(4)>"  // отладочный лог
     // context: ::Legends.Items.logArmor.toPrint
-    {
-        // local toPrint = "{" + "\n\tID = \"CHANGEME\"," + "\n\tScript = \"\"," + "\n\tSets = [{" + "\n\t\tCloth = [[1, " + clothText + "]]," + "\n\t\tChain = [[1, " + upgText[0] + "]]," + "\n\t\tPlate = [[1, " + upgText[1] + "]]," + "\n\t\tCloak = [[1, " + upgText[2] + "]]," + "\n\t\tTabard = [[1, " + upgText[3] + "]]," + "\n\t\tAttachments = [[1, " + upgText[4] + "]]," + "\n\t}]" + "\n},";
-        mode = "pattern"
-        en = "{\n	ID = \"CHANGEME\",\n	Script = \"\",\n	Sets = [{\n		Cloth = [[1, <clothText>]],\n		Chain = [[1, <upgText[0]>]],\n		Plate = [[1, <upgText[1]>]],\n		Cloak = [[1, <upgText[2]>]],\n		Tabard = [[1, <upgText[3]>]],\n		Attachments = [[1, <upgText[4]>]],\n	}]\n},"
-        ru = ""
-    }
+    // en = "{\n	ID = \"CHANGEME\",\n	Script = \"\",\n	Sets = [{\n		Cloth = [[1, <clothText>]],\n		Chain = [[1, <upgText[0]>]],\n		Plate = [[1, <upgText[1]>]],\n		Cloak = [[1, <upgText[2]>]],\n		Tabard = [[1, <upgText[3]>]],\n		Attachments = [[1, <upgText[4]>]],\n	}]\n},"  // отладочный лог
     // context: ::Legends.Items.logHelmet.hoodText
-    {
-        // local hoodText = "\"hood/" + split(_helmet.getID(), ".")[2] + "\", " + _helmet.getVariant();
-        mode = "pattern"
-        en = "\"hood/<split(_helmet.getID(), .)[2]>\", <_helmet.getVariant()>"
-        ru = ""
-    }
+    // en = "\"hood/<split(_helmet.getID(), .)[2]>\", <_helmet.getVariant()>"  // отладочный лог
     // context: ::Legends.Items.logHelmet.upgText.push()
-    {
-        // upgText.push(upgrade[0] == null ? "\"\"" : "\"helm/" + split(upgrade[0], ".")[2] + "\", " + _helmet.getUpgradeVariant(0));
-        mode = "pattern"
-        en = "\"helm/<split(upgrade[0], .)[2]>\", <_helmet.getUpgradeVariant(0)>"
-        ru = ""
-    }
+    // en = "\"helm/<split(upgrade[0], .)[2]>\", <_helmet.getUpgradeVariant(0)>"  // отладочный лог
     // context: ::Legends.Items.logHelmet.upgText.push()
-    {
-        // upgText.push(upgrade[1] == null ? "\"\"" : "\"top/" + split(upgrade[1], ".")[2] + "\", " + _helmet.getUpgradeVariant(1));
-        mode = "pattern"
-        en = "\"top/<split(upgrade[1], .)[2]>\", <_helmet.getUpgradeVariant(1)>"
-        ru = ""
-    }
+    // en = "\"top/<split(upgrade[1], .)[2]>\", <_helmet.getUpgradeVariant(1)>"  // отладочный лог
     // context: ::Legends.Items.logHelmet.upgText.push()
-    {
-        // upgText.push(upgrade[2] == null ? "\"\"" : "\"vanity/" + split(upgrade[2], ".")[2] + "\", " + _helmet.getUpgradeVariant(2));
-        mode = "pattern"
-        en = "\"vanity/<split(upgrade[2], .)[2]>\", <_helmet.getUpgradeVariant(2)>"
-        ru = ""
-    }
+    // en = "\"vanity/<split(upgrade[2], .)[2]>\", <_helmet.getUpgradeVariant(2)>"  // отладочный лог
     // context: ::Legends.Items.logHelmet.toPrint
-    {
-        // local toPrint = "{" + "\n\tID = \"CHANGEME\"," + "\n\tScript = \"\"," + "\n\tSets = [{" + "\n\t\tHoods = [[1, " + hoodText + "]]," + "\n\t\tHelms = [[1, " + upgText[0] + "]]," + "\n\t\tTops = [[1, " + upgText[1] + "]]," + "\n\t\tVanity = [[1, " + upgText[2] + "]]," + "\n\t}]" + "\n},";
-        mode = "pattern"
-        en = "{\n	ID = \"CHANGEME\",\n	Script = \"\",\n	Sets = [{\n		Hoods = [[1, <hoodText>]],\n		Helms = [[1, <upgText[0]>]],\n		Tops = [[1, <upgText[1]>]],\n		Vanity = [[1, <upgText[2]>]],\n	}]\n},"
-        ru = ""
-    }
+    // en = "{\n	ID = \"CHANGEME\",\n	Script = \"\",\n	Sets = [{\n		Hoods = [[1, <hoodText>]],\n		Helms = [[1, <upgText[0]>]],\n		Tops = [[1, <upgText[1]>]],\n		Vanity = [[1, <upgText[2]>]],\n	}]\n},"  // отладочный лог
     // FILE: mod_legends\helper\inventory\items_effects.nut
     // context: ::Legends.Items.Effects.ItemEffectDefs.DirectDamage.getTooltipData.Text
     {
         en = "%modifierPercent% damage ignoring armor"
-        ru = ""
+        ru = "%modifierPercent% урона в обход брони"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.ArmorDamageMult.getTooltipData.armorType
     {
         en = "Armor"
-        ru = ""
+        ru = "Броня"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.ArmorDamageMult.getTooltipData.armorType
     {
         en = "Body Armor"
-        ru = ""
+        ru = "Доспех"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.ArmorDamageMult.getTooltipData.armorType
     {
         en = "Helmet Armor"
-        ru = ""
+        ru = "Шлем"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.ArmorDamageMult.getTooltipData.Text
     {
         en = "%modifierPercent% damage taken to %armorType%"
-        ru = ""
+        ru = "Получаемый урон (%armorType%): %modifierPercent%"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.FatigueMult.getTooltipData.armorType
     {
         en = "Helmets"
-        ru = ""
+        ru = "Шлемы"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.FatigueMult.getTooltipData.Text
     {
         en = "%modifierPercent%%optionalModifierText% Fatigue Weight Penalty of %armorType%"
-        ru = ""
+        ru = "Штраф к выносливости за вес (%armorType%): %modifierPercent%%optionalModifierText%"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.Resolve.getTooltipData.Text
     {
         en = "%resolveMod% Resolve"
-        ru = ""
+        ru = "%resolveMod% к решимости"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.ResolveMult.getTooltipData.Text
     {
         en = "%resolveModPercent% Resolve"
-        ru = ""
+        ru = "%resolveModPercent% к решимости"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.Initiative.getTooltipData.Text
     {
         en = "%initMod% Initiative"
-        ru = ""
+        ru = "%initMod% к инициативе"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.Threat.getTooltipData.Text
     {
         en = "%modifier% to the Resolve of any opponent engaged in melee"
-        ru = ""
+        ru = "%modifier% к решимости любого противника в ближнем бою"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.Threat.getTooltipData.Param
-    {
-        en = "modifier"
-        ru = ""
-    }
+    // en = "modifier"  // ключ параметра
     // context: ::Legends.Items.Effects.applyCompareHints._tooltipList.push().text
     {
         en = "%compareText% (%after% vs %before%)"
-        ru = ""
+        ru = "%compareText% (%after% вместо %before%)"
     }
     // context: ::Legends.Items.Effects.applyCompareHints._tooltipList.push().param
-    {
-        en = "after"
-        ru = ""
-    }
+    // en = "after"  // ключ параметра
     // context: ::Legends.Items.Effects.applyCompareHints._tooltipList.push().param
-    {
-        en = "before"
-        ru = ""
-    }
+    // en = "before"  // ключ параметра
     // FILE: mod_legends\helper\inventory\items_named.nut
     // context: ::Legends.Items.Named.HighlightNamedRoll.ConditionMax.isRightTooltip._item
-    {
-        en = "weapon"
-        ru = ""
-    }
+    // en = "weapon"  // внутренний идентификатор
     // context: ::Legends.Items.Named.HighlightNamedRoll.ConditionMax.isRightTooltip.Text
     {
         // this.Text = " [color=%positiveLighter%]["+::Math.round(bVal * range[0] * 0.01) + " to " + ::Math.round(bVal * range[1] * 0.01)+"][/color]";
         mode = "pattern"
-        en = " [color=%positiveLighter%][<::Math.round(bVal*range[0]*0.01)> to <::Math.round(bVal*range[1]*0.01)>][/color]"
-        ru = ""
+        en = " [color=%positiveLighter%][<minRoll:int> to <maxRoll:int>][/color]"
+        ru = " [color=%positiveLighter%][от <minRoll> до <maxRoll>][/color]"
     }
     // context: ::Legends.Items.Named.HighlightNamedRoll.RegularDamageMax.isRightTooltip.Text.::Legends.Items.Named.wrapTooltip()
     {
         // this.Text = ::Legends.Items.Named.wrapTooltip(::Math.round(bMin * range[0] * 0.01) + "-" + ::Math.round(bMin * range[1] * 0.01) + " to " + ::Math.round(bMax * range[0] * 0.01) + "-" + ::Math.round(bMax * range[1] * 0.01));
         mode = "pattern"
-        en = "<::Math.round(bMin*range[0]*0.01)>-<::Math.round(bMin*range[1]*0.01)> to <::Math.round(bMax*range[0]*0.01)>-<::Math.round(bMax*range[1]*0.01)>"
-        ru = ""
+        en = "<minMin:int>-<minMax:int> to <maxMin:int>-<maxMax:int>"
+        ru = "от <minMin>-<minMax> до <maxMin>-<maxMax>"
     }
     // context: ::Legends.Items.Named.HighlightNamedRoll.ShieldDamage.isRightTooltip.Text.::Legends.Items.Named.wrapTooltip()
     {
         // this.Text = ::Legends.Items.Named.wrapTooltip(::Math.round(bVal * range[0] * 0.01) + " to " + ::Math.round(bVal * range[1] * 0.01));
         mode = "pattern"
-        en = "<::Math.round(bVal*range[0]*0.01)> to <::Math.round(bVal*range[1]*0.01)>"
-        ru = ""
+        en = "<rangeMin:int> to <rangeMax:int>"
+        ru = "от <rangeMin> до <rangeMax>"
     }
     // context: ::Legends.Items.Named.HighlightNamedRoll.FatigueOnSkillUse.isRightTooltip.Text.::Legends.Items.Named.wrapTooltip()
     {
         // this.Text = ::Legends.Items.Named.wrapTooltip((bVal - range[0]) + " to " + (bVal - range[1]));
         mode = "pattern"
-        en = "<bVal-range[0]> to <bVal-range[1]>"
-        ru = ""
+        en = "<from:int> to <to:int>"
+        ru = "от <from> до <to>"
     }
     // context: ::Legends.Items.Named.getRangeOfSpecialEffect.::Legends.Items.Named.wrapTooltip()
     {
         // return ::Legends.Mod.ModSettings.getSetting("ShowPotentialOnItems").getValue() ? ::Legends.Items.Named.wrapTooltip(_item.m.EffectBounds[_item.m.PossibleEffectIdx][0] + (_includePercent ? "%" : "") + " to " + _item.m.EffectBounds[_item.m.PossibleEffectIdx][1]) + (_includePercent ? "%" : "") : "";
         mode = "pattern"
-        en = "<::Legends.Items.Named.wrapTooltip(_item.m.EffectBounds[_item.m.PossibleEffectIdx][0] + % +  to  + _item.m.EffectBounds[_item.m.PossibleEffectIdx][1])>%"
-        ru = ""
+        en = "<range:str>%"
+        ru = "<range>%"
     }
+    // context: ::Legends.Items.Named.getRangeOfSpecialEffect.::Legends.Items.Named.wrapTooltip()
+    // en = "<::Legends.Items.Named.wrapTooltip(_item.m.EffectBounds[_item.m.PossibleEffectIdx][0] + % +  to  + _item.m.EffectBounds[_item.m.PossibleEffectIdx][1]) + >"  // дубль правила диапазона (невозможная ветвь)
+    // context: ::Legends.Items.Named.getRangeOfSpecialEffect.::Legends.Items.Named.wrapTooltip()
+    // en = "<::Legends.Items.Named.wrapTooltip(_item.m.EffectBounds[_item.m.PossibleEffectIdx][0] +  +  to  + _item.m.EffectBounds[_item.m.PossibleEffectIdx][1])>%"  // дубль правила диапазона (невозможная ветвь)
     // context: ::Legends.Items.Named.getRangeOfSpecialEffect.::Legends.Items.Named.wrapTooltip()
     {
         // return ::Legends.Mod.ModSettings.getSetting("ShowPotentialOnItems").getValue() ? ::Legends.Items.Named.wrapTooltip(_item.m.EffectBounds[_item.m.PossibleEffectIdx][0] + (_includePercent ? "%" : "") + " to " + _item.m.EffectBounds[_item.m.PossibleEffectIdx][1]) + (_includePercent ? "%" : "") : "";
         mode = "pattern"
-        en = "<::Legends.Items.Named.wrapTooltip(_item.m.EffectBounds[_item.m.PossibleEffectIdx][0] + % +  to  + _item.m.EffectBounds[_item.m.PossibleEffectIdx][1]) + >"
-        ru = ""
-    }
-    // context: ::Legends.Items.Named.getRangeOfSpecialEffect.::Legends.Items.Named.wrapTooltip()
-    {
-        // return ::Legends.Mod.ModSettings.getSetting("ShowPotentialOnItems").getValue() ? ::Legends.Items.Named.wrapTooltip(_item.m.EffectBounds[_item.m.PossibleEffectIdx][0] + (_includePercent ? "%" : "") + " to " + _item.m.EffectBounds[_item.m.PossibleEffectIdx][1]) + (_includePercent ? "%" : "") : "";
-        mode = "pattern"
-        en = "<::Legends.Items.Named.wrapTooltip(_item.m.EffectBounds[_item.m.PossibleEffectIdx][0] +  +  to  + _item.m.EffectBounds[_item.m.PossibleEffectIdx][1])>%"
-        ru = ""
-    }
-    // context: ::Legends.Items.Named.getRangeOfSpecialEffect.::Legends.Items.Named.wrapTooltip()
-    {
-        // return ::Legends.Mod.ModSettings.getSetting("ShowPotentialOnItems").getValue() ? ::Legends.Items.Named.wrapTooltip(_item.m.EffectBounds[_item.m.PossibleEffectIdx][0] + (_includePercent ? "%" : "") + " to " + _item.m.EffectBounds[_item.m.PossibleEffectIdx][1]) + (_includePercent ? "%" : "") : "";
-        mode = "pattern"
-        en = "<::Legends.Items.Named.wrapTooltip(_item.m.EffectBounds[_item.m.PossibleEffectIdx][0] +  +  to  + _item.m.EffectBounds[_item.m.PossibleEffectIdx][1]) + >"
-        ru = ""
+        en = "<range:str>"
+        ru = "<range>"
     }
     // context: ::Legends.Items.Named.ShowArmorPotential
     {
         // tooltip.text += " [" + _item.m.Potential.Condition.min + " to " + _item.m.Potential.Condition.max + "]";
         mode = "pattern"
-        en = " [<_item.m.Potential.Condition.min> to <_item.m.Potential.Condition.max>]"
-        ru = ""
+        en = " [<condMin:int> to <condMax:int>]"
+        ru = " [от <condMin> до <condMax>]"
     }
     // context: ::Legends.Items.Named.ShowArmorPotential.::Legends.Items.Named.wrapTooltip()
     {
         // tooltip.text += ::Legends.Items.Named.wrapTooltip(_item.m.Potential.StaminaModifier.min * -1 + " to " + _item.m.Potential.StaminaModifier.max * -1);
         mode = "pattern"
-        en = "<_item.m.Potential.StaminaModifier.min*-1> to <_item.m.Potential.StaminaModifier.max*-1>"
-        ru = ""
+        en = "<staminaMin:int> to <staminaMax:int>"
+        ru = "от <staminaMin> до <staminaMax>"
     }
     // context: ::Legends.Items.Named.ShowArmorPotential.::Legends.Items.Named.wrapTooltip()
     {
         // tooltip.text += ::Legends.Items.Named.wrapTooltip(_item.m.Potential.Vision.min * -1 + " to " + _item.m.Potential.Vision.max * -1);
         mode = "pattern"
-        en = "<_item.m.Potential.Vision.min*-1> to <_item.m.Potential.Vision.max*-1>"
-        ru = ""
+        en = "<visionMin:int> to <visionMax:int>"
+        ru = "от <visionMin> до <visionMax>"
     }
     // context: ::Legends.Items.Named.ShowArmorPotential.::Legends.Items.Named.wrapTooltip()
     {
         // tooltip.text += ::Legends.Items.Named.wrapTooltip(_item.m.Potential.DirectDamageModifier.max * -1 + "% to " + _item.m.Potential.DirectDamageModifier.min * -1 + "%");
         mode = "pattern"
-        en = "<_item.m.Potential.DirectDamageModifier.max*-1>% to <_item.m.Potential.DirectDamageModifier.min*-1>%"
-        ru = ""
+        en = "<ddMin:int>% to <ddMax:int>%"
+        ru = "от <ddMin>% до <ddMax>%"
     }
     // context: ::Legends.Items.Named.ShowArmorPotential.::Legends.Items.Named.wrapTooltip()
     {
         // tooltip.text += ::Legends.Items.Named.wrapTooltip((_item.m.Potential.BraveryMult.min - 100) + "% to " + (_item.m.Potential.BraveryMult.max - 100) + "%");
         mode = "pattern"
-        en = "<_item.m.Potential.BraveryMult.min-100>% to <_item.m.Potential.BraveryMult.max-100>%"
-        ru = ""
+        en = "<braveryMin:int>% to <braveryMax:int>%"
+        ru = "от <braveryMin>% до <braveryMax>%"
     }
     // FILE: mod_legends\helper\inventory\items_relics.nut
     // context: ::Legends.Items.Relics.IdentifiedFlag
-    {
-        en = "Item Identified"
-        ru = ""
-    }
+    // en = "Item Identified"  // флаг предмета (не отображается)
     // context: ::Legends.Items.Relics.UnidentifiedTooltip.text
     {
         en = "You aren't sure what it does. You've heard of an ancient Witch living in a hut in the forest and an Oracle somewhere in the south who might know more about this"
-        ru = ""
+        ru = "Вы не совсем понимаете, что это делает. Вы слышали о древней Ведьме, живущей в хижине в лесу, и об Оракуле где-то на юге, которые могли бы знать об этом больше"
     }
     // FILE: mod_legends\helper\jimmys_tooltips.nut
     // context: pushSection.::logDebug()
@@ -18261,157 +18088,151 @@ local pairs = [
     {
         // text += (" [color=%negative%]" + "x" + stacks[name] + "[/color]");
         mode = "pattern"
-        en = " [color=%negative%]x<stacks[name]>[/color]"
-        ru = ""
+        en = " [color=%negative%]x<stacks:int>[/color]"
+        ru = " [color=%negative%]x<stacks>[/color]"
     }
     // context: pushSection
     {
         // text += (" [color=%negative%]" + "x" + item.m.Stacks + "[/color]");
         mode = "pattern"
-        en = " [color=%negative%]x<item.m.Stacks>[/color]"
-        ru = ""
+        en = " [color=%negative%]x<itemStacks:int>[/color]"
+        ru = " [color=%negative%]x<itemStacks>[/color]"
     }
     // context: pushSection
     {
         // itemRow.text += " Ammo: " + (::isKindOf(_entity, "player") ? (item.getAmmo() + " / " + item.getAmmoMax() + " " + ::Legends.Text.inlineIcons("ammo")) : "infinite");
         mode = "pattern"
-        en = " Ammo: <item.getAmmo()> / <item.getAmmoMax()> <::Legends.Text.inlineIcons(ammo)>"
-        ru = ""
+        en = " Ammo: <curAmmo:int> / <maxAmmo:int> <icon:str>"
+        ru = " Боеприпасы: <curAmmo> / <maxAmmo> <icon>"
     }
     // context: pushSection
     {
         // itemRow.text += " Ammo: " + (::isKindOf(_entity, "player") ? (item.getAmmo() + " / " + item.getAmmoMax() + " " + ::Legends.Text.inlineIcons("ammo")) : "infinite");
         en = " Ammo: infinite"
-        ru = ""
+        ru = " Боеприпасы: бесконечно"
     }
     // context: addStatusEffects.pushRemainingAP._tooltip.push().type
-    {
-        en = "progressbar"
-        ru = ""
-    }
+    // en = "progressbar"  // внутренний тип строки подсказки
     // context: addStatusEffects.pushSection()
     {
         en = "Status effects"
-        ru = ""
+        ru = "Эффекты состояния"
     }
     // context: addImmunities._tooltip.push().addTitle()
     {
         en = "Immunities"
-        ru = ""
+        ru = "Иммунитет"
     }
     // context: addPerks.pushSection()
     {
         en = "Usable perks"
-        ru = ""
+        ru = "Доступные навыки"
     }
     // context: addItems.getItemTooltip.::Legends.Text.inlineIcons()
     {
         // text += _item.getAmmo() + " / " + _item.getAmmoMax() + " " + ::Legends.Text.inlineIcons("ammo") + " ";
         mode = "pattern"
-        en = "<_item.getAmmo()> / <_item.getAmmoMax()> <::Legends.Text.inlineIcons(ammo)> "
-        ru = ""
+        en = "<ammo:int> / <ammoMax:int> <icon:str> "
+        ru = "<ammo> / <ammoMax> <icon> "
     }
     // context: addItems.getItemTooltip._tooltip.push().addTitle()
     {
         en = "Equipped Items:"
-        ru = ""
+        ru = "Экипированные предметы:"
     }
     // context: addItems._tooltip.push().addTitle()
     {
         en = "Bags"
-        ru = ""
+        ru = "Сумки"
     }
     // context: addItems.pushSection()
     {
         en = "Accessory"
-        ru = ""
+        ru = "Аксессуар"
     }
     // context: addItems.pushSection()
     {
         en = "Ammo"
-        ru = ""
+        ru = "Боеприпасы"
     }
     // context: addItems.pushSection()
     {
         // pushSection(_tooltip, _entity, _shownPerks, itemsOnGround, "Item" + getPlural(itemsOnGround) + " on the ground", 700, 0, "ui/items/", true);
         mode = "pattern"
-        en = "Item<getPlural(itemsOnGround)> on the ground"
-        ru = ""
+        en = "Item<suffix:str> on the ground"
+        ru = "Предметы на земле"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + properties.getMeleeSkill() + "[/color] Melee Skill"
         mode = "pattern"
-        en = "[color=%positive%]<properties.getMeleeSkill()>[/color] Melee Skill"
-        ru = ""
+        en = "[color=%positive%]<meleeSkill:int>[/color] Melee Skill"
+        ru = "[color=%positive%]<meleeSkill>[/color] к навыку ближнего боя"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + properties.getMeleeDefense() + "[/color] Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]<properties.getMeleeDefense()>[/color] Melee Defense"
-        ru = ""
+        en = "[color=%positive%]<meleeDefense:int>[/color] Melee Defense"
+        ru = "[color=%positive%]<meleeDefense>[/color] к защите в ближнем бою"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + properties.getRangedSkill() + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "[color=%positive%]<properties.getRangedSkill()>[/color] Ranged Skill"
-        ru = ""
+        en = "[color=%positive%]<rangedSkill:int>[/color] Ranged Skill"
+        ru = "[color=%positive%]<rangedSkill>[/color] к навыку дальнего боя"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + properties.getRangedDefense() + "[/color] Ranged Defense"
         mode = "pattern"
-        en = "[color=%positive%]<properties.getRangedDefense()>[/color] Ranged Defense"
-        ru = ""
+        en = "[color=%positive%]<rangedDefense:int>[/color] Ranged Defense"
+        ru = "[color=%positive%]<rangedDefense>[/color] к защите в дальнем бою"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + _entity.getInitiative() + "[/color] Initiative"
         mode = "pattern"
-        en = "[color=%positive%]<_entity.getInitiative()>[/color] Initiative"
-        ru = ""
+        en = "[color=%positive%]<initiative:int>[/color] Initiative"
+        ru = "[color=%positive%]<initiative>[/color] к инициативе"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + _entity.getBravery() + "[/color] Resolve"
         mode = "pattern"
-        en = "[color=%positive%]<_entity.getBravery()>[/color] Resolve"
-        ru = ""
+        en = "[color=%positive%]<resolve:int>[/color] Resolve"
+        ru = "[color=%positive%]<resolve>[/color] к решимости"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + properties.FatigueRecoveryRate + "[/color] Fatigue Recovery per Turn"
         mode = "pattern"
-        en = "[color=%positive%]<properties.FatigueRecoveryRate>[/color] Fatigue Recovery per Turn"
-        ru = ""
+        en = "[color=%positive%]<fatigueRecovery:int>[/color] Fatigue Recovery per Turn"
+        ru = "[color=%positive%]<fatigueRecovery>[/color] к восстановлению выносливости за ход"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + _entity.getBlock() + "[/color] Block"
         mode = "pattern"
-        en = "[color=%positive%]<_entity.getBlock()>[/color] Block"
-        ru = ""
+        en = "[color=%positive%]<block:int>[/color] Block"
+        ru = "[color=%positive%]<block>[/color] к блоку"
     }
     // context: addStats._tooltip.push().divider
+    // en = "bottom"  // внутренний идентификатор разделителя
+    // context: ::Legends.JimmysTooltips.modTacticalTooltip._tooltip.push().text
     {
-        en = "bottom"
-        ru = ""
+        // text = "Press \"" + ::MSU.System.Keybinds.KeybindsByMod[::Legends.ID].rawget("updateTooltip").getKeyCombinations() + "\" key to show the " + (::Tactical.Entities.getFlags().get("JimmysTooltips_ShowExpandedDescriptions") ? "default tooltip" : "expanded effect descriptions")
+        mode = "pattern"
+        en = "Press \"<key:str>\" key to show the default tooltip"
+        ru = "Нажмите '<key>', чтобы показать стандартную подсказку"
     }
     // context: ::Legends.JimmysTooltips.modTacticalTooltip._tooltip.push().text
     {
         // text = "Press \"" + ::MSU.System.Keybinds.KeybindsByMod[::Legends.ID].rawget("updateTooltip").getKeyCombinations() + "\" key to show the " + (::Tactical.Entities.getFlags().get("JimmysTooltips_ShowExpandedDescriptions") ? "default tooltip" : "expanded effect descriptions")
         mode = "pattern"
-        en = "Press \"<::MSU.System.Keybinds.KeybindsByMod[::Legends.ID].rawget(updateTooltip).getKeyCombinations()>\" key to show the default tooltip"
-        ru = ""
-    }
-    // context: ::Legends.JimmysTooltips.modTacticalTooltip._tooltip.push().text
-    {
-        // text = "Press \"" + ::MSU.System.Keybinds.KeybindsByMod[::Legends.ID].rawget("updateTooltip").getKeyCombinations() + "\" key to show the " + (::Tactical.Entities.getFlags().get("JimmysTooltips_ShowExpandedDescriptions") ? "default tooltip" : "expanded effect descriptions")
-        mode = "pattern"
-        en = "Press \"<::MSU.System.Keybinds.KeybindsByMod[::Legends.ID].rawget(updateTooltip).getKeyCombinations()>\" key to show the expanded effect descriptions"
-        ru = ""
+        en = "Press \"<key:str>\" key to show the expanded effect descriptions"
+        ru = "Нажмите '<key>', чтобы показать расширенные описания эффектов"
     }
     // FILE: mod_legends\helper\maps.nut
     // context: ::Legends.Maps.markVisited.::World.Flags.add()
@@ -18433,85 +18254,85 @@ local pairs = [
     // context: ::Legends.Effects.Immunities.IsImmuneToDamageReflection
     {
         en = "Damage Reflection"
-        ru = ""
+        ru = "Отражение урона"
     }
     // context: ::Legends.Effects.Immunities.IsImmuneToDaze
     {
         en = "Daze"
-        ru = ""
+        ru = "Выбит дух"
     }
     // context: ::Legends.Effects.Immunities.IsImmuneToFire
     {
         en = "Fire"
-        ru = ""
+        ru = "Огонь"
     }
     // context: ::Legends.Effects.Immunities.IsImmuneToHeadshots
     {
         en = "Headshots"
-        ru = ""
+        ru = "Попадания в голову"
     }
     // context: ::Legends.Effects.Immunities.IsImmuneToKnockBackAndGrab
     {
         en = "Knockback"
-        ru = ""
+        ru = "Отбрасывание"
     }
     // context: ::Legends.Effects.Immunities.IsImmuneToOverwhelm
     {
         en = "Overwhelm"
-        ru = ""
+        ru = "Подавление"
     }
     // context: ::Legends.Effects.Immunities.IsImmuneToRoot
     {
         en = "Root"
-        ru = ""
+        ru = "Корни"
     }
     // context: ::Legends.Effects.Immunities.IsImmuneToRotation
     {
         en = "Rotation"
-        ru = ""
+        ru = "Перестановка"
     }
     // context: ::Legends.Effects.Immunities.IsImmuneToStun
     {
         en = "Stun"
-        ru = ""
+        ru = "Оглушение"
     }
     // context: ::Legends.Effects.Immunities.IsImmuneToSurrounding
     {
         en = "Surrounding"
-        ru = ""
+        ru = "Окружение"
     }
     // context: ::Legends.Effects.Immunities.IsImmuneToTaunt
     {
         en = "Taunt"
-        ru = ""
+        ru = "Провокация"
     }
     // FILE: mod_legends\helper\skills\profession_branches.nut
     // context: ::Legends.Professions.Branches.getTooltip.ret.push().text
     {
         en = "Only some backgrounds can learn this"
-        ru = ""
+        ru = "Это могут изучить только некоторые предыстории"
     }
     // context: ::Legends.Professions.Branches.getTooltip.ret.push().text
     {
         // text = "Leads to " + this.getNames(next, " and ")
         mode = "pattern"
-        en = "Leads to <this.getNames(next,  and )>"
-        ru = ""
+        en = "Leads to <next:str>"
+        ru = "Ведёт к <next>"
     }
     // context: ::Legends.Professions.Branches.getTooltip.ret.push().text
     {
         // text = "Locked until " + this.getNames(requires, " or ") + " is learned"
         mode = "pattern"
-        en = "Locked until <this.getNames(requires,  or )> is learned"
-        ru = ""
+        en = "Locked until <requires:str> is learned"
+        ru = "Заблокировано, пока не изучено: <requires>"
     }
     // FILE: mod_legends\helper\skills\professions.nut
     // context: ::Legends.Professions.onAnimalDowned.::Tactical.EventLog.log()
     {
         // ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(_animal) + " is down, but will live");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(_animal)> is down, but will live"
-        ru = ""
+        en = "<animal:str_tag> is down, but will live"
+        ru = "<animal> лежит, но выживет"
     }
     // FILE: mod_legends\hooks\ai\tactical\behaviors\ai_engage_melee.nut
     // context: ai_engage_melee.o.onEvaluate.::logDebug()
@@ -18534,40 +18355,31 @@ local pairs = [
     // context: conquer_order.o.onExecute._entity.setOrders()
     {
         en = "Conquering"
-        ru = ""
+        ru = "Завоёвывает"
     }
     // context: conquer_order.o.onExecute.news.set()
-    {
-        en = "Conqueror"
-        ru = ""
-    }
+    // en = "Conqueror"  // ключ поля новости
     // context: conquer_order.o.onExecute.news.set()
-    {
-        en = "Defeated"
-        ru = ""
-    }
+    // en = "Defeated"  // ключ поля новости
     // context: conquer_order.o.onExecute.news.set()
-    {
-        en = "City"
-        ru = ""
-    }
+    // en = "City"  // ключ поля новости
     // FILE: mod_legends\hooks\ai\world\orders\destroy_order.nut
     // context: destroy_order.o.onExecute._entity.setOrders()
     {
         en = "Destroying"
-        ru = ""
+        ru = "Разрушает"
     }
     // FILE: mod_legends\hooks\ai\world\orders\patrol_order.nut
     // context: patrol_order.o.onExecute._entity.setOrders()
     {
         en = "Patrolling"
-        ru = ""
+        ru = "Патрулирует"
     }
     // FILE: mod_legends\hooks\ai\world\orders\raid_order.nut
     // context: raid_order.o.onExecute._entity.setOrders()
     {
         en = "Raiding"
-        ru = ""
+        ru = "Совершает налёт"
     }
     // FILE: mod_legends\hooks\ambitions\ambition.nut
     // context: ambition.o.buildText.vars
@@ -48295,25 +48107,22 @@ local pairs = [
     {
         // text = "Requires a " + tooltip[0].text.slice(tooltip[0].text.find("Background:") + 12) + " to craft."
         mode = "pattern"
-        en = "Requires a <tooltip[0].text.slice(tooltip[0].text.find(Background:) + 12)> to craft."
-        ru = ""
+        en = "Requires a <background:str> to craft."
+        ru = "Для создания требуется предыстория: <background>."
     }
     // context: blueprint.o.craft.updateAchievement()
-    {
-        en = "IMadeThis"
-        ru = ""
-    }
+    // en = "IMadeThis"  // ID достижения
     // FILE: mod_legends\hooks\crafting\blueprints\lindwurm_shield_blueprint.nut
     // context: lindwurm_shield_blueprint.o.create.m.PreviewCraftable.m.Name
     {
         en = "Lindwurm Shield"
-        ru = ""
+        ru = "Щит линдвурма"
     }
     // FILE: mod_legends\hooks\crafting\crafting_manager.nut
     // context: crafting_manager.o.m.Filters
     {
         en = "All"
-        ru = ""
+        ru = "Все"
     }
     // FILE: mod_legends\hooks\entity\tactical\actor.nut
     // context: actor.o.resetPerks.logDebug()
@@ -55813,7 +55622,7 @@ local pairs = [
     // context: worldmap_generator.o.buildSettlements.::LoadingScreen.updateProgress()
     {
         en = "Building Settlements ..."
-        ru = ""
+        ru = "Строительство поселений ..."
     }
     // FILE: mod_legends\hooks\retinue\followers\agent_follower.nut
     // context: agent_follower.o.create.m.Name
@@ -68434,449 +68243,443 @@ local pairs = [
     {
         // entity.Text += entity.Count + "x " + (!actor.m.IsGeneratingKillName ? ::Legends.DefsHelpers.tokenizeConst(type).reduce(@(p, c)(p + " " + c)) : actor.getName());
         mode = "pattern"
-        en = "<entity.Count>x "
-        ru = ""
+        en = "<count:int>x "
+        ru = "<count>x "
     }
     // context: arena_event.o.giveTournamentPrize._list.push().text
     {
         // text = "As champion of the tournament you gain " + ::Const.Strings.getArticle(item.getName()) + item.makeName()
         mode = "pattern"
-        en = "As champion of the tournament you gain <::Const.Strings.getArticle(item.getName()) + item.makeName()>"
-        ru = ""
+        en = "As champion of the tournament you gain <article:word> <prize:str>"
+        ru = "Как чемпион турнира, вы получаете <prize>"
     }
     // context: arena_event.o.getPromotions.prefix
     {
         // local prefix = bro.getName() + " is now";
         mode = "pattern"
-        en = "<bro.getName()> is now"
-        ru = ""
+        en = "<bro:str> is now"
+        ru = "<bro> теперь"
     }
     // FILE: mod_legends\patch\bdplus\arena_compositions.nut
     // context: addEntityType()
-    {
-        en = "webknecht"
-        ru = ""
-    }
+    // en = "webknecht"  // имя файла иконки ui/arena/webknecht.png
     // context: addEntityType()
-    {
-        en = "stollwurm"
-        ru = ""
-    }
+    // en = "stollwurm"  // имя файла иконки ui/arena/stollwurm.png
     // context: ::BDP.Arena.CompositionNames.Barbarians
     {
         en = "Northmen"
-        ru = ""
+        ru = "Северяне"
     }
     // context: ::BDP.Arena.CompositionNames.Barbarians
     {
         en = "Reavers"
-        ru = ""
+        ru = "Разорители"
     }
     // context: ::BDP.Arena.CompositionNames.Barbarians
     {
         en = "Raiders"
-        ru = ""
+        ru = "Налётчики"
     }
     // context: ::BDP.Arena.CompositionNames.Barbarians
     {
         en = "Savages"
-        ru = ""
+        ru = "Дикари"
     }
     // context: ::BDP.Arena.CompositionNames.Barbarians
     {
         en = "Clansmen"
-        ru = ""
+        ru = "Соплеменники"
     }
     // context: ::BDP.Arena.CompositionNames.Orcs
     {
         en = "Brutes"
-        ru = ""
+        ru = "Громилы"
     }
     // context: ::BDP.Arena.CompositionNames.Orcs
     {
         en = "Marauders"
-        ru = ""
+        ru = "Мародёры"
     }
     // context: ::BDP.Arena.CompositionNames.SkinGhouls
     {
         en = "Pale Devourers"
-        ru = ""
+        ru = "Бледные пожиратели"
     }
     // context: ::BDP.Arena.CompositionNames.SkinGhouls
     {
         en = "Skin Eaters"
-        ru = ""
+        ru = "Пожиратели кожи"
     }
     // context: ::BDP.Arena.CompositionNames.SkinGhouls
     {
         en = "Flayed Ones"
-        ru = ""
+        ru = "Свежёванные"
     }
     // context: ::BDP.Arena.CompositionNames.Basilisks
     {
         en = "Great Fowl"
-        ru = ""
+        ru = "Великие птицы"
     }
     // context: ::BDP.Arena.CompositionNames.Basilisks
     {
         en = "Cockatrices"
-        ru = ""
+        ru = "Кокатрисы"
     }
     // context: ::BDP.Arena.CompositionNames.Basilisks
     {
         en = "Big Cocks"
-        ru = ""
+        ru = "Большие петухи"
     }
     // context: ::BDP.Arena.CompositionNames.WhiteDirewolf
     {
         en = "Wolf Kings"
-        ru = ""
+        ru = "Короли волков"
     }
     // context: ::BDP.Arena.CompositionNames.WhiteDirewolf
     {
         en = "Pale Hunters"
-        ru = ""
+        ru = "Бледные охотники"
     }
     // context: ::BDP.Arena.CompositionNames.WhiteDirewolf
     {
         en = "Winter Wolves"
-        ru = ""
+        ru = "Зимние волки"
     }
     // context: ::BDP.Arena.CompositionNames.RedbackSpider
     {
         en = "Broodmothers"
-        ru = ""
+        ru = "Паучихи-матки"
     }
     // context: ::BDP.Arena.CompositionNames.RedbackSpider
     {
         en = "Red Widows"
-        ru = ""
+        ru = "Красные вдовы"
     }
     // context: ::BDP.Arena.CompositionNames.RedbackSpider
     {
         en = "Crimson Weavers"
-        ru = ""
+        ru = "Багровые ткачи"
     }
     // context: ::BDP.Arena.CompositionNames.RockUnhold
     {
         en = "Stone Giants"
-        ru = ""
+        ru = "Гиганты камня"
     }
     // context: ::BDP.Arena.CompositionNames.RockUnhold
     {
         en = "Mountain Trolls"
-        ru = ""
+        ru = "Горные тролли"
     }
     // context: ::BDP.Arena.CompositionNames.RockUnhold
     {
         en = "Living Boulders"
-        ru = ""
+        ru = "Живые валуны"
     }
     // context: ::BDP.Arena.CompositionNames.Stollwurm
     {
         en = "Tunnel Wurm"
-        ru = ""
+        ru = "Тоннельный червь"
     }
     // context: ::BDP.Arena.CompositionNames.Stollwurm
     {
         en = "Elder Wurm"
-        ru = ""
+        ru = "Древний червь"
     }
     // context: ::BDP.Arena.CompositionNames.Stollwurm
     {
         en = "Mountain Dragon"
-        ru = ""
+        ru = "Горный дракон"
     }
     // context: ::BDP.Arena.CompositionTitles.Barbarians
     {
         en = "the Frozen North"
-        ru = ""
+        ru = "Ледяного Севера"
     }
     // context: ::BDP.Arena.CompositionTitles.Barbarians
     {
         en = "the Northern Wastes"
-        ru = ""
+        ru = "Северных пустошей"
     }
     // context: ::BDP.Arena.CompositionTitles.Barbarians
     {
         en = "the White Wastes"
-        ru = ""
+        ru = "Белых пустошей"
     }
     // context: ::BDP.Arena.CompositionTitles.Barbarians
     {
         en = "the Endless Snows"
-        ru = ""
+        ru = "Бесконечных снегов"
     }
     // context: ::BDP.Arena.CompositionTitles.Barbarians
     {
         en = "the Frozen Coast"
-        ru = ""
+        ru = "Мёрзлого побережья"
     }
     // context: ::BDP.Arena.CompositionTitles.Barbarians
     {
         en = "the Ancestors' Halls"
-        ru = ""
+        ru = "Чертогов предков"
     }
     // context: ::BDP.Arena.CompositionTitles.Orcs
     {
         en = "the Green Tide"
-        ru = ""
+        ru = "Зелёного прилива"
     }
     // context: ::BDP.Arena.CompositionTitles.Orcs
     {
         en = "the Broken Steppe"
-        ru = ""
+        ru = "Разбитой степи"
     }
     // context: ::BDP.Arena.CompositionTitles.Orcs
     {
         en = "the Bone Camps"
-        ru = ""
+        ru = "Костяных лагерей"
     }
     // context: ::BDP.Arena.CompositionTitles.Orcs
     {
         en = "the Burning Plains"
-        ru = ""
+        ru = "Пылающих равнин"
     }
     // context: ::BDP.Arena.CompositionTitles.Orcs
     {
         en = "the Trampled Lands"
-        ru = ""
+        ru = "Растоптанных земель"
     }
     // context: ::BDP.Arena.CompositionTitles.Basilisks
     {
         en = "the Roost"
-        ru = ""
+        ru = "Насеста"
     }
     // context: ::BDP.Arena.CompositionTitles.Basilisks
     {
         en = "the Bone Nest"
-        ru = ""
+        ru = "Костяного гнезда"
     }
     // context: ::BDP.Arena.CompositionTitles.Basilisks
     {
         en = "the Crowing Cliffs"
-        ru = ""
+        ru = "Каркающих утёсов"
     }
     // context: ::BDP.Arena.CompositionTitles.Basilisks
     {
         en = "the Feathered Hollow"
-        ru = ""
+        ru = "Пернатой лощины"
     }
     // FILE: mod_legends\patch\bdplus\backgrounds\bdp_background_defs.nut
     // context: backgrounds
     {
         en = "Crownling"
-        ru = ""
+        ru = "Кроновец"
     }
     // context: backgrounds
     {
         en = "Sellsword"
-        ru = ""
+        ru = "Наёмник"
     }
     // context: backgrounds
     {
         en = "Priest"
-        ru = ""
+        ru = "Священник"
     }
     // context: backgrounds
     {
         en = "Indemnifier"
-        ru = ""
+        ru = "Кабальник"
     }
     // context: backgrounds
     {
         en = "Graverobber"
-        ru = ""
+        ru = "Грабитель могил"
     }
     // FILE: mod_legends\patch\bdplus\backgrounds\crownling_background.nut
     // context: crownling_background.o.onBuildDescription
     {
         en = "{Uncommon in the south, %name% is a Crownling, a sword for hire. | Though not as common than their northern counterparts, the Crownlings of the south are no less eager for combat if the coin is right. %name% is one such mercenary. | %name% was once a dockworker, until one day he got into a fight with a Crownling and killed the man. The mercenary's captain hired him on the spot, and he's risen through death ever since. | Always drawing the wrong kind of attention to himself, %name% joined a passing Crownling band to avoid being branded indebted. | %name% is a consummate Crownling, a cutthroat killer ready to ply his trade for coin. | Crownlings are often looked down upon in the south, viewed as just another kind of slave, shackled by the pursuit of gold. %name%'s own trail of blood and coin as a mercenary suggests he doesn't particularly care. | A former gladiator, %name% turned to mercenary work when he realized his career in the arena would be short. His long stint as a Crownling has proven much more successful and no less bloody. | Though often shunned in the south, Crownlings like %name% never go long without work.} {An expert with weapons both exotic and common, his skills have been tested by battle over and over again. | The man boasts he once negotiated a contract over breakfast, slaughtered per its terms before lunch, and used his pay to buy dinner. | Absentmindedly tending this piece of gear and that, he carries himself with the practiced efficiency of a seasoned warrior. | Though he claims to have an affinity for firearms and other exotic weapons, he's clearly no stranger to the shieldwall, either. | With practiced ease, the man recites how many men he's killed in the past month. He says he doesn't keep track of beasts. | From guarding caravans to manhunts to fighting professional soldiers, the man has seen it all.} {A loner at heart, %name% mostly keeps to himself but will occasionally share a tale from this campaign or that. | %name% keeps his own company in camp, having seen too many in his trade die already to grow attached. | %name% has seen bloody carnage and wanton destruction that would scar most men, but to him are just another day on the job. | While the prospect of combat brings out despair in some, it seems to be the only thing that elicits cheer from %name%. | Some passersby whisper that %name% is ensorcelled by an ifrit, and now carries their bloodlust in his heart. A raised eyebrow sends them scuttling off in fear.} {Murmuring some aphorism about the Gilder's gleam, he claps his hands together and inquires about pay. | He gives an easy smile with no emotion behind it, and sits down to discuss contract terms. | With the slightest of nods, he agrees to sign off if the pay is acceptable. | Though he claims he follows the Gilder's will, you know he'll tread any trail as long as it's paved with gold. | With a quick flourish of his weapon and a quicker prayer, he says he'll offer you a fair rate if you wish to hire him on.}"
-        ru = ""
+        ru = "{Нечасто на юге встретишь кроновца, и %name% — как раз такой наёмный меч. | Хотя южные кроновцы встречаются не так часто, как их северные собратья, они не меньше рвутся в бой, если звенит подходящая монета. %name% — как раз такой наёмник. | Когда-то %name% был докером, пока однажды не сцепился с кроновцем и не убил того. Капитан наёмного отряда тут же взял его к себе, и с тех пор он поднимается по трупам. | Вечно привлекая к себе не то внимание, %name% примкнул к проходившей мимо ватаге кроновцев, чтобы его не записали в должники. | %name% — истинный кроновец, беспощадный убийца, готовый промышлять своим ремеслом за монету. | На юге на кроновцев часто смотрят свысока, видя в них ещё одну разновидность рабов, прикованных к погоне за золотом. Но кровавый и денежный след, который %name% оставил как наёмник, говорит, что ему на это наплевать. | Некогда гладиатор, %name% перешёл в наёмники, поняв, что карьера на арене будет недолгой. Долгая служба кроновцем оказалась куда успешнее — и не менее кровавой. | Хотя на юге кроновцев часто чураются, такие, как %name%, без работы долго не остаются.} {Знаток как диковинного, так и обычного оружия, он снова и снова проверял своё мастерство в бою. | Он хвастается, что однажды обговорил контракт за завтраком, к обеду перебил всех по его условиям, а на полученную плату купил себе ужин. | Рассеянно приводя в порядок то одну, то другую вещь, он держится с выученной сноровкой бывалого воина. | Хоть он и уверяет, что неравнодушен к огнестрельному оружию и прочим диковинам, стена щитов ему явно тоже не чужая. | С привычной лёгкостью он перечисляет, сколько людей убил за минувший месяц. Зверей, говорит, он не считает. | От охраны караванов до охоты на людей и боёв с профессиональными солдатами — он повидал всё.} {Одиночка по натуре, %name% в основном держится особняком, но иногда расскажет байку из того или иного похода. | В лагере %name% держится сам по себе: он повидал слишком много смертей в этом ремесле, чтобы к кому-то привязываться. | %name% видел кровавую резню и бессмысленное разрушение, каких хватило бы, чтобы изувечить большинство людей, но для него это лишь очередной рабочий день. | Если одних сама мысль о бое повергает в отчаяние, то %name%, кажется, веселит только она одна. | Иные прохожие шепчутся, будто %name% околдован ифритом и теперь носит его жажду крови в своём сердце. Стоит приподнять бровь — и они в страхе разбегаются.} {Пробормотав какую-то присказку о сиянии Златоликого, он хлопает в ладоши и спрашивает о плате. | Он одаряет вас лёгкой улыбкой без тени чувств и садится обсуждать условия контракта. | С едва заметным кивком он соглашается подписать договор, если плата его устроит. | Хоть он и уверяет, что следует воле Златоликого, вы знаете: он пойдёт любой тропой, лишь бы она была вымощена золотом. | Стремительным взмахом оружия и ещё более скорой молитвой он отвечает, что назовёт честную цену, если вы захотите его нанять.}"
     }
     // context: crownling_background.o.setGender.m.GoodEnding
     {
         en = "%name% the crownling eventually left the %companyname% and started her own mercenary company. Last you heard, they're so highly regarded that the viziers keep them on retainer just to ensure no northern lord gains control of their services."
-        ru = ""
+        ru = "Кроновка %name% в конце концов покинула %companyname% и основала собственную наёмную компанию. Последнее, что вы слышали, — её настолько высоко ценят, что визири держат её на содержании лишь для того, чтобы услугами компании не завладел какой-нибудь северный лорд."
     }
     // context: crownling_background.o.setGender.m.BadEnding
     {
         en = "%name% the crownling left the %companyname% and started her own competing company. The venture was cut short when a vizier decided the woman had a poor attitude and ordered them slain on the spot. She made it palace gates before a conscript ran her through."
-        ru = ""
+        ru = "Кроновка %name% покинула %companyname% и основала собственную конкурирующую компанию. Начинание оборвалось, когда один визирь решил, что у женщины скверный нрав, и велел прикончить их на месте. Она успела добраться до дворцовых ворот, прежде чем какой-то призывник пронзил её насквозь."
     }
     // FILE: mod_legends\patch\bdplus\backgrounds\indemnifier_background.nut
     // context: indemnifier_background.o.onBuildDescription
     {
         en = "{As with many indemnifiers, %name% was taken at a young age and raised in a barracks with similarly brawny captives. | %name% is an indemnifier, a slave that has repaid their debt to the Gilder and is granted special privileges and combat training in return. | Once an indebted forced to fight in a gladiatorial pit, a wealthy patron saw %name%'s skill and had the man sent to the indemnifier barracks. | Indemnifiers are slave-knights used as bodyguards, soldiers, and civil servants. %name% is one such man. | For years, %name% toiled in the fields as an indebted. Then a passing vizier took notice of him, and for years more he trained in the barracks as an indemnifier. | %name%'s scarred body cuts an imposing figure, standing taller and wider than most men you've met. Such is the stock of prisoners that are molded into indemnifiers.} {While the man was paid wages and enjoyed a freedom out of reach for slaves and citizens alike, it was pride and esprit de corps that kept him content in his duties. | The man is wholly unlike the typical slaves of the south, bearing the discipline of a drill sergeant, the faith of a priest, and the composure of a statue. | As with most indemnifiers, the man holds no grudges about his imprisonment, instead embracing his role as an executor of the Gilder's will. | He holds a book of scriptures in one hand and a weapon in the other. Both are heavily worn from use. | Clad in heavy armor and shielded by his faith in the Gilder, you've seen fortresses less sturdy than the man before you. | At first embittered by his cruel fate, eventually the man embraced his new role and pursued his duties with an almost unnerving devotion.} {After years of service, some unknown circumstance forced %name% to leave his cohort. He refuses to elaborate on the matter. | As part of his duties, %name% served as a fire fighter. When a city district was set ablaze in the hedonistic carousal of a careless vizier, his entire cohort resigned in disgust. None dared stop them. | While policing the streets, he cut off the hand of a thief who stole from a petitioner. The thief turned out to be the son of a vizier, and the scandal saw %name% quietly expelled from his cohort's ranks. He doesn't seem to mind, affirmed in the justice of his actions. | One day, his patron was caught in a scandal and made indebted. While most of the estate was confiscated, the retainers were turned loose, and %name% found himself with none to command his loyalty. | He and the others in his cohort were sent to fight a hopeless battle, and %name% was the only survivor. Abandoned by the officer he fought under, the man wandered the deserts for a time before ending up here. He's surprisingly circumspect about the situation. | %name%'s cohort found their patron guilty of heresy and summarily executed him. His successor decided it prudent to simply discharge them without further punishment.} {With no where else to go, he now finds himself in the company of Crownlings and scapegraces. Perhaps this, too, is part of the Gilded path? | While it's unusual to find an indemnifier open to sellswording, any band of fighters would benefit from his skill. | Ready for a career change, the indemnifier now seeks the company of mercenaries, though you suspect he's more interested in testing his loyalty to the Gilder than finding a new regent on the face of a coin. | The indemnifier approaches you with slow, deliberate movements and introduces himself in a steady voice. This act is enough to send the other men nearby fleeing in panic. Hmm. | Seeking new avenues for battles that shall bring glory to his god's name, the indemnifier now finds himself in the company of mercenaries. | Eager to get back to work, the man introduces himself and enthusiastically shakes your hand. Ow.}"
-        ru = ""
+        ru = "{Как и многих кабальников, %name% забрали в юном возрасте и вырастили в казарме среди таких же дюжих пленников. | %name% — кабальник, раб, который выплатил свой долг Златоликому и в награду получил особые привилегии и боевую выучку. | Некогда должник, вынужденный драться в гладиаторской яме, %name% привлёк своим умением взгляд богатого покровителя, и тот велел отправить его в казармы кабальников. | Кабальники — это рабы-рыцари, которых используют как телохранителей, солдат и чиновников. %name% — как раз такой человек. | Долгие годы %name% гнул спину на полях в должниках. Потом проезжавший мимо визирь обратил на него внимание, и ещё годы он обучался в казармах на кабальника. | Изувеченное шрамами тело %name% выглядит внушительно: он выше и шире в плечах, чем большинство встреченных вами мужчин. Уж из таких-то пленников и лепят кабальников.} {Хотя ему платили жалованье и он пользовался свободой, недоступной ни рабам, ни свободным горожанам, довольство в службе ему давали гордость и чувство товарищества. | Этот человек совсем не похож на типичных южных рабов: в нём дисциплина сержанта-муштровщика, вера священника и невозмутимость статуи. | Как и большинство кабальников, он не держит зла за своё заточение, а наоборот, с готовностью принял роль исполнителя воли Златоликого. | В одной руке он держит книгу писаний, в другой — оружие. И то и другое изрядно потрёпано от частого употребления. | Облачённый в тяжёлый доспех и укрытый верой в Златоликого, он стоит перед вами — а ведь вы видели крепости и похилее. | Поначалу озлобленный своей жестокой судьбой, со временем он принял новую роль и исполнял обязанности с почти пугающим рвением.} {После долгих лет службы какое-то неведомое обстоятельство вынудило %name% покинуть свою когорту. Он отказывается вдаваться в подробности. | В числе своих обязанностей %name% служил пожарным. Когда городской квартал вспыхнул из-за беспутной пирушки нерадивого визиря, вся его когорта в отвращении подала в отставку. Никто не посмел их остановить. | Патрулируя улицы, он отсёк руку вору, обокравшему просителя. Вор оказался сыном визиря, и из-за скандала %name% тихо изгнали из рядов когорты. Он, кажется, ничуть не жалеет об этом, лишь укрепившись в справедливости своего поступка. | Однажды его покровителя уличили в скандале и обратили в должники. Большую часть владений конфисковали, а челядь отпустили на все четыре стороны, и %name% остался без того, кому мог бы хранить верность. | Его и остальных из когорты отправили в безнадёжный бой, и %name% уцелел один. Брошенный офицером, под началом которого сражался, он какое-то время скитался по пустыням, прежде чем очутился здесь. Об этом он говорит на удивление осторожно. | Когорта %name% признала своего покровителя виновным в ереси и тут же казнила его. Его преемник счёл благоразумным просто распустить когорту, не подвергая её дальнейшим карам.} {Идти ему больше некуда, и вот он уже среди кроновцев и проходимцев. Быть может, это тоже часть Золочёного пути? | И хотя кабальник, готовый пойти в наёмники, — редкость, любая ватага бойцов только выиграет от его умений. | Готовый сменить поприще, кабальник ныне ищет общества наёмников, хотя, подозреваете вы, ему важнее испытать свою верность Златоликому, чем найти нового господина с ликом на монете. | Кабальник приближается к вам медленно, размеренно и представляется ровным голосом. Одного этого хватает, чтобы остальные мужчины поблизости в панике бросились прочь. Хм. | В поисках новых путей для битв, что принесут славу имени его бога, кабальник ныне оказывается в обществе наёмников. | Сгорая от желания вернуться к делу, он представляется и восторженно трясёт вашу руку. Ай.}"
     }
     // context: indemnifier_background.o.setGender.m.BackgroundDescription
     {
         en = "Indemnifiers are proud, highly disciplined women, all too familiar with the rigors of combat and physical labor."
-        ru = ""
+        ru = "Кабальницы — гордые, сурово дисциплинированные женщины, сполна знакомые с тяготами боя и тяжёлого труда."
     }
     // context: indemnifier_background.o.setGender.m.GoodEnding
     {
         en = "%name% the indemnifier eventually left the company, claiming the Gilder's will obligated her presence elsewhere. Last you heard, the knightly slave had returned to the south and remains there to this day, serving as a general for one of the city-state armies. Supposedly her authority on martial matters rivals that of the viziers, and on religious matters, that of the high priests."
-        ru = ""
+        ru = "Кабальница %name% в конце концов покинула отряд, заявив, что воля Златоликого велит ей быть в другом месте. Последнее, что вы слышали, — рабыня-рыцарь вернулась на юг и по сей день остаётся там, служа генералом в армии одного из городов-государств. Говорят, её авторитет в ратных делах не уступает авторитету визирей, а в делах веры — авторитету верховных священников."
     }
     // context: indemnifier_background.o.setGender.m.BadEnding
     {
         en = "%name% the indemnifier eventually left the company, claiming the Gilder's will obligated her presence elsewhere. Not long after, she ran afoul a group of manhunters who mistook her for an escaped slave. She willingly gave herself up, believing the courts of the south would clear up the misunderstanding, but she was sent to labor camp with other indebted without ever setting foot in the city. Last you heard, she was lynched by her fellow slaves when she tried to dissuade them from uprising."
-        ru = ""
+        ru = "Кабальница %name% в конце концов покинула отряд, заявив, что воля Златоликого велит ей быть в другом месте. Вскоре она нарвалась на отряд охотников за головами, которые приняли её за беглую рабыню. Она добровольно сдалась, полагая, что южные суды разберутся и рассеют недоразумение, но её, так и не дав ступить в город, отправили в трудовой лагерь к другим должникам. Последнее, что вы слышали, — свои же рабы линчевали её, когда она пыталась отговорить их от восстания."
     }
     // FILE: mod_legends\patch\bdplus\backgrounds\treasure_hunter_background.nut
     // context: treasure_hunter_background.o.onBuildDescription
     {
         en = "{In %their% youth, %name% distracted %themselves% from ever-present hunger with wonderous tales the nomads weaved of great treasures lost in the desert sands. As an adult, %they% distracts %themselves% by chasing those treasures. | A treasure hunter, %name% has never stayed in one place for too long, always chasing after the next rumor or folktale in search of riches. | Legends speak of a great many artifacts and relics lost to the wilderness. To some these are mere fanciful myths, but to treasure hunters like %name% they're a clue to the next payday. | As a %child%, %name% was warned of the many dangers within lost vaults and ancient crypts. As a %person%, %they%'s far more afraid of starvation, and so %they% ventures off in search of unclaimed treasures. | %name% is a treasure hunter, one of the many adventurous spirits that raom the sands in search of treasure and lost riches.} {%They% was always a self-assured loner, taking both danger and reward solely upon %their% own shoulders. %Their% most recent tomb expedition changed %their% mind, though %they% won't elaborate on what %they% saw down there. | %They% was not alone in these pursuits, however, and developed a particularly bitter rivalry with a nomad tribe. After barely escaping an ambush they set for %them%, %they%'s started to consider other careers. | One day %they% discovered a tomb and full of untold riches. The next day, %they% discovered it was that of the vizier's ancestor. The day after that, %they% discovered wealth means little if you can't carry it with you on the road. | %Their% bronze skin, silver tongue, and golden jewelry made %them% popular with the ladies. A little too popular, perhaps, as attention from a concubine in the vizier's harem now has %them% on the run. | One day %they% discovered what seemed to be a whole city-state lost in the sands. Exploring the place, %they% learned a terrible truth and decided it was time to leave the South. %They% refuses to share more.} {While unaccustomed to wielding a blade, %name% has faced plenty of danger before and can hold %their% ground in a shieldline. Probably. | Seeking protection in the company of hardened warriors, %name% now hopes to join a mercenary company. | Deciding that the ruins of yore hold too many dangers for one %person% alone to face, %name% now seeks %their% fortune as a crownling. | Though adorned in golden baubles and jeweled accessories, %name%'s dusty boots and tattered cloak show %their% true nature. Perhaps the life of a sellsword would suit %them%? | Wondering if %they% shouldn't seek the gold of the living rather than the dead, %name% now finds %themselves% considering life as a crownling.}"
-        ru = ""
+        ru = "{В юности %name% отвлекался от вечного голода чудесными историями кочевников о великих сокровищах, затерянных в песках пустыни. Став взрослым, он отвлекается от мыслей о голоде погоней за этими сокровищами. | Искатель сокровищ, %name% никогда подолгу не засиживается на одном месте и вечно гонится за очередным слухом или байкой в поисках богатства. | Легенды говорят о множестве артефактов и реликвий, затерянных в глуши. Для одних это лишь пустые выдумки, но для таких искателей сокровищ, как %name%, — подсказка, где ждёт следующая звонкая монета. | В детстве %name% предупреждали о множестве опасностей, таящихся в забытых хранилищах и древних склепах. Став взрослым, он куда сильнее боится голодной смерти и потому отправляется на поиски никому не принадлежащих сокровищ. | %name% — искатель сокровищ, один из многих искателей приключений, что рыщут по пескам в поисках богатства и затерянных сокровищ.} {Он всегда был самоуверенным одиночкой и привык взваливать и опасность, и награду только на собственные плечи. Последняя вылазка в гробницу заставила его передумать, но о том, что он там увидел, он не распространяется. | Впрочем, занимался он этим не в одиночку и нажил себе особенно горькую вражду с одним кочевым племенем. Едва вырвавшись из устроенной для него засады, он начал подумывать о другом ремесле. | Однажды он нашёл гробницу, полную несметных сокровищ. На следующий день выяснилось, что это усыпальница предка самого визиря. Ещё через день он понял, что богатство мало что значит, если его нельзя унести с собой в дорогу. | Его бронзовая кожа, серебряный язык и золотые украшения сделали его любимцем женщин. Пожалуй, даже слишком любимцем: внимание наложницы из гарема визиря теперь заставляет его бежать без оглядки. | Однажды ему попался целый город-государство, будто бы поглощённый песками. Исследуя его, он узнал страшную правду и решил, что пора покинуть юг. Больше он об этом не рассказывает.} {Хотя %name% и не привык держать в руках клинок, опасностей на его долю выпадало немало, и в стене щитов он, пожалуй, устоит. Наверное. | Ища защиты среди закалённых воинов, %name% теперь надеется вступить в наёмный отряд. | Рассудив, что руины былых времён таят слишком много опасностей для одного человека, %name% теперь ищет свою удачу в рядах Кроновцев. | Хотя %name% и увешан золотыми побрякушками и самоцветными украшениями, пыльные сапоги и рваный плащ выдают его истинную суть. Быть может, жизнь наёмника пришлась бы ему по вкусу? | Задумываясь, не стоит ли искать золото живых, а не мёртвых, %name% теперь примеряет жизнь Кроновца.}"
     }
     // context: treasure_hunter_background.o.setGender.m.GoodEnding
     {
         en = "You weren't sure how a woman like %name% would fare as a mercenary, with her head more full of fantasies about lost riches than aptitude for combat. The treasure hunter surprised you, though, seeming to have found a different sort of wealth in claiming glory alongside the %companyname%. From what you hear she's decided to forge a name for herself such that her own equipment will be regarded the sort of legendary treasure she once sought."
-        ru = ""
+        ru = "Вы не были уверены, как такая женщина, как %name%, справится с ремеслом наёмника: в голове у неё было куда больше фантазий о затерянных богатствах, чем сноровки в бою. Но искательница сокровищ вас удивила: похоже, она обрела иного рода богатство, стяжав славу вместе с %companyname%. Судя по слухам, она решила сделать себе имя, чтобы собственное снаряжение однажды сочли той самой легендарной добычей, которую она когда-то искала."
     }
     // context: treasure_hunter_background.o.setGender.m.BadEnding
     {
         en = "For all the romanticism of delving into the ruins of old and coming out with ancient riches, the fact of the matter is that most expeditions for lost wealth turn up nothing at all, and most treasure hunters are one bad haul away from becoming brigands. Unfortunately, %name% was no exception. With the %companyname% falling on hard times and the treasure hunter having failed to secure riches now in two professions, the wpman left the company and turned to raiding merchants on the road. Last you heard, she's on the run after a caravan guard cut off her hand."
-        ru = ""
+        ru = "Как бы романтично ни звучали рассказы о вылазках в древние руины и добытых там сокровищах, на деле большинство поисков затерянных богатств не приносят ничего, а большинство искателей сокровищ отделяет от разбойников лишь одна неудачная добыча. Увы, %name% не стала исключением. Когда дела %companyname% пошатнулись, а искательница сокровищ не добыла богатства уже во второй профессии, она покинула отряд и принялась грабить купцов на дорогах. Последнее, что вы слышали, — она в бегах, и один из охранников каравана отсёк ей руку."
     }
     // FILE: mod_legends\patch\bdplus\bdp_spawnlist.nut
     // context: ::Const.World.Spawn.Crownlings.Name
     {
         en = "Crownlings"
-        ru = ""
+        ru = "Кроновцы"
     }
     // FILE: mod_legends\patch\offplus\events\events\offp_anatomist_vs_oathtaker_event.nut
     // context: offp_anatomist_vs_oathtaker_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_05.png[/img]{You and the company are sitting around the fire when you catch %oathtaker% the oathtaker and %anatomist% the anatomist in heated debate.%SPEECH_ON%Don't you see? In such a harsh world as this, that which is without grows from within, yet also shields it from understanding. We must pursue the secrets inside that we may improve our fragile shells.%SPEECH_OFF%The oathtaker shakes " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "their") + " head.%SPEECH_ON%These experiments of yours only serve to rob the dead of their repose. 'Tis the pathway to necromancy and villainy, my friend, not self-betterment. Only the Oaths can offer that.%SPEECH_OFF%}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_05.png[/img]{You and the company are sitting around the fire when you catch %oathtaker% the oathtaker and %anatomist% the anatomist in heated debate.%SPEECH_ON%Don't you see? In such a harsh world as this, that which is without grows from within, yet also shields it from understanding. We must pursue the secrets inside that we may improve our fragile shells.%SPEECH_OFF%The oathtaker shakes <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), their)> head.%SPEECH_ON%These experiments of yours only serve to rob the dead of their repose. 'Tis the pathway to necromancy and villainy, my friend, not self-betterment. Only the Oaths can offer that.%SPEECH_OFF%}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_05.png[/img]{You and the company are sitting around the fire when you catch %oathtaker% the oathtaker and %anatomist% the anatomist in heated debate.%SPEECH_ON%Don't you see? In such a harsh world as this, that which is without grows from within, yet also shields it from understanding. We must pursue the secrets inside that we may improve our fragile shells.%SPEECH_OFF%The oathtaker shakes <p1:word> head.%SPEECH_ON%These experiments of yours only serve to rob the dead of their repose. 'Tis the pathway to necromancy and villainy, my friend, not self-betterment. Only the Oaths can offer that.%SPEECH_OFF%}"
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Вы с отрядом сидите у костра, когда замечаете, как %oathtaker%, клятвенник, и %anatomist%, анатом, затеяли жаркий спор.%SPEECH_ON%Неужели не видишь? В мире столь суровом то, что снаружи, произрастает изнутри, но при этом и заслоняет от понимания. Мы должны постигать тайны внутри, чтобы усовершенствовать наши хрупкие оболочки.%SPEECH_OFF%Клятвенник качает головой.%SPEECH_ON%Твои опыты лишь отнимают у мёртвых заслуженный покой. Это тропа к некромантии и злодейству, друг мой, а не самосовершенствование. Лишь Клятвы способны дать это.%SPEECH_OFF%}"
     }
     // context: offp_anatomist_vs_oathtaker_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_05.png[/img]{%anatomist% sighs exasperatedly.%SPEECH_ON%Your oaths are no different from my research. You follow them to strive against the failures of your mind and body. And surely those failures exist in all of us, for was not even your own founder Anselm imperfect, and so-%SPEECH_OFF%The rest of the anatomist's rebuttal is cut short as a screeching %oathtaker% begins pummeling " + Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), "them") + " for besmirching the name of " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "their") + " cult's founder. You and the rest of the company hurry and split them up, but not before the more academic of the two has been badly beaten. You confront the oathtaker about " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "their") + " outburst, but " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "they") + " just shakes " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "their") + " head sullenly.%SPEECH_ON%I'm sorry, captain, but there are simply some evils I cannot abide. I can look the other way when the anatomist scribbles in " + Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), "their") + " notebooks or dissects corpses, but not- not that!%SPEECH_OFF%" + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "They") + " stomps off.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_05.png[/img]{%anatomist% sighs exasperatedly.%SPEECH_ON%Your oaths are no different from my research. You follow them to strive against the failures of your mind and body. And surely those failures exist in all of us, for was not even your own founder Anselm imperfect, and so-%SPEECH_OFF%The rest of the anatomist's rebuttal is cut short as a screeching %oathtaker% begins pummeling <Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), them)> for besmirching the name of <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), their)> cult's founder. You and the rest of the company hurry and split them up, but not before the more academic of the two has been badly beaten. You confront the oathtaker about <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), their)> outburst, but <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), they)> just shakes <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), their)> head sullenly.%SPEECH_ON%I'm sorry, captain, but there are simply some evils I cannot abide. I can look the other way when the anatomist scribbles in <Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), their)> notebooks or dissects corpses, but not- not that!%SPEECH_OFF%<Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), They)> stomps off.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_05.png[/img]{%anatomist% sighs exasperatedly.%SPEECH_ON%Your oaths are no different from my research. You follow them to strive against the failures of your mind and body. And surely those failures exist in all of us, for was not even your own founder Anselm imperfect, and so-%SPEECH_OFF%The rest of the anatomist's rebuttal is cut short as a screeching %oathtaker% begins pummeling <p1:word> for besmirching the name of <p2:word> cult's founder. You and the rest of the company hurry and split them up, but not before the more academic of the two has been badly beaten. You confront the oathtaker about <p3:word> outburst, but <p4:word> just shakes <p5:word> head sullenly.%SPEECH_ON%I'm sorry, captain, but there are simply some evils I cannot abide. I can look the other way when the anatomist scribbles in <p6:word> notebooks or dissects corpses, but not- not that!%SPEECH_OFF%<p7:word> stomps off.}"
+        ru = "[img]gfx/ui/events/event_05.png[/img]{%anatomist% раздражённо вздыхает.%SPEECH_ON%Твои клятвы ничем не отличаются от моих исследований. Ты следуешь им, чтобы бороться с изъянами разума и тела. И уж конечно, эти изъяны есть у всех нас — разве даже ваш собственный основатель Ансельм не был несовершенен, и вот-%SPEECH_OFF%Остаток возражений анатома обрывается: с визгом %oathtaker% набрасывается на него с кулаками за то, что тот очернил имя основателя культа Клятвенников. Вы и остальные торопливо растаскиваете их, но к тому времени более учёного из двоих уже крепко отделали. Вы требуете, чтобы клятвенник объяснил свою вспышку, но тот лишь угрюмо качает головой.%SPEECH_ON%Простите, капитан, но есть злодейства, с которыми я просто не могу смириться. Я могу отвернуться, когда анатом строчит в своих тетрадях или потрошит трупы, но не- не это!%SPEECH_OFF%Он топает прочь.}"
     }
     // context: offp_anatomist_vs_oathtaker_event.screen.start.Options[0].Text
     {
         // Options[0].Text = "What the hell, " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "person") + ".";
         mode = "pattern"
-        en = "What the hell, <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), person)>."
-        ru = ""
+        en = "What the hell, <p1:word>."
+        ru = "Какого чёрта."
     }
     // context: offp_anatomist_vs_oathtaker_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_05.png[/img]{%anatomist% wracks " + Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), "their") + " brain, trying to think of a way to get through to " + Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), "their") + " stubborn counterpart.%SPEECH_ON%Your Young Anselm established the oaths as a means for men to better themselves, correct?%SPEECH_OFF%The oathtaker nods warily, " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "their") + " fists tightening at the mention of " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "their") + " order's founder. The anatomist continues.%SPEECH_ON%What better proof could there be of man's frailty than for it to be rallied against by such a prime specimen? Consider further, then, the invalid and the infirm. They cannot practically follow your more martial oaths; but what if they could? Consider the elderly man, whom circumstance deprived knowledge of your order until late in his life; does he not deserve the chance, nay the time, to pursue the oaths as fully as any other? It is them whom my research benefits, not I.%SPEECH_OFF% The oathtaker opens " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "their") + " mouth to retort, then pauses, then opens " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "their") + " mouth again, then pauses again and frowns. Then " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "they") + " cracks a wide grin and gives the anatomist a friendly punch in the shoulder.%SPEECH_ON%I see you now to be of a firmer character than I thought, friend! Ha! Bringing the Oaths to even the elderly and crippled is truly a noble pursuit, worthy of a new title. What would befit a parchment man? Oathpreacher, perhaps? Hmm.%SPEECH_OFF%The paladin wonders off in good spirits, lost in thought. The anatomist, for " + Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), "their") + " part, winces as " + Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), "they") + " nurses a freshly bruised shoulder.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_05.png[/img]{%anatomist% wracks <Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), their)> brain, trying to think of a way to get through to <Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), their)> stubborn counterpart.%SPEECH_ON%Your Young Anselm established the oaths as a means for men to better themselves, correct?%SPEECH_OFF%The oathtaker nods warily, <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), their)> fists tightening at the mention of <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), their)> order's founder. The anatomist continues.%SPEECH_ON%What better proof could there be of man's frailty than for it to be rallied against by such a prime specimen? Consider further, then, the invalid and the infirm. They cannot practically follow your more martial oaths; but what if they could? Consider the elderly man, whom circumstance deprived knowledge of your order until late in his life; does he not deserve the chance, nay the time, to pursue the oaths as fully as any other? It is them whom my research benefits, not I.%SPEECH_OFF% The oathtaker opens <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), their)> mouth to retort, then pauses, then opens <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), their)> mouth again, then pauses again and frowns. Then <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), they)> cracks a wide grin and gives the anatomist a friendly punch in the shoulder.%SPEECH_ON%I see you now to be of a firmer character than I thought, friend! Ha! Bringing the Oaths to even the elderly and crippled is truly a noble pursuit, worthy of a new title. What would befit a parchment man? Oathpreacher, perhaps? Hmm.%SPEECH_OFF%The paladin wonders off in good spirits, lost in thought. The anatomist, for <Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), their)> part, winces as <Const.LegendMod.getPronoun(_event.m.Anatomist.getGender(), they)> nurses a freshly bruised shoulder.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_05.png[/img]{%anatomist% wracks <p1:word> brain, trying to think of a way to get through to <p2:word> stubborn counterpart.%SPEECH_ON%Your Young Anselm established the oaths as a means for men to better themselves, correct?%SPEECH_OFF%The oathtaker nods warily, <p3:word> fists tightening at the mention of <p4:word> order's founder. The anatomist continues.%SPEECH_ON%What better proof could there be of man's frailty than for it to be rallied against by such a prime specimen? Consider further, then, the invalid and the infirm. They cannot practically follow your more martial oaths; but what if they could? Consider the elderly man, whom circumstance deprived knowledge of your order until late in his life; does he not deserve the chance, nay the time, to pursue the oaths as fully as any other? It is them whom my research benefits, not I.%SPEECH_OFF% The oathtaker opens <p5:word> mouth to retort, then pauses, then opens <p6:word> mouth again, then pauses again and frowns. Then <p7:word> cracks a wide grin and gives the anatomist a friendly punch in the shoulder.%SPEECH_ON%I see you now to be of a firmer character than I thought, friend! Ha! Bringing the Oaths to even the elderly and crippled is truly a noble pursuit, worthy of a new title. What would befit a parchment man? Oathpreacher, perhaps? Hmm.%SPEECH_OFF%The paladin wonders off in good spirits, lost in thought. The anatomist, for <p8:word> part, winces as <p9:word> nurses a freshly bruised shoulder.}"
+        ru = "[img]gfx/ui/events/event_05.png[/img]{%anatomist% напрягает ум, пытаясь найти подход к упрямому оппоненту.%SPEECH_ON%Твой Юный Ансельм учредил клятвы как средство, которым человек совершенствует себя, верно?%SPEECH_OFF%Клятвенник настороженно кивает; кулаки его сжимаются при упоминании основателя ордена. Анатом продолжает.%SPEECH_ON%Какое ещё доказательство человеческой хрупкости нужно, если против неё ополчается столь выдающийся образец? Подумай дальше о калеках и немощных. Они едва ли могут следовать твоим более воинственным клятвам; но что, если бы могли? Подумай о старике, которого обстоятельства лишили знания о твоём ордене до самых преклонных лет; разве не заслуживает он шанса — мало того, времени, — идти по пути клятв так же полно, как любой другой? Именно им, а не мне, служат мои исследования.%SPEECH_OFF%Клятвенник открывает рот, чтобы возразить, затем умолкает, снова открывает рот, опять умолкает и хмурится. А потом расплывается в широкой ухмылке и по-дружески бьёт анатома в плечо.%SPEECH_ON%Теперь я вижу, что ты куда твёрже характером, чем я думал, друг! Ха! Нести Клятвы даже старикам и калекам — поистине благородное дело, достойное нового звания. Как назвать этакого книжника? Проповедник Клятв, пожалуй? Хм.%SPEECH_OFF%Паладин в добром расположении духа уходит, погружённый в раздумья. Анатом же морщится, потирая свежий ушиб на плече.}"
     }
     // context: offp_anatomist_vs_oathtaker_event.screen.start._event.m.Oathtaker.getMoodChanges()[0].Text
     {
         en = "Convinced the others in the company are pursuing the oaths in their own way"
-        ru = ""
+        ru = "Считает, что остальные в отряде следуют клятвам по-своему"
     }
     // FILE: mod_legends\patch\offplus\events\events\offp_anatomists_experimental_integrity_event.nut
     // context: offp_anatomists_experimental_integrity_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_184.png[/img]{You see %anatomist% the anatomist sitting by the campfire and decide to ask " + Const.LegendMod.getPronoun(gender, "them") + " a question you've had on your mind for some time.%SPEECH_ON%How come you never make more than one of the same potion?%SPEECH_OFF%The anatomist answers you in the same insufferable tone you might use to explain something to a young child.%SPEECH_ON%You may not understand experimental integrity, scapegrace, but be assured that I do. It would be irresponsible to begin mass production of our speculative inoculations until we've had thorough opportunity to study their effects on the test specim- er, that is to say, on the company.%SPEECH_OFF%Sure, " + Const.LegendMod.getPronoun(gender, "their") + " concern for " + Const.LegendMod.getPronoun(gender, "their") + " fellow man is overwhelming.%SPEECH_ON%Doesn't it impact the experiment if the same person gets more than one mutation?%SPEECH_OFF%" + Const.LegendMod.getPronoun(gender, "They") + " sets aside " + Const.LegendMod.getPronoun(gender, "their") + " quill, rubbing " + Const.LegendMod.getPronoun(gender, "their") + " temples in annoyance.%SPEECH_ON%I'll note that you're the one that decides who receives which treatment, captain. Regardless, the ultimate goal is for the subjects to receive all the benefits of our research, so observing how they interplay is valuable.%SPEECH_OFF%You ask the obvious followup question.%SPEECH_ON%Wouldn't it make sense to produce more than one of each potion, to study more of their interactions at once, then?%SPEECH_OFF%The " + Const.LegendMod.getPronoun(gender, "person") + " opens " + Const.LegendMod.getPronoun(gender, "their") + " mouth to speak, pauses, rubs " + Const.LegendMod.getPronoun(gender, "their") + " chin thoughtfully, then turns back to you.%SPEECH_ON%I don't tell you how to do your job, sellsword. Don't presume to tell me how to do mine.%SPEECH_OFF%With that, " + Const.LegendMod.getPronoun(gender, "they") + " resumes scribbling in " + Const.LegendMod.getPronoun(gender, "their") + " journals, crossing out several sections. Hmph.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_184.png[/img]{You see %anatomist% the anatomist sitting by the campfire and decide to ask <Const.LegendMod.getPronoun(gender, them)> a question you've had on your mind for some time.%SPEECH_ON%How come you never make more than one of the same potion?%SPEECH_OFF%The anatomist answers you in the same insufferable tone you might use to explain something to a young child.%SPEECH_ON%You may not understand experimental integrity, scapegrace, but be assured that I do. It would be irresponsible to begin mass production of our speculative inoculations until we've had thorough opportunity to study their effects on the test specim- er, that is to say, on the company.%SPEECH_OFF%Sure, <Const.LegendMod.getPronoun(gender, their)> concern for <Const.LegendMod.getPronoun(gender, their)> fellow man is overwhelming.%SPEECH_ON%Doesn't it impact the experiment if the same person gets more than one mutation?%SPEECH_OFF%<Const.LegendMod.getPronoun(gender, They)> sets aside <Const.LegendMod.getPronoun(gender, their)> quill, rubbing <Const.LegendMod.getPronoun(gender, their)> temples in annoyance.%SPEECH_ON%I'll note that you're the one that decides who receives which treatment, captain. Regardless, the ultimate goal is for the subjects to receive all the benefits of our research, so observing how they interplay is valuable.%SPEECH_OFF%You ask the obvious followup question.%SPEECH_ON%Wouldn't it make sense to produce more than one of each potion, to study more of their interactions at once, then?%SPEECH_OFF%The <Const.LegendMod.getPronoun(gender, person)> opens <Const.LegendMod.getPronoun(gender, their)> mouth to speak, pauses, rubs <Const.LegendMod.getPronoun(gender, their)> chin thoughtfully, then turns back to you.%SPEECH_ON%I don't tell you how to do your job, sellsword. Don't presume to tell me how to do mine.%SPEECH_OFF%With that, <Const.LegendMod.getPronoun(gender, they)> resumes scribbling in <Const.LegendMod.getPronoun(gender, their)> journals, crossing out several sections. Hmph.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_184.png[/img]{You see %anatomist% the anatomist sitting by the campfire and decide to ask <p1:word> a question you've had on your mind for some time.%SPEECH_ON%How come you never make more than one of the same potion?%SPEECH_OFF%The anatomist answers you in the same insufferable tone you might use to explain something to a young child.%SPEECH_ON%You may not understand experimental integrity, scapegrace, but be assured that I do. It would be irresponsible to begin mass production of our speculative inoculations until we've had thorough opportunity to study their effects on the test specim- er, that is to say, on the company.%SPEECH_OFF%Sure, <p2:word> concern for <p3:word> fellow man is overwhelming.%SPEECH_ON%Doesn't it impact the experiment if the same person gets more than one mutation?%SPEECH_OFF%<p4:word> sets aside <p5:word> quill, rubbing <p6:word> temples in annoyance.%SPEECH_ON%I'll note that you're the one that decides who receives which treatment, captain. Regardless, the ultimate goal is for the subjects to receive all the benefits of our research, so observing how they interplay is valuable.%SPEECH_OFF%You ask the obvious followup question.%SPEECH_ON%Wouldn't it make sense to produce more than one of each potion, to study more of their interactions at once, then?%SPEECH_OFF%The <p7:word> opens <p8:word> mouth to speak, pauses, rubs <p9:word> chin thoughtfully, then turns back to you.%SPEECH_ON%I don't tell you how to do your job, sellsword. Don't presume to tell me how to do mine.%SPEECH_OFF%With that, <p10:word> resumes scribbling in <p11:word> journals, crossing out several sections. Hmph.}"
+        ru = "[img]gfx/ui/events/event_184.png[/img]{Вы видите, как %anatomist%, анатом, сидит у костра, и решаете задать вопрос, который давно вертелся у вас на уме.%SPEECH_ON%Почему ты никогда не делаешь больше одного зелья одного и того же рецепта?%SPEECH_OFF%Анатом отвечает вам тем же невыносимым тоном, каким объясняют что-либо малому ребёнку.%SPEECH_ON%Возможно, ты не понимаешь, что такое чистота эксперимента, шалопай, но уж я-то понимаю. Было бы безответственно запускать массовое производство наших пробных прививок, пока мы не получили достаточно возможностей изучить их действие на испытуем- э-э, то есть на отряде.%SPEECH_OFF%Разумеется, его забота о ближнем просто безгранична.%SPEECH_ON%Разве это не влияет на эксперимент, если один и тот же человек получает несколько мутаций?%SPEECH_OFF%Он откладывает перо и раздражённо потирает виски.%SPEECH_ON%Замечу, что именно вы решаете, кто получит какую обработку, капитан. Как бы то ни было, конечная цель — чтобы подопытные получили все преимущества наших исследований, так что наблюдать за их взаимодействием полезно.%SPEECH_OFF%Вы задаёте очевидный вопрос напоследок.%SPEECH_ON%Не логичнее ли тогда делать по нескольку зелий каждого вида, чтобы изучить больше их сочетаний сразу?%SPEECH_OFF%Анатом открывает рот, чтобы ответить, медлит, задумчиво трёт подбородок, а затем снова поворачивается к вам.%SPEECH_ON%Я не указываю вам, как делать вашу работу, наёмник. Не извольте и вы указывать мне, как делать мою.%SPEECH_OFF%С этими словами он вновь принимается строчить в журналах, вычёркивая целые разделы. Хм.}"
     }
     // FILE: mod_legends\patch\offplus\events\events\offp_mutant_wants_hazard_pay_event.nut
     // context: offp_mutant_wants_hazard_pay_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_64.png[/img]{%mutant% steps into your tent and crosses " + Const.LegendMod.getPronoun(gender, "their") + " arms, " + Const.LegendMod.getPronoun(gender, "their") + " many mutations causing him to cut a figure as intimidating as it is comical. The look on " + Const.LegendMod.getPronoun(gender, "their") + " face suggests this isn't just a social visit.%SPEECH_ON%I want more.%SPEECH_OFF%You raise an eyebrow.%SPEECH_ON%Oh, come off it, captain. You know what I mean and you know I've earned it twofold. Look at me. I'm barely human anymore. No one could ask of another man what the company has asked of me, but I've done it. I've taken every one of those damned mutations, fought through the fever and the pains I never even knew the body could make, and I'm still here. Now it's the company's turn to do right by me. We both know you can't afford to lose me at this point.%SPEECH_OFF%The " + Const.LegendMod.getPronoun(gender, "person") + ", unfortunately, has a point. If " + Const.LegendMod.getPronoun(gender, "they") + " left, if would be a severe setback to the company's research, not to mention it's battle strength. You ask the " + Const.LegendMod.getPronoun(gender, "person") + " how much.%SPEECH_ON%1,000 crowns of hazard pay now, and 10 more a day going forward.%SPEECH_OFF%}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_64.png[/img]{%mutant% steps into your tent and crosses <Const.LegendMod.getPronoun(gender, their)> arms, <Const.LegendMod.getPronoun(gender, their)> many mutations causing him to cut a figure as intimidating as it is comical. The look on <Const.LegendMod.getPronoun(gender, their)> face suggests this isn't just a social visit.%SPEECH_ON%I want more.%SPEECH_OFF%You raise an eyebrow.%SPEECH_ON%Oh, come off it, captain. You know what I mean and you know I've earned it twofold. Look at me. I'm barely human anymore. No one could ask of another man what the company has asked of me, but I've done it. I've taken every one of those damned mutations, fought through the fever and the pains I never even knew the body could make, and I'm still here. Now it's the company's turn to do right by me. We both know you can't afford to lose me at this point.%SPEECH_OFF%The <Const.LegendMod.getPronoun(gender, person)>, unfortunately, has a point. If <Const.LegendMod.getPronoun(gender, they)> left, if would be a severe setback to the company's research, not to mention it's battle strength. You ask the <Const.LegendMod.getPronoun(gender, person)> how much.%SPEECH_ON%1,000 crowns of hazard pay now, and 10 more a day going forward.%SPEECH_OFF%}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_64.png[/img]{%mutant% steps into your tent and crosses <p1:word> arms, <p2:word> many mutations causing him to cut a figure as intimidating as it is comical. The look on <p3:word> face suggests this isn't just a social visit.%SPEECH_ON%I want more.%SPEECH_OFF%You raise an eyebrow.%SPEECH_ON%Oh, come off it, captain. You know what I mean and you know I've earned it twofold. Look at me. I'm barely human anymore. No one could ask of another man what the company has asked of me, but I've done it. I've taken every one of those damned mutations, fought through the fever and the pains I never even knew the body could make, and I'm still here. Now it's the company's turn to do right by me. We both know you can't afford to lose me at this point.%SPEECH_OFF%The <p4:word>, unfortunately, has a point. If <p5:word> left, if would be a severe setback to the company's research, not to mention it's battle strength. You ask the <p6:word> how much.%SPEECH_ON%1,000 crowns of hazard pay now, and 10 more a day going forward.%SPEECH_OFF%}"
+        ru = "[img]gfx/ui/events/event_64.png[/img]{%mutant% входит в ваш шатёр, скрестив руки на груди; из-за множества мутаций его фигура одновременно пугает и смешит. По выражению лица видно, что это не просто дружеский визит.%SPEECH_ON%Я хочу больше.%SPEECH_OFF%Вы приподнимаете бровь.%SPEECH_ON%Да бросьте, капитан. Вы знаете, что я имею в виду, и знаете, что я заслужил вдвойне. Посмотрите на меня. Я уже едва ли человек. Ни с кого другого нельзя было бы потребовать того, чего потребовал от меня отряд, а я это сделал. Я вынес все эти проклятые мутации, пережил лихорадку и боли, каких, я и не подозревал, тело способно рождать, и всё ещё здесь. Теперь очередь отряда рассчитаться со мной по-честному. Мы оба знаем, что сейчас вы не можете себе позволить меня потерять.%SPEECH_OFF%У него, к несчастью, есть резон. Если он уйдёт, это станет серьёзным ударом по исследованиям отряда, не говоря уже о его боевой силе. Вы спрашиваете, сколько он хочет.%SPEECH_ON%1000 крон надбавки за опасность сейчас и ещё по 10 в день впредь.%SPEECH_OFF%}"
     }
     // context: offp_mutant_wants_hazard_pay_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_64.png[/img]{You sigh and acquiesce, tossing the " + Const.LegendMod.getPronoun(gender, "person") + " a hefty pouch of gold.%SPEECH_ON%That's a lot of crowns. What exactly are you planning on even doing with it?%SPEECH_OFF%The " + Const.LegendMod.getPronoun(gender, "person") + " shrugs.%SPEECH_ON%Was thinking I might see myself to a whorehouse. You'd be surprised how much they cost when you're, well, like this.%SPEECH_OFF%" + Const.LegendMod.getPronoun(gender, "They") + " spreads " + Const.LegendMod.getPronoun(gender, "their") + " arms and motions to " + Const.LegendMod.getPronoun(gender, "their") + " bizarre assemblage.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_64.png[/img]{You sigh and acquiesce, tossing the <Const.LegendMod.getPronoun(gender, person)> a hefty pouch of gold.%SPEECH_ON%That's a lot of crowns. What exactly are you planning on even doing with it?%SPEECH_OFF%The <Const.LegendMod.getPronoun(gender, person)> shrugs.%SPEECH_ON%Was thinking I might see myself to a whorehouse. You'd be surprised how much they cost when you're, well, like this.%SPEECH_OFF%<Const.LegendMod.getPronoun(gender, They)> spreads <Const.LegendMod.getPronoun(gender, their)> arms and motions to <Const.LegendMod.getPronoun(gender, their)> bizarre assemblage.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_64.png[/img]{You sigh and acquiesce, tossing the <p1:word> a hefty pouch of gold.%SPEECH_ON%That's a lot of crowns. What exactly are you planning on even doing with it?%SPEECH_OFF%The <p2:word> shrugs.%SPEECH_ON%Was thinking I might see myself to a whorehouse. You'd be surprised how much they cost when you're, well, like this.%SPEECH_OFF%<p3:word> spreads <p4:word> arms and motions to <p5:word> bizarre assemblage.}"
+        ru = "[img]gfx/ui/events/event_64.png[/img]{Вы вздыхаете и уступаете, бросив увесистый кошель с золотом.%SPEECH_ON%Немало крон. И что именно ты собираешься с ними делать?%SPEECH_OFF%Он пожимает плечами.%SPEECH_ON%Думал, может, наведаться в бордель. Вы бы удивились, сколько это стоит, когда ты, ну, вот такой.%SPEECH_OFF%Он разводит руками, указывая на всё это диковинное собрание.}"
     }
     // context: offp_mutant_wants_hazard_pay_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_64.png[/img]{The " + Const.LegendMod.getPronoun(gender, "person") + "'s a valuable part of the company, but you can't exactly cave to " + Const.LegendMod.getPronoun(gender, "their") + " demands; if the rest of the company followed the precedent it would set, you'd be bankrupt in no time.\n\nYou tell %mutant% " + Const.LegendMod.getPronoun(gender, "they") + "'ll receive more pay when " + Const.LegendMod.getPronoun(gender, "their") + " experience demands it, not when " + Const.LegendMod.getPronoun(gender, "they") + " does. " + Const.LegendMod.getPronoun(gender, "They") + " wordlessly fumes and stomps out. You check in later and discover " + Const.LegendMod.getPronoun(gender, "their") + " tent empty, the mutated mercenary nowhere to be found.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_64.png[/img]{The <Const.LegendMod.getPronoun(gender, person)>'s a valuable part of the company, but you can't exactly cave to <Const.LegendMod.getPronoun(gender, their)> demands; if the rest of the company followed the precedent it would set, you'd be bankrupt in no time.\n\nYou tell %mutant% <Const.LegendMod.getPronoun(gender, they)>'ll receive more pay when <Const.LegendMod.getPronoun(gender, their)> experience demands it, not when <Const.LegendMod.getPronoun(gender, they)> does. <Const.LegendMod.getPronoun(gender, They)> wordlessly fumes and stomps out. You check in later and discover <Const.LegendMod.getPronoun(gender, their)> tent empty, the mutated mercenary nowhere to be found.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_64.png[/img]{The <p1:word>'s a valuable part of the company, but you can't exactly cave to <p2:word> demands; if the rest of the company followed the precedent it would set, you'd be bankrupt in no time.\n\nYou tell %mutant% <p3:word>'ll receive more pay when <p4:word> experience demands it, not when <p5:word> does. <p6:word> wordlessly fumes and stomps out. You check in later and discover <p7:word> tent empty, the mutated mercenary nowhere to be found.}"
+        ru = "[img]gfx/ui/events/event_64.png[/img]{Этот человек — ценная часть отряда, но потакать всем его требованиям вы не можете: последуй остальные такому примеру, и вы разоритесь в мгновение ока.\n\nВы говорите %mutant%, что он получит больше платы, когда этого потребует его опыт, а не когда ему заблагорассудится. Он молча кипит от злости и вылетает вон. Позже вы проверяете его палатку и обнаруживаете её пустой — мутировавшего наёмника и след простыл.}"
     }
     // FILE: mod_legends\patch\offplus\events\events\offp_oathertaker_vs_cultist_event.nut
     // context: offp_oathtaker_vs_cultist_event.screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]{To your surprise, you find %cultist% and %oathtaker% engaged in discussion. While your understanding of the oathtaker's religion is shaky at best, you do understand it to be at least loosely aligned with the tenants of the old gods, whereas the cultist's almost seems to revel in its defiance of those same tenants.\n\nYou wonder if perhaps you should break this off before they discover they have less common ground than they might think.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{К вашему удивлению, вы застаёте %cultist% и %oathtaker% за разговором. Ваше понимание религии клятвенника, по меньшей мере, шатко, но вам известно, что она хотя бы отчасти близка заветам старых богов, тогда как вера культиста, похоже, едва ли не упивается собственным попранием этих самых заветов.\n\nВы задумываетесь, не прекратить ли их беседу, пока они не поняли, что общего у них куда меньше, чем им кажется.}"
     }
     // context: offp_oathtaker_vs_cultist_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_05.png[/img]{You decide to let them hash things out without your supervision. After some time passes you come back to check on them, and just as you do %oathtaker% leaps up with a jubilant cry.%SPEECH_ON%I knew it! You speak of the Oath of Death! My brothers doubted me, but what you have said gives me all the confirmation I need! Wait for me, Young Anselm, this servant shall follow you! I must go re-examine the scriptures right away!%SPEECH_OFF%%cultist% is, for the first time you can recall, caught off guard.%SPEECH_ON%No, that's not what I was saying at al-%SPEECH_OFF%The oathtaker careens off to " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "their") + " tent before the cultist can finish. Seeing you, the remaining " + Const.LegendMod.getPronoun(_event.m.Cultist.getGender(), "person") + " quickly regains " + Const.LegendMod.getPronoun(_event.m.Cultist.getGender(), "their") + " composure.%SPEECH_ON%Ah, captain. I'm confident " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "they") + "'ll come around to see that it is Davkul " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "they") + " has always sought to serve, not this 'Anselm' " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "they") + " clings to. " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "They") + " just needs some more time.%SPEECH_OFF%}"
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_05.png[/img]{You decide to let them hash things out without your supervision. After some time passes you come back to check on them, and just as you do %oathtaker% leaps up with a jubilant cry.%SPEECH_ON%I knew it! You speak of the Oath of Death! My brothers doubted me, but what you have said gives me all the confirmation I need! Wait for me, Young Anselm, this servant shall follow you! I must go re-examine the scriptures right away!%SPEECH_OFF%%cultist% is, for the first time you can recall, caught off guard.%SPEECH_ON%No, that's not what I was saying at al-%SPEECH_OFF%The oathtaker careens off to <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), their)> tent before the cultist can finish. Seeing you, the remaining <Const.LegendMod.getPronoun(_event.m.Cultist.getGender(), person)> quickly regains <Const.LegendMod.getPronoun(_event.m.Cultist.getGender(), their)> composure.%SPEECH_ON%Ah, captain. I'm confident <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), they)>'ll come around to see that it is Davkul <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), they)> has always sought to serve, not this 'Anselm' <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), they)> clings to. <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), They)> just needs some more time.%SPEECH_OFF%}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_05.png[/img]{You decide to let them hash things out without your supervision. After some time passes you come back to check on them, and just as you do %oathtaker% leaps up with a jubilant cry.%SPEECH_ON%I knew it! You speak of the Oath of Death! My brothers doubted me, but what you have said gives me all the confirmation I need! Wait for me, Young Anselm, this servant shall follow you! I must go re-examine the scriptures right away!%SPEECH_OFF%%cultist% is, for the first time you can recall, caught off guard.%SPEECH_ON%No, that's not what I was saying at al-%SPEECH_OFF%The oathtaker careens off to <p1:word> tent before the cultist can finish. Seeing you, the remaining <p2:word> quickly regains <p3:word> composure.%SPEECH_ON%Ah, captain. I'm confident <p4:word>'ll come around to see that it is Davkul <p5:word> has always sought to serve, not this 'Anselm' <p6:word> clings to. <p7:word> just needs some more time.%SPEECH_OFF%}"
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Вы решаете дать им самим во всём разобраться, не присматривая. Спустя некоторое время вы возвращаетесь проверить их и как раз в этот миг %oathtaker% вскакивает с ликующим криком.%SPEECH_ON%Я так и знал! Ты говоришь о Клятве смерти! Братья мои сомневались, но твои слова дают мне всё подтверждение, какое нужно! Жди меня, Юный Ансельм, этот слуга последует за тобой! Я должен немедленно пересмотреть писания!%SPEECH_OFF%%cultist% впервые на вашей памяти застигнут врасплох.%SPEECH_ON%Нет, я вовсе не это имел в вид-%SPEECH_OFF%Клятвенник уносится прочь к своей палатке, прежде чем культист успевает договорить. Увидев вас, оставшийся культист быстро берёт себя в руки.%SPEECH_ON%Ах, капитан. Я уверен, он поймёт, что служить всегда стремился Давкулу, а не этому 'Ансельму', за которого цепляется. Ему просто нужно ещё немного времени.%SPEECH_OFF%}"
     }
     // context: offp_oathtaker_vs_cultist_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_05.png[/img]{You decide to let them have their conversation and go to count inventory. Within minutes you hear the sounds of shouting in camp. Groaning, you return to find the oathtaker bellowing at a confused %cultist%.%SPEECH_ON%I knew it, you swine. You wretch! You speak of the Oath of Death! I'll not suffer your heathen Oathbringer codices!%SPEECH_OFF%The cultist manages to utter,%SPEECH_ON%No, I-%SPEECH_OFF%Then the oathtaker is upon " + Const.LegendMod.getPronoun(_event.m.Cultist.getGender(), "them") + ", pummeling the " + Const.LegendMod.getPronoun(_event.m.Cultist.getGender(), "person") + " and screaming something about Young Anselm's valor. You and the rest of the company manage to pull them apart, and you try to explain to %oathtaker% that the cultist's religion is wholly separate from whatever creed the oathbringers follow. The " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "person") + " stares into the space in front of " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "them") + ", shaking.%SPEECH_ON%I...I see, captain. I apologize, I just couldn't bear the thought of someone peddling those awful men's false scriptures in camp. The horror of it!%SPEECH_OFF%}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_05.png[/img]{You decide to let them have their conversation and go to count inventory. Within minutes you hear the sounds of shouting in camp. Groaning, you return to find the oathtaker bellowing at a confused %cultist%.%SPEECH_ON%I knew it, you swine. You wretch! You speak of the Oath of Death! I'll not suffer your heathen Oathbringer codices!%SPEECH_OFF%The cultist manages to utter,%SPEECH_ON%No, I-%SPEECH_OFF%Then the oathtaker is upon <Const.LegendMod.getPronoun(_event.m.Cultist.getGender(), them)>, pummeling the <Const.LegendMod.getPronoun(_event.m.Cultist.getGender(), person)> and screaming something about Young Anselm's valor. You and the rest of the company manage to pull them apart, and you try to explain to %oathtaker% that the cultist's religion is wholly separate from whatever creed the oathbringers follow. The <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), person)> stares into the space in front of <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), them)>, shaking.%SPEECH_ON%I...I see, captain. I apologize, I just couldn't bear the thought of someone peddling those awful men's false scriptures in camp. The horror of it!%SPEECH_OFF%}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_05.png[/img]{You decide to let them have their conversation and go to count inventory. Within minutes you hear the sounds of shouting in camp. Groaning, you return to find the oathtaker bellowing at a confused %cultist%.%SPEECH_ON%I knew it, you swine. You wretch! You speak of the Oath of Death! I'll not suffer your heathen Oathbringer codices!%SPEECH_OFF%The cultist manages to utter,%SPEECH_ON%No, I-%SPEECH_OFF%Then the oathtaker is upon <p1:word>, pummeling the <p2:word> and screaming something about Young Anselm's valor. You and the rest of the company manage to pull them apart, and you try to explain to %oathtaker% that the cultist's religion is wholly separate from whatever creed the oathbringers follow. The <p3:word> stares into the space in front of <p4:word>, shaking.%SPEECH_ON%I...I see, captain. I apologize, I just couldn't bear the thought of someone peddling those awful men's false scriptures in camp. The horror of it!%SPEECH_OFF%}"
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Вы решаете дать им поговорить и отправляетесь пересчитывать припасы. Через несколько минут в лагере раздаются крики. С тяжёлым вздохом вы возвращаетесь и застаёте клятвенника, который орёт на растерянного %cultist%.%SPEECH_ON%Я так и знал, свинья ты эдакая. Мерзавец! Ты говоришь о Клятве смерти! Не потерплю языческих кодексов Клятвоносцев в лагере!%SPEECH_OFF%Культист успевает выдавить:%SPEECH_ON%Нет, я-%SPEECH_OFF%Тут клятвенник набрасывается на него с кулаками, вопя что-то о доблести Юного Ансельма. Вы и остальные с трудом растаскиваете их, и вы пытаетесь объяснить %oathtaker%, что религия культиста совершенно отдельная от той веры, которой следуют Клятвоносцы. Клятвенник смотрит в пустоту перед собой и трясётся.%SPEECH_ON%Я... понимаю, капитан. Прошу прощения, я просто не мог вынести мысли, что кто-то торгует лживыми писаниями этих ужасных людей в лагере. Какой кошмар!%SPEECH_OFF%}"
     }
     // context: offp_oathtaker_vs_cultist_event.screen.start.Options[0].Text
     {
         // Options[0].Text = "Keep it together, " + Const.LegendMod.getPronoun(_event.m.Oathtaker, "person") + ".";
         mode = "pattern"
-        en = "Keep it together, <Const.LegendMod.getPronoun(_event.m.Oathtaker, person)>."
-        ru = ""
+        en = "Keep it together, <p1:word>."
+        ru = "Возьми себя в руки."
     }
     // FILE: mod_legends\patch\offplus\events\events\offp_oathtaker_complains_event.nut
     // context: offp_oathtaker_complains_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_183.png[/img]{%oathtaker% enters your tent abruptly. The oathtaker is high strung at the best of times, but " + Const.LegendMod.getPronoun(gender, "they") + " looks especially put out. You ask what it is " + Const.LegendMod.getPronoun(gender, "they") + " wants.%SPEECH_ON%Captain, I'm afraid I must protest the conditions in camp! I know that a life on the road comes with concessions, but there are some matters on which I simply cannot bear to compromise!%SPEECH_OFF%You arch an eyebrow and ask the " + Const.LegendMod.getPronoun(gender, "person") + " to elaborate.%SPEECH_ON%Well, for starters, the Oath of Meditation requires me to reflect on Young Anselm's glory in silence at least thrice daily, but the camp is too small and I cannot get far enough away from the others to concentrate. Then there's the Oath of Purification, which calls for the imbibing of a clergy-blessed libation with at least every fourth meal, and we simply do not find ourselves in adequately holy towns frequently enough for me to keep my stock. And that's to say nothing of the Oath of Celi-%SPEECH_OFF%You cut the " + Const.LegendMod.getPronoun(gender, "person") + " off and remind " + Const.LegendMod.getPronoun(gender, "them") + " that " + Const.LegendMod.getPronoun(gender, "their") + " religious duties are " + Const.LegendMod.getPronoun(gender, "their") + " own responsibility, and make it quite clear you won't be altering camp practices or company destinations. " + Const.LegendMod.getPronoun(gender, "Their") + " entire face flushes at the scandal of your refusal and " + Const.LegendMod.getPronoun(gender, "they") + " stomps out of your tent without another word.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_183.png[/img]{%oathtaker% enters your tent abruptly. The oathtaker is high strung at the best of times, but <Const.LegendMod.getPronoun(gender, they)> looks especially put out. You ask what it is <Const.LegendMod.getPronoun(gender, they)> wants.%SPEECH_ON%Captain, I'm afraid I must protest the conditions in camp! I know that a life on the road comes with concessions, but there are some matters on which I simply cannot bear to compromise!%SPEECH_OFF%You arch an eyebrow and ask the <Const.LegendMod.getPronoun(gender, person)> to elaborate.%SPEECH_ON%Well, for starters, the Oath of Meditation requires me to reflect on Young Anselm's glory in silence at least thrice daily, but the camp is too small and I cannot get far enough away from the others to concentrate. Then there's the Oath of Purification, which calls for the imbibing of a clergy-blessed libation with at least every fourth meal, and we simply do not find ourselves in adequately holy towns frequently enough for me to keep my stock. And that's to say nothing of the Oath of Celi-%SPEECH_OFF%You cut the <Const.LegendMod.getPronoun(gender, person)> off and remind <Const.LegendMod.getPronoun(gender, them)> that <Const.LegendMod.getPronoun(gender, their)> religious duties are <Const.LegendMod.getPronoun(gender, their)> own responsibility, and make it quite clear you won't be altering camp practices or company destinations. <Const.LegendMod.getPronoun(gender, Their)> entire face flushes at the scandal of your refusal and <Const.LegendMod.getPronoun(gender, they)> stomps out of your tent without another word.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_183.png[/img]{%oathtaker% enters your tent abruptly. The oathtaker is high strung at the best of times, but <p1:word> looks especially put out. You ask what it is <p2:word> wants.%SPEECH_ON%Captain, I'm afraid I must protest the conditions in camp! I know that a life on the road comes with concessions, but there are some matters on which I simply cannot bear to compromise!%SPEECH_OFF%You arch an eyebrow and ask the <p3:word> to elaborate.%SPEECH_ON%Well, for starters, the Oath of Meditation requires me to reflect on Young Anselm's glory in silence at least thrice daily, but the camp is too small and I cannot get far enough away from the others to concentrate. Then there's the Oath of Purification, which calls for the imbibing of a clergy-blessed libation with at least every fourth meal, and we simply do not find ourselves in adequately holy towns frequently enough for me to keep my stock. And that's to say nothing of the Oath of Celi-%SPEECH_OFF%You cut the <p4:word> off and remind <p5:word> that <p6:word> religious duties are <p7:word> own responsibility, and make it quite clear you won't be altering camp practices or company destinations. <p8:word> entire face flushes at the scandal of your refusal and <p9:word> stomps out of your tent without another word.}"
+        ru = "[img]gfx/ui/events/event_183.png[/img]{%oathtaker% стремительно входит в ваш шатёр. Клятвенник и без того человек нервный, но сейчас выглядит особенно удручённым. Вы спрашиваете, чего он хочет.%SPEECH_ON%Капитан, боюсь, я вынужден заявить протест против условий в лагере! Я знаю, что походная жизнь требует уступок, но есть вещи, на которые я просто не могу пойти!%SPEECH_OFF%Вы приподнимаете бровь и просите его объясниться.%SPEECH_ON%Ну, для начала, Клятва медитации требует, чтобы я не меньше трёх раз в день размышлял в тишине о славе Юного Ансельма, но лагерь слишком тесен, и мне не уйти достаточно далеко от остальных, чтобы сосредоточиться. Затем есть Клятва очищения, которая велит вкушать благословенный духовенством напиток по меньшей мере с каждой четвёртой трапезой, а мы не так уж часто оказываемся в достаточно святых городках, чтобы я мог пополнять запасы. И это я ещё молчу о Клятве цело-%SPEECH_OFF%Вы обрываете его и напоминаете, что его религиозные обязанности — его собственная забота, и ясно даёте понять, что не станете менять ни порядки в лагере, ни направление движения отряда. Лицо его заливается краской от возмущения вашим отказом, и он, не говоря более ни слова, вылетает из шатра.}"
     }
     // context: offp_oathtaker_complains_event.screen.start._event.m.Oathtaker.getMoodChanges()[0].Text
     {
         // _event.m.Oathtaker.getMoodChanges()[0].Text = "Finds it difficult to follow " + Const.LegendMod.getPronoun(gender, "their") + " religious oaths as a mercenary";
         mode = "pattern"
-        en = "Finds it difficult to follow <Const.LegendMod.getPronoun(gender, their)> religious oaths as a mercenary"
-        ru = ""
+        en = "Finds it difficult to follow <p1:word> religious oaths as a mercenary"
+        ru = "С трудом может следовать религиозным клятвам, будучи наёмником"
     }
     // FILE: mod_legends\patch\offplus\events\events\offp_oathtaker_vs_flagellant_event.nut
     // context: offp_oathtaker_vs_flagellant_event.screen.Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]{Now here's something you didn't expect: %oathtaker% the oathtaker and %flagellant% the flagellant are engaged in a debate over the virtues of the others' chosen path in life.%SPEECH_ON%I know something of your 'oaths', and I've seen your brethren inflict self-torture far worse than my simple appeasements.%SPEECH_OFF%The oathtaker counters.%SPEECH_ON%Aye, but there is a goal to our ruination as laid out in the Oaths. We explore the weakness of the flesh to better know its strengths, not simply to endure the endless pain your flagellations bring.%SPEECH_OFF%And so the two continue back and forth. You're glad to see both sellswords engage in earnest discussion without the violence that characterizes both their pursuits, yet you have to wonder if its healthy for two the company's most extreme individuals to pit their ideologies against one another.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]{А вот этого вы никак не ожидали: %oathtaker%, клятвенник, и %flagellant%, флагеллант, затеяли спор о достоинствах избранного каждым жизненного пути.%SPEECH_ON%Кое-что я знаю о твоих 'клятвах' и видел, как твои собратья истязают себя куда лютее, чем я своими скромными епитимьями.%SPEECH_OFF%Клятвенник возражает.%SPEECH_ON%Да, но у нашего саморазрушения есть цель, как заповедано в Клятвах. Мы исследуем слабость плоти, чтобы лучше познать её силу, а не просто терпеть бесконечную боль, которую несут твои бичевания.%SPEECH_OFF%И так они препираются туда и обратно. Вы рады видеть, что оба наёмника всерьёз беседуют без насилия, которым отмечены оба их поприща, но невольно задумываетесь, полезно ли двум самым крайним людям в отряде сталкивать свои убеждения друг с другом.}"
     }
     // context: offp_oathtaker_vs_flagellant_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_05.png[/img]{You decide to check in on them later and return to the sound of %oathtaker% screaming.%SPEECH_ON%I AM SORRY, YOUNG ANSELM! FORGIVE THIS MISERABLE WRETCH'S FAILURES!%SPEECH_OFF%Well then. The oathtaker is furiously whipping " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "their") + " naked back, which you take as indication that the flagellant won the debate. You turn to %flagellant%, however, and " + Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), "they") + " simply shakes " + Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), "their") + " head.%SPEECH_ON%This is no holy rite, captain. Just as I thought my words were getting through to " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "them") + ", " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "they") + " started going on about how it was all a sign of some new oath " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "they") + " needed to take on or some such. It's a shame to see such a devoted " + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "person") + " eschew the old gods for such pursuits.%SPEECH_OFF%}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_05.png[/img]{You decide to check in on them later and return to the sound of %oathtaker% screaming.%SPEECH_ON%I AM SORRY, YOUNG ANSELM! FORGIVE THIS MISERABLE WRETCH'S FAILURES!%SPEECH_OFF%Well then. The oathtaker is furiously whipping <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), their)> naked back, which you take as indication that the flagellant won the debate. You turn to %flagellant%, however, and <Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), they)> simply shakes <Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), their)> head.%SPEECH_ON%This is no holy rite, captain. Just as I thought my words were getting through to <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), them)>, <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), they)> started going on about how it was all a sign of some new oath <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), they)> needed to take on or some such. It's a shame to see such a devoted <Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), person)> eschew the old gods for such pursuits.%SPEECH_OFF%}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_05.png[/img]{You decide to check in on them later and return to the sound of %oathtaker% screaming.%SPEECH_ON%I AM SORRY, YOUNG ANSELM! FORGIVE THIS MISERABLE WRETCH'S FAILURES!%SPEECH_OFF%Well then. The oathtaker is furiously whipping <p1:word> naked back, which you take as indication that the flagellant won the debate. You turn to %flagellant%, however, and <p2:word> simply shakes <p3:word> head.%SPEECH_ON%This is no holy rite, captain. Just as I thought my words were getting through to <p4:word>, <p5:word> started going on about how it was all a sign of some new oath <p6:word> needed to take on or some such. It's a shame to see such a devoted <p7:word> eschew the old gods for such pursuits.%SPEECH_OFF%}"
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Вы решаете навестить их позже и возвращаетесь на вопль %oathtaker%.%SPEECH_ON%ПРОСТИ МЕНЯ, ЮНЫЙ АНСЕЛЬМ! ПРОСТИ НЕУДАЧИ ЭТОГО ЖАЛКОГО НИЧТОЖЕСТВА!%SPEECH_OFF%Так-так. Клятвенник яростно хлещет себя по обнажённой спине, из чего вы заключаете, что в споре победил флагеллант. Однако когда вы оборачиваетесь к %flagellant%, тот лишь качает головой.%SPEECH_ON%Это не священный обряд, капитан. Я уже думал, что мои слова дошли до него, но тут он пустился толковать, что всё это — знамение какой-то новой клятвы, которую ему якобы нужно принять, или вроде того. Жаль видеть столь преданного человека, отринувшего старых богов ради такого.%SPEECH_OFF%}"
     }
     // context: offp_oathtaker_vs_flagellant_event.screen.start.Text
     {
         // Text = "[img]gfx/ui/events/event_05.png[/img]{You decide to check in on them later and return to see %flagellant% softly weeping with a smile on " + Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), "their") + " face. %oathtaker% sees you and walks over excitedly.%SPEECH_ON%I think I finally got through to " + Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), "them") + ", captain! " + Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), "They") + " sees now the error of " + Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), "their") + " ways, and how following in Young Anselm's footsteps shall put " + Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), "them") + " on the Final Path! I must go now to ponder which Oaths " + Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), "they") + " should follow first. It would not do to let a new inductee meander through the holy teachings unguided.%SPEECH_OFF%" + Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), "They") + " hurries off and you glance at the flagellant-turned-oathtaker. You think " + Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), "they") + " looks more defeated than enlightened, but perhaps this is all for the best if it stops the " + Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), "person") + "'s self-torture.}";
         mode = "pattern"
-        en = "[img]gfx/ui/events/event_05.png[/img]{You decide to check in on them later and return to see %flagellant% softly weeping with a smile on <Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), their)> face. %oathtaker% sees you and walks over excitedly.%SPEECH_ON%I think I finally got through to <Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), them)>, captain! <Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), They)> sees now the error of <Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), their)> ways, and how following in Young Anselm's footsteps shall put <Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), them)> on the Final Path! I must go now to ponder which Oaths <Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), they)> should follow first. It would not do to let a new inductee meander through the holy teachings unguided.%SPEECH_OFF%<Const.LegendMod.getPronoun(_event.m.Oathtaker.getGender(), They)> hurries off and you glance at the flagellant-turned-oathtaker. You think <Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), they)> looks more defeated than enlightened, but perhaps this is all for the best if it stops the <Const.LegendMod.getPronoun(_event.m.Flagellant.getGender(), person)>'s self-torture.}"
-        ru = ""
+        en = "[img]gfx/ui/events/event_05.png[/img]{You decide to check in on them later and return to see %flagellant% softly weeping with a smile on <p1:word> face. %oathtaker% sees you and walks over excitedly.%SPEECH_ON%I think I finally got through to <p2:word>, captain! <p3:word> sees now the error of <p4:word> ways, and how following in Young Anselm's footsteps shall put <p5:word> on the Final Path! I must go now to ponder which Oaths <p6:word> should follow first. It would not do to let a new inductee meander through the holy teachings unguided.%SPEECH_OFF%<p7:word> hurries off and you glance at the flagellant-turned-oathtaker. You think <p8:word> looks more defeated than enlightened, but perhaps this is all for the best if it stops the <p9:word>'s self-torture.}"
+        ru = "[img]gfx/ui/events/event_05.png[/img]{Вы решаете навестить их позже и застаёте %flagellant% тихо плачущим с улыбкой на лице. %oathtaker% замечает вас и возбуждённо подходит.%SPEECH_ON%Кажется, я наконец достучался до него, капитан! Он понял ошибочность своего пути и то, что следование по стопам Юного Ансельма выведет его на Истинный путь! Мне пора идти и обдумать, какие Клятвы ему следует принять первыми. Негоже позволять новообращённому блуждать по святым учениям без наставника.%SPEECH_OFF%Он поспешно уходит, а вы бросаете взгляд на флагелланта, ставшего клятвенником. По-вашему, тот выглядит скорее сломленным, чем просветлённым, но возможно, это и к лучшему, если положит конец самоистязанию этого человека.}"
     }
     // context: offp_oathtaker_vs_flagellant_event.screen.start._event.m.Flagellant.getBackground().m.RawDescription
     {
         en = "Once a flagellant, %name% has traded %their whip for the Oaths of Young Anselm. The %person% is as insufferable as the rest of %their% order, but at least you can be confident you won't wake up to find %they%'s killed %themselves% in some religious pursuit. By whip. Probably."
-        ru = ""
+        ru = "Некогда флагеллант, %name% сменил хлыст на Клятвы Юного Ансельма. Этот человек так же несносен, как и все прочие в его ордене, но зато вы можете быть уверены, что не проснётесь однажды и не обнаружите, что он покончил с собой ради какого-нибудь религиозного подвига. Хлыстом. Скорее всего."
     }
     // FILE: mod_legends\patch\offplus\offp_scenarios.nut
     // context: ::Legends.Scenarios.addGroup()
@@ -69234,15 +69037,12 @@ local pairs = [
     {
         // ret.push({ id = 7, type = "text", icon = "ui/icons/special.png", text = "Current Fatigue is reduced by [color=" + Const.UI.Color.PositiveValue + "]" + getRecoveredFat(getActionPointCost()) + "%[/color]" });
         mode = "pattern"
-        en = "Current Fatigue is reduced by [color=<Const.UI.Color.PositiveValue>]<getRecoveredFat(getActionPointCost())>%[/color]"
-        ru = ""
+        en = "Current Fatigue is reduced by [color=<color:word>]<recovered:int>%[/color]"
+        ru = "Текущая выносливость снижается на [color=<color>]<recovered>%[/color]"
     }
     // FILE: mod_legends\patch_late\stronghold\ui\screens\stronghold\modules\stronghold_screen_buildings_module.nut
     // context: buildings.addBuilding.updateData()
-    {
-        en = "Assets"
-        ru = ""
-    }
+    // en = "Assets"  // идентификатор панели данных Stronghold в updateData (не отображается)
     // FILE: mod_legends\register\modsettings.nut
     // context: campaign.::Legends.Mod.ModSettings.addPage()
     {
@@ -69911,182 +69711,182 @@ local pairs = [
     // context: ::Legends.getEncounterUIData.title
     {
         en = "Error"
-        ru = ""
+        ru = "Ошибка"
     }
     // context: ::Legends.getEncounterUIData.text
     {
         en = "Click to check what is going on here."
-        ru = ""
+        ru = "Нажмите, чтобы посмотреть, что здесь происходит."
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.ButtonSavePreset.::MSU.Class.BasicTooltip()
     {
         en = "Save Preset"
-        ru = ""
+        ru = "Сохранить пресет"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.ButtonSavePreset.::MSU.Class.BasicTooltip()
     {
         en = "Save the current camping assignments to the currently selected numbered preset slot"
-        ru = ""
+        ru = "Сохранить текущие лагерные назначения в выбранную по номеру ячейку пресета"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.ButtonLoadPreset.::MSU.Class.BasicTooltip()
     {
         en = "Load Preset"
-        ru = ""
+        ru = "Загрузить пресет"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.ButtonLoadPreset.::MSU.Class.BasicTooltip()
     {
         en = "Load the camping assignments from the currently selected numbered preset slot"
-        ru = ""
+        ru = "Загрузить лагерные назначения из выбранной по номеру ячейки пресета"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.ButtonPresetName.::MSU.Class.BasicTooltip()
     {
         en = "Customize Preset Name"
-        ru = ""
+        ru = "Задать имя пресета"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.ButtonPresetName.::MSU.Class.BasicTooltip()
     {
         en = "Give a custom name to the currently selected numbered preset slot"
-        ru = ""
+        ru = "Дать собственное имя выбранной по номеру ячейке пресета"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.ButtonPresetSlot.::MSU.Class.BasicTooltip()
     {
         en = "Preset Slot "
-        ru = ""
+        ru = "Ячейка пресета "
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.PresetNameDialog.ButtonDelete.::MSU.Class.BasicTooltip()
     {
         en = "Delete Preset Name"
-        ru = ""
+        ru = "Удалить имя пресета"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.PresetNameDialog.ButtonDelete.::MSU.Class.BasicTooltip()
     {
         en = "Delete the current preset slot's custom name and close this pop-up"
-        ru = ""
+        ru = "Удалить собственное имя текущей ячейки пресета и закрыть это окно"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.PresetNameDialog.ButtonCancel.::MSU.Class.BasicTooltip()
     {
         en = "Cancel Changes"
-        ru = ""
+        ru = "Отменить изменения"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.PresetNameDialog.ButtonCancel.::MSU.Class.BasicTooltip()
     {
         en = "Discard any changes and close this pop-up"
-        ru = ""
+        ru = "Сбросить все изменения и закрыть это окно"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.PresetNameDialog.ButtonOk.::MSU.Class.BasicTooltip()
     {
         en = "Save Preset Name"
-        ru = ""
+        ru = "Сохранить имя пресета"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampingPresets.PresetNameDialog.ButtonOk.::MSU.Class.BasicTooltip()
     {
         en = "Save the input name as the current preset slot's custom name and close this pop-up"
-        ru = ""
+        ru = "Сохранить введённое имя как собственное имя текущей ячейки пресета и закрыть это окно"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().Camping.ButtonAssignAll.::MSU.Class.BasicTooltip()
     {
         en = "Assign all mercenaries to the current tent"
-        ru = ""
+        ru = "Назначить всех наёмников в текущий шатёр"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().Camping.ButtonConfigure.::MSU.Class.CustomTooltip().ret.push().text
     {
         en = "Configure Mass Intensive Care"
-        ru = ""
+        ru = "Настроить массовую интенсивную терапию"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().Camping.ButtonConfigure.::MSU.Class.CustomTooltip().ret.push().text
     {
         en = "Set Intensive Care setting for the entire company On or Off."
-        ru = ""
+        ru = "Включить или выключить интенсивную терапию для всего отряда."
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().Camping.ButtonConfigure.::MSU.Class.CustomTooltip().ret.push().text
     {
         en = "Set Intensive Care setting for the entire company On or Off.\n\n [color=%negative%]Requires the Surgeon Table upgrade.[/color]"
-        ru = ""
+        ru = "Включить или выключить интенсивную терапию для всего отряда.\n\n [color=%negative%]Требует улучшения 'Хирургический стол'.[/color]"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().Camping.ButtonConfigure.::MSU.Class.CustomTooltip().ret.push().text
     {
         en = "Gathering Mode"
-        ru = ""
+        ru = "Режим сбора"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().Camping.ButtonConfigure.::MSU.Class.CustomTooltip().ret.push().text
     {
         en = "Customize the priorities of the gathering party."
-        ru = ""
+        ru = "Настроить приоритеты группы сборщиков."
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().Camping.ButtonConfigure.::MSU.Class.CustomTooltip().ret.push().text
     {
         en = "Configure"
-        ru = ""
+        ru = "Настроить"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().Camping.ButtonConfigure.::MSU.Class.CustomTooltip().ret.push().text
     {
         en = "There are no special configurations for this tent."
-        ru = ""
+        ru = "Для этого шатра нет особых настроек."
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampHealerIntensiveCare.Manual.::MSU.Class.BasicTooltip()
     {
         en = "Selected"
-        ru = ""
+        ru = "Выбранные"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampHealerIntensiveCare.Manual.::MSU.Class.BasicTooltip()
     {
         en = "Toggle which brothers are to receive intensive treatment inside the healer's tent."
-        ru = ""
+        ru = "Переключать, кто из бойцов будет получать интенсивное лечение в шатре лекаря."
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampHealerIntensiveCare.Auto.::MSU.Class.BasicTooltip()
     {
         en = "All brothers are treated intensively automatically whenever required."
-        ru = ""
+        ru = "Все бойцы автоматически получают интенсивное лечение, когда оно необходимо."
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampGatheringMode.Foraging.::MSU.Class.BasicTooltip()
     {
         en = "Foraging"
-        ru = ""
+        ru = "Собирательство"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampGatheringMode.Foraging.::MSU.Class.BasicTooltip()
     {
         en = "Allow your gatherers to Forage supplies."
-        ru = ""
+        ru = "Позволить вашим сборщикам собирать припасы."
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampGatheringMode.Hunting.::MSU.Class.BasicTooltip()
     {
         en = "Hunting"
-        ru = ""
+        ru = "Охота"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampGatheringMode.Hunting.::MSU.Class.BasicTooltip()
     {
         en = "Allow your gatherers to Hunt for meat and trophies."
-        ru = ""
+        ru = "Позволить вашим сборщикам охотиться за мясом и трофеями."
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampGatheringMode.Mining.::MSU.Class.BasicTooltip()
     {
         en = "Mining"
-        ru = ""
+        ru = "Добыча"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampGatheringMode.Mining.::MSU.Class.BasicTooltip()
     {
         en = "Allow your gatherers to Mine for ores and gemstones."
-        ru = ""
+        ru = "Позволить вашим сборщикам добывать руду и самоцветы."
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampGatheringMode.Woodcutting.::MSU.Class.BasicTooltip()
     {
         en = "Woodcutting"
-        ru = ""
+        ru = "Лесозаготовка"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().CampGatheringMode.Woodcutting.::MSU.Class.BasicTooltip()
     {
         en = "Allow your gatherers to cut trees down to procure wood."
-        ru = ""
+        ru = "Позволить вашим сборщикам валить деревья для заготовки древесины."
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().Placeholder.::MSU.Class.BasicTooltip()
     {
         en = "Placeholder"
-        ru = ""
+        ru = "Заглушка"
     }
     // context: ::Legends.getEncounterUIData.::Legends.Mod.Tooltips.setTooltips().Placeholder.::MSU.Class.BasicTooltip()
     {
         en = "Under development"
-        ru = ""
+        ru = "В разработке"
     }
     // FILE: mod_legends\system\debug_logging.nut
     // context: ::Const.LegendMod.Debug.Flags.Default
@@ -70094,37 +69894,37 @@ local pairs = [
     // context: ::Const.LegendMod.Debug.FlagDefs.Description
     {
         en = "This is the MSU default for logs which haven't been given any specific flag"
-        ru = ""
+        ru = "Это значение MSU по умолчанию для логов, которым не назначен отдельный флаг"
     }
     // context: ::Const.LegendMod.Debug.FlagDefs.Name
     {
         en = "Contract Categories"
-        ru = ""
+        ru = "Категории контрактов"
     }
     // context: ::Const.LegendMod.Debug.FlagDefs.Description
     {
         en = "Logs related to Contract Categories"
-        ru = ""
+        ru = "Логи по категориям контрактов"
     }
     // context: ::Const.LegendMod.Debug.FlagDefs.Name
     {
         en = "Contract Categories (Verbose)"
-        ru = ""
+        ru = "Категории контрактов (подробно)"
     }
     // context: ::Const.LegendMod.Debug.FlagDefs.Description
     {
         en = "Addtional logs related to Contract Categories\n\n[color=%negative%]WARNING: Known to cause crashes due to excessive logging[/color]"
-        ru = ""
+        ru = "Дополнительные логи по категориям контрактов\n\n[color=%negative%]ВНИМАНИЕ: известно, что чрезмерное логирование вызывает вылеты[/color]"
     }
     // context: ::Const.LegendMod.Debug.FlagDefs.Name
     {
         en = "World Economy"
-        ru = ""
+        ru = "Мировая экономика"
     }
     // context: ::Const.LegendMod.Debug.FlagDefs.Description
     {
         en = "Logs related to World Economy activity"
-        ru = ""
+        ru = "Логи, связанные с работой мировой экономики"
     }
     // context: ::Const.LegendMod.Debug.Utils.settlementSummaryStr.attached
     // en = "Attached:  <_settlement.getActiveAttachedLocations().len()>/<_settlement.getAttachedLocations().len()>/<_settlement.getAttachedLocationsMax()> "  // отладочный лог
@@ -70134,71 +69934,28 @@ local pairs = [
     // en = "<fort + cityState>{<_settlement.getName()>} (Tier <_settlement.getSize()> <_settlement.ClassName + extra>)"  // отладочный лог
     // FILE: mod_legends\system\static_functions.nut
     // context: ::Legends.S.setSounds.array(_count).map().format()
-    {
-        // ::Legends.S.setSounds <- @(_prefix, _count = 1, _startIndex = 1, _suffix = ".wav") array(_count).map(@(_) format(_prefix + "_%02d" + _suffix, _startIndex++));
-        mode = "pattern"
-        en = "<format(_prefix + _%02d + _suffix, _startIndex++)>"
-        ru = ""
-    }
+    // en = "<format(_prefix + _%02d + _suffix, _startIndex++)>"  // служебный шаблон имени звукового файла (не отображается)
     // context: ::Legends.S.getChangingWord
     // en = "increase"  // внутренняя строка (v19)
     // context: ::Legends.S.getChangingWord
     // en = "decrease"  // внутренняя строка (v19)
     // FILE: mod_legends\system\text.nut
     // context: ::Legends.Text.colorize
-    {
-        // ::Legends.Text.colorize <- @(_valueString, _value, _threshold = 0)"[color=" + (_value >= _threshold ? "%positive%" : "%negative%") + "]" + _valueString + "[/color]";
-        mode = "pattern"
-        en = "%positive%]<_valueString>[/color]"
-        ru = ""
-    }
+    // en = "%positive%]<_valueString>[/color]"  // служебная разметка цвета (не отображается)
     // context: ::Legends.Text.colorize
-    {
-        // ::Legends.Text.colorize <- @(_valueString, _value, _threshold = 0)"[color=" + (_value >= _threshold ? "%positive%" : "%negative%") + "]" + _valueString + "[/color]";
-        mode = "pattern"
-        en = "%negative%]<_valueString>[/color]"
-        ru = ""
-    }
+    // en = "%negative%]<_valueString>[/color]"  // служебная разметка цвета (не отображается)
     // context: ::Legends.Text.inlineIcons
-    {
-        // result += "[leg_img](" + _path + icon + _extension + ",height=" + _height + "px,width=" + _width + "px)[/leg_img]";
-        mode = "pattern"
-        en = "[leg_img](<_path + icon + _extension>,height=<_height>px,width=<_width>px)[/leg_img]"
-        ru = ""
-    }
+    // en = "[leg_img](<_path + icon + _extension>,height=<_height>px,width=<_width>px)[/leg_img]"  // служебная разметка значков (не отображается)
     // context: ::Legends.Text.inlineIcons.result
-    {
-        // result = "[leg_img](" + _path + _icons + _extension + ",height=" + _height + "px,width=" + _width + "px)[/leg_img]";
-        mode = "pattern"
-        en = "[leg_img](<_path + _icons + _extension>,height=<_height>px,width=<_width>px)[/leg_img]"
-        ru = ""
-    }
+    // en = "[leg_img](<_path + _icons + _extension>,height=<_height>px,width=<_width>px)[/leg_img]"  // служебная разметка значков (не отображается)
     // context: ::Legends.Text.pluralize._text
-    {
-        // _text = (secondLast != "a" && secondLast != "e" && secondLast != "i" && secondLast != "o" && secondLast != "u") ? (_text.slice(0, -1) + "ies") : (_text + "s");
-        mode = "pattern"
-        en = "<_text.slice(0, -1)>ies"
-        ru = ""
-    }
+    // en = "<_text.slice(0, -1)>ies"  // служебная логика английского множественного числа (не отображается)
     // context: ::Legends.Text.pluralize._text
-    {
-        // _text = (secondLast != "a" && secondLast != "e" && secondLast != "i" && secondLast != "o" && secondLast != "u") ? (_text.slice(0, -1) + "ies") : (_text + "s");
-        mode = "pattern"
-        en = "<_text>s"
-        ru = ""
-    }
+    // en = "<_text>s"  // служебная логика английского множественного числа (не отображается)
     // context: ::Legends.Text.pluralize
-    {
-        // _text += (last == "s" || last == "x" || last == "z" || lastTwo == "sh" || lastTwo == "ch") ? "es" : "s";
-        en = "es"
-        ru = ""
-    }
+    // en = "es"  // служебный суффикс английского множественного числа (не отображается)
     // context: ::Legends.Text.pluralize
-    {
-        // _text += (last == "s" || last == "x" || last == "z" || lastTwo == "sh" || lastTwo == "ch") ? "es" : "s";
-        en = "s"
-        ru = ""
-    }
+    // en = "s"  // служебный суффикс английского множественного числа (не отображается)
     // FILE: scripts\!mods_preload\!config\tnf_debugMode_lib.nut
     // context: gt.tnf_debug.getRandomActor.faction
     // en = "random"  // отладочный лог
@@ -70376,12 +70133,12 @@ local pairs = [
     // context: ::Legends.Name
     {
         en = "Legends Mod"
-        ru = ""
+        ru = "Мод Legends"
     }
     // context: ::Legends.BuildName
     {
         en = "Professions & Protectors"
-        ru = ""
+        ru = "Профессии и защитники"
     }
     // context: ::mods_registerMod()
     // en = "<::Legends.Name> - Load order fix"  // отладочный лог
@@ -70524,129 +70281,129 @@ local pairs = [
     // context: legend_barbarians_high_arena_composition.create.m.DisplayText
     {
         en = "\"These are the ones the other northerners are afraid of. 'Chosen', they call themselves, though by whom I could not say, the Gilder certainly never chose them. They wear half a smithy on their backs and still swing a hammer as if it were a reed. Try not to stand where it lands.\""
-        ru = ""
+        ru = "'Вот те, кого боятся даже другие северяне. Они называют себя Избранными, хотя кто их избрал — не возьмусь сказать; уж Златоликий их точно не выбирал. Они носят на спине половину кузницы и всё равно машут молотом, словно тростинкой. Постарайтесь не стоять там, куда он опустится.'"
     }
     // FILE: scripts\arena\compositions\legend_barbarians_low_arena_composition.nut
     // context: legend_barbarians_low_arena_composition.create.m.DisplayText
     {
         en = "\"Northern savages, the lot of them. The manhunters dragged these down from wherever it is the snow never melts, and they have not stopped howling about their ancestors since. I am told they believe that dying well earns them a seat at some frozen table, so do them the kindness, yes? And do it loudly, the crowd pays for loud.\""
-        ru = ""
+        ru = "'Северные дикари, все до единого. Охотники за головами притащили их оттуда, где никогда не тает снег, и с тех пор они не перестают выть о своих предках. Говорят, они верят, будто достойная смерть сулит им место за каким-то замёрзшим столом, так окажите им эту любезность, да? И сделайте это погромче: толпа платит за громкость.'"
     }
     // context: legend_barbarians_low_arena_composition.generateDisplayName.m.DisplayName
     {
         // this.m.DisplayName = ::MSU.Array.rand(::BDP.Arena.CompositionNames.Barbarians) + " of " + ::MSU.Array.rand(titles);
         mode = "pattern"
-        en = "<::MSU.Array.rand(::BDP.Arena.CompositionNames.Barbarians)> of <::MSU.Array.rand(titles)>"
-        ru = ""
+        en = "<barbarians:str> of <title:str>"
+        ru = "<barbarians:t> — <title:t>"
     }
     // FILE: scripts\arena\compositions\legend_basilisk_sentries_arena_composition.nut
     // context: legend_basilisk_sentries_arena_composition.create.m.DisplayText
     {
         en = "\"More of the great birds, but these are the ones that watch over the nests. The handlers tell me not to look them in the eye. I asked what happens if I do, but the only handler who could have told me no longer works here. So. Do not look them in the eye.\""
-        ru = ""
+        ru = "'Снова те самые огромные птицы, но эти — из тех, что охраняют гнёзда. Погонщики велят мне не смотреть им в глаза. Я спросил, что будет, если я посмотрю, но единственный погонщик, который мог бы мне ответить, здесь больше не работает. Так что. Не смотрите им в глаза.'"
     }
     // FILE: scripts\arena\compositions\legend_basilisks_arena_composition.nut
     // context: legend_basilisks_arena_composition.create.m.DisplayText
     {
         en = "\"It is a chicken. No, do not laugh. I laughed, and then I watched it take a man's arm off at the shoulder. A chicken the size of a horse with the temper of a tax collector! The northerners call it a 'basilisk', and they come in flocks, so there is more than one. May the Gilder guide your blade and keep your eyes.\""
-        ru = ""
+        ru = "'Это курица. Нет, не смейтесь. Я смеялся, а потом увидел, как она оторвала человеку руку по плечо. Курица размером с лошадь и с характером сборщика налогов! Северяне называют её василиском, и они приходят стаями, так что там будет не одна такая. Пусть Златоликий направит ваш клинок и убережёт ваши глаза.'"
     }
     // context: legend_basilisks_arena_composition.generateDisplayName.m.DisplayName
     {
         // this.m.DisplayName = ::MSU.Array.rand(::BDP.Arena.CompositionNames.Basilisks) + " of " + ::MSU.Array.rand(titles);
         mode = "pattern"
-        en = "<::MSU.Array.rand(::BDP.Arena.CompositionNames.Basilisks)> of <::MSU.Array.rand(titles)>"
-        ru = ""
+        en = "<basilisks:str> of <title:str>"
+        ru = "<basilisks:t> — <title:t>"
     }
     // FILE: scripts\arena\compositions\legend_orcs_arena_composition.nut
     // context: legend_orcs_arena_composition.create.m.DisplayText
     {
         en = "\"Orc warriors. Each one is a wall of meat wrapped in whatever iron it tore off the last man who fought it. It took eleven manhunters and a siege chain to get them into the pens, and nine manhunters came back. The crowd adores them, so do try to last long enough to be worth the seat.\""
-        ru = ""
+        ru = "'Орки-воины. Каждый — стена мяса, завёрнутая в то железо, что он сорвал с последнего, кто с ним сразился. Понадобились одиннадцать охотников за головами и осадная цепь, чтобы загнать их в загоны, а вернулись девять охотников. Толпа их обожает, так что постарайтесь продержаться достаточно долго, чтобы зрители не пожалели о своём месте.'"
     }
     // FILE: scripts\arena\compositions\legend_orcs_high_arena_composition.nut
     // context: legend_orcs_high_arena_composition.create.m.DisplayText
     {
         en = "\"I will not lie to you, Crownling, I argued against this one. A warlord of the greenskins and his warband, here, in my arena! The pit crew drew lots to decide who has to open the gate. If you live, the Viziers themselves will know your name. If you do not, well, at least it will be quick, haghaghagh!\""
-        ru = ""
+        ru = "'Не стану вам лгать, кроновец, я был против этого боя. Полководец зеленокожих со своим воинством — здесь, на моей арене! Обслуга арены тянула жребий, кому открывать ворота. Если выживете, о вас узнают сами визири. Если нет — что ж, по крайней мере, это будет быстро, ха-ха-ха!'"
     }
     // FILE: scripts\arena\compositions\legend_orcs_low_arena_composition.nut
     // context: legend_orcs_low_arena_composition.create.m.DisplayText
     {
         en = "\"Greenskins! Young ones, mind you, barely bigger than a camel and only twice as ill-tempered. The hunters catch them before they are done growing, which I am told is the only time anyone catches them at all. They have no notion of fear and even less of tactics, so they will simply run at you. Do with that what you will.\""
-        ru = ""
+        ru = "'Зеленокожие! Молодые, заметьте, едва крупнее верблюда и всего лишь вдвое злее. Охотники ловят их, пока они ещё не выросли; говорят, только в эту пору их вообще можно поймать. Они не ведают страха, а о тактике и вовсе не слышали, так что просто побегут на вас. Делайте с этим что хотите.'"
     }
     // context: legend_orcs_low_arena_composition.generateDisplayName.m.DisplayName
     {
         // this.m.DisplayName = ::MSU.Array.rand(::BDP.Arena.CompositionNames.Orcs) + " of " + ::MSU.Array.rand(titles);
         mode = "pattern"
-        en = "<::MSU.Array.rand(::BDP.Arena.CompositionNames.Orcs)> of <::MSU.Array.rand(titles)>"
-        ru = ""
+        en = "<orcs:str> of <title:str>"
+        ru = "<orcs:t> — <title:t>"
     }
     // FILE: scripts\arena\compositions\legend_redback_spider_arena_composition.nut
     // context: legend_redback_spider_arena_composition.create.m.DisplayText
     {
         en = "\"Those are not fig trees, and they are no ordinary spiders either. See the red on their backs? The alchemists say that is how you tell the mothers of a brood from their children, and that their venom drops an ox before it has finished falling. A few of the children are in there with them. Bring a big boot.\""
-        ru = ""
+        ru = "'Это вам не фиговые деревья, да и пауки тут не обычные. Видите красное на их спинах? Алхимики говорят, так отличают матерей выводка от их детей, а яд у них валит быка ещё до того, как тот успеет упасть. Несколько их детёнышей там вместе с ними. Прихватите большой сапог.'"
     }
     // context: legend_redback_spider_arena_composition.generateDisplayName.m.DisplayName
     {
         // this.m.DisplayName = ::MSU.Array.rand(::BDP.Arena.CompositionNames.RedbackSpider) + " of " + ::MSU.Array.rand(titles);
         mode = "pattern"
-        en = "<::MSU.Array.rand(::BDP.Arena.CompositionNames.RedbackSpider)> of <::MSU.Array.rand(titles)>"
-        ru = ""
+        en = "<redbacks:str> of <title:str>"
+        ru = "<redbacks:t> — <title:t>"
     }
     // FILE: scripts\arena\compositions\legend_rock_unhold_arena_composition.nut
     // context: legend_rock_unhold_arena_composition.create.m.DisplayText
     {
         en = "\"You know the giants of the north, the 'unholds'? These two are to those what those are to you. Their hides are like quarried stone, the handlers broke nine spears on one of them and it did not so much as turn around. I am told they mend their wounds while they fight, so my advice is to hurt them faster than that. Simple, yes?\""
-        ru = ""
+        ru = "'Знаете северных гигантов — троллей? Эти двое для них — то же, что они для вас. Их шкуры — точно камень из каменоломни: погонщики сломали о одного из них девять копий, а он даже не обернулся. Говорят, они залечивают раны прямо в бою, так что мой совет — наносить им раны быстрее. Просто, да?'"
     }
     // context: legend_rock_unhold_arena_composition.generateDisplayName.m.DisplayName
     {
         // this.m.DisplayName = ::MSU.Array.rand(::BDP.Arena.CompositionNames.RockUnhold) + " of " + ::MSU.Array.rand(titles);
         mode = "pattern"
-        en = "<::MSU.Array.rand(::BDP.Arena.CompositionNames.RockUnhold)> of <::MSU.Array.rand(titles)>"
-        ru = ""
+        en = "<unholds:str> of <title:str>"
+        ru = "<unholds:t> — <title:t>"
     }
     // FILE: scripts\arena\compositions\legend_skin_ghouls_low_arena_composition.nut
     // context: legend_skin_ghouls_low_arena_composition.create.m.DisplayText
     {
         en = "\"You know the gnashslashers, the ghoulish things that eat the dead? Half of these are just that. The other half, the alchemists say, went hungry for so long that it changed them. Paler. Meaner. And they do not wait for you to be dead first. They all grow as they feed, so I would advise you to keep all of your men in one piece.\""
-        ru = ""
+        ru = "'Знаете скрежещущих потрошителей, этих упырей, что едят мертвецов? Половина из них — как раз такие. Другая половина, по словам алхимиков, так долго голодала, что это их изменило. Бледнее. Злее. И они не станут ждать, пока вы умрёте. Все они растут по мере того, как кормятся, так что советую вам сохранить всех своих людей целыми.'"
     }
     // context: legend_skin_ghouls_low_arena_composition.generateDisplayName.m.DisplayName
     {
         // this.m.DisplayName = ::MSU.Array.rand(::BDP.Arena.CompositionNames.SkinGhouls) + " of " + ::MSU.Array.rand(titles);
         mode = "pattern"
-        en = "<::MSU.Array.rand(::BDP.Arena.CompositionNames.SkinGhouls)> of <::MSU.Array.rand(titles)>"
-        ru = ""
+        en = "<ghouls:str> of <title:str>"
+        ru = "<ghouls:t> — <title:t>"
     }
     // FILE: scripts\arena\compositions\legend_stollwurm_arena_composition.nut
     // context: legend_stollwurm_arena_composition.create.m.DisplayText
     {
         en = "\"I have run these pits for thirty years and I never had to widen the gate before. They dug this thing out of a mountain. It is like the green wurms the northerners fear, only older, and larger, and far angrier about being here. The masons want it dead before it brings the stands down, so the purse is generous. May the Gilder watch over you, for I will be watching from much further away.\""
-        ru = ""
+        ru = "'Я заправляю этими ямами тридцать лет, и мне ещё ни разу не приходилось расширять ворота. Они выкопали эту тварь из горы. Она похожа на зелёных линдвурмов, которых боятся северяне, только старше, больше и куда злее оттого, что оказалась здесь. Каменщики хотят прикончить её, пока она не обрушила трибуны, поэтому награда щедрая. Пусть Златоликий присматривает за вами, а я буду смотреть на это издалека.'"
     }
     // context: legend_stollwurm_arena_composition.generateDisplayName.m.DisplayName
     {
         // this.m.DisplayName = "The " + ::MSU.Array.rand(::BDP.Arena.CompositionNames.Stollwurm) + " of " + ::MSU.Array.rand(titles);
         mode = "pattern"
-        en = "The <::MSU.Array.rand(::BDP.Arena.CompositionNames.Stollwurm)> of <::MSU.Array.rand(titles)>"
-        ru = ""
+        en = "The <stollwurms:str> of <title:str>"
+        ru = "<stollwurms:t> — <title:t>"
     }
     // FILE: scripts\arena\compositions\legend_white_direwolf_arena_composition.nut
     // context: legend_white_direwolf_arena_composition.create.m.DisplayText
     {
         en = "\"The hounds of the north have kings, did you know? White as bone and near as big as a pony. It cost the Vizier a fortune and two dozen hunters to bring a pair of them here, and they have not eaten since they arrived, though not for lack of offering. Their pack came with them. I think they have been saving their appetite for you.\""
-        ru = ""
+        ru = "'А вы знали, что у северных псов есть свои короли? Белые, точно кость, и почти ростом с пони. Визирю это стоило целого состояния и двух дюжин охотников, чтобы привезти сюда пару таких, и с тех пор они не ели, хотя кормить их пытались. Их стая прибыла вместе с ними. Думаю, они берегли аппетит для вас.'"
     }
     // context: legend_white_direwolf_arena_composition.generateDisplayName.m.DisplayName
     {
         // this.m.DisplayName = ::MSU.Array.rand(::BDP.Arena.CompositionNames.WhiteDirewolf) + " of " + ::MSU.Array.rand(titles);
         mode = "pattern"
-        en = "<::MSU.Array.rand(::BDP.Arena.CompositionNames.WhiteDirewolf)> of <::MSU.Array.rand(titles)>"
-        ru = ""
+        en = "<direwolves:str> of <title:str>"
+        ru = "<direwolves:t> — <title:t>"
     }
     // FILE: scripts\contracts\contracts\legend_bandit_army_contract.nut
     // context: legend_bandit_army_contract.create.m.Name
@@ -74290,90 +74047,90 @@ local pairs = [
     // context: legend_heater_shield_blueprint.create.m.PreviewCraftable.m.Name
     {
         en = "Company Heater Shield"
-        ru = ""
+        ru = "Треугольный щит роты"
     }
     // FILE: scripts\crafting\blueprints\legend_horn_plate_blueprint.nut
     // context: legend_horn_plate_blueprint.create.m.PreviewCraftable.m.Name
     {
         en = "Kraken Horn Plate"
-        ru = ""
+        ru = "Пластина из рога кракена"
     }
     // FILE: scripts\crafting\blueprints\legend_kite_shield_blueprint.nut
     // context: legend_kite_shield_blueprint.create.m.PreviewCraftable.m.Name
     {
         en = "Company Kite Shield"
-        ru = ""
+        ru = "Каплевидный щит роты"
     }
     // FILE: scripts\crafting\blueprints\legend_lindwurm_helmet_blueprint.nut
     // context: legend_lindwurm_helmet_blueprint.create.m.PreviewCraftable.m.Name
     {
         en = "Lindwurm's Helmet"
-        ru = ""
+        ru = "Шлем линдвурма"
     }
     // FILE: scripts\crafting\blueprints\legend_lindwurm_scale_armor_blueprint.nut
     // context: legend_lindwurm_scale_armor_blueprint.create.m.PreviewCraftable.m.Name
     {
         en = "Lindwurm Scales"
-        ru = ""
+        ru = "Чешуя линдвурма"
     }
     // FILE: scripts\crafting\blueprints\legend_mountain_armor_blueprint.nut
     // context: legend_mountain_armor_blueprint.create.m.PreviewCraftable.m.Name
     {
         en = "Mountain Armor"
-        ru = ""
+        ru = "Горные доспехи"
     }
     // FILE: scripts\crafting\blueprints\legend_skin_armor_blueprint.nut
     // context: legend_skin_armor_blueprint.create.m.PreviewCraftable.m.Name
     {
         en = "Skinghoul Armor"
-        ru = ""
+        ru = "Доспех из бледного упыря"
     }
     // FILE: scripts\crafting\blueprints\legend_tower_shield_blueprint.nut
     // context: legend_tower_shield_blueprint.create.m.PreviewCraftable.m.Name
     {
         en = "Company Tower Shield"
-        ru = ""
+        ru = "Башенный щит роты"
     }
     // FILE: scripts\crafting\blueprints\legend_warlock_cloak_blueprint.nut
     // context: legend_warlock_cloak_blueprint.create.m.PreviewCraftable.m.Name
     {
         en = "Warlock Cloak"
-        ru = ""
+        ru = "Плащ чернокнижника"
     }
     // FILE: scripts\crafting\blueprints\legend_warlock_skull_blueprint.nut
     // context: legend_warlock_skull_blueprint.create.m.PreviewCraftable.m.Name
     {
         en = "Warlock Skull Faceplate"
-        ru = ""
+        ru = "Черепная личина чернокнижника"
     }
     // FILE: scripts\crafting\blueprints\unused\legend_armored_dog_blueprint.nut
     // context: legend_armored_dog_blueprint.create.m.PreviewComponents[0].Instance.m.Name
     {
         en = "Armored Wardog"
-        ru = ""
+        ru = "Бронированный боевой пёс"
     }
     // FILE: scripts\crafting\blueprints\unused\legend_armored_hound_blueprint.nut
     // context: legend_armored_hound_blueprint.create.m.PreviewComponents[0].Instance.m.Name
     {
         en = "Armored Warhound"
-        ru = ""
+        ru = "Бронированная боевая собака"
     }
     // FILE: scripts\crafting\legend_rune.nut
     // context: legend_rune.getRuneSigilTooltip
     {
         en = "This item is inscribed with a rune sigil, even though it shouldn't have been: please report this bug."
-        ru = ""
+        ru = "На этом предмете выгравирована рунная сигила, хотя её здесь быть не должно: пожалуйста, сообщите об этой ошибке."
     }
     // FILE: scripts\crafting\legend_warlock_blueprint.nut
     // context: legend_warlock_blueprint.getTooltipForSkill.text
     {
         en = "Background: Necromancer"
-        ru = ""
+        ru = "Предыстория: Некромант"
     }
     // context: legend_warlock_blueprint.getTooltipForSkill.text
     {
         en = "Requires a Necromancer to craft."
-        ru = ""
+        ru = "Для изготовления требуется некромант."
     }
     // FILE: scripts\encounters\camp\_legend_tips_encounter.nut
     // context: _legend_tips_encounter.create.m.Name
@@ -75451,54 +75208,50 @@ local pairs = [
     // en = "dude"  // имя переменной шаблона
     // FILE: scripts\entity\tactical\enemies\legend_bandit_outrider.nut
     // context: legend_bandit_outrider.create.m.ShakeLayers
-    {
-        en = "wolf"
-        ru = ""
-    }
+    // en = "wolf"  // внутренний ключ слоёв анимации
     // context: legend_bandit_outrider.spawnDeadWolf.corpse.CorpseName
     {
         en = "A Horse"
-        ru = ""
+        ru = "Лошадь"
     }
     // FILE: scripts\entity\tactical\enemies\legend_bandit_raider_wolf.nut
     // context: legend_bandit_raider_wolf.create.m.Name
     {
         en = "Disguised Bandit"
-        ru = ""
+        ru = "Переодетый бандит"
     }
     // FILE: scripts\entity\tactical\enemies\legend_basilisk_drone.nut
     // context: legend_basilisk_drone.generateCorpse.corpse.CorpseName
     {
         en = "A Basilisk Drone"
-        ru = ""
+        ru = "Василиск-трутень"
     }
     // FILE: scripts\entity\tactical\enemies\legend_basilisk_sentry.nut
     // context: legend_basilisk_sentry.generateCorpse.corpse.CorpseName
     {
         en = "A Basilisk Sentry"
-        ru = ""
+        ru = "Василиск-страж"
     }
     // FILE: scripts\entity\tactical\enemies\legend_bear.nut
     // context: legend_bear.generateCorpse.corpse.CorpseName
     {
         en = "A Bear"
-        ru = ""
+        ru = "Медведь"
     }
     // FILE: scripts\entity\tactical\enemies\legend_catapult.nut
     // context: legend_catapult.generateCorpse.corpse.CorpseName
     {
         en = "A catapult"
-        ru = ""
+        ru = "Катапульта"
     }
     // FILE: scripts\entity\tactical\enemies\legend_demon_alp.nut
     // context: legend_demon_alp.create.m.Flags.add()
     // en = "demon"  // внутренняя строка (v19)
     // context: legend_demon_alp.generateCorpse.corpse.CorpseName
     {
-        // corpse.CorpseName = "A " + this.getName();
         mode = "pattern"
-        en = "A <this.getName()>"
-        ru = ""
+        en = "A <name:str>"
+        ru = "<name:t>"
     }
     // FILE: scripts\entity\tactical\enemies\legend_demon_hound.nut
     // context: legend_demon_hound.teleport.::logDebug()
@@ -75507,221 +75260,187 @@ local pairs = [
     // context: legend_goblin_direwolf_rider.spawnDeadWolf.corpse.CorpseName
     {
         en = "A Direwolf"
-        ru = ""
+        ru = "Лютоволк"
     }
     // FILE: scripts\entity\tactical\enemies\legend_goblin_fiend.nut
     // context: legend_goblin_fiend.onDeath.corpse.CorpseName
-    {
-        // corpse.CorpseName  = "A " + getName();
-        mode = "pattern"
-        en = "A <getName()>"
-        ru = ""
-    }
+    // en = "A <getName()>"  // дубль правила 'A <name:str>'
     // FILE: scripts\entity\tactical\enemies\legend_goblin_white_direwolf_rider.nut
     // context: legend_goblin_white_direwolf_rider.spawnDeadWolf.corpse.CorpseName
     {
         en = "A Whitewolf"
-        ru = ""
+        ru = "Белый волк"
     }
     // FILE: scripts\entity\tactical\enemies\legend_goblin_witch_doctor.nut
     // context: legend_goblin_witch_doctor.onDeath.updateAchievement()
-    {
-        en = "Wildgrowth"
-        ru = ""
-    }
+    // en = "Wildgrowth"  // идентификатор достижения
     // FILE: scripts\entity\tactical\enemies\legend_greenwood_schrat.nut
     // context: legend_greenwood_schrat.generateCorpse.corpse.CorpseName
     {
         en = "A Greenwood Schrat"
-        ru = ""
+        ru = "Могучий леший"
     }
     // FILE: scripts\entity\tactical\enemies\legend_hexe_leader.nut
     // context: legend_hexe_leader.onDeath.updateAchievement()
-    {
-        en = "BagAHag"
-        ru = ""
-    }
+    // en = "BagAHag"  // идентификатор достижения
     // context: legend_hexe_leader.generateCorpse.corpse.CorpseName
     {
         en = "A Hexe"
-        ru = ""
+        ru = "Ведьма"
     }
     // FILE: scripts\entity\tactical\enemies\legend_horse.nut
     // context: legend_horse.onDeath.updateAchievement()
-    {
-        en = "Ulfhednar"
-        ru = ""
-    }
+    // en = "Ulfhednar"  // идентификатор достижения
     // FILE: scripts\entity\tactical\enemies\legend_orc_behemoth.nut
     // context: legend_orc_behemoth.generateCorpse.corpse.CorpseName
     {
         en = "An Orc Behemoth"
-        ru = ""
+        ru = "Орк-бегемот"
     }
     // FILE: scripts\entity\tactical\enemies\legend_orc_elite.nut
     // context: legend_orc_elite.generateCorpse.corpse.CorpseName
     {
         en = "An Orc Elite"
-        ru = ""
+        ru = "Элитный орк"
     }
     // FILE: scripts\entity\tactical\enemies\legend_redback_spider.nut
     // context: legend_redback_spider.generateCorpse.corpse.CorpseName
     {
         en = "A Redback Webknecht"
-        ru = ""
+        ru = "Красный сетеплёт"
     }
     // FILE: scripts\entity\tactical\enemies\legend_rock_unhold.nut
     // context: legend_rock_unhold.m.Biome
-    {
-        en = "grass"
-        ru = ""
-    }
+    // en = "grass"  // ключ облика (биома)
     // context: legend_rock_unhold.generateCorpse.corpse.CorpseName
     {
         en = "A Rock Unhold"
-        ru = ""
+        ru = "Каменный тролль"
     }
     // FILE: scripts\entity\tactical\enemies\legend_rock_unhold_frost.nut
     // context: legend_rock_unhold_frost.create.m.Biome
-    {
-        en = "winter"
-        ru = ""
-    }
+    // en = "winter"  // ключ облика (биома)
     // FILE: scripts\entity\tactical\enemies\legend_spider_cluster.nut
     // context: legend_spider_cluster.generateCorpse.corpse.CorpseName
     {
         en = "A dead cluster of Hatchlings"
-        ru = ""
+        ru = "Мёртвое скопление паучат"
     }
     // FILE: scripts\entity\tactical\enemies\legend_stollwurm.nut
     // context: legend_stollwurm.generateCorpse.corpse.CorpseName
     {
         en = "A Stollwurm"
-        ru = ""
+        ru = "Штолльвурм"
     }
     // FILE: scripts\entity\tactical\enemies\legend_stollwurm_tail.nut
     // context: legend_stollwurm_tail.onDamageReceived.::Tactical.EventLog.logEx()
     {
-        // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(this) + "\'s natural armor is hit for [b]" + ::Math.floor(_hitInfo.DamageArmor) + "[/b] damage");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this)>'s natural armor is hit for [b]<::Math.floor(_hitInfo.DamageArmor)>[/b] damage"
-        ru = ""
+        en = "<actor:str_tag>'s natural armor is hit for [b]<damage:int>[/b] damage"
+        ru = "<actor>: естественная броня получает [b]<damage>[/b] урона"
     }
     // context: legend_stollwurm_tail.onDamageReceived.worsenMood()
     {
         en = "Suffered an injury"
-        ru = ""
+        ru = "Получил травму"
     }
     // context: legend_stollwurm_tail.onDamageReceived.::Tactical.EventLog.logEx()
     {
-        // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(this) + "\'s " + ::Const.Strings.BodyPartName[_hitInfo.BodyPart] + " is hit for [b]" + ::Math.floor(damage) + "[/b] damage and suffers " + injury.getNameOnly() + "!");
         mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this)>'s <::Const.Strings.BodyPartName[_hitInfo.BodyPart]> is hit for [b]<::Math.floor(damage)>[/b] damage and suffers <injury.getNameOnly()>!"
-        ru = ""
+        en = "<actor:str_tag>'s <part:str> is hit for [b]<damage:int>[/b] damage and suffers <injury:str>!"
+        ru = "<actor>: <part> получает [b]<damage>[/b] урона и получает травму: <injury>!"
     }
     // context: legend_stollwurm_tail.onDamageReceived.::Tactical.EventLog.logEx()
-    {
-        // ::Tactical.EventLog.logEx(::Const.UI.getColorizedEntityName(this) + "\'s " + ::Const.Strings.BodyPartName[_hitInfo.BodyPart] + " is hit for [b]" + ::Math.floor(damage) + "[/b] damage");
-        mode = "pattern"
-        en = "<::Const.UI.getColorizedEntityName(this)>'s <::Const.Strings.BodyPartName[_hitInfo.BodyPart]> is hit for [b]<::Math.floor(damage)>[/b] damage"
-        ru = ""
-    }
+    // en = "<::Const.UI.getColorizedEntityName(this)>'s <::Const.Strings.BodyPartName[_hitInfo.BodyPart]> is hit for [b]<::Math.floor(damage)>[/b] damage"  // дубль общего правила урона по части тела
     // FILE: scripts\entity\tactical\humans\legend_poacher_guest.nut
     // context: legend_poacher_guest.onInit.m.Title
     {
         en = "the Poacher"
-        ru = ""
+        ru = "Браконьер"
     }
     // FILE: scripts\entity\tactical\legend_enraged_hyena.nut
     // context: legend_enraged_hyena.onDeath.corpse.CorpseName
     {
         en = "An Enraged Hyena"
-        ru = ""
+        ru = "Бешеная гиена"
     }
     // FILE: scripts\entity\tactical\legend_randomized_unit_abstract.nut
     // context: legend_randomized_unit_abstract.pickPerk.attr
-    {
-        en = "Attributes"
-        ru = ""
-    }
+    // en = "Attributes"  // внутренний ключ
     // context: legend_randomized_unit_abstract.pickPerk.tabl
-    {
-        en = "Tree"
-        ru = ""
-    }
+    // en = "Tree"  // внутренний ключ
     // FILE: scripts\entity\tactical\legends_player_horserider.nut
     // context: legends_player_horserider.setScenarioValues.newName
     {
-        // local newName = riderName + " and " + horseName;
         mode = "pattern"
-        en = "<riderName> and <horseName>"
-        ru = ""
+        en = "<riderName:str> and <horseName:str>"
+        ru = "<riderName> и <horseName>"
     }
     // FILE: scripts\entity\tactical\objective\legend_cart.nut
     // context: legend_cart.create.m.Name
     {
         en = "Caravan Donkey"
-        ru = ""
+        ru = "Караванный осёл"
     }
     // context: legend_cart.onDeath.corpse.CorpseName
     {
         en = "A Donkey"
-        ru = ""
+        ru = "Осёл"
     }
     // FILE: scripts\entity\tactical\objects\desert_camp_ottoman.nut
     // context: desert_camp_ottoman.getName
     {
         en = "Foot stool"
-        ru = ""
+        ru = "Подставка для ног"
     }
     // context: desert_camp_ottoman.getDescription
     {
         en = "Soft footstool for this camp's inhabitants."
-        ru = ""
+        ru = "Мягкая подставка под ноги обитателей этого лагеря."
     }
     // FILE: scripts\entity\tactical\objects\desert_camp_table.nut
     // context: desert_camp_table.getName
     {
         en = "Table"
-        ru = ""
+        ru = "Стол"
     }
     // context: desert_camp_table.getDescription
     {
         en = "Wooden table for this camp's inhabitants."
-        ru = ""
+        ru = "Деревянный стол для обитателей этого лагеря."
     }
     // FILE: scripts\entity\tactical\objects\legend_stalagmite.nut
     // context: legend_stalagmite.getName
     {
         en = "Stalagmite"
-        ru = ""
+        ru = "Сталагмит"
     }
     // context: legend_stalagmite.getDescription
     {
         en = "A solid rock wall. Blocks movement and line of sight."
-        ru = ""
+        ru = "Сплошная каменная стена. Блокирует передвижение и линию обзора."
     }
     // FILE: scripts\entity\tactical\objects\legend_tournament_spectator.nut
     // context: legend_tournament_spectator.getName
     {
         en = "Spectator"
-        ru = ""
+        ru = "Зритель"
     }
     // context: legend_tournament_spectator.getDescription
     {
         en = "A spectator cheering for the tournament fight"
-        ru = ""
+        ru = "Зритель, болеющий за участников турнирного боя"
     }
     // FILE: scripts\entity\tactical\objects\tree_sticks.nut
     // context: tree_sticks.getName
     {
         en = "Pile of sticks"
-        ru = ""
+        ru = "Груда палок"
     }
     // context: tree_sticks.getDescription
     {
         en = "A pile of sticks from a chopped tree."
-        ru = ""
+        ru = "Груда палок от срубленного дерева."
     }
     // FILE: scripts\entity\world\camp\buildings\barber_building.nut
     // context: barber_building.create.m.Slot
@@ -76974,56 +76693,56 @@ local pairs = [
     // context: legend_beast_den_location.onSpawned.m.Name
     {
         en = "Beast Den"
-        ru = ""
+        ru = "Логово зверя"
     }
     // context: legend_beast_den_location.onSpawned.m.Description
     {
         en = "Tracks lead into this cave in the rocks. Whatever made them is still inside."
-        ru = ""
+        ru = "Следы ведут в эту пещеру в скалах. Тот, кто их оставил, всё ещё внутри."
     }
     // FILE: scripts\entity\world\locations\legend_spider_nest_location.nut
     // context: legend_spider_nest_location.getDescription
     {
         en = "Webknechts have made a nest here. Their eggs and webs make for a treacherous place for both unsuspecting travellers and the hapless townsfolk abducted from nearby settlements."
-        ru = ""
+        ru = "Сетеплёты устроили здесь гнездо. Их яйца и паутина делают это место коварным как для беспечных путников, так и для несчастных горожан, похищенных из окрестных поселений."
     }
     // context: legend_spider_nest_location.create.m.Name
     {
         en = "Webknecht Nest"
-        ru = ""
+        ru = "Гнездо сетеплётов"
     }
     // FILE: scripts\entity\world\locations\legendary\legend_mummy_location.nut
     // context: legend_mummy_location.getDescription
     {
         en = "An ancient ruin, in a style of architecture you have never seen before."
-        ru = ""
+        ru = "Древние руины в архитектурном стиле, которого вы никогда прежде не видели."
     }
     // context: legend_mummy_location.onSpawned.m.Name
     {
         en = "Ancient Pyramid"
-        ru = ""
+        ru = "Древняя пирамида"
     }
     // FILE: scripts\entity\world\locations\legendary\legend_tournament_location.nut
     // context: legend_tournament_location.getDescription
     {
         en = "A walled tournament ground."
-        ru = ""
+        ru = "Огороженное стеной турнирное поле."
     }
     // context: legend_tournament_location.onSpawned.m.Name
     {
         en = "Tournament"
-        ru = ""
+        ru = "Турнир"
     }
     // FILE: scripts\entity\world\locations\legendary\legend_wizard_tower_location.nut
     // context: legend_wizard_tower_location.getDescription
     {
         en = "The tallest tower you have ever seen, looks like it might fall over"
-        ru = ""
+        ru = "Самая высокая башня, которую вы когда-либо видели; кажется, она вот-вот рухнет."
     }
     // context: legend_wizard_tower_location.onSpawned.m.Name
     {
         en = "Teetering Tower"
-        ru = ""
+        ru = "Шаткая башня"
     }
     // FILE: scripts\entity\world\settlements\buildings\blackmarket_building.nut
     // context: blackmarket_building.create.m.Name.::Legends.Array.rand()
@@ -95008,26 +94727,11 @@ local pairs = [
     }
     // FILE: scripts\preload.nut
     // context: priorityScriptFiles
-    {
-        // scriptsConfigPath + "global",
-        mode = "pattern"
-        en = "<scriptsConfigPath>global"
-        ru = ""
-    }
+    // en = "<scriptsConfigPath>global"  // путь к скрипту (не отображается)
     // context: priorityScriptFiles
-    {
-        // scriptsConfigPath + "ui",
-        mode = "pattern"
-        en = "<scriptsConfigPath>ui"
-        ru = ""
-    }
+    // en = "<scriptsConfigPath>ui"  // путь к скрипту (не отображается)
     // context: priorityScriptFiles
-    {
-        // scriptsConfigPath + "strings",
-        mode = "pattern"
-        en = "<scriptsConfigPath>strings"
-        ru = ""
-    }
+    // en = "<scriptsConfigPath>strings"  // путь к скрипту (не отображается)
     // FILE: scripts\retinue\followers\arena_follower.nut
     // context: arena_follower.create.m.Name
     {
@@ -105341,182 +105045,142 @@ local pairs = [
     // FILE: scripts\states\world\camp_manager.nut
     // context: camp_manager.updateAssignments.text
     {
-        // local text = " from " + this.getBuildingByID(previous).getName() + " to " + this.getBuildingByID(bro.getCampAssignment()).getName();
         mode = "pattern"
-        en = " from <this.getBuildingByID(previous).getName()> to <this.getBuildingByID(bro.getCampAssignment()).getName()>"
-        ru = ""
+        en = " from <prev:str> to <next:str>"
+        ru = ": <prev:t> — <next:t>"
     }
     // context: camp_manager.updateAssignments.addUpdateText()
     {
-        // this.addUpdateText((names.len() == 1 ? names[0] + " moves" : names.len() + " brothers move") + text);
         mode = "pattern"
-        en = "<names[0]> moves<text>"
-        ru = ""
+        en = "<name:str> moves<text:str>"
+        ru = "<name> меняет назначение<text:t>"
     }
     // context: camp_manager.updateAssignments.addUpdateText()
     {
-        // this.addUpdateText((names.len() == 1 ? names[0] + " moves" : names.len() + " brothers move") + text);
         mode = "pattern"
-        en = "<names.len()> brothers move<text>"
-        ru = ""
+        en = "<count:int> brothers move<text:str>"
+        ru = "Бойцы меняют назначение (всего: <count>)<text:t>"
     }
     // context: camp_manager.getResults.biomeText
     {
-        // local biomeText = this.m.StartedWhileEscorting ? "while escorting" : ::Const.World.TerrainLocation[::World.State.getPlayer().getTile().Type];
         en = "while escorting"
-        ru = ""
+        ru = "во время сопровождения"
     }
     // context: camp_manager.getResults.L.text
     {
-        // text = "You were encamped for " + ::Math.floor(this.getElapsedHours()) + " hours " + biomeText + ".",
         mode = "pattern"
-        en = "You were encamped for <::Math.floor(this.getElapsedHours())> hours <biomeText>."
-        ru = ""
+        en = "You were encamped for <hours:int> hours <biomeText:str>."
+        ru = "Вы стояли лагерем <hours> ч. <biomeText:t>."
     }
     // context: camp_manager.update.::World.TopbarDayTimeModule.showMessage()
     {
         en = "ESCORTING"
-        ru = ""
+        ru = "СОПРОВОЖДЕНИЕ"
     }
     // context: camp_manager.update.::World.TopbarDayTimeModule.showMessage()
     {
         en = "ENCAMPED"
-        ru = ""
+        ru = "В ЛАГЕРЕ"
     }
     // context: camp_manager.getCampingUpdateText.updates.push()
     {
-        // updates.push("Hours Encamped: " + ::Math.floor(this.getElapsedHours()));
         mode = "pattern"
-        en = "Hours Encamped: <::Math.floor(this.getElapsedHours())>"
-        ru = ""
+        en = "Hours Encamped: <hours:int>"
+        ru = "Часов в лагере: <hours>"
     }
     // context: camp_manager.setPresetName.::Legends.Mod.Debug.printError().format()
     // en = "Index <_index> greater than length of m.PresetNames"  // отладочный лог
     // context: camp_manager.getUIInformation.result.Title
     {
-        // Title = ::World.Assets.getName() + " Camp",
         mode = "pattern"
-        en = "<::World.Assets.getName()> Camp"
-        ru = ""
+        en = "<company:str> Camp"
+        ru = "Лагерь: <company>"
     }
     // context: camp_manager.getUIInformation.result.SubTitle
     {
         en = "Give various camp tasks to your mercenaries while taking a break from marching."
-        ru = ""
+        ru = "Раздавайте наёмникам разные задания в лагере, пока отдыхаете от похода."
     }
     // FILE: scripts\ui\screens\world\camp_screen.nut
     // context: camp_screen.m.ModuleConfig.[::Legends.Camp.CampBuildings.Commander].name
-    {
-        en = "Commander"
-        ru = ""
-    }
+    // en = "Commander"  // имя модуля (не отображается)
     // context: camp_screen.m.ModuleConfig.[::Legends.Camp.CampBuildings.Enchanter].name
-    {
-        en = "Enchanter"
-        ru = ""
-    }
+    // en = "Enchanter"  // имя модуля (не отображается)
     // context: camp_screen.m.ModuleConfig.[::Legends.Camp.CampBuildings.Gatherer].name
-    {
-        en = "Gatherer"
-        ru = ""
-    }
+    // en = "Gatherer"  // имя модуля (не отображается)
     // context: camp_screen.m.ModuleConfig.[::Legends.Camp.CampBuildings.Healer].name
-    {
-        en = "Healer"
-        ru = ""
-    }
+    // en = "Healer"  // имя модуля (не отображается)
     // context: camp_screen.m.ModuleConfig.[::Legends.Camp.CampBuildings.Painter].name
-    {
-        en = "Painter"
-        ru = ""
-    }
+    // en = "Painter"  // имя модуля (не отображается)
     // context: camp_screen.m.ModuleConfig.[::Legends.Camp.CampBuildings.Workshop].name
-    {
-        en = "Workshop"
-        ru = ""
-    }
+    // en = "Workshop"  // имя модуля (не отображается)
     // context: camp_screen.create
-    {
-        en = "Main"
-        ru = ""
-    }
+    // en = "Main"  // внутренний ключ
     // context: camp_screen.hide.m.JSHandle.asyncCall()
-    {
-        en = "hide"
-        ru = ""
-    }
+    // en = "hide"  // внутренняя команда JS-интерфейсу
     // context: camp_screen.refresh.m.JSHandle.asyncCall()
-    {
-        en = "refresh"
-        ru = ""
-    }
+    // en = "refresh"  // внутренняя команда JS-интерфейсу
     // context: camp_screen.showCampBuildingDialog.m.JSHandle.asyncCall()
-    {
-        en = "Dialog"
-        ru = ""
-    }
+    // en = "Dialog"  // часть имени JS-функции (не отображается)
     // context: camp_screen.getTimeRequired
     {
         en = "No camp tasks have been scheduled..."
-        ru = ""
+        ru = "В лагере не запланировано ни одного задания..."
     }
     // FILE: scripts\ui\screens\world\modules\camp_screen\camp_commander_dialog_module.nut
     // context: camp_commander_dialog_module.m.Description
     {
         en = "Left click or drag assigns a Primary task, right click or drag a Secondary task."
-        ru = ""
+        ru = "Щелчок левой кнопкой или перетаскивание назначает основное задание, щелчок правой или перетаскивание — дополнительное."
     }
     // FILE: scripts\ui\screens\world\modules\camp_screen\camp_crafting_dialog_module.nut
     // context: camp_crafting_dialog_module.m.Description
     {
         en = "Craft trophies and equipment while encamped."
-        ru = ""
+        ru = "Изготавливать трофеи и снаряжение в лагере."
     }
     // FILE: scripts\ui\screens\world\modules\camp_screen\camp_enchanter_dialog_module.nut
     // context: camp_enchanter_dialog_module.m.Description
     {
         en = "Craft powerful runes while encamped."
-        ru = ""
+        ru = "Создавать мощные руны в лагере."
     }
     // FILE: scripts\ui\screens\world\modules\camp_screen\camp_healer_dialog_module.nut
     // context: camp_healer_dialog_module.m.Description
     {
         en = "Mend wounds and tend injuries."
-        ru = ""
+        ru = "Залечивать раны и обрабатывать травмы."
     }
     // FILE: scripts\ui\screens\world\modules\camp_screen\camp_kitchen_dialog_module.nut
     // context: camp_kitchen_dialog_module.m.Description
     {
         en = "Cook food while encamped."
-        ru = ""
+        ru = "Готовить еду в лагере."
     }
     // FILE: scripts\ui\screens\world\modules\camp_screen\camp_painter_dialog_module.nut
     // context: camp_painter_dialog_module.queryRosterInformation.SubTitle
     {
         en = "Customize the appearance of your equipment"
-        ru = ""
+        ru = "Изменять внешний вид своего снаряжения"
     }
     // context: camp_painter_dialog_module.onChangeAppearance.updateAchievement()
-    {
-        en = "AColorfulBand"
-        ru = ""
-    }
+    // en = "AColorfulBand"  // идентификатор достижения
     // FILE: scripts\ui\screens\world\modules\camp_screen\camp_repair_dialog_module.nut
     // context: camp_repair_dialog_module.m.Title
     {
         en = "Repairs"
-        ru = ""
+        ru = "Починка"
     }
     // context: camp_repair_dialog_module.m.Description
     {
         en = "Repair equipment in order left to right, top to bottom. Assign workers in the commanders tent."
-        ru = ""
+        ru = "Ремонтировать снаряжение в порядке слева направо и сверху вниз. Назначайте работников в шатре командира."
     }
     // FILE: scripts\ui\screens\world\modules\camp_screen\camp_workshop_dialog_module.nut
     // context: camp_workshop_dialog_module.m.Description
     {
         en = "Salvage equipment to produce tools in order left to right, top to bottom. Assign workers in the commanders tent."
-        ru = ""
+        ru = "Разбирать снаряжение, чтобы изготавливать инструменты, в порядке слева направо и сверху вниз. Назначайте работников в шатре командира."
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc (helper: склейка описания Supplies)
     {
