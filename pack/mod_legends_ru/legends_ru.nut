@@ -193,6 +193,25 @@ if (("Effects" in ::Legends) && ("EffectDefObjects" in ::Legends.Effects)) tradu
 if (("Actives" in ::Legends) && ("ActiveDefObjects" in ::Legends.Actives)) traducirDefs(::Legends.Actives.ActiveDefObjects);
 if (("Backgrounds" in ::Legends) && ("BackgroundDefObjects" in ::Legends.Backgrounds)) traducirDefs(::Legends.Backgrounds.BackgroundDefObjects);
 
+// Деревья-шаблоны собраны копиями определений ещё до нашей очереди;
+// переводим имена и подсказки в их строках и картах.
+local function traducirEntrada(_p) {
+    if (typeof _p != "table") return;
+    if ("Name" in _p && typeof _p.Name == "string") _p.Name = trNombre(_p.Name);
+    if ("Tooltip" in _p && typeof _p.Tooltip == "string") _p.Tooltip = trTexto(_p.Tooltip);
+}
+local function traducirPlantilla(_t) {
+    if (typeof _t != "table") return;
+    if ("Tree" in _t && typeof _t.Tree == "array")
+        foreach (fila in _t.Tree)
+            if (typeof fila == "array")
+                foreach (p in fila) traducirEntrada(p);
+    if ("Map" in _t && typeof _t.Map == "table")
+        foreach (_k, p in _t.Map) traducirEntrada(p);
+}
+if (("Perks" in ::Const) && ("PerksTreeTemplate" in ::Const.Perks)) traducirPlantilla(::Const.Perks.PerksTreeTemplate);
+if (("Professions" in ::Legends) && ("ProfessionsTreeTemplate" in ::Legends.Professions)) traducirPlantilla(::Legends.Professions.ProfessionsTreeTemplate);
+
 if (("DefsHelpers" in ::Legends) && ("convertToDisplayName" in ::Legends.DefsHelpers) && typeof ::Legends.DefsHelpers.convertToDisplayName == "function") {
     local convOriginal = ::Legends.DefsHelpers.convertToDisplayName;
     ::Legends.DefsHelpers.convertToDisplayName = function (_string, _strip = "Legend") {
