@@ -86645,889 +86645,876 @@ local pairs = [
     // context: legend_mummy_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_173.png[/img]{As the sand swallows your feet you scramble to the zenith of the next sand dune, the crest gives way to more of the same — the sands part between the hypnotising peaks between the valleys, occasionally sprinkled with columns, collapsed entrances and skeletons — human and animal alike. Further afield you see the triangular tip of a rigid structure, the shape tickles the back of your mind in a way you can't describe.\n\n As you wade closer the aspect persists. At a closer distance you can see layers to it, as if continuously rebuilt or made from other materials and unphased by the passing of time. A sense of dread washes over you and the company. The entrance is small, but welcomes a king.\n\n Against your better judgement you make your way in.\n\n The air inside is warm, but stale. Time has not just wound backwards, but stopped entirely. Small pots and urns make mickles around the entryways and columns — a shining beacon for graverobbers, yet remaining tall, proud and untouched by all, until now.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_173.png[/img]{Песок поглощает ваши ступни, и вы карабкаетесь на гребень следующей дюны. Гребень открывает всё ту же картину: пески расступаются между завораживающими вершинами и долинами, то здесь, то там усеянными колоннами, обрушенными входами и скелетами — людскими и звериными. Вдалеке виднеется треугольный шпиль строгого сооружения; его облик щекочет где-то в глубине сознания, но описать его вы не можете.\n\n Чем ближе вы подходите, тем сильнее крепнет это ощущение. Вблизи заметны слои, словно его непрерывно перестраивали или сложили из других материалов, и время ему нипочём. Вас и отряд охватывает чувство ужаса. Вход невелик, но достоин короля.\n\n Вопреки здравому смыслу вы входите внутрь.\n\n Воздух внутри тёплый, но затхлый. Время не просто повернуло вспять — оно остановилось совсем. Небольшие горшки и урны теснятся у входов и колонн — сияющий маяк для расхитителей могил, и всё же они стоят высоко, гордо и нетронуто, до сей поры.}"
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Options.Text
     {
         en = "More treasure for us then!"
-        ru = ""
+        ru = "Значит, больше сокровищ для нас!"
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Let's not disturb what rests here."
-        ru = ""
+        ru = "Не будем тревожить то, что здесь покоится."
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_89.png[/img]{As you slowly make pace into the monolith, the temperature dramatically drops to a more comfortable level, the shade causing your skin writhe with comfort from the heat outside. \n\n The room is mostly blank, the only distinguishing feature aside from the inscribed walls are stone caskets of varying quality — some depict great battles, a figure whipping servants and others who are partaking in a form of ritual that has been purposely defaced. Others remain blank — either not important enough to be worth more time of the craftsmen or simply unfinished.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_89.png[/img]{Медленно углубляясь в монолит, вы чувствуете, как температура резко падает до более приятной, а прохлада тени заставляет кожу блаженно вздрогнуть после уличного зноя. \n\n Зал почти пуст; кроме испещрённых надписями стен, внимание привлекают лишь каменные саркофаги разного качества — на одних изображены великие битвы, фигура, стегающая слуг, и другие, участвующие в неком обряде, который кто-то намеренно обезобразил. Другие остались пустыми — то ли их владельцы не были достаточно важны, чтобы мастера тратили на них больше времени, то ли работа просто не была закончена.}"
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Options.Text
     {
         en = "What was that noise?"
-        ru = ""
+        ru = "Что это за шум?"
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_89.png[/img]{As you inch closer you begin to realise that fingers have smudged and flailed against the inside enclosure of the sarcophagus, some caskets have been opened from inside, while others had outside assistance. \n\n However, all of them are empty. \n\n The air begins to feel warm again suddenly, there is more in this chamber than you suspected. A figure of a man catches your eye, it opens its mouth as it plods from the darkness. \n\n Words do not come, only a trickle of sand and skin.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_89.png[/img]{Подходя ближе, вы начинаете понимать: изнутри крышки саркофагов покрыты размазанными следами и царапинами пальцев; некоторые гробы вскрыты изнутри, а другим помогли снаружи. \n\n Однако все они пусты. \n\n Воздух внезапно снова теплеет — в этом покое таится больше, чем вы предполагали. Ваше внимание привлекает фигура человека; она тяжело выступает из темноты и раскрывает рот. \n\n Слов оттуда нет — лишь тонкая струйка песка и кожи.}"
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Options.Text
     {
         en = "The dead are upon us!"
-        ru = ""
+        ru = "Мертвецы наступают!"
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Options.getResult.p.CombatID
     // en = "Mastaba"  // внутренний ключ
     // context: legend_mummy_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_89.png[/img]{The ancient queen crumbles to ash before you, leaving nothing left in the chamber but sand.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_89.png[/img]{Древняя королева рассыпается пеплом у вас на глазах, и в покое не остаётся ничего, кроме песка.}"
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Options.Text
     {
         en = "What was that?"
-        ru = ""
+        ru = "Что это было?"
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_173.png[/img]The mercenaries run out into the blazing sun again.%SPEECH_ON%Perhaps another time?%SPEECH_OFF%One sellsword says. %randombrother% nods.%SPEECH_ON%Another time, aye. Maybe a time far away from now, when I'm out retired and farkin' whoors, then y'all can dip down into the darkness and go gallivanting with dead wizards. Does that time work for y'all?%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_173.png[/img]Наёмники снова выбегают на солнцепёк.%SPEECH_ON%Может, в другой раз?%SPEECH_OFF% — говорит один наёмник. %randombrother% кивает.%SPEECH_ON%В другой раз, ага. Может, когда я уже выйду на пенсию и буду трахать шлюх, тогда вы сможете спуститься во тьму и порезвиться с мёртвыми колдунами. Такое время вам подойдёт?%SPEECH_OFF%"
     }
     // context: legend_mummy_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Perhaps one day..."
-        ru = ""
+        ru = "Может быть, однажды..."
     }
     // FILE: scripts\events\events\legends\location\legend_tournament_enter_event.nut
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{ You approach a large metal door set into a huge defensive wall. There is clearly only one way in. A guard calls down from the battlements %SPEECH_ON%Here for the tournament? Never heard of you. Prove yourselves in the southern arena before you tread these hallowed grounds.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{ Вы подходите к большой металлической двери в огромной крепостной стене. Войти явно можно только одним путём. Стражник окликает вас со стены: %SPEECH_ON%На турнир? Никогда о вас не слыхал. Докажите, чего стоите, на южной арене, прежде чем ступать на эту священную землю.%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "We must head to the arena."
-        ru = ""
+        ru = "Нужно идти на арену."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_31.png[/img]{ You approach a large metal door set into a huge defensive wall. There is clearly only one way in. A guard calls down from the battlements gesturing towards your arena veteran %SPEECH_ON%Hail %veteran%! I heard of your performance in the arena, but who are these welps with you? Your party will need at least three veterans before we can let you in to the grand tournament. Teach them your ways and come back, we look forward to seeing you in the tourney. %SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_31.png[/img]{ Вы подходите к большой металлической двери в огромной крепостной стене. Войти явно можно только одним путём. Стражник окликает вас со стены, указывая на вашего ветерана арены: %SPEECH_ON%Приветствую, %veteran%! Я слышал о твоих выступлениях на арене, но кто эти щенки с тобой? Чтобы попасть на великий турнир, в отряде нужно хотя бы трое ветеранов. Научи их уму-разуму и возвращайся — ждём тебя на турнире. %SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "We must return to the arena."
-        ru = ""
+        ru = "Нужно вернуться на арену."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{You approach the huge defensive wall, the metal door opens without a guard in sight. As you pass through the gates a round of trumpets call out, and a voice echoes. %SPEECH_ON%Welcome %companyname% to the grand tournament!%SPEECH_OFF% A scattered round of applause follows the announcement and you head into the entrance hall.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Вы подходите к огромной крепостной стене, и металлическая дверь отворяется сама — ни одного стражника в поле зрения. Едва вы проходите в ворота, звучит торжественный туш труб, и раздаётся голос. %SPEECH_ON%Добро пожаловать на великий турнир, %companyname%!%SPEECH_OFF% Вслед за объявлением слышатся редкие аплодисменты, и вы направляетесь в приёмный зал.}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "The welcome we deserve."
-        ru = ""
+        ru = "Приём, которого мы заслуживаем."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_91.png[/img]{On the other side of the hall a door opens and a confident woman strides up to you. The trumpets sound again and a voice announces Artemisia, marshal of the grand tournament. She carries herself with the bearing of a fighter, wearing well made chainmail, a well worn scabbard and a welcoming smile. %SPEECH_ON%Good to see the renowned %companyname%, I am glad to see you have joined us among the ranks of the greatest fighters. Have you come for bragging rights, or coin? No matter, you shall find both here%SPEECH_OFF% She leads you to a window that looks down on a large grassy arena where rich patrons watch on as warriors are sparring with one another. %SPEECH_ON%We have three events to compete in today, a Show Match against a specific foe of your choosing, The Gauntlet against endless waves of humans, or The Grand Melee against a mix of all foes. Would you like to compete today? %SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_91.png[/img]{В другом конце зала отворяется дверь, и к вам уверенным шагом подходит женщина. Вновь звучат трубы, и голос объявляет Артемисию, распорядительницу великого турнира. Она держится с выправкой бойца, носит добротную кольчугу, потёртые ножны и приветливую улыбку. %SPEECH_ON%Рада видеть знаменитых %companyname%! Приятно, что вы присоединились к рядам величайших бойцов. Вы пришли за славой или за монетой? Неважно — здесь вы найдёте и то, и другое.%SPEECH_OFF% Она подводит вас к окну, выходящему на большую арену, поросшую травой, где богатые покровители наблюдают за тем, как воины упражняются в поединках. %SPEECH_ON%Сегодня можно принять участие в трёх состязаниях: показательный бой против выбранного вами противника, Испытание против бесконечных волн людей или Великая свалка против смеси всех врагов. Хотите сразиться сегодня? %SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Tell me of the Grand Melee."
-        ru = ""
+        ru = "Расскажите о Великой свалке."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Tell me of the Gauntlet."
-        ru = ""
+        ru = "Расскажите об Испытании."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "I'm interested in a Show Match."
-        ru = ""
+        ru = "Меня интересует показательный бой."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Actually, I'm not...."
-        ru = ""
+        ru = "Вообще-то, нет..."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_91.png[/img]{You return to the main hall and find Artemesia talking with a ground of foreign fighters while they watch a bout of the Grand Melee through the viewing windows.  She sees you return, asks her leave from the fighters and greets you with a smile. %SPEECH_ON% So the %companyname% is not satisfied with mere Show Matches. I thought I saw a spark of something more in you. Which will it be, the Grand Melee or the Gauntlet?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_91.png[/img]{Вы возвращаетесь в главный зал и застаёте Артемисию беседующей с группой чужеземных бойцов, которые наблюдают за схваткой Великой свалки через окна для зрителей.  Завидев вас, она прощается с бойцами и приветствует вас улыбкой. %SPEECH_ON% Итак, %companyname% не довольствуются простыми показательными боями. Я думала, заметила в вас искру большего. Так что выберете — Великую свалку или Испытание?%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Sorry, I am looking for the way out."
-        ru = ""
+        ru = "Прошу прощения, я ищу выход."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{Artemisia smiles and excitedly recites the rules of the Grand Melee %SPEECH_ON%These are the mandated rules of the Grand Melee, \n\n 1. Your company will fight round after round, against both humans and beasts of all kinds, without combat rules.  \n\n 2. The prize begins at 1000 crowns. With each battle, the difficulty will increase and the prize will double. \n\n 3. You may keep any loot you find after the battle.%SPEECH_OFF%She smiles again, with genuine interest. %SPEECH_ON%This is the most glorious of the tournament events and I am delighted to personally watch your performance.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Артемисия улыбается и с воодушевлением зачитывает правила Великой свалки: %SPEECH_ON%Правила Великой свалки таковы: \n\n 1. Ваш отряд будет сражаться раунд за раундом против людей и всевозможных тварей без каких-либо правил боя.  \n\n 2. Приз начинается с 1000 крон. С каждым боем сложность будет расти, а приз удваиваться. \n\n 3. Вы можете забрать всю добычу, найденную после боя.%SPEECH_OFF%Она снова улыбается — с неподдельным интересом. %SPEECH_ON%Это самое славное состязание турнира, и я с восторгом лично посмотрю на ваше выступление.%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "The Grand Melee is for us, let's begin at once"
-        ru = ""
+        ru = "Великая свалка — это для нас, начнём сейчас же"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult._event.registerToShowAfterCombat()
     // en = "null"  // внутренняя строка (v19)
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Tell me of the Gauntlet instead"
-        ru = ""
+        ru = "Лучше расскажите об Испытании"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "What can you tell me of the Show Matches"
-        ru = ""
+        ru = "А что вы скажете о показательных боях"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
-    {
-        en = "J"
-        ru = ""
-    }
+    // en = "J"  // ID результата выбора
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Actually, I'm not..."
-        ru = ""
+        ru = "Вообще-то, нет..."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{After the battle you fall back to a private antechamber off the main tourney grounds. Artemisia congratulates you on a round well fought and offers you a choice to keep going with the Melee or take your prize.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{После боя вы отступаете в отдельную прихожую в стороне от главной турнирной площадки. Артемисия поздравляет вас с достойно проведённым раундом и предлагает выбрать: продолжить свалку или забрать приз.}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Another round"
-        ru = ""
+        ru = "Ещё раунд"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "That is enough"
-        ru = ""
+        ru = "Довольно"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().ID
     // en = "F2"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{After the battle you are led to the warrior hall where you are congratulated by the other warriors. A tournament official congratulates you on a round well fought and offers you a choice to keep going with the Gauntlet or take your prize}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{После боя вас ведут в зал воинов, где остальные бойцы поздравляют вас. Официальный представитель турнира хвалит вас за достойно проведённый раунд и предлагает выбрать: продолжить Испытание или забрать приз.}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
     // en = "G2"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{Having completed the Melee you are led as champions from the field. Artemisia personally brings you a chest full of your rewards and walks you out to the door. %SPEECH_ON%What an excellent performance, I do hope we see you again soon! Take your rest well weary warrior, you have earned your place in these halls.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Пройти Великую свалку до конца — и вас, как победителей, уводят с поля. Артемисия лично приносит сундук с наградами и провожает вас до дверей. %SPEECH_ON%Какое блестящее выступление! Надеюсь вскоре увидеть вас снова! Хорошо отдохните, усталые воины, — вы заслужили своё место в этих залах.%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Fare well"
-        ru = ""
+        ru = "Всего доброго"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().start.List.push().text
     {
-        // text = payment + " crowns as reward"
         mode = "pattern"
-        en = "<payment> crowns as reward"
-        ru = ""
+        en = "<payment:int> crowns as reward"
+        ru = "<payment> крон в награду"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{Having completed the Gauntlet you are led through the main hall. Artemisia throws you a bag of coins. %SPEECH_ON%Well fought! I hope we see you in the tournament again, though I imagine you need some rest after that performance. %SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Пройдя Испытание, вас проводят через главный зал. Артемисия бросает вам мешок монет. %SPEECH_ON%Славно сражались! Надеюсь снова увидеть вас на турнире, хотя, полагаю, после такого выступления вам нужен отдых. %SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().ID
     // en = "G3"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{The attendant guides you to a tournament official who checks a large ledger of fight results.  %SPEECH_ON% Ah yes, here you are. The %companyname%, took part in a small Show Match. Here is your reward.%SPEECH_OFF% The official hands a pouch to you, and the attendant leads you back out through the main door of the tournament.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Служитель провожает вас к турнирному чиновнику, который сверяется с большой книгой результатов боёв.  %SPEECH_ON% А, да, вот вы где. %companyname% приняли участие в небольшом показательном бою. Вот ваша награда.%SPEECH_OFF% Чиновник протягивает вам кошель, а служитель выводит вас обратно через главные ворота турнира.}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{Artemisia sighs a little before repeating a speech she has clearly given many times %SPEECH_ON%The rules of the Gauntlet are simple, \n\n One — fight as many battles in a row as you can. \n\n Two — you will fight a mix of human competitors from across the lands without combat rules. \n\n Three — the prize begins at 250 crowns, each battle the difficulty will increase and the prize will double.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Артемисия слегка вздыхает, а затем повторяет речь, которую явно произносила уже много раз: %SPEECH_ON%Правила Испытания просты: \n\n Первое — сражайтесь в стольких боях подряд, в скольких сможете. \n\n Второе — вы будете биться против самых разных людей со всех земель без каких-либо правил боя. \n\n Третье — приз начинается с 250 крон; с каждым боем сложность растёт, а приз удваивается.%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Lets begin the Gauntlet"
-        ru = ""
+        ru = "Начнём Испытание"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Tell me of the Grand Melee instead."
-        ru = ""
+        ru = "Лучше расскажите о Великой свалке."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Perhaps just a Show Match."
-        ru = ""
+        ru = "Может, просто показательный бой."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{Artemisia nods at your choice, though you detect some disapointment. %SPEECH_ON%Show Matches are our most basic format, \n\n 1. Fight as many battles in a row as you can.  \n\n  2. Each round you choose what kind of enemy you'll fight against \n\n 3. The prize begins at 100 crowns, each battle the difficulty will increase and the prize will double. \n\n 4. No looting.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Артемисия кивает вашему выбору, хотя в ней заметно некоторое разочарование. %SPEECH_ON%Показательные бои — самый простой наш формат: \n\n 1. Сражайтесь в стольких боях подряд, в скольких сможете.  \n\n  2. Каждый раунд вы выбираете, с каким видом врагов биться. \n\n 3. Приз начинается со 100 крон; с каждым боем сложность растёт, а приз удваивается. \n\n 4. Добычу брать нельзя.%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Sounds easy, I'm in"
-        ru = ""
+        ru = "Звучит легко, я в деле"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Sounds too predictable, tell me of the Gauntlet instead."
-        ru = ""
+        ru = "Слишком предсказуемо. Лучше расскажите об Испытании."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Sounds far too boring, tell me of the Grand Melee instead."
-        ru = ""
+        ru = "Слишком скучно. Лучше расскажите о Великой свалке."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "I think we might need to leave and prepare."
-        ru = ""
+        ru = "Думаю, нам стоит уйти и подготовиться."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{Artemisia leads you to one of the smaller tournament fields, she seems distracted or perhaps a little bored.%SPEECH_ON%Good luck with your show, I must return to the Grand Melee, I will leave you in the capable hands of an attendent.%SPEECH_OFF% She turns quickly and heads back to the grand hall towards the cheering crowds. An attendant had been standing so still by the wall you had not noticed them, they step forward with the neutral expression of one long wearied by a repeatitive task and asks very matter of factly.%SPEECH_ON%Which enemy would you like to fight?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Артемисия ведёт вас к одному из меньших турнирных полей; вид у неё рассеянный или, может, слегка скучающий. %SPEECH_ON%Удачи в вашем представлении, а мне пора возвращаться к Великой свалке. Я оставляю вас в надёжных руках служителя.%SPEECH_OFF% Она быстро разворачивается и уходит в большой зал к ликующей толпе. Служитель стоял у стены так неподвижно, что вы его и не заметили; он выступает вперёд с бесстрастным лицом человека, давно уставшего от однообразной работы, и спрашивает совершенно буднично: %SPEECH_ON%С каким врагом желаете сразиться?%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Let me pick."
-        ru = ""
+        ru = "Дайте я выберу."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
     // en = "J2"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Just choose for me."
-        ru = ""
+        ru = "Выберите за меня."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult._event.registerToShowAfterCombat()
     // en = "J3"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "I'd prefer to return to Artemisia."
-        ru = ""
+        ru = "Я бы предпочёл вернуться к Артемисии."
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{The attendant is unphased by your decision and merely repeats %SPEECH_ON%Which enemy would you like to fight?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Служителя ваше решение ничуть не смущает; он лишь повторяет: %SPEECH_ON%С каким врагом желаете сразиться?%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "The Undead"
-        ru = ""
+        ru = "Нежить"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
-    {
-        en = "L"
-        ru = ""
-    }
+    // en = "L"  // ID результата выбора
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
     // en = "M"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "I'd prefer to return to Artemisia"
-        ru = ""
+        ru = "Я бы предпочёл вернуться к Артемисии"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{After the match you are led back to a small room, the attendant asks if you'd like another Show Match or receive your reward.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{После поединка вас ведут обратно в небольшую комнату; служитель спрашивает, желаете ли вы ещё один показательный бой или получить награду.}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Let me pick"
-        ru = ""
+        ru = "Дайте я выберу"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Just choose for me"
-        ru = ""
+        ru = "Выберите за меня"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "We're done here"
-        ru = ""
+        ru = "Мы закончили"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{The attendant appears unmoved by your choice. %SPEECH_ON%Very good, any preference to the kind of Greenskins?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Служитель, кажется, нисколько не тронут вашим выбором. %SPEECH_ON%Очень хорошо. Есть предпочтения по виду зеленокожих?%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Berserkers"
-        ru = ""
+        ru = "Берсерки"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Warriors"
-        ru = ""
+        ru = "Воины"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "You decide, any will do"
-        ru = ""
+        ru = "Решайте сами, сойдут любые"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "On second thought, perhaps not Greenskins"
-        ru = ""
+        ru = "Хотя нет, пожалуй, не зеленокожих"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{The attendant does not react to your ghoulish request. %SPEECH_ON%Very good, any preference to the kind of abomination?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Служитель никак не реагирует на вашу жуткую просьбу. %SPEECH_ON%Очень хорошо. Есть предпочтения по виду исчадий?%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Ancient Legions"
-        ru = ""
+        ru = "Древние легионы"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Wiedergangers"
-        ru = ""
+        ru = "Восставшие"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "The Embalmed"
-        ru = ""
+        ru = "Бальзамированные"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Perhaps not the undead"
-        ru = ""
+        ru = "Пожалуй, не нежить"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{The attendant does not skip a beat. %SPEECH_ON%Very well, what kind of of beast?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Служитель и глазом не моргнул. %SPEECH_ON%Хорошо, какая именно тварь?%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "An unhold"
-        ru = ""
+        ru = "Тролль"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "A spider"
-        ru = ""
+        ru = "Паук"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "A wolf"
-        ru = ""
+        ru = "Волк"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "A wyrm"
-        ru = ""
+        ru = "Змей"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Perhaps not a beast"
-        ru = ""
+        ru = "Пожалуй, не тварь"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{The attendant barely moves. %SPEECH_ON%Not a problem, any preference to which humans you fight?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Служитель едва шевелится. %SPEECH_ON%Не проблема. Есть предпочтения по тому, с какими людьми сражаться?%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Civilised folk"
-        ru = ""
+        ru = "Цивилизованные люди"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
     // en = "O"  // идентификатор экрана
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "Outlaws"
-        ru = ""
+        ru = "Разбойники"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.getResult
-    {
-        en = "P"
-        ru = ""
-    }
+    // en = "P"  // ID результата выбора
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "You decide"
-        ru = ""
+        ru = "Решайте сами"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "On second thought, perhaps something else"
-        ru = ""
+        ru = "Хотя нет, пожалуй, что-нибудь другое"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{The attendant barely moves %SPEECH_ON%Not a problem, any preference to which humans you fight?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Служитель едва шевелится. %SPEECH_ON%Не проблема. Есть предпочтения по тому, с какими людьми сражаться?%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "A Noble House"
-        ru = ""
+        ru = "Знатный дом"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "A City State"
-        ru = ""
+        ru = "Город-государство"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_74.png[/img]{The attendant shifts slightly but says nothing. %SPEECH_ON%Not a problem, any preference to the kind of Outlaw?%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_74.png[/img]{Служитель слегка переступает с ноги на ногу, но молчит. %SPEECH_ON%Не проблема. Какие именно разбойники вам предпочтительнее?%SPEECH_OFF%}"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "A Bandit Gang"
-        ru = ""
+        ru = "Шайка разбойников"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "A Barbarian Tribe"
-        ru = ""
+        ru = "Племя варваров"
     }
     // context: legend_tournament_enter_event.create.m.Screens.push().Options.Text
     {
         en = "A Nomad Tribe"
-        ru = ""
+        ru = "Кочевое племя"
     }
     // context: legend_tournament_enter_event.selectFight.p.CombatID
     // en = "Legend Tournament"  // внутренний ключ
     // context: legend_tournament_enter_event.onPrepareVariables._vars.push()
-    {
-        en = "veteran"
-        ru = ""
-    }
+    // en = "veteran"  // имя переменной шаблона
     // FILE: scripts\events\events\legends\scenario\escaped_slaves\legend_destroyed_caravan_event.nut
     // context: legend_destroyed_caravan_event.create.m.Screens.push().ID
     // en = "South"  // идентификатор экрана
     // context: legend_destroyed_caravan_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_159.png[/img]A caravan stands unmoving on the horizon ahead. As you approach, the reason for its stillness becomes clear - the wagon is a wreck. The pack beast has been gored and the corpses of several caravan hands lie strewn about. Heads, arms, and legs are missing in uneven measure, some seemingly taken by sword swings, others ripped off by the mouth or claws of some creature. The nearby body of a hyena points to the canines as possible culprits, but looking at the wounds you can't help but feel something more deadly caused this.\n\nWhatever the case, you can hardly afford to waste this opportunity. You order the company to gather everything of use from the wagon and pack it up."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_159.png[/img]На горизонте неподвижно стоит караван. Подойдя ближе, вы понимаете причину этой неподвижности — повозка разбита. Вьючное животное забодано, а тела нескольких возчиков разбросаны вокруг. Голов, рук и ног недостаёт в разной мере: одни, судя по всему, срублены ударами меча, другие вырваны пастью или когтями какой-то твари. Труп гиены неподалёку указывает на этих тварей как на возможных виновников, но, глядя на раны, вы не можете отделаться от мысли, что здесь потрудилось нечто более смертоносное.\n\nКак бы то ни было, вы едва ли можете позволить себе упустить эту возможность. Вы приказываете отряду собрать всё полезное с повозки и уложить в тюки."
     }
     // context: legend_destroyed_caravan_event.create.m.Screens.push().Options.Text
     {
         en = "We can use this."
-        ru = ""
+        ru = "Нам это пригодится."
     }
     // context: legend_destroyed_caravan_event.create.m.Screens.push().ID
     // en = "Midland"  // идентификатор экрана
     // context: legend_destroyed_caravan_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_56.png[/img]There are many dangers that await travelers on the road, but the caravan before you may well have encountered all of them at once. The pack beasts have been slaughtered, the wagons splintered into uselessness, and the guards' corpses litter the mud. Behind one of the carts lies a dead direwolf, suggesting a pack of the beasts attacked, but that doesn't explain the level of destruction before you.\n\nYou tell the company to gather what they can and move on. Whatever happened here, you don't want to wait for it to come back and find you, too."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_56.png[/img]Путников на дороге подстерегает немало опасностей, но этот караван, похоже, повстречал их все разом. Вьючные животные перебиты, повозки разнесены в щепки, а тела стражников усеивают грязь. За одной из телег лежит мёртвый лютоволк, что наводит на мысль о нападении их стаи, но это не объясняет масштабов разрушения перед вами.\n\nВы велите отряду собрать всё, что можно, и двигаться дальше. Что бы здесь ни случилось, вы не хотите дожидаться, пока оно вернётся и найдёт вас."
     }
     // context: legend_destroyed_caravan_event.create.m.Screens.push().Options.Text
     {
         en = "Let's hope we never meet what did this."
-        ru = ""
+        ru = "Будем надеяться, мы никогда не встретим того, кто это сделал."
     }
     // context: legend_destroyed_caravan_event.create.m.Screens.push().ID
     // en = "North"  // идентификатор экрана
     // context: legend_destroyed_caravan_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_113.png[/img]An unhold squats dead upon the path, a crude weapon's handle jutting out of its skull and half of a cart clenched in its fist. The other half of the cart lies shattered on the path, along with several bodies. You sift through the corpses and find that a couple belong to the northern barbarians. That explains who killed the unhold, but little else.\n\nNo sense trying to piece together a mystery only the dead can solve. You order the company to loot what they can and keep moving."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_113.png[/img]Посреди дороги, скорчившись, лежит мёртвый тролль: из его черепа торчит рукоять грубого оружия, а в кулаке зажат обломок повозки. Другая половина повозки валяется на дороге, как и несколько тел. Вы осматриваете трупы и обнаруживаете, что двое принадлежат северным варварам. Это объясняет, кто убил тролля, но мало что ещё.\n\nНет смысла пытаться разгадать загадку, которую могут разрешить только мёртвые. Вы приказываете отряду забрать всё, что можно, и идти дальше."
     }
     // context: legend_destroyed_caravan_event.create.m.Screens.push().Options.Text
     {
         en = "The north is a dangerous place."
-        ru = ""
+        ru = "Север — опасное место."
     }
     // FILE: scripts\events\events\legends\scenario\escaped_slaves\legend_find_slave_after_battle_event.nut
     // context: legend_find_slave_after_battle_event.create.BanditBarbarian1
     {
         en = "It is fairly uncommon to find prisoners in bandit camps, and rarer still for those prisoners to be barbarians from the north, yet here on such specimen stands before you. You doubt this one was captured with little effort, given the strangled guard lying by their feet. Freeing the barbarian, you wonder if there is a place in the %companyname%."
-        ru = ""
+        ru = "Довольно редко в разбойничьих лагерях встречаются пленники, а уж тем более — пленники из северных варваров, но вот один такой перед вами. Вряд ли его взяли без труда, судя по задушенному стражнику у его ног. Освобождая варвара, вы гадаете, найдётся ли ему место в %companyname%."
     }
     // context: legend_find_slave_after_battle_event.create.BanditBarbarian2
     {
         en = "A wide eyed and exceptionally disheveled human hides in the corner of the camp. Seeing you, the form cowers and makes a series of whooping sounds and grunts. Clearly a prisoner, but judging by that physique, perhaps a warrior hides within. Should you take the wildling into the company, or free them back to the wilds?"
-        ru = ""
+        ru = "Человек с вытаращенными глазами и невероятно растрёпанный прячется в углу лагеря. Завидев вас, фигура сжимается и издаёт череду уханья и рычания. Ясно, что это пленник, но, судя по телосложению, возможно, в нём скрывается воин. Взять этого дикаря в отряд или отпустить обратно в дикие земли?"
     }
     // context: legend_find_slave_after_battle_event.create.BanditBarbarian3
     {
         en = "You're not sure what possessed the bandits to take a barbarian prisoner, nor how both parties survived long enough for you to encounter them, but here the barbarian stands. You see a face is twisted in a crazed rage, but shoulders slumped and eyes showing the cold endured only by those in chains. Perhaps a good fit for the company?"
-        ru = ""
+        ru = "Вы не уверены, что нашло на разбойников, когда они взяли в плен варвара, и как обе стороны умудрились дожить до встречи с вами, но вот варвар стоит перед вами. Его лицо искажено безумной яростью, но плечи опущены, а в глазах — холод, какой выпадает терпеть лишь тем, кто носит цепи. Пожалуй, он придётся ко двору в отряде?"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().Options.Text
     {
         en = "Join us!"
-        ru = ""
+        ru = "Присоединяйся к нам!"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().Options.getResult._event.m.Dude.improveMood()
     {
         en = "Was rescued from captivity"
-        ru = ""
+        ru = "Спасён из плена"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().Options.Text
     {
         en = "Be free, friend."
-        ru = ""
+        ru = "Будь свободен, друг."
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text1
     {
         en = "{%name% lived in the wilds for many years, eking out an existence in the harsh northern hinterlands. | Captured as a child in a barbarian raid, %name% was raised by the northern savages as a thrall. The child never forgot town though, resolving to escape and return to true home. One day, they did just that. | %name% was a skilled hunter for the tribe. One particularly harsh winter, the life in the hinterlands seemed to all but disappear, and the barbarian had to venture further and further in search of food.}"
-        ru = ""
+        ru = "{Много лет %name% перебивался в диких землях, влача жалкое существование в суровых северных окраинах. | Ребёнком %name% попал в плен во время варварского налёта и вырос у северных дикарей рабом. Но ребёнок так и не забыл родной город и твёрдо решил сбежать и вернуться в настоящий дом. Однажды он именно это и сделал. | %name% был умелым охотником племени. Одна особенно лютая зима почти выкосила всё живое в тех краях, и варвару пришлось забираться всё дальше и дальше в поисках еды.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text2
     {
         en = "{Bandits found %name% on the road. | While cutting through a thicket, %name% stumbled into the middle of a brigand camp. | While hiding from wild animals in the forest, %name% encountered creatures far more dangerous: raiders.}"
-        ru = ""
+        ru = "{Разбойники повстречали %name% на дороге. | Пробираясь через чащу, %name% наткнулся на разбойничий лагерь. | Скрываясь в лесу от диких зверей, %name% повстречал существ куда опаснее: налётчиков.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text3
     {
         en = "{Easily overwhelmed, %name% was captured, humiliated, and forced to do menial labor for the outlaws. | The outlaws tricked %name% into giving up possessions as a toll, then subdued the barbarian when %name% fight back. As punishment, and for their own amusement, they took %name% prisoner, who was forced to maintain their camp. | The outlaws surrounded and knocked %name% out. When conciousness returned, hands and feet were already bound, and from then on %name% was forced to clean up after the highwaymen, pitch and teardown their tents, and handle any task they didn't feel like doing.}"
-        ru = ""
+        ru = "{Не оказав достойного отпора, %name% был схвачен, унижен и принуждён к чёрной работе на разбойников. | Разбойники обманом выманили у %name% пожитки в качестве пошлины, а когда тот попытался дать сдачи, одолели его. В наказание и ради забавы они взяли его в плен и заставили прислуживать в своём лагере. | Разбойники окружили %name% и вырубили его. Очнувшись, он обнаружил, что руки и ноги уже связаны, и с тех пор его заставляли убирать за грабителями, ставить и сворачивать их шатры и делать любую работу, на которую им было лень.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text4
     {
         en = "{%name%'s captivity came to an abrupt end, however, when you arrived at the camp and slew the captors. | Then one day the %companyname% attacked the camp, and %name% was left without a gaoler. | Forced, that is, until a group of mercenaries showed up and slew the brigands to a man.}"
-        ru = ""
+        ru = "{Однако плен %name% резко оборвался, когда вы пришли в лагерь и убили его тюремщиков. | Но однажды отряд %companyname% напал на лагерь, и %name% остался без тюремщика. | До того дня, пока не объявилась группа наёмников и не перебила разбойников всех до единого.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text5
     {
         en = "{Now free, %name% fights for you. | In gratitude, %name% joined the company and now fights for you. | Former life thrown into disarray, %name% now fights for you, finding comfort in the company of folk who've endured similar trials of their own.}"
-        ru = ""
+        ru = "{Теперь свободный, %name% сражается за вас. | В благодарность %name% присоединился к отряду и теперь сражается за вас. | Прежняя жизнь пошла прахом, и %name% теперь сражается за вас, находя утешение среди людей, переживших схожие испытания.}"
     }
     // context: legend_find_slave_after_battle_event.create.BanditSoutherner1
     {
         en = "As an institution, slavery holds little grip outside of the southern deserts, but as a practice it knows few borders. The southerner before you clearly learned that lesson the hard way. It seems the lure of free labor to handle camp duties was enough for the brigands to set aside more northern sensibilities. Now that the captors are dead, you wonder if the slave would find life as a sellsword more suitable than menial labor."
-        ru = ""
+        ru = "Как установление рабство почти не имеет силы за пределами южных пустынь, но как обычай оно не знает границ. Южанин перед вами явно усвоил этот урок на собственном горьком опыте. Похоже, соблазн получить бесплатную рабочую силу для лагерных дел оказался для разбойников важнее северных щепетильностей. Теперь, когда пленители мертвы, вы размышляете, не покажется ли рабу жизнь наёмника более подходящей, чем чёрный труд."
     }
     // context: legend_find_slave_after_battle_event.create.BanditSoutherner2
     {
         en = "Of all the bonds that bring out the fear and ugliness and hatred in man, cultural disparity is perhaps the most powerful. Nothing elicits quite the same repulsion as that which is foreign. It is sadly little surprise, then, when you find a southerner chained and gagged in the corner of the raider's camp. The color of skin, the timbre of voice, way of life, religion, all of them combined must have made an appearance so alien that even slavery seemed mundane and appropriate to the highwaymen.\n\nThe slave's muffled cries cut your pontification short. Freeing the prisoner, you wonder if joining %companyname% might be a kinder fate."
-        ru = ""
+        ru = "Из всех уз, что пробуждают в человеке страх, уродство и ненависть, культурная пропасть — пожалуй, самая сильная. Ничто не вызывает такого отвращения, как чужое. Увы, поэтому мало удивительного в том, что вы находите южанина в цепях и с кляпом во рту в углу лагеря налётчиков. Цвет кожи, тембр голоса, образ жизни, вера — всё вместе делало его облик настолько чуждым, что даже рабство показалось разбойникам делом обыденным и уместным.\n\nПриглушённые крики раба прерывают ваши размышления. Освобождая пленника, вы задумываетесь, не станет ли для него присоединение к %companyname% более милосердной судьбой."
     }
     // context: legend_find_slave_after_battle_event.create.BanditSoutherner3
     {
         en = "A southerner comes running at you from out of nowhere and prostrates before you. Before you can say a word the stranger begins thanking you profusely and proclaiming your arrival to be a work of the Gilder. You manage to glean from this babbling that the stranger was held by the brigands as a prisoner and forced to do their nasty duties around camp against. As you calm the situation down, you wonder if there is thanks enough to fight for the %companyname%."
-        ru = ""
+        ru = "Откуда ни возьмись к вам подбегает южанин и падает ниц. Не успеваете вы сказать и слова, как незнакомец пускается благодарить вас на все лады и объявляет ваше появление делом рук Златоликого. Из его бормотания вы понимаете, что он был у разбойников в плену и его заставляли делать самую грязную работу в лагере. Успокаивая беднягу, вы гадаете, хватит ли его благодарности, чтобы сражаться за %companyname%."
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text1
     {
         en = "{A merchant by trade, %name% was tasked with leading a caravan to the north to sell incense and silks. | %name% was a nomad of the south, living outside the influence of the viziers. After being exiled from the tribe for some unknown transgression, the southerner traveled north. | A conscript in one of the many regiments of the south, %name% was tasked with guarding a caravan headed north.}"
-        ru = ""
+        ru = "{По роду занятий %name% был купцом, и ему поручили вести караван на север на продажу благовоний и шелков. | %name% был кочевником с юга и жил вне влияния визирей. После изгнания из племени за неведомый проступок южанин отправился на север. | %name% был призывным солдатом в одном из многочисленных южных полков и охранял караван, направлявшийся на север.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text2
     {
         en = "{Brigands found %name% on the road, the battle was over and %name% made captive in a land far from home. | The bandits caught %name% off guard. The southerner struggled valiantly, but in the end %name% was bested and taken prisoner. | All was going smoothly until an impassable roadblock forced %name% to take a detour. This led to discovery by highwaymen, and one swift, brutal fight later, %name% became their prisoner.}"
-        ru = ""
+        ru = "{Разбойники встретили %name% на дороге; схватка закончилась быстро, и %name% оказался в плену в далёкой от дома земле. | Разбойники застали %name% врасплох. Южанин храбро сопротивлялся, но в итоге его одолели и взяли в плен. | Всё шло гладко, пока непреодолимая преграда на пути не вынудила %name% свернуть в сторону. Так он и напоролся на разбойников, а после быстрой и жестокой схватки оказался в их руках.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text3
     {
         en = "{The northerners ridiculed and mocked %name% incessantly, and when they got bored of that forced %name% to do demeaning work for them. | The outlaws hoped to ransom %name%, not realizing the southerner lacked such importance. In the meantime, they put %name% to work hauling loot and supplies from their raids, overworking the southerner constantly. | In part to humiliate, and in part because they needed the help, they quickly forced %name% to handle menial labor for their camp.}"
-        ru = ""
+        ru = "{Северяне без конца насмехались и издевались над %name%, а когда им это надоело, стали заставлять его делать унизительную работу. | Разбойники надеялись получить за %name% выкуп, не понимая, что этот южанин не столь уж важен. А пока заставляли таскать награбленное и припасы из их налётов, без передышки выматывая южанина. | Отчасти чтобы унизить, а отчасти потому, что нужна была помощь, они быстро принудили %name% к чёрной работе по лагерю.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text4
     {
         en = "{Captivity ended as suddenly as it started when the %companyname% raided the encampment and slew the raiders. | The brigands got their comeuppance, in the form of the %companyname% attacking the camp. The outlaws didn't last long. | You freed %name% when you assaulted the bandit's camp with the %companyname%.}"
-        ru = ""
+        ru = "{Плен закончился так же внезапно, как и начался, когда отряд %companyname% нагрянул в лагерь и перебил налётчиков. | Разбойники получили по заслугам, когда отряд %companyname% напал на лагерь. Грабители продержались недолго. | Вы освободили %name%, когда вместе с отрядом %companyname% взяли штурмом разбойничий лагерь.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text5
     {
         en = "{Owing you a debt of gratitude, %name% now fights for you. | Not having any place to go back to, %name% decided to join the company. | Seeing this plight, you offered to let %name% join the company, an opportunity gladly accepted.}"
-        ru = ""
+        ru = "{Чувствуя перед вами долг благодарности, %name% теперь сражается за вас. | Не имея куда вернуться, %name% решил присоединиться к отряду. | Видя его бедственное положение, вы предложили %name% присоединиться к отряду, и он с радостью принял предложение.}"
     }
     // context: legend_find_slave_after_battle_event.create.BarbBarbarianText1
     {
         en = "One of the survivors stands grimly before you. %name% reminds you of a slave you once saw in a gladiator match. This barbarian has the expression, the look of a dead man kindled to life only by the prospect of venting rage on another in combat. You don't know the particulars of the situation, but it's clear there is no allegiance held to dead fellows. Maybe they'd be willing to join the %companyname%? It might be a kinder fate with you than that gladiator met in the ring."
-        ru = ""
+        ru = "Один из выживших мрачно стоит перед вами. %name% напоминает вам раба, которого вы однажды видели на гладиаторском бою. У этого варвара то же выражение лица, взгляд мертвеца, оживающего лишь при мысли о том, чтобы выместить ярость на ком-то в бою. Вы не знаете всех подробностей этой истории, но ясно, что перед мёртвыми товарищами он верности не испытывает. Быть может, он согласится присоединиться к %companyname%? Возможно, рядом с вами его ждёт судьба лучше той, что постигла того гладиатора на арене."
     }
     // context: legend_find_slave_after_battle_event.create.BarbBarbarianText2
     {
         en = "In one a corner of the camp, you find a barbarian with bound hands sitting cross-legged in a cage. You ask how the giant ended up jailed. The barbarian's head jerks towards the corpses of the camp's former inhabitants.%SPEECH_ON%Not one of them.%SPEECH_OFF%He grunts. It seems there's little love lost between the barbarian and the men you slew, at least. Perhaps you could convince the northerner to join the %companyname%?"
-        ru = ""
+        ru = "В одном из углов лагеря вы находите варвара со связанными руками, сидящего по-турецки в клетке. Вы спрашиваете, как такой громила угодил за решётку. Голова варвара дёргается в сторону трупов прежних обитателей лагеря.%SPEECH_ON%Не из их числа.%SPEECH_OFF%Хрипит он. Похоже, по крайней мере, между варваром и убитыми вами людьми любви не было. Может, вам удастся уговорить этого северянина присоединиться к %companyname%?"
     }
     // context: legend_find_slave_after_battle_event.create.BarbBarbarianText3
     {
         en = "You don't know much about thralls or the inner workings of barbarian culture, but you do know those of the slave caste are usually the first thrust in combat. It is curious, then, to see one of the northerners alive in a cage before you, rather than dead on the battlefield. You don't know what circumstances led to one being left here while the rest fought, but maybe if the savages didn't want this thrall fighting for them, that means you should seek allegiance for yourself?"
-        ru = ""
+        ru = "Вы не много знаете о рабах и о том, как устроена варварская культура, но вам известно, что рабов обычно первыми бросают в бой. Тем любопытнее видеть одного из северян живым в клетке перед собой, а не мёртвым на поле боя. Вы не знаете, какие обстоятельства заставили его оставить здесь, пока остальные сражались, но раз дикари не захотели, чтобы этот раб сражался за них, может, вам стоит завоевать его верность себе?"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text1
     {
         en = "{%name% was once chief of their own tribe, until an ambitious rival usurped the role. To complete the humiliation, %name% was forced into thralldom. | Chosen by the Old Gods, %name% was sent out from the village to prove martial skills in combat. %name% found his match in another tribe, however, and was defeated, broken, and made a thrall. | %name% was born a thrall, forced to fight for his freedom for as long as memories go back.}"
-        ru = ""
+        ru = "{Когда-то %name% был вождём собственного племени, пока честолюбивый соперник не узурпировал его место. Чтобы довершить унижение, %name% был обращён в рабство. | Избранный Старыми Богами, %name% был послан из деревни доказать своё воинское мастерство в бою. Однако в другом племени он встретил достойного противника: потерпел поражение, был сломлен и обращён в раба. | %name% родился рабом и с самого юного возраста был вынужден сражаться за свободу.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text2
     {
         en = "{%name% struggled against captors constantly, unwilling to accept that fate, but those efforts brought the barbarian only to death's door, not freedom. That tenacity may well be what kept the northerner alive, as the tribe felt such tenacity would be wasted on a death outside of battle. | As a member of the slave caste %name% was thrust into combat after combat, but no matter what accomplishments were achieived, there was never acceptance by the rest of the barbarians. %name% could never come to accept them, either. | Years of brutal combat and abuse eventually left %name% but a shadow of a human, downtrodden and hopeless, but unable to truly accept death. %name% knew the ancestor's would not take this pitiful human, but saw no hope of proving worth as a thrall, either.}"
-        ru = ""
+        ru = "{%name% постоянно сопротивлялся пленителям, не желая принимать такую судьбу, но эти старания привели его лишь к порогу смерти, а не к свободе. Возможно, именно эта стойкость и спасла северянину жизнь, ведь племя сочло бы бессмысленной тратой, если бы такой упорный умер вне боя. | Состоя в касте рабов, %name% бросали в бой за боем, но сколько бы он ни совершал подвигов, остальные варвары так и не приняли его. Да и сам он так и не сумел их принять. | Годы жестоких боёв и издевательств в конце концов превратили %name% в жалкую тень человека — подавленного и безнадёжного, но неспособного по-настоящему принять смерть. %name% знал, что предки не примут такого жалкого человека, но и надежды доказать свою ценность в рабстве не видел.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text3
     {
         en = "One particularly egregious transgression, however, left the tribe unable to bear %name%'s presence further. %name% was thrown in a cage and left there to be sacrificed next day, in the hopes that death would appease the Old Gods. In a twist of fate, this separation from the rest of the tribe saved %name%'s life, as the %companyname% descended upon the camp and slew the savages wholesale."
-        ru = ""
+        ru = "Однако после особенно тяжкого проступка племя больше не могло терпеть присутствие %name%. Его бросили в клетку, где на следующее утро должны были принести в жертву, надеясь, что его смерть умилостивит Старых Богов. Волей судьбы эта разлука с остальным племенем спасла %name% от смерти: отряд %companyname% обрушился на лагерь и перебил дикарей без остатка."
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text4
     {
         en = "{Freed by your intervention, the barbarian now seeks to prove themself in battle under the company banner. | Seeing your arrival as a sign from the gods, %name% agreed to fight for you as a sellsword. | With captors slain and life as a thrall over, %name% now fights for you to seek redemption in the eyes of the ancestors.}"
-        ru = ""
+        ru = "{Освобождённый благодаря вашему вмешательству, варвар теперь стремится доказать себя в бою под знаменем отряда. | Увидев в вашем появлении знамение богов, %name% согласился сражаться за вас наёмником. | С пленителями покончено, жизнь раба позади, и теперь %name% сражается за вас в поисках искупления в глазах предков.}"
     }
     // context: legend_find_slave_after_battle_event.create.BarbNorthernerText1
     {
         en = "Towards the rear of the camp you find a bloody altar strewn with body parts and gore. Nearby you see a pen filled with the sad remains of captives who were spared the savage's rituals only to die from starvation, cold, or other tortures. Through some miraculous - or cruel - twist of fate, one among the prisoners still lives. The husk of a human barely acknowledges your presence, darkly muttering and staring at the ground.\n\nYou tell the pitiful figure you might be able to take them on in the %companyname%, although that might mean fighting barbarians like these ones. The figure doesn't say anything, but gives you a strange look and stands up. The spirit seems willing, at least."
-        ru = ""
+        ru = "В глубине лагеря вы находите окровавленный алтарь, усеянный частями тел и требухой. Рядом — загон, полный печальных останков пленников, которых избавили от ритуалов дикарей лишь для того, чтобы они умерли от голода, холода или других пыток. По странному — чудесному или жестокому — изгибу судьбы один из пленников ещё жив. Опустошённый человек едва замечает ваше присутствие, мрачно бормоча и уставившись в землю.\n\nВы говорите жалкой фигуре, что, возможно, ей найдётся место в %companyname%, хотя это может означать бой против таких же варваров. Фигура ничего не отвечает, но бросает на вас странный взгляд и поднимается. Похоже, боевого духа ей хотя бы не занимать."
     }
     // context: legend_find_slave_after_battle_event.create.BarbNorthernerText2
     {
         en = "Scouring the savage's camp, you find and free a person held captive, or what's left of one. The barbarians are evidently not kind to their prisoners. The prisoner is unable to form words to describe the experience, but thanks you for freedom and offers to fight for you in return. Maybe with some time to recover, you'll find that the bedraggled appearance belies skill as a fighter?"
-        ru = ""
+        ru = "Обыскивая лагерь дикарей, вы находите и освобождаете пленника — вернее, то, что от него осталось. Варвары явно не милосердны к своим пленным. Пленник не может подобрать слов, чтобы описать пережитое, но благодарит вас за свободу и предлагает взамен сражаться за вас. Быть может, через какое-то время, когда он оправится, вы обнаружите, что под этим измождённым обликом скрывается умелый боец?"
     }
     // context: legend_find_slave_after_battle_event.create.BarbNorthernerText3
     {
         en = "The din of battle fading, you hear a truly impressive tirade of profanity coming from further in the camp. The sound leads you to a prisoner thrashing and struggling against the ropes binding hands and feet, all the while howling and wailing and cursing with language that would make hardened killers blush. Noticing you, the prisoner frantically inchworms closer.\n\n%SPEECH_ON%Oi! You there! Thank the Old Gods, some educated folk at last! Quick, get me out of these ropes so I can go throttle those savages, those filthy beasts, those, those, those farkin whoresons! Quickly now, they'll get away!%SPEECH_OFF%You say the barbarians have already been slain and the raving prisoner breaks into an unintelligible stream of muttered insults and invectives. While you wouldn't want those words with you in a contract negotiation, you can't deny the spirit to fight. Maybe that could put it to use in the %companyname%?"
-        ru = ""
+        ru = "Гул битвы стихает, и вы слышите поистине впечатляющий поток ругани из глубины лагеря. На звук вы выходите к пленнику, который бьётся и дёргается в верёвках, стягивающих руки и ноги, и при этом воет, стонет и ругается так, что даже закалённые убийцы покраснели бы. Завидев вас, пленник отчаянно ползёт к вам на карачках.\n\n%SPEECH_ON%Эй! Ты! Слава Старым Богам, наконец-то хоть кто-то с мозгами! Быстрее, развяжи меня, чтобы я пошёл придушить этих дикарей, этих грязных тварей, этих, этих, этих сраных выродков! Живее, а то уйдут!%SPEECH_OFF%Вы говорите, что варвары уже мертвы, и беснующийся пленник срывается в неразборчивый поток бормотаний, оскорблений и проклятий. Хотя такого языка вы бы не хотели слышать при переговорах о контракте, нельзя не признать, что боевого духа ему не занимать. Может быть, найти ему применение в %companyname%?"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text1
     {
         en = "{%name% was once a scribe in an isolated northern abbey who spent days leisurely poring over tomes and sorting collections. | %name% grew up in one of the many small hamlets that dot the northern hinterlands. | Originally a lumberjack, %name% was content to spend life in the beautiful forests of the north.}"
-        ru = ""
+        ru = "{Когда-то %name% был писцом в уединённом северном аббатстве и проводил дни, неторопливо изучая фолианты и разбирая собрания. | %name% вырос в одной из многочисленных небольших деревень, разбросанных по северным окраинам. | В прошлом лесоруб, %name% был вполне доволен жизнью в прекрасных лесах севера.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text2
     {
         en = "{But that idyllic life was shattered when barbarians raided the village, stole all the valuables, and kidnapped as many as they could carry back with them. | Life in those lands is a harsh one, however, and while prepared for many of the dangers, %name% was not prepared enough for the barbarian raiders that sacked the town and took captives. | Thinking them a misunderstood and largely inconsequential people, %name% rarely paid heed to the fearmongering about the barbarians of the north. While traveling to a nearby town, however, %name% came face-to-face with the savages, and found them just as dangerous as the rumors held. %name% was beaten senseless, tossed in a sack, and taken back to their village.}"
-        ru = ""
+        ru = "{Но эта идиллическая жизнь разлетелась вдребезги, когда варвары совершили налёт на деревню, унесли все ценности и увели с собой столько пленников, сколько смогли унести. | Однако жизнь в тех краях сурова, и хотя %name% был готов ко многим опасностям, к разоряющим деревни и берущим пленников варварским налётчикам он готов не был. | Считая варваров непонятым и в целом безобидным народом, %name% редко обращал внимание на панические слухи о северянах. Но однажды по дороге в соседний город %name% столкнулся с дикарями лицом к лицу и убедился, что они так же опасны, как гласили слухи. Его избили до беспамятства, сунули в мешок и утащили в их деревню.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text3
     {
         en = "{%name% was deemed too weak to be put into combat like the other thralls. Instead, put to work with more menial labor. On a good day, that meant tending to sacrificial livestock or cleaning gore out of the savage's ritual altars. On a bad day, used as a plaything by the men - or worse, by the women - for whatever cruelty or humiliation they felt like passing the time with. | %name% was made a thrall, and was told that this was a great honor for one not born in the barbarian tribes. In practice, however, this meant being forced into blood-curdling combat against other tribes, insane hunts to capture unholds for the beastmasters, and a life of misery, imprisonment, and ridicule at the hands of the freemen. | One of the tribe elders took an interest in %name% as an interpreter. Whenever the tribe had fresh captives from the surrounding area, %name% was made to explain their fate to them. It was cruel, heart-wrenching work, but disobedience had brutal consequences. %name% just counted lucky stars to not be a thrall. It is still hard to talk about what was done to them when they failed to comply.}"
-        ru = ""
+        ru = "{%name% сочли слишком слабым для боя, как остальных рабов, и отправили на более чёрную работу. В хороший день это означало ухаживать за жертвенным скотом или вычищать требуху из ритуальных алтарей дикарей. В плохой день его использовали как игрушку для мужчин — или того хуже, для женщин, — для любых жестокостей и унижений, какими им вздумалось бы развлечься. | %name% сделали рабом и сказали, что это великая честь для того, кто не родился в варварских племенах. На деле же это означало принуждение к леденящим кровь боям с другими племенами, безумным охотам ради поимки троллей для укротителей зверей и жизнь, полную нищеты, заточения и насмешек в руках свободных. | Один из старейшин племени заинтересовался %name% как толмачом. Всякий раз, когда племя приводило новых пленников из окрестностей, %name% должен был объяснить им их судьбу. Это была жестокая, разрывающая сердце работа, но неповиновение имело зверские последствия. %name% лишь благодарил свою счастливую звезду за то, что избежал рабской доли. До сих пор тяжело вспоминать, что с ним делали, когда он не подчинялся.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text4
     {
         en = "{The slave had given up hope of ever escaping this new life when a mercenary band - yours, specifically - stormed the tribe's camp and slew the barbarians. | The slave lost track of time in captivity. Only knowing that one day the %companyname% raided the tribe, and fate took another twist. | It was ultimately you who freed the slave when you ordered the company to wage war against the northmen. One brutal fight later, and %name% was a captive no longer.}"
-        ru = ""
+        ru = "{Раб уже потерял надежду когда-либо вырваться из этой новой жизни, когда отряд наёмников — ваш, если точнее, — ворвался в лагерь племени и перебил варваров. | В плену %name% потерял счёт времени. Он знал лишь, что однажды отряд %companyname% напал на племя, и судьба сделала очередной поворот. | В конечном счёте именно вы освободили раба, приказав отряду пойти войной на северян. После жестокой схватки плен %name% подошёл к концу.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text5
     {
         en = "{Now %name% fights for you and the company, glad to see days as a slave in the past. | Unable to return to that old life after what was endured, %name% now seeks solace fighting with the company. | The slave decided to join you and seek a new life as a sellsword, and has been with the company since.}"
-        ru = ""
+        ru = "{Теперь %name% сражается за вас и за отряд, радуясь, что дни рабства остались позади. | Не в силах вернуться к прежней жизни после всего пережитого, %name% теперь ищет утешения в боях вместе с отрядом. | Раб решил присоединиться к вам и начать новую жизнь наёмника — и с тех пор он с отрядом.}"
     }
     // context: legend_find_slave_after_battle_event.create.NomadSouthernerText1
     {
         en = "Inside one of the nomad's tents, you find a miserable looking form tidying the place up. Taking this person to be their slave, you say that the nomads are dead and all are free to go, but a sad face only looks at the floor glumly in response.%SPEECH_ON%My debt to the Gilder has not yet been paid. Where am I to go?%SPEECH_OFF%Angrily, you pull the slave to their feet and say that debt can be paid anywhere, and without chains. After a moment your words seem to sink in and you see tears of joy form in the slave's eyes as the weight of freedom sinks in, but you know they did have a point. There's not many opportunities out there for a former slave. Perhaps there might be a place in the %companyname%?"
-        ru = ""
+        ru = "В одном из шатров кочевников вы находите жалкого на вид человека, прибирающего шатёр. Принимая его за раба кочевников, вы говорите, что кочевники мертвы и все свободны и могут идти, но в ответ печальное лицо лишь уныло смотрит в пол.%SPEECH_ON%Мой долг перед Златоликим ещё не уплачен. Куда же мне идти?%SPEECH_OFF%Сердито вы поднимаете раба на ноги и говорите, что долг можно уплатить где угодно, и без цепей. Через мгновение ваши слова, похоже, до него доходят, и вы видите, как в глазах раба набухают слёзы радости, когда он осознаёт тяжесть свободы, но вы знаете, что его опасения были небеспочвенны. Немногие возможности ждут бывшего раба в большом мире. Может быть, ему найдётся место в %companyname%?"
     }
     // context: legend_find_slave_after_battle_event.create.NomadSouthernerText2
     {
         en = "A slave, naked save for a few rags, walks up to you.%SPEECH_ON%You slew these men, yes? You have my thanks. I was unjustly captured by them and forced into slavery, but with their deaths I am finally free. I admit I am not sure where to go now, but the fact that I may walk there on unfettered feet is joyous enough.%SPEECH_OFF%As the slave turns to leave, you wonder if they might prefer life in the %companyname% to braving the deserts alone."
-        ru = ""
+        ru = "Раб, на котором из одежды лишь жалкие лохмотья, подходит к вам.%SPEECH_ON%Вы убили этих людей, да? Благодарю вас. Меня несправедливо схватили и обратили в рабство, но с их смертью я наконец свободен. Признаюсь, я не знаю, куда теперь идти, но сама возможность ступать туда на своих, не скованных кандалами ногах — уже радость.%SPEECH_OFF%Когда раб поворачивается, чтобы уйти, вы задумываетесь, не предпочёл бы он жизнь в %companyname% одиноким скитаниям по пустыням."
     }
     // context: legend_find_slave_after_battle_event.create.NomadSouthernerText3
     {
         en = "You enter one of the nomads tents and are greeted with a most curious sight. A half naked human, wide-eyed in surprise, stands frozen over the body of a dead nomad. A leg of lamb hangs from their mouth by a sinewy thread, the meat dangerously close to falling. The figure glances down their nose at it, then at you, then at the nomad corpse, then at this precarious meal again. You say they'd better grab the food before its wasted, and the slave practically melts in relief and complies. You gather that the nomads captured this wretch as a slave, clearly they'd attempted to use the confusion of the battle to escape - had just killed the guard and was grabbing provisions when you walked in. You think so, anyhow - mouthfuls of lamb did abilities as a storyteller no favors.\n\nRegardless of table manners, it remains clear that the slave is if nothing else able to kill for survival. Might those skills be put to better use in the %companyname%?"
-        ru = ""
+        ru = "Вы входите в один из шатров кочевников, и перед вами предстаёт весьма любопытное зрелище. Полуодетый человек с вытаращенными от удивления глазами застыл над телом мёртвого кочевника. Из его рта на жилистой нитке свисает баранья нога, и мясо опасно близко к тому, чтобы упасть. Фигура косится на неё сверху вниз, потом на вас, потом на труп кочевника, потом снова на свою шаткую трапезу. Вы говорите, что ему лучше схватить еду, пока она не пропала, и раб буквально тает от облегчения и повинуется. Судя по всему, кочевники держали этого бедолагу в рабстве; очевидно, он попытался воспользоваться неразберихой битвы, чтобы сбежать: только что прикончил стражу и как раз прихватывал припасы, когда вошли вы. Так вы думаете, по крайней мере: с набитым бараньим мясом ртом его таланты рассказчика выглядели не слишком убедительно.\n\nЕсли не считать манер за столом, ясно, что как минимум убивать ради выживания он способен. Не лучше ли применить эти навыки в %companyname%?"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text1
     {
         en = "{A conscript in one of the many regiments of the south, %name% was always proud of work. Despite the mandatory nature of service, %name% always felt that protecting the holy city-state was the mandate of the Gilder more than the Vizier. That devotion went unnoticed by the officers, however, who sent the soldier on a doomed scouting mission to ferret out nomads hiding in the ocean of sand outside the city. | %name% used to be a treasure hunter, plumbing the depths of the myriad ruins and detritus of the old empire buried in the sands. One day a sandstorm blew them off-course while hunting for a famed library of old. Not to be deterred, %name%  pressed on after the storm died down, determined to not let the search be in vain. | %name% was a manhunter in a past life, ironically enough.  Making a comfortable living hunting down deserters, convicts, and escaped slaves, until one day they strayed too deep into the desert while hunting a quarry.}"
-        ru = ""
+        ru = "{%name% был призывным солдатом в одном из многочисленных южных полков и всегда гордился своей службой. Несмотря на обязательный характер службы, %name% всегда считал, что защита святого города-государства — завет Златоликого в большей степени, чем визиря. Однако офицеры не заметили этой преданности и отправили солдата в обречённый разведывательный поход — вынюхать кочевников, прячущихся в песчаном море за городом. | В прошлом %name% был кладоискателем и исследовал глубины бесчисленных руин и обломков древней империи, погребённых в песках. Однажды, разыскивая знаменитую древнюю библиотеку, он сбился с пути из-за песчаной бури. Не пав духом, %name% продолжил путь после бури, решив не допустить, чтобы поиски были напрасны. | В прошлой жизни %name%, как ни иронично, был охотником за головами. Он неплохо жил, разыскивая дезертиров, каторжников и беглых рабов, пока однажды, преследуя добычу, не забрался слишком глубоко в пустыню.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text2
     {
         en = "{It was the nomads who proved the more able hunters, however, catching the fighter by surprise and knocking them out in one fell swoop. | Isolated and unprepared to go so far afield, however, the fighter collapsed under the burning sun. %name% awoke, already the nomad's captive. | If %name% felt like a hunter, however, the nomads that suddenly appeared all around cured the notion. %name% certainly felt like prey while being subdued and bound.}"
-        ru = ""
+        ru = "{Однако кочевники оказались более умелыми охотниками: они застали бойца врасплох и одним ударом вышибли из него дух. | Однако в одиночестве и без подготовки к столь далёкому переходу боец рухнул под палящим солнцем. Очнулся %name% уже в руках кочевников. | Но если %name% и мнил себя охотником, кочевники, внезапно появившиеся со всех сторон, мигом развеяли эту мысль. Пока его одолевали и связывали, он и впрямь ощущал себя добычей.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text3
     {
         en = "{The outlaws declared %name% Indebted and forced to serve them. A deep ire, fueled by that former station, led to escape attempts and fighting back against the captors. As the beatings grew more brutal and the work more cruel, however, the ire turned to resignation. | They made %name%  their slave. At first the ignobility gnawed, but malnourishment, abuse, and the bite of the lash eventually ground %name% down into nothing but a cold, empty husk of a person. | Enslaved by the outlaws, %name% was outraged by this fate and tried to escape. They stuffed the escapee in a box for a week as punishment. Gradually, rage cooled and an empty despair settled in.}"
-        ru = ""
+        ru = "{Разбойники объявили %name% Должником и заставили служить себе. Глубокая злость, подпитанная прежним положением, выливалась в попытки побега и сопротивление пленителям. Но по мере того как побои становились всё более жестокими, а работа — всё более тяжёлой, злость сменилась смирением. | Они сделали %name% своим рабом. Поначалу его грызло унижение, но недоедание, побои и хлёсткость плети в конце концов превратили %name% в холодную, пустую оболочку человека. | Попав в рабство к разбойникам, %name% возмущался такой судьбой и пытался бежать. В наказание беглеца на неделю заперли в ящике. Постепенно ярость остыла, и на её место пришло пустое отчаяние.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text4
     {
         en = "Seeing a new captive suffer the same fate, however. rekindled the rage. %name%  vowed then and there to become free and to fight against any who would enable such slavery."
-        ru = ""
+        ru = "Однако вид нового пленника, терпящего ту же участь, вновь разжёг в нём ярость. %name% поклялся тогда же обрести свободу и сражаться со всеми, кто допускает такое рабство."
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text5
     {
         en = "{When the %companyname% raided the nomad camp and freed the slaves, %name% knew it was a chance to help make things right. | A group of escaped slaves - your group of escaped slaves, specifically - felled the nomads in battle, and %name% knew then that the place was with them. | %name% saw the opportunity to make good on this newfound resolve when the %companyname% attacked and defeated the captors.}"
-        ru = ""
+        ru = "{Когда отряд %companyname% напал на лагерь кочевников и освободил рабов, %name% понял, что это шанс помочь восстановить справедливость. | Группа беглых рабов — точнее, ваша группа беглых рабов — одолела кочевников в бою, и %name% понял, что его место с ними. | %name% увидел возможность исполнить эту новую клятву, когда отряд %companyname% напал и разбил его пленителей.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text6
     {
         en = "%name% 's been a part of the company since."
-        ru = ""
+        ru = "%name% с тех пор в составе отряда."
     }
     // context: legend_find_slave_after_battle_event.create.NomadNorthernerText1
     {
         en = "A crazed looking prisoner, feet bound in chains, comes galloping out of the camp yelling something about divine retribution, and how the old gods were looking out for the faithful. The slave starts kicking at a nomad's corpse and you quickly move to calm things down before it get out of hand. After you explain the situation, the slave delivers a final kick to the nearest body and explains being taken prisoner by the nomads and forced into slavery. Perhaps with captors gone, the righteous might find a place in the %companyname%?"
-        ru = ""
+        ru = "Безумный на вид пленник с закованными в цепи ногами выскакивает из лагеря с воплями о божественном возмездии и о том, как Старые Боги заботятся о верных. Раб принимается пинать труп кочевника, и вы поспешно вмешиваетесь, чтобы утихомирить его, пока всё не вышло из-под контроля. Объяснив ему положение дел, вы видите, как раб отвешивает последний пинок ближайшему телу и рассказывает, как попал в руки кочевников, обративших его в рабство. Теперь, когда с пленителями покончено, быть может, этот праведник найдёт место в %companyname%?"
     }
     // context: legend_find_slave_after_battle_event.create.NomadNorthernerText2
     {
         en = "A pitiful looking northerner hobbles out of one of the nomad's tents.%SPEECH_ON%Did you kill them? The desert people, I mean. If so, you have my thanks. Those bastards killed my comrades and took me prisoner. Said I owed some kind of debt to that devil they worship, the 'guilter' or whatever stupid name they gave it. Farkin' southerners...%SPEECH_OFF% The swearing trails off, cold eyes taking in the carnage of the battle with an unusual calm. If someone can keep that cool in front of living enemies as well as dead ones, they might just have a successful career as a sellsword. Perhaps you should take this one into the %companyname%?"
-        ru = ""
+        ru = "Из одного из шатров кочевников, хромая, выходит жалкий на вид северянин.%SPEECH_ON%Вы их убили? Ну, людей пустыни. Если так, спасибо вам. Эти ублюдки убили моих товарищей и взяли меня в плен. Говорили, что я будто бы должен какому-то их дьяволу — 'Златолицый', или как там это их глупое имя. Сраные южане...%SPEECH_OFF%Ругательства стихают, и холодные глаза с необычным спокойствием оглядывают устроенную битвой резню. Если кто способен сохранять такое хладнокровие и перед живыми врагами, и перед мёртвыми, из него может выйти удачливый наёмник. Может, стоит взять этого в %companyname%?"
     }
     // context: legend_find_slave_after_battle_event.create.NomadNorthernerText3
     {
         en = "Surveying the battlefield, you see one of the surviving nomads limp into a tent. Giving chase, you enter the tent and find the outlaw about to kill a northerner chained to a post inside. Drawing your sword, you swiftly cut down the would-be executioner. Through all of this, the captive remains calmly seated, taking in his gaoler's death and your own entrance like a fine wine. You tell the slave their composure is impressive, given the situation.%SPEECH_ON%I have not wasted the solitude of captivity. Just as I know I am part of The Great Plan, I knew I would not die here.%SPEECH_OFF%You don't much care for religious fanatics, but this fanatic's coolness in the face of death is impressive. You wonder if they might do well applying that iron will to mercenary work."
-        ru = ""
+        ru = "Окидывая взглядом поле битвы, вы видите, как один из уцелевших кочевников, хромая, уходит в шатёр. Бросившись следом, вы входите внутрь и застаёте разбойника в тот момент, когда он собирается убить прикованного к столбу северянина. Обнажив меч, вы одним ударом приканчиваете горе-палача. Всё это время пленник спокойно сидит, смакуя смерть своего тюремщика и ваш приход, словно дорогое вино. Вы говорите пленнику, что в такой ситуации его выдержка впечатляет.%SPEECH_ON%Я не потратил одиночество плена впустую. Как я знаю, что являюсь частью Великого Плана, так же я знал, что не умру здесь.%SPEECH_OFF%Вы не жалуете религиозных фанатиков, но хладнокровие этого фанатика перед лицом смерти впечатляет. Вы задумываетесь, не пригодится ли ему его железная воля в наёмном деле."
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text1
     {
         en = "{%name% was a hunter in a past life, tracking down dangerous beasts that threatened the village. | Once a monk, %name% was always struck by wanderlust and always volunteered for any tasks that lead outside the cloistered abbey. | A courier by trade, %name% always enjoyed seeing the world and tried to take the scenic route whenever possible.}"
-        ru = ""
+        ru = "{В прошлой жизни %name% был охотником и выслеживал опасных зверей, угрожавших деревне. | В своей монашеской жизни %name% всегда страдал от тяги к путешествиям и всякий раз вызывался на любые поручения, требовавшие выйти за стены аббатства. | По роду занятий %name% был гонцом, всегда любил повидать мир и при любой возможности старался выбирать живописный путь.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text2
     {
         en = "{One day that wandering ventured too far, however, and %name%  as confronted with a danger not prepared for: nomads from the southern deserts. Some terse words and a short scuffle saw %name% taken prisoner by the outlaws. | %name%'s travels lead to the south, encountering a group of nomads who decided %name%'s true purpose in life was to be their slave. Swiftly knocked out, captured, and taken back to their camp, life was never the same. | Wandering into the southern steppe turned out to be a little too far afield, however. Nomads captured %name% in a raid and took the wanderer with them, forced into slavery.}"
-        ru = ""
+        ru = "{Однако однажды эта тяга к странствиям завела слишком далеко, и %name% столкнулся с опасностью, к которой не был готов: кочевниками из южных пустынь. Несколько резких слов и короткая стычка — и %name% оказался в плену у разбойников. | Путешествия привели %name% на юг, где он наткнулся на отряд кочевников, решивших, что истинное призвание %name% в жизни — быть их рабом. Быстрый удар, плен и дорога в их лагерь — и жизнь уже никогда не стала прежней. | Однако забрести в южную степь оказалось всё равно что зайти слишком далеко. Кочевники захватили %name% во время налёта и утащили с собой, обратив в рабство.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text3
     {
         en = "{%name%'s captors explained fate politely and with patience, but their kindness ended there. The slave won't speak of the hardships, but the scars do the talking. | Subject to the full measure of ignobility and hardship of being treated as a thing, %name% turned to meditation for solace. It seems inner peace was found, which is good considering the physical hardships evidenced by outer appearance. | %name% was given a crash course in southern religion and made to understand debt to the Gilder, which he would be paid off by serving these new captors. Eduring the sun's cruel gaze and the lash's cruel bite in equal measure.}"
-        ru = ""
+        ru = "{Пленители %name% вежливо и терпеливо объяснили ему его судьбу, но на этом их доброта заканчивалась. Раб не хочет говорить о тяготах, но шрамы говорят сами за себя. | Сполна хлебнув унижения и тягот обращения как с вещью, %name% обратился к медитации в поисках утешения. Похоже, внутренний покой был обретён, что хорошо, учитывая физические тяготы, о которых говорит его внешний вид. | %name% прошёл ускоренный курс южной религии, и ему втолковали, что его долг перед Златоликим будет уплачен службой новым пленителям. Он поровну терпел и жестокий взгляд солнца, и жестокий укус плети.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text4
     {
         en = "{Things stayed that way for longer than the slave cares to remember, until one day the %companyname% arrived and defeated the nomads in combat. | It was the %companyname% that gave freedom, slaying the masters and ending the slave's captivity. | %name% spent months planning an escape, and was about to spring the plan when guards caught the slave stealing supplies. That explains the bruises when you attacked the nomads.}"
-        ru = ""
+        ru = "{Так продолжалось дольше, чем раб хочет вспоминать, пока однажды не явился отряд %companyname% и не разбил кочевников в бою. | Именно отряд %companyname% даровал свободу, убив хозяев и положив конец плену раба. | %name% месяцами планировал побег и уже готов был его осуществить, когда стража застала раба за кражей припасов. Этим и объясняются синяки, которые были на нём, когда вы напали на кочевников.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.text5
     {
         en = "{In gratitude, %name% now fights with you. | Unsure how to return to that past life, if possible at all, for now %name%'s trying the mercenary life. | With nowhere else to go, %name% joined the company.}"
-        ru = ""
+        ru = "{В благодарность %name% теперь сражается с вами. | Не зная, как вернуться к прежней жизни, если это вообще возможно, %name% пока пробует себя на наёмном поприще. | Не имея другого места, куда идти, %name% присоединился к отряду.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/legend_slave_undead.png[/img]{A %person_dude% steps into the open, practically wearing the surrounding graveyard. All manner of dirt, grime, and gore clings to the figure - a forearm grips the ankle, a nachzehrer horn is held loosely in hands dripping with blackened blood, and you swear you can see a faint blue shimmer too. %They_dude% slowly approaches and politely greets you, calmly explaining %they_dude% was held captive for some time. Only hours ago, the captors decided %they_dude% has outlived %their_dude% usefulness and as such, %they_dude% was left their slave here to die. Then, %they_dude% held out against the graveyard's inhabitants as best as possible, and then you showed up.\n\nYou're not sure you buy that story, but the clinging viscera does give a hint of credibility, and this in turn points to remarkable resilience. Maybe this survivor would be a useful addition to the %companyname%? | Seemingly from nowhere, a person with hands bound approaches you. %They_dude% makes a pathetic whimpering sound and holds hands out towards you begging to be cut free. You do so without further hesitation. The captive must surely have quite a story to tell, but it's evident from the scars that mark the naked body and the lack of fat on those bones that captivity has taken quite a toll on the %person_dude%. Perhaps in exchange for freedom and a reliable meal, this survivor would be willing to join the %companyname%? | A figure runs out from behind a gravestone yelling and raving madly. You almost cut %them_dude% down in surprise, but the %person_dude% throws %themselves_dude% at your feet and starts sobbing out thanks. It takes several minutes for the pitiful moans to finally calm down enough to form some coherent sentences. The %person_dude% speaks of dark things, of profane experiments performed on both the living and the dead by a man in a black attire. The captive before you is supposedly the sole survivor, escaping the fate of the others by hiding under a pile of corpses deemed too rotten to be of use. That part of the tale, at least, is lent credence by %their_dude% appearance.\n\nWhile the survivor is thoroughly wretched and obviously abused, they clearly have the resourcefulness and the tenacity that would serve well in a mercenary outfit. Perhaps there is a place for %them_dude% in the %companyname%? }"
-        ru = ""
+        ru = "[img]gfx/ui/events/legend_slave_undead.png[/img]{Из тьмы выходит человек, буквально неся на себе окрестное кладбище. На фигуре налипли всяческая грязь, копоть и требуха — предплечье сжимает чью-то лодыжку, в руках, с которых капает почерневшая кровь, небрежно зажат рог нахцерера, и вы готовы поклясться, что видите ещё и слабое голубое мерцание. Человек медленно приближается и вежливо здоровается с вами, спокойно объясняя, что какое-то время находился в плену. Всего несколько часов назад пленители решили, что он отслужил своё, и оставили его здесь, рабом, умирать. После этого он как мог отбивался от обитателей кладбища, а тут появились вы.\n\nВы не уверены, что верите этой истории, но налипшая требуха придаёт ей некоторое правдоподобие, а это, в свою очередь, говорит о поразительной живучести. Быть может, этот выживший станет полезным пополнением для %companyname%? | Словно из ниоткуда к вам подходит человек со связанными руками. Он издаёт жалобный всхлип и протягивает к вам руки, умоляя развязать его. Вы делаете это без колебаний. Пленник наверняка может поведать немало, но шрамы на обнажённом теле и отсутствие жира на костях ясно говорят о том, сколько сил отнял у него плен. Быть может, в обмен на свободу и сытную еду этот выживший согласится присоединиться к %companyname%? | Из-за надгробия с криком и безумным видом выбегает фигура. От неожиданности вы едва не зарубили её, но человек бросается вам в ноги и начинает со слезами благодарить. Проходит несколько минут, прежде чем жалобные стоны стихают настолько, что он может связно говорить. Он рассказывает о тёмных вещах, о мерзких опытах над живыми и мёртвыми, которые ставил человек в чёрном облачении. Пленник перед вами, по его словам, единственный выживший, избежавший участи остальных тем, что спрятался под грудой трупов, сочтённых слишком гнилыми для пользы. Внешний вид рассказчика, по крайней мере, придаёт этой части истории правдоподобия.\n\nХотя выживший совершенно измождён и явно терпел издевательства, в нём есть находчивость и стойкость, которые пригодились бы в наёмном отряде. Может, и для него найдётся место в %companyname%? }"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.backgroundText3
     {
         en = "{%name% was made to assist in the madman's depraved experiments. Sometimes this simply meant hauling corpses, but often meant far worse. You recall the terrified glances %name% sometimes gives village girls and decide not to pry further. | A curiosity for their physique, %name% was studied, prodded, poked, sometimes even cut open. | %name% was forced to compete with the madman's undead minions in strange, esoteric feats of physical prowess or martial prowess.}"
-        ru = ""
+        ru = "{%name% был вынужден помогать безумцу в его мерзких опытах. Иногда это означало лишь таскать трупы, но часто — гораздо худшее. Вы вспоминаете исполненные ужаса взгляды, которые %name% иногда бросает на деревенских девушек, и решаете не лезть дальше. | Из любопытства к его телосложению %name% изучали, тыкали в него, ощупывали, а иногда даже разрезали. | %name% заставляли состязаться с нежитью-прислужниками безумца в странных, эзотерических испытаниях телесной или боевой сноровки.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.backgroundText4
     {
         en = "{One day, however, the opportunity to escape arose, and the captive took it without hesitation. The %companyname% wiped the camp clean, and with nowhere else to go the survivor now fights for you. | It was you who gave the chance for freedom, when you stormed the lair and slew its inhabitants. Seeing it the obvious choice, the slave decided to fight for you.}"
-        ru = ""
+        ru = "{Однако однажды представился шанс сбежать, и пленник не преминул им воспользоваться. Отряд %companyname% вычистил лагерь подчистую, и теперь выживший, которому некуда больше идти, сражается за вас. | Именно вы дали ему шанс на свободу, когда ворвались в логово и прикончили его обитателей. Сочтя это очевидным выбором, раб решил сражаться за вас.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.backgroundText1
     {
         en = "{%name% claims to have once been an assassin of one of the southern guilds. Tasked with killing a man accused of using foul magic to bring the dead to unnatural life. The assassin tracked the target to his lair and was poised to strike. | A nomad whose tribe was massacred by a necromancer, %name% traveled far and wide in search of revenge. Eventually finding the lair of the man responsible, all that remained was to storm the redoubt and kill its inhabitant. | %name% was originally a manhunter. One day tasked with hunting down a particularly dangerous escapee: a necromancer responsible for the destruction - and subsequent resurrection - of an entire regiment. Undeterred, %name% accepted and tracked the sorcerer to his lair in the wilds.}"
-        ru = ""
+        ru = "{По словам %name%, он когда-то был убийцей на службе одной из южных гильдий. Ему поручили убить человека, обвинённого в использовании мерзкой магии, чтобы возвращать мёртвых к противоестественной жизни. Убийца выследил цель до её логова и уже готовился нанести удар. | Кочевник, чьё племя было вырезано некромантом, %name% долго странствовал в поисках мести. В конце концов найдя логово виновного, он должен был лишь взять приступом укрепление и убить его обитателя. | Изначально %name% был охотником за головами. Однажды ему поручили поймать особо опасного беглеца: некроманта, виновного в уничтожении — а затем и воскрешении — целого полка. Не испугавшись, %name% согласился и выследил колдуна до его логова в диких землях.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.backgroundText2
     {
         en = "{It was a trap. Before the attacker could react, the %name% was surrounded by once-dead men.  The fight was bravely fought, but was eventually overwhelmed by their numbers. When %name% awoke, it was in the necromancer's prison. | For all that preparedness, however, the plan failed to notice the hands clawing out of the ground underneath until it was too late. The fleshy automatons that arose bound and tied , and the hunter was soon the necromancer's captive. | While charging in, however, the attacker was surprised to find not just the necromancer, but a host of rotting corpses surrounding as well. %name% fought, but their numbers were too great. The greated horror, was not being killed, but instead captured.}"
-        ru = ""
+        ru = "{Это была ловушка. Прежде чем нападавший успел среагировать, его окружили уже однажды мёртвые люди. Он сражался храбро, но численный перевес в конце концов одолел. Очнулся %name% в темнице некроманта. | Но при всей этой подготовке план не учёл рук, которые начали выгребать из-под земли, пока не стало слишком поздно. Восставшие из земли существа из плоти связали его по рукам и ногам, и вскоре охотник оказался в плену у некроманта. | Но, бросившись в атаку, нападавший с удивлением обнаружил не только некроманта, но и целую орду гниющих трупов вокруг. %name% сражался, но численный перевес был слишком велик. Самым страшным ужасом была не смерть, а плен.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.backgroundText1
     {
         en = "{A wildling who abandoned society long ago, %name% was content to live out the rest of life in the forests of the wild. But one day alien creatures began to roam the woods, things that should be dead, things that should not be at all. The wildling searched for the source and found a sorcerer's lair on the periphery of the wilds. | Tasked by the elder's to purge the Untoward, %name% travelled the lands putting the undead back in the ground. Always hunting for the Source, one day the search yielded fruit - a profane lair where a man in black robbed men of their deaths. | Originally a barbarian from the north, %name%'s returned from a hunting trip to find the village utterly devastated, victims of an undead incursion. Swearing vengeance, the wildling tracked the cursed creatures down and slew them one by one, until only the mastermind behind them remained.}"
-        ru = ""
+        ru = "{Дикарь, давно порвавший с обществом, %name% был доволен тем, что проживёт остаток жизни в лесах диких земель. Но однажды в лесах начали бродить диковинные создания — твари, которым положено быть мёртвыми, твари, которых вообще не должно существовать. Дикарь отправился искать их источник и нашёл логово колдуна на окраине диких земель. | Получив от старейшин задание очистить земли от Неуместных, %name% странствовал по стране, возвращая нежить в землю. Не переставая искать Источник, однажды он добился результата: нашлось кощунственное логово, где человек в чёрном отнимал у людей их смерть. | Северный варвар по происхождению, %name% вернулся с охоты и обнаружил деревню полностью разорённой — жертвой нашествия нежити. Поклявшись отомстить, дикарь выследил проклятых тварей и убил их одну за другой, пока не остался лишь тот, кто стоял за ними.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.backgroundText2
     {
         en = "{The necromancer acted first - hired ruffians kidnapped %name% in the night, and in the morning awoke a prisoner. | But %name%'s nemesis took the initiative, and as the wildling approached grasping hands sprung from the ground and restrained. A cloaked figure, glowing red eyes, and then nothingness.  %name% came to, already in chains. | But the necromancer was not caught unaware. As the wildling charged in bravely to slay the foe, dead men in armor appeared from all around and held the wildling down. %name% was chained, rage unspent and mission unfulfilled.}"
-        ru = ""
+        ru = "{Некромант опередил его: наёмные головорезы похитили %name% ночью, а наутро он очнулся пленником. | Но враг %name% перехватил инициативу, и, когда дикарь приблизился, из земли выскочили хватающие руки и скрутили его. Фигура в плаще, светящиеся красные глаза — и затем пустота. %name% пришёл в себя уже в цепях. | Но некромант не дал застать себя врасплох. Пока дикарь храбро бросался вперёд, чтобы убить врага, со всех сторон появились мёртвые люди в доспехах и прижали его к земле. %name% заковали в цепи — ярость не выплеснута, миссия не выполнена.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.backgroundText1
     {
         en = "{%name% was a witchhunter, known for the singlemindedness of the crusade against the hexen and their dark crafts. Rumors of strange magic and terrorized townspeople saw hunts lead him further and further into the wilderness. | While priests are not usually known for their investigative tendencies, %name% nonetheless was thrust into the inquisitor's role when when the village dead began rising from their graves. | A simple farmer, %name%'s life was an inauspicious one, until one day people from the village started disappearing and %name% left to find them.}"
-        ru = ""
+        ru = "{%name% был охотником на ведьм и славился тем, что безраздельно отдавался крестовому походу против ведьм и их тёмных искусств. Слухи о странной магии и запуганных горожанах вели его охоту всё дальше и дальше в дикие земли. | Хотя священники обычно не славятся склонностью к расследованиям, %name% всё же пришлось взять на себя роль инквизитора, когда деревенские мертвецы начали подниматься из могил. | Простой земледелец, %name% жил неприметной жизнью, пока однажды люди в деревне не начали пропадать, и %name% не отправился на их поиски.}"
     }
     // context: legend_find_slave_after_battle_event.create.m.Screens.push().start.backgroundText2
     {
         en = "But the search turned up something more sinister than expected - a necromancer performing profane experiments on both living and dead. %name% tried to run, but grasping hands and rotting bodies blocked the path, and %name% was knocked out and taken prisoner."
-        ru = ""
+        ru = "Но поиски вывели кое-что куда более зловещее, чем ожидалось: некроманта, ставившего мерзкие опыты и над живыми, и над мёртвыми. %name% попытался бежать, но хватающие руки и гниющие тела преградили путь, и, получив удар, %name% очнулся в плену."
     }
     // FILE: scripts\events\events\legends\scenario\escaped_slaves\legend_pursuer_ambush_event.nut
     // context: legend_pursuer_ambush_event.create.ManhuntersText1
     {
         en = "An unnatural quiet takes hold, and the hairs on the back of your neck prick up. It seems %nemesisviziername% has not forgotten about you or your escape. You're surrounded by manhunters!"
-        ru = ""
+        ru = "В воздухе повисает неестественная тишина, и волосы на затылке встают дыбом. Похоже, %nemesisviziername% не забыл ни о вас, ни о вашем побеге. Вы окружены охотниками за головами!"
     }
     // context: legend_pursuer_ambush_event.create.ManhuntersText2
     {
         en = "Two men come out from behind a thicket, standing directly in your path. More materialize behind you. One of them brandishes a pair of manacles and jeers at you. Your heart sinks as you realize their true purpose: Manhunters from the %nemesiscityname%, here to capture or kill you! You have no choice but to defend yourselves!"
-        ru = ""
+        ru = "Двое мужчин выходят из-за кустов и встают прямо у вас на пути. Позади вас появляются ещё. Один из них поигрывает кандалами и насмехается над вами. Сердце уходит в пятки, когда вы понимаете их истинную цель: это охотники за головами из %nemesiscityname%, пришедшие схватить или убить вас! У вас нет выбора, кроме как защищаться!"
     }
     // context: legend_pursuer_ambush_event.create.ManhuntersText3
     {
         en = "A group of mean looking men filter out into the path in front of you. You glance over your shoulder and see more of them there, too.%SPEECH_ON%%nemesisviziername% sends his regards, slave.%SPEECH_OFF%One of the men in front of you spits out. Manhunters, then. You order the company to defend themselves as the hunters close in..."
-        ru = ""
+        ru = "Группа злобных на вид мужчин выходит на дорогу перед вами. Вы оглядываетесь через плечо и видите, что и позади вас их тоже немало.%SPEECH_ON%%nemesisviziername% передаёт привет, раб.%SPEECH_OFF%Сплёвывает один из стоящих перед вами. Значит, охотники за головами. Вы приказываете отряду защищаться, пока охотники сжимают кольцо..."
     }
     // context: legend_pursuer_ambush_event.create.m.Screens.push().Options.getResult._event.m.NemesisCityState.addPlayerRelation()
     {
         en = "You evaded capture"
-        ru = ""
+        ru = "Вы избежали плена"
     }
     // context: legend_pursuer_ambush_event.create.ManhuntersBribeText1
     {
         en = "A band of men suddenly materialize all around you, stepping out of brush, climbing down from perches, even popping out of holes in the ground.%SPEECH_ON%I see you've main a bit of a name for yourself, Indebted. %nemesisviziername% will pay well for your heads, but you lot clearly know how to handle yourselves in a fight. You make it worth my while, and we can forget we ever saw each other, yeah?%SPEECH_OFF%The manhunter who spoke jeers at you, but the group keeps their distance awaiting your response."
-        ru = ""
+        ru = "Внезапно вокруг вас откуда ни возьмись появляется шайка людей: они выходят из кустов, спускаются с деревьев и даже вылезают из ям в земле.%SPEECH_ON%Вижу, вы уже успели малость прославиться, Должники. %nemesisviziername% щедро заплатит за ваши головы, но вы, как видно, умеете постоять за себя в драке. Сделайте так, чтобы мне было выгодно, и мы сможем забыть, что когда-либо видели друг друга, идёт?%SPEECH_OFF%Охотник за головами, который говорил, насмехается над вами, но остальные держат дистанцию, ожидая вашего ответа."
     }
     // context: legend_pursuer_ambush_event.create.ManhuntersBribeText2
     {
         en = "You're stopped by a man cheerfully swinging a pair of manacles around.%SPEECH_ON%Hold there, good sir! It seems that you've gotten the attention of the %nemesiscityname%, and they're quite displeased with you. Seems they think you're some sort of Indebted who escaped before the Gilder had his due, and me and my men have been hired to bring you back in, or kill the lot of you if that's what it takes.%SPEECH_OFF%More men appear behind the speaker, some with weapons already drawn, but he puts his manacle down and gives you a friendly smile.%SPEECH_ON%Of course, it seems they've clearly made a mistake. After all, you lot are all a professional mercenary company, aren't you? Escaped slaves, indeed. Ha! I daresay we have nothing to fight over at all. Of course, seeing as how my group here has come all this way, we'll need some money for the return trip, and the vizier will hardly pay us for coming back empty handed. If you catch my drift, sir.%SPEECH_OFF%"
-        ru = ""
+        ru = "Вас останавливает человек, весело покручивающий у себя в руке пару кандалов.%SPEECH_ON%Стойте, добрый господин! Похоже, вы привлекли внимание %nemesiscityname%, и там вами весьма недовольны. Кажется, они считают вас какими-то Должниками, сбежавшими до того, как Златоликий получил своё, и меня с моими людьми наняли, чтобы вернуть вас обратно или, если понадобится, перебить всех до единого.%SPEECH_OFF%За говорящим появляются новые люди, у некоторых оружие уже обнажено, но он опускает кандалы и дарит вам дружелюбную улыбку.%SPEECH_ON%Разумеется, ясно, что они ошиблись. В конце концов, вы ведь все — профессиональный наёмный отряд, не так ли? Беглые рабы, как же. Ха! Пожалуй, нам вовсе не из-за чего драться. Вот только моя шайка проделала такой путь, что нам понадобятся деньги на обратную дорогу, а визирь вряд ли заплатит нам за возвращение с пустыми руками. Если вы понимаете, о чём я, господин.%SPEECH_OFF%"
     }
     // context: legend_pursuer_ambush_event.create.m.Screens.push().Options.Text
     {
         en = "You'll regret crossing our path, manhunter."
-        ru = ""
+        ru = "Ты пожалеешь, что встал у нас на пути, охотник за головами."
     }
     // context: legend_pursuer_ambush_event.create.m.Screens.push().Options.Text
     {
         en = "Perhaps we can work this out. Will %bribe% crowns do?"
-        ru = ""
+        ru = "Может, мы сумеем договориться. %bribe% крон устроит?"
     }
     // context: legend_pursuer_ambush_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_172.png[/img]The man in front snarls.%SPEECH_ON%So be it, slave.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_172.png[/img]Человек впереди рычит.%SPEECH_ON%Будь по-твоему, раб.%SPEECH_OFF%"
     }
     // context: legend_pursuer_ambush_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_172.png[/img]The man flashes you a vicious smile as he counts out the coin.%SPEECH_ON%A pleasure doing business with you, 'Crownling'. Ha! Maybe we'll cross paths again some day, eh?%SPEECH_OFF%His smile disappears and his voice drops to a growl.%SPEECH_ON%Now get out of my sight.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_172.png[/img]Человек одаряет вас злобной улыбкой, отсчитывая монеты.%SPEECH_ON%Приятно иметь с вами дело, 'Кроновец'. Ха! Может, ещё свидимся как-нибудь, а?%SPEECH_OFF%Улыбка исчезает с его лица, а голос опускается до рычания.%SPEECH_ON%А теперь убирайся с моих глаз.%SPEECH_OFF%"
     }
     // context: legend_pursuer_ambush_event.create.m.Screens.push().Options.Text
     {
         en = "At least we avoided a fight..."
-        ru = ""
+        ru = "По крайней мере, мы избежали драки..."
     }
     // context: legend_pursuer_ambush_event.create.AssassinsText1
     {
         en = "It seems that the %nemesiscityname% is no longer content to send mere manhunters after you - assassins descend upon you from the shadows! Defend yourselves!"
-        ru = ""
+        ru = "Похоже, %nemesiscityname% больше не желает довольствоваться простыми охотниками за головами: из тени на вас обрушиваются убийцы! Защищайтесь!"
     }
     // context: legend_pursuer_ambush_event.create.AssassinsText2
     {
         en = "%nemesisviziername% has a long memory for grudges. You knew this, having dealt with his manhunters before, but somehow you never expected him to go so far as to hire assassins to hunt you down! You order the company to defend themselves as cloaked figures menacingly advance upon you from all directions..."
-        ru = ""
+        ru = "%nemesisviziername% хорошо помнит обиды. Вы это знали, уже имея дело с его охотниками за головами, но почему-то никак не ожидали, что он зайдёт настолько далеко и наймёт убийц, чтобы расправиться с вами! Вы приказываете отряду защищаться, пока фигуры в плащах угрожающе надвигаются на вас со всех сторон..."
     }
     // context: legend_pursuer_ambush_event.create.BountyHunterText1
     {
         en = "A group of armed men step out onto the road.%SPEECH_ON%Sorry to do this to ya, friend. Us bounty hunters usually leave slave hunting to the southerners, but the vizier said he didn't care if you was dead or alive, and we need that money.%SPEECH_OFF%The man who spoke looks almost apologetic as he draws his weapon."
-        ru = ""
+        ru = "Группа вооружённых людей выходит на дорогу.%SPEECH_ON%Прости, что так приходится, друг. Мы, охотники за наградой, обычно оставляем охоту на рабов южанам, но визирь сказал, что ему всё равно, притащим мы тебя живым или мёртвым, а нам очень нужны эти деньги.%SPEECH_OFF%Говоривший выглядит почти виноватым, обнажая оружие."
     }
     // context: legend_pursuer_ambush_event.create.BountyHunterText2
     {
         en = "A voice from the brush hails you.%SPEECH_ON%What could a bunch of sorry wenches like you do to piss off the %nemesiscityname% so bad they put a bounty on your head, anyway?%SPEECH_OFF%The voice is followed by a group of nasty looking men who spill out onto the path before you. The leader levels his weapon at you and spits.%SPEECH_ON%They don't care if we bring you in dead or alive, though, so I guess I'll just hafta keep on wondering.%SPEECH_OFF%"
-        ru = ""
+        ru = "Голос окликает вас из кустов.%SPEECH_ON%И что ж такого могли сделать эта жалкая кучка баб вроде вас, чтобы так разозлить %nemesiscityname%, что за ваши головы назначили награду?%SPEECH_OFF%За голосом на дорогу перед вами вываливается группа мерзких на вид мужчин. Главарь направляет на вас оружие и сплёвывает.%SPEECH_ON%Впрочем, им всё равно, притащим мы вас живыми или мёртвыми, так что, пожалуй, так и останусь в неведении.%SPEECH_OFF%"
     }
     // context: legend_pursuer_ambush_event.onPrepareVariables._vars.push()
     // en = "nemesiscityname"  // ключ шаблона/цвета
@@ -87537,63 +87524,60 @@ local pairs = [
     // context: legend_slave_finds_company_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_166.png[/img]{%joiner%, a wandering slave who escaped from slavers on the road, seeks to join the company, apparently understanding it is made up of like-minded folk. | A wanderer by the name of %joiner% greets you, claiming to have heard tales of a mercenary company made of escaped slaves. On the run from manhunters too, the like-minded former slave seeks to join you. | %joiner% trailed the company for days before finally working up the courage to approach you directly. Explaining the way they escaped slavery in the south, the straggler seeks to join the %companyname%. | You are approached by a escaped slave named %joiner%, who has been inspired by tales of a mercenary company of former slaves making a name for themselves in the world. %joiner% asks to join you.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_166.png[/img]{%joiner%, бродячий раб, сбежавший от работорговцев на дороге, хочет присоединиться к отряду, очевидно, понимая, что тот состоит из таких же, как он. | Бродяга по имени %joiner% приветствует вас, утверждая, что слышал истории об отряде наёмников, состоящем из беглых рабов. Спасаясь бегством и от охотников за головами, этот единомышленник, бывший раб, хочет присоединиться к вам. | %joiner% несколько дней шёл по следам отряда, прежде чем наконец набрался смелости подойти к вам напрямую. Объяснив, как сбежал из рабства на юге, этот отставший путник просит принять его в %companyname%. | К вам подходит беглый раб по имени %joiner%, вдохновлённый рассказами об отряде наёмников из бывших рабов, делающем себе имя в мире. %joiner% просит принять его.}"
     }
     // context: legend_slave_finds_company_event.create.m.Screens.push().Options.Text
     {
         en = "Yes, join us!"
-        ru = ""
+        ru = "Да, присоединяйся к нам!"
     }
     // context: legend_slave_finds_company_event.create.m.Screens.push().Options.Text
     {
         en = "Your place is not with us, friend."
-        ru = ""
+        ru = "Твоё место не с нами, друг."
     }
     // context: legend_slave_finds_company_event.onPrepareVariables._vars.push()
-    {
-        en = "joiner"
-        ru = ""
-    }
+    // en = "joiner"  // имя переменной шаблона
     // FILE: scripts\events\events\legends\scenario\escaped_slaves\legend_slave_recovers_event.nut
     // context: legend_slave_recovers_event.create.EventText1
     {
         en = "{There is a particular way that former slaves carry themselves, like a weight that they can never shed hangs upon their shoulders. | Life as a slave leaves its mark upon a person, inflicting scars both inside and out. | Many Indebted spend their lives forever debilitated, a despondent resignation of a life forever lost hovering over them like a cloud. | The frailty imparted to Indebted seems to never leave them, as though the scars refuse to fully heal. | Common amongst the slaves you've known is a look of death, the vacant gaze of a quenched fire and a life lost.}"
-        ru = ""
+        ru = "{Есть особая манера держаться у бывших рабов — словно на их плечах висит груз, от которого им никогда не избавиться. | Жизнь раба оставляет на человеке след, оставляя шрамы и снаружи, и внутри. | Многие Должники проводят жизнь навсегда искалеченными, и над ними, как туча, висит унылая покорность безвозвратно потерянной жизни. | Кажется, немощь, дарованная Должникам, никогда их не покидает — будто шрамы отказываются полностью заживать. | Среди рабов, которых вы знали, часто встречался взгляд смерти — пустой взор погасшего огня и потерянной жизни.}"
     }
     // context: legend_slave_recovers_event.create.EventText2
     {
         en = " As you look at %recovered%, however, you see a face carrying no such signs. "
-        ru = ""
+        ru = " Но когда вы смотрите на %recovered%, то не видите на его лице ничего подобного. "
     }
     // context: legend_slave_recovers_event.create.EventText3
     {
         en = "{The former slave's shoulders seem broader, posture straighter, head held higher than before. | %recovered%'s gaze has a renewed purpose and clarity, filled with a fire you've not seen there before. | Where before scars seemed to wrap around %recovered%'s body, now they seem stretched and faded, unable to contain the might underneath. | %recovered%'s stride is full of confidence and speed, the slump and weariness you used to see gone without a trace. | The mercenary's actions seem full of a boundless energy, as though weariness is the station of lesser folk and holds no grip over %recovered%.}"
-        ru = ""
+        ru = "{Плечи бывшего раба кажутся шире, осанка прямее, а голова держится выше, чем прежде. | Во взгляде %recovered% появились новая цель и ясность, его наполняет огонь, которого вы там прежде не видели. | Там, где раньше шрамы, казалось, обвивали тело %recovered%, теперь они выглядят растянутыми и поблёкшими, не в силах сдержать скрытую под ними мощь. | Походка %recovered% полна уверенности и скорости, а сутулость и усталость, которые вы привыкли видеть, исчезли без следа. | Действия наёмника словно наполнены безграничной энергией — будто усталость удел людей попроще и над %recovered% она не властна.}"
     }
     // context: legend_slave_recovers_event.create.EventText4
     {
         en = "\n\nYou go over the man, noting his newfound vigor, and ask him how he's doing. He looks to the horizon at something you can't quite make out."
-        ru = ""
+        ru = "\n\nВы подходите к этому человеку, отмечая его обретённую силу, и спрашиваете, как он. Он смотрит на горизонт, на что-то, чего вы не можете разглядеть."
     }
     // context: legend_slave_recovers_event.create.EventText5
     {
         en = "{%SPEECH_ON%You know I used to have a family, cap'n? With a kid and everything. That life always seemed so far away, but close at the same time, you know? Like I couldn't get away from it, like there weren't no point to going on cause I'd already done what folks ought to get done in life. I'm sure they've died or moved on, but I never could.%SPEECH_OFF%He pauses.%SPEECH_ON%I think I finally managed to, though. Something about being here, with the company, it's give me purpose again, made me feel like there's something still worth doing with my life.%SPEECH_OFF% | %SPEECH_ON%I still remember my first lashing. I'd never known pain like that before. It never went away, really. I could always feel it, right there underneath the skin. It was... was like a manacle I couldn't see or touch or break, telling me I'd been marked, that I'd always be a slave.%SPEECH_OFF%Calloused hands rub at %recovered%'s wrists.%SPEECH_ON%Lately, though, the feelin's started to fade. Hell, maybe I'm just getting old, but I think something about being in the company has helped. I've started believing it don't matter so much who I used to be, that I should just focus on what comes next.%SPEECH_OFF% | %SPEECH_ON%I still remember what it was like, before, you know... I remember feeling like I never had any choice. My life was laid out in front of me, and if I didn't like it, too bad. I suppose it was a slavery of a kind too, being bound to a life dictated by who's child you were or where you were born, and not anything you chose for yourself.%SPEECH_OFF%He spits.%SPEECH_ON%Well, I've decided I've had my fill of both. I used to think about returning to that life, but after my time in the company, I've come to realize this is the closest to freedom I've ever been.%SPEECH_OFF%}"
-        ru = ""
+        ru = "{%SPEECH_ON%Знаешь, у меня когда-то была семья, капитан? С ребёнком и всё такое. Та жизнь всегда казалась мне такой далёкой, но в то же время близкой, понимаешь? Словно мне от неё не убежать, словно не было смысла жить дальше, потому что я уже сделал в жизни всё, что положено. Наверняка они уже умерли или ушли дальше, а вот я так и не смог.%SPEECH_OFF%Он замолкает.%SPEECH_ON%Хотя, думаю, мне наконец это удалось. Что-то в том, чтобы быть здесь, в отряде, вернуло мне цель, заставило почувствовать, что в моей жизни ещё есть что-то стоящее.%SPEECH_OFF% | %SPEECH_ON%Я до сих пор помню свою первую порку. Я никогда не знал такой боли. Она, по правде, так и не прошла. Я всегда её чувствовал, прямо под кожей. Это было... словно кандалы, которые не увидеть, не потрогать и не разбить, и они твердили мне, что я отмечен, что я навсегда останусь рабом.%SPEECH_OFF%Мозолистые руки трут запястья %recovered%.%SPEECH_ON%Но в последнее время это чувство начало угасать. Чёрт, может, я просто старею, но, думаю, что-то в отряде мне помогло. Я начал верить, что не так уж важно, кем я был раньше, и что стоит сосредоточиться на том, что будет дальше.%SPEECH_OFF% | %SPEECH_ON%Я до сих пор помню, как это было раньше, ну, знаешь... Помню чувство, будто у меня никогда не было выбора. Моя жизнь была расписана заранее, и если мне это не нравилось — не повезло. Пожалуй, это тоже было своего рода рабство: быть привязанным к жизни, которую определяло то, чей ты ребёнок или где ты родился, а не то, что ты выбрал сам.%SPEECH_OFF%Он сплёвывает.%SPEECH_ON%Ну, так вот, я решил, что с меня хватит и того и другого. Раньше я думал вернуться к той жизни, но после времени, проведённого в отряде, понял: это самое близкое к свободе, что у меня когда-либо было.%SPEECH_OFF%}"
     }
     // context: legend_slave_recovers_event.create.EventText6
     {
         en = "%recovered% turns to you.%SPEECH_ON%It feels good, cap'n.%SPEECH_OFF%"
-        ru = ""
+        ru = "%recovered% поворачивается к вам.%SPEECH_ON%Хорошо, капитан.%SPEECH_OFF%"
     }
     // context: legend_slave_recovers_event.create.m.Screens.push().Options.Text
     {
         en = "Glad you're feeling like yourself again."
-        ru = ""
+        ru = "Рад, что ты снова стал собой."
     }
     // context: legend_slave_recovers_event.create.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Has found a sense of purpose in life"
-        ru = ""
+        ru = "Обрёл смысл жизни"
     }
     // context: legend_slave_recovers_event.onPrepareVariables._vars.push()
     // en = "recovered"  // внутренний ключ
@@ -87601,84 +87585,81 @@ local pairs = [
     // context: legend_slaves_vs_soldiers_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_06.png[/img]{Shouting and yelling pulls you away from counting inventory. You find the mercenaries scuffling among themselves, with former indebted on one side and the more combat-oriented freefolk of the company on the other. It seems both groups claim the other lacks commitment to the company. The sellswords say the former slaves only see the %companyname% as a means of staying alive, and that they'd cut and run at a moment's notice.%SPEECH_ON%You don't care about the rest of us, or the company at all! All you lot ever have on your minds is your own skin. How am I supposed to trust you to watch my back in battle?%SPEECH_OFF%The Indebted, conversely, claim their counterpart's greed hinders them from true loyalty.%SPEECH_ON%You who've never felt the lash in your lives will never understand what the company means to us! This is the only place we can truly be free, but you'd all leave in a heartbeat if you were shorted a single crown's pay!%SPEECH_OFF%A fistfight cuts the argument short. You break up the mercenaries before it gets more serious, reminding them that they can show their true commitment by fighting the enemy, not each other. | The former Indebted are arguing with the more career-minded freefolk of the company over matters of loyalty.%SPEECH_ON%How can we trust you when the only thing you fight for is coin? The company is our path to freedom, but for you it's just a payday!%SPEECH_OFF%One of the soldiers counters.%SPEECH_ON%Aye, well the way I see it, you're just here for survival. For some of us, the company is more than a group of bodyguards keeping us alive, it's a way of life. Not that I'd expect someone harping on and on about the evils of getting paid to do a job would understand.%SPEECH_OFF%A dustup ensues, and you have to pull the mercenaries away from each other before any serious injuries are inflicted. You're happy to have your company competing over who's more committed, but remind them that their actions on the battlefield will do more to impress you than fighting amongst themselves.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_06.png[/img]{Крики и шум отрывают вас от подсчёта припасов. Вы застаёте наёмников в потасовке: с одной стороны бывшие Должники, с другой — более привычные к бою свободные люди отряда. Похоже, обе стороны обвиняют друг друга в недостатке преданности отряду. Наёмники говорят, что бывшие рабы видят в %companyname% лишь способ выжить и сбегут при первой возможности.%SPEECH_ON%Вам нет дела ни до остальных, ни до отряда! У вас на уме только собственная шкура. Как мне доверить вам прикрывать мою спину в бою?%SPEECH_OFF%Должники же, напротив, утверждают, что жадность мешает их противникам быть по-настоящему верными.%SPEECH_ON%Те, кто никогда в жизни не чувствовал кнута, никогда не поймут, что значит для нас этот отряд! Это единственное место, где мы по-настоящему свободны, а вы бы все сбежали в ту же минуту, недоплати вам хоть одну крону!%SPEECH_OFF%Драка обрывает спор. Вы разнимаете наёмников, прежде чем всё станет серьёзнее, и напоминаете, что доказать преданность можно в бою с врагом, а не друг с другом. | Бывшие Должники спорят о верности с более карьерно настроенными свободными людьми отряда.%SPEECH_ON%Как нам вам доверять, если вы сражаетесь только за монету? Отряд — наш путь к свободе, а для вас это просто день получки!%SPEECH_OFF%Один из солдат возражает.%SPEECH_ON%Ага, ну, как я это вижу, вы просто здесь, чтобы выжить. Для некоторых из нас отряд — не просто кучка телохранителей, которые держат нас живыми, это образ жизни. Не то чтобы я ожидал, что это поймёт тот, кто без конца ноет про то, как это ужасно — получать плату за работу.%SPEECH_OFF%Затем вспыхивает потасовка, и вам приходится растаскивать наёмников, прежде чем кто-нибудь получит тяжёлую травму. Вы рады, что в вашем отряде соревнуются в том, кто преданнее, но напоминаете, что их действия на поле боя впечатлят вас куда больше, чем драки между собой.}"
     }
     // context: legend_slaves_vs_soldiers_event.create.m.Screens.push().Options.Text
     {
         en = "Why can't we all just get along?"
-        ru = ""
+        ru = "Почему бы нам всем просто не ладить?"
     }
     // context: legend_slaves_vs_soldiers_event.create.m.Screens.push().start.bro.worsenMood()
     {
         en = "Had his loyalty called into question"
-        ru = ""
+        ru = "Его верность была поставлена под сомнение"
     }
     // context: legend_slaves_vs_soldiers_event.create.m.Screens.push().start.bro.worsenMood()
     {
         en = "Was accused of being too mercenary"
-        ru = ""
+        ru = "Его обвинили в том, что он думает только о деньгах"
     }
     // context: legend_slaves_vs_soldiers_event.create.m.Screens.push().start.bro.worsenMood()
     {
         en = "Was accused of using the company"
-        ru = ""
+        ru = "Его обвинили в том, что он пользуется отрядом"
     }
     // FILE: scripts\events\events\legends\scenario\legend_assassin_intro_event.nut
     // context: legend_assassin_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_51.png[/img]When a dying man in the desert takes his first sip from an oasis, does he not feel anguish when the pool runs dry?\n Does a starving vagrant feel remorse when the last crumb of food has disappeared from their hands?\n Does a loyal soldier feel remorse for killing an evil man?\n\n No. Of course not. They feel anger — anger driven by ambition.\n\n Ambition and greed drives all things - from the trappings of nobility to the wolves that scavenge from the carcasses of the dead on the battlefield. As more hands grab and pull at what the land has to offer, the more it gives to appease the crowd.\n Above all, placid animals turn feral when desperate — which is a mistake you shall not make again.\n\n Your target lies dead, yes. But so does the second assassin sent by your employer to finish you off. With your payment likely in the wind, you take what you can from the hands of your target and the hidden pockets of your assassin. While work of your kind is hard to come by it crosses your mind that seeking a crowd is better than being stuck alone against the odds.\n\n You throw some chairs around the room and sweep the tables of their contents onto the hard floor. The one sent to displace you will pass for you at a glance, but it won't protect you forever — nothing ever will. "
-        ru = ""
+        ru = "[img]gfx/ui/events/event_51.png[/img]Когда умирающий в пустыне человек делает первый глоток из оазиса, разве он не чувствует тоски, когда источник пересыхает?\n Разве голодный бродяга чувствует угрызения совести, когда последняя крошка еды исчезает из его рук?\n Разве верный солдат чувствует угрызения совести, убивая злого человека?\n\n Нет. Конечно, нет. Они чувствуют гнев — гнев, движимый честолюбием.\n\n Честолюбие и жадность движут всем — от убранства знати до волков, что пожирают падаль на поле боя. Чем больше рук хватает и тянет то, что может дать земля, тем больше она отдаёт, чтобы утолить толпу.\n А превыше всего мирные звери, доведённые до отчаяния, становятся дикими — и этой ошибки вы больше не совершите.\n\n Ваша цель мертва, да. Но мёртв и второй убийца, которого ваш наниматель послал, чтобы покончить с вами. Плата, скорее всего, улетела на ветер, и вы берёте всё, что можете, с тела своей цели и из потайных карманов убийцы. Хотя работу вашего ремесла найти трудно, вам приходит в голову, что искать компанию лучше, чем оставаться в одиночку против всех шансов.\n\n Вы разбрасываете по комнате стулья и смахиваете содержимое столов на твёрдый пол. Тот, кого послали заменить вас, на первый взгляд сойдёт за вас, но это не защитит вас навеки — ничто не защитит. "
     }
     // context: legend_assassin_intro_event.create.m.Screens.push().Options.Text
     {
         en = "Onwards!"
-        ru = ""
+        ru = "Вперёд!"
     }
     // context: legend_assassin_intro_event.onPrepare.m.Title
     {
         en = "The Beginning Of The End"
-        ru = ""
+        ru = "Начало конца"
     }
     // context: legend_assassin_intro_event.onPrepareVariables._vars.push()
-    {
-        en = "home"
-        ru = ""
-    }
+    // en = "home"  // имя переменной шаблона
     // FILE: scripts\events\events\legends\scenario\legend_beggar_intro_event.nut
     // context: legend_beggar_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_51.png[/img]Two crowns. A whole week and all you have for it is two crowns.\n\nYou sigh as you amble through the narrow streets, heading toward your alley for the night. You've seen a lot in the square. There, your hand is on the pulse of the town. You can tell when things aren't right, you see it in the way they walk. Have they been walking differently?\n\nYour thoughts are cut short by a sudden commotion.\n\nTwo men are standing right where you usually sleep. One of them is short, youthful, and clothed in red fabric. A noble's son. A cloaked man has him cornered against the stone wall. The brat speaks, his voice a panicked quiver all but lost in the gloom. %SPEECH_ON%Wait 'till father hears what you've done!%SPEECH_OFF% The second man responds with a swift motion. The young man cries out, but the scream is cut short by a hand over his mouth. He slumps down to the ground, leaving a crimson stain on the wall."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_51.png[/img]Две кроны. Целую неделю, и всё, что у вас есть, — две кроны.\n\nВы вздыхаете, бредя по узким улицам к своему переулку на ночлег. На площади вы повидали немало. Там ваша рука лежит на пульсе города. Вы чувствуете, когда что-то не так, видите это по тому, как люди ходят. Или они стали ходить как-то иначе?\n\nВаши мысли обрывает внезапный шум.\n\nДвое мужчин стоят прямо там, где вы обычно спите. Один из них невысок, молод и одет в красную ткань. Сын дворянина. Человек в плаще загнал его в угол у каменной стены. Сопляк говорит, его голос дрожит от страха и почти теряется в сумраке. %SPEECH_ON%Вот отец узнает, что ты сделал!%SPEECH_OFF% Второй отвечает стремительным движением. Юноша вскрикивает, но крик обрывает рука, зажавшая ему рот. Он оседает на землю, оставляя на стене багровое пятно."
     }
     // context: legend_beggar_intro_event.create.m.Screens.push().Options.Text
     {
         en = "A gruesome sight"
-        ru = ""
+        ru = "Жуткое зрелище"
     }
     // context: legend_beggar_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_50.png[/img]You must've cried out in turn, as the man's head snaps around. Your eyes meet. In an instant, he clambers up a wall and vanishes among the rooftops. You step towards the body. His face is familiar. His indifference towards your plight all too normal for a highborn.\n\nDead men make poor companions, and a noble's corpse brings danger. As you make to leave, it catches your eye. A golden glimmer. A sack practically bursting with crowns, screaming its value to your shrewd gaze.\n\nYou shouldn't. You do.\n\nIt's heavy. Hundreds of crowns heavy, far too large to conceal under hood or rag. As you search for a temporary hiding spot, a faint flickering seeps into the alley. Soldiers. A voice calls out, terse and convinced of trouble. %SPEECH_ON%What's going on here? What have you...%SPEECH_OFF%The footman's gaze falls upon the dead noble. %SPEECH_ON%You murdering swine!%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_50.png[/img]Вы, должно быть, тоже вскрикнули, потому что человек резко обернулся. Ваши взгляды встречаются. В мгновение ока он карабкается по стене и исчезает среди крыш. Вы подходите к телу. Его лицо вам знакомо. Его безразличие к вашим бедам — вполне обычное дело для высокородного.\n\nМертвецы — плохие спутники, а труп дворянина сулит опасность. Когда вы собираетесь уйти, глаз цепляется за кое-что. Золотой блеск. Мешок, буквально лопающийся от крон, вопиющий о своей ценности для вашего цепкого взгляда.\n\nНе стоит. Но вы всё же берёте.\n\nОн тяжёлый. Тяжёлый на сотни крон, слишком большой, чтобы спрятать под капюшоном или лохмотьями. Пока вы ищете временный тайник, в переулок просачивается слабое мерцание. Стражники. Голос окликает, сухо и уверенно чуя беду. %SPEECH_ON%Что здесь происходит? Что вы...%SPEECH_OFF%Взгляд солдата падает на мёртвого дворянина. %SPEECH_ON%Убийца! Свинья!%SPEECH_OFF%"
     }
     // context: legend_beggar_intro_event.create.m.Screens.push().Options.Text
     {
         en = "Time to run!"
-        ru = ""
+        ru = "Пора бежать!"
     }
     // context: legend_beggar_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]Shock does little to lend a man speed, and the soldier's outrage slows the drawing of his sword. Retreading the cloaked man's steps, you vault onto and over a decaying roof, landing amidst another street. A horn bellows nearby.\n\nYour safety is brief, snuffed out of your mind by the growing swell of clattering armor. The only way out is to skip town entirely.\n\nAs the adrenaline wears off, you begin to realize the true impact of this ordeal. Wholly convinced of your guilt, the vengeful weight of %enemynoble% will crash down upon you in time. Your gold may buy you weapons and those to wield them, but for how long? \n\nYou stare at the shimmering fortune in your hands. Was it worth it? A heave of your plunder convinces you. With dreams of a fresh start, you continue on."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]Шок мало прибавляет человеку скорости, а возмущение солдата замедляет выхватывание меча. Повторяя путь человека в плаще, вы взлетаете на обветшалую крышу, перебираетесь через неё и приземляетесь на другой улице. Где-то рядом трубит рог.\n\nВаша безопасность недолга — её вытесняет из мыслей растущий гул лязгающих доспехов. Единственный выход — убраться из города целиком.\n\nКогда адреналин отступает, вы начинаете понимать истинные масштабы этой передряги. В вашей вине никто не сомневается, и рано или поздно месть %enemynoble% обрушится на вас всей тяжестью. На ваше золото можно купить оружие и тех, кто будет им владеть, но надолго ли?\n\nВы смотрите на переливающееся в руках состояние. Стоило ли оно того? Тяжесть добычи убеждает вас. С мечтами о новом начале вы идёте дальше."
     }
     // context: legend_beggar_intro_event.create.m.Screens.push().Options.Text
     {
         en = "No going back now"
-        ru = ""
+        ru = "Назад пути нет"
     }
     // context: legend_beggar_intro_event.onPrepare.m.Title
     {
         en = "Legend Beggar"
-        ru = ""
+        ru = "Легендарный нищий"
     }
     // context: legend_beggar_intro_event.onPrepareVariables._vars.push()
     // en = "enemynoble"  // внутренний ключ
@@ -87686,80 +87667,80 @@ local pairs = [
     // context: legend_berserker_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_12.png[/img]So tired. You have been walking for weeks and haven't slept in... too long. You stop and rest a moment, and the thoughts return. The wooden hut you built together. The plot of yams she had planted. The evening you returned from a hunt. They had come. Burned it all. The stores, the hut, the woman, the child. Their screams echo in your blood, calling you to avenge them. You should have been there in time. Her tortured last moments fill your mind. What they did to her was...  too unspeakable. The disgust and loathing well up again. What kind of filth could rape and kill a mother in front of her child? Your heart pounds now, cold sweat, the froth forms at the edge of your mouth. What kind of monster could then do those things to an infant child?  Your mind snaps at the memory of their broken bodies. You scream with unbridled rage. Your muscles push you on again, running blindly into another day. You must find the killers, those swine will know vengeance"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_12.png[/img]Как же вы устали. Вы идёте уже недели и не спали... слишком долго. Вы останавливаетесь на миг передохнуть, и мысли возвращаются. Деревянная хижина, которую вы построили вместе. Грядка ямса, которую она посадила. Тот вечер, когда вы вернулись с охоты. Они пришли. Сожгли всё. Припасы, хижину, женщину, ребёнка. Их крики отдаются в вашей крови, призывая отомстить за них. Вы должны были успеть. Её измученные последние мгновения заполняют ваш разум. То, что они с ней сделали, было... слишком невыразимо. Отвращение и ненависть снова поднимаются в вас. Какая мразь могла изнасиловать и убить мать на глазах у её ребёнка? Ваше сердце сейчас колотится, холодный пот, пена выступает в уголках губ. Что за чудовище могло потом сделать такое с грудным младенцем?  Ваш разум срывается при воспоминании об их изуродованных телах. Вы кричите в необузданной ярости. Мышцы толкают вас вперёд, и вы слепо бежите навстречу новому дню. Вы должны найти убийц, эти свиньи узнают, что такое возмездие"
     }
     // context: legend_berserker_intro_event.onPrepare.m.Title
     {
         en = "Legend Berserker"
-        ru = ""
+        ru = "Легендарный берсерк"
     }
     // FILE: scripts\events\events\legends\scenario\legend_crusader_intro_event.nut
     // context: legend_crusader_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_24.png[/img]The bishop had told you the world was dying due to the sins of man, that the end of days is upon us. The dark ones come and only the furious justice of piety can hold it back. Since then you have journeyed across the lands to find the root of the infection, to stem the tide of the plague.\n The more of the world you see, the worse it looks. The corruption is spreading, you've followed its tendrils back to its source, here in these lands you will find the cause.\n\n Your faith cannot falter, for you bear the torch into the yawning darkness. The day of reckoning approaches, you must finish your preparations."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_24.png[/img]Епископ говорил вам, что мир умирает из-за грехов человеческих и что конец времён уже близок. Тёмные силы наступают, и сдержать их может лишь яростная справедливость благочестия. С тех пор вы странствуете по землям в поисках корня заразы, чтобы остановить нашествие чумы.\n Чем больше вы видите мир, тем хуже он выглядит. Скверна расползается; вы проследили её щупальца до самого истока, и здесь, в этих землях, вы найдёте причину.\n\n Ваша вера не должна поколебаться, ведь вы несёте факел во зияющую тьму. Судный день близок; вы должны завершить приготовления."
     }
     // context: legend_crusader_intro_event.create.m.Screens.push().Options.Text
     {
         en = "What awaits humanity in the darkest corners of the world?"
-        ru = ""
+        ru = "Что ждёт человечество в самых тёмных уголках мира?"
     }
     // context: legend_crusader_intro_event.onPrepare.m.Title
     {
         en = "The Dying Light"
-        ru = ""
+        ru = "Угасающий свет"
     }
     // FILE: scripts\events\events\legends\scenario\legend_druid_intro_event.nut
     // context: legend_druid_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_128.png[/img]These impudent humans have strayed too far from their realm. The wilds are rebelling, the wolves are angry, even the trees begin to stir in rage. The Druids must undo the damage caused by humans, and show them who are the true beasts. "
-        ru = ""
+        ru = "[img]gfx/ui/events/event_128.png[/img]Эти дерзкие люди слишком далеко зашли за пределы своего мира. Дикие земли восстают, волки в ярости, и даже деревья начинают шевелиться от гнева. Друиды должны исправить вред, причинённый людьми, и показать им, кто здесь настоящие звери. "
     }
     // context: legend_druid_intro_event.create.m.Screens.push().Options.Text
     {
         en = "Set Forth!"
-        ru = ""
+        ru = "Вперёд!"
     }
     // context: legend_druid_intro_event.onPrepare.m.Title
     {
         en = "The Druid"
-        ru = ""
+        ru = "Друид"
     }
     // FILE: scripts\events\events\legends\scenario\legend_escaped_slaves_intro_event.nut
     // context: legend_escaped_slaves_intro_event.create.introText1
     {
         en = "Dawn approaches, and the first hints of sunlight warm the cold sand. Your body shivers, begging to rest and bask in the warmth, but you dare not stop. Not yet. You glance over your shoulders, half expecting manhunters to already be upon you, but you only see a ragged %bro% breathing heavily as he tries to keep pace."
-        ru = ""
+        ru = "Приближается рассвет, и первые лучи солнца согревают холодный песок. Ваше тело дрожит, умоляя отдохнуть и погреться в тепле, но вы не смеете остановиться. Ещё нет. Вы оглядываетесь через плечо, почти ожидая, что охотники за головами уже настигли вас, но видите лишь оборванного %bro%, тяжело дышащего и пытающегося поспевать за вами."
     }
     // context: legend_escaped_slaves_intro_event.create.introText2
     {
         en = "\n\nIt's been half a year since Hoggart the Weasel ambushed you and the rest of the old company. Desperate for money, he first tried to ransom you and the other survivors, but finding no luck in the North, he turned to the South. You were sold to %vizierfullname%, proclaimed 'Indebted' to the Gilder, and worked to the bone. Unperson in the eyes of the vizier, you got to experience firsthand the many wonders of the South: backbreaking labor under the cruel desert sun, mortal combat in the arena, and forced hunts for the terrifying creatures of the sands."
-        ru = ""
+        ru = "\n\nПрошло полгода с тех пор, как Хоггарт Хорёк устроил засаду на вас и остальных из старого отряда. Отчаянно нуждаясь в деньгах, он сначала попытался получить выкуп за вас и других выживших, но, не добившись удачи на севере, повернул на юг. Вас продали %vizierfullname%, объявили 'Должником' перед Златоликим и заставили работать до костей. Нелицо в глазах визиря, вы на собственном опыте познали многие чудеса юга: изнурительный труд под жестоким пустынным солнцем, смертельные бои на арене и принудительные охоты на ужасающих тварей песков."
     }
     // context: legend_escaped_slaves_intro_event.create.introText3
     {
         en = "\n\nIronically, it was those same creatures that brought you freedom. You and your fellow slaves were forced into the service of a domineering southern officer tasked with clearing a nomad camp. He sent you indebted into the camp first to soften the raiders for his conscripts. That was when the Ifrit came. 'Chaos' is the only word you possess to describe what ensued. A pure madness of sand and rock, of men crushed into bloody pulp by boulders lofted through the air, screaming and yelling and sand-filled lungs and a desert come to horrific life. When the battle began to rage into the officer's ranks, you saw your chance. You and your companions pilfered what you could from the battlefield, then ran. You ran like you've never run before, straight through the night."
-        ru = ""
+        ru = "\n\nПо иронии судьбы именно эти твари принесли вам свободу. Вас и ваших товарищей-рабов заставили служить властному южному офицеру, которому поручили зачистить лагерь кочевников. Сначала он отправил вас, должников, в лагерь, чтобы ослабить налётчиков перед прибытием своих новобранцев. И тогда явился Ифрит. 'Хаос' — единственное слово, которым вы можете описать то, что последовало. Чистое безумие из песка и камня: людей раздавливало в кровавое месиво валунами, взмывавшими в воздух, крики и вопли, лёгкие, набитые песком, и пустыня, ожившая в кошмарном обличье. Когда бой перекинулся на ряды офицера, вы увидели свой шанс. Вместе с товарищами вы стащили с поля боя всё, что смогли, и побежали. Вы бежали так, как никогда прежде, всю ночь напролёт."
     }
     // context: legend_escaped_slaves_intro_event.create.introText4
     {
         en = "\n\nYou know you can't keep running forever, though. You'll be caught eventually, and if you don't turn this group of miserable, downtrodden slaves into warriors soon, all of you will surely perish. You won't let that happen. You've suffered with these men, shed sweat, blood, and tears together, and formed a bond of brotherhood stronger than any blood tie. Whether through mercenary work or common brigandry, you'll see them shaped into soldiers the likes of which %viziershortname% has never seen, and damn anyone who gets in your way."
-        ru = ""
+        ru = "\n\nНо вы знаете, что не можете бежать вечно. Рано или поздно вас поймают, и если вы скоро не превратите эту горстку несчастных, угнетённых рабов в воинов, все вы наверняка погибнете. Вы не позволите этому случиться. Вы страдали вместе с этими людьми, вместе проливали пот, кровь и слёзы и сплотились в братство крепче любой кровной связи. Наёмной работой или обычным разбоем — вы сделаете из них солдат, каких не видел %viziershortname%, и будь проклят всякий, кто встанет на вашем пути."
     }
     // context: legend_escaped_slaves_intro_event.create.introText5
     {
         en = "\n\nBut for now, you keep running."
-        ru = ""
+        ru = "\n\nНо пока вы продолжаете бежать."
     }
     // context: legend_escaped_slaves_intro_event.create.m.Screens.push().Options.Text
     {
         en = "Freedom shall be ours!"
-        ru = ""
+        ru = "Свобода будет нашей!"
     }
     // context: legend_escaped_slaves_intro_event.onPrepare.m.Title
     {
         en = "Escaped Slaves"
-        ru = ""
+        ru = "Беглые рабы"
     }
     // context: legend_escaped_slaves_intro_event.onPrepareVariables._vars.push()
     // en = "vizierfullname"  // внутренний ключ
@@ -87769,52 +87750,52 @@ local pairs = [
     // context: legend_inquisition_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_68.png[/img]A dark fog reigns over these lands. Petty nobility corrupted by the whispers of corrupting magics. Men driven to madness by the touch of forces beyond comprehension. As a youngling you never took the bishops word seriously, a day of seclusion in prayer ended with a return to the charred remains of his chapel. The sin of man came apparent when you saw the bishops charred corpse paraded by a mob of peasants on top of a pike. \n\n   You fled as far as you could, hoping to alert the baron to the situation. You broke through the brush to see pillars of smoke that reached the heavens. Several soldiers laid slain at your feet, their guts torn out and devoured by some unknown beast. Seeing no hope for salvation, you continued to run, and never stopped. You warned whoever would listen, but few heeded your call. Only the most devout and pious took your words seriously, and joined you on your new journey to continue what the bishop preached in a more 'hands on' approach. \n\n You now find yourself in a new land, engulfed in a shadow war between heretical powers above comprehension. You and your band will drive out the darkness, rallying the faithful to your call. The pyres shall light with righteous flame, and you will help usher in a golden age of faith and purity amongst this realm."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_68.png[/img]Над этими землями царит тёмный туман. Мелкая знать развращена шёпотом порочной магии. Люди сходят с ума от прикосновения сил, неподвластных пониманию. В юности вы никогда не принимали слова епископа всерьёз; день уединённой молитвы закончился возвращением к обугленным останкам его часовни. Грех человеческий стал очевиден, когда вы увидели обгоревшее тело епископа, которое толпа крестьян несла, насадив на пику. \n\n   Вы бежали так далеко, как только могли, надеясь предупредить барона о случившемся. Вы пробились сквозь заросли и увидели столбы дыма, уходившие в небо. У ваших ног лежало несколько убитых солдат с выпотрошенными внутренностями, обглоданными каким-то неведомым зверем. Не видя надежды на спасение, вы продолжали бежать и уже не останавливались. Вы предупреждали каждого, кто готов был слушать, но мало кто внял вашему зову. Лишь самые набожные и благочестивые отнеслись к вашим словам серьёзно и присоединились к вам в новом пути, чтобы продолжать проповедь епископа более 'практическими' методами. \n\n Теперь вы оказались в новых землях, охваченных теневой войной между еретическими силами, неподвластными пониманию. Вы и ваш отряд изгоните тьму, собрав верующих под ваш зов. Костры загорятся праведным пламенем, и вы поможете приблизить золотой век веры и чистоты в этом краю."
     }
     // context: legend_inquisition_intro_event.onPrepare.m.Title
     {
         en = "The Inquisition"
-        ru = ""
+        ru = "Инквизиция"
     }
     // FILE: scripts\events\events\legends\scenario\legend_necro_intro_event.nut
     // context: legend_necro_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_132.png[/img]{The necromancer felt their heart claw and writhe inside their chest. The struggle continued but after a moment longer the master necromancer left this earth. A death such as this was very rare, especially considering the age of the once proud figure now lain before their students.\n\n The trio saw an opportunity. An agreement was formed and preparations were made. The old master drunkenly fell from the table, animating as if a madman had tangled the strings of their puppet. Their flesh almost immediately went into decay — great chunks began to peel a slough off their face.\n\n Ironic... despite all their knowledge they could not even save themselves from a fate they once imposed upon countless others.\n\n With a new pet the situation was still dire — three students of the dark arts were now free from their master's trappings and could finally venture into the world. Their studies were incomplete, but each of them managed to master a cornerstone of necromancy, however their practical experience thus far had been limited to dead rats and the occasional vagrant.\n\n Every budding necromancer knows that many hands make light work — living or dead. So why be one frail old man when you can be three ambitious and young prodigies? The world belongs to the young and the bold!\n\n With their tutorship incomplete the trio take their new plaything and seek their own potential, but what they find in the real world will greatly differ to what they have read in their books...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_132.png[/img]{Некромант ощутил, как его сердце царапается и трепещет в груди. Борьба продолжалась, но ещё мгновение — и мастер-некромант покинул этот мир. Такая смерть была большой редкостью, особенно с учётом возраста некогда гордой фигуры, лежавшей теперь перед его учениками.\n\n Трое увидели в этом возможность. Они заключили соглашение и сделали приготовления. Старый учитель пьяно грохнулся со стола и начал двигаться, словно безумец дёргал за нити их марионетки. Его плоть почти сразу начала гнить — огромные куски начали отслаиваться с лица.\n\n Ирония... несмотря на все свои знания, они не смогли даже спастись от участи, которую когда-то насылали на бесчисленных других.\n\n С новой игрушкой положение всё ещё оставалось отчаянным — трое учеников тёмных искусств теперь были свободны от оков учителя и наконец могли выйти в мир. Их обучение не было завершено, но каждому удалось освоить один из краеугольных камней некромантии, хотя практический опыт до сих пор ограничивался мёртвыми крысами и редкими бродягами.\n\n Каждый начинающий некромант знает: где много рук, там и работа спорится — с живыми или мёртвыми. Так зачем быть одним дряхлым стариком, когда можно быть тремя честолюбивыми молодыми вундеркиндами? Мир принадлежит молодым и смелым!\n\n Обучение не завершено, и трое забирают свою новую забаву в поисках собственного потенциала, но то, что они найдут в реальном мире, сильно разойдётся с прочитанным в книгах...}"
     }
     // context: legend_necro_intro_event.create.m.Screens.push().Options.Text
     {
         en = "A new pet, with many more on the way..."
-        ru = ""
+        ru = "Новый питомец, и ещё много их на подходе..."
     }
     // context: legend_necro_intro_event.onPrepare.m.Title
     {
         en = "Strangers In A Strange Land"
-        ru = ""
+        ru = "Чужаки в чужой земле"
     }
     // FILE: scripts\events\events\legends\scenario\legend_noble_intro_event.nut
     // context: legend_noble_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_24.png[/img]You were born to be a leader, raised in the company of the greatest men of our day. Somehow though, inheriting power doesn't feel as satisfying as seizing it for yourself. No, if one is to be king, it must be earned through battle and through the blood of one's subjects. Now, off to find some subjects willing to die for their betters."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_24.png[/img]Вы были рождены, чтобы вести за собой, и росли в обществе величайших людей нашего времени. Но почему-то унаследованная власть не приносит такого удовлетворения, как захваченная собственными руками. Нет, если уж быть королём, то заслужить это нужно в бою и кровью своих подданных. А теперь вперёд — искать подданных, готовых умереть за тех, кто выше их."
     }
     // context: legend_noble_intro_event.onPrepare.m.Title
     {
         en = "Legend Noble"
-        ru = ""
+        ru = "Легендарный дворянин"
     }
     // FILE: scripts\events\events\legends\scenario\legend_party_intro_event.nut
     // context: legend_party_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_80.png[/img]The valley ahead lies wide and open, the breeze seems to carry the scent of opportunity. This unlikely crew was brought together out of a lust for gold, adventure, fame and power. With you are %bro1%, %bro2%, %bro3%, %bro4%, %bro5% and %bro6%, an unlikely group. There were tensions from the start, but each could respect the power the others held, and together you can take on bigger contracts and tougher enemies. Together you formed %companyname%.\n\n The lands are dangerous these times. Robbers and pillagers lay in ambush by the roads, wild beasts roam the dark forests and orc tribes are restless beyond the boundaries of civilization. There are rumors even of dark magic being at work, the dead rising from their graves and walking again. There is plenty of opportunity to earn good money, whether by taking on contracts you can find in the villages and cities all over the land, or by venturing out on your own to explore and raid.\n\nYour men look to you to give a command. They live and die for the %companyname% now."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_80.png[/img]Долина впереди широка и открыта, а ветер, кажется, приносит запах возможности. Эта маловероятная компания собралась вместе из жажды золота, приключений, славы и власти. С вами %bro1%, %bro2%, %bro3%, %bro4%, %bro5% и %bro6% — странный союз. Напряжение было с самого начала, но каждый уважал силу остальных, а вместе можно браться за крупные контракты и более опасных врагов. Вместе вы создали %companyname%.\n\n Земли в эти времена опасны. Разбойники и грабители устраивают засады на дорогах, дикие звери бродят по тёмным лесам, а племена орков неспокойны за границами цивилизации. Ходят даже слухи о тёмной магии — будто мёртвые восстают из могил и снова ходят по земле. Возможностей хорошо заработать немало: можно брать контракты в деревнях и городах по всей земле или отправиться на поиски приключений и грабежи самостоятельно.\n\nВаши люди смотрят на вас, ожидая приказа. Теперь они живут и умирают ради %companyname%."
     }
     // context: legend_party_intro_event.onPrepare.m.Title
     {
         // this.m.Title = "The " + ::World.Assets.getName();
         mode = "pattern"
-        en = "The <::World.Assets.getName()>"
-        ru = ""
+        en = "The <company:str>"
+        ru = "<company>"
     }
     // context: legend_party_intro_event.onPrepareVariables._vars.push()
     // en = "bro3"  // внутренний ключ
@@ -87828,1053 +87809,1032 @@ local pairs = [
     // context: legend_random_3_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_80.png[/img]The town is burning behind you. Three unlikely allies escaped the raid, but those old lives seem meaningless now. How are you meant to just go back to day to day life after seeing what happened there? The three have decided to find a new life on the open road, whatever that might bring. "
-        ru = ""
+        ru = "[img]gfx/ui/events/event_80.png[/img]Город горит позади вас. Трое маловероятных союзников сбежали во время налёта, но их прежняя жизнь теперь кажется бессмысленной. Как можно просто вернуться к повседневной жизни, увидев то, что там произошло? Все трое решили найти новую жизнь на большой дороге, что бы она ни принесла. "
     }
     // FILE: scripts\events\events\legends\scenario\legend_random_party_intro_event.nut
     // context: legend_random_party_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_80.png[/img]This story is yours to tell. Who are these people? Where did they come from? What brought them together? From here on out you shape your own destiny. "
-        ru = ""
+        ru = "[img]gfx/ui/events/event_80.png[/img]Эту историю рассказываете вы. Кто эти люди? Откуда они пришли? Что свело их вместе? Отныне вы сами формируете свою судьбу. "
     }
     // FILE: scripts\events\events\legends\scenario\legend_random_solo_intro_event.nut
     // context: legend_random_solo_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_80.png[/img]Life is a funny thing, leads you in all sorts of directions. Your life up until now has been filled with twists and turns, but it is about to get a lot more interesting. Armed with only gold and your wits, you must set out alone."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_80.png[/img]Жизнь — забавная штука, она ведёт вас самыми разными путями. До сих пор ваша жизнь была полна поворотов и перипетий, но скоро она станет гораздо интереснее. Вооружившись лишь золотом и собственным умом, вы должны отправиться в одиночку."
     }
     // FILE: scripts\events\events\legends\scenario\legend_ranger_intro_event.nut
     // context: legend_ranger_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_44.png[/img]The council sent us out three months ago, in all directions from the grove. They wouldn't tell us what we were looking for exactly, only that we would know the signs of destruction when we saw them.\n\n Before you can finish your thoughts a snapping of twigs and branches precedes a hulking mass barreling from the treeline. A bear almost double the height of your own lunges at your body, only to knock you off balance and down the slope. Pinecones batter your clothes and sharp branches lance your body. As the bear clumsily gives chase you spy a broken wall built into the bottom of the slope and make a leap for the platform above it.\n\n A sudden creak and snap reveals its true nature. This is not flat ground, this is a roof. A very old one at that.\n\n You fall with the grace of a drunk bird through the roof and onto a table where a very angry wildman locks eyes with yours. You motion for silence and the bear peers through the hole.\n With a huff the beast turns and goes in search of an easier meal.\n\n After a heated argument that almost comes to blows, you offer the disgruntled druid information on your cause. With a similar huff and snort the druid wanders towards the door, gathering what little they have along the way. Perhaps more ground can be covered with two of nature's guardians?"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_44.png[/img]Совет отправил нас в путь три месяца назад, во все стороны от рощи. Нам не сказали, что именно мы ищем, лишь что мы узнаем знаки разрушения, когда увидим их.\n\n Не успеваете вы додумать мысль, как хруст веток и сучьев предвещает появление громадной туши, вырвавшейся из-за деревьев. Медведь почти вдвое выше вас бросается на вас, но лишь сбивает с ног и катит вниз по склону. Шишки бьют по одежде, а острые ветки впиваются в тело. Пока медведь неуклюже гонится за вами, вы замечаете разрушенную стену в подножии склона и прыгаете на площадку над ней.\n\n Внезапный скрип и хруст раскрывают её истинную суть. Это не ровная земля, это крыша. К тому же очень старая.\n\n Вы проваливаетесь сквозь крышу с грацией пьяной птицы и падаете на стол, где встречаетесь взглядом с очень рассерженным дикарём. Вы жестом просите его молчать, и медведь заглядывает в дыру.\n С фырканьем зверь разворачивается и уходит искать добычу попроще.\n\n После жаркого спора, едва не дошедшего до драки, вы предлагаете недовольному друиду сведения о вашем деле. С таким же фырканьем и сопением друид бредёт к двери, собирая по пути всё своё нехитрое имущество. Быть может, вдвоём хранители природы смогут обойти больше земель?"
     }
     // context: legend_ranger_intro_event.create.m.Screens.push().Options.Text
     {
         en = "Where did that bear go...?"
-        ru = ""
+        ru = "Куда же делся тот медведь...?"
     }
     // context: legend_ranger_intro_event.onPrepare.m.Title
     {
         en = "A chance meeting"
-        ru = ""
+        ru = "Случайная встреча"
     }
     // FILE: scripts\events\events\legends\scenario\legend_risen_legion_intro_event.nut
     // context: legend_risen_legion_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_73.png[/img]You firmly pinch the weathered page in your hands.%SPEECH_ON%The Empire is rising once more, you must lead them to glory...%SPEECH_OFF% Your socketless eyes rise from the top of the letter, fixing themselves on the messenger. You look through them, in both a literal and figurative sense — despite being unable to show emotion, he shifts uneasily.\nYour attention draws back to the page.\n %SPEECH_ON%Your orders are as follows:\n Lay waste to any and all works of the enemy.\n Seek out and cut down their scouts.\n Sow confusion where possible.\n\n We will be expecting news of your success soon, we assume you have not already engaged the enemy.\n\n Glory to the Emperor. %SPEECH_OFF% The screams come back into focus once again. The pyres burn higher into the sky as more chairs, tables and corpses are added. Some still live, weeping and frozen in fear as you pass by. The messenger primes a quill and paper, ready to take a message back.\n\n You kneel at the fire, a distant feeling of warmth is expected, but does not materialise. Hacking at a burnt body, you take the child's arm — blistered and marked by the fire, and wrap it in the original letter as a butcher does for meat. The messenger shows a grim understanding, and makes their journey back to the north.\n\n You need everyone to see this — and they will."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_73.png[/img]Вы крепко сжимаете в руках истёртый лист.%SPEECH_ON%Империя вновь восстаёт, вы должны вести её к славе...%SPEECH_OFF%Ваши безглазые глаза поднимаются от верхнего края письма и останавливаются на гонце. Вы смотрите сквозь него — и буквально, и в переносном смысле; хоть вы и не способны выказать эмоций, он всё же переступает с ноги на ногу.\nВаше внимание возвращается к письму.\n %SPEECH_ON%Ваши приказы таковы:\n Предайте огню и разорению все труды врага.\n Разыщите и перебейте его разведчиков.\n Сейте смятение, где только возможно.\n\n Мы вскоре ждём вестей о вашем успехе и полагаем, что вы ещё не вступили в бой с врагом.\n\n Слава Императору. %SPEECH_OFF%Крики снова обретают отчётливость. Костры вздымаются выше в небо, в них подбрасывают всё новые стулья, столы и трупы. Некоторые ещё живы, плачут и замирают от страха, когда вы проходите мимо. Гонец обмакивает перо в чернила и берёт бумагу, готовый унести послание обратно.\n\n Вы опускаетесь на колени у огня; ожидаемое отдалённое тепло так и не приходит. Рубанув обгоревшее тело, вы берёте руку ребёнка — покрытую волдырями и отмеченную пламенем — и заворачиваете её в исходное письмо, как мясник заворачивает мясо. Гонец мрачно кивает, понимая всё без слов, и отправляется обратно на север.\n\n Вы хотите, чтобы это увидели все — и они увидят."
     }
     // context: legend_risen_legion_intro_event.create.m.Screens.push().Options.Text
     {
         en = "Orders are orders..."
-        ru = ""
+        ru = "Приказы есть приказы..."
     }
     // context: legend_risen_legion_intro_event.onPrepare.m.Title
     {
         en = "The Endless March"
-        ru = ""
+        ru = "Бесконечный марш"
     }
     // FILE: scripts\events\events\legends\scenario\legend_seer_intro_event.nut
     // context: legend_seer_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_24.png[/img]The omens were in the stew, those giblets were roiling in the bubbles the way only a bad omen can. You tried to tell the farmers that the spirits had demanded a sacrifice, if only to reduce how many mouths there were to feed, but in the end they all blamed you when the crops failed. It is not your fault the gods are angry, there are bigger things at play here than your admittedly poor rain dancing, some daft fool has gone and poked their nose in that old deep magic. The wheel has turned, the cycles are in motion, there will be a lot more trouble in the world before the stars bode well again. In the meantime you might need to keep moving, you might not have a whole village bringing you sweet meat, but you made it out with enough coppers to at least find some apprentices to chop the wood and make tea"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_24.png[/img]Знамения были в похлёбке: те потроха бурлили в пузырях так, как умеет только дурное предзнаменование. Вы пытались сказать крестьянам, что духи требуют жертвы — хотя бы чтобы меньше ртов осталось кормить, — но в конце концов они во всём обвинили вас, когда урожай погиб. Не ваша вина, что боги гневаются: здесь замешано нечто большее, чем ваши, надо признать, скверные танцы для вызова дождя, какой-то безумец сунул нос в ту древнюю глубинную магию. Колесо повернулось, циклы пришли в движение, и в мире будет ещё много бед, прежде чем звёзды снова станут благосклонны. Пока же вам, возможно, придётся двигаться дальше: может, у вас и нет целой деревни, приносящей вам вкусное мясо, но вы ушли с достаточным количеством меди, чтобы хотя бы найти учеников, которые будут колоть дрова и заваривать чай"
     }
     // context: legend_seer_intro_event.create.m.Screens.push().Options.Text
     {
         en = "Arise!"
-        ru = ""
+        ru = "Восстаньте!"
     }
     // context: legend_seer_intro_event.onPrepare.m.Title
     {
         en = "Legend Seer"
-        ru = ""
+        ru = "Легендарный провидец"
     }
     // FILE: scripts\events\events\legends\scenario\legend_sisterhood_intro_event.nut
     // context: legend_sisterhood_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_24.png[/img] The world is a brutal and unfair place, to that we all agree.\n\nBut during times of war, some have it worse than others.\n\nWhen the levyman came to the village last Spring the excuses of broken farmers and lazy craftsman fell on deaf ears. The tax had to be paid - if not in gold, then in produce!\n\nBut what happens when the produce fails? When the grain rots in the silos? When the artisans clumsily spoil one too many weapons?\n\nWhen the noble society sees no gold or offerings from the levymen, a price of blood must be paid.\n\nThis price is a fate far worse than death or execution - they take the men from their homes, some as young as fifteen, and march them to the nearest fort to be trained to kill another man.\n\nThey give us crowns, of course, to placate us for the loss of our sons, brothers and husbands. But the levyman always returns to take the crowns back weeks later as 'tribute'.\n\nThe crowns and men never come back...\n\nOur husbands, brothers and children rot in ditches or are cut to pieces by wild animals. The ones that try to return home end up hanging from some nobleman's gallows.\n\nNo more.\n\nThe countless widows and wise women will see our banner and flock to it. No more will we simply wait for raiders and noblemen to come for us - we will come to them, and they will not find us wanting!"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_24.png[/img] Мир жесток и несправедлив, с этим мы все согласны.\n\nНо в военное время одним приходится хуже, чем другим.\n\nКогда прошлой весной в деревню пришёл сборщик податей, оправдания разорённых крестьян и ленивых ремесленников остались без внимания. Подать нужно было заплатить — если не золотом, то продуктами!\n\nНо что бывает, когда продукты кончаются? Когда зерно гниёт в амбарах? Когда ремесленники по неуклюжести портят слишком много оружия?\n\nКогда знать не получает от сборщиков податей ни золота, ни подношений, приходится платить кровью.\n\nЭта плата — участь намного хуже смерти или казни: мужчин забирают из домов, некоторым едва исполнилось пятнадцать, и гонят в ближайшую крепость, чтобы выучить убивать других людей.\n\nНам, конечно, дают кроны в утешение за потерю сыновей, братьев и мужей. Но сборщик податей всегда возвращается через несколько недель, чтобы забрать эти кроны как 'подать'.\n\nНи кроны, ни мужчины не возвращаются...\n\nНаши мужья, братья и дети гниют в канавах или их разрывают дикие звери. Те, кто пытается вернуться домой, заканчивают на виселице какого-нибудь дворянина.\n\nХватит.\n\nБесчисленные вдовы и мудрые женщины увидят наше знамя и соберутся под ним. Мы больше не станем просто ждать, пока за нами придут налётчики и дворяне — мы сами придём к ним, и они не найдут нас слабыми!"
     }
     // context: legend_sisterhood_intro_event.onPrepare.m.Title
     {
         en = "The Sisterhood"
-        ru = ""
+        ru = "Сестринство"
     }
     // FILE: scripts\events\events\legends\scenario\legend_solo_necro_intro_event.nut
     // context: legend_solo_necro_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_29.png[/img]{The morning air is crisp and clean, the actors mumble their lines but the stumbling and jingling of bells has turned the play into a comedy. Your three patrons all howl and roil with laughter with every fumble and tumble upon the stage. Your playwright shuffles nervously next to you as you cast a smile their way, gently placing a small coin purse for their services in their lap. They feign a smile back — but you do not care. You lean closer and whisper to them. %SPEECH_ON%You have created something truly beautiful here today, it took many days of work but with my labour and your talent we could bring this masterpiece to the greatest cities across the land%SPEECH_OFF% The crowd jeers and one calls out. %SPEECH_ON%HIT 'IM! HIT 'IM!%SPEECH_OFF% The actor, accepts the improvisation and swings at the other with the wrong end of their staff, sending them tumbling off stage to the cheers, clapping and whistles of the crowd\n\n The playwright shifts nervously on the bench, fiddling with the coin purse. %SPEECH_ON%You know — when you came to me and said you could find me actors willing to work for cheap, this is not what I had in mind...%SPEECH_OFF% The crowd raises and claps their hands, the actor knocked from the stage clumsily rises to their feet and performs a mockery of a bow, the Jester's hat slipping from their matted hair and falling with a jingle on the damp grass. You applaud in a more conservative manner and suddenly snatch the bard's wrist. %SPEECH_ON%Don't be a fool. Together we'll make each other rich!%SPEECH_OFF% Your eyes seer in pain briefly, the redness of them reflecting back at you in the bard's own, dilated pupils. The actors spring to attention and lock onto the bard — ready to hunt at your command.\n\n The patrons gather their things and come to you, expressing their desire to stay on and help with the show.\n\n With them now in your employ you have new demands to meet, a playwright to keep paying and two very hungry mouths to keep feeding — perhaps it is time to find more lucrative work? You doubt anyone else would appreciate the kind of art you are creating here..\n...although, you could be proven wrong on that...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_29.png[/img]{Утренний воздух свеж и чист; актёры бормочут свои реплики, но спотыкания и звон бубенчиков превратили пьесу в комедию. Ваши трое покровителей воют и корчатся от смеха при каждом падении и спотыкании на сцене. Драматург нервно ёрзает рядом, вы бросаете ему улыбку и мягко кладёте на колени маленький кошель с монетами за услуги. Он отвечает натянутой улыбкой, но вам всё равно. Вы наклоняетесь и шепчете ему. %SPEECH_ON%Сегодня вы создали нечто по-настоящему прекрасное: на это ушло много дней труда, но с моим усилием и вашим талантом мы могли бы привезти этот шедевр в величайшие города страны%SPEECH_OFF%Толпа улюлюкает, и кто-то кричит. %SPEECH_ON%БЕЙ ЕГО! БЕЙ ЕГО!%SPEECH_OFF%Актёр принимает импровизацию и бьёт другого неправильным концом посоха, отчего тот кубарем скатывается со сцены под одобрительные крики, аплодисменты и свист толпы.\n\n Драматург нервно ёрзает на скамье, теребя кошель. %SPEECH_ON%Знаете... когда вы пришли ко мне и сказали, что найдёте актёров, готовых работать задешево, я представлял себе не это...%SPEECH_OFF%Толпа поднимается и хлопает в ладоши; актёр, сброшенный со сцены, неуклюже встаёт и отвешивает издевательский поклон, а колпак шута соскальзывает с его спутанных волос и со звоном падает на мокрую траву. Вы аплодируете сдержаннее и внезапно хватаете барда за запястье. %SPEECH_ON%Не будьте дураком. Вместе мы разбогатеем!%SPEECH_OFF%Ваши глаза на миг обжигает болью, и их краснота отражается в расширенных зрачках барда. Актёры резко выпрямляются и устремляют взгляды на барда — готовые броситься в погоню по вашему приказу.\n\n Покровители собирают вещи и подходят к вам, выражая желание остаться и помочь с представлением.\n\n Теперь они у вас на службе, а значит, появились новые требования: драматургу нужно платить, а два очень голодных рта — кормить. Быть может, пора найти работу повыгоднее? Вы сомневаетесь, что кто-то ещё оценит то искусство, которое вы здесь творите...\n...хотя, возможно, вы ошибаетесь...}"
     }
     // context: legend_solo_necro_intro_event.onPrepare.m.Title
     {
         en = "The Greatest Show Across All The Land"
-        ru = ""
+        ru = "Величайшее представление на всей земле"
     }
     // FILE: scripts\events\events\legends\scenario\legend_trader_intro_event.nut
     // context: legend_trader_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_24.png[/img]The open road calls you to profit. The only rule is acquisition"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_24.png[/img]Открытая дорога зовёт вас к наживе. Единственное правило — приобретение"
     }
     // context: legend_trader_intro_event.onPrepare.m.Title
     {
         en = "Legend Trader"
-        ru = ""
+        ru = "Легендарный торговец"
     }
     // FILE: scripts\events\events\legends\scenario\legend_troupe_intro_event.nut
     // context: legend_troupe_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_92.png[/img]The slamming of the wagon door jolts you awake again. That is the fourth time tonight you fell asleep while waiting for your set. The long hours performing are only eclipsed by the days of practice beforehand.\n\nEach day you wake up and regret doing so. You practice, you eat, you practice some more and repeat until you either pass out or your set is up.\n\nAt the end of every week you shoulder together around a broken barrel and divide out the crowns. Comedians, dancers, musicians and playwrights are all degraded to beggars for a few moments as the coins tumble out of the purse of the theatre master.\n\nJust a few days ago you met a mercenary band on the road - their name slips your mind, but you remember sharing stories with one another. Your bravest moments and closest shaves on the stage paled in comparison to their battles.\n\nYou had spent what feels like a lifetime crafting stories to entertain the masses, but the greatest stories come not from sitting at a table perfecting your art, but from facing the darker side of the real world. How will you write about the first time you killed a man? What about the first beast you slew? How about a song of the loss of a friend in battle?\n\nAfter a night of staying wide awake you rise in the early hours of the morning, you have not slept at all, but you are more refreshed and inspired than you have felt in years.\nYou gather a few friends who wish to fuel their morbid and artistic curiosity. \n\nThe plan? Keep walking!\n\nAfter all, the mercenaries made it sound so simple. It surely can't be that hard..."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_92.png[/img]Хлопок двери фургона снова будит вас рывком. Это уже четвёртый раз за ночь, когда вы заснули в ожидании своего выхода. Долгие часы выступлений меркнут лишь перед днями репетиций.\n\nКаждое утро вы просыпаетесь и жалеете об этом. Вы репетируете, едите, репетируете ещё немного и повторяете, пока не свалитесь или пока не придёт ваш черёд.\n\nВ конце каждой недели вы теснитесь плечом к плечу вокруг сломанного бочонка и делите кроны. Комики, танцоры, музыканты и драматурги на миг превращаются в нищих, пока монеты сыплются из кошеля театрального распорядителя.\n\nВсего несколько дней назад вы встретили на дороге отряд наёмников — имя выветрилось из памяти, но вы помните, как делились с ними историями. Ваши самые смелые моменты и самые опасные передряги на сцене померкли в сравнении с их битвами.\n\nВы потратили, кажется, целую жизнь, сочиняя истории для развлечения толпы, но величайшие истории рождаются не за столом в поисках совершенства, а при встрече с тёмной стороной реального мира. Как вы напишете о первом убитом вами человеке? А о первом звере, которого сразили? Как насчёт песни о потере друга в бою?\n\nПосле ночи без сна вы поднимаетесь на рассвете: вы совсем не спали, но чувствуете себя бодрее и вдохновлённее, чем за многие годы.\nВы собираете нескольких друзей, желающих утолить своё мрачное и творческое любопытство. \n\nПлан? Идти дальше!\n\nВ конце концов, наёмники описали всё так просто. Не может же это быть настолько трудно..."
     }
     // context: legend_troupe_intro_event.onPrepare.m.Title
     {
         en = "The Troupe"
-        ru = ""
+        ru = "Труппа"
     }
     // FILE: scripts\events\events\legends\scenario\legends_free_company_intro_event.nut
     // context: legends_free_company_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_79.png[/img]{You have come far in the recent years — what started as a party of battlefield scavengers grew into a capable militia, which blossomed into a professional mercenary outfit. You were not around when the company started or knew who started it. But all the same you were there in the frontline, bloody spear in hand fighting side by side.\n\n The nobility has started whispering the name of %companyname% in corridors and war rooms across the provinces — but just as you were about to break into bigger work, the company commander announced their retirement after one too many visits from the same woman at %randomtown% during camp.\n\n The company sits together over the dimming fire as dawn breaks from the horizon — what was intended to be a splitting of the wealth turned into longer, more complex talks about the future. After some time, everyone began to agree that with the work of nobles so close a new commander needed to be chosen.\n Votes were cast and you have unwittingly found yourself in charge of %companyname% and its holdings.\n\n Likely because nobody else can count or read as well as you can.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_79.png[/img]{За последние годы вы далеко продвинулись: то, что начиналось как ватага мародёров с полей битв, выросло в боеспособное ополчение, а затем расцвело в профессиональный наёмный отряд. Вас не было рядом, когда отряд создавался, и вы не знали, кто его основал. Но при этом вы всегда были на передовой, с окровавленным копьём в руке, сражаясь плечом к плечу.\n\n Знать начала шептать имя %companyname% в коридорах и военных залах по всем провинциям — но как раз когда вы собирались взяться за более крупные дела, командир отряда объявил об отставке после слишком частых визитов одной и той же женщины в %randomtown% во время привала.\n\n Отряд собирается у догорающего костра, когда на горизонте занимается рассвет; то, что должно было стать дележом добычи, превратилось в долгий и непростой разговор о будущем. Спустя время все начали сходиться в том, что раз работа на знать так близка, нужно выбрать нового командира.\n Голоса были поданы, и вы невольно оказались во главе %companyname% и всего его имущества.\n\n Вероятно, потому что больше никто не умеет считать и читать так хорошо, как вы.}"
     }
     // context: legends_free_company_intro_event.create.m.Screens.push().Options.Text
     {
         en = "Much work to be done..."
-        ru = ""
+        ru = "Много работы предстоит..."
     }
     // context: legends_free_company_intro_event.onPrepare.m.Title
     {
         en = "The Free Company"
-        ru = ""
+        ru = "Вольная компания"
     }
     // FILE: scripts\events\events\legends\scenario\legends_nomad_intro_event.nut
     // context: legends_nomad_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_161.png[/img]{Life used to be more simple, as it should be — however, the outsider in your camp suggests otherwise. Clad in the fine robes and waxed armour of the city states, panting for water after days in the desert.\n It has been nine days since the ambush tore apart his caravan and send him meandering across the hostile land that gives you shelter. He has forgotten his path and made himself weak. The outsider drinks the second skin of water, almost choking himself in the process as the rest of the tribe unpitch their tents. The Viziers in their gleaming towers have taken much from you, and in return you will take much from them.\n You gaze outwards at the rising sun, grains of sand have passed through the hourglass, the desert shrinks.\n\nThe city states cling to their machines, explosives and inventions as if it will save them from the slow and steady assault of nature. Their inhabitants grow fat and listless like the goats they slaughter.\nThe way of the interloper is a simple one, but with such simplicity comes the risk that you'd be branded outcasts and hunted by those who see you as a threat. As the stone creeps across the sands your people have begun to starve and the few hidden oasises that remain have been claimed by desperate beasts displaced from their homes.\n\nPerhaps it is time to accept your dwindling fate? Or will you foresake your traditions and submit to the work of the petty men atop their golden thrones and become a crownling? Or worse — turn away from your roots and move north to look for a better life?\nThe conscript snorts once more, and picks up his crude weapon. He will suffice, for now.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_161.png[/img]{Жизнь когда-то была проще, как и положено; однако чужеземец в вашем лагере говорит об обратном. Он облачён в тонкие одежды и промасленные доспехи городов-государств и жадно хрипит, прося воды после многих дней в пустыне.\n Прошло девять дней с тех пор, как засада разгромила его караван и отправила скитаться по враждебным землям, которые дают вам приют. Он сбился с пути и ослабел. Чужеземец выпивает второй мех воды, едва не захлёбываясь, пока остальное племя сворачивает шатры. визири в своих сияющих башнях многое у вас забрали, и в ответ вы многое заберёте у них.\n Вы смотрите на восходящее солнце: песчинки пересыпались сквозь песочные часы, пустыня отступает.\n\n Города-государства цепляются за свои механизмы, взрывчатку и изобретения так, будто это спасёт их от медленного и неумолимого натиска природы. Их жители жиреют и становятся вялыми, словно козы, которых они режут.\nПуть пришельца прост, но с такой простотой приходит риск, что вас заклеймят изгоями и будут ловить те, кто видит в вас угрозу. Пока камень ползёт по пескам, ваш народ начал голодать, а немногие оставшиеся скрытые оазисы захватили отчаявшиеся звери, вытесненные из своих мест.\n\n Быть может, пора принять увядающую судьбу? Или вы откажетесь от традиций, покоритесь работе мелких людишек на золотых тронах и станете кроновцем? Или, что ещё хуже, отвернётесь от своих корней и отправитесь на север в поисках лучшей жизни?\nНовобранец снова фыркает и поднимает своё грубое оружие. Пока он сгодится.}"
     }
     // context: legends_nomad_intro_event.onPrepare.m.Title
     {
         en = "The Lost Tribe"
-        ru = ""
+        ru = "Затерянное племя"
     }
     // FILE: scripts\events\events\legends\scenario\legion\legion_origin_black_monolith_recruitment_event.nut
     // context: legion_origin_black_monolith_recruitment_event.create.m.Title
     {
         en = "Near the black monolith.."
-        ru = ""
+        ru = "У чёрного монолита.."
     }
     // context: legion_origin_black_monolith_recruitment_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_101.png[/img]{As you patrol near the imposing Monolith, a rhythmic hum fills your skull. Soon, you come across a lone sentry, dressed well and of some previously high stature. They stare into the distance, watching for an enemy that possibly never came. They pay no attention to you, instead fixing their gaze on the horizon. As you depart, you notice that they have, without question or further interaction, begun to follow you. | Nearing the Monolith, a sensation greets you that you have not felt in some time — as if you are drowning in warm water while everything around you freezes. With little warning, a legionary of some high statue approaches your band. Quickly producing a written set of transfer orders. You notice that the page is smudged and decaying in great flakes. The transfer order is for a legion wiped out before the calamity, and you can only make out a few words, including their name — %joiner%. Regardless, %joiner% falls into place without a word. | Nearing the Monolith, you feel a faint feeling of both dread and home, as if two sides of you are fighting within. Nearby, a tree shields a campfire. On investigation with weapons drawn, your legion discovers several other legionaries, all in various states of decay. One legionary, with little pause, rises from the campfire and joins the company, feet partially charred from the open fire.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_101.png[/img]{Пока вы патрулируете окрестности внушительного Монолита, размеренный гул заполняет ваш череп. Вскоре вы натыкаетесь на одинокого часового, хорошо одетого и явно некогда высокого звания. Он смотрит вдаль, высматривая врага, который, возможно, так и не пришёл. На вас он не обращает внимания, устремив взгляд к горизонту. Когда вы уходите, то замечаете, что он, не задавая вопросов и не вступая в разговор, следует за вами. | Приближаясь к Монолиту, вы ловите ощущение, которого не испытывали уже давно, — словно вы тонете в тёплой воде, пока всё вокруг замерзает. Почти без предупреждения к вашему отряду подходит легионер довольно высокого звания. Он поспешно достаёт письменный приказ о переводе. Вы замечаете, что страница размыта и рассыпается крупными хлопьями. Приказ касается легиона, уничтоженного ещё до катаклизма, и вы можете разобрать лишь несколько слов, включая имя — %joiner%. Как бы то ни было, %joiner% встаёт в строй без единого слова. | Приближаясь к Монолиту, вы ощущаете слабое чувство одновременно ужаса и дома, словно две ваши стороны борются внутри. Поблизости дерево заслоняет костёр. Осмотрев его с оружием наготове, ваш легион обнаруживает нескольких других легионеров — все они находятся в разной степени разложения. Один легионер без малейшего промедления поднимается от костра и присоединяется к компании, его ступни частично обожжены открытым огнём.}"
     }
     // context: legion_origin_black_monolith_recruitment_event.create.m.Screens.push().Options.Text
     {
         en = "Yes, join us."
-        ru = ""
+        ru = "Да, присоединяйся к нам."
     }
     // context: legion_origin_black_monolith_recruitment_event.create.m.Screens.push().start.n.addPlayerRelation()
     {
         en = "Grew in company strength"
-        ru = ""
+        ru = "Компания стала сильнее"
     }
     // FILE: scripts\events\events\legends\scenario\legion\legion_origin_buried_castle_event.nut
     // context: legion_origin_buried_castle_event.create.m.Title
     {
         en = "Near the buried castle..."
-        ru = ""
+        ru = "У погребённого замка..."
     }
     // context: legion_origin_buried_castle_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_73.png[/img]{As you patrol near the ancient fortifications, a familiar feeling passes over you, as if you had been here before some time ago. The landscape has changed significantly, but some details remain in the distance. A legionary rises from the sunken structure, and falls almost immediately into formation. | As the legion picks its way through the rubble and old siege equipment, some remains strike you as familiar — you begin to make out the faces of family, friends and neighbours from the time before on the skeletons. As you reminisce, a legionary pulls themselves from a collapsed siege tower, making great effort to not damage their armour in the process — they fall into line with %companyname%. | Near the fortifications, a great battle has raged some time ago. Under the thick clumps of soil and wreathes of grass you can hear the bones cracking of ages past. In the distance, you see a lone legionary, rising and pulling a sword lodged between their ribcage. With a nod of a skinless head %joiner% claims to be at the speartip of the Emperor's purpose. You nod and welcome %joiner% into the %companyname%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_73.png[/img]{Пока вы патрулируете окрестности древних укреплений, на вас накатывает знакомое чувство, будто вы уже бывали здесь когда-то давно. Пейзаж сильно изменился, но некоторые детали всё ещё узнаются вдали. Из затонувшего строения поднимается легионер и почти сразу становится в строй. | Пока легион пробирается сквозь завалы и старую осадную технику, некоторые останки кажутся вам знакомыми — вы начинаете различать на скелетах лица родных, друзей и соседей из прежних времён. Пока вы предаётесь воспоминаниям, легионер выбирается из обрушившейся осадной башни, изо всех сил стараясь не повредить доспех, — и встаёт в строй рядом с %companyname%. | У укреплений когда-то давно кипела великая битва. Под толстыми комьями земли и венками травы вы слышите, как трещат кости минувших веков. Вдали вы видите одинокого легионера: он поднимается и вытаскивает меч, застрявший между его рёбрами. Кивнув головой без кожи, %joiner% заявляет, что стоит на острие копья замысла Императора. Вы киваете и принимаете %joiner% в %companyname%.}"
     }
     // FILE: scripts\events\events\legends\scenario\legion\legion_origin_generic_deathspiral_event.nut
     // context: legion_origin_generic_deathspiral_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_101.png[/img]As you approach a slope, a strange sight unfolds — hundreds of muddle around a black monolith much smaller than the one you are already familiar with. Crowds of auxiliaries, labourers and unidentifiable legionaries circle the monument like ants in a deathspiral.\n Many are physically broken, hobbling along after what must be years of walking in circles. The less fortunate are crushed underfoot, still attempting to crawl in the hypnotic pattern. Given time, the rest of the structure may be uncovered purely by the unknowning toil of those it has drawn in.\n\n For the briefest of moments, you are drawn to it — even at this distance. The hum is quiet, yet soothing."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_101.png[/img]Подходя к склону, вы видите странное зрелище — сотни людей копошатся вокруг чёрного монолита, куда меньшего, чем тот, что вам уже знаком. Толпы вспомогательных войск, работников и неразличимых легионеров кружат вокруг монумента, словно муравьи в смертельной спирали.\n Многие искалечены, хромают, должно быть, после долгих лет хождения по кругу. Менее удачливым суждено быть растоптанными, но они всё ещё пытаются ползти в этом гипнотическом узоре. Со временем остальная часть строения может быть раскрыта исключительно благодаря неосознанному труду тех, кого оно притянуло.\n\n На кратчайший миг вас тянет к нему — даже на таком расстоянии. Гул тих, но убаюкивающ."
     }
     // context: legion_origin_generic_deathspiral_event.create.m.Screens.push().Options.Text
     {
         en = "Maybe this will be us one day..."
-        ru = ""
+        ru = "Может быть, однажды это будем мы..."
     }
     // FILE: scripts\events\events\legends\scenario\legion\legion_origin_generic_trenches_event.nut
     // context: legion_origin_generic_trenches_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_128.png[/img]As you cross the border of an ancient farmstead, you nearly fall into a trench. A labourer rises her head from the trench, peeking over the meridian, before returning to work silently save for the scratching of her hands against the soil.\n Further along shows a similar story — another labourer fruitlessly digging into a boulder with a shovel that has been blistered down to the shaft. From a better vantage the situation is clear, if not puzzling. A maze of trenches, palisades and bridges scour the landscape, each with labourers digging in separate, uncoordinated directions. A lashlord holds a frayed whip high, bringing it down on a labourer who has long since fallen into a pile of bones face-first in a collapsed trench.\n Further into the labyrinth the fortifications have more structure. The palisades are better maintained, the pits defensible. At the epicenter sits a collapsed tent with barely any fabric remaining, attendants stand ready with poised filthy quills at a table with a commander who is more lifeless than is to be ideal, slumped in a beaten dark oak chair over documents long since faded and ruined.\n\n The pensman turn to you in unison, then uncaringly back to their commander. Waiting for orders that will never come."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_128.png[/img]Пересекая границу древней фермы, вы едва не падаете в траншею. Из траншеи поднимает голову работница, выглядывает через край, а затем молча возвращается к работе — только её руки скребут по земле.\n Чуть дальше видится та же картина: ещё одна работница бесплодно долбит валун лопатой, стёртой до самого черенка. С более удобной точки обзора картина ясна, хоть и озадачивает. Лабиринт траншей, частоколов и мостов изрезает округу, и в каждом работают люди, копающие в разных, несогласованных направлениях. Надсмотрщик высоко заносит истрёпанную плеть и опускает её на работника, который давно уже ничком рухнул грудой костей в обвалившейся траншее.\n Глубже в лабиринте укрепления обретают больше порядка. Частоколы ухоженнее, ямы пригодны для обороны. В эпицентре стоит обрушившийся шатёр, от ткани которого почти ничего не осталось; прислужники застыли наготове с занесёнными грязными перьями у стола, а за ним командир — более безжизненный, чем следовало бы, — сгорбился в потрёпанном тёмном дубовом кресле над давно выцветшими и истрёпанными бумагами.\n\n Писцы разом поворачиваются к вам, затем равнодушно — обратно к своему командиру. В ожидании приказов, которых уже никогда не будет."
     }
     // context: legion_origin_generic_trenches_event.create.m.Screens.push().Options.Text
     {
         en = "Watch your step."
-        ru = ""
+        ru = "Смотрите под ноги."
     }
     // FILE: scripts\events\events\legends\scenario\legion\legion_origin_item_delivery_event.nut
     // context: legion_origin_item_delivery_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_55.png[/img]A creaking drone emerges in the distance. As you ready yourself and the legion for a battle, a cart makes it's way into your midst, driven by a single legionary hunched at the reigns. Their armour drapes their body, years of rain, snow and what else has stripped most of it away, the only remaining fragments held by the enduring posture of it's inhabitant. Arrows pock the cart, the legionary and the skeletal horse itself, none of these parties, especially the cart, seem fazed by this.\n\n Without a word, the legionary dismounts, pulling a large crate from the back of the cart with an even more resounding thud. Without a word, the driver takes the helm once more back where they came as a leisurely pace.\n\n Looking at the crate, you find a piece of parchment nailed to the exterior — all traces of the origin and purpose of this shipment have faded, save for your name, which appears foreign even to you.\n Cracking open the casing, many of the weapons inside have eroded away from a lack of protection or care, except for a few items in the middle that were shielded by the unlucky many..."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_55.png[/img]Вдали раздаётся скрипучий гул. Пока вы готовите себя и легион к бою, в ваши ряды въезжает повозка, которой правит одинокий легионер, сгорбившийся над поводьями. Доспех обвисает на его теле: годы дождя, снега и неизвестно чего ещё снесли большую его часть, и лишь стойкая осанка обитателя удерживает последние обрывки. Стрелы утыкивают повозку, легионера и самого коня-скелета, но, похоже, никого из них — особенно повозку — это ничуть не смущает.\n\n Не говоря ни слова, легионер слезает и вытаскивает из задка повозки большой ящик, который опускается с ещё более гулким стуком. Так же молча возница снова берётся за поводья и неспешно возвращается туда, откуда приехал.\n\n Осматривая ящик, вы находите прибитый снаружи кусок пергамента: все следы происхождения и предназначения этого груза выцвели, кроме вашего имени, которое даже вам самому кажется чужим.\n Вскрыв крышку, вы обнаруживаете, что многие из лежащих внутри клинков истлели от недостатка защиты и ухода, кроме нескольких предметов в середине, укрытых невезучим большинством..."
     }
     // context: legion_origin_item_delivery_event.create.m.Screens.push().Options.Text
     {
         en = "Strange, but welcome."
-        ru = ""
+        ru = "Странно, но приятно."
     }
     // FILE: scripts\events\events\legends\scenario\legion\legion_origin_legendary_crypt_event.nut
     // context: legion_origin_legendary_crypt_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_128.png[/img]{These forests are infested with greenskins — a remarkably vile addition to the legion's combat record, and one that you are poorly equipped to fight.\n On high alert, a legionary picks up a new trail. Following the trail you begin to feel a sense of otherworldly warmth. There is something very familiar and very powerful here. In the back of your fractured mind, you feel some familiarity.\n\n The landscape shifts into a clearing. Down into a hidden grove lies several crypts, long since subsided and buried within the hills. Many are completely covered while a few have unwelcome squatters — greenskins. Of the larger variety.\n The sense of power lingers down into their camp. It will be a dangerous fight, but likely worthwhile.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_128.png[/img]{Эти леса кишат зеленокожими — поистине мерзкое пополнение в боевой летописи легиона, и сражаться с ними вы плохо подготовлены.\n Насторожившись, один из легионеров берёт новый след. Идя по нему, вы начинаете ощущать неземное тепло. Здесь есть нечто очень знакомое и очень могущественное. На задворках вашего расколотого разума проступает узнавание.\n\n Пейзаж сменяется поляной. Внизу, в скрытой роще, лежит несколько склепов, давно осевших и погребённых в холмах. Многие погребены целиком, а в некоторых устроились незваные жильцы — зеленокожие. Причём из крупных.\n Ощущение силы тянется вниз, к их лагерю. Бой будет опасным, но, вероятно, стоящим.}"
     }
     // context: legion_origin_legendary_crypt_event.create.m.Screens.push().Options.Text
     {
         en = "Lead the legion down into the camp."
-        ru = ""
+        ru = "Ведите легион вниз, в лагерь."
     }
     // context: legion_origin_legendary_crypt_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_93.png[/img]{The greenskins initially ignore your approach — opting to go about their business fighting one another or thinking about fighting one another. However, as you descend down the hill, more of them take notice and ready their weapons. The tide of metal and flesh is near endless, with a particularly large lump of a creature leading from the front.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_93.png[/img]{Сначала зеленокожие не обращают на ваш подход никакого внимания — предпочитая заниматься своим делом: драться друг с другом или размышлять о драке друг с другом. Однако, когда вы спускаетесь с холма, многие замечают вас и берутся за оружие. Поток плоти и металла почти бесконечен, а впереди, возглавляя их, выступает особенно здоровенная громадина.}"
     }
     // context: legion_origin_legendary_crypt_event.create.m.Screens.push().Options.Text
     {
         en = "For the Emperor!"
-        ru = ""
+        ru = "За Императора!"
     }
     // context: legion_origin_legendary_crypt_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_81.png[/img]{The last brute is slain — even half dead or partially dismembered they continue to put up a fight as slash after slash rains down on them. You take time to scout the tombs, many of which have been defiled. Skin hangs as parchment across the antechambers, with large fists and fat hands marking something significant. A receded sarcophagus in a central room is filled with a black-brown broth, which bubbles of its own accord.\n\n %companyname% begins excavating the sealed tombs. After several false starts and dashed hopes, a few remain mostly intact. One item in particular stands out. Wielding it, the humming in your mind ceases.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_81.png[/img]{Последний громила повержен — даже полумёртвые и частично расчленённые, они продолжают сопротивляться, пока на них обрушивается удар за ударом. Вы осматриваете склепы, многие из которых осквернены. Кожа свисает, словно пергамент, в передних покоях, а огромные кулаки и толстые ладони отмечают нечто значимое. Осевший саркофаг в центральном зале полон чёрно-бурой жижи, которая пузырится сама по себе.\n\n %companyname% принимается раскапывать запечатанные склепы. После нескольких напрасных попыток и рухнувших надежд некоторые из них остаются почти нетронутыми. Один предмет особенно выделяется. Взяв его в руки, вы перестаёте слышать гул в голове.}"
     }
     // context: legion_origin_legendary_crypt_event.create.m.Screens.push().Options.Text
     {
         en = "We got what we came for."
-        ru = ""
+        ru = "Мы получили то, за чем пришли."
     }
     // context: legion_origin_legendary_crypt_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_73.png[/img]You beat a hasty retreat from the clearing — you turn this way and that through the trees, bushes and overgrown ruins.\n\n What remains of the company waits on your orders. However, you realise that while you lost your pursuers you also lost the trail leading back into the hidden grove. You will need to come back again to find it later..."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_73.png[/img]Вы поспешно отступаете с поляны — петляя то в одну, то в другую сторону между деревьями, кустами и заросшими руинами.\n\n Остатки компании ждут ваших приказов. Однако вы понимаете, что, сбросив преследователей, потеряли и тропу, ведущую обратно в скрытую рощу. Позже её придётся искать заново..."
     }
     // context: legion_origin_legendary_crypt_event.create.m.Screens.push().Options.Text
     {
         en = "We should return here when we are more ready."
-        ru = ""
+        ru = "Нам стоит вернуться сюда, когда будем готовы."
     }
     // FILE: scripts\events\events\legends\scenario\legion\legion_origin_mass_grave_event.nut
     // context: legion_origin_mass_grave_event.create.m.Title
     {
         en = "Near the ancient battle site..."
-        ru = ""
+        ru = "У древнего поля битвы..."
     }
     // context: legion_origin_mass_grave_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_73.png[/img]{As %companyname% circles the battle site, a necromancer pours over the remains with a single legionary in tow. She notices you, and raises her hand as if to clutch your skull at a distance. Something twitches in the back of your primordial mind, but it ultimately lashes back at the pull of the witch. Confused, the necromancer tries again, but to even less effect. The legion is upon them now — the single enthralled legionary refuses to be commanded, instead staring blankly and watching your legion butcher the witch as a beaten dog observes the downfall of its abuser.\n\n One more life taken. One member stronger. | As you patrol near the ancient mass grave, you find a bone protruding from the weathered earth. Digging through a layer of ancient debris soon reveals %joiner%, a legionary from the old Empire. Seeing your cause is in the name of the Emperor, the warrior sticks to their oath and swears to serve %companyname%. | At the centre of the mass grave, a legionary stands sentinel over the site, still guarding a tattered and broken banner as if the battle still raged. As you approach, their gaze is drawn to your own banner — much more resplendent and complete than their own. Like a magpie chasing a coin, they quickly fall into line.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_73.png[/img]{Пока %companyname% обходит поле битвы, некромантка склоняется над останками, а за ней плетётся один-единственный легионер. Она замечает вас и поднимает руку, словно пытаясь сжать ваш череп на расстоянии. Что-то дёргается на задворках вашего первобытного разума, но в итоге даёт отпор притяжению ведьмы. Сбитая с толку некромантка пытается снова, но с ещё меньшим успехом. Легион уже здесь — зачарованный легионер отказывается подчиняться, лишь безучастно смотрит, как ваш легион потрошит ведьму, словно битая собака, наблюдающая падение своего мучителя.\n\n Ещё одна отнятая жизнь. На одного бойца больше. | Патрулируя окрестности древней братской могилы, вы находите кость, торчащую из выветренной земли. Раскопав слой древних обломков, вы вскоре обнаруживаете %joiner% — легионера старой Империи. Увидев, что ваше дело совершается во имя Императора, воин остаётся верен своей клятве и присягает служить %companyname%. | В центре братской могилы легионер стоит на страже, всё ещё охраняя истрёпанное и порванное знамя, будто битва всё ещё идёт. Когда вы приближаетесь, его взгляд притягивается к вашему знамени — куда более пышному и целому, чем его собственное. Как сорока, падкая на монету, он быстро встаёт в строй.}"
     }
     // FILE: scripts\events\events\legends\scenario\legion\legion_origin_raid_farmstead_event.nut
     // context: legion_origin_raid_farmstead_event.create.m.Title
     {
         en = "At a farmstead..."
-        ru = ""
+        ru = "На ферме..."
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_72.png[/img]%randombrother% comes to you with a report, not far from here is a farmstead, lightly guarded, if indeed at all. While you have no use for food, it makes a fair target to exploit. \n\nBased on the report, reinforcements could be expected, but unlikely."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_72.png[/img]%randombrother% приходит к вам с донесением: неподалёку есть ферма, охраняемая слабо — если вообще охраняемая. Еда вам ни к чему, но ферма — вполне подходящая цель, чтобы поживиться. \n\nСудя по донесению, можно ожидать подкрепления, но вряд ли."
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Options.Text
     {
         en = "We raid it."
-        ru = ""
+        ru = "Устроим налёт."
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_72.png[/img]Marching in a column towards the farm, you make yourself known. Hay bailers drop their pitchforks and run. Threshers abandon their flails in the fields. A distant woman holds a basket, watching with macabre interest. \nThe heavy clatter of armour evokes a distant memory, which quickly dissolves upon seeing the rest of the farm. \nThe farm is in a poorer state than initially thought — something has been through here not long ago, torching the barn and killing some cattle. A sheephound lies decaying on the road. With this known, the legion waits for your next order."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_72.png[/img]Шагая колонной к ферме, вы даёте знать о себе. Возчики сена бросают вилы и бегут. Молотильщики оставляют цепы в полях. Вдали женщина с корзиной в руках наблюдает с мрачным интересом. \nТяжёлый лязг доспехов будит далёкое воспоминание, которое быстро тает при виде остальной части фермы. \nФерма разорена сильнее, чем представлялось: недавно здесь кто-то прошёл, спалив амбар и прирезав часть скота. У дороги гниёт овчарка. Узнав это, легион ждёт вашего следующего приказа."
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Options.Text
     {
         en = "Take what you can carry. Ignore the survivors"
-        ru = ""
+        ru = "Бери, что сможешь унести. Не трогай выживших"
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Options.Text
     {
         en = "Take everything."
-        ru = ""
+        ru = "Забрать всё."
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Options.Text
     {
         en = "Take everything. Kill everyone."
-        ru = ""
+        ru = "Забрать всё. Убить всех."
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_73.png[/img]Your legionaries disperse, with the usual suspects pairing up or forming small groups. Some go it alone — but all fan out in each degree of interest. \n\nYour fighter's visage alone is enough to flush the peasants from their buildings, causing them to use windows to escape being trapped within. Despite the initial chaos, the raid is organised and for the most part, clean. A small group tries to make a stand near a grain silo, but their resolve quickly breaks when %legionary1% inflicts a grazing wound on their ringleader. \nAfter just an hour, the farmstead has been mostly picked clean, save for the items too heavy to carry. Very little blood was spilt."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_73.png[/img]Ваши легионеры расходятся: старые напарники сбиваются в пары или небольшие группы. Кто-то идёт один, но каждый находит себе занятие. \n\nОдного лишь вида вашего бойца довольно, чтобы выкурить крестьян из их домов — они лезут через окна, лишь бы не оказаться запертыми внутри. Несмотря на первоначальный хаос, налёт проходит организованно и по большей части чисто. Небольшая группа пытается занять оборону у зернового силоса, но их решимость быстро тает, когда %legionary1% задевает их главаря. \nВсего через час ферма почти полностью вычищена — кроме вещей слишком тяжёлых, чтобы их унести. Крови пролилось совсем немного."
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Options.Text
     {
         en = "Quick and clean."
-        ru = ""
+        ru = "Быстро и чисто."
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_94.png[/img]Your legion moves from you with practiced pacing. Each one makes a beeline for a structure, cutting down the odd farmhand here and there as they go. \nBeing the professional soldiers they are, your legionaries prioritise any peasant putting up a fight holding a flail or club first, before rotating to the less dangerous targets thereafter. \n\nAfter a short amount of further resistance, the rest of the workers flee into the fields. Your fighters take no care in taking what they can — including ripping apart furniture for materials. After some while longer, the farm is stripped bare and desolate save for the uncaring cattle in a nearby pen."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_94.png[/img]Ваш легион отходит от вас выверенным шагом. Каждый направляется к своему строению, по пути прирезая то тут, то там подвернувшегося батрака. \nКак подобает профессиональным солдатам, ваши легионеры в первую очередь разбираются с крестьянами, которые оказывают сопротивление, вооружившись цепом или дубиной, а уже потом переключаются на менее опасные цели. \n\nЕщё немного сопротивления — и остальные работники бегут в поля. Ваши бойцы без стеснения забирают всё, что могут, вплоть до разбора мебели на материалы. Спустя ещё несколько часов ферма раздета догола и пуста, если не считать равнодушного скота в ближнем загоне."
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Options.Text
     {
         en = "A successful raid."
-        ru = ""
+        ru = "Успешный налёт."
     }
     // context: legion_origin_raid_farmstead_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_30.png[/img]Your legion disperses with an un-natural vigor. You haven't seen them this riled up in decades. %legionary1% spares no hesitation in setting the field on fire, while the rest of the legion, mostly immune to the flames, corral the workers into killzones where they are quickly felled. \n\nCorpses begin to form small piles — either deliberately dragged into open areas for what comes next, or from what was a final stand of a brave man leading the desperate. The bodies of the previous raid catch fire, letting out an acrid black pall into the air, forcing some militia to drop their weapons in favour of covering their faces. \nHours pass, and the entire farmstead is now razed to the foundations. Charred remains sweep the crossroads, what remains of the barn and the fields. Little was looted that couldn't resist the flames. %legionary2% summons you over, and opens a hatch leading to a cellar within the barn. At the bottom of the steps lies a man smoked alive — his skin peeling, jellied and soft off the bone. Within the cellar lies a small forge, a now ruined suit of armour and an anvil. The tools on the anvil catch your attention, daubed with strange markings, which you take by instinct. \n\n%legionary1% summons you back upstairs, only for you to see a throng of eager and recently paid mercenaries drawing a net around you..."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_30.png[/img]Ваш легион рассыпается с неестественным азартом. Вы не видели их такими разгорячёнными уже много десятилетий. %legionary1% без колебаний поджигает поле, а остальные легионеры, по большей части невосприимчивые к пламени, загоняют работников в западни, где тех быстро валят. \n\nТела от прошлого налёта занимаются, и в воздух поднимается едкий чёрный дым, от которого местные ополченцы бросают оружие, чтобы прикрыть лица. \nПроходят часы, и теперь вся ферма снесена до основания. Обугленные останки устилают перекрёсток, то, что осталось от амбара, и поля. Немного нашлось добычи, которой не повредил огонь. %legionary2% подзывает вас и открывает люк, ведущий в погреб под амбаром. На дне ступеней лежит человек, закопчённый заживо: кожа облезает, превратившись в студень и отслаиваясь от костей. В погребе находится небольшая кузница, теперь разрушенный доспех и наковальня. Инструменты на наковальне привлекают ваше внимание — они испещрены странными знаками, и вы забираете их по наитию. \n\n%legionary1% подзывает вас наверх, и вы видите толпу нетерпеливых, недавно получивших плату наёмников, затягивающих вокруг вас сеть..."
     }
     // context: legion_origin_raid_farmstead_event.onPrepareVariables._vars.push()
-    {
-        en = "legionary1"
-        ru = ""
-    }
+    // en = "legionary1"  // имя переменной шаблона
     // context: legion_origin_raid_farmstead_event.onPrepareVariables._vars.push()
-    {
-        en = "legionary2"
-        ru = ""
-    }
+    // en = "legionary2"  // имя переменной шаблона
     // FILE: scripts\events\events\legends\scenario\legion\legion_origin_recruitment_event.nut
     // context: legion_origin_recruitment_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_73.png[/img]{%joiner%, a wandering skeleton from the old empire, has come to join the %companyname%. The company gathers around, the stranger nods, they nod back, and just like that %joiner% is with you. | %joiner%, former soldier of the Emperor, has joined the %companyname%. | A legionnaire by the name of %joiner% arrives and hails the Emperor. %joiner% is welcomed into the %companyname%. | %joiner% stalked the company for a time before approaching you directly. All it took was the mention of the Emperor's name and the pact was made. %joiner% joins the company. | The Emperor surely watches over you as a soldier by the name of %joiner% joins the %companyname%. He states but one purpose, to find you and ensure that this world sees all that awaits it. | %joiner% walks beside you, chanting for the glory of the Emperor and his eternal gaze that surely watches over your party whole. The %companyname% takes %joiner% beneath its boney wing. | %joiner% finds the %companyname% on the march and joins its ranks as though no stranger at all. No one says a word and you simply direct %joiner% to the inventory where the purpose may gather teeth. | With a nod of a skinless head %joiner% claims to be at the speartip of the Emperor's purpose. You nod and welcome %joiner% into the %companyname%. | Marching in the name of the emperor, you were bound to find willing soldiers such as %joiner%. Keen on joining the company, in particular because you are in command of it, and more particularly due to a belief the Emperor has chosen you. | %joiner% bands with the company and there is little argument as to why. When asked where %joiner% came from, there is a shrug and talk of the old empire while nodding knowingly in your direction.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_73.png[/img]{%joiner%, блуждающий скелет из старой Империи, пришёл присоединиться к %companyname%. Компания обступает его; незнакомец кивает, ему кивают в ответ — и вот уже %joiner% с вами. | %joiner%, бывший солдат Императора, вступил в %companyname%. | Появляется легионер по имени %joiner% и приветствует Императора. %joiner% принят в %companyname%. | %joiner% некоторое время шёл по пятам за компанией, прежде чем подойти к вам напрямую. Довольно было упомянуть имя Императора — и уговор заключён. %joiner% присоединяется к компании. | Император, несомненно, бдит над вами: солдат по имени %joiner% вступает в %companyname%. Он называет единственную цель — найти вас и позаботиться о том, чтобы этот мир увидел всё, что его ожидает. | %joiner% шагает рядом с вами, распевая во славу Императора и его вечного взора, что, конечно же, хранит всю вашу компанию. %companyname% принимает %joiner% под своё костяное крыло. | %joiner% находит %companyname% на марше и вливается в её ряды, словно никогда не был чужим. Никто не говорит ни слова, и вы просто отправляете %joiner% в инвентарь, где замыслу предстоит обзавестись зубами. | Кивнув головой без кожи, %joiner% заявляет, что стоит на острие копья замысла Императора. Вы киваете и принимаете %joiner% в %companyname%. | Маршируя во имя Императора, вы неизбежно должны были встретить готовых сражаться солдат вроде %joiner%. Он рад вступить в компанию — особенно потому, что ею командуете вы, а ещё больше потому, что верит: Император избрал именно вас. | %joiner% прибивается к компании, и спорить о причинах почти не приходится. Когда его спрашивают, откуда он, %joiner% лишь пожимает плечами и говорит о старой Империи, многозначительно кивая в вашу сторону.}"
     }
     // context: legion_origin_recruitment_event.create.m.Screens.push().start.n.addPlayerRelation()
     {
         en = "You are the undead, to be despised"
-        ru = ""
+        ru = "Вы — нежить, и вас презирают"
     }
     // FILE: scripts\events\events\legends\scenario\legion\legion_origin_training_event.nut
     // context: legion_origin_training_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_45.png[/img]As time passes, the conflict takes shape — what seemed to be a scouring of primitive tribes in both north and south has turned into a grinding conflict. This will be no quick war.\n\n Your conscience turns to your cohort — which has now grown to a reasonable number. Combat has shaped all of you, while you have been training in brief moments of respite, the training you have done is a shadow of what was done all those lifetimes ago. With this thought, you prepare the legion for intensive training."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_45.png[/img]Время идёт, и конфликт обретает очертания — то, что поначалу казалось зачисткой примитивных племён на севере и на юге, превратилось в изнурительную бойню. Быстрой войны не будет.\n\n Ваши мысли обращаются к когорте, которая теперь разрослась до приличных размеров. Бои закалили всех вас, но хотя в короткие минуты передышки вы и упражнялись, нынешняя выучка — лишь тень того, что делали все те жизни назад. С этой мыслью вы готовите легион к интенсивным учениям."
     }
     // context: legion_origin_training_event.create.m.Screens.push().Options.Text
     {
         en = "We'll be better prepared from now on."
-        ru = ""
+        ru = "Теперь мы будем лучше подготовлены."
     }
     // FILE: scripts\events\events\legends\scenario\lone_wolf\legend_lonewolf_companion_berserker_event.nut
     // context: legend_lonewolf_companion_berserker_event.create.m.Title
     {
         en = "Sole Survivor"
-        ru = ""
+        ru = "Единственный выживший"
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_36.png[/img]{You have been walking for what feels like forever now.\n\n The blizzard has begun to pick up and you move into the treeline for cover. It has been a long time since you have felt this cold and your body is fully aware of it. You spot black smoke through the tips of the trees and make your way towards it — with any luck the fire it came from is still burning or at least easy enough to rekindle.\n\n In a matter of speaking, the fire still is alive, in the sense that a few dozen huts, burning or collapsed, rise into view as you snap through the treeline on the other side. The settlement is somewhere between a crude camp and an established home where the occasional tent or ramshackle structure breaks up the more uniform and thoughtful huts.\n In the distance, you can hear fighting, and more alarmingly, screaming.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_36.png[/img]{Вы идёте уже, кажется, целую вечность.\n\n Метель усиливается, и вы укрываетесь под сенью деревьев. Вы давно не чувствовали такой стужи, и тело прекрасно это осознаёт. Сквозь верхушки деревьев вы замечаете чёрный дым и направляетесь к нему — если повезёт, огонь, из которого он поднимается, ещё горит или хотя бы его легко будет разжечь заново.\n\n В каком-то смысле огонь всё ещё жив: когда вы продираетесь сквозь деревья на другую сторону, взору открываются несколько десятков хижин — горящих или обрушившихся. Поселение — нечто среднее между грубым лагерем и обжитым жильём, где то и дело попадаются палатка или покосившаяся постройка среди более ровных и продуманных хижин.\n Вдали слышится бой, а что ещё тревожнее — крики.}"
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Options.Text
     {
         en = "{Someone needs our help! | It's worth a look at least... | Approach carefully...}"
-        ru = ""
+        ru = "{Кому-то нужна наша помощь! | По крайней мере, стоит взглянуть... | Подойти осторожно...}"
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Options.Text
     {
         en = "Rest and leave."
-        ru = ""
+        ru = "Отдых и уход."
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]{You wind your way through the sea of tents and huts to find a pile of corpses in the middle of what appears to be an area. The edges are clearly marked with large stones in an oval that is nearly twenty paces from the furthest edges. Two-dozen bodies burn on the pyre in the middle of the area, some melted away while others have been added more recently.\n\n You follow the screaming to find a lone fighter — a barely dressed and heavily bleeding mountain of a northman who is in the process of ripping a necrosavant's head in two by parting its upper and lower jaw away with their bare hands like a scribe would part a large tome with a stiff spine. You cannot tell if the screaming is from the berserker or the bloodsucker which is now clawing for freedom to no avail.\n A crack is heard and the vampire falls to the ground with its lower jaw lolling free. It hits the snow the pale skin turns to ash like a book soaked in heavy rain. Two more of it's kind emerge from a longhouse, as you draw your weapon with a hurried breath they both disappear back into the storm.\n\n Of the two of you, the berserker is the first to speak. %SPEECH_ON%My name is %dude%, and what you see around me is the last of my people...%SPEECH_OFF% You cast a gaze around, anticipating more will emerge from the huts. But no survivors present themselves aside from the remains on the still-burning pyre. %SPEECH_ON%I am hungry for revenge, outlander. And I think you are too.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]{Вы пробираетесь сквозь море палаток и хижин и находите груду трупов посреди того, что, похоже, служит площадью. Её края ясно размечены большими камнями, выложенными овалом, который от дальнего края до дальнего края тянется почти на двадцать шагов. Два десятка тел горят на погребальном костре в середине площадки: одни уже оплавились, другие добавлены совсем недавно.\n\n На крик вы выходите к одинокому бойцу — почти нагому, тяжело истекающему кровью северянину-исполину, который прямо сейчас разрывает голову некросаванта надвое, раздвигая голыми руками верхнюю и нижнюю челюсти, точно писец разделяет толстый том с тугим корешком. Вы не можете понять, кто кричит — берсерк или кровосос, который теперь тщетно пытается вырваться.\n Раздаётся хруст, и вампир падает на землю с отвисшей нижней челюстью. Едва коснувшись снега, бледная кожа обращается в пепел, словно книга, промокшая под сильным дождём. Из длинного дома показываются ещё двое его сородичей; вы торопливо втягиваете воздух и обнажаете оружие, но оба уже скрываются обратно в метели.\n\n Из вас двоих берсерк заговаривает первым. %SPEECH_ON%Меня зовут %dude%, и то, что ты видишь вокруг, — последнее, что осталось от моего народа...%SPEECH_OFF% Вы обводите взглядом округу, ожидая, что из хижин выйдут ещё. Но выживших нет — только останки на всё ещё горящем костре. %SPEECH_ON%Я жажду мести, чужеземец. И, кажется, ты тоже.%SPEECH_OFF%}"
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Options.Text
     {
         en = "{I haven't told you who I am yet... | What about me? | I'd be glad to have a fighter like you.}"
-        ru = ""
+        ru = "{Я ещё не сказал тебе, кто я... | А что насчёт меня? | Я был бы рад такому бойцу, как ты.}"
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Options.Text
     {
         en = "{Not interested. | You're too unpredictable for my tastes.}"
-        ru = ""
+        ru = "{Мне это не интересно. | Ты слишком непредсказуем на мой вкус.}"
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]{%dude% smiles.\n %SPEECH_ON%I know who you are — what you are...and your purpose. Few would've come to find me unless they wanted a fight or had something to prove.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]{%dude% улыбается.\n %SPEECH_ON%Я знаю, кто ты, что ты такое... и каков твой замысел. Немногие стали бы меня искать, если бы не хотели боя или не имели что доказать.%SPEECH_OFF%}"
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Options.Text
     {
         en = "{Good thing I'm not one of those bloodsuckers.}"
-        ru = ""
+        ru = "{Хорошо, что я не из этих кровососов.}"
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]{%dude% says nothing, but picks up a blunted hatchet and walks into the storm to pursue the two that got away."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]{%dude% ничего не отвечает, но поднимает затупленный топорик и уходит в метель вслед за теми двумя, что сбежали."
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Options.Text
     {
         en = "Hopefully it works out okay."
-        ru = ""
+        ru = "Надеюсь, всё обойдётся."
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]The noise will just draw more problems to this place. After a while of huddling in one of the many huts, the storm eventually passes, as so does the yelling."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]Этот шум лишь накличет на это место новые беды. Проведя какое-то время в одной из многочисленных хижин, вы дожидаетесь, пока метель наконец стихнет — как и крики."
     }
     // context: legend_lonewolf_companion_berserker_event.create.m.Screens.push().Options.Text
     {
         en = "Nothing good could've come of that."
-        ru = ""
+        ru = "Ничем хорошим это закончиться не могло."
     }
     // FILE: scripts\events\events\legends\scenario\lone_wolf\legend_lonewolf_companion_blacksmith_event.nut
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Title
     {
         en = "Last stand"
-        ru = ""
+        ru = "Последний рубеж"
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_30.png[/img]As you wander a common sight comes into view — an isolated gathering of homes with no name is in the process of being raided. Figures of all shapes and sizes dart from home to home, taking anything that isn't nailed down or fighting back. In the distance, a stockier figure dressed in a blacksmith's apron is holding their ground, cutting bandits down left, right and center.\n However, they show signs of beginning to slow down."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_30.png[/img]Блуждая по округе, вы натыкаетесь на привычное зрелище: одинокое безымянное поселение как раз грабят. Фигуры всех форм и размеров перебегают от дома к дому, унося всё, что не приколочено и не даёт сдачи. Вдали коренастый человек в кузнечном фартуке держит оборону, рубя разбойников направо и налево.\n Однако заметно, что он уже начинает выдыхаться."
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().Options.Text
     {
         en = "Loot the houses while you have the chance!"
-        ru = ""
+        ru = "Грабьте дома, пока есть возможность!"
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().Options.Text
     {
         en = "Ignore the homes, form a pointed formation to drive a wedge through to the blacksmith."
-        ru = ""
+        ru = "Забудьте про дома: постройтесь остриём и клином пробивайтесь к кузнецу."
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().Options.Text
     {
         en = "Another normal day — let's get out of here."
-        ru = ""
+        ru = "Ещё один обычный день — убираемся отсюда."
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_132.png[/img]You order the company to fan out and search all the houses that are not currently on fire. Everyone picks a direction and the lesser equipped looters either run or don't put up much of a fight. You enter through the doorway and find what remains of a small family huddled in the corner, covered in blood, you cannot tell if it is their own or perhaps that of somebody they once knew.\n\n You drag your arm across a table and shovel everything into a nearby grain sack. You don't know what you got — but the jingling inside pleases you.\n\n Outside the bedlam has receded — the once proud blacksmith now lies face first in a puddle of mud and blood, a small blade lodged between their ribs from behind. You peer closer and see their sword is absent from their hands. Pity. The smell of ash, cinder and fire fills your nose as two wild dogs pick at the carcass of a child.\n\n Everyone is back from the raid with no marks on them at all. They have already poured a pile of loot onto the ground and have begun to count through the equipment, food and coin into more orderly piles. You look back towards the village and everything has gone quiet. A few survivors try to scrape back together what they can as you spot a small gathering of undead slowly shambling from beyond a nearby hill towards the village — drawn by the screaming and smoke."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_132.png[/img]Вы приказываете компании рассыпаться и обыскать все дома, которые ещё не горят. Каждый выбирает направление, а хуже вооружённые мародёры либо бегут, либо почти не оказывают сопротивления. Вы входите в дверной проём и находите в углу то, что осталось от небольшой семьи, перепачканной кровью; не понять, своя она или, быть может, того, кого они когда-то знали.\n\n Вы проводите рукой по столу и сгребаете всё в ближайший мешок для зерна. Вы не знаете, что вам досталось, но звон внутри радует слух.\n\n Снаружи суматоха стихла — некогда гордый кузнец теперь лежит ничком в луже грязи и крови, а между его рёбер сзади застрял небольшой клинок. Вы присматриваетесь и видите, что меча в его руках нет. Жаль. Нос наполняет запах пепла, углей и гари, пока две дикие собаки обгладывают труп ребёнка.\n\n Все возвращаются с налёта без единой царапины. Они уже свалили добычу в кучу на землю и начали раскладывать снаряжение, еду и монеты в более аккуратные стопки. Вы оглядываетесь на деревню — там всё стихло. Несколько выживших пытаются сколотить заново хоть что-то, а вы замечаете небольшую толпу нежити, которая медленно, шатаясь, спускается к деревне из-за соседнего холма, привлечённая криками и дымом."
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().Options.Text
     {
         en = "We should get out of here."
-        ru = ""
+        ru = "Нам стоит убраться отсюда."
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_50.png[/img]The company staggers into formation behind you to resemble a crude speartip, with you at the tip. You begin a slow but determined forward march, someone in the rear throws a spear as if to herald your advance, which remarkably finds a mark in one of the braver looters standing before you. Many nearby scavengers begin to hurriedly disperse, perhaps mistaking you for a noble patrol coming to restore order.\n\n Another looter throws himself at you, who you neatly sidestep and stab him in the back with your sword. The beleaguered blacksmith is in sight, curved sword slashing down on attackers as they come within reach. The remaining looters panic and flee as your company finally cuts through to the blacksmith, who has collapsed from exhaustion.\n What remains of the militia cheer or grumble as the last of the looters turn tail and run."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_50.png[/img]Компания неуклюже строится позади вас, образуя грубое острие копья, во главе которого стоите вы. Вы начинаете медленное, но решительное наступление; кто-то сзади бросает копьё, словно возвещая ваше продвижение, и оно, как ни удивительно, попадает в одного из самых смелых мародёров, стоявших перед вами. Многие окрестные стервятники поспешно разбегаются — возможно, принимая вас за дворянский дозор, явившийся восстановить порядок.\n\n Ещё один мародёр бросается на вас; вы ловко отступаете в сторону и вонзаете ему в спину меч. Впереди уже виден измученный кузнец, чей изогнутый меч обрушивается на нападающих, едва те оказываются в пределах досягаемости. Оставшиеся мародёры впадают в панику и бегут, когда ваша компания наконец пробивается к кузнецу, рухнувшему от изнеможения.\n Остатки ополчения ликуют или ворчат, а последние мародёры разворачиваются и пускаются наутёк."
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().Options.Text
     {
         en = "We can introduce ourselves when they wake up."
-        ru = ""
+        ru = "Мы представимся, когда он придёт в себя."
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "%name% specialized in forging exotic weapons for nobility — however their fighting style and skill tells you there is more to them than initially meets the eye, even if they don't want to talk about it."
-        ru = ""
+        ru = "%name% специализировался на ковке диковинного оружия для знати, но его манера боя и мастерство говорят о том, что в нём сокрыто больше, чем кажется на первый взгляд, — даже если он не хочет об этом говорить."
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_94.png[/img]I'm not waiting around for this. It isn't our problem."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_94.png[/img]Я не собираюсь здесь торчать. Это не наша забота."
     }
     // context: legend_lonewolf_companion_blacksmith_event.create.m.Screens.push().Options.Text
     {
         en = "Life goes on."
-        ru = ""
+        ru = "Жизнь продолжается."
     }
     // FILE: scripts\events\events\legends\scenario\lone_wolf\legend_lonewolf_companion_caravan_event.nut
     // context: legend_lonewolf_companion_caravan_event.create.m.Title
     {
         en = "Encircled"
-        ru = ""
+        ru = "В окружении"
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_60.png[/img]As you travel along the road, the narrow, meandering path breaks way into a crossroads where three large wagons are circled around a huge oak tree. It's a peaceful scene, right until a rock appears in the air from the treeline at unnatural speed and deflects off your helmet with a dull ping. As you reel, dazed from the impact, a naked man covered in leaves, mud and filth breaks from the treeline flanked by a half dozen similar fighters — all screaming at the top of their lungs. \n Gagging from the smell of unwashed flesh, you drive your weapon down into a wildwoman's torso, pinning her to the floor as she jabbers incessantly. Another comes at you only to be cut to pieces by the rest of the company who rally to your side.\n\n In the distance a group of merchants are standing atop their wagons, firing crossbow bolts into shrieking wildmen while what remains of the caravan guards attempt to claw some space back from the melee throng. Amid the chaos you spot a tailor hiding under a wagon, bravely stabbing a crude-wooden spear at several wildmen who are trying to pull them out from underneath the safety of the cart."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_60.png[/img]Пока вы идёте по дороге, узкая извилистая тропа выводит к перекрёстку, где три большие повозки стоят кругом вокруг огромного дуба. Идиллия длится ровно до того мига, как из-за деревьев с неестественной скоростью вылетает камень и с глухим звоном отскакивает от вашего шлема. Пока вы пошатываетесь, оглушённый ударом, из лесополосы вырывается голый мужчина, покрытый листьями, грязью и отбросами, а следом — полдюжины таких же бойцов, все орут во всю глотку. \nДавясь от запаха немытых тел, вы вгоняете оружие в живот дикарки и пригвождаете её к земле, пока она без умолку бормочет. Другой бросается на вас, но его тут же разрубают на куски остальные бойцы компании, подоспевшие к вам на помощь.\n\n В отдалении группа купцов стоит на своих повозках и посылает арбалетные болты в визжащих дикарей, а уцелевшие охранники каравана пытаются отвоевать хоть пядь пространства у напирающей толпы. В этом хаосе вы замечаете портного, спрятавшегося под повозкой: он храбро тычет грубым деревянным копьём в нескольких дикарей, которые пытаются вытащить его из-под защиты телеги."
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().Options.Text
     {
         en = "Circle around! Take what you can!"
-        ru = ""
+        ru = "Обходите кругом! Берите, что сможете!"
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().Options.Text
     {
         en = "Push through to the carts!"
-        ru = ""
+        ru = "Пробивайтесь к телегам!"
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().Options.Text
     {
         en = "Retreat, this isn't our fight!"
-        ru = ""
+        ru = "Отступаем, это не наша битва!"
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_98.png[/img]The company gets into a tight formation — so tight that you can feel yourself being pushed and hemmed in as you all move in a single effort around the battlefield to one of the stricken carts. A filthy wildman perches in the back, rubbing the fine silks and linen between his grubby fingertips, shortly before %randombrother% pulls them by the ankles off the cart and stamps them down until he stops moving. The cart has several sealed crates and lockboxes, of which the company is only able to take a few of before attracting attention from the wildmen again.\n\n A few wildmen begin to make noise in your direction as %companyname% backs up slowly while hauling the lighter chests away with whatever free hands they have. As you make distance, the wildmen lose interest again and return back to the caravan. Screams are heard but the melee is hard to distinguish as you move away. The company survived with a few wounds, dented helmets and rock-induced headaches to show for it.\n\n The company gathers as you crack open the first chest..."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_98.png[/img]Компания смыкается в плотный строй — настолько плотный, что вы чувствуете, как вас толкают и теснят, пока все вы одним слаженным рывком движетесь по краю поля боя к одной из пострадавших телег. На задке примостился грязный дикарь и перетирает тонкий шёлк и полотно своими заскорузлыми пальцами — но вскоре %randombrother% стаскивает его за лодыжки с телеги и топчет, пока тот не затихает. В телеге несколько запечатанных ящиков и сундуков с замками, но компания успевает ухватить лишь часть, прежде чем снова привлекает внимание дикарей.\n\n Несколько дикарей начинают шуметь в вашу сторону, пока %companyname% медленно отступает, утаскивая сундуки поблегче свободными руками. Стоит вам отойти подальше, и дикари снова теряют интерес, возвращаясь к каравану. Слышны крики, но разобрать, что творится в свалке, уже трудно. Компания выжила, а в доказательство у неё остались лишь пара ран, помятые шлемы и головная боль от камней.\n\n Компания собирается вокруг вас, пока вы взламываете первый сундук..."
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().Options.Text
     {
         en = "Not a bad haul..."
-        ru = ""
+        ru = "Неплохая добыча..."
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_86.png[/img]{You order to push through into the wildmen — but instead of the gradual, steady advance you had planned, %companyname% breaks into a running sprint, weapons held high in the air to make clear their intentions. Perhaps they didn't hear you, or perhaps they felt it best to match the aggression of their opponents. %randombrother% buries their weapon in the back of a distracted wildman while another kicks a wildwoman towards you, who you skewer to the ground while the rest of the company join in. An errant club flies through the air and a cry of pain is heard as Wildmen swarm %randombrother% while they are on the ground — beating and kicking them as the rest of the company attack the mob from behind.\n\n You turn just in time to avoid a rock to the back of the head. The wildman who missed their chance is hit so hard by you that, just for a moment, you question if you had hit anything at all — then you see the ruin of a man sprawled down at your feet.\n The rocks are coming faster now, like a hailstorm that is hammering every shield, helmet and inch of the ground around %companyname% is showered with projectiles.\n\n They fall.\n\n And fall.\n\n And fall.\n\n Then all at once — the onslaught stops. Most of the wildmen are gone, the more injured of the horde left for dead with gaping wounds across their naked bodies. You spy the carts and see everything has been taken from them, like an ocean tide the lunatics of nature came and swept away everything not heavy enough for two men or fewer to carry. %randombrother% gets up, but has seen better days as they smile at you with bloody teeth.\n\n The merchant under the cart is as surprised as you are — and pleads to stay with you for a little while longer.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_86.png[/img]{Вы приказываете пробиваться к дикарям, но вместо размеренного, неспешного наступления, которое задумали, %companyname% срывается в бег, вскинув оружие высоко над головой, чтобы ясно обозначить свои намерения. То ли вас не расслышали, то ли решили, что лучше сравняться с врагом в ярости. %randombrother% вонзает оружие в спину замешкавшегося дикаря, кто-то из ваших пинает дикарку в вашу сторону, и вы пригвождаете её к земле, а остальные подхватывают атаку. В воздухе пролетает отбитая дубина, и раздаётся крик боли: дикари набрасываются на %randombrother%, поваленного на землю, и молотят его ногами, пока остальные бойцы компании нападают на толпу сзади.\n\n Вы оборачиваетесь как раз вовремя, чтобы уклониться от камня в затылок. Дикарь, упустивший свой шанс, получает от вас такой удар, что на миг вы сомневаетесь, попали ли вообще хоть во что-то, — а потом видите распростёртые у ног останки человека.\n Камни летят всё быстрее, словно град, барабанящий по каждому щиту и шлему, и каждый вершок земли вокруг %companyname% осыпает снарядами.\n\n Они падают.\n\n И падают.\n\n И падают.\n\n А потом разом — натиск прекращается. Большинство дикарей исчезло; самые израненные из орды брошены умирать с зияющими ранами на голых телах. Вы смотрите на телеги и видите, что с них взяли всё: словно морской прилив, безумцы природы налетели и унесли всё, что не было слишком тяжёлым для двоих или даже одного. %randombrother% поднимается, но вид у него хуже некуда, и он улыбается вам окровавленными зубами.\n\n Купец под телегой удивлён не меньше вашего и умоляет позволить ему остаться с вами ещё ненадолго.}"
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().Options.Text
     {
         en = "After all that, they can't be that bad of a fighter."
-        ru = ""
+        ru = "После всего этого он не так уж плох в бою."
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "%name% has been hardened by an experience few of %their% ilk live through — a roadside ambush. While they are unlikely to survive, a little help from %companyname% changed that."
-        ru = ""
+        ru = "%name% закалился в засаде на дороге — испытании, которое переживают немногие его собратья. Шансов выжить у него было мало, но небольшая помощь от %companyname% всё изменила."
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_36.png[/img]This battle has been long since lost, and you aren't willing to dirty your hands in matters like these."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_36.png[/img]Этот бой давно проигран, и вы не желаете марать руки в таких делах."
     }
     // context: legend_lonewolf_companion_caravan_event.create.m.Screens.push().Options.Text
     {
         en = "These things happen..."
-        ru = ""
+        ru = "Всякое бывает..."
     }
     // FILE: scripts\events\events\legends\scenario\lone_wolf\legend_lonewolf_companion_melee_event.nut
     // context: legend_lonewolf_companion_melee_event.create.m.Title
     {
         en = "Like minds and simple hearts"
-        ru = ""
+        ru = "Родственные души и простые сердца"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_36.png[/img]{A figure comes into sight, sitting on a low rock and carefully sharpening their weapon and patching any holes in their armour. Strangely enough, they speak first.%SPEECH_ON%I'm %recruit%, and there's talk across the land of you runnin' around looking to prove 'urself%SPEECH_OFF%Your hand steadily crawls towards your weapon but the stranger takes note of this.%SPEECH_ON%No — not like that. In fact, I'm interested in joining. The arenas in the south only have so many things to kill and the north can be...somewhat empty at times.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_36.png[/img]{В поле зрения появляется фигура: незнакомец сидит на низком камне, старательно точит оружие и латает дыры в доспехе. Как ни странно, он заговаривает первым.%SPEECH_ON%Я — %recruit%, и по всей земле болтают, будто вы рыщете повсюду, желая доказать, чего стоите.%SPEECH_OFF%Ваша рука медленно тянется к оружию, но незнакомец это замечает.%SPEECH_ON%Нет, не в том смысле. Наоборот, я хотел бы присоединиться. На южных аренах есть предел тому, кого можно убить, а на севере порой бывает... пустовато.%SPEECH_OFF%}"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Options.Text
     {
         en = "{Show me your swingin' arm. | How good is your swing? | Try to hit me.}"
-        ru = ""
+        ru = "{Покажи, как ты машешь. | Насколько хорош твой удар? | Попробуй меня ударить.}"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Options.Text
     {
         en = "{Can you hold a shield? | How well can you block? | Ever been in a shieldwall?}"
-        ru = ""
+        ru = "{Умеешь держать щит? | Как хорошо ты блокируешь? | Стоял когда-нибудь в стене щитов?}"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Options.Text
     {
         en = "{You don't seem very remarkable to me... | You don't stand out to me... | You seem rather ordinary...}"
-        ru = ""
+        ru = "{Ты не кажешься мне чем-то выдающимся... | Ты ничем не выделяешься... | Ты выглядишь довольно заурядно...}"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]{%recruit% smiles and picks up their weapon. At first their attacks are random and clumsy but gradually pick up in speed and precision as they probe the weak points of your defence. You deflect an incoming thrust only to be kicked in the shin and subsequently punched in the face by a fist tightly gripped around the handle of their weapon.%SPEECH_ON%You should look down more, friend. You keep your eyes up high and around my shoulders but you reacted far too slowly to all those low hits I tried to get in on you.%SPEECH_OFF%You brush the blood from around your nose. Your eyes water a little but you managed to regain your composure.%SPEECH_ON%Fine, you're in.%SPEECH_OFF%}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]{%recruit% улыбается и поднимает своё оружие. Поначалу удары случайны и неуклюжи, но постепенно набирают скорость и точность, выискивая слабые места в вашей защите. Вы отбиваете выпад, но тут же получаете пинок по голени, а следом — удар в лицо кулаком, крепко сжимающим рукоять оружия.%SPEECH_ON%Смотри больше вниз, друг. Ты держишь взгляд высоко, на уровне моих плеч, но слишком медленно реагируешь на все те низкие удары, что я пытался тебе нанести.%SPEECH_OFF%Вы стираете кровь с носа. Глаза немного слезятся, но вам удаётся взять себя в руки.%SPEECH_ON%Ладно, ты принят.%SPEECH_OFF%}"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Options.Text
     {
         en = "{More killing power is always a good thing... | A good arm will get you far in this business. | Now for the real thing...}"
-        ru = ""
+        ru = "{Больше силы для убийства — всегда неплохо... | С хорошей рукой ты далеко пойдёшь в этом деле. | А теперь — настоящее испытание...}"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]{%recruit% brings their weapon to bare and nods to indicate they are ready to be tested — you start to play with them at first, little, lazily stabs and swinging to see if they flinch, but every attack you make is met by their defence.\n After a few more blows a sense of self doubt begins to set in. You gradually try harder and harder to make your weapon connect with anything but their own blade, eventually resorting to elaborate feints and chambers to try and land any hit worthy of merit.\n\n You begin to tire and the recruit speaks up again. %SPEECH_ON%Done?%SPEECH_OFF% You take a long inhale %SPEECH_ON%Done. Fall in line.%SPEECH_OFF% %recruit% gleefully packs their bags and waits for your orders.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]{%recruit% обнажает оружие и кивает, показывая, что готов к проверке. Поначалу вы играете с ним: наносите лёгкие, ленивые уколы и замахи, проверяя, дрогнет ли он, но каждую вашу атаку встречает его защита.\n После ещё нескольких выпадов в вас начинает закрадываться сомнение. Вы постепенно бьётесь всё упорнее, пытаясь задеть хоть что-то, кроме его клинка, и в конце концов пускаете в ход замысловатые обманные движения и уловки, лишь бы нанести хоть сколько-нибудь достойный удар.\n\n Вы начинаете уставать, и новичок заговаривает снова. %SPEECH_ON%Закончили?%SPEECH_OFF% Вы делаете долгий вдох. %SPEECH_ON%Закончили. В строй.%SPEECH_OFF% %recruit% радостно собирает свои пожитки и ждёт ваших приказов.}"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Options.Text
     {
         en = "{Fighting in the front is never easy. | At least you can take a few hits. | The real thing will be much different.}"
-        ru = ""
+        ru = "{Сражаться в первых рядах никогда не легко. | По крайней мере, ты выдержишь пару ударов. | Настоящее дело будет совсем иным.}"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]%recruit% shrugs. %SPEECH_ON%Truth be told, I'm new to all of this. My old master died a few months ago and {he | she} left everything to me — I've been lookin' to fill their boots but so far i'm struggling to keep up with all the tournaments and areas.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]%recruit% пожимает плечами. %SPEECH_ON%Честно говоря, я во всём этом новичок. Мой старый наставник умер несколько месяцев назад, и {он | она} оставляет всё мне — я всё пытаюсь занять его место, но пока с трудом поспеваю за всеми турнирами и аренами.%SPEECH_OFF%"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Options.Text
     {
         en = "{Worth a tryout I guess. | You can improve. | We'll make a master out of you yet...}"
-        ru = ""
+        ru = "{Думаю, стоит попробовать. | Ты можешь стать лучше. | Мы ещё сделаем из тебя мастера...}"
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]The figure goes back to whatever it is they were doing before as you pass."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]Фигура возвращается к своему прежнему занятию, пока вы проходите мимо."
     }
     // context: legend_lonewolf_companion_melee_event.create.m.Screens.push().Options.Text
     {
         en = "I'm not recruiting everyone from here to the coast."
-        ru = ""
+        ru = "Я не набираю всех подряд отсюда до самого побережья."
     }
     // FILE: scripts\events\events\legends\scenario\lone_wolf\legend_lonewolf_companion_ranged_event.nut
     // context: legend_lonewolf_companion_ranged_event.create.m.Screens.push().Options.Text
     {
         en = "{How good is your aim? | How accurate are you?}"
-        ru = ""
+        ru = "{Насколько хорош твой прицел? | Насколько ты меток?}"
     }
     // context: legend_lonewolf_companion_ranged_event.create.m.Screens.push().Options.Text
     {
         en = "{Can you dodge an arrow? | How well do you do under pressure?}"
-        ru = ""
+        ru = "{Умеешь уклоняться от стрел? | Как ты держишься под давлением?}"
     }
     // context: legend_lonewolf_companion_ranged_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]{%recruit% picks up their crossbow and loads a bolt. You place 3 bottles in a line on a nearby stone wall. They take aim as soon as you are clear and shoot the bottom out of one of the bottles. As they reload, they don't dare take their eye of their second target - effectively reloading blind.\n\n The next shot is a snap shot that grazes the second bottle, which causes it to tumble and smash from the top of the wall. %recruit% curses under their breath and this time reloads their weapon while looking down, quickly placing a new bolt into the groove.\n The third shot perfectly crowns the bottle neck and leaves the belly standing on the wall like a crow perches on a railing. The fourth bolt smashes directly through the middle of what remains a second or two later.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]{%recruit% берёт арбалет и заряжает болт. Вы ставите 3 бутылки в ряд на ближайшей каменной стене. Едва вы отходите в сторону, он прицеливается и сносит дно у одной из бутылок. Перезаряжаясь, он не осмеливается оторвать взгляд от второй цели — по сути, заряжает вслепую.\n\n Следующий выстрел получается наспех: болт задевает вторую бутылку, та шатается и разбивается, падая со стены. %recruit% тихо ругается и на этот раз перезаряжает оружие, глядя вниз, быстро вкладывая новый болт в желоб.\n Третий выстрел идеально сносит горлышко бутылки, оставляя её тулово стоять на стене, словно ворона на перилах. Четвёртый болт секундой-другой позже вдребезги пробивает то, что от неё осталось.}"
     }
     // context: legend_lonewolf_companion_ranged_event.create.m.Screens.push().Options.Text
     {
         en = "{A good shot, mostly. | A good shot but lacking awareness. | Now we'll all be safe when the bottles invade.}"
-        ru = ""
+        ru = "{Хороший выстрел, в целом. | Хороший выстрел, но не хватает внимательности. | Теперь нам не страшно, когда бутылки пойдут на нас войной.}"
     }
     // context: legend_lonewolf_companion_ranged_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]{%recruit% hands you their bow, then walks several paces away from you until you are both a good distance apart. You ready the bow and let loose an arrow that would hit, but is a bit wide off the mark. %recruit% does not flinch.\n\nYou ready another arrow, this time aiming for center mass. Despite the speed of the projectile, your target casually steps to one side as so the arrow barely brushes off their shoulder.\n\nFrustrated, you notch another arrow and aim for the head. As you release, your target does not move as they did before. Instead the arrow brushes past their left ear and they remain unflinching. Their voice echos across the distance between the two of you. %SPEECH_ON%You had me worried there - I thought you were really trying to hit me for a moment!%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]{%recruit% протягивает вам свой лук и отходит на несколько шагов, так что между вами теперь приличное расстояние. Вы натягиваете лук и пускаете стрелу, которая должна была попасть, но уходит немного в сторону. %recruit% даже не вздрагивает.\n\nВы готовите вторую стрелу и целитесь в центр корпуса. Несмотря на скорость выстрела, ваша мишень небрежно отступает в сторону, так что стрела лишь едва задевает его плечо.\n\nВ раздражении вы накладываете ещё одну стрелу и целитесь в голову. Когда вы отпускаете тетиву, мишень не двигается, как прежде. Стрела проносится мимо его левого уха, а он и не думает вздрагивать. Его голос доносится с расстояния между вами. %SPEECH_ON%А вы меня напугали — на миг я решил, что вы и впрямь хотите в меня попасть!%SPEECH_OFF%"
     }
     // context: legend_lonewolf_companion_ranged_event.create.m.Screens.push().Options.Text
     {
         en = "{Get in line. | It was the wind. | I'd like to see how they fare against more than one arrow.}"
-        ru = ""
+        ru = "{В строй. | Это был ветер. | Хотел бы я посмотреть, как он справится с несколькими стрелами.}"
     }
     // context: legend_lonewolf_companion_ranged_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_76.png[/img]{%SPEECH_ON%I like to take my time with my shots - let me show you...%SPEECH_OFF%%recruit% brings their weapon up and finds a suitable target. They aim.\n\nAnd aim.\n\nAnd aim.\n\nYou stay silent, wondering if this is part of some elaborate act, but after some more moments in passing %recruit% looses their shot well past what you thought they were aiming for and into a bush\n\nYou both hear a distant thud as %recruit% calmly walks in the direction of the noise and the bolt.\n After clearing the brush, you see a small deer that has their projectile lodged firmly into their eye socket. Killing it near instantly.%SPEECH_ON%I've been huntin' that deer all day. Finally got the bastard.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_76.png[/img]{%SPEECH_ON%Я люблю не торопиться с выстрелами — дайте я вам покажу...%SPEECH_OFF%%recruit% вскидывает оружие и высматривает подходящую мишень. Целится.\n\nИ целится.\n\nИ целится.\n\nВы молчите, гадая, не часть ли это какого-то замысловатого представления, но спустя ещё несколько мгновений %recruit% спускает тетиву куда дальше того, во что, как вам казалось, он целился, — прямо в кусты.\n\nОба слышат глухой удар вдалеке, и %recruit% спокойно идёт на звук, к болту.\n Раздвинув ветви, вы видите маленького оленя, которому болт прочно засел в глазнице. Он погиб почти мгновенно.%SPEECH_ON%Я весь день охотился за этим оленем. Наконец-то достал ублюдка.%SPEECH_OFF%"
     }
     // context: legend_lonewolf_companion_ranged_event.create.m.Screens.push().Options.Text
     {
         en = "{Well, you hit it at least... | I hope they don't take as long to piss. | Deadly. You almost killed it from boredom.}"
-        ru = ""
+        ru = "{Ну, хотя бы попал... | Надеюсь, он не будет так долго справлять нужду. | Смертельно. Ты чуть не убил его от скуки.}"
     }
     // FILE: scripts\events\events\legends\scenario\mage_legend_mage_intro_event.nut
     // context: mage_legend_mage_intro_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_24.png[/img]The omens were in the stew, those giblets were roiling in the bubbles the way only a bad omen can. You tried to tell the farmers that the spirits had demanded a sacrifice, if only to reduce how many mouths there were to feed, but in the end they all blamed you when the crops failed. It is not your fault the gods are angry, there are bigger things at play here than your admidetly poor rain dancing, some daft fool has gone and poked their nose in that old deep magic. The wheel has turned, the cycles are in motion, there will be a lot more trouble in the world before the stars bode well again. In the meantime you might need to keep moving, you might not have a whole village bringing you sweet meat, but you made it out with enough coppers to at least find some apprentices to chop the wood and make tea"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_24.png[/img]Знамения были в похлёбке: те потроха бурлили среди пузырьков так, как бурлить может лишь дурное предзнаменование. Вы пытались втолковать крестьянам, что духи требуют жертвы — хотя бы ради того, чтобы стало меньше ртов, — но в конце концов, когда урожай погиб, винить стали вас. Не ваша вина, что боги гневаются: здесь замешано нечто большее, чем ваш, признаться, никудышный танец дождя. Какой-то глупец сунул нос в ту древнюю глубокую магию. Колесо повернулось, циклы пришли в движение, и в мире будет ещё много бед, прежде чем звёзды снова станут сулить добро. А пока вам, возможно, придётся и дальше двигаться: целой деревни, что приносила бы вам нежное мясо, у вас больше нет, но вы выбрались оттуда с достаточным количеством медяков, чтобы хотя бы найти подмастерьев, которые будут колоть дрова и заваривать чай."
     }
     // context: mage_legend_mage_intro_event.onPrepare.m.Title
     {
         en = "Legend Mage"
-        ru = ""
+        ru = "Легендарный маг"
     }
     // FILE: scripts\events\events\legends\scenario\necromancers\legend_anatomist_studies_puppet_event.nut
     // context: legend_anatomist_studies_puppet_event.create.m.Title
     {
         en = "Too Curious..."
-        ru = ""
+        ru = "Слишком любопытно..."
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_05.png[/img]As you check in on your supplies, you overhear a commotion — someone is arguing loudly but receiving no response. Fearing the worst, you hurry to investigate and find %anatomist% and %puppet% in a one-sided standoff. The anatomist is circling the thrall with great interest, making notes within notes to a small stained ledger. %puppet% seems completely unamused, lolling %their_puppet% jaw and only briefly tracking %their_puppet% observer when %they_anatomist% moves slightly too fast and comes across more as prey.%SPEECH_ON%Can you PLEASE just stay still? If only for a moment!?%SPEECH_OFF%%They_anatomist% frustratingly turns and circles counter-clockwise, stopping to see you.%SPEECH_ON%I have never been able to get this close to something like this before! At least not... well...%SPEECH_OFF%You get the strong impression a request is about to follow.%SPEECH_ON%I just need to do a little examination. Just something very small to prove a theory of mine.%SPEECH_OFF%%They_anatomist% subsequently trails off. Another thought has crossed %their_anatomist% mind. %Their_anatomist% eyes light up as %puppet% tracks a bird.%SPEECH_ON%You could let me... you know... 'examine' it further. It won't survive of course — but it is already dead, no?%SPEECH_OFF% "
-        ru = ""
+        ru = "[img]gfx/ui/events/event_05.png[/img]Проверяя припасы, вы слышите переполох: кто-то громко спорит, но не получает ответа. Опасаясь худшего, вы спешите выяснить, в чём дело, и застаёте %anatomist% и %puppet% в одностороннем противостоянии. Анатом кружит вокруг прислужника с огромным интересом, делая пометки на пометках в маленькой заляпанной книжице. %puppet%, похоже, совершенно не забавляется: он безвольно разевает челюсть и лишь на миг следит взглядом за наблюдателем, когда тот движется чуть слишком резко и начинает походить скорее на добычу.%SPEECH_ON%Можно вас ПОЖАЛУЙСТА... просто постоять смирно? Хоть мгновение!?%SPEECH_OFF%С досадой развернувшись, анатом обходит его против часовой стрелки и наконец замечает вас.%SPEECH_ON%Мне ещё ни разу не удавалось подобраться так близко к чему-то подобному! По крайней мере, не... ну...%SPEECH_OFF%Вы отчётливо понимаете, что сейчас последует просьба.%SPEECH_ON%Мне нужно лишь немного его осмотреть. Совсем чуть-чуть, чтобы доказать одну мою теорию.%SPEECH_OFF%Анатом постепенно умолкает. В его голову пришла новая мысль. Его глаза загораются, когда %puppet% провожает взглядом птицу.%SPEECH_ON%Вы могли бы позволить мне... знаете... 'осмотреть' его дальше. Он, конечно, не выживет — но он ведь уже мёртв, разве нет?%SPEECH_OFF% "
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "You can look, but best not touch."
-        ru = ""
+        ru = "Смотреть можно, но лучше не трогать."
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "I'm not sacrificing a thrall. Go ahead and touch but don't blame me if you get hurt."
-        ru = ""
+        ru = "Я не стану жертвовать прислужником. Можете трогать, но не пеняйте на меня, если пострадаете."
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "Do whatever you want with it. Kill it — take it apart."
-        ru = ""
+        ru = "Делайте с ним что хотите. Убейте его — разберите на части."
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_63.png[/img]Dejected, %anatomist% brings to bear a second, larger, heavier book. Pulling up a chair, %they_anatomist% makes great pains in sketching out the form of %puppet%, including noting down pre and post damage to their condition. The frenzied scribbling lasts an hour and %anatomist% never gets within a few feet of %puppet%. %They_anatomist% ends %their_anatomist% frenzied state with numerous angry question marks over some of their larger notes. %SPEECH_ON%That'll have to do.%SPEECH_OFF%"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_63.png[/img]Удручённый, %anatomist% достаёт вторую, более крупную и тяжёлую книгу. Подтащив стул, он с величайшим тщанием зарисовывает облик %puppet%, отмечая в том числе повреждения до и после того, как они были нанесены. Неистовые каракули продолжаются целый час, и %anatomist% всё это время не подходит к %puppet% ближе, чем на пару шагов. Свой безумный порыв анатом завершает множеством сердитых вопросительных знаков на полях крупных заметок. %SPEECH_ON%Сойдёт и так.%SPEECH_OFF%"
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "Curiosity sated."
-        ru = ""
+        ru = "Любопытство утолено."
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Studied a living cadaver"
-        ru = ""
+        ru = "Изучил живой труп"
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_19.png[/img]%anatomist% begins at once — clearly well prepared for this situation. %They_anatomist% begins with poking and prodding %puppet% with a cane. Methodically testing the reaction times and effects of the stick on the cadaver. Nothing much happens as the corpse simply daydreams the punishment away.\n\nA new tool comes out, this one with a pronounced point. The anatomist stabs into the shoulder of %puppet%, provoking a mild response but nothing more. Suddenly, something catches %their_anatomist% eye between changing tools. Something you didn't notice. %They_anatomist% moves towards %puppet% and casts an eye down %their_puppet% lolling jaw. %SPEECH_ON%I think... I think I see something!%SPEECH_OFF% Before you can intercede, %anatomist% sticks a finger down the throat of %puppet%. Suddenly there is screaming. Blood — with a slow, gentle crunching sound from %puppet%.\n%anatomist% quickly bandages %their_anatomist% finger and douses it with a foul smelling liquid. But between gasps and gritted curses quickly commits what %they_anatomist% saw to parchment."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_19.png[/img]%anatomist% приступает немедленно — очевидно, он основательно подготовился к такому случаю. Он начинает с того, что тычет и толкает %puppet% тростью, методично проверяя скорость реакции и действие палки на труп. Ничего особенного не происходит: мертвец лишь отрешённо отмахивается от наказания.\n\nПоявляется новый инструмент, на этот раз с заметно выраженным остриём. Анатом вонзает его в плечо %puppet%, вызывая слабую реакцию, и не более того. Внезапно между сменой инструментов его взгляд что-то привлекает. То, чего не заметили вы. Он подходит к %puppet% и заглядывает в его безвольно отвисшую челюсть. %SPEECH_ON%Кажется... кажется, я что-то вижу!%SPEECH_OFF% Прежде чем вы успеваете вмешаться, %anatomist% засовывает палец в горло %puppet%. Внезапно раздаётся крик. Кровь — и медленный, мягкий хруст, доносящийся от %puppet%.\n%anatomist% торопливо перевязывает палец и обливает его зловонной жидкостью. Но между вздохами и процеженными ругательствами он быстро заносит на пергамент то, что увидел."
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "Have you had enough now?"
-        ru = ""
+        ru = "Теперь с вас хватит?"
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Lost a finger in search of knowledge"
-        ru = ""
+        ru = "Потерял палец в поисках знаний"
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_15.png[/img]%anatomist% begins at once — clearly well prepared for this situation. %They_anatomist% begins with poking and prodding %puppet% with a cane. Methodically testing the reaction times and effects of the stick on the cadaver. Nothing much happens as the corpse simply daydreams the punishment away.\n\nA new tool comes out, this one with a pronounced point. The anatomist stabs into the shoulder of %puppet%, provoking a mild response but nothing more. Suddenly, something catches %their_anatomist% eye between changing tools. Something you didn't notice. %They_anatomist% moves towards %puppet% and casts an eye down %their_puppet% lolling jaw. %SPEECH_ON%I think... I think I see something!%SPEECH_OFF% Before you can intercede, %anatomist% sticks a finger down the throat of %puppet%. Initially, the puppet seems to resist, but eventually calms down and stares in response with pallid eyes. The anatomist withdraws %their_anatomist% fingers, producing a black mucus dripping from the ends. %They_anatomist% quickly bottles the substance and keenly observes it outside under the sun. %They_anatomist% stays transfixed as a cat by a bird — occasionally tapping the vial for any reaction and making frantic, yet methodical notes."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_15.png[/img]%anatomist% приступает немедленно — очевидно, он основательно подготовился к такому случаю. Он начинает с того, что тычет и толкает %puppet% тростью, методично проверяя скорость реакции и действие палки на труп. Ничего особенного не происходит: мертвец лишь отрешённо отмахивается от наказания.\n\nПоявляется новый инструмент, на этот раз с заметно выраженным остриём. Анатом вонзает его в плечо %puppet%, вызывая слабую реакцию, и не более того. Внезапно между сменой инструментов его взгляд что-то привлекает. То, чего не заметили вы. Он подходит к %puppet% и заглядывает в его безвольно отвисшую челюсть. %SPEECH_ON%Кажется... кажется, я что-то вижу!%SPEECH_OFF% Прежде чем вы успеваете вмешаться, %anatomist% засовывает палец в горло %puppet%. Сначала марионетка, кажется, сопротивляется, но затем успокаивается и отвечает ему взглядом поблёкших глаз. Анатом вынимает пальцы, с кончиков которых капает чёрная слизь. Он быстро переливает вещество в склянку и пристально наблюдает за ним на солнце. Он сидит заворожённый, словно кот перед птицей: время от времени постукивает по флакону, проверяя реакцию, и делает лихорадочные, но методичные заметки."
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "That's enough for one day."
-        ru = ""
+        ru = "На сегодня хватит."
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Performed a study on the living dead"
-        ru = ""
+        ru = "Провёл исследование живых мертвецов"
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_63.png[/img]%anatomist%, with a sudden spring in their step, unfurls an array of tools of unclear purpose - be it medical or torture. %They_anatomist% retreat to %their_anatomist% tent, only to emerge with thin gloves, a face covering and what you can only surmise as a butcher's apron. %They_anatomist% finds a spare table and sets out an open air surgery in the middle of the camp. The rest of %companyname% originally pays no notice, but keeps a curious eye on the excitement. You order %puppet% to shed it's armour and climb onto the table. To no surprise %anatomist% does not make any effort to put the creature out of it's misery for what comes next.\n\n%anatomist% starts at the legs, mumbling to %themselves_anatomist% as %their_anatomist% carpenter's saw bites into the dead flesh. %SPEECH_ON%...and here, the damage from the weight of the armour is starting to show. The amount of weight needed to hold itself up and all that metal has caused the bone to come under tremendous stress...%SPEECH_OFF%%randombrother% passes by, and is pulled into observing what is going on with a morbid curiosity. The surgeon does not pause. %SPEECH_ON%...over here — a similar story in the upper arms. In some places broken but still functional enough to swing or grab...%SPEECH_OFF%%anatomist% hands a part of %puppet%, who is calmly observing %their_puppet% own vivisection, to the now growing crowd, who are nodding along.%SPEECH_ON%...and now...%SPEECH_OFF%The anatomist stops in %their_anatomist% tracks as %they_anatomist% cuts open the chest. To you, all you see is a putrid mass of decayed organs in a slurry or jellied state. But to the trained eye, something seems amiss here. The silence is broken by a cleaver hacking violently at the neck of %puppet%, who offers no resistance aside from a gurgle. %anatomist% severs the head on the third swing, which curiously refuses to die. After inspecting the still-living head as a washerwoman would a melon, the anatomist scoops out a black mucus from inside the throat from the wrong end. In doing this, the head spasms and falls silent. As %they_anatomist% commit some notes, you see quite a crowd has formed, all of which seem to be visually dissecting the remains on the table."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_63.png[/img]%anatomist%, неожиданно воспрянув духом, разворачивает целый набор инструментов неясного назначения — лечебных или пыточных, поди разбери. Он удаляется в свой шатёр, чтобы выйти оттуда в тонких перчатках, с прикрытым лицом и в том, что вы можете принять лишь за передник мясника. Он находит свободный стол и устраивает хирургию под открытым небом посреди лагеря. Остальные из %companyname% поначалу не обращают внимания, но с любопытством косятся на суету. Вы приказываете %puppet% снять доспех и взобраться на стол. Неудивительно, что %anatomist% и не пытается избавить создание от страданий перед тем, что будет дальше.\n\n%anatomist% начинает с ног, бормоча себе под нос, пока его плотницкая пила вгрызается в мёртвую плоть. %SPEECH_ON%...и вот здесь начинают проявляться повреждения от веса доспехов. Тяжесть, которую нужно было удерживать, и весь этот металл создали чудовищную нагрузку на кости...%SPEECH_OFF%%randombrother% проходит мимо и с мрачным любопытством втягивается в наблюдение. Хирург не останавливается. %SPEECH_ON%...а здесь — похожая история с плечами. Местами сломаны, но ещё достаточно крепки, чтобы замахнуться или схватить...%SPEECH_OFF%%anatomist% протягивает собравшейся толпе часть тела %puppet% — который спокойно наблюдает за собственной вивисекцией, — и люди согласно кивают.%SPEECH_ON%...а теперь...%SPEECH_OFF%Анатом останавливается как вкопанный, вскрывая грудную клетку. Для вас там лишь гнилая масса разложившихся органов, превратившаяся в кашу или студень. Но тренированный глаз замечает, что что-то здесь не так. Тишину нарушает тесак, яростно рубящий шею %puppet%, который не оказывает сопротивления, кроме бульканья. %anatomist% отсекает голову с третьего удара, и та, как ни странно, отказывается умирать. Осмотрев всё ещё живую голову, как прачка осматривает дыню, анатом вычерпывает чёрную слизь из горла с неправильного конца. От этого голова дёргается и умолкает. Пока он делает пометки, вы видите, что вокруг собралась немалая толпа, и все, кажется, взглядом препарируют останки на столе."
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().start.List.extend().::Legends.EventList.changeMood()
     {
         en = "Vivisected and thoroughly studied the living dead"
-        ru = ""
+        ru = "Провёл вивисекцию и тщательно изучил живых мертвецов"
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().start.List.extend().text
     {
         // text = bro.getName() + " no longer fears undead"
         mode = "pattern"
-        en = "<bro.getName()> no longer fears undead"
-        ru = ""
+        en = "<bro:str> no longer fears undead"
+        ru = "<bro> больше не боится нежити"
     }
     // context: legend_anatomist_studies_puppet_event.create.m.Screens.push().start.List.push().text
     {
         // text = _event.m.Puppet.getName() + " [color=%negative%]has been dismembered and met %their% final death.[/color]"
         mode = "pattern"
-        en = "<_event.m.Puppet.getName()> [color=%negative%]has been dismembered and met %their% final death.[/color]"
-        ru = ""
+        en = "<puppet:str> [color=%negative%]has been dismembered and met %their% final death.[/color]"
+        ru = "<puppet> [color=%negative%]был расчленён и встретил окончательную смерть.[/color]"
     }
     // FILE: scripts\events\events\legends\scenario\necromancers\legend_cabal_puppet_event.nut
     // context: legend_cabal_puppet_event.create.m.Title
     {
         en = "Jumping the fence"
-        ru = ""
+        ru = "Прыжок через ограду"
     }
     // context: legend_cabal_puppet_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_29.png[/img]As you walk along the road, {you can't help but notice a shifting figure moving out of the corner of your eye. | a small shape darting in and out of your vision. | a lumbering mass traipsing through the field.} On closer inspection it seems a member of the undead has lost their way - just as a sheep jumps the paddock and wanderers aimlessly before being stolen or killed.\n\n It is hard to say where this one came from, perhaps a {nearby battlefield | mass grave | far off place | raided farmstead | shallow ditch | shallow grave}. Either way, they would make a good addition to %companyname% to bolster your horde."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_29.png[/img]Пока вы идёте по дороге, {вы не можете не заметить мелькающую фигуру на краю зрения. | маленькая тень снуёт туда-сюда в поле зрения. | неповоротливая туша бредёт через поле.} При ближайшем рассмотрении кажется, будто кто-то из нежити сбился с пути — словно овца, перескочившая через ограду и бесцельно бредущая, пока её не украдут или не убьют.\n\n Трудно сказать, откуда взялся этот, — возможно, {с ближайшего поля боя | из братской могилы | из дальних мест | с разорённого хутора | из неглубокой канавы | из неглубокой могилы}. Так или иначе, он станет хорошим пополнением %companyname% и укрепит вашу орду."
     }
     // context: legend_cabal_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "I shall call you... %joiner%!"
-        ru = ""
+        ru = "Я назову тебя... %joiner%!"
     }
     // context: legend_cabal_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "Leave it to wander."
-        ru = ""
+        ru = "Пусть себе бродит."
     }
     // FILE: scripts\events\events\legends\scenario\necromancers\legend_cultist_converts_to_puppet_event.nut
     // context: legend_cultist_converts_to_puppet_event.create.m.Title
     {
         en = "A Higher Purpose"
-        ru = ""
+        ru = "Высшая цель"
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_03.png[/img]The day is, by sellsword standards, quiet. However, the entrance of %cultist% seeks to jeopardise that calm with new ramblings and portents of doom.%SPEECH_ON%I have been in your service for days! WHY WILL YOU NOT LET ME ASCEND!?%SPEECH_OFF% The words roll around in your head for a moment — but you still don't quite get the meaning. You get the impression if you keep nodding along something will come of it. %SPEECH_ON%There MUST be a sacrifice. There is ALWAYS a sacrifice. There HASN'T been a sacrifice! I ask you take me, make me you you raise so I cna serve both you and him...%SPEECH_OFF%There it is. There is always a request. There is always questions around saving a loved one from death or curing ailments using dark magic. This, however, is a very unusual request. But not one that couldn't be granted..."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_03.png[/img]День по меркам наёмника тихий. Однако появление %cultist% грозит нарушить это спокойствие новым бредом и пророчествами погибели.%SPEECH_ON%Я служу тебе уже несколько дней! ПОЧЕМУ ТЫ НЕ ПОЗВОЛЯЕШЬ МНЕ ВОЗНЕСТИСЬ!?%SPEECH_OFF% Слова ещё мгновение крутятся у вас в голове, но смысл всё никак не доходит. Вы чувствуете: если продолжать кивать, что-нибудь из этого выйдет. %SPEECH_ON%Должна БЫТЬ жертва. ВСЕГДА есть жертва. А жертвы НЕ БЫЛО! Я прошу, возьми меня, сделай меня тем, кого ты поднимешь, чтобы я мог служить и тебе, и ему...%SPEECH_OFF%Вот оно. Просьбы есть всегда. Всегда найдутся те, кто хочет спасти близкого от смерти или исцелить недуг тёмной магией. Но эта просьба весьма необычна. И всё же не такова, чтобы её нельзя было исполнить..."
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "Grant the wish."
-        ru = ""
+        ru = "Исполнить желание."
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "Decline the wish."
-        ru = ""
+        ru = "Отказать."
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_140.png[/img]%cultist% is overjoyed — So overjoyed in fact that they take a knife from a table and cut their own throat open. \n\nAs they lay there. Bleeding. Dead. A thought crosses your mind. You have usually settled for scraps and corpses in much worse states than this. If you acted now and raised %cultist%, there is a strong potential that they would become thing much stronger than what you normally find. You have sold yourself on the idea. Even if it was after the fact that the affected party made the final commitment to do so. \nA ritual is prepared, and a new puppet is remade. The blood still seeping from the wound. The newly raised looks at you with lifeless eyes, you gaze into them and see something remains of %cultist% in this new vessel.\n Are they happy? Do they have the answers they dedicated their life to? It is hard to judge these things beyond the veil. \n\nYou think you hear them murmur something, but brush it aside as nothing more than the wind."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_140.png[/img]%cultist% вне себя от радости — настолько, что хватает со стола нож и перерезает себе горло. \n\nОн лежит на полу. Кровотечение. Мёртв. Вам приходит в голову мысль. Обычно вы довольствовались обрывками и трупами куда в худшем состоянии. Если действовать сейчас и поднять %cultist%, есть большая вероятность, что получится нечто гораздо сильнее того, что вы обычно находите. Вы убедили себя в этой идее. Пусть даже окончательное решение принял сам пострадавший уже после того, как всё случилось. \nГотовится ритуал, и новая марионетка создаётся заново. Кровь всё ещё сочится из раны. Новообращённый смотрит на вас безжизненными глазами, вы всматриваетесь в них и видите, что в этом новом сосуде что-то осталось от %cultist%.\n Счастлив ли он? Получил ли ответы, которым посвятил жизнь? Трудно судить о таких вещах по ту сторону завесы. \n\nВам кажется, что вы слышите, как он что-то бормочет, но вы списываете это на ветер."
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "This has to be a first..."
-        ru = ""
+        ru = "Такое, должно быть, впервые..."
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().start._event.m.Cultist.getBackground().m.RawDescription
     {
         en = "%name% was, or perhaps still somewhat is, a cultist of Davkul — but now serves a different master. You wonder if they have any regrets behind those lifeless, pallid eyes..."
-        ru = ""
+        ru = "%name% был — а возможно, отчасти остаётся — культистом Давкула, но теперь служит другому хозяину. Интересно, есть ли у него сожаления за этими безжизненными, блёклыми глазами..."
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().start.List.push().text
     {
         // text = _event.m.Cultist.getName() + " [color=" + ::Const.UI.Color.NegativeEventValue + "]has been reborn.[/color]"
         mode = "pattern"
-        en = "<_event.m.Cultist.getName()> [color=<::Const.UI.Color.NegativeEventValue>]has been reborn.[/color]"
-        ru = ""
+        en = "<cultist:str> [color=<color:word>]has been reborn.[/color]"
+        ru = "<cultist> [color=<color>]перерождён.[/color]"
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().start.List.push().text
     {
         // text = "[color=" + ::Const.UI.Color.PositiveEventValue + "]Your sacrifice has some supernatural strength![/color]"
         mode = "pattern"
-        en = "[color=<::Const.UI.Color.PositiveEventValue>]Your sacrifice has some supernatural strength![/color]"
-        ru = ""
+        en = "[color=<color:word>]Your sacrifice has some supernatural strength![/color]"
+        ru = "[color=<color>]Ваша жертва обрела сверхъестественную силу![/color]"
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_39.png[/img]The proposal is too strange for you to consider, plus %cultist% does good work for %companyname% and the ritual would be dangerous. They remain disgruntled, but this will pass."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_39.png[/img]Предложение слишком странное, чтобы вы стали его рассматривать, к тому же %cultist% хорошо работает на %companyname%, а ритуал был бы опасен. Он остаётся недоволен, но это пройдёт."
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().Options.Text
     {
         en = "Let's go."
-        ru = ""
+        ru = "Пойдём."
     }
     // context: legend_cultist_converts_to_puppet_event.create.m.Screens.push().start.List.push().::Legends.EventList.changeMood()
     {
         en = "Was rejected from ascending"
-        ru = ""
+        ru = "Получил отказ в вознесении"
     }
     // FILE: scripts\events\events\legends\scenario\necromancers\legend_necro_vs_witchhunters_event.nut
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_07.png[/img]While on the road, you pass by a caravan. They gawk as the caravan guards ready their weapons for impending attack, but seem rather surprised as you pass on by with little more than a prying gaze. Some time later, you are much less lucky — %companyname% finds themselves blocked on the road by several mercenaries and some rather interesting hooded figures. A younger man approaches, leveling a finger of scrutiny at the company. %SPEECH_ON%YOU THERE! WITCH!%SPEECH_OFF% The hooded figures ready their crossbows, some stuff cloth into their ears and another older man douses the tips of his bolts in a jar of liquid.%SPEECH_ON%YOUR TIME HERE IS UP, SURRENDER AND YOU MAY FIND MERCY%SPEECH_OFF% The rest of the cohort seems more reserved. A grizzled rotund man sporting a missing hand and full plate seems disinterested until the younger witch hunter shoots him a fiery look, to which he begrudgingly raises his good hand for the rest of mercenaries, a parity of leather and metal in comparison, to make ready. \n\nInstead of drawing his weapon, he reaches into a pack and resumes eating an apple as a spectator."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_07.png[/img]В дороге вы проходите мимо каравана. Его люди таращатся на вас, пока охрана каравана готовит оружие к неминуемой атаке, но, похоже, изрядно удивляются, когда вы проходите мимо, одарив их лишь любопытным взглядом. Спустя какое-то время удача от вас отворачивается — несколько наёмников и довольно занятные фигуры в капюшонах перегораживают %companyname% дорогу. Вперёд выходит молодой человек и указует перстом на компанию, словно разглядывая её под увеличительным стеклом. %SPEECH_ON%ЭЙ ВЫ! ВЕДЬМА!%SPEECH_OFF% Фигуры в капюшонах готовят арбалеты: одни затыкают уши тряпками, другой, мужчина постарше, обмакивает наконечники болтов в банку с жидкостью.%SPEECH_ON%ВАШЕ ВРЕМЯ ЗДЕСЬ ИСТЕКЛО. СДАВАЙТЕСЬ, И ВЫ, ВОЗМОЖНО, ПОЛУЧИТЕ ПОЩАДУ%SPEECH_OFF% Остальные в отряде держатся сдержаннее. Седой дородный мужчина без одной руки, закованный в полный доспех, кажется безучастным, пока молодой охотник на ведьм не бросает на него гневный взгляд; тогда он нехотя поднимает здоровую руку, и остальные наёмники, кто в коже, кто в железе, берут оружие на изготовку. \n\nНо вместо того чтобы обнажить оружие, он лезет в мешок, достаёт яблоко и снова принимается его грызть, наблюдая со стороны."
     }
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().Options.Text
     {
         en = "A fight it is!"
-        ru = ""
+        ru = "Значит, бой!"
     }
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().Options.getResult
-    {
-        en = "Fight"
-        ru = ""
-    }
+    // en = "Fight"  // ID экрана (getResult)
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().start.Options.push().Text
     {
         en = "Surely this isn't something that can't be solved with a fat purse of crowns?"
-        ru = ""
+        ru = "Неужели это нельзя решить увесистым кошельком крон?"
     }
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().start.Options.push().Text
     {
         en = "You know who it is you're threatening? %companyname%!"
-        ru = ""
+        ru = "Вы знаете, кому вы угрожаете? Это же %companyname%!"
     }
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().start.Options.push().getResult
-    {
-        en = "Intimidate"
-        ru = ""
-    }
+    // en = "Intimidate"  // ID экрана (getResult)
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().start.Options.push().getResult
-    {
-        en = "Fight2"
-        ru = ""
-    }
+    // en = "Fight2"  // ID экрана (getResult)
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_78.png[/img]The mercenaries, now with a clear signal of intent, respond by drawing up into a battle line as the witch hunters fall back behind them."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_78.png[/img]Наёмники, получив ясный сигнал о намерениях, выстраиваются в боевую линию, а охотники на ведьм отходят за их спины."
     }
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_75.png[/img]The fat man tosses his apple and strides across the soon-to-be battlefield. The witchhunters get more anxious as the mercenaries become more ready to fight — edging closer to make up the distance between them and their commander slipping away. Stopping with a practiced halt, standing almost six foot tall and maybe half that lengthways, his armour is clean, but used. A crest adorns his shoulderplate of a noble house you can't quite place.%SPEECH_ON%I thought I recognised you. Witch. Mercenary. Whichever you prefer — I have seen some of your work and, just this once, I am willing to walk away. You have brought some honour to our work...%SPEECH_OFF%He looks %witch% up and down, and his tone shifts downwards.%SPEECH_ON%...origins.%SPEECH_OFF%With that, the captain of the mercenaries departs. He strides back to his mercenaries and speaks to a woman driving a cart, who whips the horses and turns around to leave. There is little confusion in the matter, some mercenaries jump onto the cart, while others take a brisk pace at each side of it. The retinue proceeds down the road and out of sight. \nThe witchhunters do not share the same level of cohesion — they shout and yell at the departing mercenaries. Now quickly realising you have not done the same, and their hired help just abandoned them on this very quiet road..."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_75.png[/img]Толстяк отбрасывает яблоко и широким шагом идёт через поле будущей битвы. Охотники на ведьм всё сильнее нервничают, а наёмники всё решительнее готовятся к бою, подступая ближе, чтобы сократить расстояние до своего командира, уходящего вперёд. Тот останавливается с отработанной чёткостью: почти шесть футов ростом и, пожалуй, вдвое меньше в обхвате, доспех у него чистый, но бывалый. Наплечник украшает герб знатного дома, который вы не можете опознать.%SPEECH_ON%Я, кажется, вас узнал. Ведьма. Наёмник. Как вам больше нравится. Я видел некоторые ваши дела и на сей раз готов просто уйти. Вы принесли немного чести нашему ремеслу...%SPEECH_OFF%Он оглядывает %witch% с головы до ног, и его тон мрачнеет.%SPEECH_ON%...своим происхождением.%SPEECH_OFF%С этими словами капитан наёмников уходит. Он возвращается к своим бойцам и что-то говорит женщине, правящей телегой; та хлещет лошадей и разворачивается, чтобы уехать. Путаницы почти нет: несколько наёмников запрыгивают на телегу, остальные бодро шагают по её сторонам. Отряд движется прочь по дороге и скрывается из виду. \nОхотники на ведьм не отличаются таким же единством — они кричат и бранятся вслед уходящим наёмникам. Теперь они быстро понимают, что вы не последовали их примеру, а их наёмная подмога только что бросила их на этой тихой дороге..."
     }
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_75.png[/img]There is an interlude after the name is shouted across the battlefield. The mercenaries whisper behind their shields as their hounds bark murder. The captain remains unphased, but after a few moments pulls aside a witchhunter. The standoff happens for some time, but with little else said, both parties leave without incident. \n\nIt seems your cruel reputation, on this occasion, has preceded you."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_75.png[/img]После того как имя крикнули через всё поле боя, наступает затишье. Наёмники перешёптываются за щитами, а их псы рычат, жаждая крови. Капитан невозмутим, но спустя несколько мгновений отводит одного охотника на ведьм в сторону. Противостояние длится какое-то время, но больше почти ничего не сказано, и обе стороны расходятся без происшествий. \n\nПохоже, ваша жестокая репутация на сей раз опередила вас."
     }
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().Options.Text
     {
         en = "As it should!"
-        ru = ""
+        ru = "Так и должно быть!"
     }
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]Tossing a bag of crowns, then another — and another. The mercenaries muddle with interest. The captain signals a man to go out there, and they quickly retrieve your bags of crowns. The captain speaks with a witchhunter, the conversation is brief but results in the mercenary band departing. The witchhunters take their hounds and vigour with them as they slink into the gloom of the forest, bitterness in every step and action."
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]Вы бросаете мешок крон, потом ещё один — и ещё. Наёмники зашевелились с интересом. Капитан подаёт знак одному из своих, тот выходит вперёд и быстро подбирает ваши мешки с кронами. Капитан говорит с охотником на ведьм: разговор недолог, но в итоге отряд наёмников уходит. Охотники на ведьм уводят своих псов и уносят свой пыл, уползая в сумрак леса — горечь в каждом шаге и каждом движении."
     }
     // context: legend_necro_vs_witchhunters_event.create.m.Screens.push().Options.Text
     {
         en = "Phew."
-        ru = ""
+        ru = "Фух."
     }
     // context: legend_necro_vs_witchhunters_event.onPrepareVariables._vars.push()
-    {
-        en = "witch"
-        ru = ""
-    }
+    // en = "witch"  // имя переменной шаблона %witch%
     // FILE: scripts\events\events\legends\scenario\necromancers\legends_necromancer_origins_grave_recruit_event.nut
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Title
     {
         en = "Near the mass grave..."
-        ru = ""
+        ru = "Возле братской могилы..."
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_132.png[/img]{While on the road, you notice a corpse face first in the dirt. After some time another appears. Then another — and another. The decaying human breadcrumbs culminate into a large battlefield boasting a hastily dug pit filled with corpses, presumably not the victor's... \n\n...if indeed there was one. \n\nCircling the site the battle appeared to be recent, some corpses are remarkably fresh in what appears to be a mix between an ambush, a counter ambush and a third party that was in the wrong place at the wrong time.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_132.png[/img]{В дороге вы замечаете труп, лежащий лицом в грязи. Спустя время появляется ещё один. Потом ещё — и ещё. Гниющая дорожка из человеческих тел приводит к большому полю боя с наспех вырытой ямой, доверху набитой трупами, — судя по всему, не победителя... \n\n...если он вообще был. \n\nЕсли обойти место целиком, становится ясно, что битва была недавней: некоторые трупы на удивление свежи, а сама картина напоминает смесь засады, контрзасады и третьей стороны, оказавшейся не в том месте и не в то время.}"
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().Options.Text
     {
         en = "Try to raise something."
-        ru = ""
+        ru = "Попробовать что-нибудь поднять."
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().Options.Text
     {
         en = "Loot the battlefield."
-        ru = ""
+        ru = "Обыскать поле боя."
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_29.png[/img]{Seeing opportunity, a ritual is performed — and you manage to pull a new recruit from the grip of death before they became a mindless thrall to another. You looked deep into them, and name them %joiner%.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_29.png[/img]{Видя такую возможность, вы проводите ритуал — и успеваете вырвать новобранца из хватки смерти, прежде чем он стал безмозглым прислужником кого-то другого. Вы заглянули ему глубоко в глаза и нарекли его %joiner%.}"
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().Options.Text
     {
         en = "Time to dress you up nicely!"
-        ru = ""
+        ru = "Пора приодеть тебя как следует!"
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "You pulled this minion from a mass grave. You know little about who they once were — nor do you care."
-        ru = ""
+        ru = "Вы вытащили этого прислужника из братской могилы. О том, кем он был прежде, вы знаете немного — да и не хотите знать."
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().start.List.push().text
     {
         // text = "[color=" + ::Const.UI.Color.NegativeEventValue + "]Your reputation with everyone has decreased slightly[/color]"
         mode = "pattern"
-        en = "[color=<::Const.UI.Color.NegativeEventValue>]Your reputation with everyone has decreased slightly[/color]"
-        ru = ""
+        en = "[color=<color:word>]Your reputation with everyone has decreased slightly[/color]"
+        ru = "[color=<color>]Ваша репутация среди всех немного снизилась[/color]"
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().start.List.push().text
     {
         // text = "[color=" + ::Const.UI.Color.PositiveEventValue + "]Your reputation with the undead has increased slightly[/color]"
         mode = "pattern"
-        en = "[color=<::Const.UI.Color.PositiveEventValue>]Your reputation with the undead has increased slightly[/color]"
-        ru = ""
+        en = "[color=<color:word>]Your reputation with the undead has increased slightly[/color]"
+        ru = "[color=<color>]Ваша репутация среди нежити немного выросла[/color]"
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().start.n.addPlayerRelation()
     {
         en = "Became a greater threat"
-        ru = ""
+        ru = "Стал большей угрозой"
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().start.n.addPlayerRelation()
     {
         en = "You should not see this"
-        ru = ""
+        ru = "Вы не должны этого видеть"
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_22.png[/img]{You move on, but not without alleviating the dead of their worldly possessions...}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_22.png[/img]{Вы идёте дальше, но не без того, чтобы избавить мёртвых от их мирских пожитков...}"
     }
     // context: legends_necromancer_origins_grave_recruit_event.create.m.Screens.push().Options.Text
     {
         en = "We shouldn't draw attention to ourselves."
-        ru = ""
+        ru = "Нам не стоит привлекать к себе внимание."
     }
     // FILE: scripts\events\events\legends\scenario\necromancers\legends_necromancer_origins_resurrect_knight_event.nut
     // context: legends_necromancer_origins_resurrect_knight_event.create.m.Title
     {
         en = "A last stand..."
-        ru = ""
+        ru = "Последний рубеж..."
     }
     // context: legends_necromancer_origins_resurrect_knight_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_28.png[/img]{As you trapse through the woods, something catches your eye — a freshly fallen knight. It has no particular livery you would recognise, and lies in a crumpled mess between two trees. \nThis lone wolf now lies silent, but you sense a feeling coming from this corpse. A feeling that this would be a powerful minion indeed. \n\nHowever, the knight has been here for some time, and coaxing that vigor out of it would be very difficult. \n\nIn these woods it would be unwise to stay for long.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_28.png[/img]{Пробираясь через лес, вы замечаете кое-что — недавно павшего рыцаря. На нём нет никаких знакомых вам цветов или гербов, и он лежит бесформенной грудой между двумя деревьями. \nЭтот одинокий волк теперь безмолвен, но вы чувствуете исходящее от трупа ощущение. Ощущение, что из него выйдет могучий прислужник. \n\nОднако рыцарь пролежал здесь уже какое-то время, и выманить из него эту силу будет очень непросто. \n\nВ таком лесу оставаться надолго неразумно.}"
     }
     // context: legends_necromancer_origins_resurrect_knight_event.create.m.Screens.push().Options.Text
     {
         en = "Try to raise it."
-        ru = ""
+        ru = "Попробовать его поднять."
     }
     // context: legends_necromancer_origins_resurrect_knight_event.create.m.Screens.push().Options.Text
     {
         en = "Leave it be."
-        ru = ""
+        ru = "Оставить как есть."
     }
     // context: legends_necromancer_origins_resurrect_knight_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]{Taking every precaution you can, a ritual circle is formed and the process begins. Even in death, the knight fights you — attempting to twist away from your control. \n\nEventually, it's strength gives out and relents. It is now bound to itself once more, with much stronger energy than those currently with you.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]{Приняв все возможные меры предосторожности, вы чертите ритуальный круг и начинаете обряд. Даже после смерти рыцарь сопротивляется вам, пытаясь вырваться из-под вашего контроля. \n\nВ конце концов его силы иссякают, и он уступает. Теперь он снова связан сам с собой, и энергии в нём гораздо больше, чем в тех, кто уже служит вам.}"
     }
     // context: legends_necromancer_origins_resurrect_knight_event.create.m.Screens.push().Options.Text
     {
         en = "You will serve nicely."
-        ru = ""
+        ru = "Ты отлично послужишь."
     }
     // context: legends_necromancer_origins_resurrect_knight_event.create.m.Screens.push().start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "This one, in normal circumstances, would be marked for greatness. That is — if they were not foolish enough to die in the first place."
-        ru = ""
+        ru = "При других обстоятельствах его ждало бы величие. Если бы он только не был настолько глуп, чтобы умереть."
     }
     // context: legends_necromancer_origins_resurrect_knight_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_25.png[/img]{Taking every precaution you can, a ritual circle is formed and the process begins. Even in death, the knight fights you — attempting to twist away from your control. \n\nEventually, your hold gives out, but not before you pull a fragment of itself back into the corpse. It is now bound to itself once more, but much duller than you hoped.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_25.png[/img]{Приняв все возможные меры предосторожности, вы чертите ритуальный круг и начинаете обряд. Даже после смерти рыцарь сопротивляется вам, пытаясь вырваться из-под вашего контроля. \n\nВ конце концов ваша хватка слабеет, но прежде вы успеваете втянуть часть его самого обратно в труп. Теперь он снова связан сам с собой, но куда более тусклый, чем вы надеялись.}"
     }
     // context: legends_necromancer_origins_resurrect_knight_event.create.m.Screens.push().Text
     {
         en = "[img]gfx/ui/events/event_04.png[/img]{You ignore the possibility, instead opting to turn out what remains in their mouldy knapsack.}"
-        ru = ""
+        ru = "[img]gfx/ui/events/event_04.png[/img]{Вы отказываетесь от этой затеи и вместо этого вытряхиваете то, что осталось в его заплечном мешке с плесенью.}"
     }
     // FILE: scripts\events\events\legends\special\legends_retinue_brother_lost.nut
     // context: legends_retinue_brother_lost.create.m.Title
     {
         en = "At camp..."
-        ru = ""
+        ru = "В лагере..."
     }
     // context: legends_retinue_brother_lost.create.m.Screens.push().Text
     {
         // Text = "{[img]gfx/ui/events/event_39.png[/img]After a brief headcount you realise the company is a little smaller than before. Checking the rolecall you can make out %a few% missing character%s%:\n%bronames%%Their% equipment lies abandoned in the camp, silently awaiting the return of their master. There comes a question of who will fill the role%s% %they% had in the company - for now %their% loss will cause a few problems in camp when tasks go uncompleted.\n\n Finding %a %suitable candidate%s% for the task%s% at hand will allow %companyname% to return to a sense of normalcy, and hopefully not cause any problems with your employers...",
         mode = "pattern"
         en = "{[img]gfx/ui/events/event_39.png[/img]After a brief headcount you realise the company is a little smaller than before. Checking the rolecall you can make out %a few% missing character%s%:\n%bronames%%Their% equipment lies abandoned in the camp, silently awaiting the return of their master. There comes a question of who will fill the role%s% %they% had in the company - for now %their% loss will cause a few problems in camp when tasks go uncompleted.\n\n Finding %a %suitable candidate%s% for the task%s% at hand will allow %companyname% to return to a sense of normalcy, and hopefully not cause any problems with your employers..."
-        ru = ""
+        ru = "{[img]gfx/ui/events/event_39.png[/img]После короткой переклички вы понимаете, что компания стала немного меньше, чем прежде. Сверяясь со списком, вы обнаруживаете, что пропали%s% без вести:\n%bronames%Снаряжение брошено в лагере и молча ждёт возвращения своего хозяина. Возникает вопрос, кто займёт место, которое он занимал в компании; пока его потеря вызовет несколько проблем в лагере, ведь работа останется невыполненной.\n\n Найти подходящего человека для текущей задачи позволит %companyname% вернуться к привычному порядку и, будем надеяться, не доставит неприятностей вашим нанимателям..."
     }
     // context: legends_retinue_brother_lost.create.m.Screens.push().Options.Text
     {
         en = "{Not everything goes as planned. | Oh well. | The mercs will understand. | This won't stop the %companyname%. | The important thing is that we're moving forward.}"
-        ru = ""
+        ru = "{Не всё идёт по плану. | Ну что ж. | Наёмники поймут. | Это не остановит %companyname%. | Главное, что мы движемся вперёд.}"
     }
     // context: legends_retinue_brother_lost.onPrepareVariables._vars.push()
-    {
-        en = "a "
-        ru = ""
-    }
+    // en = "a "  // служебное значение артикля в шаблоне %a %
     // context: legends_retinue_brother_lost.onPrepareVariables._vars.push()
     // en = "a few"  // внутренний ключ
     // context: legends_retinue_brother_lost.onPrepareVariables
     {
         // followers += follower.getLinkedBro() == null ? "Unknown" : follower.getLinkedBro().getName();
         en = "Unknown"
-        ru = ""
+        ru = "Неизвестный"
     }
     // context: legends_retinue_brother_lost.onPrepareVariables._vars.push()
     // en = "bronames"  // внутренний ключ
