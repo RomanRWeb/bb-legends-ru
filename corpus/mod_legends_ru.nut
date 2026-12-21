@@ -47,842 +47,842 @@ local pairs = [
     // context: ::Const.EntityType.BanditRabble.::Const.EntityType.addNew()
     {
         en = "Bandit Rabble"
-        ru = ""
+        ru = "Бандитский сброд"
     }
     // context: ::Const.EntityType.LegendCat.::Const.EntityType.addNew()
     {
         en = "Cat"
-        ru = ""
+        ru = "Кот"
     }
     // context: ::Const.EntityType.LegendCat.::Const.EntityType.addNew()
     {
         en = "Cats"
-        ru = ""
+        ru = "Коты"
     }
     // context: ::Const.EntityType.LegendOrcElite.::Const.EntityType.addNew()
     {
         en = "Orc Dreadnought"
-        ru = ""
+        ru = "Орк-дредноут"
     }
     // context: ::Const.EntityType.LegendOrcElite.::Const.EntityType.addNew()
     {
         en = "Orc Dreadnoughts"
-        ru = ""
+        ru = "Орки-дредноуты"
     }
     // context: ::Const.EntityType.LegendOrcTyrant.::Const.EntityType.addNew()
     {
         en = "Orc Tyrant"
-        ru = ""
+        ru = "Орк-тиран"
     }
     // context: ::Const.EntityType.LegendOrcTyrant.::Const.EntityType.addNew()
     {
         en = "Orc Tyrants"
-        ru = ""
+        ru = "Орки-тираны"
     }
     // context: ::Const.EntityType.LegendOrcBehemoth.::Const.EntityType.addNew()
     {
         en = "Orc Behemoth"
-        ru = ""
+        ru = "Орк-бегемот"
     }
     // context: ::Const.EntityType.LegendOrcBehemoth.::Const.EntityType.addNew()
     {
         en = "Orc Behemoths"
-        ru = ""
+        ru = "Орки-бегемоты"
     }
     // context: ::Const.EntityType.LegendOrcMadBerserker.::Const.EntityType.addNew()
     {
         en = "Orc Mad Berserker"
-        ru = ""
+        ru = "Безумный орк-берсерк"
     }
     // context: ::Const.EntityType.LegendOrcMadBerserker.::Const.EntityType.addNew()
     {
         en = "Orc Mad Berserkers"
-        ru = ""
+        ru = "Безумные орки-берсерки"
     }
     // context: ::Const.EntityType.LegendWhiteDirewolf.::Const.EntityType.addNew()
     {
         en = "White Direwolf"
-        ru = ""
+        ru = "Белый лютоволк"
     }
     // context: ::Const.EntityType.LegendWhiteDirewolf.::Const.EntityType.addNew()
     {
         en = "White Direwolves"
-        ru = ""
+        ru = "Белые лютоволки"
     }
     // context: ::Const.EntityType.LegendSkinGhoul.::Const.EntityType.addNew()
     {
         en = "Skin Ghoul"
-        ru = ""
+        ru = "Бледный упырь"
     }
     // context: ::Const.EntityType.LegendSkinGhoul.::Const.EntityType.addNew()
     {
         en = "Skin Ghouls"
-        ru = ""
+        ru = "Бледные упыри"
     }
     // context: ::Const.EntityType.LegendStollwurm.::Const.EntityType.addNew()
     {
         en = "Stollwurm"
-        ru = ""
+        ru = "Штолльвурм"
     }
     // context: ::Const.EntityType.LegendStollwurm.::Const.EntityType.addNew()
     {
         en = "Stollwurmer"
-        ru = ""
+        ru = "Штолльвурмы"
     }
     // context: ::Const.EntityType.LegendRockUnhold.::Const.EntityType.addNew()
     {
         en = "Rock Unhold"
-        ru = ""
+        ru = "Каменный тролль"
     }
     // context: ::Const.EntityType.LegendRockUnhold.::Const.EntityType.addNew()
     {
         en = "Rock Unholds"
-        ru = ""
+        ru = "Каменные тролли"
     }
     // context: ::Const.EntityType.LegendRedbackSpider.::Const.EntityType.addNew()
     {
         en = "Redback Spider"
-        ru = ""
+        ru = "Красный паук"
     }
     // context: ::Const.EntityType.LegendRedbackSpider.::Const.EntityType.addNew()
     {
         en = "Redback Spiders"
-        ru = ""
+        ru = "Красные пауки"
     }
     // context: ::Const.EntityType.LegendSpiderCluster.::Const.EntityType.addNew()
     {
         en = "Webknecht Cluster"
-        ru = ""
+        ru = "Скопление сетеплётов"
     }
     // context: ::Const.EntityType.LegendSpiderCluster.::Const.EntityType.addNew()
     {
         en = "Webknecht Clusters"
-        ru = ""
+        ru = "Скопления сетеплётов"
     }
     // context: ::Const.EntityType.LegendDemonAlp.::Const.EntityType.addNew()
     {
         en = "Demon Alp"
-        ru = ""
+        ru = "Демон-альп"
     }
     // context: ::Const.EntityType.LegendDemonAlp.::Const.EntityType.addNew()
     {
         en = "Demon Alps"
-        ru = ""
+        ru = "Демоны-альпы"
     }
     // context: ::Const.EntityType.LegendHexeLeader.::Const.EntityType.addNew()
     {
         en = "Hexe Coven Leader"
-        ru = ""
+        ru = "Глава ковена ведьм"
     }
     // context: ::Const.EntityType.LegendHexeLeader.::Const.EntityType.addNew()
     {
         en = "Hexe Coven Leaders"
-        ru = ""
+        ru = "Главы ковена ведьм"
     }
     // context: ::Const.EntityType.LegendGreenwoodSchrat.::Const.EntityType.addNew()
     {
         en = "Heartwood Schrat"
-        ru = ""
+        ru = "Могучий леший"
     }
     // context: ::Const.EntityType.LegendGreenwoodSchrat.::Const.EntityType.addNew()
     {
         en = "Heartwood Schrats"
-        ru = ""
+        ru = "Могучие лешие"
     }
     // context: ::Const.EntityType.LegendGreenwoodSchratSmall.::Const.EntityType.addNew()
     {
         en = "Heartwood Sapling"
-        ru = ""
+        ru = "Могучий отросток"
     }
     // context: ::Const.EntityType.LegendGreenwoodSchratSmall.::Const.EntityType.addNew()
     {
         en = "Heartwood Saplings"
-        ru = ""
+        ru = "Могучие отростки"
     }
     // context: ::Const.EntityType.LegendWhiteWarwolf.::Const.EntityType.addNew()
     {
         en = "White Warwolf"
-        ru = ""
+        ru = "Белый боевой волк"
     }
     // context: ::Const.EntityType.LegendWhiteWarwolf.::Const.EntityType.addNew()
     {
         en = "White Warwolves"
-        ru = ""
+        ru = "Белые боевые волки"
     }
     // context: ::Const.EntityType.LegendBanshee.::Const.EntityType.addNew()
     {
         en = "Winselmutter"
-        ru = ""
+        ru = "Винзельмуттер"
     }
     // context: ::Const.EntityType.LegendBanshee.::Const.EntityType.addNew()
     {
         en = "Winselmutters"
-        ru = ""
+        ru = "Винзельмуттеры"
     }
     // context: ::Const.EntityType.LegendDemonHound.::Const.EntityType.addNew()
     {
         en = "Höllenhund"
-        ru = ""
+        ru = "Хёлленхунд"
     }
     // context: ::Const.EntityType.LegendDemonHound.::Const.EntityType.addNew()
     {
         en = "Höllenhunds"
-        ru = ""
+        ru = "Хёлленхунды"
     }
     // context: ::Const.EntityType.LegendVampireLord.::Const.EntityType.addNew()
     {
         en = "Necrosavant Lord"
-        ru = ""
+        ru = "Лорд-некросавант"
     }
     // context: ::Const.EntityType.LegendVampireLord.::Const.EntityType.addNew()
     {
         en = "Necrosavant Lords"
-        ru = ""
+        ru = "Лорды-некросаванты"
     }
     // context: ::Const.EntityType.LegendRobberBaron.::Const.EntityType.addNew()
     {
         en = "Robber Baron"
-        ru = ""
+        ru = "Барон-разбойник"
     }
     // context: ::Const.EntityType.LegendRobberBaron.::Const.EntityType.addNew()
     {
         en = "Robber Barons"
-        ru = ""
+        ru = "Бароны-разбойники"
     }
     // context: ::Const.EntityType.LegendPeasantButcher.::Const.EntityType.addNew()
     {
         en = "Butcher"
-        ru = ""
+        ru = "Мясник"
     }
     // context: ::Const.EntityType.LegendPeasantButcher.::Const.EntityType.addNew()
     {
         en = "Butchers"
-        ru = ""
+        ru = "Мясники"
     }
     // context: ::Const.EntityType.LegendPeasantBlacksmith.::Const.EntityType.addNew()
     {
         en = "Blacksmith"
-        ru = ""
+        ru = "Кузнец"
     }
     // context: ::Const.EntityType.LegendPeasantBlacksmith.::Const.EntityType.addNew()
     {
         en = "Blacksmiths"
-        ru = ""
+        ru = "Кузнецы"
     }
     // context: ::Const.EntityType.LegendPeasantMonk.::Const.EntityType.addNew()
     {
         en = "Monk"
-        ru = ""
+        ru = "Монах"
     }
     // context: ::Const.EntityType.LegendPeasantMonk.::Const.EntityType.addNew()
     {
         en = "Monks"
-        ru = ""
+        ru = "Монахи"
     }
     // context: ::Const.EntityType.LegendPeasantFarmhand.::Const.EntityType.addNew()
     {
         en = "Farmhand"
-        ru = ""
+        ru = "Батрак"
     }
     // context: ::Const.EntityType.LegendPeasantFarmhand.::Const.EntityType.addNew()
     {
         en = "Farmhands"
-        ru = ""
+        ru = "Батраки"
     }
     // context: ::Const.EntityType.LegendPeasantMinstrel.::Const.EntityType.addNew()
     {
         en = "Minstrel"
-        ru = ""
+        ru = "Менестрель"
     }
     // context: ::Const.EntityType.LegendPeasantMinstrel.::Const.EntityType.addNew()
     {
         en = "Minstrels"
-        ru = ""
+        ru = "Менестрели"
     }
     // context: ::Const.EntityType.LegendPeasantPoacher.::Const.EntityType.addNew()
     {
         en = "Poacher"
-        ru = ""
+        ru = "Браконьер"
     }
     // context: ::Const.EntityType.LegendPeasantPoacher.::Const.EntityType.addNew()
     {
         en = "Poachers"
-        ru = ""
+        ru = "Браконьеры"
     }
     // context: ::Const.EntityType.LegendPeasantWoodsman.::Const.EntityType.addNew()
     {
         en = "Woodcutter"
-        ru = ""
+        ru = "Дровосек"
     }
     // context: ::Const.EntityType.LegendPeasantWoodsman.::Const.EntityType.addNew()
     {
         en = "Woodsfolk"
-        ru = ""
+        ru = "Лесной народ"
     }
     // context: ::Const.EntityType.LegendPeasantMiner.::Const.EntityType.addNew()
     {
         en = "Miner"
-        ru = ""
+        ru = "Шахтёр"
     }
     // context: ::Const.EntityType.LegendPeasantMiner.::Const.EntityType.addNew()
     {
         en = "Miners"
-        ru = ""
+        ru = "Шахтёры"
     }
     // context: ::Const.EntityType.LegendPeasantSquire.::Const.EntityType.addNew()
     {
         en = "Squire"
-        ru = ""
+        ru = "Оруженосец"
     }
     // context: ::Const.EntityType.LegendPeasantSquire.::Const.EntityType.addNew()
     {
         en = "Squires"
-        ru = ""
+        ru = "Оруженосцы"
     }
     // context: ::Const.EntityType.LegendPeasantWitchHunter.::Const.EntityType.addNew()
     {
         en = "Witch Hunter"
-        ru = ""
+        ru = "Охотник на ведьм"
     }
     // context: ::Const.EntityType.LegendPeasantWitchHunter.::Const.EntityType.addNew()
     {
         en = "Witch Hunters"
-        ru = ""
+        ru = "Охотники на ведьм"
     }
     // context: ::Const.EntityType.LegendHalberdier.::Const.EntityType.addNew()
     {
         en = "Halberdier"
-        ru = ""
+        ru = "Алебардист"
     }
     // context: ::Const.EntityType.LegendHalberdier.::Const.EntityType.addNew()
     {
         en = "Halberdiers"
-        ru = ""
+        ru = "Алебардисты"
     }
     // context: ::Const.EntityType.LegendSlinger.::Const.EntityType.addNew()
     {
         en = "Slinger"
-        ru = ""
+        ru = "Пращник"
     }
     // context: ::Const.EntityType.LegendSlinger.::Const.EntityType.addNew()
     {
         en = "Slingers"
-        ru = ""
+        ru = "Пращники"
     }
     // context: ::Const.EntityType.LegendFencer.::Const.EntityType.addNew()
     {
         en = "Fencer"
-        ru = ""
+        ru = "Фехтовальщик"
     }
     // context: ::Const.EntityType.LegendFencer.::Const.EntityType.addNew()
     {
         en = "Fencers"
-        ru = ""
+        ru = "Фехтовальщики"
     }
     // context: ::Const.EntityType.BanditOutrider.::Const.EntityType.addNew()
     {
         en = "Bandit Outrider"
-        ru = ""
+        ru = "Бандит-дозорный"
     }
     // context: ::Const.EntityType.BanditOutrider.::Const.EntityType.addNew()
     {
         en = "Bandit Outriders"
-        ru = ""
+        ru = "Бандиты-дозорные"
     }
     // context: ::Const.EntityType.LegendBear.::Const.EntityType.addNew()
     {
         en = "Bear"
-        ru = ""
+        ru = "Медведь"
     }
     // context: ::Const.EntityType.LegendBear.::Const.EntityType.addNew()
     {
         en = "Bears"
-        ru = ""
+        ru = "Медведи"
     }
     // context: ::Const.EntityType.LegendCatapult.::Const.EntityType.addNew()
     {
         en = "Catapult"
-        ru = ""
+        ru = "Катапульта"
     }
     // context: ::Const.EntityType.LegendCatapult.::Const.EntityType.addNew()
     {
         en = "Catapults"
-        ru = ""
+        ru = "Катапульты"
     }
     // context: ::Const.EntityType.LegendHorse.::Const.EntityType.addNew()
     {
         en = "Horse"
-        ru = ""
+        ru = "Лошадь"
     }
     // context: ::Const.EntityType.LegendHorse.::Const.EntityType.addNew()
     {
         en = "Horses"
-        ru = ""
+        ru = "Лошади"
     }
     // context: ::Const.EntityType.SkeletonGladiator.::Const.EntityType.addNew()
     {
         en = "Ancient Gladiator"
-        ru = ""
+        ru = "Древний гладиатор"
     }
     // context: ::Const.EntityType.SkeletonGladiator.::Const.EntityType.addNew()
     {
         en = "Ancient Gladiators"
-        ru = ""
+        ru = "Древние гладиаторы"
     }
     // context: ::Const.EntityType.BanditRabblePoacher.::Const.EntityType.addNew()
     {
         en = "Bandit Rabble Poacher"
-        ru = ""
+        ru = "Браконьер из сброда"
     }
     // context: ::Const.EntityType.BanditRabblePoacher.::Const.EntityType.addNew()
     {
         en = "Bandit Rabble Poachers"
-        ru = ""
+        ru = "Браконьеры из сброда"
     }
     // context: ::Const.EntityType.BanditVermes.::Const.EntityType.addNew()
     {
         en = "Infected Bandit"
-        ru = ""
+        ru = "Заражённый бандит"
     }
     // context: ::Const.EntityType.BanditVermes.::Const.EntityType.addNew()
     {
         en = "Bandit Vermes"
-        ru = ""
+        ru = "Бандит-вермес"
     }
     // context: ::Const.EntityType.LegendManhunter.::Const.EntityType.addNew()
     {
         en = "Manhunter"
-        ru = ""
+        ru = "Охотник за головами"
     }
     // context: ::Const.EntityType.LegendManhunter.::Const.EntityType.addNew()
     {
         en = "Manhunters"
-        ru = ""
+        ru = "Охотники за головами"
     }
     // context: ::Const.EntityType.LegendManhunterVeteran.::Const.EntityType.addNew()
     {
         en = "Manhunter Veteran"
-        ru = ""
+        ru = "Ветеран-охотник за головами"
     }
     // context: ::Const.EntityType.LegendManhunterVeteran.::Const.EntityType.addNew()
     {
         en = "Manhunter Veterans"
-        ru = ""
+        ru = "Ветераны-охотники за головами"
     }
     // context: ::Const.EntityType.LegendMummyLight.::Const.EntityType.addNew()
     {
         en = "Embalmed Slave"
-        ru = ""
+        ru = "Бальзамированный раб"
     }
     // context: ::Const.EntityType.LegendMummyLight.::Const.EntityType.addNew()
     {
         en = "Embalmed Slaves"
-        ru = ""
+        ru = "Бальзамированные рабы"
     }
     // context: ::Const.EntityType.LegendMummyMedium.::Const.EntityType.addNew()
     {
         en = "Embalmed Soldier"
-        ru = ""
+        ru = "Бальзамированный солдат"
     }
     // context: ::Const.EntityType.LegendMummyMedium.::Const.EntityType.addNew()
     {
         en = "Embalmed Soldiers"
-        ru = ""
+        ru = "Бальзамированные солдаты"
     }
     // context: ::Const.EntityType.LegendMummyHeavy.::Const.EntityType.addNew()
     {
         en = "Embalmed Noble"
-        ru = ""
+        ru = "Бальзамированный дворянин"
     }
     // context: ::Const.EntityType.LegendMummyHeavy.::Const.EntityType.addNew()
     {
         en = "Embalmed Nobles"
-        ru = ""
+        ru = "Бальзамированные дворяне"
     }
     // context: ::Const.EntityType.LegendMummyQueen.::Const.EntityType.addNew()
     {
         en = "Embalmed Queen"
-        ru = ""
+        ru = "Бальзамированная королева"
     }
     // context: ::Const.EntityType.LegendMummyQueen.::Const.EntityType.addNew()
     {
         en = "Embalmed Queens"
-        ru = ""
+        ru = "Бальзамированные королевы"
     }
     // context: ::Const.EntityType.LegendMummyPriest.::Const.EntityType.addNew()
     {
         en = "Embalmed Priest"
-        ru = ""
+        ru = "Бальзамированный жрец"
     }
     // context: ::Const.EntityType.LegendMummyPriest.::Const.EntityType.addNew()
     {
         en = "Embalmed Priests"
-        ru = ""
+        ru = "Бальзамированные жрецы"
     }
     // context: ::Const.EntityType.FreeCompanySpearman.::Const.EntityType.addNew()
     {
         en = "Free Company Spearman"
-        ru = ""
+        ru = "Копейщик Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanySpearman.::Const.EntityType.addNew()
     {
         en = "Free Company Spearmen"
-        ru = ""
+        ru = "Копейщики Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanySlayer.::Const.EntityType.addNew()
     {
         en = "Free Company Slayer"
-        ru = ""
+        ru = "Убийца Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanySlayer.::Const.EntityType.addNew()
     {
         en = "Free Company Slayers"
-        ru = ""
+        ru = "Убийцы Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyFootman.::Const.EntityType.addNew()
     {
         en = "Free Company Footman"
-        ru = ""
+        ru = "Пехотинец Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyFootman.::Const.EntityType.addNew()
     {
         en = "Free Company Footmen"
-        ru = ""
+        ru = "Пехотинцы Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyArcher.::Const.EntityType.addNew()
     {
         en = "Free Company Archer"
-        ru = ""
+        ru = "Лучник Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyArcher.::Const.EntityType.addNew()
     {
         en = "Free Company Archers"
-        ru = ""
+        ru = "Лучники Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyCrossbow.::Const.EntityType.addNew()
     {
         en = "Free Company Crossbow"
-        ru = ""
+        ru = "Арбалетчик Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyCrossbow.::Const.EntityType.addNew()
     {
         en = "Free Company Crossbows"
-        ru = ""
+        ru = "Арбалетчики Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyLongbow.::Const.EntityType.addNew()
     {
         en = "Free Company Longbow"
-        ru = ""
+        ru = "Длиннолучник Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyLongbow.::Const.EntityType.addNew()
     {
         en = "Free Company Longbows"
-        ru = ""
+        ru = "Длиннолучники Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyBillman.::Const.EntityType.addNew()
     {
         en = "Free Company Billman"
-        ru = ""
+        ru = "Билльмен Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyBillman.::Const.EntityType.addNew()
     {
         en = "Free Company Billmen"
-        ru = ""
+        ru = "Билльмены Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyPikeman.::Const.EntityType.addNew()
     {
         en = "Free Company Pikeman"
-        ru = ""
+        ru = "Пикинёр Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyPikeman.::Const.EntityType.addNew()
     {
         en = "Free Company Pikemen"
-        ru = ""
+        ru = "Пикинёры Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyInfantry.::Const.EntityType.addNew()
     {
         en = "Free Company Infantry"
-        ru = ""
+        ru = "Пехота Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyLeader.::Const.EntityType.addNew()
     {
         en = "Free Company Leader"
-        ru = ""
+        ru = "Командир Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyLeader.::Const.EntityType.addNew()
     {
         en = "Free Company Leaders"
-        ru = ""
+        ru = "Командиры Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyLeaderLow.::Const.EntityType.addNew()
     {
         en = "Free Company Ringleader"
-        ru = ""
+        ru = "Главарь Вольной роты"
     }
     // context: ::Const.EntityType.FreeCompanyLeaderLow.::Const.EntityType.addNew()
     {
         en = "Free Company Ringleaders"
-        ru = ""
+        ru = "Главари Вольной роты"
     }
     // context: ::Const.EntityType.LegendManhunterRanged.::Const.EntityType.addNew()
     {
         en = "Manhunter Handgonner"
-        ru = ""
+        ru = "Охотник за головами с ручницей"
     }
     // context: ::Const.EntityType.LegendManhunterRanged.::Const.EntityType.addNew()
     {
         en = "Manhunter Handgonners"
-        ru = ""
+        ru = "Охотники за головами с ручницами"
     }
     // context: ::Const.EntityType.LegendManhunterVeteranRanged.::Const.EntityType.addNew()
     {
         en = "Manhunter Veteran Handgonner"
-        ru = ""
+        ru = "Ветеран-охотник за головами с ручницей"
     }
     // context: ::Const.EntityType.LegendManhunterVeteranRanged.::Const.EntityType.addNew()
     {
         en = "Manhunter Veteran Handgonners"
-        ru = ""
+        ru = "Ветераны-охотники за головами с ручницами"
     }
     // context: ::Const.EntityType.LegendNobleGuard.::Const.EntityType.addNew()
     {
         en = "Royal Guard"
-        ru = ""
+        ru = "Королевский гвардеец"
     }
     // context: ::Const.EntityType.LegendNobleGuard.::Const.EntityType.addNew()
     {
         en = "Royal Guards"
-        ru = ""
+        ru = "Королевские гвардейцы"
     }
     // context: ::Const.EntityType.LegendManAtArms.::Const.EntityType.addNew()
     {
         en = "Veteran Knight"
-        ru = ""
+        ru = "Рыцарь-ветеран"
     }
     // context: ::Const.EntityType.LegendManAtArms.::Const.EntityType.addNew()
     {
         en = "Veteran Knights"
-        ru = ""
+        ru = "Рыцари-ветераны"
     }
     // context: ::Const.EntityType.LegendBasiliskDrone.::Const.EntityType.addNew()
     {
         en = "Basilisk Drone"
-        ru = ""
+        ru = "Василиск-трутень"
     }
     // context: ::Const.EntityType.LegendBasiliskDrone.::Const.EntityType.addNew()
     {
         en = "Basilisk Drones"
-        ru = ""
+        ru = "Василиски-трутни"
     }
     // context: ::Const.EntityType.LegendCaravanPolearm.::Const.EntityType.addNew()
     {
         en = "Caravan Polearm"
-        ru = ""
+        ru = "Караванный древковщик"
     }
     // context: ::Const.EntityType.LegendCaravanPolearm.::Const.EntityType.addNew()
     {
         en = "Caravan Polearms"
-        ru = ""
+        ru = "Караванные древковщики"
     }
     // context: ::Const.EntityType.NobleEliteFootman.::Const.EntityType.addNew()
     {
         en = "Elite Footman"
-        ru = ""
+        ru = "Элитный пехотинец"
     }
     // context: ::Const.EntityType.NobleEliteFootman.::Const.EntityType.addNew()
     {
         en = "Elite Footmen"
-        ru = ""
+        ru = "Элитные пехотинцы"
     }
     // context: ::Const.EntityType.NoblePollax.::Const.EntityType.addNew()
     {
         en = "Pollaxe"
-        ru = ""
+        ru = "Полэкс"
     }
     // context: ::Const.EntityType.NoblePollax.::Const.EntityType.addNew()
     {
         en = "Pollaxes"
-        ru = ""
+        ru = "Полэксы"
     }
     // context: ::Const.EntityType.NobleSureshot.::Const.EntityType.addNew()
     {
         en = "Sureshot"
-        ru = ""
+        ru = "Снайпер"
     }
     // context: ::Const.EntityType.NobleSureshot.::Const.EntityType.addNew()
     {
         en = "Sureshots"
-        ru = ""
+        ru = "Снайперы"
     }
     // context: ::Const.EntityType.LegendBasiliskSentry.::Const.EntityType.addNew()
     {
         en = "Basilisk Sentry"
-        ru = ""
+        ru = "Василиск-страж"
     }
     // context: ::Const.EntityType.LegendBasiliskSentry.::Const.EntityType.addNew()
     {
         en = "Basilisk Sentries"
-        ru = ""
+        ru = "Василиски-стражи"
     }
     // context: ::Const.EntityType.LegendSighthound.::Const.EntityType.addNew()
     {
         en = "Sighthound"
-        ru = ""
+        ru = "Борзая"
     }
     // context: ::Const.EntityType.LegendSighthound.::Const.EntityType.addNew()
     {
         en = "Sighthounds"
-        ru = ""
+        ru = "Борзые"
     }
     // context: ::Const.EntityType.LegendArmoredSighthound.::Const.EntityType.addNew()
     {
         en = "Armored Sighthound"
-        ru = ""
+        ru = "Бронированная борзая"
     }
     // context: ::Const.EntityType.LegendEnragedHyena.::Const.EntityType.addNew()
     {
         en = "Enraged Hyena"
-        ru = ""
+        ru = "Бешеная гиена"
     }
     // context: ::Const.EntityType.LegendEnragedHyena.::Const.EntityType.addNew()
     {
         en = "Enraged Hyenas"
-        ru = ""
+        ru = "Бешеные гиены"
     }
     // context: ::Const.EntityType.LegendGoblinHarrier.::Const.EntityType.addNew()
     {
         en = "Goblin Harrier"
-        ru = ""
+        ru = "Гоблин-налётчик"
     }
     // context: ::Const.EntityType.LegendGoblinHarrier.::Const.EntityType.addNew()
     {
         en = "Goblin Harriers"
-        ru = ""
+        ru = "Гоблины-налётчики"
     }
     // context: ::Const.EntityType.LegendGoblinFiend.::Const.EntityType.addNew()
     {
         en = "Goblin Fiend"
-        ru = ""
+        ru = "Гоблин-изверг"
     }
     // context: ::Const.EntityType.LegendGoblinFiend.::Const.EntityType.addNew()
     {
         en = "Goblin Fiends"
-        ru = ""
+        ru = "Гоблины-изверги"
     }
     // context: ::Const.EntityType.LegendGoblinAmbusherHigh.::Const.EntityType.addNew()
     {
         en = "Goblin Ambusher"
-        ru = ""
+        ru = "Гоблин-засадник"
     }
     // context: ::Const.EntityType.LegendGoblinAmbusherHigh.::Const.EntityType.addNew()
     {
         en = "Goblin Ambushers"
-        ru = ""
+        ru = "Гоблины-засадники"
     }
     // context: ::Const.EntityType.LegendGoblinTribeDefender.::Const.EntityType.addNew()
     {
         en = "Goblin Tribe Defender"
-        ru = ""
+        ru = "Защитник племени гоблинов"
     }
     // context: ::Const.EntityType.LegendGoblinTribeDefender.::Const.EntityType.addNew()
     {
         en = "Goblin Tribe Defenders"
-        ru = ""
+        ru = "Защитники племени гоблинов"
     }
     // context: ::Const.EntityType.LegendGoblinDirewolfRider.::Const.EntityType.addNew()
     {
         en = "Direwolf Rider"
-        ru = ""
+        ru = "Наездник на лютоволке"
     }
     // context: ::Const.EntityType.LegendGoblinDirewolfRider.::Const.EntityType.addNew()
     {
         en = "Direwolf Riders"
-        ru = ""
+        ru = "Наездники на лютоволках"
     }
     // context: ::Const.EntityType.LegendGoblinWhiteDirewolfRider.::Const.EntityType.addNew()
     {
         en = "White Direwolf Rider"
-        ru = ""
+        ru = "Наездник на белом лютоволке"
     }
     // context: ::Const.EntityType.LegendGoblinWhiteDirewolfRider.::Const.EntityType.addNew()
     {
         en = "White Direwolf Riders"
-        ru = ""
+        ru = "Наездники на белых лютоволках"
     }
     // context: ::Const.EntityType.LegendGoblinWitchDoctor.::Const.EntityType.addNew()
     {
         en = "Goblin Witchdoctor"
-        ru = ""
+        ru = "Гоблин-колдун"
     }
     // context: ::Const.EntityType.LegendGoblinWitchDoctor.::Const.EntityType.addNew()
     {
         en = "Goblin Witchdoctors"
-        ru = ""
+        ru = "Гоблины-колдуны"
     }
     // context: ::Const.EntityType.LegendBarbarianPillager.::Const.EntityType.addNew()
     {
         en = "Barbarian Pillager"
-        ru = ""
+        ru = "Варвар-грабитель"
     }
     // context: ::Const.EntityType.LegendBarbarianPillager.::Const.EntityType.addNew()
     {
         en = "Barbarian Pillagers"
-        ru = ""
+        ru = "Варвары-грабители"
     }
     // context: ::Const.EntityType.LegendBarbarianBloodletter.::Const.EntityType.addNew()
     {
         en = "Barbarian Bloodletter"
-        ru = ""
+        ru = "Варвар-кровопускатель"
     }
     // context: ::Const.EntityType.LegendBarbarianBloodletter.::Const.EntityType.addNew()
     {
         en = "Barbarian Bloodletters"
-        ru = ""
+        ru = "Варвары-кровопускатели"
     }
     // context: ::Const.EntityType.LegendBarbarianRunechosen.::Const.EntityType.addNew()
     {
         en = "Barbarian Runechosen"
-        ru = ""
+        ru = "Варвар-руноизбранник"
     }
     // context: ::Const.EntityType.LegendWicht.::Const.EntityType.addNew()
     {
         en = "Wicht"
-        ru = ""
+        ru = "Вихт"
     }
     // context: ::Const.EntityType.LegendWicht.::Const.EntityType.addNew()
     {
         en = "Wichts"
-        ru = ""
+        ru = "Вихты"
     }
     // context: ::Const.EntityType.LegendBanditExecutioner.::Const.EntityType.addNew()
     {
         en = "Bandit Executioner"
-        ru = ""
+        ru = "Бандит-палач"
     }
     // context: ::Const.EntityType.LegendBanditExecutioner.::Const.EntityType.addNew()
     {
         en = "Bandit Executioners"
-        ru = ""
+        ru = "Бандиты-палачи"
     }
     // context: ::Const.EntityType.LegendExecutionerHigh.::Const.EntityType.addNew()
     {
         en = "Executioner"
-        ru = ""
+        ru = "Палач"
     }
     // context: ::Const.EntityType.LegendExecutionerHigh.::Const.EntityType.addNew()
     {
         en = "Executioners"
-        ru = ""
+        ru = "Палачи"
     }
     // context: ::Const.EntityType.LegendEscapedGladiator.::Const.EntityType.addNew()
     {
         en = "Escaped Gladiator"
-        ru = ""
+        ru = "Беглый гладиатор"
     }
     // context: ::Const.EntityType.LegendEscapedGladiator.::Const.EntityType.addNew()
     {
         en = "Escaped Gladiators"
-        ru = ""
+        ru = "Беглые гладиаторы"
     }
     // FILE: mod_legends\!!config\_tooltip_templates.nut
     // context: colors
@@ -909,482 +909,482 @@ local pairs = [
     // context: ::Legends.Active.AlpTeleport.Name
     {
         en = "Fade"
-        ru = ""
+        ru = "Раствориться"
     }
     // context: ::Legends.Active.BandageAlly.Name
     {
         en = "Use Bandages"
-        ru = ""
+        ru = "Использовать бинты"
     }
     // context: ::Legends.Active.BerserkerMushrooms.Name
     {
         en = "Eat or Give Strange Mushrooms"
-        ru = ""
+        ru = "Съесть или дать странные грибы"
     }
     // context: ::Legends.Active.BreakAllyFree.Name
     {
         en = "Free Ally"
-        ru = ""
+        ru = "Освободить союзника"
     }
     // context: ::Legends.Active.CenserCastigate.Name
     {
         en = "Castigate"
-        ru = ""
+        ru = "Бичевать"
     }
     // context: ::Legends.Active.CoatWithPoison.Name
     {
         en = "Use Poison"
-        ru = ""
+        ru = "Использовать яд"
     }
     // context: ::Legends.Active.CoatWithSpiderPoison.Name
     {
         en = "Use Poisoned Oil"
-        ru = ""
+        ru = "Использовать отравленное масло"
     }
     // context: ::Legends.Active.CrushArmor.Name
     {
         en = "Destroy Armor"
-        ru = ""
+        ru = "Разрушить броню"
     }
     // context: ::Legends.Active.DrinkAntidote.Name
     {
         en = "Drink or Give Antidote"
-        ru = ""
+        ru = "Выпить или дать противоядие"
     }
     // context: ::Legends.Active.EstocStab.Name
     {
         en = "Stab"
-        ru = ""
+        ru = "Укол"
     }
     // context: ::Legends.Active.ExeSwordDecapitate.Name
     {
         en = "Decapitate"
-        ru = ""
+        ru = "Обезглавить"
     }
     // context: ::Legends.Active.FakeDrinkNightVision.Name
     {
         en = "Drink Night Owl Elixir"
-        ru = ""
+        ru = "Выпить эликсир ночной совы"
     }
     // context: ::Legends.Active.GeomancyOnce.Name
     {
         en = "Geomancy"
-        ru = ""
+        ru = "Геомантия"
     }
     // context: ::Legends.Active.GhostOverheadStrike.Name
     {
         en = "Overhead Strike"
-        ru = ""
+        ru = "Удар сверху"
     }
     // context: ::Legends.Active.GhostSplit.Name
     {
         en = "Split"
-        ru = ""
+        ru = "Расколоть"
     }
     // context: ::Legends.Active.GhostSwing.Name
     {
         en = "Swing"
-        ru = ""
+        ru = "Взмах"
     }
     // context: ::Legends.Active.GoblinWhip.Name
     {
         en = "Whip"
-        ru = ""
+        ru = "Хлыст"
     }
     // context: ::Legends.Active.GolemGrapple.Name
     {
         en = "Grapple"
-        ru = ""
+        ru = "Захват"
     }
     // context: ::Legends.Active.GreaterFleshGolemAttack.Name
     {
         en = "Clout"
-        ru = ""
+        ru = "Оплеуха"
     }
     // context: ::Legends.Active.Hammer.Name
     {
         en = "Batter"
-        ru = ""
+        ru = "Избивать"
     }
     // context: ::Legends.Active.HandToHand.Name
     {
         en = "Hand-to-Hand Attack"
-        ru = ""
+        ru = "Атака врукопашную"
     }
     // context: ::Legends.Active.IgniteFirelance.Name
     {
         en = "Ignite"
-        ru = ""
+        ru = "Поджечь"
     }
     // context: ::Legends.Active.Insects.Name
     {
         en = "Swarm of Insects"
-        ru = ""
+        ru = "Рой насекомых"
     }
     // context: ::Legends.Active.KrakenBite.Name
     {
         en = "Bite"
-        ru = ""
+        ru = "Укус"
     }
     // context: ::Legends.Active.KrakenDevour.Name
     {
         en = "Devour"
-        ru = ""
+        ru = "Пожирать"
     }
     // context: ::Legends.Active.KrakenEnsnare.Name
     {
         en = "Ensnare"
-        ru = ""
+        ru = "Опутать"
     }
     // context: ::Legends.Active.KrakenMoveEnsnared.Name
     {
         en = "Drag"
-        ru = ""
+        ru = "Волочить"
     }
     // context: ::Legends.Active.KrakenMove.Name
     {
         en = "Move Tentacle"
-        ru = ""
+        ru = "Двинуть щупальце"
     }
     // context: ::Legends.Active.LesserFleshGolemAttack.Name
     {
         en = "Smack"
-        ru = ""
+        ru = "Шлепок"
     }
     // context: ::Legends.Active.LightningStorm.Name
     {
         en = "Lightning Strike"
-        ru = ""
+        ru = "Удар молнии"
     }
     // context: ::Legends.Active.MergeGolem.Name
     {
         en = "Merge Living Sands"
-        ru = ""
+        ru = "Слиться с живым песком"
     }
     // context: ::Legends.Active.RaiseAllUndead.Name
     {
         en = "The Black Book"
-        ru = ""
+        ru = "Чёрная книга"
     }
     // context: ::Legends.Active.RallyTheTroops.Name
     {
         en = "Rally"
-        ru = ""
+        ru = "Сплочение"
     }
     // context: ::Legends.Active.ReloadBolt.Name
     {
         en = "Reload"
-        ru = ""
+        ru = "Перезарядка"
     }
     // context: ::Legends.Active.ShootStake.Name
     {
         en = "Shoot Heavy Bolt"
-        ru = ""
+        ru = "Выстрел тяжёлым болтом"
     }
     // context: ::Legends.Active.SlashLightning.Name
     {
         en = "Lightbringer"
-        ru = ""
+        ru = "Светоносец"
     }
     // context: ::Legends.Active.SpiderBite.Name
     {
         en = "Webknecht Bite"
-        ru = ""
+        ru = "Укус сетеплёта"
     }
     // context: ::Legends.Active.SummonFlyingSkulls.Name
     {
         en = "Raise Screaming Skulls"
-        ru = ""
+        ru = "Поднять вопящие черепа"
     }
     // context: ::Legends.Active.SummonMirrorImage.Name
     {
         en = "Mirror Image"
-        ru = ""
+        ru = "Зеркальное отражение"
     }
     // context: ::Legends.Active.Sweep.Name
     {
         en = "Sweeping Strike"
-        ru = ""
+        ru = "Размашистый удар"
     }
     // context: ::Legends.Active.TailSlamBig.Name
     {
         en = "Tail Slam"
-        ru = ""
+        ru = "Удар хвостом"
     }
     // context: ::Legends.Active.Teleport.Name
     {
         en = "Spirit Walk"
-        ru = ""
+        ru = "Шаг духа"
     }
     // context: ::Legends.Active.ThrowBalls.Name
     {
         en = "Throw Bola"
-        ru = ""
+        ru = "Бросить болу"
     }
     // context: ::Legends.Active.ThrowDazeBomb.Name
     {
         en = "Throw Flash Pot"
-        ru = ""
+        ru = "Бросить слепящий горшок"
     }
     // context: ::Legends.Active.ThrowFireBomb.Name
     {
         en = "Throw Fire Pot"
-        ru = ""
+        ru = "Бросить огненный горшок"
     }
     // context: ::Legends.Active.ThrowGolem.Name
     {
         en = "Throw Living Sand"
-        ru = ""
+        ru = "Бросить живой песок"
     }
     // context: ::Legends.Active.ThrowHolyWater.Name
     {
         en = "Throw Blessed Water"
-        ru = ""
+        ru = "Бросить святую воду"
     }
     // context: ::Legends.Active.ThrowSmokeBomb.Name
     {
         en = "Throw Smoke Pot"
-        ru = ""
+        ru = "Бросить дымовой горшок"
     }
     // context: ::Legends.Active.UnleashWolf.Name
     {
         en = "Unleash Wardog"
-        ru = ""
+        ru = "Спустить боевого пса"
     }
     // context: ::Legends.Active.UprootSmall.Name
     {
         en = "Uproot"
-        ru = ""
+        ru = "Вырвать с корнем"
     }
     // context: ::Legends.Active.Web.Name
     {
         en = "Weave Web"
-        ru = ""
+        ru = "Плести паутину"
     }
     // context: ::Legends.Active.WerewolfBite.Name
     {
         en = "Direwolf Bite"
-        ru = ""
+        ru = "Укус лютоволка"
     }
     // context: ::Legends.Active.WhipSlave.Name
     {
         en = "Crack the Whip"
-        ru = ""
+        ru = "Щёлкнуть хлыстом"
     }
     // context: ::Legends.Active.LegendAlpSummonNightmare.Name
     {
         en = "Conjure Nightmare"
-        ru = ""
+        ru = "Призвать кошмар"
     }
     // context: ::Legends.Active.LegendAlpRealmOfShadow.Name
     {
         en = "Shadow Mist"
-        ru = ""
+        ru = "Теневой туман"
     }
     // context: ::Legends.Active.LegendBackstab.Name
     {
         en = "Backstab"
-        ru = ""
+        ru = "Удар в спину"
     }
     // context: ::Legends.Active.LegendBansheeScream.Name
     {
         en = "Banshee Scream"
-        ru = ""
+        ru = "Вопль банши"
     }
     // context: ::Legends.Active.LegendBasiliskPeck.Name
     {
         en = "Peck"
-        ru = ""
+        ru = "Клевать"
     }
     // context: ::Legends.Active.LegendBasiliskSentryFowleye.Name
     {
         en = "Fowl Eye"
-        ru = ""
+        ru = "Глаз птицы"
     }
     // context: ::Legends.Active.LegendBasiliskSentryInject.Name
     {
         en = "Inject"
-        ru = ""
+        ru = "Ввести"
     }
     // context: ::Legends.Active.LegendCoatWithRedbackPoison.Name
     {
         en = "Use Redback Poison"
-        ru = ""
+        ru = "Использовать яд красного паука"
     }
     // context: ::Legends.Active.LegendDemonHoundBite.Name
     {
         en = "Höllenhund Bite"
-        ru = ""
+        ru = "Укус хёлленхунда"
     }
     // context: ::Legends.Active.LegendDrinkBeer.Name
     {
         en = "Drink or Give Beer"
-        ru = ""
+        ru = "Выпить или дать пиво"
     }
     // context: ::Legends.Active.LegendDrinkHeartwoodSap.Name
     {
         en = "Drink or Give Heartwood Sap"
-        ru = ""
+        ru = "Выпить или дать сок сердцевинного дерева"
     }
     // context: ::Legends.Active.LegendDrinkHexeIchorPotion.Name
     {
         en = "Drink or Give Hexe Ichor Potion"
-        ru = ""
+        ru = "Выпить или дать зелье из ихора ведьмы"
     }
     // context: ::Legends.Active.LegendDrinkLiquor.Name
     {
         en = "Drink or Give Liquor"
-        ru = ""
+        ru = "Выпить или дать крепкий алкоголь"
     }
     // context: ::Legends.Active.LegendDrinkMead.Name
     {
         en = "Drink or Give Mead"
-        ru = ""
+        ru = "Выпить или дать медовуху"
     }
     // context: ::Legends.Active.LegendDrinkSkinGhoulBlood.Name
     {
         en = "Drink or Give Skin Ghoul Blood"
-        ru = ""
+        ru = "Выпить или дать кровь бледного упыря"
     }
     // context: ::Legends.Active.LegendDrinkStollwurmBlood.Name
     {
         en = "Drink or Give Stollwurm Blood"
-        ru = ""
+        ru = "Выпить или дать кровь штолльвурма"
     }
     // context: ::Legends.Active.LegendDrinkWine.Name
     {
         en = "Drink or Give Wine"
-        ru = ""
+        ru = "Выпить или дать вино"
     }
     // context: ::Legends.Active.LegendFalcon.Name
     {
         en = "Unleash Falcon"
-        ru = ""
+        ru = "Спустить сокола"
     }
     // context: ::Legends.Active.LegendHalberdSmite.Name
     {
         en = "Smite"
-        ru = ""
+        ru = "Кара"
     }
     // context: ::Legends.Active.LegendIncoming.Name
     {
         en = "Incoming!"
-        ru = ""
+        ru = "Летит!"
     }
     // context: ::Legends.Active.LegendLaunchHolyWater.Name
     {
         en = "Launch Blessed Water"
-        ru = ""
+        ru = "Метнуть святую воду"
     }
     // context: ::Legends.Active.LegendNightmareTouch.Name
     {
         en = "Terror"
-        ru = ""
+        ru = "Ужас"
     }
     // context: ::Legends.Active.LegendNinetailsDisarm.Name
     {
         en = "Disarm"
-        ru = ""
+        ru = "Обезоружить"
     }
     // context: ::Legends.Active.LegendOmsAmphora.Name
     {
         en = "Drink from Amphora"
-        ru = ""
+        ru = "Выпить из амфоры"
     }
     // context: ::Legends.Active.LegendShootPreciseStone.Name
     {
         en = "Precise Shot"
-        ru = ""
+        ru = "Точный выстрел"
     }
     // context: ::Legends.Active.LegendShootStone.Name
     {
         en = "Loose Stone"
-        ru = ""
+        ru = "Отдельный камень"
     }
     // context: ::Legends.Active.LegendSkinGhoulSwallowWhole.Name
     {
         en = "Swallow Whole"
-        ru = ""
+        ru = "Проглотить целиком"
     }
     // context: ::Legends.Active.LegendSpawnZombieHigh.Name
     {
         en = "Summon Heavy Zombie"
-        ru = ""
+        ru = "Призвать тяжёлого зомби"
     }
     // context: ::Legends.Active.LegendSpawnZombieLow.Name
     {
         en = "Summon Light Zombie"
-        ru = ""
+        ru = "Призвать лёгкого зомби"
     }
     // context: ::Legends.Active.LegendSpawnZombieMed.Name
     {
         en = "Summon Medium Zombie"
-        ru = ""
+        ru = "Призвать среднего зомби"
     }
     // context: ::Legends.Active.LegendStollwurmMove.Name
     {
         en = "Burrow"
-        ru = ""
+        ru = "Зарыться"
     }
     // context: ::Legends.Active.LegendStollwurmMoveTail.Name
     {
         en = "Burrow Tail"
-        ru = ""
+        ru = "Удар хвостом из-под земли"
     }
     // context: ::Legends.Active.LegendUnleashHound.Name
     {
         en = "Summon Hound"
-        ru = ""
+        ru = "Призвать пса"
     }
     // context: ::Legends.Active.LegendUnleashWolf.Name
     {
         en = "Summon Wolf"
-        ru = ""
+        ru = "Призвать волка"
     }
     // context: ::Legends.Active.LegendValaChantDisharmony.Name
     {
         en = "Disharmony"
-        ru = ""
+        ru = "Разлад"
     }
     // context: ::Legends.Active.LegendValaChantFury.Name
     {
         en = "Fury"
-        ru = ""
+        ru = "Ярость"
     }
     // context: ::Legends.Active.LegendValaChantHeightenedSenses.Name
     {
         en = "Heightened Senses"
-        ru = ""
+        ru = "Обострённые чувства"
     }
     // context: ::Legends.Active.LegendValaWardenPaleTouch.Name
     {
         en = "Pale Touch"
-        ru = ""
+        ru = "Бледное прикосновение"
     }
     // context: ::Legends.Active.LegendValaWardenWail.Name
     {
         en = "Wail"
-        ru = ""
+        ru = "Вопль"
     }
     // context: ::Legends.Active.LegendWerewolfClaws.Name
     {
         en = "Direwolf Claws"
-        ru = ""
+        ru = "Когти лютоволка"
     }
     // context: ::Legends.Active.LegendWerewolfHowl.Name
     {
         en = "Howl"
-        ru = ""
+        ru = "Вой"
     }
     // context: ::Legends.Active.LegendWhipDebilitate.Name
     {
         en = "Debilitate"
-        ru = ""
+        ru = "Ослаблять"
     }
     // context: ::Legends.Active.LegendHorsePirouette.Name
     {
         en = "Pirouette"
-        ru = ""
+        ru = "Пируэт"
     }
     // FILE: mod_legends\!!config\backgrounds_defs.nut
     // context: ::Legends.Backgrounds.defaultDef.ID.::format()
@@ -1392,197 +1392,197 @@ local pairs = [
     // context: ::Legends.Background.AssassinSouthern.Name
     {
         en = "Assassin"
-        ru = ""
+        ru = "Убийца"
     }
     // context: ::Legends.Background.BeggarSouthern.Name
     {
         en = "Beggar"
-        ru = ""
+        ru = "Нищий"
     }
     // context: ::Legends.Background.CaravanHandSouthern.Name
     {
         en = "Caravan Hand"
-        ru = ""
+        ru = "Караванщик"
     }
     // context: ::Legends.Background.Companion2h.Name
     {
         en = "Companion"
-        ru = ""
+        ru = "Спутник"
     }
     // context: ::Legends.Background.CrippleSouthern.Name
     {
         en = "Cripple"
-        ru = ""
+        ru = "Калека"
     }
     // context: ::Legends.Background.DaytalerSouthern.Name
     {
         en = "Daytaler"
-        ru = ""
+        ru = "Подёнщик"
     }
     // context: ::Legends.Background.EunuchSouthern.Name
     {
         en = "Eunuch"
-        ru = ""
+        ru = "Евнух"
     }
     // context: ::Legends.Background.FishermanSouthern.Name
     {
         en = "Fisherman"
-        ru = ""
+        ru = "Рыбак"
     }
     // context: ::Legends.Background.GamblerSouthern.Name
     {
         en = "Gambler"
-        ru = ""
+        ru = "Игрок"
     }
     // context: ::Legends.Background.GladiatorOrigin.Name
     {
         en = "Gladiator"
-        ru = ""
+        ru = "Гладиатор"
     }
     // context: ::Legends.Background.HistorianSouthern.Name
     {
         en = "Historian"
-        ru = ""
+        ru = "Летописец"
     }
     // context: ::Legends.Background.JugglerSouthern.Name
     {
         en = "Juggler"
-        ru = ""
+        ru = "Жонглёр"
     }
     // context: ::Legends.Background.KingsGuard.Name
     {
         en = "King's Guard"
-        ru = ""
+        ru = "Королевский гвардеец"
     }
     // context: ::Legends.Background.NomadRanged.Name
     {
         en = "Nomad"
-        ru = ""
+        ru = "Кочевник"
     }
     // context: ::Legends.Background.Paladin.Name
     {
         en = "Oathtaker"
-        ru = ""
+        ru = "Клятвенник"
     }
     // context: ::Legends.Background.PeddlerSouthern.Name
     {
         en = "Peddler"
-        ru = ""
+        ru = "Коробейник"
     }
     // context: ::Legends.Background.ShepherdSouthern.Name
     {
         en = "Shepherd"
-        ru = ""
+        ru = "Пастух"
     }
     // context: ::Legends.Background.SlaveBarbarian.Name
     {
         en = "Slave"
-        ru = ""
+        ru = "Раб"
     }
     // context: ::Legends.Background.TailorSouthern.Name
     {
         en = "Tailor"
-        ru = ""
+        ru = "Портной"
     }
     // context: ::Legends.Background.ThiefSouthern.Name
     {
         en = "Thief"
-        ru = ""
+        ru = "Вор"
     }
     // context: ::Legends.Background.LegendAdventurousNobleRanged.Name
     {
         en = "Adventurous Noble"
-        ru = ""
+        ru = "Дворянин-авантюрист"
     }
     // context: ::Legends.Background.LegendCommanderAssassin.Name
     {
         en = "Master Assassin"
-        ru = ""
+        ru = "Мастер-убийца"
     }
     // context: ::Legends.Background.LegendCommanderBeggar.Name
     {
         en = "Framed Beggar"
-        ru = ""
+        ru = "Оговорённый нищий"
     }
     // context: ::Legends.Background.LegendCommanderBerserker.Name
     {
         en = "Chosen Berserker"
-        ru = ""
+        ru = "Избранный берсерк"
     }
     // context: ::Legends.Background.LegendCommanderCrusader.Name
     {
         en = "Holy Crusader"
-        ru = ""
+        ru = "Святой крестоносец"
     }
     // context: ::Legends.Background.LegendCommanderNecro.Name
     {
         en = "Master Necromancer"
-        ru = ""
+        ru = "Мастер-некромант"
     }
     // context: ::Legends.Background.LegendCommanderNoble.Name
     {
         en = "Noble Usurper"
-        ru = ""
+        ru = "Знатный узурпатор"
     }
     // context: ::Legends.Background.LegendCommanderPeddler.Name
     {
         en = "Merchant"
-        ru = ""
+        ru = "Купец"
     }
     // context: ::Legends.Background.LegendCommanderRanger.Name
     {
         en = "Ranger"
-        ru = ""
+        ru = "Рейнджер"
     }
     // context: ::Legends.Background.LegendConscriptRanged.Name
     {
         en = "Conscript Gunner"
-        ru = ""
+        ru = "Призывник-стрелок"
     }
     // context: ::Legends.Background.LegendDisownedNobleRanged.Name
     {
         en = "Disowned Noble"
-        ru = ""
+        ru = "Отвергнутый дворянин"
     }
     // context: ::Legends.Background.LegendLegionAuxiliary.Name
     {
         en = "Auxiliary"
-        ru = ""
+        ru = "Ауксиларий"
     }
     // context: ::Legends.Background.LegendLegionCenturion.Name
     {
         en = "Centurion"
-        ru = ""
+        ru = "Центурион"
     }
     // context: ::Legends.Background.LegendLegionHonourGuard.Name
     {
         en = "Honour Guard"
-        ru = ""
+        ru = "Почётная стража"
     }
     // context: ::Legends.Background.LegendLegionLegate.Name
     {
         en = "Legate"
-        ru = ""
+        ru = "Легат"
     }
     // context: ::Legends.Background.LegendLegionLegionary.Name
     {
         en = "Legionary"
-        ru = ""
+        ru = "Легионер"
     }
     // context: ::Legends.Background.LegendLegionPrefect.Name
     {
         en = "Prefect"
-        ru = ""
+        ru = "Префект"
     }
     // context: ::Legends.Background.LegendLegionSlave.Name
     {
         en = "Servus"
-        ru = ""
+        ru = "Серв"
     }
     // context: ::Legends.Background.LegendManAtArms.Name
     {
         en = "Man-At-Arms"
-        ru = ""
+        ru = "Воитель"
     }
     // FILE: mod_legends\!!config\camp_contracts.nut
     // context: ::Legends.CampContracts.IntroBarbarians.ID
@@ -1631,87 +1631,87 @@ local pairs = [
     // context: ::Const.BackgroundTypeName.None
     {
         en = "None"
-        ru = ""
+        ru = "Нет"
     }
     // context: ::Const.BackgroundTypeName.Crusader
     {
         en = "Crusader"
-        ru = ""
+        ru = "Крестоносец"
     }
     // context: ::Const.BackgroundTypeName.Combat
     {
         en = "Combat"
-        ru = ""
+        ru = "Боевой"
     }
     // context: ::Const.BackgroundTypeName.ConvertedCultist
     {
         en = "Converted Cultist"
-        ru = ""
+        ru = "Обращённый культист"
     }
     // context: ::Const.BackgroundTypeName.Druid
     {
         en = "Druid"
-        ru = ""
+        ru = "Друид"
     }
     // context: ::Const.BackgroundTypeName.Educated
     {
         en = "Educated"
-        ru = ""
+        ru = "Образованный"
     }
     // context: ::Const.BackgroundTypeName.Female
     {
         en = "Female"
-        ru = ""
+        ru = "Женщина"
     }
     // context: ::Const.BackgroundTypeName.Noble
     {
         en = "Noble"
-        ru = ""
+        ru = "Знать"
     }
     // context: ::Const.BackgroundTypeName.Lowborn
     {
         en = "Lowborn"
-        ru = ""
+        ru = "Простолюдин"
     }
     // context: ::Const.BackgroundTypeName.OffendedByViolence
     {
         en = "Offended By Violence"
-        ru = ""
+        ru = "Неприятие насилия"
     }
     // context: ::Const.BackgroundTypeName.Outlaw
     {
         en = "Outlaw"
-        ru = ""
+        ru = "Изгой"
     }
     // context: ::Const.BackgroundTypeName.Performing
     {
         en = "Performing"
-        ru = ""
+        ru = "Артист"
     }
     // context: ::Const.BackgroundTypeName.Scenario
     {
         en = "Scenario"
-        ru = ""
+        ru = "Происхождение"
     }
     // context: ::Const.BackgroundTypeName.Stabled
     {
         en = "Stabled"
-        ru = ""
+        ru = "Конюшенный"
     }
     // context: ::Const.BackgroundTypeName.Untalented
     {
         en = "Untalented"
-        ru = ""
+        ru = "Бесталанный"
     }
     // context: ::Const.BackgroundTypeName.Cultist
     {
         en = "Cultist"
-        ru = ""
+        ru = "Культист"
     }
     // context: ::Const.BackgroundTypeName.ExpertHunter
     {
         en = "Expert Hunter"
-        ru = ""
+        ru = "Опытный охотник"
     }
     // FILE: mod_legends\!!config\character_backgrounds.nut
     // context: ::Legends.Backgrounds.Tag.Skeleton
@@ -6958,625 +6958,605 @@ local pairs = [
     // context: ::Legends.Effects.defaultDef.ID.::format()
     // en = "<_def.Type>.<snakeCase>"  // внутренний идентификатор
     // context: ::Legends.Effects.defaultDef.IconMini.::format()
-    {
-        // IconMini = ::format("%s_effect_mini", snakeCase),
-        mode = "pattern"
-        en = "<snakeCase>_effect_mini"
-        ru = ""
-    }
+    // en = "<snakeCase>_effect_mini"  // внутренний путь к спрайту
     // context: ::Legends.Effects.defaultDef.Overlay.::format()
-    {
-        // Overlay = ::format("%s_effect", snakeCase),
-        mode = "pattern"
-        en = "<snakeCase>_effect"
-        ru = ""
-    }
+    // en = "<snakeCase>_effect"  // внутренний путь к спрайту
     // context: ::Legends.Effects.transformDef.defaultDef.Name
     {
-        // defaultDef.Name <- "Rune Sigil: " + nameTokens[nameTokens.len() - 1];
         mode = "pattern"
-        en = "Rune Sigil: <nameTokens[nameTokens.len()-1]>"
-        ru = ""
+        en = "Rune Sigil: <name:str>"
+        ru = "Рунная сигила: <name>"
     }
     // context: ::Legends.Effects.addEffectDefObjects.def.Type
-    {
-        en = "effects"
-        ru = ""
-    }
+    // en = "effects"  // внутренний тип эффекта
     // context: ::Legends.Effect.Acid.Name
     {
         en = "Sprayed with Acid"
-        ru = ""
+        ru = "Облит кислотой"
     }
     // context: ::Legends.Effect.AlpPotion.Name
     {
         en = "Enhanced Eye Rods"
-        ru = ""
+        ru = "Улучшенные палочки зрения"
     }
     // context: ::Legends.Effect.AncientPriestPotion.Name
     {
         en = "Synapse Blockage"
-        ru = ""
+        ru = "Блокада синапсов"
     }
     // context: ::Legends.Effect.ApotheosisPotion.Name
     {
         en = "Apotheosis"
-        ru = ""
+        ru = "Апофеоз"
     }
     // context: ::Legends.Effect.BattleStandard.Name
     {
         en = "For the company!"
-        ru = ""
+        ru = "За роту!"
     }
     // context: ::Legends.Effect.BerserkerMushrooms.Name
     {
         en = "RAGE!!!"
-        ru = ""
+        ru = "ЯРОСТЬ!!!"
     }
     // context: ::Legends.Effect.BerserkerRage.Name
     {
         en = "Rage"
-        ru = ""
+        ru = "Ярость"
     }
     // context: ::Legends.Effect.Captain.Name
     {
         en = "Inspired by a nearby Leader"
-        ru = ""
+        ru = "Вдохновлён лидером поблизости"
     }
     // context: ::Legends.Effect.CatPotion.Name
     {
         en = "Heightened Reflexes"
-        ru = ""
+        ru = "Обострённые рефлексы"
     }
     // context: ::Legends.Effect.DirewolfPotion.Name
     {
         en = "Elasticized Sinew"
-        ru = ""
+        ru = "Эластичные сухожилия"
     }
     // context: ::Legends.Effect.DoubleStrike.Name
     {
         en = "Flux!"
-        ru = ""
+        ru = "Поток!"
     }
     // context: ::Legends.Effect.FakeCharmed.Name
     {
         en = "Charmed"
-        ru = ""
+        ru = "Очарован"
     }
     // context: ::Legends.Effect.FallenHeroPotion.Name
     {
         en = "Reactive Muscle Tissue"
-        ru = ""
+        ru = "Реактивная мышечная ткань"
     }
     // context: ::Legends.Effect.GeistPotion.Name
     {
         en = "Kinetic Coating"
-        ru = ""
+        ru = "Кинетическое покрытие"
     }
     // context: ::Legends.Effect.GoblinGruntPotion.Name
     {
         en = "Reactive Leg Muscles"
-        ru = ""
+        ru = "Реактивные мышцы ног"
     }
     // context: ::Legends.Effect.GoblinOverseerPotion.Name
     {
         en = "Mutated Cornea"
-        ru = ""
+        ru = "Мутировавшая роговица"
     }
     // context: ::Legends.Effect.GoblinPoison.Name
     {
         en = "Poisoned (goblin)"
-        ru = ""
+        ru = "Отравлен (гоблин)"
     }
     // context: ::Legends.Effect.GoblinShamanPotion.Name
     {
         en = "Hyperactive Sweat Glands"
-        ru = ""
+        ru = "Гиперактивные потовые железы"
     }
     // context: ::Legends.Effect.GrandDivinerPotion.Name
     {
         en = "Cursed Sight"
-        ru = ""
+        ru = "Проклятое зрение"
     }
     // context: ::Legends.Effect.GreaterFleshGolemPotion.Name
     {
         en = "Mutated Glands"
-        ru = ""
+        ru = "Мутировавшие железы"
     }
     // context: ::Legends.Effect.GruesomeFeast.Name
     {
         en = "Feasted"
-        ru = ""
+        ru = "Насыщен"
     }
     // context: ::Legends.Effect.HexMaster.Name
     {
         en = "Protected by a Hex"
-        ru = ""
+        ru = "Защищён чарами"
     }
     // context: ::Legends.Effect.HexSlave.Name
     {
         en = "Hex"
-        ru = ""
+        ru = "Проклятие"
     }
     // context: ::Legends.Effect.HexePotion.Name
     {
         en = "Sympathetic Call"
-        ru = ""
+        ru = "Зов собратьев"
     }
     // context: ::Legends.Effect.HolyWater.Name
     {
         en = "Sprayed with Blessed Water"
-        ru = ""
+        ru = "Облит святой водой"
     }
     // context: ::Legends.Effect.HonorGuardPotion.Name
     {
         en = "Subdermal Stitching"
-        ru = ""
+        ru = "Подкожные швы"
     }
     // context: ::Legends.Effect.HyenaPotion.Name
     {
         en = "Subdermal Clotting"
-        ru = ""
+        ru = "Подкожное свёртывание"
     }
     // context: ::Legends.Effect.IfritPotion.Name
     {
         en = "Stone Skin"
-        ru = ""
+        ru = "Каменная кожа"
     }
     // context: ::Legends.Effect.IjirokPotion.Name
     {
         en = "Auspice of the Mad God"
-        ru = ""
+        ru = "Знамение Безумного Бога"
     }
     // context: ::Legends.Effect.KillingFrenzy.Name
     {
         en = "Killing Frenzy!"
-        ru = ""
+        ru = "Жажда убийства!"
     }
     // context: ::Legends.Effect.KrakenEnsnare.Name
     {
         en = "Entangled"
-        ru = ""
+        ru = "Опутан"
     }
     // context: ::Legends.Effect.KrakenPotion.Name
     {
         en = "Ascendant Flesh"
-        ru = ""
+        ru = "Возвысившаяся плоть"
     }
     // context: ::Legends.Effect.LesserFleshGolemPotion.Name
     {
         en = "Bizarre Steroid"
-        ru = ""
+        ru = "Диковинный стероид"
     }
     // context: ::Legends.Effect.LindwurmPotion.Name
     {
         en = "Acidic blood"
-        ru = ""
+        ru = "Кислотная кровь"
     }
     // context: ::Legends.Effect.LionheartPotion.Name
     {
         en = "Enhanced Bravery"
-        ru = ""
+        ru = "Улучшенная отвага"
     }
     // context: ::Legends.Effect.LorekeeperPotion.Name
     {
         en = "Lorekeeper's Rib Bone"
-        ru = ""
+        ru = "Ребро хранителя знаний"
     }
     // context: ::Legends.Effect.NachzehrerPotion.Name
     {
         en = "Hyperactive Tissue Growth"
-        ru = ""
+        ru = "Гиперактивный рост тканей"
     }
     // context: ::Legends.Effect.NecromancerPotion.Name
     {
         en = "Visions"
-        ru = ""
+        ru = "Видения"
     }
     // context: ::Legends.Effect.NecrosavantPotion.Name
     {
         en = "Parasitic Blood"
-        ru = ""
+        ru = "Паразитическая кровь"
     }
     // context: ::Legends.Effect.Net.Name
     {
         en = "Trapped in Net"
-        ru = ""
+        ru = "В сети"
     }
     // context: ::Legends.Effect.Nightmare.Name
     {
         en = "Nightmares"
-        ru = ""
+        ru = "Кошмары"
     }
     // context: ::Legends.Effect.OrcBerserkerPotion.Name
     {
         en = "Berserker Rage"
-        ru = ""
+        ru = "Ярость берсерка"
     }
     // context: ::Legends.Effect.OrcWarlordPotion.Name
     {
         en = "Font of Strength"
-        ru = ""
+        ru = "Источник силы"
     }
     // context: ::Legends.Effect.OrcWarriorPotion.Name
     {
         en = "Sensory Redundancy"
-        ru = ""
+        ru = "Дублирование органов чувств"
     }
     // context: ::Legends.Effect.OrcYoungPotion.Name
     {
         en = "Kinetic Blows"
-        ru = ""
+        ru = "Кинетические удары"
     }
     // context: ::Legends.Effect.PoisonCoat.Name
     {
         en = "Weapon Coated with Poison"
-        ru = ""
+        ru = "Оружие покрыто ядом"
     }
     // context: ::Legends.Effect.PossessedUndead.Name
     {
         en = "Possessed"
-        ru = ""
+        ru = "Одержим"
     }
     // context: ::Legends.Effect.RachegeistPotion.Name
     {
         en = "Ghastly Aura"
-        ru = ""
+        ru = "Жуткая аура"
     }
     // context: ::Legends.Effect.RecoveryPotion.Name
     {
         en = "Enhanced Stamina"
-        ru = ""
+        ru = "Улучшенная выносливость"
     }
     // context: ::Legends.Effect.Riposte.Name
     {
         en = "Riposting"
-        ru = ""
+        ru = "Рипост"
     }
     // context: ::Legends.Effect.Rooted.Name
     {
         en = "Trapped in Vines"
-        ru = ""
+        ru = "Опутан лианами"
     }
     // context: ::Legends.Effect.SchratPotion.Name
     {
         en = "Flexile Ligaments"
-        ru = ""
+        ru = "Гибкие связки"
     }
     // context: ::Legends.Effect.SerpentPotion.Name
     {
         en = "Enhanced Opportunism"
-        ru = ""
+        ru = "Улучшенный оппортунизм"
     }
     // context: ::Legends.Effect.SkeletonWarriorPotion.Name
     {
         en = "Locking Joints"
-        ru = ""
+        ru = "Фиксация суставов"
     }
     // context: ::Legends.Effect.Smoke.Name
     {
         en = "Covered by Smoke"
-        ru = ""
+        ru = "Скрыт дымом"
     }
     // context: ::Legends.Effect.Stealth.Name
     {
         en = "Stealthed"
-        ru = ""
+        ru = "Скрыт"
     }
     // context: ::Legends.Effect.SpiderPoison.Name
     {
         en = "Poisoned (spider)"
-        ru = ""
+        ru = "Отравлен (паук)"
     }
     // context: ::Legends.Effect.Taunt.Name
     {
         en = "Taunting"
-        ru = ""
+        ru = "Провокация"
     }
     // context: ::Legends.Effect.UnholdPotion.Name
     {
         en = "Hyperactive Cell Growth"
-        ru = ""
+        ru = "Гиперактивный рост клеток"
     }
     // context: ::Legends.Effect.Web.Name
     {
         en = "Trapped in Web"
-        ru = ""
+        ru = "В паутине"
     }
     // context: ::Legends.Effect.WebknechtPotion.Name
     {
         en = "Mutated Circulatory System"
-        ru = ""
+        ru = "Мутировавшая кровеносная система"
     }
     // context: ::Legends.Effect.WiedergangerPotion.Name
     {
         en = "Subdermal Reactivity"
-        ru = ""
+        ru = "Подкожная реактивность"
     }
     // context: ::Legends.Effect.LegendAlpRealmOfShadow.Name
     {
         en = "Engulfed By Darkness"
-        ru = ""
+        ru = "Поглощён тьмой"
     }
     // context: ::Legends.Effect.LegendApothecaryMushrooms.Name
     {
         en = "Purple Haze"
-        ru = ""
+        ru = "Пурпурная дымка"
     }
     // context: ::Legends.Effect.LegendBasiliskDronePotion.Name
     {
         en = "Headhunter's Focus"
-        ru = ""
+        ru = "Сосредоточенность охотника за головами"
     }
     // context: ::Legends.Effect.LegendBasiliskPoison.Name
     {
         en = "Poisoned (basilisk)"
-        ru = ""
+        ru = "Отравлен (василиск)"
     }
     // context: ::Legends.Effect.LegendBasiliskSentryPotion.Name
     {
         en = "Grand Resilience"
-        ru = ""
+        ru = "Великая стойкость"
     }
     // context: ::Legends.Effect.LegendBeerBuzz.Name
     {
         en = "Buzzed"
-        ru = ""
+        ru = "Навеселе"
     }
     // context: ::Legends.Effect.LegendConquerorPotion.Name
     {
         en = "Thick Skin"
-        ru = ""
+        ru = "Толстая кожа"
     }
     // context: ::Legends.Effect.LegendDemonAlpPotion.Name
     {
         en = "The Third Eye"
-        ru = ""
+        ru = "Третий глаз"
     }
     // context: ::Legends.Effect.LegendDemonHoundAura.Name
     {
         en = "Sluggish"
-        ru = ""
+        ru = "Вялый"
     }
     // context: ::Legends.Effect.LegendDemonHoundBite.Name
     {
         en = "Höllenhund Curse"
-        ru = ""
+        ru = "Проклятие хёлленхунда"
     }
     // context: ::Legends.Effect.LegendDemonHoundPotion.Name
     {
         en = "Death Inducement"
-        ru = ""
+        ru = "Наведение смерти"
     }
     // context: ::Legends.Effect.LegendEnragedHyenaBite.Name
     {
         en = "Locked in Jaws"
-        ru = ""
+        ru = "Зажат в пасти"
     }
     // context: ::Legends.Effect.LegendEnragedHyenaGrip.Name
     {
         en = "Predatory Grip"
-        ru = ""
+        ru = "Хищная хватка"
     }
     // context: ::Legends.Effect.LegendEvasion.Name
     {
         en = "Evading"
-        ru = ""
+        ru = "Уклонение"
     }
     // context: ::Legends.Effect.LegendEvasion.Overlay
-    {
-        en = "evasion"
-        ru = ""
-    }
+    // en = "evasion"  // имя оверлея (не отображается)
     // context: ::Legends.Effect.LegendFallenBetrayerPotion.Name
     {
         en = "Serum of Resentment"
-        ru = ""
+        ru = "Сыворотка злобы"
     }
     // context: ::Legends.Effect.LegendGrazed.Name
     {
         en = "Bleeding from Grazes"
-        ru = ""
+        ru = "Кровотечение от царапин"
     }
     // context: ::Legends.Effect.LegendGreenwoodSchratPotion.Name
     {
         en = "Mutated Muscles"
-        ru = ""
+        ru = "Мутировавшие мышцы"
     }
     // context: ::Legends.Effect.LegendHexeLeaderPotion.Name
     {
         en = "Uplifting Touch"
-        ru = ""
+        ru = "Ободряющее прикосновение"
     }
     // context: ::Legends.Effect.LegendHiddenKobold.Name
     {
         en = "Hidden"
-        ru = ""
+        ru = "Скрыт"
     }
     // context: ::Legends.Effect.LegendKnockbackPrepared.Name
     {
         en = "Prepared to Inflict Knockback"
-        ru = ""
+        ru = "Готов нанести отбрасывание"
     }
     // context: ::Legends.Effect.LegendNecrosavantLordPotion.Name
     {
         en = "Dustmourn Coating"
-        ru = ""
+        ru = "Покрытие прахом скорби"
     }
     // context: ::Legends.Effect.LegendOrcBehemothPotion.Name
     {
         en = "Unchained Fury"
-        ru = ""
+        ru = "Необузданная ярость"
     }
     // context: ::Legends.Effect.LegendOrcElitePotion.Name
     {
         en = "Brutal Savage"
-        ru = ""
+        ru = "Жестокий дикарь"
     }
     // context: ::Legends.Effect.LegendPeacefulReassured.Name
     {
         en = "Reassured"
-        ru = ""
+        ru = "Ободрён"
     }
     // context: ::Legends.Effect.LegendRagingHyenaPotion.Name
     {
         en = "Predator's Agility"
-        ru = ""
+        ru = "Ловкость хищника"
     }
     // context: ::Legends.Effect.LegendRedbackPoisonCoat.Name
     {
         en = "Weapon coated with poison"
-        ru = ""
+        ru = "Оружие покрыто ядом"
     }
     // context: ::Legends.Effect.LegendRedbackPotion.Name
     {
         en = "Hyper-Mutated Circulatory System"
-        ru = ""
+        ru = "Гипермутировавшая кровеносная система"
     }
     // context: ::Legends.Effect.LegendRedbackSpiderPoison.Name
     {
         en = "Poisoned (redback)"
-        ru = ""
+        ru = "Отравлен (красный паук)"
     }
     // context: ::Legends.Effect.LegendReturnFavor.Name
     {
         en = "Retaliation"
-        ru = ""
+        ru = "Ответный удар"
     }
     // context: ::Legends.Effect.LegendRockUnholdPotion.Name
     {
         en = "Titan's Power"
-        ru = ""
+        ru = "Сила титана"
     }
     // context: ::Legends.Effect.LegendSkinGhoulPotion.Name
     {
         en = "Malice Unguis"
-        ru = ""
+        ru = "Коготь злобы"
     }
     // context: ::Legends.Effect.LegendStollwurmPotion.Name
     {
         en = "Thorny Dragonhide"
-        ru = ""
+        ru = "Колючая драконья шкура"
     }
     // context: ::Legends.Effect.LegendSummonedBear.Name
     {
         en = "Summoned a Bear"
-        ru = ""
+        ru = "Призван медведь"
     }
     // context: ::Legends.Effect.LegendSummonedFalcon.Name
     {
         en = "Summoned a Falcon"
-        ru = ""
+        ru = "Призван сокол"
     }
     // context: ::Legends.Effect.LegendSummonedHound.Name
     {
         en = "Summoned a Hound"
-        ru = ""
+        ru = "Призван пёс"
     }
     // context: ::Legends.Effect.LegendSummonedSighthound.Name
     {
         en = "Summoned a Sighthound"
-        ru = ""
+        ru = "Призвана борзая"
     }
     // context: ::Legends.Effect.LegendSummonedWolf.Name
     {
         en = "Summoned a Wolf"
-        ru = ""
+        ru = "Призван волк"
     }
     // context: ::Legends.Effect.LegendValaCurrentlyChanting.Name
     {
         en = "Currently Chanting"
-        ru = ""
+        ru = "Исполняет песнь"
     }
     // context: ::Legends.Effect.LegendValaInTrance.Name
     {
         en = "In Trance"
-        ru = ""
+        ru = "В трансе"
     }
     // context: ::Legends.Effect.LegendValaSpiritualBond.Name
     {
         en = "Spiritual Bond"
-        ru = ""
+        ru = "Духовная связь"
     }
     // context: ::Legends.Effect.LegendValaThreads.Name
     {
         en = "Threads of Fate"
-        ru = ""
+        ru = "Нити судьбы"
     }
     // context: ::Legends.Effect.LegendVengeance.Name
     {
         en = "Vengeance!"
-        ru = ""
+        ru = "Месть!"
     }
     // context: ::Legends.Effect.LegendWhiteDirewolfPotion.Name
     {
         en = "Unflagging Energy"
-        ru = ""
+        ru = "Неиссякаемая энергия"
     }
     // context: ::Legends.Effect.LegendZombiePoison.Name
     {
         en = "Infected"
-        ru = ""
+        ru = "Заражён"
     }
     // context: ::Legends.Effect.KnowledgePotion.Name
     {
         en = "Enhanced Learning"
-        ru = ""
+        ru = "Улучшенное обучение"
     }
     // context: ::Legends.Effect.Trained.Name
     {
         en = "Training Experience"
-        ru = ""
+        ru = "Опыт тренировок"
     }
     // context: ::Legends.Effect.BagFatigue.Type
-    {
-        en = "special"
-        ru = ""
-    }
+    // en = "special"  // тип эффекта (служебное значение)
     // context: ::Legends.Effect.Night.Name
     {
         en = "Nighttime"
-        ru = ""
+        ru = "Ночь"
     }
     // context: ::Legends.Effect.NoAmmoWarning.Name
     {
         en = "No Ammunition!"
-        ru = ""
+        ru = "Нет боеприпасов!"
     }
     // context: ::Legends.Effect.OathOfFortificationWarning.Name
     {
         en = "Fortifying!"
-        ru = ""
+        ru = "Укрепление!"
     }
     // context: ::Legends.Effect.OathOfHonorWarning.Name
     {
         en = "Honorable Combat!"
-        ru = ""
+        ru = "Достойный бой!"
     }
     // context: ::Legends.Effect.WeaponBreakingWarning.Name
     {
         en = "Weapon in poor condition!"
-        ru = ""
+        ru = "Оружие в плохом состоянии!"
     }
     // context: ::Legends.Effect.LegendRain.Name
     {
         en = "Raining"
-        ru = ""
+        ru = "Дождь"
     }
     // context: ::Legends.Effect.LegendRssRadianceBlind.Name
     {
         en = "Blinded"
-        ru = ""
+        ru = "Ослеплён"
     }
     // context: ::Legends.Effect.LegendRswBleedingBleed.Name
     {
         en = "Bleeding"
-        ru = ""
+        ru = "Кровотечение"
     }
     // context: ::Legends.Effect.LegendRswPoisonPoison.Name
     {
         en = "Poisoned (rune)"
-        ru = ""
+        ru = "Отравлен (руна)"
     }
     // FILE: mod_legends\!!config\item_names.nut
     // context: ::Const.Strings.StaffNames
@@ -9394,82 +9374,82 @@ local pairs = [
     // context: ::Legends.Map.AncientStatue.::Legends.Maps.add()
     {
         en = "Ancient Statue"
-        ru = ""
+        ru = "Древняя статуя"
     }
     // context: ::Legends.Map.AncientTemple.::Legends.Maps.add()
     {
         en = "Ancient Temple"
-        ru = ""
+        ru = "Древний храм"
     }
     // context: ::Legends.Map.AncientSpire.::Legends.Maps.add()
     {
         en = "Ancient Spire"
-        ru = ""
+        ru = "Древний шпиль"
     }
     // context: ::Legends.Map.BlackMonolith.::Legends.Maps.add()
     {
         en = "Black Monolith"
-        ru = ""
+        ru = "Чёрный монолит"
     }
     // context: ::Legends.Map.GrotesqueTree.::Legends.Maps.add()
     {
         en = "Grotesque Tree"
-        ru = ""
+        ru = "Причудливое дерево"
     }
     // context: ::Legends.Map.IcyCave.::Legends.Maps.add()
     {
         en = "Icy Cave"
-        ru = ""
+        ru = "Ледяная пещера"
     }
     // context: ::Legends.Map.StonePillars.::Legends.Maps.add()
     {
         en = "Stone Pillars"
-        ru = ""
+        ru = "Каменные столбы"
     }
     // context: ::Legends.Map.CuriousShipWreck.::Legends.Maps.add()
     {
         en = "Curious Ship Wreck"
-        ru = ""
+        ru = "Странное кораблекрушение"
     }
     // context: ::Legends.Map.SunkenLibrary.::Legends.Maps.add()
     {
         en = "Sunken Library"
-        ru = ""
+        ru = "Затонувшая библиотека"
     }
     // context: ::Legends.Map.HuntingGround.::Legends.Maps.add()
     {
         en = "Hunting Ground"
-        ru = ""
+        ru = "Охотничьи угодья"
     }
     // context: ::Legends.Map.UnholdGraveyard.::Legends.Maps.add()
     {
         en = "Unhold Graveyard"
-        ru = ""
+        ru = "Кладбище троллей"
     }
     // context: ::Legends.Map.GoblinCity.::Legends.Maps.add()
     {
         en = "Rul'gazhix"
-        ru = ""
+        ru = "Рул'гажикс"
     }
     // context: ::Legends.Map.WaterMill.::Legends.Maps.add()
     {
         en = "Watermill"
-        ru = ""
+        ru = "Водяная мельница"
     }
     // context: ::Legends.Map.WitchHut.::Legends.Maps.add()
     {
         en = "Witch Hut"
-        ru = ""
+        ru = "Хижина ведьмы"
     }
     // context: ::Legends.Map.AbandonedVillage.::Legends.Maps.add()
     {
         en = "Abandoned Village"
-        ru = ""
+        ru = "Заброшенная деревня"
     }
     // context: ::Legends.Map.AncientMastaba.::Legends.Maps.add()
     {
         en = "Ancient Mastaba"
-        ru = ""
+        ru = "Древняя мастаба"
     }
     // FILE: mod_legends\!!config\perk_strings.nut
     // context: ::Const.Strings.PerkDescription.LegendAlert
@@ -10647,282 +10627,282 @@ local pairs = [
     // context: ::Legends.Perk.Underdog.Name
     {
         en = "Ironside"
-        ru = ""
+        ru = "Железнобокий"
     }
     // context: ::Legends.Perk.Taunt.Name
     {
         en = "Battlefield Control"
-        ru = ""
+        ru = "Контроль поля боя"
     }
     // context: ::Legends.Perk.LegendMasteryMagicMissile.Name
     {
         en = "Magic Missile Mastery"
-        ru = ""
+        ru = "Мастерство волшебной стрелы"
     }
     // context: ::Legends.Perk.LegendMasteryMusic.Name
     {
         en = "Music Mastery"
-        ru = ""
+        ru = "Мастерство музыки"
     }
     // context: ::Legends.Perk.LegendMasteryNets.Name
     {
         en = "Net Mastery"
-        ru = ""
+        ru = "Мастерство сети"
     }
     // context: ::Legends.Perk.LegendMasteryShields.Name
     {
         en = "Shield Mastery"
-        ru = ""
+        ru = "Мастерство щита"
     }
     // context: ::Legends.Perk.LegendMasterySlings.Name
     {
         en = "Sling Mastery"
-        ru = ""
+        ru = "Мастерство пращи"
     }
     // context: ::Legends.Perk.LegendMasteryMagicStaff.Name
     {
         en = "Magic Staff Mastery"
-        ru = ""
+        ru = "Мастерство волшебного посоха"
     }
     // context: ::Legends.Perk.LegendMasteryUnarmed.Name
     {
         en = "Unarmed Mastery"
-        ru = ""
+        ru = "Мастерство без оружия"
     }
     // context: ::Legends.Perk.LegendMeistersanger.Name
     {
         en = "Meistersänger"
-        ru = ""
+        ru = "Мейстерзингер"
     }
     // context: ::Legends.Perk.LegendMinnesanger.Name
     {
         en = "Minnesänger"
-        ru = ""
+        ru = "Миннезингер"
     }
     // context: ::Legends.Perk.LegendShieldsUp.Name
     {
         en = "Shields Up!"
-        ru = ""
+        ru = "Щиты вверх!"
     }
     // context: ::Legends.Perk.LegendSpecialistBlacksmith.Name
     {
         en = "Blacksmiths Technique"
-        ru = ""
+        ru = "Техника кузнеца"
     }
     // context: ::Legends.Perk.LegendSpecialistBodyguard.Name
     {
         en = "Schwertkampfer"
-        ru = ""
+        ru = "Шверткампфер"
     }
     // context: ::Legends.Perk.LegendSpecialistButcher.Name
     {
         en = "Butchers Fillet"
-        ru = ""
+        ru = "Филе мясника"
     }
     // context: ::Legends.Perk.LegendSpecialistClub.Name
     {
         en = "Browbeater's Bludgeon"
-        ru = ""
+        ru = "Дубина запугивателя"
     }
     // context: ::Legends.Perk.LegendSpecialistCultist.Name
     {
         en = "Scourging"
-        ru = ""
+        ru = "Бичевание"
     }
     // context: ::Legends.Perk.LegendSpecialistFarmhand.Name
     {
         en = "Hay Baling"
-        ru = ""
+        ru = "Тюкование сена"
     }
     // context: ::Legends.Perk.LegendSpecialistGravedigger.Name
     {
         en = "Gravesman"
-        ru = ""
+        ru = "Гробокопатель"
     }
     // context: ::Legends.Perk.LegendSpecialistHerbalist.Name
     {
         en = "Harvest Twist"
-        ru = ""
+        ru = "Жатвенный разворот"
     }
     // context: ::Legends.Perk.LegendSpecialistInquisition.Name
     {
         en = "Trial for Witchcraft"
-        ru = ""
+        ru = "Суд за колдовство"
     }
     // context: ::Legends.Perk.LegendSpecialistInventor.Name
     {
         en = "Inventor's Armaments"
-        ru = ""
+        ru = "Вооружение изобретателя"
     }
     // context: ::Legends.Perk.LegendSpecialistMilitia.Name
     {
         en = "Militia Practice"
-        ru = ""
+        ru = "Ополченская выучка"
     }
     // context: ::Legends.Perk.LegendSpecialistMiner.Name
     {
         en = "Miners Strikes"
-        ru = ""
+        ru = "Удары шахтёра"
     }
     // context: ::Legends.Perk.LegendSpecialistMusician.Name
     {
         en = "Entrancing Song"
-        ru = ""
+        ru = "Чарующая песнь"
     }
     // context: ::Legends.Perk.LegendSpecialistPoacher.Name
     {
         en = "Poachers Arm"
-        ru = ""
+        ru = "Рука браконьера"
     }
     // context: ::Legends.Perk.LegendSpecialistPrisoner.Name
     {
         en = "Prisoners Rush"
-        ru = ""
+        ru = "Натиск пленников"
     }
     // context: ::Legends.Perk.LegendSpecialistRaider.Name
     {
         en = "Marauder's Edge"
-        ru = ""
+        ru = "Остриё мародёра"
     }
     // context: ::Legends.Perk.LegendSpecialistReaper.Name
     {
         en = "Harvest Swathes"
-        ru = ""
+        ru = "Жатвенный прокос"
     }
     // context: ::Legends.Perk.LegendSpecialistSharpshooter.Name
     {
         en = "Death from Above"
-        ru = ""
+        ru = "Смерть с небес"
     }
     // context: ::Legends.Perk.LegendSpecialistShepherd.Name
     {
         en = "Shepherd's Signature"
-        ru = ""
+        ru = "Пастуший знак"
     }
     // context: ::Legends.Perk.LegendSpecialistSpearfisher.Name
     {
         en = "Tip of the Fisherman"
-        ru = ""
+        ru = "Наконечник рыбака"
     }
     // context: ::Legends.Perk.LegendSpecialistWoodsman.Name
     {
         en = "Woodsman's Cuts"
-        ru = ""
+        ru = "Порезы лесника"
     }
     // context: ::Legends.Perk.LegendValaChantDisharmony.Name
     {
         en = "Disharmony (Chant)"
-        ru = ""
+        ru = "Разлад (песнопение)"
     }
     // context: ::Legends.Perk.LegendValaChantFury.Name
     {
         en = "Fury (Chant)"
-        ru = ""
+        ru = "Ярость (песнопение)"
     }
     // context: ::Legends.Perk.LegendValaChantMastery.Name
     {
         en = "Chanting Mastery"
-        ru = ""
+        ru = "Мастерство песнопений"
     }
     // context: ::Legends.Perk.LegendValaChantSenses.Name
     {
         en = "Heightened Senses (Chant)"
-        ru = ""
+        ru = "Обострённые чувства (песнопение)"
     }
     // context: ::Legends.Perk.LegendValaPremonition.Name
     {
         en = "Premonition"
-        ru = ""
+        ru = "Предчувствие"
     }
     // context: ::Legends.Perk.LegendValaTranceMalevolent.Name
     {
         en = "Malevolent Spirits (Trance)"
-        ru = ""
+        ru = "Злые духи (транс)"
     }
     // context: ::Legends.Perk.LegendValaTranceMastery.Name
     {
         en = "Trance Mastery"
-        ru = ""
+        ru = "Мастерство транса"
     }
     // context: ::Legends.Perk.LegendValaWarden.Name
     {
         en = "Warden"
-        ru = ""
+        ru = "Смотритель"
     }
     // context: ::Legends.Perk.LegendHorseCharge.Name
     {
         en = "Mounted Charge"
-        ru = ""
+        ru = "Конная атака"
     }
     // context: ::Legends.Perk.LegendHorseBitting.Name
     {
         en = "Bitting"
-        ru = ""
+        ru = "Обуздание"
     }
     // context: ::Legends.Perk.LegendHorseDesensitization.Name
     {
         en = "Desensitization"
-        ru = ""
+        ru = "Бесчувствие"
     }
     // context: ::Legends.Perk.LegendHorseImpulsion.Name
     {
         en = "Impulsion"
-        ru = ""
+        ru = "Порыв"
     }
     // context: ::Legends.Perk.LegendHorseLeadChange.Name
     {
         en = "Lead Change"
-        ru = ""
+        ru = "Смена ноги"
     }
     // context: ::Legends.Perk.LegendHorseLegControl.Name
     {
         en = "Leg Control"
-        ru = ""
+        ru = "Управление шенкелем"
     }
     // context: ::Legends.Perk.LegendHorseLiberty.Name
     {
         en = "Liberty"
-        ru = ""
+        ru = "Свобода"
     }
     // context: ::Legends.Perk.LegendHorseLongeing.Name
     {
         en = "Longeing"
-        ru = ""
+        ru = "Лонжирование"
     }
     // context: ::Legends.Perk.LegendHorseParthianShot.Name
     {
         en = "Parthian Shot"
-        ru = ""
+        ru = "Парфянский выстрел"
     }
     // context: ::Legends.Perk.LegendHorsePiaffe.Name
     {
         en = "Piaffe"
-        ru = ""
+        ru = "Пиаффе"
     }
     // context: ::Legends.Perk.LegendHorseTempiChange.Name
     {
         en = "Tempi Change"
-        ru = ""
+        ru = "Темповая смена"
     }
     // context: ::Legends.Perk.LegendHorseMovement.Name
     {
         en = "Horse Movement"
-        ru = ""
+        ru = "Управление лошадью"
     }
     // context: ::Legends.Perk.LegendHorseCollection.Name
     {
         en = "Collection"
-        ru = ""
+        ru = "Коллекция"
     }
     // context: ::Legends.Perk.LegendHorseFlyingChange.Name
     {
         en = "Flying Change"
-        ru = ""
+        ru = "Менка на лету"
     }
     // context: ::Legends.Perk.LegendHorsePassage.Name
     {
         en = "Passage"
-        ru = ""
+        ru = "Пассаж"
     }
     // FILE: mod_legends\!!config\profession_strings.nut
     // context: ::Const.Strings.ProfessionDescription.LegendAlchemy
@@ -11420,165 +11400,149 @@ local pairs = [
     }
     // FILE: mod_legends\!!config\trait_defs.nut
     // context: ::Legends.Traits.defaultDef.type
-    {
-        en = "trait"
-        ru = ""
-    }
+    // en = "trait"  // служебный тип черты (не отображается)
     // context: ::Legends.Traits.defaultDef.type
-    {
-        en = "racial"
-        ru = ""
-    }
+    // en = "racial"  // служебный тип расовой черты (не отображается)
     // context: ::Legends.Traits.defaultDef.ID.::format()
     // en = "<type>.<snakeCase>"  // внутренний идентификатор
     // context: ::Legends.Traits.defaultDef.Script.::format()
-    {
-        // Script = ::format("scripts/skills/%s/%s_%s", (type == "trait" ? "traits" : type), snakeCase, type),
-        mode = "pattern"
-        en = "scripts/skills/traits/<snakeCase>_<type>"
-        ru = ""
-    }
+    // en = "scripts/skills/traits/<snakeCase>_<type>"  // путь к скрипту (не отображается)
     // context: ::Legends.Traits.defaultDef.Script.::format()
-    {
-        // Script = ::format("scripts/skills/%s/%s_%s", (type == "trait" ? "traits" : type), snakeCase, type),
-        mode = "pattern"
-        en = "scripts/skills/<type>/<snakeCase>_<type>"
-        ru = ""
-    }
+    // en = "scripts/skills/<type>/<snakeCase>_<type>"  // путь к скрипту (не отображается)
     // context: ::Legends.Trait.FearBeasts.Name
     {
         en = "Fear of Beasts"
-        ru = ""
+        ru = "Страх зверей"
     }
     // context: ::Legends.Trait.FearGreenskins.Name
     {
         en = "Fear of Greenskins"
-        ru = ""
+        ru = "Страх зеленокожих"
     }
     // context: ::Legends.Trait.FearUndead.Name
     {
         en = "Fear of Undead"
-        ru = ""
+        ru = "Страх нежити"
     }
     // context: ::Legends.Trait.HateBeasts.Name
     {
         en = "Hate for Beasts"
-        ru = ""
+        ru = "Ненависть к зверям"
     }
     // context: ::Legends.Trait.HateGreenskins.Name
     {
         en = "Hate for Greenskins"
-        ru = ""
+        ru = "Ненависть к зеленокожим"
     }
     // context: ::Legends.Trait.HateUndead.Name
     {
         en = "Hate for Undead"
-        ru = ""
+        ru = "Ненависть к нежити"
     }
     // context: ::Legends.Trait.LegendFearNobles.Name
     {
         en = "Fear of Nobles"
-        ru = ""
+        ru = "Страх знати"
     }
     // context: ::Legends.Trait.LegendHateNobles.Name
     {
         en = "Hate for Nobles"
-        ru = ""
+        ru = "Ненависть к знати"
     }
     // context: ::Legends.Trait.LegendArenaInvictus.Name
     {
         en = "Invictus"
-        ru = ""
+        ru = "Непобедимый"
     }
     // context: ::Legends.Trait.LegendIntensiveTraining.Name
     {
         en = "Training progress"
-        ru = ""
+        ru = "Прогресс тренировок"
     }
     // context: ::Legends.Trait.RacialChampion.Name
     {
         en = "Champion"
-        ru = ""
+        ru = "Чемпион"
     }
     // context: ::Legends.Trait.RacialFleshGolem.Name
     {
         en = "Flesh Golem Racial"
-        ru = ""
+        ru = "Расовое свойство плоти-голема"
     }
     // context: ::Legends.Trait.RacialGhost.Name
     {
         en = "Incorporeal"
-        ru = ""
+        ru = "Бесплотный"
     }
     // context: ::Legends.Trait.RacialGoblinAmbusher.Name
     {
         en = "Poison"
-        ru = ""
+        ru = "Яд"
     }
     // context: ::Legends.Trait.RacialGoblinShaman.Name
     {
         en = "Shaman"
-        ru = ""
+        ru = "Шаман"
     }
     // context: ::Legends.Trait.RacialGrandDiviner.Name
     {
         en = "Diviner's Fury"
-        ru = ""
+        ru = "Ярость прорицателя"
     }
     // context: ::Legends.Trait.RacialLindwurm.Name
     {
         en = "Acid Blood"
-        ru = ""
+        ru = "Кислотная кровь"
     }
     // context: ::Legends.Trait.RacialSchrat.Name
     {
         en = "Shielded"
-        ru = ""
+        ru = "Прикрыт щитом"
     }
     // context: ::Legends.Trait.RacialSkeleton.Name
     {
         en = "Resistant to Ranged Attacks"
-        ru = ""
+        ru = "Устойчивость к дальним атакам"
     }
     // context: ::Legends.Trait.RacialUnhold.Name
     {
         en = "Unhold Passive"
-        ru = ""
+        ru = "Пассивная способность тролля"
     }
     // context: ::Legends.Trait.RacialLegendBogUnhold.Name
     {
         en = "Bog Unhold Passive"
-        ru = ""
+        ru = "Пассивная способность болотного тролля"
     }
     // context: ::Legends.Trait.RacialLegendClusterSpider.Name
     {
         en = "Cluster"
-        ru = ""
+        ru = "Скопление"
     }
     // context: ::Legends.Trait.RacialLegendRabble.Name
     {
         en = "Coerced"
-        ru = ""
+        ru = "Принуждён"
     }
     // context: ::Legends.Trait.RacialLegendRedbackSpider.Name
     {
         en = "Redback Poison"
-        ru = ""
+        ru = "Яд красного паука"
     }
     // context: ::Legends.Trait.RacialLegendRockUnhold.Name
     {
         en = "Rock Unhold Passive"
-        ru = ""
+        ru = "Пассивная способность каменного тролля"
     }
     // context: ::Legends.Trait.RacialLegendWerewolf.Name
     {
         en = "Cornered"
-        ru = ""
+        ru = "Загнан в угол"
     }
     // context: ::Legends.Trait.RacialLegendKobold.Name
     {
         en = "Slippery"
-        ru = ""
+        ru = "Скользкий"
     }
     // FILE: mod_legends\!config\ai.nut
     // context: ::Const.AI.Behavior.Name.extend()
@@ -11627,183 +11591,183 @@ local pairs = [
     // context: ::Const.Strings.EngageEnemyNumbersNames.Few
     {
         en = "A few"
-        ru = ""
+        ru = "Мало"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Some
     {
         en = "Some"
-        ru = ""
+        ru = "Немного"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Several
     {
         en = "Several"
-        ru = ""
+        ru = "Несколько"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Pack
     {
         en = "Pack of"
-        ru = ""
+        ru = "Стая"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Many
     {
         en = "Many"
-        ru = ""
+        ru = "Много"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Lots
     {
         en = "Lots of"
-        ru = ""
+        ru = "Уйма"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Plethora
     {
         en = "Plethora of"
-        ru = ""
+        ru = "Пропасть"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Hordes
     {
         en = "Hordes of"
-        ru = ""
+        ru = "Орды"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Throng
     {
         en = "Throng of"
-        ru = ""
+        ru = "Толпы"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Swarm
     {
         en = "Swarm of"
-        ru = ""
+        ru = "Туча"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Legion
     {
         en = "Legion of"
-        ru = ""
+        ru = "Легион"
     }
     // context: ::Const.Strings.EngageEnemyNumbersNames.Myriad
     {
         en = "Myriad of"
-        ru = ""
+        ru = "Мириады"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Iron Brigade"
-        ru = ""
+        ru = "Железная бригада"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "The Ubermensche"
-        ru = ""
+        ru = "Сверхлюди"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Bottle Brothers"
-        ru = ""
+        ru = "Братья по бутылке"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Mordhau Brigands"
-        ru = ""
+        ru = "Разбойники Мордхау"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Rules of Poss"
-        ru = ""
+        ru = "Правила Посса"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "The Elder Ones"
-        ru = ""
+        ru = "Древние"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Enduring Eels"
-        ru = ""
+        ru = "Неутомимые угри"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Rat Petters"
-        ru = ""
+        ru = "Крысоласки"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Placid Hunters"
-        ru = ""
+        ru = "Безмятежные охотники"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Heartpiercers"
-        ru = ""
+        ru = "Сердцепронзатели"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Silver Company"
-        ru = ""
+        ru = "Серебряная рота"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Kraken Band"
-        ru = ""
+        ru = "Банда Кракена"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Sons of Talos"
-        ru = ""
+        ru = "Сыны Талоса"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Steel Born"
-        ru = ""
+        ru = "Рождённые сталью"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Stormtaken"
-        ru = ""
+        ru = "Унесённые бурей"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Unhold Breakers"
-        ru = ""
+        ru = "Сокрушители троллей"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Tunnel Snakes"
-        ru = ""
+        ru = "Тоннельные змеи"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "Moronic Plungers"
-        ru = ""
+        ru = "Безмозглые вантузы"
     }
     // context: ::Const.Strings.MercenaryCompanyNames.extend()
     {
         en = "The Bloodhound Gang"
-        ru = ""
+        ru = "Свора ищеек"
     }
     // context: ::Const.Strings.CityEncounterNames
     {
         // "While at %settlement%...",
         mode = "pattern"
         en = "While at %settlement%..."
-        ru = ""
+        ru = "Пока в %settlement%..."
     }
     // context: ::Const.Strings.CityEncounterNames
     {
         // "Strolling through %settlement%.",
         mode = "pattern"
         en = "Strolling through %settlement%."
-        ru = ""
+        ru = "Прогуливаясь по %settlement%."
     }
     // context: ::Const.Strings.CityEncounterNames
     {
         // "Something\'s up at %settlement%."
         mode = "pattern"
         en = "Something's up at %settlement%."
-        ru = ""
+        ru = "В %settlement% что-то происходит."
     }
     // context: ::Const.Strings.CampEncounterNames
     {
         en = "During camp..."
-        ru = ""
+        ru = "В лагере..."
     }
     // FILE: mod_legends\!config\world.nut
     // context: ::Const.World.TerrainLocation
@@ -12239,282 +12203,276 @@ local pairs = [
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Legends has more anyway."
-        ru = ""
+        ru = "В Legends всего этого и так больше."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Instead use the newer ACU found in the AC Submod channel Pins"
-        ru = ""
+        ru = "Вместо него используйте более новый ACU из закреплённых сообщений канала AC Submod."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Instead use Hackflow's Autopilot New mod"
-        ru = ""
+        ru = "Вместо него используйте мод 'Autopilot New' от Hackflow."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Instead use Hackflow's Bro Studio for something similar"
-        ru = ""
+        ru = "Вместо него для чего-то похожего используйте Bro Studio от Hackflow."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Instead use Magic Concepts which is the Legends version of this"
-        ru = ""
+        ru = "Вместо него используйте Magic Concepts — это версия этого мода для Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Sellswords not compaible, there's Legends version of this mod (SSU) on Legends Discord"
-        ru = ""
+        ru = "Sellswords несовместим; в Discord Legends есть версия этого мода для Legends (SSU)."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Use Legends pause options instead"
-        ru = ""
+        ru = "Вместо него используйте настройки паузы Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Use Legends inventory management options instead"
-        ru = ""
+        ru = "Вместо него используйте настройки управления инвентарём Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Use Legends speed options instead"
-        ru = ""
+        ru = "Вместо него используйте настройки скорости Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Legends shows crafting uses on item tooltips itself now, see the Tooltips settings."
-        ru = ""
+        ru = "Теперь Legends сама показывает в подсказках к предметам, для чего они используются при крафте — см. настройки подсказок."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Use Legends perk/profession planning instead"
-        ru = ""
+        ru = "Вместо него используйте планирование навыков и профессий в Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Think twice before installing mods written ai slop mods mid run"
-        ru = ""
+        ru = "Дважды подумайте, прежде чем ставить посреди прохождения моды, написанные ИИ-халтурой."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "For more recruits a safe alternative seems to be Necro's World Editor"
-        ru = ""
+        ru = "Для большего числа рекрутов безопасной альтернативой, похоже, является World Editor от Necro."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Use Legends potential options instead"
-        ru = ""
+        ru = "Вместо него используйте настройки потенциала Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "PTR ded, hue hue"
-        ru = ""
+        ru = "PTR сдох, хе-хе."
     }
     // context: ::Legends.Compat.HardIncompat.add()
-    {
-        en = "quicker"
-        ru = ""
-    }
+    // en = "quicker"  // идентификатор мода (не отображается)
     // context: ::Legends.Compat.HardIncompat.add()
-    {
-        en = "quirks"
-        ru = ""
-    }
+    // en = "quirks"  // идентификатор мода (не отображается)
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "More recent Rotu vers found at Legends / Submods"
-        ru = ""
+        ru = "Более свежие версии Rotu ищите в Legends / Submods."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Use Legends settlement situations instead"
-        ru = ""
+        ru = "Вместо него используйте ситуации поселений Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Use Legends inbuilt option instead"
-        ru = ""
+        ru = "Вместо него используйте встроенную опцию Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "The ai slop equivalent of Breditor, if you are using bbforge do not report bug reports to the Legends Mod Team"
-        ru = ""
+        ru = "ИИ-халтура на замену Breditor; если вы пользуетесь bbforge, не отправляйте багрепорты команде мода Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Use Legends built in save options instead"
-        ru = ""
+        ru = "Вместо него используйте встроенные настройки сохранений Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Use Legends professions instead"
-        ru = ""
+        ru = "Вместо него используйте профессии Legends."
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "Use Accessory Companions instead: https://github.com/Battle-Brothers-Legends/AC-Legends"
-        ru = ""
+        ru = "Вместо него используйте Accessory Companions: https://github.com/Battle-Brothers-Legends/AC-Legends"
     }
     // context: ::Legends.Compat.HardIncompat.add()
     {
         en = "slop"
-        ru = ""
+        ru = "халтура"
     }
     // context: ::Legends.Compat.SoftIncompat.add()
     {
         en = "Should work but has no compatibility for legends specific skills or any submods"
-        ru = ""
+        ru = "Должен работать, но не имеет совместимости со специфичными для Legends навыками и любыми сабмодами."
     }
     // context: ::Legends.Compat.SoftIncompat.add()
     {
         en = "Legends has maps, that do the same"
-        ru = ""
+        ru = "В Legends уже есть карты, которые делают то же самое."
     }
     // context: ::Legends.Compat.SoftIncompat.add()
     {
         en = "Bro wages keep growing on reload"
-        ru = ""
+        ru = "Жалованье бойцов продолжает расти при перезагрузке."
     }
     // context: ::Legends.Compat.SoftIncompat.add()
     {
         en = "does not have tower shields and also ai slop"
-        ru = ""
+        ru = "Нет башенных щитов, к тому же это ИИ-халтура."
     }
     // context: ::Legends.Compat.IncompatButPatched.add()
     {
         en = "on Legends Discord (Breditor Containment Chamber in #submod_files), replace one from nexus. If you have it already, ignore this message."
-        ru = ""
+        ru = "в Discord Legends (Breditor Containment Chamber в #submod_files); замените версию с Nexus. Если он у вас уже есть, игнорируйте это сообщение."
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "main"
-        ru = ""
+        ru = "основной файл"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "difficulty"
-        ru = ""
+        ru = "файл сложности"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "data_991 (Campaign Tweakster)"
-        ru = ""
+        ru = "data_991 (Campaign Tweakster)"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Craftable Autonomist Potions"
-        ru = ""
+        ru = "Изготавливаемые зелья автономистов"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Enclave's more Armour and Weapons for Legends"
-        ru = ""
+        ru = "Больше брони и оружия от Enclave для Legends"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Gender Scenarios"
-        ru = ""
+        ru = "Сценарии по полу"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "It's integrated into Legends"
-        ru = ""
+        ru = "Это уже встроено в Legends."
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Graverobbers-start"
-        ru = ""
+        ru = "Старт грабителей могил"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Lone Chosen"
-        ru = ""
+        ru = "Одинокий избранник"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Mercenary and Brigands Mod"
-        ru = ""
+        ru = "Мод наёмников и разбойников"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "mod_Universal_Helmets_2.0_Khtulhu"
-        ru = ""
+        ru = "mod_Universal_Helmets_2.0_Khtulhu"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "1.2.3, more ammos mod"
-        ru = ""
+        ru = "1.2.3, мод 'Больше боеприпасов'"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Named Item Rarity in Shops"
-        ru = ""
+        ru = "Редкость именных предметов в магазинах"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Olto Mod"
-        ru = ""
+        ru = "Мод Olto"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Main file (The Player NPC Equality Mod)"
-        ru = ""
+        ru = "Основной файл (мод равенства игрока и НПС)"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "WotN Perks"
-        ru = ""
+        ru = "Навыки WotN"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Purchasable Perks"
-        ru = ""
+        ru = "Покупаемые навыки"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Sato Pot Tweaks"
-        ru = ""
+        ru = "Правки зелий Sato"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Sato Potion Tweaks"
-        ru = ""
+        ru = "Правки зелий Sato"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Sato Swordlance to Glaive"
-        ru = ""
+        ru = "Sato: замена меча-копья на глефу"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Sons of Spandau"
-        ru = ""
+        ru = "Сыны Шпандау"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "The last Paladin"
-        ru = ""
+        ru = "Последний паладин"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Nectomancy"
-        ru = ""
+        ru = "Некромантия"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "witcher_mod PTR"
-        ru = ""
+        ru = "witcher_mod PTR"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Breditor 5.0.0 (mod_breditor_legends)"
-        ru = ""
+        ru = "Breditor 5.0.0 (mod_breditor_legends)"
     }
     // context: ::Legends.Compat.IncompatNotRegistered.add()
     {
         en = "Only use the Breditor version from the Breditor Containment Chamber on the Legends Discord server (#submod_files)."
-        ru = ""
+        ru = "Используйте только версию Breditor из Breditor Containment Chamber на сервере Legends в Discord (#submod_files)."
     }
     // FILE: mod_legends\config\ammo_types.nut
     // context: ::Const.Items.AmmoTypeName
@@ -12586,166 +12544,166 @@ local pairs = [
         // StatGain = "%s gains [color=%s]+%d[/color] %s",
         mode = "pattern"
         en = "%s gains [color=%s]+%d[/color] %s"
-        ru = ""
+        ru = "%s получает [color=%s]+%d[/color] %s"
     }
     // context: ::Legends.EventList.StatLose
     {
         // StatLose = "%s loses [color=%s]-%d[/color] %s",
         mode = "pattern"
         en = "%s loses [color=%s]-%d[/color] %s"
-        ru = ""
+        ru = "%s теряет [color=%s]%d[/color] %s"
     }
     // context: ::Legends.EventList.LightWound
     {
         // LightWound = "%s suffers light wounds",
         mode = "pattern"
         en = "%s suffers light wounds"
-        ru = ""
+        ru = "%s получает лёгкие ранения"
     }
     // context: ::Legends.EventList.HeavyWound
     {
         // HeavyWound = "%s suffers heavy wounds",
         mode = "pattern"
         en = "%s suffers heavy wounds"
-        ru = ""
+        ru = "%s получает тяжёлые ранения"
     }
     // context: ::Legends.EventList.Injury
     {
         // Injury = "%s suffers %s",
         mode = "pattern"
         en = "%s suffers %s"
-        ru = ""
+        ru = "%s получает травму: %s"
     }
     // context: ::Legends.EventList.RenownGain
     {
         // RenownGain = "You gain [color=%s]%s[/color] of Renown",
         mode = "pattern"
         en = "You gain [color=%s]%s[/color] of Renown"
-        ru = ""
+        ru = "Вы получаете [color=%s]%s[/color] славы"
     }
     // context: ::Legends.EventList.RenownLose
     {
         // RenownLose = "You lose [color=%s]%s[/color] of Renown",
         mode = "pattern"
         en = "You lose [color=%s]%s[/color] of Renown"
-        ru = ""
+        ru = "Вы теряете [color=%s]%s[/color] славы"
     }
     // context: ::Legends.EventList.GoldGain
     {
         // GoldGain = "You gain [color=%s]%d[/color] Crowns",
         mode = "pattern"
         en = "You gain [color=%s]%d[/color] Crowns"
-        ru = ""
+        ru = "Вы получаете [color=%s]%d[/color] крон"
     }
     // context: ::Legends.EventList.GoldLose
     {
         // GoldLose = "You lose [color=%s]%d[/color] Crowns",
         mode = "pattern"
         en = "You lose [color=%s]%d[/color] Crowns"
-        ru = ""
+        ru = "Вы теряете [color=%s]%d[/color] крон"
     }
     // context: ::Legends.EventList.MoralGain
     {
         // MoralGain = "The company\'s moral reputation increases %s",
         mode = "pattern"
         en = "The company's moral reputation increases %s"
-        ru = ""
+        ru = "Репутация отряда повышается %s"
     }
     // context: ::Legends.EventList.MoralLose
     {
         // MoralLose = "The company\'s moral reputation decreases %s",
         mode = "pattern"
         en = "The company's moral reputation decreases %s"
-        ru = ""
+        ru = "Репутация отряда снижается %s"
     }
     // context: ::Legends.EventList.MoralAmount
     {
         en = "slightly"
-        ru = ""
+        ru = "незначительно"
     }
     // context: ::Legends.EventList.MoralAmount
     {
         en = "greatly"
-        ru = ""
+        ru = "значительно"
     }
     // context: ::Legends.EventList.Amount
     {
         en = "a small amount"
-        ru = ""
+        ru = "небольшое количество"
     }
     // context: ::Legends.EventList.Amount
     {
         en = "a decent amount"
-        ru = ""
+        ru = "приличное количество"
     }
     // context: ::Legends.EventList.Amount
     {
         en = "a large amount"
-        ru = ""
+        ru = "большое количество"
     }
     // context: ::Legends.EventList.Amount
     {
         en = "a considerable amount"
-        ru = ""
+        ru = "значительное количество"
     }
     // context: ::Legends.EventList.changeHitpoints.::Legends.EventList.changeStat()
     {
         en = "Hitpoints"
-        ru = ""
+        ru = "ОЗ"
     }
     // context: ::Legends.EventList.changeResolve.::Legends.EventList.changeStat()
     {
         en = "Resolve"
-        ru = ""
+        ru = "решимости"
     }
     // context: ::Legends.EventList.changeFatigue.::Legends.EventList.changeStat()
     {
         en = "Max Fatigue"
-        ru = ""
+        ru = "выносливости"
     }
     // context: ::Legends.EventList.changeMeleeSkill.::Legends.EventList.changeStat()
     {
         en = "Melee Skill"
-        ru = ""
+        ru = "навыка ближнего боя"
     }
     // context: ::Legends.EventList.changeMeleeDefense.::Legends.EventList.changeStat()
     {
         en = "Melee Defense"
-        ru = ""
+        ru = "защиты в ближнем бою"
     }
     // context: ::Legends.EventList.changeRangedSkill.::Legends.EventList.changeStat()
     {
         en = "Ranged Skill"
-        ru = ""
+        ru = "навыка дальнего боя"
     }
     // context: ::Legends.EventList.changeRangedDefense.::Legends.EventList.changeStat()
     {
         en = "Ranged Defense"
-        ru = ""
+        ru = "защиты в дальнем бою"
     }
     // context: ::Legends.EventList.changeInitiative.::Legends.EventList.changeStat()
     {
         en = "Initiative"
-        ru = ""
+        ru = "инициативы"
     }
     // context: ::Legends.EventList.changeBroExperience.text
     {
         // text = _bro.getName() + " gains [color=" + ::Const.UI.Color.PositiveEventValue + "]" + _value + "[/color] Experience"
         mode = "pattern"
-        en = "<_bro.getName()> gains [color=<::Const.UI.Color.PositiveEventValue>]<_value>[/color] Experience"
-        ru = ""
+        en = "<bro:str> gains [color=<color:word>]<value:int>[/color] Experience"
+        ru = "<bro> получает [color=<color>]<value>[/color] опыта"
     }
     // context: ::Legends.EventList.addItems._prefix
     {
         en = "You gain "
-        ru = ""
+        ru = "Вы получаете "
     }
     // context: ::Legends.EventList.addItems.list.push().text.::format()
     {
         // text = _prefix + (entry.count > 1 ? ::format("%dx ", entry.count) : ::Const.Strings.getArticle(entry.item.makeName())) + entry.item.makeName()
         mode = "pattern"
-        en = "<_prefix + ><entry.count>x <entry.item.makeName()>"
-        ru = ""
+        en = "<prefix:str><count:int>x <item:str>"
+        ru = "Вы получаете <count>x <item>"
     }
     // context: ::Legends.EventList.addItems.list.push().text.::format()
     // en = "<_prefix + ><entry.count>x <entry.item.getName()>"  // ключ шаблона/цвета
@@ -32362,137 +32320,137 @@ local pairs = [
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "The noble house of %noblehousename% is a proud and unrelenting family with a long and bloodstained history of conquest. Seated in their fortress of %factionfortressname%, they take with arms what they consider theirs by right. An ancestral feud with house %othernoblehouse% provides never ending reasons to keep both hate in the hearts and ore smelters burning."
-        ru = ""
+        ru = "Знатный дом %noblehousename% — гордая и неукротимая семья с долгой, окровавленной историей завоеваний. Засев в своей крепости %factionfortressname%, они силой оружия берут то, что считают своим по праву. Вековая вражда с домом %othernoblehouse% даёт бесконечные поводы не давать угаснуть ни ненависти в сердцах, ни огню в рудных плавильнях."
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "He dies not whose fame survives"
-        ru = ""
+        ru = "Не умирает тот, чья слава переживёт его."
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "Such is the way to immortality"
-        ru = ""
+        ru = "Таков путь к бессмертию."
     }
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "Disdained for their ruthlessness, brutality and greed, house %noblehousename% has little interaction with other noble families. Their captains and soldiers are known for raiding trade caravans, outlying farms and small settlements from their fortress of %factionfortressname%. A life is not worth much in the realm of house %noblehousename% and many a mercenary on the look for a quick coin only found a quick end here."
-        ru = ""
+        ru = "Дом %noblehousename% презирают за безжалостность, жестокость и жадность, и с другими знатными семьями он почти не знается. Его капитаны и солдаты известны тем, что из крепости %factionfortressname% совершают набеги на торговые караваны, отдалённые хутора и маленькие поселения. Жизнь во владениях дома %noblehousename% стоит немного, и немало наёмников, искавших быстрой наживы, нашли здесь лишь свой быстрый конец."
     }
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "The house of %noblehousename% always has their eyes on the horizon. Always chasing riches from foreign lands, and willing to take them by force.  Missions are launched from %factionfortressname% out to claim a world they believe to be rightfully theirs."
-        ru = ""
+        ru = "Дом %noblehousename% всегда устремляет взгляд к горизонту. Он вечно гонится за богатствами чужих земель и готов взять их силой. Из крепости %factionfortressname% снаряжаются походы, чтобы заявить права на мир, который они считают своим по праву."
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "Seize it"
-        ru = ""
+        ru = "Захвати своё"
     }
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "The noble house of %noblehousename% is a proud and unrelenting family with a long and bloodstained history of total control. Seated in their fortress of %factionfortressname%, their people offer up a tithe consider theirs by birthright. Though their rule is cruel, the people adore them for their staunchness."
-        ru = ""
+        ru = "Знатный дом %noblehousename% — гордая и неукротимая семья с долгой, окровавленной историей безраздельной власти. Засев в своей крепости %factionfortressname%, они взимают с народа десятину, которую считают своей по праву рождения. Хоть их правление и жестоко, народ обожает их за твёрдость."
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "The shepard's sacrifices to save the flock"
-        ru = ""
+        ru = "Жертвы пастыря во имя спасения стада"
     }
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "House %noblehousename% works in the dark to protect its lands. The agents of %noblehousename%  have eyes in every shady corner and ears in every wall, inside and outside their borders. Peace is maintained through their lands, because %noblehousename% is always watching."
-        ru = ""
+        ru = "Дом %noblehousename% действует в тени, защищая свои земли. У агентов %noblehousename% есть глаза в каждом тёмном углу и уши в каждой стене — как внутри их границ, так и за их пределами. В их землях царит мир, потому что %noblehousename% всегда следит."
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "Security through surveillance"
-        ru = ""
+        ru = "Безопасность через слежку"
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "Report thy neighbour, to protect him"
-        ru = ""
+        ru = "Донеси на соседа, чтобы защитить его"
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "All seeing"
-        ru = ""
+        ru = "Мы видим всё"
     }
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "The house of %noblehousename% is well known for its jealously guarded horde of treasures. The hoarded treasures of %noblehousename% are whispered through the lands, and still they crave more."
-        ru = ""
+        ru = "Дом %noblehousename% известен ревниво оберегаемой грудой сокровищ. О накопленных богатствах %noblehousename% шепчутся по всей земле, но им всё мало."
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "To the zoo"
-        ru = ""
+        ru = "В зверинец"
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "Everything in its place"
-        ru = ""
+        ru = "Всё на своём месте"
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "A place for every thing"
-        ru = ""
+        ru = "Для каждой вещи — своё место"
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "The Horde's hoard"
-        ru = ""
+        ru = "Клад Орды"
     }
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "The house of %noblehousename% subtly manipulates events for the greater good. From their home in %factionfortressname%, they strategise to bring wellbeing to the common man. In a brutal world they are a faint glimmer of a better world."
-        ru = ""
+        ru = "Дом %noblehousename% исподволь направляет события ради общего блага. Из своей резиденции в %factionfortressname% они строят планы, чтобы принести благополучие простому человеку. В жестоком мире они — слабый отблеск мира лучшего."
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "For the greater good"
-        ru = ""
+        ru = "Ради общего блага"
     }
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "Lauded as providers for their people %noblehousename% creates bounty by raiding their enemies. Their captains and soldiers are known for raiding trade caravans, outlying farms and small settlements from their fortress of %factionfortressname%. They bring supplies back home, to share the bounty among their people."
-        ru = ""
+        ru = "Дом %noblehousename%, которого превозносят как кормильца своего народа, добывает изобилие, разоряя врагов. Его капитаны и солдаты известны тем, что из крепости %factionfortressname% совершают набеги на торговые караваны, отдалённые хутора и маленькие поселения. Добычу они везут домой, чтобы разделить её со своим народом."
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "What's yours is ours"
-        ru = ""
+        ru = "Что твоё — то наше"
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "Blood for my people"
-        ru = ""
+        ru = "Кровь за мой народ"
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "Bringing it home"
-        ru = ""
+        ru = "Всё домой"
     }
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "Trading and haggling can be just as fierce as fighting a war, and the house of %noblehousename% is a true master of cunning bargains. Rumor has it that many a profitable deal made by house %noblehousename% is not only based on honest trading but also bribery, extortion and deception. The family resides in the pompous region capitol of %factionfortressname%, but despite their unmeasurable riches they are known to be notoriously close-fisted."
-        ru = ""
+        ru = "Торговля и торг бывают не менее яростными, чем война, и дом %noblehousename% — истинный мастер хитрых сделок. Говорят, многие прибыльные соглашения дома %noblehousename% держатся не только на честной торговле, но и на подкупах, вымогательстве и обмане. Семья обитает в напыщенной столице края %factionfortressname% и, несмотря на несметные богатства, слывёт отчаянными скрягами."
     }
     // context: ::Const.FactionArchetypes.extend().Mottos
     {
         en = "Fortune favours the bold"
-        ru = ""
+        ru = "Удача любит смелых"
     }
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "House %noblehousename% claims to have roots in the time when man first claimed this land, and the first king ruled all men. They are but one of many noble houses now, but proud of their long history and with ambitions to continue writing history. As their renown and their resources dwindle in the now, they are said to finance expeditions in an attempt to unearth long lost treasures from the past, in sunken cities and places long forgotten."
-        ru = ""
+        ru = "Дом %noblehousename% возводит свой род ко временам, когда человек впервые назвал эту землю своей, а первый король правил всеми людьми. Ныне он лишь один из многих знатных домов, но гордится долгой историей и стремится писать её дальше. Слава и средства дома ныне оскудевают, и, говорят, он снаряжает экспедиции, чтобы отыскать давно утраченные сокровища прошлого в затонувших городах и давно забытых местах."
     }
     // context: ::Const.FactionArchetypes.extend().Description
     {
         en = "Most members of the house of %noblehousename% live secluded behind thick doors and barred windows and some of them have not been seen for years. Rumor has it that their noble blood is plagued with madness and insanity but no ordinary man dares to utter such claims in fear of their vengeance. Other noble houses mainly avoid contact with house %noblehousename% as guests may be greeted with open arms as well as crossbow bolts."
-        ru = ""
+        ru = "Большинство членов дома %noblehousename% живут затворниками за толстыми дверями и зарешечёнными окнами, а некоторых не видели уже годами. Ходят слухи, что их благородная кровь поражена безумием и помешательством, но ни один простой человек не осмеливается произнести такие слова из страха перед их местью. Другие знатные дома стараются избегать общения с домом %noblehousename%: гостей там могут встретить как с распростёртыми объятиями, так и арбалетными болтами."
     }
     // FILE: mod_legends\hooks\config\item_names.nut
     // context: ::Const.Strings.SouthernSuffix.extend()
@@ -32539,47 +32497,47 @@ local pairs = [
     // context: ::Const.Items.addNewItemType()
     {
         en = "Cultist Item"
-        ru = ""
+        ru = "Предмет культиста"
     }
     // context: ::Const.Items.addNewItemType()
     {
         en = "Brawler"
-        ru = ""
+        ru = "Драчун"
     }
     // context: ::Const.Items.addNewItemType()
     {
         en = "Brawler Item"
-        ru = ""
+        ru = "Предмет драчуна"
     }
     // context: ::Const.Items.addNewItemType()
     {
         en = "Net"
-        ru = ""
+        ru = "Сеть"
     }
     // context: ::Const.Items.addNewItemType()
     {
         en = "Net Item"
-        ru = ""
+        ru = "Предмет сети"
     }
     // context: ::Const.Items.addNewItemType()
     {
         en = "Shortbow Item"
-        ru = ""
+        ru = "Предмет короткого лука"
     }
     // context: ::Const.Items.addNewItemType()
     {
         en = "Pitchfork"
-        ru = ""
+        ru = "Вилы"
     }
     // context: ::Const.Items.addNewItemType()
     {
         en = "Pitchfork Item"
-        ru = ""
+        ru = "Предмет вил"
     }
     // context: ::Const.Items.addNewItemType()
     {
         en = "Fencing Sword Item"
-        ru = ""
+        ru = "Предмет фехтовального меча"
     }
     // FILE: mod_legends\hooks\config\perk_strings.nut
     // context: ::Const.Strings.PerkDescription.Adrenaline
@@ -34161,113 +34119,113 @@ local pairs = [
     // context: ::Const.World.Spawn.Barbarians.Name
     {
         en = "Barbarians"
-        ru = ""
+        ru = "Варвары"
     }
     // FILE: mod_legends\hooks\config\spawnlist_beasts.nut
     // context: ::Const.World.Spawn.Kraken.Name
     {
         en = "Kraken"
-        ru = ""
+        ru = "Кракен"
     }
     // context: ::Const.World.Spawn.Direwolves.Name
     {
         en = "Direwolves"
-        ru = ""
+        ru = "Лютоволки"
     }
     // context: ::Const.World.Spawn.Ghouls.Name
     {
         en = "Ghouls"
-        ru = ""
+        ru = "Нахцереры"
     }
     // context: ::Const.World.Spawn.Lindwurm.Name
     {
         en = "Lindwurm"
-        ru = ""
+        ru = "Линдвурм"
     }
     // context: ::Const.World.Spawn.Spiders.Name
     {
         en = "Spiders"
-        ru = ""
+        ru = "Пауки"
     }
     // context: ::Const.World.Spawn.Alps.Name
     {
         en = "Alps"
-        ru = ""
+        ru = "Демоны-альпы"
     }
     // context: ::Const.World.Spawn.Schrats.Name
     {
         en = "Schrats"
-        ru = ""
+        ru = "Лешие"
     }
     // context: ::Const.World.Spawn.Hyenas.Name
     {
         en = "Hyenas"
-        ru = ""
+        ru = "Гиены"
     }
     // context: ::Const.World.Spawn.Serpents.Name
     {
         en = "Serpents"
-        ru = ""
+        ru = "Змеи"
     }
     // FILE: mod_legends\hooks\config\spawnlist_humans.nut
     // context: ::Const.World.Spawn.Cultists.Name
     {
         en = "Cultists"
-        ru = ""
+        ru = "Культисты"
     }
     // context: ::Const.World.Spawn.Peasants.Name
     {
         en = "Peasants"
-        ru = ""
+        ru = "Крестьяне"
     }
     // context: ::Const.World.Spawn.Witchhunters.Name
     {
         en = "Witchhunters"
-        ru = ""
+        ru = "Охотники на ведьм"
     }
     // FILE: mod_legends\hooks\config\spawnlist_master.nut
     // context: ::Const.World.Spawn.Caravan.Name
     {
         en = "Caravan"
-        ru = ""
+        ru = "Караван"
     }
     // FILE: mod_legends\hooks\config\spawnlist_southern.nut
     // context: ::Const.World.Spawn.Southern.Name
     {
         en = "Southern"
-        ru = ""
+        ru = "Южный"
     }
     // context: ::Const.World.Spawn.Slaves.Name
     {
         en = "Slaves"
-        ru = ""
+        ru = "Рабы"
     }
     // context: ::Const.World.Spawn.Assassins.Name
     {
         en = "Assassins"
-        ru = ""
+        ru = "Убийцы"
     }
     // FILE: mod_legends\hooks\config\spawnlist_undead.nut
     // context: ::Const.World.Spawn.Vampires.Name
     {
         en = "Vampires"
-        ru = ""
+        ru = "Вампиры"
     }
     // FILE: mod_legends\hooks\config\spawnlist_zombies.nut
     // context: ::Const.World.Spawn.Zombies.Name
     {
         en = "Zombies"
-        ru = ""
+        ru = "Зомби"
     }
     // context: ::Const.World.Spawn.Ghosts.Name
     {
         en = "Ghosts"
-        ru = ""
+        ru = "Призраки"
     }
     // context: ::Const.World.Spawn.Necromancer.Name
     {
         en = "Necromancer"
-        ru = ""
+        ru = "Некромант"
     }
     // FILE: mod_legends\hooks\config\strings.nut
     // context: ::Const.Strings.ShipNames
@@ -40454,17 +40412,17 @@ local pairs = [
     // context: ::Const.Tactical.TerrainEffectTooltip.text
     {
         en = "[color=%negative%]-25%[/color] Melee Skill"
-        ru = ""
+        ru = "[color=%negative%]-25%[/color] к навыку ближнего боя"
     }
     // context: ::Const.Tactical.TerrainEffectTooltip.text
     {
         en = "[color=%negative%]-25%[/color] Melee Defense"
-        ru = ""
+        ru = "[color=%negative%]-25%[/color] к защите в ближнем бою"
     }
     // context: ::Const.Tactical.TerrainEffectTooltip.text
     {
         en = "[color=%negative%]-25%[/color] Ranged Defense"
-        ru = ""
+        ru = "[color=%negative%]-25%[/color] к защите в дальнем бою"
     }
     // FILE: mod_legends\hooks\config\tip_of_the_day.nut
     // context: ::Const.TipOfTheDay
