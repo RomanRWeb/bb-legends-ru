@@ -105194,5 +105194,6525 @@ local pairs = [
         en = "<desc:str>\n\nHealing up all your fighters will take between [color=%positive%]<daysMin:int>[/color] and [color=%positive%]<daysMax:int>[/color] days and requires between <c1:tag><mmin:int>[/color] and <c2:tag><mmax:int>[/color] Medical Supplies."
         ru = "<desc:t>\n\nИсцеление всех ваших бойцов займёт от [color=%positive%]<daysMin>[/color] до [color=%positive%]<daysMax>[/color] дней и потребует от <c1><mmin>[/color] до <c2><mmax>[/color] медицинских припасов."
     }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_ancient_double_mail.nut
+    // context: legend_armor_ancient_double_mail.create.m.Name
+    {
+        en = "Ancient Double Layer Mail"
+        ru = "Древняя двухслойная кольчуга"
+    }
+    // context: legend_armor_ancient_double_mail.create.m.Description
+    {
+        en = "Heavy and rotten double-layered mail of ancient design offering decent protection, but very fatiguing to wear."
+        ru = "Тяжёлая и прогнившая двухслойная кольчуга древнего образца, которая даёт неплохую защиту, но сильно утомляет при ношении."
+    }
+    // context: legend_armor_ancient_double_mail.create.m.ArmorDescription
+    {
+        en = "Includes a set of heavy and rotten double-layered mail of ancient design."
+        ru = "Включает комплект тяжёлой прогнившей двухслойной кольчуги древнего образца."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_ancient_mail.nut
+    // context: legend_armor_ancient_mail.create.m.Name
+    {
+        en = "Ancient Mail"
+        ru = "Древняя кольчуга"
+    }
+    // context: legend_armor_ancient_mail.create.m.Description
+    {
+        en = "Old and crusted heavy mail of ancient design offering some protection, but fatiguing to wear."
+        ru = "Старая, покрытая коркой тяжёлая кольчуга древнего образца, которая даёт некоторую защиту, но утомляет при ношении."
+    }
+    // context: legend_armor_ancient_mail.create.m.ArmorDescription
+    {
+        en = "Includes a set of old and crusted heavy mail of ancient design."
+        ru = "Включает комплект старой, покрытой коркой тяжёлой кольчуги древнего образца."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_basic_mail.nut
+    // context: legend_armor_basic_mail.create.m.Name
+    {
+        en = "Basic Mail"
+        ru = "Базовая кольчуга"
+    }
+    // context: legend_armor_basic_mail.create.m.Description
+    {
+        en = "A set of chain mail that offers good protection, but is very fatiguing to wear."
+        ru = "Комплект кольчуги, который даёт хорошую защиту, но сильно утомляет при ношении."
+    }
+    // context: legend_armor_basic_mail.create.m.ArmorDescription
+    {
+        en = "Includes a set of long and heavy chain mail."
+        ru = "Включает комплект длинной и тяжёлой кольчуги."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_hauberk.nut
+    // context: legend_armor_hauberk.create.m.Name
+    {
+        en = "Hauberk"
+        ru = "Хауберк"
+    }
+    // context: legend_armor_hauberk.create.m.Description
+    {
+        en = "Heavy chain mail that offers good protection, but is very fatiguing to wear."
+        ru = "Тяжёлая кольчуга, которая даёт хорошую защиту, но сильно утомляет при ношении."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_hauberk_full.nut
+    // context: legend_armor_hauberk_full.create.m.Name
+    {
+        en = "Full Hauberk"
+        ru = "Полный хауберк"
+    }
+    // context: legend_armor_hauberk_full.create.m.Description
+    {
+        en = "Long and heavy chain mail that offers good protection, but is very fatiguing to wear."
+        ru = "Длинная и тяжёлая кольчуга, которая даёт хорошую защиту, но сильно утомляет при ношении."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_hauberk_full_named.nut
+    // context: legend_armor_hauberk_full_named.create.m.NameList
+    {
+        en = "Heraldic Mail"
+        ru = "Геральдическая кольчуга"
+    }
+    // context: legend_armor_hauberk_full_named.create.m.NameList
+    {
+        en = "Full Mail"
+        ru = "Полная кольчуга"
+    }
+    // context: legend_armor_hauberk_full_named.create.m.NameList
+    {
+        en = "Mail Hauberk"
+        ru = "Кольчужный хауберк"
+    }
+    // context: legend_armor_hauberk_full_named.create.m.NameList
+    {
+        en = "Chain Mail"
+        ru = "Кольчуга"
+    }
+    // context: legend_armor_hauberk_full_named.create.m.NameList
+    {
+        en = "Noble Mail"
+        ru = "Благородная кольчуга"
+    }
+    // context: legend_armor_hauberk_full_named.create.m.Description
+    {
+        en = "Truly fit for a knight, this mail hauberk is made from the highest quality materials and boasts precious decorations and ornaments."
+        ru = "Этот кольчужный хауберк, поистине достойный рыцаря, изготовлен из материалов высочайшего качества и может похвастаться драгоценными украшениями и орнаментами."
+    }
+    // context: legend_armor_hauberk_full_named.create.m.ArmorDescription
+    {
+        en = "Includes a mail hauberk made from the highest quality materials and boasting precious decorations and ornaments."
+        ru = "Включает кольчужный хауберк из материалов высочайшего качества с драгоценными украшениями и орнаментами."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_hauberk_full_rusted.nut
+    // context: legend_armor_hauberk_full_rusted.create.m.Name
+    {
+        en = "Rusty Full Hauberk"
+        ru = "Ржавый полный хауберк"
+    }
+    // context: legend_armor_hauberk_full_rusted.create.m.Description
+    {
+        en = "Long chain mail, eaten by rust and very heavy."
+        ru = "Длинная кольчуга, изъеденная ржавчиной и очень тяжёлая."
+    }
+    // context: legend_armor_hauberk_full_rusted.create.m.ArmorDescription
+    {
+        en = "Includes a set of long, rusty and very heavy chain mail."
+        ru = "Включает комплект длинной, ржавой и очень тяжёлой кольчуги."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_hauberk_sleeveless.nut
+    // context: legend_armor_hauberk_sleeveless.create.m.Name
+    {
+        en = "Sleeveless Hauberk"
+        ru = "Хауберк без рукавов"
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_mail_shirt.nut
+    // context: legend_armor_mail_shirt.create.m.Name
+    {
+        en = "Basic Mail Shirt"
+        ru = "Базовая кольчужная рубаха"
+    }
+    // context: legend_armor_mail_shirt.create.m.Description
+    {
+        en = "A basic mail shirt. Offers decent and affordable protection against slashing and piercing attacks."
+        ru = "Базовая кольчужная рубаха. Даёт неплохую и недорогую защиту от рубящих и колющих атак."
+    }
+    // context: legend_armor_mail_shirt.create.m.ArmorDescription
+    {
+        en = "Includes a basic mail shirt."
+        ru = "Включает базовую кольчужную рубаху."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_mail_shirt_simple.nut
+    // context: legend_armor_mail_shirt_simple.create.m.Name
+    {
+        en = "Simple Mail Shirt"
+        ru = "Простая кольчужная рубаха"
+    }
+    // context: legend_armor_mail_shirt_simple.create.m.Description
+    {
+        en = "A simple mail shirt. Offers decent and affordable protection against slashing and piercing attacks."
+        ru = "Простая кольчужная рубаха. Даёт неплохую и недорогую защиту от рубящих и колющих атак."
+    }
+    // context: legend_armor_mail_shirt_simple.create.m.ArmorDescription
+    {
+        en = "Includes a simple mail shirt."
+        ru = "Включает простую кольчужную рубаху."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_nomad_mail.nut
+    // context: legend_armor_nomad_mail.create.m.Name
+    {
+        en = "Nomad Mail"
+        ru = "Кольчуга кочевников"
+    }
+    // context: legend_armor_nomad_mail.create.m.Description
+    {
+        en = "A set of short chain mail worn by nomads, adapted to serve in hotter climates."
+        ru = "Комплект короткой кольчуги, которую носят кочевники и которую приспособили для жаркого климата."
+    }
+    // context: legend_armor_nomad_mail.create.m.ArmorDescription
+    {
+        en = "Includes a set of short chain mail."
+        ru = "Включает комплект короткой кольчуги."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_reinforced_mail.nut
+    // context: legend_armor_reinforced_mail.create.m.Name
+    {
+        en = "Reinforced Mail"
+        ru = "Усиленная кольчуга"
+    }
+    // context: legend_armor_reinforced_mail.create.m.Description
+    {
+        en = "Long and heavy reinforced chain mail that offers good protection, but is very fatiguing to wear."
+        ru = "Длинная и тяжёлая усиленная кольчуга, которая даёт хорошую защиту, но сильно утомляет при ношении."
+    }
+    // context: legend_armor_reinforced_mail.create.m.ArmorDescription
+    {
+        en = "Includes a set of long and heavy reinforced chain mail."
+        ru = "Включает комплект длинной и тяжёлой усиленной кольчуги."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_reinforced_mail_shirt.nut
+    // context: legend_armor_reinforced_mail_shirt.create.m.Name
+    {
+        en = "Reinforced Mail Shirt"
+        ru = "Усиленная кольчужная рубаха"
+    }
+    // context: legend_armor_reinforced_mail_shirt.create.m.Description
+    {
+        en = "A reinforced mail shirt with shoulder guards providing excellent protection against most weapons."
+        ru = "Усиленная кольчужная рубаха с наплечниками, дающая отличную защиту от большинства видов оружия."
+    }
+    // context: legend_armor_reinforced_mail_shirt.create.m.ArmorDescription
+    {
+        en = "Includes a reinforced mail shirt."
+        ru = "Включает усиленную кольчужную рубаху."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_reinforced_rotten_mail_shirt.nut
+    // context: legend_armor_reinforced_rotten_mail_shirt.create.m.Name
+    {
+        en = "Rotten Reinforced Mail Shirt"
+        ru = "Гнилая усиленная кольчужная рубаха"
+    }
+    // context: legend_armor_reinforced_rotten_mail_shirt.create.m.Description
+    {
+        en = "A reinforced mail shirt that is rotting at the seams."
+        ru = "Усиленная кольчужная рубаха, гниющая по швам."
+    }
+    // context: legend_armor_reinforced_rotten_mail_shirt.create.m.ArmorDescription
+    {
+        en = "Includes a rotten, reinforced mail shirt."
+        ru = "Включает гнилую усиленную кольчужную рубаху."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_reinforced_worn_mail.nut
+    // context: legend_armor_reinforced_worn_mail.create.m.Name
+    {
+        en = "Reinforced Worn Mail"
+        ru = "Усиленная изношенная кольчуга"
+    }
+    // context: legend_armor_reinforced_worn_mail.create.m.ArmorDescription
+    {
+        en = "Includes a set of long and heavy reinforced, worn chain mail."
+        ru = "Включает комплект длинной и тяжёлой усиленной изношенной кольчуги."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_reinforced_worn_mail_shirt.nut
+    // context: legend_armor_reinforced_worn_mail_shirt.create.m.Name
+    {
+        en = "Worn Reinforced Mail Shirt"
+        ru = "Изношенная усиленная кольчужная рубаха"
+    }
+    // context: legend_armor_reinforced_worn_mail_shirt.create.m.Description
+    {
+        en = "A reinforced mail shirt that lost some parts over the years."
+        ru = "Усиленная кольчужная рубаха, утратившая со временем часть деталей."
+    }
+    // context: legend_armor_reinforced_worn_mail_shirt.create.m.ArmorDescription
+    {
+        en = "Includes a worn reinforced mail shirt."
+        ru = "Включает изношенную усиленную кольчужную рубаху."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_rusty_mail_shirt.nut
+    // context: legend_armor_rusty_mail_shirt.create.m.Name
+    {
+        en = "Patched Mail Shirt"
+        ru = "Латаная кольчужная рубаха"
+    }
+    // context: legend_armor_rusty_mail_shirt.create.m.Description
+    {
+        en = "A light mail shirt which has seen better times, but still grants decent protection."
+        ru = "Лёгкая кольчужная рубаха, знававшая лучшие времена, но всё ещё дающая неплохую защиту."
+    }
+    // context: legend_armor_rusty_mail_shirt.create.m.ArmorDescription
+    {
+        en = "Includes a rusty and patched mail shirt."
+        ru = "Включает ржавую и латаную кольчужную рубаху."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_short_mail.nut
+    // context: legend_armor_short_mail.create.m.Name
+    {
+        en = "Short Mail"
+        ru = "Короткая кольчуга"
+    }
+    // context: legend_armor_short_mail.create.m.Description
+    {
+        en = "Short chain mail that offers good protection, but is fatiguing to wear."
+        ru = "Короткая кольчуга, которая даёт хорошую защиту, но утомляет при ношении."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_southern_cloth.nut
+    // context: legend_armor_southern_cloth.create.m.Name
+    {
+        en = "Nomad Outer Robe"
+        ru = "Верхнее одеяние кочевника"
+    }
+    // context: legend_armor_southern_cloth.create.m.Description
+    {
+        en = "A durable cloth robe designed to shield the wearer from the sun's heat and the sting of minor cuts."
+        ru = "Прочное тканевое одеяние, защищающее владельца от солнечного зноя и жалящих мелких порезов."
+    }
+    // context: legend_armor_southern_cloth.create.m.ArmorDescription
+    {
+        en = "Includes a heavy nomad robe."
+        ru = "Включает тяжёлое одеяние кочевника."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_southern_mail.nut
+    // context: legend_armor_southern_mail.create.m.Name
+    {
+        en = "Southern Mail"
+        ru = "Южная кольчуга"
+    }
+    // context: legend_armor_southern_mail.create.m.Description
+    {
+        en = "A long and heavy mail shirt of southern design made with slightly thinner and lighter metal rings than those used in the north"
+        ru = "Длинная и тяжёлая кольчужная рубаха южной работы, сделанная из чуть более тонких и лёгких металлических колец, чем те, что используют на севере"
+    }
+    // context: legend_armor_southern_mail.create.m.ArmorDescription
+    {
+        en = "Includes a long and heavy mail shirt."
+        ru = "Включает длинную и тяжёлую кольчужную рубаху."
+    }
+    // FILE: scripts\items\legend_armor\chain\legend_armor_southern_padded_chest.nut
+    // context: legend_armor_southern_padded_chest.create.m.Name
+    {
+        en = "Padded Vest"
+        ru = "Стёганый жилет"
+    }
+    // context: legend_armor_southern_padded_chest.create.m.Description
+    {
+        en = "A thick cloth vest padded with dense wool to protect against blunt hits."
+        ru = "Толстый тканевый жилет, набитый густой шерстью для защиты от дробящих ударов."
+    }
+    // context: legend_armor_southern_padded_chest.create.m.ArmorDescription
+    {
+        en = "Includes a thick cloth vest."
+        ru = "Включает толстый тканевый жилет."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_anatomist_hood.nut
+    // context: legend_armor_anatomist_hood.create.m.Name
+    {
+        en = "Anatomist Hood"
+        ru = "Капюшон анатома"
+    }
+    // context: legend_armor_anatomist_hood.create.m.Description
+    {
+        en = "A dark hood with reinforced edges popular with those working with filth and entrails."
+        ru = "Тёмный капюшон с усиленными краями, популярный среди тех, кто работает с нечистотами и потрохами."
+    }
+    // context: legend_armor_anatomist_hood.create.m.ArmorDescription
+    {
+        en = "Includes a dark hood with reinforced edges."
+        ru = "Включает тёмный капюшон с усиленными краями."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_animal_pelt.nut
+    // context: legend_armor_animal_pelt.create.m.Name
+    {
+        en = "Animal Pelt"
+        ru = "Звериная шкура"
+    }
+    // context: legend_armor_animal_pelt.create.m.Description
+    {
+        en = "A pelt of spotted fur that wraps around the shoulders."
+        ru = "Шкура пятнистого зверя, обёрнутая вокруг плеч."
+    }
+    // context: legend_armor_animal_pelt.create.m.ArmorDescription
+    {
+        en = "Includes a pelt of spotted fur."
+        ru = "Включает шкуру с пятнистым мехом."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_cloak.nut
+    // context: legend_armor_cloak.create.m.Name
+    {
+        en = "Simple Cloak"
+        ru = "Простой плащ"
+    }
+    // context: legend_armor_cloak.create.m.Description
+    {
+        en = "A rustic cloak of strong, warm wool that provides protection from the weather if nothing else."
+        ru = "Деревенский плащ из прочной тёплой шерсти, который хотя бы защищает от непогоды."
+    }
+    // context: legend_armor_cloak.create.m.ArmorDescription
+    {
+        en = "Includes a rustic wool cloak."
+        ru = "Включает деревенский шерстяной плащ."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_cloak_cowl_ragged.nut
+    // context: legend_armor_cloak_cowl_ragged.create.m.Name
+    {
+        en = "Ragged Cowl"
+        ru = "Рваный капюшон"
+    }
+    // context: legend_armor_cloak_cowl_ragged.create.m.Description
+    {
+        en = "A ragged cowl weathered by the elements throughout the years."
+        ru = "Рваный капюшон, потрёпанный стихией за долгие годы."
+    }
+    // context: legend_armor_cloak_cowl_ragged.create.m.ArmorDescription
+    {
+        en = "Includes a ragged cowl."
+        ru = "Включает рваный капюшон."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_cloak_crusader.nut
+    // context: legend_armor_cloak_crusader.create.m.Name
+    {
+        en = "Crusader's Cloak"
+        ru = "Плащ крестоносца"
+    }
+    // context: legend_armor_cloak_crusader.create.m.Description
+    {
+        en = "A holy cloak of thick, layered, warm wool that provides some protection, but is quite hefty."
+        ru = "Священный плащ из толстой многослойной тёплой шерсти, дающий некоторую защиту, но довольно увесистый."
+    }
+    // context: legend_armor_cloak_crusader.create.m.ArmorDescription
+    {
+        en = "Includes a holy cloak of thick, layered wool."
+        ru = "Включает священный плащ из толстой многослойной шерсти."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_cloak_cursed.nut
+    // context: legend_armor_cloak_cursed.create.m.Name
+    {
+        en = "Cursed Cloak"
+        ru = "Проклятый плащ"
+    }
+    // context: legend_armor_cloak_cursed.create.m.Description
+    {
+        en = "A cloak of the feathers of a strange creature of the abyss. "
+        ru = "Плащ из перьев странного создания из бездны."
+    }
+    // context: legend_armor_cloak_cursed.create.m.ArmorDescription
+    {
+        en = "Includes a cloak of the feathers of a strange creature of the abyss."
+        ru = "Включает плащ из перьев странного создания из бездны."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_cloak_duke.nut
+    // context: legend_armor_cloak_duke.create.m.Name
+    {
+        en = "Duke's Cloak"
+        ru = "Плащ герцога"
+    }
+    // context: legend_armor_cloak_duke.create.m.Description
+    {
+        en = "A refined cloak of fine, lightweight silk that marks the wearer as a distinguished figure of the highest circles."
+        ru = "Изысканный плащ из тонкого лёгкого шёлка, выдающий в своём владельце знатную особу из высших кругов."
+    }
+    // context: legend_armor_cloak_duke.create.m.ArmorDescription
+    {
+        en = "Includes a refined cloak of fine, lightweight silk."
+        ru = "Включает изысканный плащ из тонкого лёгкого шёлка."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_cloak_fur.nut
+    // context: legend_armor_cloak_fur.create.m.Name
+    {
+        en = "Fur Cloak"
+        ru = "Меховой плащ"
+    }
+    // context: legend_armor_cloak_fur.create.m.Description
+    {
+        en = "A cloak made of rough chain and the thick fur of a beast."
+        ru = "Плащ из грубой цепи и густого звериного меха."
+    }
+    // context: legend_armor_cloak_fur.create.m.ArmorDescription
+    {
+        en = "Includes a thick fur cloak."
+        ru = "Включает плащ из густого меха."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_cloak_heavy.nut
+    // context: legend_armor_cloak_heavy.create.m.Name
+    {
+        en = "Heavy Cloak"
+        ru = "Тяжёлый плащ"
+    }
+    // context: legend_armor_cloak_heavy.create.m.Description
+    {
+        en = "A rustic cloak of thick, layered, warm wool that provides some protection, but is quite hefty. "
+        ru = "Деревенский плащ из толстой многослойной тёплой шерсти, дающий некоторую защиту, но довольно увесистый."
+    }
+    // context: legend_armor_cloak_heavy.create.m.ArmorDescription
+    {
+        en = "Includes a heavy wool cloak."
+        ru = "Включает тяжёлый шерстяной плащ."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_cloak_noble.nut
+    // context: legend_armor_cloak_noble.create.m.Name
+    {
+        en = "Noble Cloak"
+        ru = "Дворянский плащ"
+    }
+    // context: legend_armor_cloak_noble.create.m.Description
+    {
+        en = "A fine, flowing cloak made of light foreign silk that provides protection while looking exceptionally grand."
+        ru = "Изящный струящийся плащ из лёгкого заморского шёлка, который даёт защиту и при этом выглядит исключительно великолепно."
+    }
+    // context: legend_armor_cloak_noble.create.m.ArmorDescription
+    {
+        en = "Includes a fine, flowing cloak of light foreign silk."
+        ru = "Включает изящный струящийся плащ из лёгкого заморского шёлка."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_cloak_vala.nut
+    // context: legend_armor_cloak_vala.create.m.Name
+    {
+        en = "Vala's Cloak"
+        ru = "Плащ вёльвы"
+    }
+    // context: legend_armor_cloak_vala.create.m.Description
+    {
+        en = "A rugged, surprisingly light cloak ideal for a vala's journeys through the lands."
+        ru = "Прочный, на удивление лёгкий плащ, идеальный для странствий вёльвы по землям."
+    }
+    // context: legend_armor_cloak_vala.create.m.ArmorDescription
+    {
+        en = "Includes a light, rugged cloak."
+        ru = "Включает лёгкий прочный плащ."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_cloak_wooly_dark.nut
+    // context: legend_armor_cloak_wooly_dark.create.m.Name
+    {
+        en = "Dark Wooly Cloak"
+        ru = "Тёмный шерстяной плащ"
+    }
+    // context: legend_armor_cloak_wooly_dark.create.m.Description
+    {
+        en = "A cloak of dark wool that wraps around the shoulders."
+        ru = "Плащ из тёмной шерсти, обёрнутый вокруг плеч."
+    }
+    // context: legend_armor_cloak_wooly_dark.create.m.ArmorDescription
+    {
+        en = "Includes a cloak of dark wool."
+        ru = "Включает плащ из тёмной шерсти."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_decorative_hood.nut
+    // context: legend_armor_decorative_hood.create.m.Name
+    {
+        en = "Decorative Cowl"
+        ru = "Украшенный капюшон"
+    }
+    // context: legend_armor_decorative_hood.create.m.Description
+    {
+        en = "A hooded cowl with decorated, scalloped edges that provides a quite dashing appearance."
+        ru = "Капюшон с украшенными фигурными краями, придающий довольно лихой вид."
+    }
+    // context: legend_armor_decorative_hood.create.m.ArmorDescription
+    {
+        en = "Includes a hooded cowl with decorated, scalloped edges."
+        ru = "Включает капюшон с украшенными фигурными краями."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_noble_shawl.nut
+    // context: legend_armor_noble_shawl.create.m.Name
+    {
+        en = "Noble Shawl"
+        ru = "Дворянская шаль"
+    }
+    // context: legend_armor_noble_shawl.create.m.Description
+    {
+        en = "A shawl of exquisite material that wraps around the shoulders, signifying high status and wealth."
+        ru = "Шаль из изысканного материала, обёрнутая вокруг плеч и говорящая о высоком статусе и богатстве."
+    }
+    // context: legend_armor_noble_shawl.create.m.ArmorDescription
+    {
+        en = "Includes a fine noble shawl."
+        ru = "Включает изящную дворянскую шаль."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_nun_wimple.nut
+    // context: legend_armor_nun_wimple.create.m.Name
+    {
+        en = "Nun's Wimple"
+        ru = "Апостольник монахини"
+    }
+    // context: legend_armor_nun_wimple.create.m.Description
+    {
+        en = "A basic wimple of plain grey cloth that signifies a life of devotion and poverty."
+        ru = "Незамысловатый апостольник из простой серой ткани, знаменующий жизнь, полную набожности и бедности."
+    }
+    // context: legend_armor_nun_wimple.create.m.ArmorDescription
+    {
+        en = "Includes a basic wimple of plain grey cloth."
+        ru = "Включает скромный апостольник из простой серой ткани."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_relic_hood.nut
+    // context: legend_armor_relic_hood.create.m.Name
+    {
+        en = "Relic Hood and Belts"
+        ru = "Капюшон с реликвией и поясами"
+    }
+    // context: legend_armor_relic_hood.create.m.Description
+    {
+        en = "A set of straps, bags, a hooded cowl and a relic of a knightly order that offer physical and spiritual protection."
+        ru = "Набор из ремней, сумок, капюшона и реликвии рыцарского ордена, дающий физическую и духовную защиту."
+    }
+    // context: legend_armor_relic_hood.create.m.ArmorDescription
+    {
+        en = "Includes a set of leather straps, bags, a hooded cowl and a relic of a knightly order."
+        ru = "Включает набор из кожаных ремней, сумок, капюшона и реликвии рыцарского ордена."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_religious_scarf.nut
+    // context: legend_armor_religious_scarf.create.m.Name
+    {
+        en = "Religious Scarf"
+        ru = "Религиозный платок"
+    }
+    // context: legend_armor_religious_scarf.create.m.Description
+    {
+        en = "A plain scarf that wraps around the shoulders with a beaded religious icon."
+        ru = "Простой платок, обёрнутый вокруг плеч, с религиозной иконой, украшенной бисером."
+    }
+    // context: legend_armor_religious_scarf.create.m.ArmorDescription
+    {
+        en = "Includes a plain scarf with a religious icon attached."
+        ru = "Включает простой платок с прикреплённой религиозной иконой."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_sash.nut
+    // context: legend_armor_sash.create.m.Name
+    {
+        en = "Sash"
+        ru = "Кушак"
+    }
+    // context: legend_armor_sash.create.m.Description
+    {
+        en = "A flowing cloth sash that adds a vibrant splash of color to any attire."
+        ru = "Струящийся тканевый кушак, добавляющий яркое пятно цвета к любому наряду."
+    }
+    // context: legend_armor_sash.create.m.ArmorDescription
+    {
+        en = "Includes a flowing cloth sash."
+        ru = "Включает струящийся тканевый кушак."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_shoulder_cloth.nut
+    // context: legend_armor_shoulder_cloth.create.m.Name
+    {
+        en = "Shoulder Cloth"
+        ru = "Наплечная ткань"
+    }
+    // context: legend_armor_shoulder_cloth.create.m.Description
+    {
+        en = "A piece of cloth draped over the shoulder to protect against the sun and wind."
+        ru = "Кусок ткани, перекинутый через плечо для защиты от солнца и ветра."
+    }
+    // context: legend_armor_shoulder_cloth.create.m.ArmorDescription
+    {
+        en = "Includes a piece of cloth draped over the shoulder."
+        ru = "Включает кусок ткани, перекинутый через плечо."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_southern_scarf.nut
+    // context: legend_armor_southern_scarf.create.m.Name
+    {
+        en = "Southern Scarf"
+        ru = "Южный платок"
+    }
+    // context: legend_armor_southern_scarf.create.m.Description
+    {
+        en = "A simple scarf that wraps around the shoulders."
+        ru = "Простой платок, обёрнутый вокруг плеч."
+    }
+    // context: legend_armor_southern_scarf.create.m.ArmorDescription
+    {
+        en = "Includes a simple scarf."
+        ru = "Включает простой платок."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_southern_scarf_wrap.nut
+    // context: legend_armor_southern_scarf_wrap.create.m.Name
+    {
+        en = "Southern Scarf Wrap"
+        ru = "Южный платок-обмотка"
+    }
+    // context: legend_armor_southern_scarf_wrap.create.m.Description
+    {
+        en = "A simple scarf that wraps around the neck and shoulders."
+        ru = "Простой платок, обёрнутый вокруг шеи и плеч."
+    }
+    // FILE: scripts\items\legend_armor\cloak\legend_armor_tabbed_hood.nut
+    // context: legend_armor_tabbed_hood.create.m.Name
+    {
+        en = "Tabbed Cowl"
+        ru = "Лоскутный капюшон"
+    }
+    // context: legend_armor_tabbed_hood.create.m.Description
+    {
+        en = "A hooded cowl with dour, tabbed edges that helps one stay unremarkable and unassuming."
+        ru = "Капюшон с мрачными лоскутными краями, помогающий владельцу оставаться незаметным и скромным."
+    }
+    // context: legend_armor_tabbed_hood.create.m.ArmorDescription
+    {
+        en = "Includes a hooded cowl with dour, tabbed edges."
+        ru = "Включает капюшон с мрачными лоскутными краями."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_ancient_cloth.nut
+    // context: legend_armor_ancient_cloth.create.m.Name
+    {
+        en = "Ancient Cloth"
+        ru = "Древняя ткань"
+    }
+    // context: legend_armor_ancient_cloth.create.m.Description
+    {
+        en = "An ancient cloth wrap, heavy and offering little protection."
+        ru = "Древняя тканевая обмотка, тяжёлая и дающая мало защиты."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_ancient_cloth_restored.nut
+    // context: legend_armor_ancient_cloth_restored.create.m.Description
+    {
+        en = "A restored ancient cloth wrap, heavy and offering little protection."
+        ru = "Восстановленная древняя тканевая обмотка, тяжёлая и дающая мало защиты."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_apron.nut
+    // context: legend_armor_apron.create.m.Name
+    {
+        en = "Blacksmith Apron"
+        ru = "Фартук кузнеца"
+    }
+    // context: legend_armor_apron.create.m.Description
+    {
+        en = "A heavy leather apron of withstanding intense heat and stray sparks. Favored by blacksmiths."
+        ru = "Тяжёлый кожаный фартук, способный выдерживать сильный жар и случайные искры. Особенно любим кузнецами."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_apron_butcher.nut
+    // context: legend_armor_apron_butcher.create.m.Name
+    {
+        en = "Butcher's Apron"
+        ru = "Фартук мясника"
+    }
+    // context: legend_armor_apron_butcher.create.m.Description
+    {
+        en = "A rugged apron worn by butchers to protect against accidental cuts."
+        ru = "Прочный фартук, который носят мясники для защиты от случайных порезов."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_bandages.nut
+    // context: legend_armor_bandages.create.m.Name
+    {
+        en = "Bandages"
+        ru = "Бинты"
+    }
+    // context: legend_armor_bandages.create.m.Description
+    {
+        en = "Normally used for dressing wounds rather than preventing new ones."
+        ru = "Обычно используется для перевязки ран, а не для предотвращения новых."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_fleshcultist_tunic.nut
+    // context: legend_armor_fleshcultist_tunic.create.m.Name
+    {
+        en = "Fleshcultist Tunic"
+        ru = "Туника культиста плоти"
+    }
+    // context: legend_armor_fleshcultist_tunic.create.m.Description
+    {
+        en = "An elaborate leather tunic."
+        ru = "Изысканная кожаная туника."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_fur_rabble.nut
+    // context: legend_armor_fur_rabble.create.m.Name
+    {
+        en = "Fur Armor"
+        ru = "Меховой доспех"
+    }
+    // context: legend_armor_fur_rabble.create.m.Description
+    {
+        en = "Matted fur and rags, torn and filthy."
+        ru = "Свалявшийся мех и лохмотья, рваные и грязные."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_gambeson.nut
+    // context: legend_armor_gambeson.create.m.Name
+    {
+        en = "Gambeson"
+        ru = "Гамбезон"
+    }
+    // context: legend_armor_gambeson.create.m.Description
+    {
+        en = "A heavy, padded tunic that offers decent protection."
+        ru = "Тяжёлая стёганая туника, которая даёт неплохую защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_gambeson_named.nut
+    // context: legend_armor_gambeson_named.create.m.NameList
+    {
+        en = "Heraldic Gambeson"
+        ru = "Геральдический гамбезон"
+    }
+    // context: legend_armor_gambeson_named.create.m.NameList
+    {
+        en = "Noble Gambeson"
+        ru = "Дворянский гамбезон"
+    }
+    // context: legend_armor_gambeson_named.create.m.Description
+    {
+        en = "A mastercrafted heavy padded tunic that offers excellent protection."
+        ru = "Искусно изготовленная тяжёлая стёганая туника, которая даёт отличную защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_gambeson_wolf.nut
+    // context: legend_armor_gambeson_wolf.create.m.Name
+    {
+        en = "Wolf Gambeson"
+        ru = "Волчий гамбезон"
+    }
+    // context: legend_armor_gambeson_wolf.create.m.Description
+    {
+        en = "A heavy tunic lined with a thick wolf pelt that offers decent protection."
+        ru = "Тяжёлая туника на подкладке из густой волчьей шкуры, которая даёт неплохую защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_knightly_robe.nut
+    // context: legend_armor_knightly_robe.create.m.Name
+    {
+        en = "Knight's Robe"
+        ru = "Одеяние рыцаря"
+    }
+    // context: legend_armor_knightly_robe.create.m.Description
+    {
+        en = "A padded robe of superior quality designed to go under armor and absorb blows."
+        ru = "Стёганая ряса превосходного качества, предназначенная для ношения под бронёй и смягчения ударов."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_peasant_dress.nut
+    // context: legend_armor_peasant_dress.create.m.Name
+    {
+        en = "Peasant's Dress"
+        ru = "Крестьянское платье"
+    }
+    // context: legend_armor_peasant_dress.create.m.Description
+    {
+        en = "A simple dress of rough fabric commonly dyed."
+        ru = "Простое платье из грубой ткани, обычно окрашенной."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_quilted_aketon.nut
+    // context: legend_armor_quilted_aketon.create.m.Name
+    {
+        en = "Quilted Aketon"
+        ru = "Стёганый акетон"
+    }
+    // context: legend_armor_quilted_aketon.create.m.Description
+    {
+        en = "A sturdy, quilted coat that offers decent protection."
+        ru = "Прочный стёганый кафтан, дающий неплохую защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_robes.nut
+    // context: legend_armor_robes.create.m.Name
+    {
+        en = "Monk's Robe"
+        ru = "Монашеская ряса"
+    }
+    // context: legend_armor_robes.create.m.Description
+    {
+        en = "A rugged, large robe made of simple cloth usually worn by monks and similar individuals who don't care for fashion."
+        ru = "Грубая просторная ряса из простой ткани, которую обычно носят монахи и прочие люди, равнодушные к моде."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_robes_anatomist.nut
+    // context: legend_armor_robes_anatomist.create.m.Name
+    {
+        en = "Anatomist's Robe"
+        ru = "Ряса анатома"
+    }
+    // context: legend_armor_robes_anatomist.create.m.Description
+    {
+        en = "A dark robe and gloves worn by those who tinker with flesh and filth."
+        ru = "Тёмная ряса и перчатки тех, кто копается в плоти и грязи."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_robes_magic.nut
+    // context: legend_armor_robes_magic.create.m.Name
+    {
+        en = "Magician's Robe"
+        ru = "Ряса мага"
+    }
+    // context: legend_armor_robes_magic.create.m.Description
+    {
+        en = "A soft, shiny robe worn by practitioners of the arcane arts."
+        ru = "Мягкая блестящая ряса, которую носят адепты тайных искусств."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_robes_nun.nut
+    // context: legend_armor_robes_nun.create.m.Name
+    {
+        en = "Nun's Robe"
+        ru = "Ряса монахини"
+    }
+    // context: legend_armor_robes_nun.create.m.Description
+    {
+        en = "A rugged, large robe made of simple cloth. Usually worn by young nuns."
+        ru = "Грубая просторная ряса из простой ткани. Обычно её носят молодые монахини."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_robes_wizard.nut
+    // context: legend_armor_robes_wizard.create.m.Name
+    {
+        en = "Beautiful Robe"
+        ru = "Красивая ряса"
+    }
+    // context: legend_armor_robes_wizard.create.m.Description
+    {
+        en = "A soft, wide robe worn by practitioners of the arcane arts."
+        ru = "Мягкая широкая ряса, которую носят адепты тайных искусств."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_sackcloth.nut
+    // context: legend_armor_sackcloth.create.m.Name
+    {
+        en = "Sackcloth"
+        ru = "Мешковина"
+    }
+    // context: legend_armor_sackcloth.create.m.Description
+    {
+        en = "A thin cloth sack that offers a touch of protection."
+        ru = "Тонкий тряпичный мешок, дающий хоть какую-то защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_sackcloth_patched.nut
+    // context: legend_armor_sackcloth_patched.create.m.Name
+    {
+        en = "Leather Wraps"
+        ru = "Кожаные обмотки"
+    }
+    // context: legend_armor_sackcloth_patched.create.m.Description
+    {
+        en = "Various uneven patches of rough leather sewn together."
+        ru = "Разнородные неровные куски грубой кожи, сшитые вместе."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_sackcloth_tattered.nut
+    // context: legend_armor_sackcloth_tattered.create.m.Name
+    {
+        en = "Tattered Sackcloth"
+        ru = "Рваная мешковина"
+    }
+    // context: legend_armor_sackcloth_tattered.create.m.Description
+    {
+        en = "A thin, tattered cloth sack that offers a sliver of protection."
+        ru = "Тонкий рваный тряпичный мешок, дающий лишь тень защиты."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_southern_gambeson.nut
+    // context: legend_armor_southern_gambeson.create.m.Name
+    {
+        en = "Southern Gambeson"
+        ru = "Южный гамбезон"
+    }
+    // context: legend_armor_southern_gambeson.create.m.Description
+    {
+        en = "A long, sturdy and tunic of southern origin that offers decent protection."
+        ru = "Длинная прочная туника южного происхождения, дающая неплохую защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_southern_gladiator_harness.nut
+    // context: legend_armor_southern_gladiator_harness.create.m.Name
+    {
+        en = "Gladiator Harness"
+        ru = "Снаряжение гладиатора"
+    }
+    // context: legend_armor_southern_gladiator_harness.create.m.Description
+    {
+        en = "A flashy harness commonly worn by pit fighters in arenas of the southern city states."
+        ru = "Броское снаряжение, которое обычно носят бойцы на аренах южных городов-государств."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_southern_noble_aketon.nut
+    // context: legend_armor_southern_noble_aketon.create.m.Name
+    {
+        en = "Southern Noble Aketon"
+        ru = "Южный дворянский акетон"
+    }
+    // context: legend_armor_southern_noble_aketon.create.m.Description
+    {
+        en = "A bright, decorated coat that offers decent protection."
+        ru = "Яркий украшенный кафтан, дающий неплохую защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_southern_robe.nut
+    // context: legend_armor_southern_robe.create.m.Name
+    {
+        en = "Southern Wool Robe"
+        ru = "Южная шерстяная ряса"
+    }
+    // context: legend_armor_southern_robe.create.m.Description
+    {
+        en = "A dense wool wrap to protect against blunt hits."
+        ru = "Плотная шерстяная накидка для защиты от дробящих ударов."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_southern_split_gambeson.nut
+    // context: legend_armor_southern_split_gambeson.create.m.Name
+    {
+        en = "Southern Split Gambeson"
+        ru = "Южный разрезной гамбезон"
+    }
+    // context: legend_armor_southern_split_gambeson.create.m.Description
+    {
+        en = "A long, sturdy tunic of southern origin that is split at the bottom."
+        ru = "Длинная прочная туника южного происхождения с разрезом снизу."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_southern_tunic.nut
+    // context: legend_armor_southern_tunic.create.m.Name
+    {
+        en = "Southern Tunic"
+        ru = "Южная туника"
+    }
+    // context: legend_armor_southern_tunic.create.m.Description
+    {
+        en = "A light and well made checkered tunic of southern origin."
+        ru = "Лёгкая добротно сшитая клетчатая туника южного происхождения."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_studded_aketon.nut
+    // context: legend_armor_studded_aketon.create.m.Name
+    {
+        en = "Studded Aketon"
+        ru = "Клёпаный акетон"
+    }
+    // context: legend_armor_studded_aketon.create.m.Description
+    {
+        en = "A long, sturdy coat reinforced with metal studs that offers good protection."
+        ru = "Длинный прочный кафтан, усиленный металлическими заклёпками и дающий хорошую защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_thick_tunic.nut
+    // context: legend_armor_thick_tunic.create.m.Name
+    {
+        en = "Thick Tunic"
+        ru = "Плотная туника"
+    }
+    // context: legend_armor_thick_tunic.create.m.Description
+    {
+        en = "A thick cloth tunic that offers protection from light blows and weather alike."
+        ru = "Плотная тканевая туника, защищающая и от лёгких ударов, и от непогоды."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_tunic.nut
+    // context: legend_armor_tunic.create.m.Name
+    {
+        en = "Linen Tunic"
+        ru = "Льняная туника"
+    }
+    // context: legend_armor_tunic.create.m.Description
+    {
+        en = "A simple cloth tunic that offers limited protection."
+        ru = "Простая тканевая туника, дающая ограниченную защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_tunic_collar_deep.nut
+    // context: legend_armor_tunic_collar_deep.create.m.Name
+    {
+        en = "Deep Collar Linen Tunic"
+        ru = "Льняная туника с глубоким воротом"
+    }
+    // context: legend_armor_tunic_collar_deep.create.m.Description
+    {
+        en = "A simple cloth tunic with a deep collar that offers limited protection."
+        ru = "Простая тканевая туника с глубоким воротом, дающая ограниченную защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_tunic_collar_thin.nut
+    // context: legend_armor_tunic_collar_thin.create.m.Name
+    {
+        en = "Thin Collar Linen Tunic"
+        ru = "Льняная туника с узким воротом"
+    }
+    // context: legend_armor_tunic_collar_thin.create.m.Description
+    {
+        en = "A simple cloth tunic with a thin collar that offers limited protection."
+        ru = "Простая тканевая туника с узким воротом, дающая ограниченную защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_tunic_dark.nut
+    // context: legend_armor_tunic_dark.create.m.Name
+    {
+        en = "Dark Tunic"
+        ru = "Тёмная туника"
+    }
+    // context: legend_armor_tunic_dark.create.m.Description
+    {
+        en = "A dark, heavy cloth tunic. Bulky, but offering additional protection."
+        ru = "Тёмная плотная тканевая туника. Громоздкая, но даёт дополнительную защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_tunic_noble.nut
+    // context: legend_armor_tunic_noble.create.m.Name
+    {
+        en = "Noble Tunic"
+        ru = "Дворянская туника"
+    }
+    // context: legend_armor_tunic_noble.create.m.Description
+    {
+        en = "A thin, linen tunic of exquisite material, embroidered with pleasing patterns. Fashionable, but offering little protection."
+        ru = "Тонкая льняная туника из изысканной ткани, расшитая красивыми узорами. Модная, но даёт мало защиты."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_tunic_noble_named.nut
+    // context: legend_armor_tunic_noble_named.create.m.NameList
+    {
+        en = "Heraldic Tunic"
+        ru = "Геральдическая туника"
+    }
+    // context: legend_armor_tunic_noble_named.create.m.Description
+    {
+        en = "A fine, linen tunic of exquisite material, embroidered with pleasing patterns. Light and sturdy."
+        ru = "Изящная льняная туника из изысканной ткани, расшитая красивыми узорами. Лёгкая и прочная."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_tunic_wrap.nut
+    // context: legend_armor_tunic_wrap.create.m.Name
+    {
+        en = "Linen Tunic Wrap"
+        ru = "Льняная туника-обмотка"
+    }
+    // context: legend_armor_tunic_wrap.create.m.Description
+    {
+        en = "A simple cloth wrapped tunic that offers limited protection."
+        ru = "Простая тканевая туника в обмотках, дающая ограниченную защиту."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_vala_dress.nut
+    // context: legend_armor_vala_dress.create.m.Name
+    {
+        en = "Vala's Dress"
+        ru = "Платье вёльвы"
+    }
+    // context: legend_armor_vala_dress.create.m.Description
+    {
+        en = "A strong leather dress worn by a vala on her travels."
+        ru = "Прочное кожаное платье, которое вёльва носит в своих странствиях."
+    }
+    // FILE: scripts\items\legend_armor\cloth\legend_armor_wanderers_coat.nut
+    // context: legend_armor_wanderers_coat.create.m.Name
+    {
+        en = "Wanderer's Coat"
+        ru = "Кафтан странника"
+    }
+    // context: legend_armor_wanderers_coat.create.m.Description
+    {
+        en = "A coat well suited to wandering the lands."
+        ru = "Кафтан, отлично подходящий для странствий по землям."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_animal_hide_armor.nut
+    // context: legend_armor_animal_hide_armor.create.m.Name
+    {
+        en = "Animal Hide Armor"
+        ru = "Доспех из звериных шкур"
+    }
+    // context: legend_armor_animal_hide_armor.create.m.Description
+    {
+        en = "Heavy hides patched together to create a decent makeshift armor."
+        ru = "Тяжёлые шкуры, сшитые вместе в неплохой самодельный доспех."
+    }
+    // context: legend_armor_animal_hide_armor.create.m.ArmorDescription
+    {
+        en = "Includes heavy hides patched together to create a decent makeshift armor."
+        ru = "Включает тяжёлые шкуры, сшитые вместе в неплохой самодельный доспех."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_animal_hide_armor_reinforced.nut
+    // context: legend_armor_animal_hide_armor_reinforced.create.m.Name
+    {
+        en = "Reinforced Animal Hide Armor"
+        ru = "Усиленный доспех из звериных шкур"
+    }
+    // context: legend_armor_animal_hide_armor_reinforced.create.m.Description
+    {
+        en = "A reinforced animal hide armor fashioned from thick leather pieces with added mail and metal scales."
+        ru = "Усиленный доспех из звериных шкур, собранный из толстых кожаных пластин с добавлением кольчуги и металлических чешуй."
+    }
+    // context: legend_armor_animal_hide_armor_reinforced.create.m.ArmorDescription
+    {
+        en = "Includes a reinforced animal hide armor fashioned from thick leather pieces with added mail and metal scales."
+        ru = "Включает усиленный доспех из звериных шкур, собранный из толстых кожаных пластин с добавлением кольчуги и металлических чешуй."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_apron_undertakers.nut
+    // context: legend_armor_apron_undertakers.create.m.Name
+    {
+        en = "Undertaker's Apron"
+        ru = "Фартук гробовщика"
+    }
+    // context: legend_armor_apron_undertakers.create.m.Description
+    {
+        en = "A heavy leather apron designed to protect the wearer's clothing from stains and fluids. Usually worn by those who tend to the dead."
+        ru = "Тяжёлый кожаный фартук, призванный защищать одежду владельца от пятен и жидкостей. Обычно его носят те, кто ухаживает за мёртвыми."
+    }
+    // context: legend_armor_apron_undertakers.create.m.ArmorDescription
+    {
+        en = "Includes a heavy leather undertaker's apron."
+        ru = "Включает тяжёлый кожаный фартук гробовщика."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_cult_armor.nut
+    // context: legend_armor_cult_armor.create.m.Name
+    {
+        en = "Cultist Leather Armor"
+        ru = "Кожаный доспех культиста"
+    }
+    // context: legend_armor_cult_armor.create.m.Description
+    {
+        en = "Dark, heavy leather armor adorned with occult symbols. It offers sturdy protection and was likely used in grim rituals."
+        ru = "Тёмный тяжёлый кожаный доспех, украшенный оккультными символами. Он даёт надёжную защиту и, вероятно, использовался в мрачных ритуалах."
+    }
+    // context: legend_armor_cult_armor.create.m.ArmorDescription
+    {
+        en = "Includes leather armor adorned with occult symbols."
+        ru = "Включает кожаный доспех, украшенный оккультными символами."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_diviner_jacket.nut
+    // context: legend_armor_diviner_jacket.create.m.Name
+    {
+        en = "Diviner's Jacket"
+        ru = "Куртка прорицателя"
+    }
+    // context: legend_armor_diviner_jacket.create.m.NameList
+    {
+        en = "Heretic's Wrap"
+        ru = "Одеяние еретика"
+    }
+    // context: legend_armor_diviner_jacket.create.m.NameList
+    {
+        en = "Beholder's vestments"
+        ru = "Облачение Созерцателя"
+    }
+    // context: legend_armor_diviner_jacket.create.m.NameList
+    {
+        en = "Jacket of the Augur"
+        ru = "Куртка авгура"
+    }
+    // context: legend_armor_diviner_jacket.create.m.NameList
+    {
+        en = "Empyrean Coat"
+        ru = "Кафтан Эмпирея"
+    }
+    // context: legend_armor_diviner_jacket.create.m.NameList
+    {
+        en = "Attestor's Skin"
+        ru = "Кожа Свидетеля"
+    }
+    // context: legend_armor_diviner_jacket.create.m.NameList
+    {
+        en = "Goreflesh Mantle"
+        ru = "Мантия из кровавой плоти"
+    }
+    // context: legend_armor_diviner_jacket.create.m.Description
+    {
+        en = "An embellished jacket previously worn by the Diviner. You'd expect the stench of rotting flesh to cling to it, but it remains pristine."
+        ru = "Украшенная куртка, которую ранее носил Прорицатель. Казалось бы, к ней должен был пристать смрад гниющей плоти, но она остаётся безупречно чистой."
+    }
+    // context: legend_armor_diviner_jacket.create.m.ArmorDescription
+    {
+        en = "Includes an embellished jacket."
+        ru = "Включает украшенную куртку."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_fleshcultist_jacket.nut
+    // context: legend_armor_fleshcultist_jacket.create.m.Name
+    {
+        en = "Faultfinder Jacket"
+        ru = "Куртка искателя пороков"
+    }
+    // context: legend_armor_fleshcultist_jacket.create.m.Description
+    {
+        en = "A heavy linen jacket worn by fault finders."
+        ru = "Плотная льняная куртка, которую носят искатели пороков."
+    }
+    // context: legend_armor_fleshcultist_jacket.create.m.ArmorDescription
+    {
+        en = "Includes a heavy linen jacket worn by fault finders."
+        ru = "Включает плотную льняную куртку, которую носят искатели пороков."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_heavy_iron_armor.nut
+    // context: legend_armor_heavy_iron_armor.create.m.Name
+    {
+        en = "Heavy Iron Armor"
+        ru = "Тяжёлый железный доспех"
+    }
+    // context: legend_armor_heavy_iron_armor.create.m.Description
+    {
+        en = "This armor is made from heavy metal plates, scales and pieces of chain mail. The true armor of a northern warrior."
+        ru = "Этот доспех собран из тяжёлых металлических пластин, чешуи и кусков кольчуги. Настоящий доспех северного воина."
+    }
+    // context: legend_armor_heavy_iron_armor.create.m.ArmorDescription
+    {
+        en = "Includes heavy metal plates, scales and pieces of chain mail. The true armor of a northern warrior."
+        ru = "Включает тяжёлые металлические пластины, чешую и куски кольчуги. Настоящий доспех северного воина."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_hide_and_bone_armor.nut
+    // context: legend_armor_hide_and_bone_armor.create.m.Name
+    {
+        en = "Hide and Bone Armor"
+        ru = "Доспех из шкур и костей"
+    }
+    // context: legend_armor_hide_and_bone_armor.create.m.Description
+    {
+        en = "Hide and bone are common materials in the northern regions. This armor is using both for decent protection."
+        ru = "Шкуры и кости — обычные материалы на севере. Этот доспех использует и то и другое для неплохой защиты."
+    }
+    // context: legend_armor_hide_and_bone_armor.create.m.ArmorDescription
+    {
+        en = "Includes hide and bone armor that is decent protection."
+        ru = "Включает доспех из шкур и костей, дающий неплохую защиту."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_horn_plate_named.nut
+    // context: legend_armor_horn_plate_named.create.m.NameList
+    {
+        en = "Showstopper"
+        ru = "Гвоздь программы"
+    }
+    // context: legend_armor_horn_plate_named.create.m.NameList
+    {
+        en = "Impasse"
+        ru = "Тупик"
+    }
+    // context: legend_armor_horn_plate_named.create.m.Description
+    {
+        en = "A sturdy breastplate with a matching set of greaves made of a material harvested from a great beast."
+        ru = "Прочный нагрудник с подходящим комплектом поножей, изготовленных из материала, добытого с огромного зверя."
+    }
+    // context: legend_armor_horn_plate_named.create.m.ArmorDescription
+    {
+        en = "Includes a sturdy breastplate with greaves."
+        ru = "Включает прочный нагрудник с поножами."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_brigandine.nut
+    // context: legend_armor_leather_brigandine.create.m.Name
+    {
+        en = "Leather Brigandine Armor"
+        ru = "Кожаная бригантина"
+    }
+    // context: legend_armor_leather_brigandine.create.m.Description
+    {
+        en = "A thick leather brigandine studded with steel rivets for added protection."
+        ru = "Толстая кожаная бригантина, усиленная стальными заклёпками для дополнительной защиты."
+    }
+    // context: legend_armor_leather_brigandine.create.m.ArmorDescription
+    {
+        en = "Includes a thick studded leather brigandine."
+        ru = "Включает толстую клёпаную кожаную бригантину."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_brigandine_hardened.nut
+    // context: legend_armor_leather_brigandine_hardened.create.m.Name
+    {
+        en = "Hardened Leather Brigandine Armor"
+        ru = "Закалённая кожаная бригантина"
+    }
+    // context: legend_armor_leather_brigandine_hardened.create.m.Description
+    {
+        en = "A boiled and hardened leather brigandine studded with steel rivets for added protection."
+        ru = "Вываренная и закалённая кожаная бригантина, усиленная стальными заклёпками для дополнительной защиты."
+    }
+    // context: legend_armor_leather_brigandine_hardened.create.m.ArmorDescription
+    {
+        en = "Includes a boiled and hardened leather brigandine."
+        ru = "Включает вываренную и закалённую кожаную бригантину."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_brigandine_hardened_full.nut
+    // context: legend_armor_leather_brigandine_hardened_full.create.m.Name
+    {
+        en = "Reinforced Hardened Leather Brigandine Armor"
+        ru = "Усиленная закалённая кожаная бригантина"
+    }
+    // context: legend_armor_leather_brigandine_hardened_full.create.m.Description
+    {
+        en = "A boiled and hardened brigandine studded with steel rivets and reinforced with steel padded shoulders for added protection."
+        ru = "Вываренная и закалённая бригантина, усиленная стальными заклёпками и стальными стёгаными наплечниками для дополнительной защиты."
+    }
+    // context: legend_armor_leather_brigandine_hardened_full.create.m.ArmorDescription
+    {
+        en = "Includes a reinforced and hardened leather brigandine."
+        ru = "Включает усиленную закалённую кожаную бригантину."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_brigandine_named.nut
+    // context: legend_armor_leather_brigandine_named.create.m.NameList
+    {
+        en = "Harness"
+        ru = "Снаряжение"
+    }
+    // context: legend_armor_leather_brigandine_named.create.m.NameList
+    {
+        en = "Barrier"
+        ru = "Преграда"
+    }
+    // context: legend_armor_leather_brigandine_named.create.m.NameList
+    {
+        en = "Studded Vest"
+        ru = "Клёпаный жилет"
+    }
+    // context: legend_armor_leather_brigandine_named.create.m.NameList
+    {
+        en = "Lifesaver"
+        ru = "Спаситель"
+    }
+    // context: legend_armor_leather_brigandine_named.create.m.NameList
+    {
+        en = "Skin"
+        ru = "Шкура"
+    }
+    // context: legend_armor_leather_brigandine_named.create.m.NameList
+    {
+        en = "Peel"
+        ru = "Кожура"
+    }
+    // context: legend_armor_leather_brigandine_named.create.m.NameList
+    {
+        en = "Guard"
+        ru = "Страж"
+    }
+    // context: legend_armor_leather_brigandine_named.create.m.NameList
+    {
+        en = "Tarnished Harness"
+        ru = "Потускневшее снаряжение"
+    }
+    // context: legend_armor_leather_brigandine_named.create.m.Description
+    {
+        en = "A rare thick leather brigandine studded with steel rivets for added protection. A piece of true craftsmanship!"
+        ru = "Редкая толстая кожаная бригантина, усиленная стальными заклёпками для дополнительной защиты. Образец истинного мастерства!"
+    }
+    // context: legend_armor_leather_brigandine_named.create.m.ArmorDescription
+    {
+        en = "Includes a masterwork reinforced leather brigandine."
+        ru = "Включает усиленную кожаную бригантину превосходной работы."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_jacket.nut
+    // context: legend_armor_leather_jacket.create.m.Name
+    {
+        en = "Leather Jacket"
+        ru = "Кожаная куртка"
+    }
+    // context: legend_armor_leather_jacket.create.m.Description
+    {
+        en = "A leather jacket that offers modest protection against the elements and light physical harm."
+        ru = "Кожаная куртка, дающая скромную защиту от непогоды и лёгких повреждений."
+    }
+    // context: legend_armor_leather_jacket.create.m.ArmorDescription
+    {
+        en = "Includes a leather jacket providing basic protection."
+        ru = "Включает кожаную куртку, обеспечивающую базовую защиту."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_jacket_fine.nut
+    // context: legend_armor_leather_jacket_fine.create.m.Name
+    {
+        en = "Fine Leather Jacket"
+        ru = "Добротная кожаная куртка"
+    }
+    // context: legend_armor_leather_jacket_fine.create.m.Description
+    {
+        en = "A well-crafted leather jacket of northern make that offers good protection and flexibility."
+        ru = "Добротно сшитая кожаная куртка северной работы, дающая хорошую защиту и свободу движений."
+    }
+    // context: legend_armor_leather_jacket_fine.create.m.ArmorDescription
+    {
+        en = "Includes a well-crafted leather jacket."
+        ru = "Включает добротно сшитую кожаную куртку."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_jacket_named.nut
+    // context: legend_armor_leather_jacket_named.create.m.NameList
+    {
+        en = "Leather Cuirass"
+        ru = "Кожаная кираса"
+    }
+    // context: legend_armor_leather_jacket_named.create.m.NameList
+    {
+        en = "Leather Armor"
+        ru = "Кожаный доспех"
+    }
+    // context: legend_armor_leather_jacket_named.create.m.NameList
+    {
+        en = "Coat"
+        ru = "Кафтан"
+    }
+    // context: legend_armor_leather_jacket_named.create.m.NameList
+    {
+        en = "Nightcloak"
+        ru = "Ночной плащ"
+    }
+    // context: legend_armor_leather_jacket_named.create.m.NameList
+    {
+        en = "Black Leather"
+        ru = "Чёрная кожа"
+    }
+    // context: legend_armor_leather_jacket_named.create.m.NameList
+    {
+        en = "Toadskin"
+        ru = "Жабия кожа"
+    }
+    // context: legend_armor_leather_jacket_named.create.m.NameList
+    {
+        en = "Ogreskin"
+        ru = "Кожа огра"
+    }
+    // context: legend_armor_leather_jacket_named.create.m.Description
+    {
+        en = "A well-crafted, hardened leather armor. Light to wear, yet exceptionally sturdy."
+        ru = "Добротно сделанный закалённый кожаный доспех. Лёгок в ношении, но при этом исключительно прочен."
+    }
+    // context: legend_armor_leather_jacket_named.create.m.ArmorDescription
+    {
+        en = "Includes a masterwork hardened leather jacket."
+        ru = "Включает закалённую кожаную куртку превосходной работы."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_jacket_simple.nut
+    // context: legend_armor_leather_jacket_simple.create.m.Name
+    {
+        en = "Simple Leather Jacket"
+        ru = "Простая кожаная куртка"
+    }
+    // context: legend_armor_leather_jacket_simple.create.m.Description
+    {
+        en = "A basic leather jacket offering modest protection."
+        ru = "Базовая кожаная куртка, дающая скромную защиту."
+    }
+    // context: legend_armor_leather_jacket_simple.create.m.ArmorDescription
+    {
+        en = "Includes a basic leather jacket."
+        ru = "Включает базовую кожаную куртку."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_lamellar.nut
+    // context: legend_armor_leather_lamellar.create.m.Name
+    {
+        en = "Leather Lamellar Armor"
+        ru = "Кожаный ламеллярный доспех"
+    }
+    // context: legend_armor_leather_lamellar.create.m.Description
+    {
+        en = "Numerous overlapping leather plates provide decent protection for most of the upper body."
+        ru = "Многочисленные перекрывающиеся кожаные пластины обеспечивают неплохую защиту большей части верхней части тела."
+    }
+    // context: legend_armor_leather_lamellar.create.m.ArmorDescription
+    {
+        en = "Includes armor of overlapping leather plates."
+        ru = "Включает доспех из перекрывающихся кожаных пластин."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_lamellar_harness_heavy.nut
+    // context: legend_armor_leather_lamellar_harness_heavy.create.m.Name
+    {
+        en = "Lamellar Harness"
+        ru = "Ламеллярное снаряжение"
+    }
+    // context: legend_armor_leather_lamellar_harness_heavy.create.m.Description
+    {
+        en = "A rugged body harness made of thick overlapping metal plates that cover most of the upper body, but is exceptionally heavy."
+        ru = "Грубое нательное снаряжение из толстых перекрывающихся металлических пластин, закрывающих большую часть верхней части тела, но исключительно тяжёлое."
+    }
+    // context: legend_armor_leather_lamellar_harness_heavy.create.m.ArmorDescription
+    {
+        en = "Includes a heavy lamellar harness made of thick overlapping metal plates."
+        ru = "Включает тяжёлое ламеллярное снаряжение из толстых перекрывающихся металлических пластин."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_lamellar_harness_reinforced.nut
+    // context: legend_armor_leather_lamellar_harness_reinforced.create.m.Name
+    {
+        en = "Reinforced Lamellar Harness"
+        ru = "Усиленное ламеллярное снаряжение"
+    }
+    // context: legend_armor_leather_lamellar_harness_reinforced.create.m.Description
+    {
+        en = "A body armor made of thick overlapping metal plates that cover most of the upper body."
+        ru = "Нательный доспех из толстых перекрывающихся металлических пластин, закрывающих большую часть верхней части тела."
+    }
+    // context: legend_armor_leather_lamellar_harness_reinforced.create.m.ArmorDescription
+    {
+        en = "Includes body armor made of thick overlapping metal plates that cover most of the upper body."
+        ru = "Включает нательный доспех из толстых перекрывающихся металлических пластин, закрывающих большую часть верхней части тела."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_lamellar_heavy.nut
+    // context: legend_armor_leather_lamellar_heavy.create.m.Name
+    {
+        en = "Heavy Lamellar Armor"
+        ru = "Тяжёлый ламеллярный доспех"
+    }
+    // context: legend_armor_leather_lamellar_heavy.create.m.Description
+    {
+        en = "A heavy lamellar armor that covers most parts of the body with thick, overlapping metal plates for maximum protection."
+        ru = "Тяжёлый ламеллярный доспех, закрывающий большую часть тела толстыми перекрывающимися металлическими пластинами для максимальной защиты."
+    }
+    // context: legend_armor_leather_lamellar_heavy.create.m.ArmorDescription
+    {
+        en = "Includes heavy lamellar armor that covers most parts of the body with thick, overlapping metal plates."
+        ru = "Включает тяжёлый ламеллярный доспех, закрывающий большую часть тела толстыми перекрывающимися металлическими пластинами."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_lamellar_heavy_named.nut
+    // context: legend_armor_leather_lamellar_heavy_named.create.m.NameList
+    {
+        en = "Golden Lamellar"
+        ru = "Золочёный ламелляр"
+    }
+    // context: legend_armor_leather_lamellar_heavy_named.create.m.Description
+    {
+        en = "An extraordinarily well-crafted piece of lamellar armor. It is overlaid with beaten gold, which makes it truly stand out."
+        ru = "Исключительно искусно изготовленный ламеллярный доспех. Он покрыт кованым золотом, что делает его по-настоящему эффектным."
+    }
+    // context: legend_armor_leather_lamellar_heavy_named.create.m.ArmorDescription
+    {
+        en = "Includes an extraordinarily well-crafted gold plated lamellar harness."
+        ru = "Включает исключительно искусно изготовленное ламеллярное снаряжение с золочением."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_lamellar_reinforced.nut
+    // context: legend_armor_leather_lamellar_reinforced.create.m.Name
+    {
+        en = "Reinforced Leather Lamellar Armor"
+        ru = "Усиленный кожаный ламеллярный доспех"
+    }
+    // context: legend_armor_leather_lamellar_reinforced.create.m.Description
+    {
+        en = "Numerous overlapping metal reinforced leather plates that provides excellent protection for most of the upper body but is very heavy."
+        ru = "Многочисленные перекрывающиеся кожаные пластины, усиленные металлом, обеспечивают отличную защиту большей части верхней части тела, но очень тяжелы."
+    }
+    // context: legend_armor_leather_lamellar_reinforced.create.m.ArmorDescription
+    {
+        en = "Includes armor of overlapping reinforced metal leather plates."
+        ru = "Включает доспех из перекрывающихся усиленных металлом кожаных пластин."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_padded.nut
+    // context: legend_armor_leather_padded.create.m.Name
+    {
+        en = "Padded Leather Armor"
+        ru = "Стёганый кожаный доспех"
+    }
+    // context: legend_armor_leather_padded.create.m.Description
+    {
+        en = "A suit of padded leather reinforced with metal studs for added protection."
+        ru = "Комплект стёганой кожи, усиленной металлическими заклёпками для дополнительной защиты."
+    }
+    // context: legend_armor_leather_padded.create.m.ArmorDescription
+    {
+        en = "Includes a suit of reinforced padded leather armor."
+        ru = "Включает комплект усиленного стёганого кожаного доспеха."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_riveted.nut
+    // context: legend_armor_leather_riveted.create.m.Name
+    {
+        en = "Sellsword's Leather Armor"
+        ru = "Кожаный доспех наёмника"
+    }
+    // context: legend_armor_leather_riveted.create.m.Description
+    {
+        en = "A long leather coat reinforced with large metal rivets offering good protection, but very fatiguing to wear."
+        ru = "Длинный кожаный кафтан, усиленный крупными металлическими заклёпками, даёт хорошую защиту, но сильно утомляет при ношении."
+    }
+    // context: legend_armor_leather_riveted.create.m.ArmorDescription
+    {
+        en = "Includes a long leather coat reinforced with large metal rivets."
+        ru = "Включает длинный кожаный кафтан, усиленный крупными металлическими заклёпками."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_riveted_light.nut
+    // context: legend_armor_leather_riveted_light.create.m.Name
+    {
+        en = "Footman's Leather Armor"
+        ru = "Кожаный доспех пехотинца"
+    }
+    // context: legend_armor_leather_riveted_light.create.m.Description
+    {
+        en = "A leather armor reinforced with metal rivets. Fatiguing to wear."
+        ru = "Кожаный доспех, усиленный металлическими заклёпками. Сильно утомляет при ношении."
+    }
+    // context: legend_armor_leather_riveted_light.create.m.ArmorDescription
+    {
+        en = "Includes a leather armor reinforced with metal rivets."
+        ru = "Включает кожаный доспех, усиленный металлическими заклёпками."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_scale.nut
+    // context: legend_armor_leather_scale.create.m.Name
+    {
+        en = "Leather Scale Armor"
+        ru = "Кожаный чешуйчатый доспех"
+    }
+    // context: legend_armor_leather_scale.create.m.Description
+    {
+        en = "A thick leather scale armor that offers extra protection."
+        ru = "Толстый кожаный чешуйчатый доспех, дающий дополнительную защиту."
+    }
+    // context: legend_armor_leather_scale.create.m.ArmorDescription
+    {
+        en = "Includes a thick scaled leather armor."
+        ru = "Включает толстый чешуйчатый кожаный доспех."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_studded_jacket_named.nut
+    // context: legend_armor_leather_studded_jacket_named.create.m.Description
+    {
+        en = "A well-crafted, studded leather jacket with reinforced padding. Light to wear, but very sturdy."
+        ru = "Искусно сшитая кожаная куртка с заклёпками и усиленной подкладкой. Лёгкая в ношении, но очень прочная."
+    }
+    // context: legend_armor_leather_studded_jacket_named.create.m.ArmorDescription
+    {
+        en = "Includes a well-crafted studded leather jacket."
+        ru = "Включает искусно сшитую кожаную куртку с заклёпками."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_leather_tunic_bloodstained.nut
+    // context: legend_armor_leather_tunic_bloodstained.create.m.Name
+    {
+        en = "Bloodstained Tunic"
+        ru = "Окровавленная туника"
+    }
+    // context: legend_armor_leather_tunic_bloodstained.create.m.Description
+    {
+        en = "A leather tunic caked and crusted with dried remnants of past executions."
+        ru = "Кожаная туника, заскорузлая от засохших остатков былых казней."
+    }
+    // context: legend_armor_leather_tunic_bloodstained.create.m.ArmorDescription
+    {
+        en = "Includes a bloodstained leather tunic."
+        ru = "Включает окровавленную кожаную тунику."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_noble_padded.nut
+    // context: legend_armor_noble_padded.create.m.Name
+    {
+        en = "Padded Noble Vest"
+        ru = "Стёганый дворянский жилет"
+    }
+    // context: legend_armor_noble_padded.create.m.Description
+    {
+        en = "An expensive padded vest with thick leather strapping, tailored for high-society protection."
+        ru = "Дорогой стёганый жилет с толстыми кожаными ремнями, сшитый для защиты высшего света."
+    }
+    // context: legend_armor_noble_padded.create.m.ArmorDescription
+    {
+        en = "Includes an expensive padded vest with thick leather strapping."
+        ru = "Включает дорогой стёганый жилет с толстыми кожаными ремнями."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_noble_scale.nut
+    // context: legend_armor_noble_scale.create.m.Description
+    {
+        en = "A very well crafted scale armor of considerable value."
+        ru = "Весьма искусно изготовленный чешуйчатый доспех значительной ценности."
+    }
+    // context: legend_armor_noble_scale.create.m.ArmorDescription
+    {
+        en = "Includes a well crafted scale armor."
+        ru = "Включает искусно изготовленный чешуйчатый доспех."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_ancient_chest.nut
+    // context: legend_armor_plate_ancient_chest.create.m.Name
+    {
+        en = "Ancient Breastplate"
+        ru = "Древний нагрудник"
+    }
+    // context: legend_armor_plate_ancient_chest.create.m.Description
+    {
+        en = "A heavy tarnished thick breastplate of ancient origin that offers some protection."
+        ru = "Тяжёлый потускневший толстый нагрудник древнего происхождения, дающий некоторую защиту."
+    }
+    // context: legend_armor_plate_ancient_chest.create.m.ArmorDescription
+    {
+        en = "Includes a heavy tarnished thick breastplate of ancient origin."
+        ru = "Включает тяжёлый потускневший толстый нагрудник древнего происхождения."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_ancient_chest_restored.nut
+    // context: legend_armor_plate_ancient_chest_restored.create.m.Name
+    {
+        en = "Restored Ancient Breastplate"
+        ru = "Восстановленный древний нагрудник"
+    }
+    // context: legend_armor_plate_ancient_chest_restored.create.m.Description
+    {
+        en = "A restored thick breastplate of ancient origin made lighter and more durable."
+        ru = "Восстановленный толстый нагрудник древнего происхождения, ставший легче и прочнее."
+    }
+    // context: legend_armor_plate_ancient_chest_restored.create.m.ArmorDescription
+    {
+        en = "Includes a restored thick breastplate of ancient origin."
+        ru = "Включает восстановленный толстый нагрудник древнего происхождения."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_ancient_gladiator.nut
+    // context: legend_armor_plate_ancient_gladiator.create.m.Name
+    {
+        en = "Ancient Gladiator Harness"
+        ru = "Древняя гладиаторская сбруя"
+    }
+    // context: legend_armor_plate_ancient_gladiator.create.m.Description
+    {
+        en = "A tarnished gladiator outfit of ancient origin providing basic protection."
+        ru = "Потускневшее гладиаторское снаряжение древнего происхождения, дающее базовую защиту."
+    }
+    // context: legend_armor_plate_ancient_gladiator.create.m.ArmorDescription
+    {
+        en = "Includes a tarnished gladiator outfit of ancient origin."
+        ru = "Включает потускневшее гладиаторское снаряжение древнего происхождения."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_ancient_harness.nut
+    // context: legend_armor_plate_ancient_harness.create.m.Name
+    {
+        en = "Ancient Plate Harness"
+        ru = "Древняя латная сбруя"
+    }
+    // context: legend_armor_plate_ancient_harness.create.m.Description
+    {
+        en = "Made of thick metal plates and mail, this heavy ancient armor still offers great protection even after countless years. It's crusted and rotten in parts, however, severely limiting the mobility of the wearer."
+        ru = "Сделанная из толстых металлических пластин и кольчуги, эта тяжёлая древняя броня всё ещё даёт отличную защиту даже спустя бесчисленные годы. Однако местами она покрыта коркой и прогнила, что сильно ограничивает подвижность владельца."
+    }
+    // context: legend_armor_plate_ancient_harness.create.m.ArmorDescription
+    {
+        en = "Includes an ancient plate harness of thick metal plates and mail."
+        ru = "Включает древнюю латную сбрую из толстых металлических пластин и кольчуги."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_ancient_mail.nut
+    // context: legend_armor_plate_ancient_mail.create.m.Name
+    {
+        en = "Ancient Plated Mail"
+        ru = "Древняя пластинчатая кольчуга"
+    }
+    // context: legend_armor_plate_ancient_mail.create.m.Description
+    {
+        en = "An ancient mail armor with plated arm guards. Despite offering limited protection, it's very heavy and severely limits the mobility of the wearer."
+        ru = "Древний кольчужный доспех с пластинчатыми наручами. Несмотря на ограниченную защиту, он очень тяжёлый и сильно ограничивает подвижность владельца."
+    }
+    // context: legend_armor_plate_ancient_mail.create.m.ArmorDescription
+    {
+        en = "Includes an ancient mail armor with plated arm guards."
+        ru = "Включает древний кольчужный доспех с пластинчатыми наручами."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_ancient_scale.nut
+    // context: legend_armor_plate_ancient_scale.create.m.Name
+    {
+        en = "Ancient Scale Coat"
+        ru = "Древний чешуйчатый панцирь"
+    }
+    // context: legend_armor_plate_ancient_scale.create.m.Description
+    {
+        en = "A heavy, tarnished scale coat of ancient design, which belongs in a collection rather than on the battlefield."
+        ru = "Тяжёлый потускневший чешуйчатый панцирь древнего образца, которому место скорее в коллекции, чем на поле боя."
+    }
+    // context: legend_armor_plate_ancient_scale.create.m.ArmorDescription
+    {
+        en = "Includes an ancient, heavy, tarnished scale coat."
+        ru = "Включает древний тяжёлый потускневший чешуйчатый панцирь."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_ancient_scale_coat.nut
+    // context: legend_armor_plate_ancient_scale_coat.create.m.Name
+    {
+        en = "Ancient Plated Scale Coat"
+        ru = "Древний пластинчатый чешуйчатый панцирь"
+    }
+    // context: legend_armor_plate_ancient_scale_coat.create.m.Description
+    {
+        en = "A heavy coat of scales, partly reinforced with a layer of plated metal on top. It's a massive armor of ancient origin that didn't age well."
+        ru = "Тяжёлый чешуйчатый панцирь, частично усиленный сверху слоем металлических пластин. Массивный доспех древнего происхождения, которому годы пошли не на пользу."
+    }
+    // context: legend_armor_plate_ancient_scale_coat.create.m.ArmorDescription
+    {
+        en = "Includes an ancient, heavy, reinforced scale coat."
+        ru = "Включает древний тяжёлый усиленный чешуйчатый панцирь."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_ancient_scale_coat_restored.nut
+    // context: legend_armor_plate_ancient_scale_coat_restored.create.m.Name
+    {
+        en = "Embalmed Ancient Scale Coat"
+        ru = "Бальзамированный древний чешуйчатый панцирь"
+    }
+    // context: legend_armor_plate_ancient_scale_coat_restored.create.m.Description
+    {
+        en = "A scale coat of ancient design, miraculously well preserved and functional despite its age."
+        ru = "Чешуйчатый панцирь древнего образца, чудесным образом отлично сохранившийся и пригодный к использованию, несмотря на возраст."
+    }
+    // context: legend_armor_plate_ancient_scale_coat_restored.create.m.ArmorDescription
+    {
+        en = "Includes an ancient heavy scale coat in excellent condition."
+        ru = "Включает древний тяжёлый чешуйчатый панцирь в отличном состоянии."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_ancient_scale_harness.nut
+    // context: legend_armor_plate_ancient_scale_harness.create.m.Name
+    {
+        en = "Ancient Scale Harness"
+        ru = "Древняя чешуйчатая сбруя"
+    }
+    // context: legend_armor_plate_ancient_scale_harness.create.m.Description
+    {
+        en = "A sturdy, but heavy and partly decayed ancient scale harness."
+        ru = "Прочная, но тяжёлая и частично разрушенная древняя чешуйчатая сбруя."
+    }
+    // context: legend_armor_plate_ancient_scale_harness.create.m.ArmorDescription
+    {
+        en = "Includes a heavy and partly decayed ancient scale harness."
+        ru = "Включает тяжёлую и частично разрушенную древнюю чешуйчатую сбрую."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_ancient_scale_harness_restored.nut
+    // context: legend_armor_plate_ancient_scale_harness_restored.create.m.Name
+    {
+        en = "Embalmed Ancient Scale Harness"
+        ru = "Бальзамированная древняя чешуйчатая сбруя"
+    }
+    // context: legend_armor_plate_ancient_scale_harness_restored.create.m.Description
+    {
+        en = "A sturdy, ancient scale harness, remarkably well-preserved and functional."
+        ru = "Прочная древняя чешуйчатая сбруя, удивительно хорошо сохранившаяся и пригодная к использованию."
+    }
+    // context: legend_armor_plate_ancient_scale_harness_restored.create.m.ArmorDescription
+    {
+        en = "Includes a remarkably well-preserved ancient scale harness."
+        ru = "Включает удивительно хорошо сохранившуюся древнюю чешуйчатую сбрую."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_chest.nut
+    // context: legend_armor_plate_chest.create.m.Name
+    {
+        en = "Breastplate"
+        ru = "Нагрудник"
+    }
+    // context: legend_armor_plate_chest.create.m.Description
+    {
+        en = "A heavy breastplate made of solid, plated steel, offering formidable protection at the cost of significant weight."
+        ru = "Тяжёлый нагрудник из цельной латной стали, дающий грозную защиту ценой значительного веса."
+    }
+    // context: legend_armor_plate_chest.create.m.ArmorDescription
+    {
+        en = "Includes a breastplate of solid, plated steel."
+        ru = "Включает нагрудник из цельной латной стали."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_cuirass.nut
+    // context: legend_armor_plate_cuirass.create.m.Name
+    {
+        en = "Plate Cuirass"
+        ru = "Латная кираса"
+    }
+    // context: legend_armor_plate_cuirass.create.m.Description
+    {
+        en = "A heavy body vest of solid, plated steel designed for protecting the vitals."
+        ru = "Тяжёлый нагрудный жилет из цельной латной стали, предназначенный для защиты жизненно важных органов."
+    }
+    // context: legend_armor_plate_cuirass.create.m.ArmorDescription
+    {
+        en = "Includes a heavy body vest of solid, plated steel."
+        ru = "Включает тяжёлый нагрудный жилет из цельной латной стали."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_full.nut
+    // context: legend_armor_plate_full.create.m.Name
+    {
+        en = "Full Coat of Plate Armor"
+        ru = "Полный латный доспех"
+    }
+    // context: legend_armor_plate_full.create.m.Description
+    {
+        en = "A full set of solid, plated steel armor."
+        ru = "Полный комплект доспехов из цельной латной стали."
+    }
+    // context: legend_armor_plate_full.create.m.ArmorDescription
+    {
+        en = "Includes a full set of solid, plated steel armor."
+        ru = "Включает полный комплект доспехов из цельной латной стали."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_full_greaves.nut
+    // context: legend_armor_plate_full_greaves.create.m.Name
+    {
+        en = "Full Coat of Heavy Plate Armor"
+        ru = "Полный тяжёлый латный доспех"
+    }
+    // context: legend_armor_plate_full_greaves.create.m.Description
+    {
+        en = "A complete harness of solid, plated steel that provides complete protection for the torso and limbs."
+        ru = "Полная сбруя из цельной латной стали, обеспечивающая полную защиту туловища и конечностей."
+    }
+    // context: legend_armor_plate_full_greaves.create.m.ArmorDescription
+    {
+        en = "Includes a full set of solid, plated steel armor with greaves."
+        ru = "Включает полный комплект доспехов из цельной латной стали с наголенниками."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_plate_full_greaves_named.nut
+    // context: legend_armor_plate_full_greaves_named.create.m.NameList
+    {
+        en = "Triumph"
+        ru = "Триумф"
+    }
+    // context: legend_armor_plate_full_greaves_named.create.m.NameList
+    {
+        en = "Victory"
+        ru = "Победа"
+    }
+    // context: legend_armor_plate_full_greaves_named.create.m.NameList
+    {
+        en = "Joy"
+        ru = "Радость"
+    }
+    // context: legend_armor_plate_full_greaves_named.create.m.Description
+    {
+        en = "A masterfully crafted harness of solid, plated steel."
+        ru = "Искусно изготовленная сбруя из цельной латной стали."
+    }
+    // context: legend_armor_plate_full_greaves_named.create.m.ArmorDescription
+    {
+        en = "Includes a masterfully crafted set of painted, solid plated steel with matching greaves."
+        ru = "Включает искусно изготовленный комплект расписного доспеха из цельной латной стали с подходящими наголенниками."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_rotten_plate_chest.nut
+    // context: legend_armor_rotten_plate_chest.create.m.Name
+    {
+        en = "Decayed Breastplate"
+        ru = "Ветхий нагрудник"
+    }
+    // context: legend_armor_rotten_plate_chest.create.m.Description
+    {
+        en = "A worn breastplate of decaying, plated steel. Long years of neglect have left the metal pitted and brittle, offering only some of its former protection."
+        ru = "Потёртый нагрудник из разрушающейся латной стали. Долгие годы запустения оставили на металле глубокие выбоины и сделали его хрупким, так что он даёт лишь часть былой защиты."
+    }
+    // context: legend_armor_rotten_plate_chest.create.m.ArmorDescription
+    {
+        en = "Includes a worn breastplate of decaying, plated steel."
+        ru = "Включает потёртый нагрудник из разрушающейся латной стали."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_rotten_scale_coat.nut
+    // context: legend_armor_rotten_scale_coat.create.m.Name
+    {
+        en = "Decayed Coat of Scales"
+        ru = "Ветхий чешуйчатый панцирь"
+    }
+    // context: legend_armor_rotten_scale_coat.create.m.Description
+    {
+        en = "A heavy coat of thick, overlapping metal scales that are worn and missing in places, offering questionable protection for its weight."
+        ru = "Тяжёлый панцирь из толстых налегающих друг на друга металлических чешуек, истёртых и местами утраченных, дающий сомнительную защиту при таком весе."
+    }
+    // context: legend_armor_rotten_scale_coat.create.m.ArmorDescription
+    {
+        en = "Includes a heavy coat of thick, overlapping metal scales that are worn and decaying."
+        ru = "Включает тяжёлый панцирь из толстых налегающих друг на друга металлических чешуек, истёртых и разрушающихся."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_rugged_scale_armor.nut
+    // context: legend_armor_rugged_scale_armor.create.m.Name
+    {
+        en = "Rugged Scale Armor"
+        ru = "Крепкий чешуйчатый доспех"
+    }
+    // context: legend_armor_rugged_scale_armor.create.m.Description
+    {
+        en = "A heavy body armor made from thick iron scales."
+        ru = "Тяжёлый доспех из толстых железных чешуек."
+    }
+    // context: legend_armor_rugged_scale_armor.create.m.ArmorDescription
+    {
+        en = "Includes a heavy body armor made from thick iron scales."
+        ru = "Включает тяжёлый доспех из толстых железных чешуек."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_scale.nut
+    // context: legend_armor_scale.create.m.Name
+    {
+        en = "Scale Armor"
+        ru = "Чешуйчатый доспех"
+    }
+    // context: legend_armor_scale.create.m.Description
+    {
+        en = "A sturdy body vest made of overlapping metal scales."
+        ru = "Прочный нагрудный жилет из налегающих друг на друга металлических чешуек."
+    }
+    // context: legend_armor_scale.create.m.ArmorDescription
+    {
+        en = "Includes a body vest of overlapping metal scales."
+        ru = "Включает нагрудный жилет из налегающих друг на друга металлических чешуек."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_scale_coat.nut
+    // context: legend_armor_scale_coat.create.m.Name
+    {
+        en = "Coat of Scales"
+        ru = "Чешуйчатый панцирь"
+    }
+    // context: legend_armor_scale_coat.create.m.Description
+    {
+        en = "A heavy coat of thick, overlapping metal scales, which cover most of the body."
+        ru = "Тяжёлый панцирь из толстых налегающих друг на друга металлических чешуек, покрывающих большую часть тела."
+    }
+    // context: legend_armor_scale_coat.create.m.ArmorDescription
+    {
+        en = "Includes a heavy coat of thick, overlapping metal scales."
+        ru = "Включает тяжёлый панцирь из толстых налегающих друг на друга металлических чешуек."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_scale_coat_named.nut
+    // context: legend_armor_scale_coat_named.create.m.NameList
+    {
+        en = "Scale Shirt"
+        ru = "Чешуйчатая рубаха"
+    }
+    // context: legend_armor_scale_coat_named.create.m.NameList
+    {
+        en = "Dragonskin"
+        ru = "Драконья шкура"
+    }
+    // context: legend_armor_scale_coat_named.create.m.NameList
+    {
+        en = "Scales"
+        ru = "Чешуя"
+    }
+    // context: legend_armor_scale_coat_named.create.m.NameList
+    {
+        en = "Wyrmskin"
+        ru = "Шкура змея"
+    }
+    // context: legend_armor_scale_coat_named.create.m.NameList
+    {
+        en = "Goldskin"
+        ru = "Золотая кожа"
+    }
+    // context: legend_armor_scale_coat_named.create.m.NameList
+    {
+        en = "Scale Tunic"
+        ru = "Чешуйчатая туника"
+    }
+    // context: legend_armor_scale_coat_named.create.m.NameList
+    {
+        en = "Golden Armor"
+        ru = "Золотой доспех"
+    }
+    // context: legend_armor_scale_coat_named.create.m.NameList
+    {
+        en = "Golden Reminder"
+        ru = "Золотое напоминание"
+    }
+    // context: legend_armor_scale_coat_named.create.m.Description
+    {
+        en = "A heavy coat of small, interlocking metal scales that cover most of the body. The style and craftsmanship hint at the armor coming from a far-away region."
+        ru = "Тяжёлый панцирь из мелких сцепленных металлических чешуек, покрывающих большую часть тела. Стиль и мастерство исполнения намекают, что доспех родом из далёких краёв."
+    }
+    // context: legend_armor_scale_coat_named.create.m.ArmorDescription
+    {
+        en = "Includes a heavy coat of small, interlocking metal scales."
+        ru = "Включает тяжёлый панцирь из мелких сцепленных металлических чешуек."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_scale_shirt.nut
+    // context: legend_armor_scale_shirt.create.m.Name
+    {
+        en = "Light Scale Armor"
+        ru = "Лёгкий чешуйчатый доспех"
+    }
+    // context: legend_armor_scale_shirt.create.m.Description
+    {
+        en = "A sturdy yet flexible shirt of small, overlapping metal scales."
+        ru = "Прочная и при этом гибкая рубаха из мелких налегающих друг на друга металлических чешуек."
+    }
+    // context: legend_armor_scale_shirt.create.m.ArmorDescription
+    {
+        en = "Includes body vest with small overlapping metal scales."
+        ru = "Включает нагрудный жилет из мелких налегающих друг на друга металлических чешуек."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_scrap_metal_armor.nut
+    // context: legend_armor_scrap_metal_armor.create.m.Name
+    {
+        en = "Scrap Metal Armor"
+        ru = "Доспех из металлолома"
+    }
+    // context: legend_armor_scrap_metal_armor.create.m.Description
+    {
+        en = "This armor is pieced together from scavenged metal parts that are fixed to a crude leather tunic."
+        ru = "Этот доспех собран из найденных металлических обломков, прикреплённых к грубой кожаной тунике."
+    }
+    // context: legend_armor_scrap_metal_armor.create.m.ArmorDescription
+    {
+        en = "Includes armor that is pieced together from scavenged metal parts that are fixed to a crude leather tunic."
+        ru = "Включает доспех, собранный из найденных металлических обломков, прикреплённых к грубой кожаной тунике."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_segmented_breastplate.nut
+    // context: legend_armor_segmented_breastplate.create.m.Name
+    {
+        en = "Segmented Breastplate"
+        ru = "Сегментированный нагрудник"
+    }
+    // context: legend_armor_segmented_breastplate.create.m.Description
+    {
+        en = "A heavy breastplate comprised of small steel plates, which allow good movement range and protection."
+        ru = "Тяжёлый нагрудник из небольших стальных пластин, обеспечивающих хорошую свободу движений и защиту."
+    }
+    // context: legend_armor_segmented_breastplate.create.m.ArmorDescription
+    {
+        en = "Includes a breastplate of small steel plates."
+        ru = "Включает нагрудник из небольших стальных пластин."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_southern_arm_guards.nut
+    // context: legend_armor_southern_arm_guards.create.m.Name
+    {
+        en = "Southern arm guards"
+        ru = "Южные наручи"
+    }
+    // context: legend_armor_southern_arm_guards.create.m.Description
+    {
+        en = "A pair of leather arm guards favored by southern assassins for their lightweight design."
+        ru = "Пара кожаных наручей, которые южные убийцы ценят за лёгкую конструкцию."
+    }
+    // context: legend_armor_southern_arm_guards.create.m.ArmorDescription
+    {
+        en = "Includes a pair of leather arm guards."
+        ru = "Включает пару кожаных наручей."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_southern_leather_jacket.nut
+    // context: legend_armor_southern_leather_jacket.create.m.Name
+    {
+        en = "Nomad Leather Jacket"
+        ru = "Кожаная куртка кочевника"
+    }
+    // context: legend_armor_southern_leather_jacket.create.m.Description
+    {
+        en = "A jacket of patched southern leather that is light enough for long journeys through the desert."
+        ru = "Куртка из латаной южной кожи, достаточно лёгкая для долгих переходов через пустыню."
+    }
+    // context: legend_armor_southern_leather_jacket.create.m.ArmorDescription
+    {
+        en = "Includes a jacket of patched southern leather."
+        ru = "Включает куртку из латаной южной кожи."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_southern_leather_plates.nut
+    // context: legend_armor_southern_leather_plates.create.m.Name
+    {
+        en = "Stitched Nomad Armor"
+        ru = "Сшитый доспех кочевника"
+    }
+    // context: legend_armor_southern_leather_plates.create.m.Description
+    {
+        en = "A leather nomad armor stitched together from various hides and scraps."
+        ru = "Кожаный доспех кочевника, сшитый из разных шкур и обрезков."
+    }
+    // context: legend_armor_southern_leather_plates.create.m.ArmorDescription
+    {
+        en = "Includes a stitched armor of leather hide and scraps."
+        ru = "Включает сшитый доспех из кожи и обрезков."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_southern_leather_scale.nut
+    // context: legend_armor_southern_leather_scale.create.m.Name
+    {
+        en = "Nomad Leather Scale Armor"
+        ru = "Кожаный чешуйчатый доспех кочевника"
+    }
+    // context: legend_armor_southern_leather_scale.create.m.Description
+    {
+        en = "A worn-down, heavy armor made of leather scales grafted onto a tunic."
+        ru = "Потрёпанный тяжёлый доспех из кожаных чешуек, нашитых на тунику."
+    }
+    // context: legend_armor_southern_leather_scale.create.m.ArmorDescription
+    {
+        en = "Includes a heavy leather scale armor."
+        ru = "Включает тяжёлый кожаный чешуйчатый доспех."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_southern_named_plate.nut
+    // context: legend_armor_southern_named_plate.create.m.NameList
+    {
+        en = "Gilder's Shining Ward"
+        ru = "Сияющий оберег Златоликого"
+    }
+    // context: legend_armor_southern_named_plate.create.m.NameList
+    {
+        en = "Gilder's Skin"
+        ru = "Кожа Златоликого"
+    }
+    // context: legend_armor_southern_named_plate.create.m.NameList
+    {
+        en = "Suncloak"
+        ru = "Солнечный плащ"
+    }
+    // context: legend_armor_southern_named_plate.create.m.NameList
+    {
+        en = "Blazing Mail"
+        ru = "Пылающая кольчуга"
+    }
+    // context: legend_armor_southern_named_plate.create.m.NameList
+    {
+        en = "Suntouched Harness"
+        ru = "Сбруя, тронутая солнцем"
+    }
+    // context: legend_armor_southern_named_plate.create.m.NameList
+    {
+        en = "Shining Hauberk"
+        ru = "Сияющий хауберк"
+    }
+    // context: legend_armor_southern_named_plate.create.m.NameList
+    {
+        en = "Armor of the Scorpion King"
+        ru = "Доспех Короля скорпионов"
+    }
+    // context: legend_armor_southern_named_plate.create.m.Description
+    {
+        en = "Ancient knowledge has been used when forging this unique set of armor. Its light mail overlapped with golden splints offers high protection with manageable encumbrance."
+        ru = "При ковке этого уникального комплекта доспехов были использованы древние знания. Лёгкая кольчуга, перекрытая золотыми пластинами, даёт высокую защиту при приемлемой тяжести."
+    }
+    // context: legend_armor_southern_named_plate.create.m.ArmorDescription
+    {
+        en = "Includes light mail overlapped with golden splints offering high protection with manageable encumbrance."
+        ru = "Включает лёгкую кольчугу, перекрытую золотыми пластинами и дающую высокую защиту при приемлемой тяжести."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_southern_padded.nut
+    // context: legend_armor_southern_padded.create.m.Name
+    {
+        en = "Southern padded shirt"
+        ru = "Южная стёганая рубаха"
+    }
+    // context: legend_armor_southern_padded.create.m.Description
+    {
+        en = "A padded shirt fashioned from slightly thinner and lighter leather than that used in the north."
+        ru = "Стёганая рубаха, сшитая из кожи чуть тоньше и легче той, что используется на севере."
+    }
+    // context: legend_armor_southern_padded.create.m.ArmorDescription
+    {
+        en = "Includes a light padded shirt."
+        ru = "Включает лёгкую стёганую рубаху."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_southern_plate.nut
+    // context: legend_armor_southern_plate.create.m.Name
+    {
+        en = "Mail with Lamellar Plating"
+        ru = "Кольчуга с ламеллярным покрытием"
+    }
+    // context: legend_armor_southern_plate.create.m.Description
+    {
+        en = "A heavy shirt of interlapping metal plates worn over mail."
+        ru = "Тяжёлая рубаха из налегающих друг на друга металлических пластин, носимых поверх кольчуги."
+    }
+    // context: legend_armor_southern_plate.create.m.ArmorDescription
+    {
+        en = "Includes a heavy shirt of interlapping metal plates."
+        ru = "Включает тяжёлую рубаху из налегающих друг на друга металлических пластин."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_southern_plate_full.nut
+    // context: legend_armor_southern_plate_full.create.m.Name
+    {
+        en = "Southern Long Mail Coat with Padding"
+        ru = "Южный длинный кольчужный кафтан с подкладкой"
+    }
+    // context: legend_armor_southern_plate_full.create.m.Description
+    {
+        en = "A padded, heavy coat of overlapping metal plates that provides extensive protection for the torso."
+        ru = "Стёганый тяжёлый кафтан из налегающих друг на друга металлических пластин, обеспечивающий обширную защиту туловища."
+    }
+    // context: legend_armor_southern_plate_full.create.m.ArmorDescription
+    {
+        en = "Includes a padded, heavy coat of overlapping metal plates."
+        ru = "Включает стёганый тяжёлый кафтан из налегающих друг на друга металлических пластин."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_southern_scale.nut
+    // context: legend_armor_southern_scale.create.m.Name
+    {
+        en = "Heavy Southern Lamellar"
+        ru = "Тяжёлый южный ламеллярный доспех"
+    }
+    // context: legend_armor_southern_scale.create.m.Description
+    {
+        en = "A heavy lamellar harness of metal plates that provides good protection, but is very fatiguing to wear."
+        ru = "Тяжёлая ламеллярная сбруя из металлических пластин даёт хорошую защиту, но очень сильно утомляет при ношении."
+    }
+    // context: legend_armor_southern_scale.create.m.ArmorDescription
+    {
+        en = "Includes a heavy lamellar harness of metal plates."
+        ru = "Включает тяжёлую ламеллярную сбрую из металлических пластин."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_southern_strips.nut
+    // context: legend_armor_southern_strips.create.m.Name
+    {
+        en = "Linothorax"
+        ru = "Линоторакс"
+    }
+    // context: legend_armor_southern_strips.create.m.Description
+    {
+        en = "A breastplate made of several layers of linen that provides basic protection."
+        ru = "Нагрудник из нескольких слоёв льна, дающий базовую защиту."
+    }
+    // context: legend_armor_southern_strips.create.m.ArmorDescription
+    {
+        en = "Includes a light breastplate made of several layers of linen."
+        ru = "Включает лёгкий нагрудник из нескольких слоёв льна."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_thick_furs_armor.nut
+    // context: legend_armor_thick_furs_armor.create.m.Name
+    {
+        en = "Thick Furs"
+        ru = "Толстые меха"
+    }
+    // context: legend_armor_thick_furs_armor.create.m.Description
+    {
+        en = "Thick furs that are crudely dried and tied together to protect from both the cold and any incoming blows."
+        ru = "Толстые шкуры, грубо высушенные и связанные вместе, чтобы защищать и от холода, и от ударов."
+    }
+    // context: legend_armor_thick_furs_armor.create.m.ArmorDescription
+    {
+        en = "Includes thick furs that are crudely dried and tied together to protect from both the cold and any incoming blows."
+        ru = "Включает толстые шкуры, грубо высушенные и связанные вместе, чтобы защищать и от холода, и от ударов."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_thick_plated_barbarian_armor.nut
+    // context: legend_armor_thick_plated_barbarian_armor.create.m.Name
+    {
+        en = "Thick Plated Barbarian Armor"
+        ru = "Толстый пластинчатый варварский доспех"
+    }
+    // context: legend_armor_thick_plated_barbarian_armor.create.m.Description
+    {
+        en = "A heavy armor that is made from mostly metal. Only one chosen by the ancestors will own a set like this."
+        ru = "Тяжёлый доспех, почти целиком сделанный из металла. Таким комплектом может владеть лишь избранник предков."
+    }
+    // context: legend_armor_thick_plated_barbarian_armor.create.m.ArmorDescription
+    {
+        en = "Includes a heavy armor that is made from mostly metal. Only one chosen by the ancestors will own a set like this."
+        ru = "Включает тяжёлый доспех, почти целиком сделанный из металла. Таким комплектом может владеть лишь избранник предков."
+    }
+    // FILE: scripts\items\legend_armor\plate\legend_armor_thick_plated_barbarian_armor_named.nut
+    // context: legend_armor_thick_plated_barbarian_armor_named.create.m.NameList
+    {
+        en = "Alloy Plate Armor"
+        ru = "Латный доспех из сплава"
+    }
+    // context: legend_armor_thick_plated_barbarian_armor_named.create.m.NameList
+    {
+        en = "Tainted Bulwark"
+        ru = "Осквернённый оплот"
+    }
+    // context: legend_armor_thick_plated_barbarian_armor_named.create.m.NameList
+    {
+        en = "Tribal Plate"
+        ru = "Племенные латы"
+    }
+    // context: legend_armor_thick_plated_barbarian_armor_named.create.m.Description
+    {
+        en = "This armor is composed of a strange alloy, and well crafted for barbarian standards. A truly rare and remarkable piece."
+        ru = "Этот доспех состоит из странного сплава и искусно изготовлен по варварским меркам. По-настоящему редкий и примечательный предмет."
+    }
+    // context: legend_armor_thick_plated_barbarian_armor_named.create.m.ArmorDescription
+    {
+        en = "Includes a heavy armor composed of a strange alloy, and well crafted for barbarian standards. A truly rare and remarkable piece."
+        ru = "Включает тяжёлый доспех из странного сплава, искусно изготовленный по варварским меркам. По-настоящему редкий и примечательный предмет."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_diviner_tabard.nut
+    // context: legend_armor_diviner_tabard.create.m.Name
+    {
+        en = "Diviner's Sash"
+        ru = "Кушак прорицателя"
+    }
+    // context: legend_armor_diviner_tabard.create.m.Description
+    {
+        en = "A decorated sash and belt previously worn by the Diviner."
+        ru = "Украшенный кушак с поясом, который ранее носил Прорицатель."
+    }
+    // context: legend_armor_diviner_tabard.create.m.ArmorDescription
+    {
+        en = "Includes a decorated sash and belt previously worn by the Diviner."
+        ru = "Включает украшенный кушак с поясом, который ранее носил Прорицатель."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_fleshcultist_tabard.nut
+    // context: legend_armor_fleshcultist_tabard.create.m.Name
+    {
+        en = "Fleshcultist's Sash"
+        ru = "Кушак культиста плоти"
+    }
+    // context: legend_armor_fleshcultist_tabard.create.m.Description
+    {
+        en = "A linen sash and belt previously worn by followers of the Diviner."
+        ru = "Льняной кушак с поясом, который ранее носили последователи Прорицателя."
+    }
+    // context: legend_armor_fleshcultist_tabard.create.m.ArmorDescription
+    {
+        en = "Includes a linen sash and belt previously worn by followers of the Diviner."
+        ru = "Включает льняной кушак с поясом, который ранее носили последователи Прорицателя."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_noble_vest.nut
+    // context: legend_armor_noble_vest.create.m.Name
+    {
+        en = "Noble Vest"
+        ru = "Дворянский жилет"
+    }
+    // context: legend_armor_noble_vest.create.m.Description
+    {
+        en = "A studded leather vest with decorative metallic fasteners popular among the southern nobles."
+        ru = "Кожаный жилет с заклёпками и декоративными металлическими застёжками, популярный среди южной знати."
+    }
+    // context: legend_armor_noble_vest.create.m.ArmorDescription
+    {
+        en = "Includes a studded leather vest."
+        ru = "Включает кожаный жилет с заклёпками."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_southern_overcloth.nut
+    // context: legend_armor_southern_overcloth.create.m.Name
+    {
+        en = "Southern Overcloak"
+        ru = "Южный верхний плащ"
+    }
+    // context: legend_armor_southern_overcloth.create.m.Description
+    {
+        en = "A heavy cloth overcloak cinched with a buckled leather strap."
+        ru = "Тяжёлый тканевый плащ-накидка, стянутый кожаным ремнём с пряжкой."
+    }
+    // context: legend_armor_southern_overcloth.create.m.ArmorDescription
+    {
+        en = "Includes a heavy cloth overcloak."
+        ru = "Включает тяжёлый тканевый плащ-накидку."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_southern_shoulder_cloth.nut
+    // context: legend_armor_southern_shoulder_cloth.create.m.Name
+    {
+        en = "Southern Shoulder Cloth"
+        ru = "Южная наплечная накидка"
+    }
+    // context: legend_armor_southern_shoulder_cloth.create.m.Description
+    {
+        en = "A simple cloth wrap draped over the shoulder."
+        ru = "Простая тканевая накидка, перекинутая через плечо."
+    }
+    // context: legend_armor_southern_shoulder_cloth.create.m.ArmorDescription
+    {
+        en = "Includes a simple cloth wrap."
+        ru = "Включает простую тканевую накидку."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_southern_tabard.nut
+    // context: legend_armor_southern_tabard.create.m.Name
+    {
+        en = "Southern Tabard"
+        ru = "Южный табард"
+    }
+    // context: legend_armor_southern_tabard.create.m.Description
+    {
+        en = "A flowing cloth covering for armor that displays some colors or heraldry cut in the southern style. It provides a layer of protection and a sense of belonging."
+        ru = "Свободно спадающая тканевая накидка на доспех, украшенная цветами или гербом южного покроя. Даёт слой защиты и чувство принадлежности."
+    }
+    // context: legend_armor_southern_tabard.create.m.ArmorDescription
+    {
+        en = "Includes a flowing cloth tabard."
+        ru = "Включает свободный тканевый табард."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_southern_wide_belt.nut
+    // context: legend_armor_southern_wide_belt.create.m.Name
+    {
+        en = "Southern Wide Belt"
+        ru = "Южный широкий пояс"
+    }
+    // context: legend_armor_southern_wide_belt.create.m.Description
+    {
+        en = "A simple wide belt that wraps around the waist."
+        ru = "Простой широкий пояс, обёрнутый вокруг талии."
+    }
+    // context: legend_armor_southern_wide_belt.create.m.ArmorDescription
+    {
+        en = "Includes a simple wide belt."
+        ru = "Включает простой широкий пояс."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_southern_wrap.nut
+    // context: legend_armor_southern_wrap.create.m.Name
+    {
+        en = "Southern Cloth Wrap"
+        ru = "Южная тканевая обмотка"
+    }
+    // context: legend_armor_southern_wrap.create.m.Description
+    {
+        en = "A simple cloth wrap with a studded leather belt and pouches."
+        ru = "Простая тканевая обмотка с клёпаным кожаным поясом и подсумками."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_southern_wrap_left.nut
+    // context: legend_armor_southern_wrap_left.create.m.Name
+    {
+        en = "Left Sided Wrap"
+        ru = "Обмотка на левое плечо"
+    }
+    // context: legend_armor_southern_wrap_left.create.m.Description
+    {
+        en = "A southern cloth draped over and the left shoulder."
+        ru = "Южная ткань, перекинутая через левое плечо."
+    }
+    // context: legend_armor_southern_wrap_left.create.m.ArmorDescription
+    {
+        en = "Includes a left sided southern wrap."
+        ru = "Включает южную обмотку на левое плечо."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_southern_wrap_right.nut
+    // context: legend_armor_southern_wrap_right.create.m.Name
+    {
+        en = "Right Sided Wrap"
+        ru = "Обмотка на правое плечо"
+    }
+    // context: legend_armor_southern_wrap_right.create.m.Description
+    {
+        en = "A southern cloth wrapped around the right shoulder."
+        ru = "Южная ткань, обёрнутая вокруг правого плеча."
+    }
+    // context: legend_armor_southern_wrap_right.create.m.ArmorDescription
+    {
+        en = "Includes a right sided southern wrap."
+        ru = "Включает южную обмотку на правое плечо."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_tabard.nut
+    // context: legend_armor_tabard.create.m.Description
+    {
+        en = "A flowing cloth covering for armor that displays some colors or heraldry. It provides a layer of protection and a sense of belonging."
+        ru = "Свободно спадающая тканевая накидка на доспех, украшенная цветами или гербом. Даёт слой защиты и чувство принадлежности."
+    }
+    // FILE: scripts\items\legend_armor\tabard\legend_armor_tabard_noble.nut
+    // context: legend_armor_tabard_noble.create.m.Name
+    {
+        en = "Noble Tabard"
+        ru = "Дворянский табард"
+    }
+    // context: legend_armor_tabard_noble.create.m.Description
+    {
+        en = "A fine, flowing cloth covering for armor that displays noble colors or heraldry. It provides a layer of protection and a sense of belonging."
+        ru = "Изящная свободно спадающая тканевая накидка на доспех, украшенная дворянскими цветами или гербом. Даёт слой защиты и чувство принадлежности."
+    }
+    // context: legend_armor_tabard_noble.create.m.ArmorDescription
+    {
+        en = "Includes a fine, flowing cloth tabard."
+        ru = "Включает изящный свободный тканевый табард."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_conic_helm.nut
+    // context: legend_helmet_ancient_conic_helm.create.m.Name
+    {
+        en = "Ancient Conical Helm"
+        ru = "Древний конический шлем"
+    }
+    // context: legend_helmet_ancient_conic_helm.create.m.Description
+    {
+        en = "A conical helm with a nasal guard from a bygone era, its ragged leather lining barely hanging from the weathered shell."
+        ru = "Конический шлем с наносником из минувшей эпохи; его изодранная кожаная подкладка едва держится на выветренной основе."
+    }
+    // context: legend_helmet_ancient_conic_helm.create.m.ArmorDescription
+    {
+        en = "Includes an ancient conical helm."
+        ru = "Включает древний конический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_crested.nut
+    // context: legend_helmet_ancient_crested.create.m.Name
+    {
+        en = "Ancient Crested Helm"
+        ru = "Древний шлем с гребнем"
+    }
+    // context: legend_helmet_ancient_crested.create.m.Description
+    {
+        en = "A helm with a heavy crest and jutting cheek guards, its glory faded by the passage of time."
+        ru = "Шлем с массивным гребнем и выступающими нащёчниками, чья слава поблекла с течением времени."
+    }
+    // context: legend_helmet_ancient_crested.create.m.ArmorDescription
+    {
+        en = "Includes an ancient crested helm."
+        ru = "Включает древний шлем с гребнем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_dome.nut
+    // context: legend_helmet_ancient_dome.create.m.Name
+    {
+        en = "Ancient Dome"
+        ru = "Древний купольный шлем"
+    }
+    // context: legend_helmet_ancient_dome.create.m.Description
+    {
+        en = "A dome helm with heavy riveted bands that has once been in possession of an ancient household guard."
+        ru = "Купольный шлем с массивными клёпаными полосами, когда-то принадлежавший древней дворцовой страже."
+    }
+    // context: legend_helmet_ancient_dome.create.m.ArmorDescription
+    {
+        en = "Includes an ancient dome helm."
+        ru = "Включает древний купольный шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_dome_tailed.nut
+    // context: legend_helmet_ancient_dome_tailed.create.m.Name
+    {
+        en = "Tailed Ancient Dome"
+        ru = "Древний купольный шлем с хвостом"
+    }
+    // context: legend_helmet_ancient_dome_tailed.create.m.Description
+    {
+        en = "A heavy dome helm topped with a tail, on which the time has left its distinctive mark."
+        ru = "Тяжёлый купольный шлем с хвостом наверху, на котором время оставило свой заметный след."
+    }
+    // context: legend_helmet_ancient_dome_tailed.create.m.ArmorDescription
+    {
+        en = "Includes a heavy domed helm."
+        ru = "Включает тяжёлый купольный шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_face_helm.nut
+    // context: legend_helmet_ancient_face_helm.create.m.Name
+    {
+        en = "Ancient Face Helm"
+        ru = "Древний шлем с личиной"
+    }
+    // context: legend_helmet_ancient_face_helm.create.m.Description
+    {
+        en = "A sturdy helm with a face mask of an ancient honor guard. Despite its age, the helm is in remarkably good condition."
+        ru = "Крепкий шлем с личиной древней почётной стражи. Несмотря на возраст, шлем удивительно хорошо сохранился."
+    }
+    // context: legend_helmet_ancient_face_helm.create.m.ArmorDescription
+    {
+        en = "Includes a sturdy, ancient helm with a metal face mask."
+        ru = "Включает крепкий древний шлем с металлической личиной."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_face_plate.nut
+    // context: legend_helmet_ancient_face_plate.create.m.Name
+    {
+        en = "Ancient Plate Helm"
+        ru = "Древний латный шлем"
+    }
+    // context: legend_helmet_ancient_face_plate.create.m.Description
+    {
+        en = "A heavy, dilapidated plate helm with a faceplate and a tail, belonging to a legionary of yore."
+        ru = "Тяжёлый обветшалый латный шлем с личиной и хвостом, принадлежавший легионеру былых времён."
+    }
+    // context: legend_helmet_ancient_face_plate.create.m.ArmorDescription
+    {
+        en = "Includes a heavy, ancient plate helm."
+        ru = "Включает тяжёлый древний латный шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_gladiator.nut
+    // context: legend_helmet_ancient_gladiator.create.m.Name
+    {
+        en = "Ancient Gladiator Helm"
+        ru = "Древний шлем гладиатора"
+    }
+    // context: legend_helmet_ancient_gladiator.create.m.Description
+    {
+        en = "A heavy helm with a tall, bladed crest and a perforated faceplate. A battered echo of past glories of those who once bled for the entertainment of a dead empire."
+        ru = "Тяжёлый шлем с высоким лезвиевидным гребнем и перфорированной личиной. Потрёпанное эхо былой славы тех, кто когда-то кровью развлекал мёртвую империю."
+    }
+    // context: legend_helmet_ancient_gladiator.create.m.ArmorDescription
+    {
+        en = "Includes an ancient gladiator helm."
+        ru = "Включает древний шлем гладиатора."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_kettle.nut
+    // context: legend_helmet_ancient_kettle.create.m.Name
+    {
+        en = "Ancient Kettle"
+        ru = "Древний шлем-котелок"
+    }
+    // context: legend_helmet_ancient_kettle.create.m.Description
+    {
+        en = "An ancient kettle helm decorated with a tall metal crest, topped with twin feathers that have since lost their lustre."
+        ru = "Древний шлем-котелок, украшенный высоким металлическим гребнем и парой перьев, давно утративших блеск."
+    }
+    // context: legend_helmet_ancient_kettle.create.m.ArmorDescription
+    {
+        en = "Includes an ancient kettle helm."
+        ru = "Включает древний шлем-котелок."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_legionary_helm.nut
+    // context: legend_helmet_ancient_legionary_helm.create.m.Name
+    {
+        en = "Ancient Legionary Helm"
+        ru = "Древний шлем легионера"
+    }
+    // context: legend_helmet_ancient_legionary_helm.create.m.Description
+    {
+        en = "A heavy helm with a tattered horsehair plume and dulled finish, once a symbol of a legion's iron discipline."
+        ru = "Тяжёлый шлем с потрёпанным конским султаном и потускневшей отделкой, некогда символ железной дисциплины легиона."
+    }
+    // context: legend_helmet_ancient_legionary_helm.create.m.ArmorDescription
+    {
+        en = "Includes a heavy helm of an ancient legionary."
+        ru = "Включает тяжёлый шлем древнего легионера."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_legionary_helm_restored.nut
+    // context: legend_helmet_ancient_legionary_helm_restored.create.m.Name
+    {
+        en = "Restored Ancient Legionary helm"
+        ru = "Восстановленный древний шлем легионера"
+    }
+    // context: legend_helmet_ancient_legionary_helm_restored.create.m.Description
+    {
+        en = "A restored and polished helm of a long dead legionary, once again serving its purpose after centuries of decay and neglect."
+        ru = "Восстановленный и отполированный шлем давно погибшего легионера, вновь служащий своему назначению после веков запустения и забвения."
+    }
+    // context: legend_helmet_ancient_legionary_helm_restored.create.m.ArmorDescription
+    {
+        en = "Includes a restored ancient legionary helm."
+        ru = "Включает восстановленный древний шлем легионера."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_side_hawk.nut
+    // context: legend_helmet_ancient_side_hawk.create.m.Name
+    {
+        en = "Ancient Side Hawk"
+        ru = "Древний боковой ястреб"
+    }
+    // context: legend_helmet_ancient_side_hawk.create.m.Description
+    {
+        en = "A heavy ancient helm with a once prominent side crest that has since deteriorated into a set of tattered plumes."
+        ru = "Тяжёлый древний шлем с некогда заметным боковым гребнем, превратившимся со временем в пучок потрёпанных перьев."
+    }
+    // context: legend_helmet_ancient_side_hawk.create.m.ArmorDescription
+    {
+        en = "Includes a heavy, ancient side-crested helm."
+        ru = "Включает тяжёлый древний шлем с боковым гребнем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_ancient_tailed_conic_helm.nut
+    // context: legend_helmet_ancient_tailed_conic_helm.create.m.Name
+    {
+        en = "Tailed Ancient Conical Helm"
+        ru = "Древний конический шлем с хвостом"
+    }
+    // context: legend_helmet_ancient_tailed_conic_helm.create.m.Description
+    {
+        en = "A conical helm of ancient design, topped with a tail long stiff and matted with rot."
+        ru = "Конический шлем древнего образца, увенчанный длинным жёстким хвостом, свалявшимся от гнили."
+    }
+    // context: legend_helmet_ancient_tailed_conic_helm.create.m.ArmorDescription
+    {
+        en = "Includes a heavy, ancient tailed conical helm."
+        ru = "Включает тяжёлый древний конический шлем с хвостом."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_armet.nut
+    // context: legend_helmet_armet.create.m.Description
+    {
+        en = "A sophisticated steel helm offering excellent protection despite its agile silhouette."
+        ru = "Искусно выполненный стальной шлем, дающий отличную защиту, несмотря на свой изящный силуэт."
+    }
+    // context: legend_helmet_armet.create.m.ArmorDescription
+    {
+        en = "Includes a steel armet."
+        ru = "Включает стальной армет."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_armet_named.nut
+    // context: legend_helmet_armet_named.create.m.Description
+    {
+        en = "A sophisticated steel helm offering excellent protection despite its agile silhouette. Masterfully crafted of exquisite steel and layered with decorative paint."
+        ru = "Искусно выполненный стальной шлем, дающий отличную защиту, несмотря на свой изящный силуэт. Мастерски изготовлен из отборной стали и покрыт слоями декоративной краски."
+    }
+    // context: legend_helmet_armet_named.create.m.ArmorDescription
+    {
+        en = "Includes a masterfully crafted armet of exquisite steel."
+        ru = "Включает мастерски изготовленный армет из отборной стали."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_barb_metal_cap.nut
+    // context: legend_helmet_barb_metal_cap.create.m.Name
+    {
+        en = "Rusted Metal Helm"
+        ru = "Ржавый металлический шлем"
+    }
+    // context: legend_helmet_barb_metal_cap.create.m.Description
+    {
+        en = "A rusted and dented metal cap that provides protection against bumps to the head."
+        ru = "Ржавый и помятый металлический колпак, защищающий голову от ушибов."
+    }
+    // context: legend_helmet_barb_metal_cap.create.m.ArmorDescription
+    {
+        en = "Includes a rusted metal cap."
+        ru = "Включает ржавый металлический колпак."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_barb_ritual_helm.nut
+    // context: legend_helmet_barb_ritual_helm.create.m.Name
+    {
+        en = "Northern Ritual Helm"
+        ru = "Северный ритуальный шлем"
+    }
+    // context: legend_helmet_barb_ritual_helm.create.m.Description
+    {
+        en = "This menacing and heavy full faced mask of solid iron is used during barbarian warbands rituals for reasons unknown."
+        ru = "Эта грозная тяжёлая маска на всё лицо из цельного железа используется в обрядах варварских отрядов по неизвестным причинам."
+    }
+    // context: legend_helmet_barb_ritual_helm.create.m.ArmorDescription
+    {
+        en = "Includes a northern ritual helm."
+        ru = "Включает северный ритуальный шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_barbute.nut
+    // context: legend_helmet_barbute.create.m.Name
+    {
+        en = "Barbute"
+        ru = "Барбюта"
+    }
+    // context: legend_helmet_barbute.create.m.Description
+    {
+        en = "A sturdy yet light barbute helm, a design uncommon in these lands, made from especially light and durable steel."
+        ru = "Крепкий, но лёгкий шлем-барбюта, редкий для этих земель, изготовленный из особенно лёгкой и прочной стали."
+    }
+    // context: legend_helmet_barbute.create.m.ArmorDescription
+    {
+        en = "Includes a sturdy yet light barbute helm."
+        ru = "Включает крепкий, но лёгкий шлем-барбюту."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_barbute_named.nut
+    // context: legend_helmet_barbute_named.create.m.Description
+    {
+        en = "A superb barbute helm of foreign origin, this piece has been painted and polished to an intense shine."
+        ru = "Великолепный шлем-барбюта иноземного происхождения, окрашенный и отполированный до яркого блеска."
+    }
+    // context: legend_helmet_barbute_named.create.m.ArmorDescription
+    {
+        en = "Includes a superb barbute helm of foreign origin,."
+        ru = "Включает великолепный шлем-барбюту иноземного происхождения."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_barbute_two_piece_named.nut
+    // context: legend_helmet_barbute_two_piece_named.create.m.Description
+    {
+        en = "A mastercrafted two-piece barbute helm, meticulously joined and well-maintained."
+        ru = "Мастерски изготовленный составной шлем-барбюта из двух частей, тщательно подогнанный и ухоженный."
+    }
+    // context: legend_helmet_barbute_two_piece_named.create.m.ArmorDescription
+    {
+        en = "Includes a mastercrafted two-piece barbute helm."
+        ru = "Включает мастерски изготовленный составной шлем-барбюту."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_bascinet.nut
+    // context: legend_helmet_bascinet.create.m.Name
+    {
+        en = "Bascinet"
+        ru = "Бацинет"
+    }
+    // context: legend_helmet_bascinet.create.m.Description
+    {
+        en = "A rounded steel helm with a reinforced dome, providing solid protection for the cranium."
+        ru = "Округлый стальной шлем с усиленным куполом, дающий надёжную защиту черепу."
+    }
+    // context: legend_helmet_bascinet.create.m.ArmorDescription
+    {
+        en = "Includes a steel bascinet."
+        ru = "Включает стальной бацинет."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_bascinet_named.nut
+    // context: legend_helmet_bascinet_named.create.m.Description
+    {
+        en = "An exquisite bascinet with a pointed head. Very comfortable thanks to its soft leather interior."
+        ru = "Изысканный бацинет с заострённым верхом. Очень удобен благодаря мягкой кожаной подкладке."
+    }
+    // context: legend_helmet_bascinet_named.create.m.ArmorDescription
+    {
+        en = "Includes an exquisite bascinet."
+        ru = "Включает изысканный бацинет."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_carthaginian.nut
+    // context: legend_helmet_carthaginian.create.m.Name
+    {
+        en = "Carthaginian Helm"
+        ru = "Карфагенский шлем"
+    }
+    // context: legend_helmet_carthaginian.create.m.Description
+    {
+        en = "A sturdy alloy helm of foreign design."
+        ru = "Крепкий шлем из сплава иноземного образца."
+    }
+    // context: legend_helmet_carthaginian.create.m.ArmorDescription
+    {
+        en = "Includes a foreign alloy helm."
+        ru = "Включает иноземный шлем из сплава."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_cervelliere.nut
+    // context: legend_helmet_cervelliere.create.m.Name
+    {
+        en = "Reinforced Cervelliere"
+        ru = "Усиленный сервельер"
+    }
+    // context: legend_helmet_cervelliere.create.m.Description
+    {
+        en = "A heavy steel helm with added bolted cheek guards that offers extensive coverage for the jaw and the temples."
+        ru = "Тяжёлый стальной шлем с прикреплёнными на болтах нащёчниками, обеспечивающими широкую защиту челюсти и висков."
+    }
+    // context: legend_helmet_cervelliere.create.m.ArmorDescription
+    {
+        en = "Includes a steel cervelliere with bolted cheek guards."
+        ru = "Включает стальной сервельер с нащёчниками на болтах."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_cervelliere_named.nut
+    // context: legend_helmet_cervelliere_named.create.m.Description
+    {
+        en = "A skillfully painted cervelliere with added bolted cheek guards. Made of strong steel capable of protecting one's skull from all kinds of trauma."
+        ru = "Искусно расписанный сервельер с прикреплёнными на болтах нащёчниками. Изготовлен из прочной стали, способной защитить череп от любых травм."
+    }
+    // context: legend_helmet_cervelliere_named.create.m.ArmorDescription
+    {
+        en = "Includes a skillfully painted cervelliere with bolted cheek guards."
+        ru = "Включает искусно расписанный сервельер с нащёчниками на болтах."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_conic_helm.nut
+    // context: legend_helmet_conic_helm.create.m.Name
+    {
+        en = "Conical Helm"
+        ru = "Конический шлем"
+    }
+    // context: legend_helmet_conic_helm.create.m.Description
+    {
+        en = "A conical helm fluted to redirect the force of the incoming blows."
+        ru = "Конический шлем с желобами, отводящими силу наносимых ударов."
+    }
+    // context: legend_helmet_conic_helm.create.m.ArmorDescription
+    {
+        en = "Includes a fluted conical helm."
+        ru = "Включает рифлёный конический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_crude_cylinder_helm.nut
+    // context: legend_helmet_crude_cylinder_helm.create.m.Name
+    {
+        en = "Crude Cylinder Helm"
+        ru = "Грубый цилиндрический шлем"
+    }
+    // context: legend_helmet_crude_cylinder_helm.create.m.Description
+    {
+        en = "This heavy metal helm also protects the wearers face, albeit at the cost of visibility."
+        ru = "Этот тяжёлый металлический шлем защищает также лицо владельца, хотя и в ущерб обзору."
+    }
+    // context: legend_helmet_crude_cylinder_helm.create.m.ArmorDescription
+    {
+        en = "Includes a crude cylinder helm."
+        ru = "Включает грубый цилиндрический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_crude_metal_helm.nut
+    // context: legend_helmet_crude_metal_helm.create.m.Name
+    {
+        en = "Crude Metal Helm"
+        ru = "Грубый металлический шлем"
+    }
+    // context: legend_helmet_crude_metal_helm.create.m.Description
+    {
+        en = "Although crudely made and rusty, this metal helm is a durable and sturdy piece of armor."
+        ru = "Хотя этот металлический шлем сделан грубо и покрыт ржавчиной, он остаётся прочным и надёжным доспехом."
+    }
+    // context: legend_helmet_crude_metal_helm.create.m.ArmorDescription
+    {
+        en = "Includes a crude metal helm."
+        ru = "Включает грубый металлический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_crude_skull_helm.nut
+    // context: legend_helmet_crude_skull_helm.create.m.Description
+    {
+        en = "A heavy helm typical of the northern barbarians with a skull-like face mask. This piece is as massive as it is impressive."
+        ru = "Тяжёлый шлем, типичный для северных варваров, с личиной в виде черепа. Столь же массивный, сколь и внушительный."
+    }
+    // context: legend_helmet_crude_skull_helm.create.m.ArmorDescription
+    {
+        en = "Includes a heavy helm with a skull-like face mask."
+        ru = "Включает тяжёлый шлем с личиной в виде черепа."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_deep_cervelliere.nut
+    // context: legend_helmet_deep_cervelliere.create.m.Name
+    {
+        en = "Reinforced Deep Cervelliere"
+        ru = "Усиленный глубокий сервельер"
+    }
+    // context: legend_helmet_deep_cervelliere.create.m.Description
+    {
+        en = "A metal cervelliere with a deep, rounded bowl and bolted cheek guards, providing good protection."
+        ru = "Металлический сервельер с глубоким округлым куполом и нащёчниками на болтах, дающий хорошую защиту."
+    }
+    // context: legend_helmet_deep_cervelliere.create.m.ArmorDescription
+    {
+        en = "Includes a deep steel cervelliere."
+        ru = "Включает глубокий стальной сервельер."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_deep_cervelliere_named.nut
+    // context: legend_helmet_deep_cervelliere_named.create.m.Description
+    {
+        en = "A decorated deep cervelliere with bolted cheek guards. It bears a gilded trim with decorative leaf plates pinned to the front ridge."
+        ru = "Украшенный глубокий сервельер с нащёчниками на болтах. По краю идёт позолоченная отделка с декоративными листами, прикреплёнными к переднему гребню."
+    }
+    // context: legend_helmet_deep_cervelliere_named.create.m.ArmorDescription
+    {
+        en = "Includes an intricately decorated deep cervelliere."
+        ru = "Включает искусно украшенный глубокий сервельер."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_diviner_top.nut
+    // context: legend_helmet_diviner_top.create.m.Name
+    {
+        en = "Diviner's Crown"
+        ru = "Корона Прорицателя"
+    }
+    // context: legend_helmet_diviner_top.create.m.Description
+    {
+        en = "The crown of The Diviner. Upon placing it on your head it was as if your mind expanded out from your body."
+        ru = "Корона Прорицателя. Стоило надеть её на голову, как разум словно расширился за пределы тела."
+    }
+    // context: legend_helmet_diviner_top.create.m.ArmorDescription
+    {
+        en = "Includes the crown of The Diviner."
+        ru = "Включает корону Прорицателя."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_enclave_armet.nut
+    // context: legend_helmet_enclave_armet.create.m.Name
+    {
+        en = "Open Armet"
+        ru = "Открытый армет"
+    }
+    // context: legend_helmet_enclave_armet.create.m.Description
+    {
+        en = "A light armet without a visor."
+        ru = "Лёгкий армет без забрала."
+    }
+    // context: legend_helmet_enclave_armet.create.m.ArmorDescription
+    {
+        en = "Includes a light open armet."
+        ru = "Включает лёгкий открытый армет."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_enclave_great_bascinet.nut
+    // context: legend_helmet_enclave_great_bascinet.create.m.Name
+    {
+        en = "Great Bascinet"
+        ru = "Большой бацинет"
+    }
+    // context: legend_helmet_enclave_great_bascinet.create.m.Description
+    {
+        en = "A tall helm composed of a peaked bascinet and riveted cheek protection."
+        ru = "Высокий шлем, состоящий из заострённого бацинета и клёпаной защиты щёк."
+    }
+    // context: legend_helmet_enclave_great_bascinet.create.m.ArmorDescription
+    {
+        en = "Includes a great bascinet."
+        ru = "Включает большой бацинет."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_enclave_great_helm.nut
+    // context: legend_helmet_enclave_great_helm.create.m.Description
+    {
+        en = "A sturdy steel helm with a perforated breath. Very heavy and limiting the field of view."
+        ru = "Крепкий стальной шлем с перфорированным дыхательным отверстием. Очень тяжёлый и ограничивает обзор."
+    }
+    // context: legend_helmet_enclave_great_helm.create.m.ArmorDescription
+    {
+        en = "Includes a heavy great helm."
+        ru = "Включает тяжёлый большой шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_enclave_kettle.nut
+    // context: legend_helmet_enclave_kettle.create.m.Description
+    {
+        en = "A steel helm that melds the defensive brim of a kettle hat with the sleek, protective form of a sallet."
+        ru = "Стальной шлем, соединяющий защитные поля шляпы-котелка с изящной защитной формой салада."
+    }
+    // context: legend_helmet_enclave_kettle.create.m.ArmorDescription
+    {
+        en = "Includes a steel kettle sallet."
+        ru = "Включает стальной салад-котелок."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_enclave_peaked_bascinet.nut
+    // context: legend_helmet_enclave_peaked_bascinet.create.m.Name
+    {
+        en = "Peaked Bascinet"
+        ru = "Заострённый бацинет"
+    }
+    // context: legend_helmet_enclave_peaked_bascinet.create.m.Description
+    {
+        en = "An imposing steel helm that extends into a flared gorget to protect the throat."
+        ru = "Внушительный стальной шлем, переходящий в расширяющийся горжет для защиты горла."
+    }
+    // context: legend_helmet_enclave_peaked_bascinet.create.m.ArmorDescription
+    {
+        en = "Includes a peaked bascinet with a gorget."
+        ru = "Включает заострённый бацинет с горжетом."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_enclave_skullcap.nut
+    // context: legend_helmet_enclave_skullcap.create.m.Name
+    {
+        en = "Metal Skullcap"
+        ru = "Металлический колпак"
+    }
+    // context: legend_helmet_enclave_skullcap.create.m.Description
+    {
+        en = "A simple, light steel cap that covers the head."
+        ru = "Простой лёгкий стальной колпак, покрывающий голову."
+    }
+    // context: legend_helmet_enclave_skullcap.create.m.ArmorDescription
+    {
+        en = "Includes a steel cap."
+        ru = "Включает стальной колпак."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_flat_top_face_plate.nut
+    // context: legend_helmet_flat_top_face_plate.create.m.Name
+    {
+        en = "Flat Top Face Plate"
+        ru = "Плосковерхий шлем с личиной"
+    }
+    // context: legend_helmet_flat_top_face_plate.create.m.Description
+    {
+        en = "A flat metal helm with a bolted face plate with a perforated breath."
+        ru = "Плоский металлический шлем с прикреплённой на болтах личиной и перфорированным дыхательным отверстием."
+    }
+    // context: legend_helmet_flat_top_face_plate.create.m.ArmorDescription
+    {
+        en = "Includes a flat metal helm with a bolted face plate."
+        ru = "Включает плоский металлический шлем с прикреплённой на болтах личиной."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_flat_top_helm.nut
+    // context: legend_helmet_flat_top_helm.create.m.Name
+    {
+        en = "Flat Top Helm"
+        ru = "Плосковерхий шлем"
+    }
+    // context: legend_helmet_flat_top_helm.create.m.Description
+    {
+        en = "A flat metal helm with a nose guard, popular among the soldiers."
+        ru = "Плоский металлический шлем с наносником, популярный среди солдат."
+    }
+    // context: legend_helmet_flat_top_helm.create.m.ArmorDescription
+    {
+        en = "Includes a flat metal helm."
+        ru = "Включает плоский металлический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_flat_top_helm_rusted.nut
+    // context: legend_helmet_flat_top_helm_rusted.create.m.Name
+    {
+        en = "Rusted Flat Top Helm"
+        ru = "Ржавый плосковерхий шлем"
+    }
+    // context: legend_helmet_flat_top_helm_rusted.create.m.Description
+    {
+        en = "A rusted and dented helm with a flat top, a telling sign of a negligent owner."
+        ru = "Ржавый и помятый шлем с плоским верхом — красноречивый признак нерадивого владельца."
+    }
+    // context: legend_helmet_flat_top_helm_rusted.create.m.ArmorDescription
+    {
+        en = "Includes a rusted flat metal helm."
+        ru = "Включает ржавый плоский металлический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_frogmouth.nut
+    // context: legend_helmet_frogmouth.create.m.Name
+    {
+        en = "Frogmouth"
+        ru = "Жабоморд"
+    }
+    // context: legend_helmet_frogmouth.create.m.Description
+    {
+        en = "A sturdy steel helm with a crafty sloped design meant to deflect blows."
+        ru = "Крепкий стальной шлем с хитроумным наклонным силуэтом, предназначенным для отклонения ударов."
+    }
+    // context: legend_helmet_frogmouth.create.m.ArmorDescription
+    {
+        en = "Includes a steel frogmouth helm."
+        ru = "Включает стальной шлем-жабоморд."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_frogmouth_named.nut
+    // context: legend_helmet_frogmouth_named.create.m.Description
+    {
+        en = "A prestigious helm with a crafty sloped design meant to deflect blows. Such a masterpiece surely belonged to a champion of many great tournaments."
+        ru = "Почётный шлем с хитроумным наклонным силуэтом, предназначенным для отклонения ударов. Такое творение наверняка принадлежало победителю множества великих турниров."
+    }
+    // context: legend_helmet_frogmouth_named.create.m.ArmorDescription
+    {
+        en = "Includes a prestigious frogmouth helm of excellent construction."
+        ru = "Включает почётный шлем-жабоморд превосходной работы."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_full_helm.nut
+    // context: legend_helmet_full_helm.create.m.Name
+    {
+        en = "Full Helm"
+        ru = "Закрытый шлем"
+    }
+    // context: legend_helmet_full_helm.create.m.Description
+    {
+        en = "A sturdy, pointed helm of heavy steel with a perforated breath, offering great protection."
+        ru = "Крепкий заострённый шлем из тяжёлой стали с перфорированным дыхательным отверстием, дающий отличную защиту."
+    }
+    // context: legend_helmet_full_helm.create.m.ArmorDescription
+    {
+        en = "Includes a sturdy full helm."
+        ru = "Включает крепкий закрытый шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_giles_helm.nut
+    // context: legend_helmet_giles_helm.create.m.Name
+    {
+        en = "Sir Giles Helm"
+        ru = "Шлем сэра Джайлза"
+    }
+    // context: legend_helmet_giles_helm.create.m.Description
+    {
+        en = "A tight fitting helm with a perforated visor in a unique style."
+        ru = "Плотно прилегающий шлем с перфорированным забралом необычного стиля."
+    }
+    // context: legend_helmet_giles_helm.create.m.ArmorDescription
+    {
+        en = "Includes a tight fitting helm with a perforated visor."
+        ru = "Включает плотно прилегающий шлем с перфорированным забралом."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_great_helm.nut
+    // context: legend_helmet_great_helm.create.m.Description
+    {
+        en = "A heavy, cylindrical helm reinforced with a cross-plate and a perforated breath, offering near-total head protection at the cost of peripheral vision."
+        ru = "Тяжёлый цилиндрический шлем, усиленный крестовиной и перфорированным дыхательным отверстием, дающий почти полную защиту головы ценой бокового обзора."
+    }
+    // context: legend_helmet_great_helm.create.m.ArmorDescription
+    {
+        en = "Includes a heavy, cylindrical helm."
+        ru = "Включает тяжёлый цилиндрический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_heavy_plate_helm.nut
+    // context: legend_helmet_heavy_plate_helm.create.m.Name
+    {
+        en = "Heavy Plate Helm"
+        ru = "Тяжёлый латный шлем"
+    }
+    // context: legend_helmet_heavy_plate_helm.create.m.Description
+    {
+        en = "This heavy helm usually is worn as a sign of high standing and reputation within barbarian warbands."
+        ru = "Этот тяжёлый шлем обычно носят как знак высокого положения и репутации в варварских отрядах."
+    }
+    // context: legend_helmet_heavy_plate_helm.create.m.ArmorDescription
+    {
+        en = "Includes a heavy plate helm."
+        ru = "Включает тяжёлый латный шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_heavy_plate_helm_named.nut
+    // context: legend_helmet_heavy_plate_helm_named.create.m.Description
+    {
+        en = "This heavy helm has ornamental horns attached and is of exceptional quality among the barbarian clans. This is a sign of high standing and reputation within barbarian warbands."
+        ru = "Этот тяжёлый шлем украшен декоративными рогами и отличается исключительным качеством среди варварских кланов. Это знак высокого положения и репутации в варварских отрядах."
+    }
+    // context: legend_helmet_heavy_plate_helm_named.create.m.ArmorDescription
+    {
+        en = "Includes a heavy plate helm with ornamental horns."
+        ru = "Включает тяжёлый латный шлем с декоративными рогами."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_heavy_spiked_helm.nut
+    // context: legend_helmet_heavy_spiked_helm.create.m.Description
+    {
+        en = "This helm must have belonged to a distinct warrior of the barbarians. Its size and design appear alien to all southern folks."
+        ru = "Этот шлем наверняка принадлежал выдающемуся воину варваров. Его размер и вид кажутся чуждыми всем южанам."
+    }
+    // context: legend_helmet_heavy_spiked_helm.create.m.ArmorDescription
+    {
+        en = "Includes a heavy spiked helm."
+        ru = "Включает тяжёлый шипастый шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_horsetail.nut
+    // context: legend_helmet_horsetail.create.m.Name
+    {
+        en = "Steppe Helm"
+        ru = "Степной шлем"
+    }
+    // context: legend_helmet_horsetail.create.m.Description
+    {
+        en = "A nasal helm with an attached tail fashioned in the way of the steppe folks."
+        ru = "Шлем с наносником и прикреплённым хвостом на манер степняков."
+    }
+    // context: legend_helmet_horsetail.create.m.ArmorDescription
+    {
+        en = "Includes a nasal helm with an attached tail."
+        ru = "Включает шлем с наносником и прикреплённым хвостом."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_horsetail_named.nut
+    // context: legend_helmet_horsetail_named.create.m.Description
+    {
+        en = "An expertly crafted nasal helm decorated with intricate golden ornaments."
+        ru = "Искусно изготовленный шлем с наносником, украшенный замысловатыми золотыми орнаментами."
+    }
+    // context: legend_helmet_horsetail_named.create.m.ArmorDescription
+    {
+        en = "Includes an expertly crafted nasal helm."
+        ru = "Включает искусно изготовленный шлем с наносником."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_italo_norman_helm.nut
+    // context: legend_helmet_italo_norman_helm.create.m.Name
+    {
+        en = "Italo Norman Helm"
+        ru = "Итало-норманнский шлем"
+    }
+    // context: legend_helmet_italo_norman_helm.create.m.Description
+    {
+        en = "A pointed conical helm with a large duck-bill shaped faceplate covering the front."
+        ru = "Остроконечный конический шлем с большой личиной в форме утиного клюва, закрывающей лицо."
+    }
+    // context: legend_helmet_italo_norman_helm.create.m.ArmorDescription
+    {
+        en = "Includes a conical helm with a duck-bill shaped faceplate."
+        ru = "Включает конический шлем с личиной в форме утиного клюва."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_italo_norman_helm_named.nut
+    // context: legend_helmet_italo_norman_helm_named.create.m.Description
+    {
+        en = "A well-built and lavishly decorated pointed conical helm with a large duck-bill shaped faceplate covering the front."
+        ru = "Добротно сделанный и богато украшенный остроконечный конический шлем с большой личиной в форме утиного клюва, закрывающей лицо."
+    }
+    // context: legend_helmet_italo_norman_helm_named.create.m.ArmorDescription
+    {
+        en = "Includes a well-built pointed conical helm with a duck-bill shaped faceplate."
+        ru = "Включает добротно сделанный остроконечный конический шлем с личиной в форме утиного клюва."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_kettle_hat.nut
+    // context: legend_helmet_kettle_hat.create.m.Name
+    {
+        en = "Kettle Hat"
+        ru = "Шлем-котелок"
+    }
+    // context: legend_helmet_kettle_hat.create.m.Description
+    {
+        en = "A simple metal helm with a wide, sloping brim and a pointy top."
+        ru = "Простой металлический шлем с широкими покатыми полями и острым верхом."
+    }
+    // context: legend_helmet_kettle_hat.create.m.ArmorDescription
+    {
+        en = "Includes a steel kettle hat."
+        ru = "Включает стальной шлем-котелок."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_kettle_helm.nut
+    // context: legend_helmet_kettle_helm.create.m.Name
+    {
+        en = "Kettle Helm"
+        ru = "Котелковый шлем"
+    }
+    // context: legend_helmet_kettle_helm.create.m.Description
+    {
+        en = "A metal helm with a broad rim, popular among the soldiers."
+        ru = "Металлический шлем с широкими полями, популярный среди солдат."
+    }
+    // context: legend_helmet_kettle_helm.create.m.ArmorDescription
+    {
+        en = "Includes a steel kettle helm."
+        ru = "Включает стальной котелковый шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_kettle_helm_high.nut
+    // context: legend_helmet_kettle_helm_high.create.m.Name
+    {
+        en = "Deep Kettle Helm"
+        ru = "Глубокий котелковый шлем"
+    }
+    // context: legend_helmet_kettle_helm_high.create.m.Description
+    {
+        en = "A tall metal helm with a broad rim."
+        ru = "Высокий металлический шлем с широкими полями."
+    }
+    // context: legend_helmet_kettle_helm_high.create.m.ArmorDescription
+    {
+        en = "Includes a tall kettle helm."
+        ru = "Включает высокий котелковый шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_kettle_helm_named.nut
+    // context: legend_helmet_kettle_helm_named.create.m.Description
+    {
+        en = "An exceptional kettle helm of unmatched quality. Adorned with golden decorative elements."
+        ru = "Исключительный котелковый шлем непревзойдённого качества. Украшен золотыми декоративными элементами."
+    }
+    // context: legend_helmet_kettle_helm_named.create.m.ArmorDescription
+    {
+        en = "Includes an exceptional kettle helm of unmatched quality."
+        ru = "Включает исключительный котелковый шлем непревзойдённого качества."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_kettle_helm_rusted.nut
+    // context: legend_helmet_kettle_helm_rusted.create.m.Name
+    {
+        en = "Rusted Kettle Helm"
+        ru = "Ржавый котелковый шлем"
+    }
+    // context: legend_helmet_kettle_helm_rusted.create.m.Description
+    {
+        en = "A low, broad-rimmed metal helm, rusted and dented."
+        ru = "Низкий металлический шлем с широкими полями, ржавый и помятый."
+    }
+    // context: legend_helmet_kettle_helm_rusted.create.m.ArmorDescription
+    {
+        en = "Includes a rusted steel kettle helm."
+        ru = "Включает ржавый стальной котелковый шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_nordic_helm.nut
+    // context: legend_helmet_nordic_helm.create.m.Name
+    {
+        en = "Nordic Helm"
+        ru = "Нордический шлем"
+    }
+    // context: legend_helmet_nordic_helm.create.m.Description
+    {
+        en = "A nordic helm guarding face and neck with additional metal plates."
+        ru = "Нордический шлем, защищающий лицо и шею дополнительными металлическими пластинами."
+    }
+    // context: legend_helmet_nordic_helm.create.m.ArmorDescription
+    {
+        en = "Includes a nordic helm."
+        ru = "Включает нордический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_nordic_helm_high.nut
+    // context: legend_helmet_nordic_helm_high.create.m.Name
+    {
+        en = "Hardened Nordic Helm"
+        ru = "Закалённый нордический шлем"
+    }
+    // context: legend_helmet_nordic_helm_high.create.m.Description
+    {
+        en = "A spectacularly well constructed and maintained nordic helm guarding face and neck with additional metal plates."
+        ru = "Исключительно хорошо изготовленный и ухоженный нордический шлем, защищающий лицо и шею дополнительными металлическими пластинами."
+    }
+    // context: legend_helmet_nordic_helm_high.create.m.ArmorDescription
+    {
+        en = "Includes a hardened nordic helm."
+        ru = "Включает закалённый нордический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_nordic_helm_low.nut
+    // context: legend_helmet_nordic_helm_low.create.m.Name
+    {
+        en = "Rusted Nordic Helm"
+        ru = "Ржавый нордический шлем"
+    }
+    // context: legend_helmet_nordic_helm_low.create.m.Description
+    {
+        en = "A poorly maintained nordic helm guarding face and neck with additional metal plates. It is rusted, dented, bent and will never be fully repaired."
+        ru = "Плохо ухоженный нордический шлем, защищающий лицо и шею дополнительными металлическими пластинами. Он ржавый, помятый, погнутый и уже никогда не будет полностью починен."
+    }
+    // context: legend_helmet_nordic_helm_low.create.m.ArmorDescription
+    {
+        en = "Includes a rusted nordic helm."
+        ru = "Включает ржавый нордический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_norman_helm.nut
+    // context: legend_helmet_norman_helm.create.m.Name
+    {
+        en = "Nasal Helm"
+        ru = "Шлем с наносником"
+    }
+    // context: legend_helmet_norman_helm.create.m.Description
+    {
+        en = "A light metal helm with a nose guard."
+        ru = "Лёгкий металлический шлем с наносником."
+    }
+    // context: legend_helmet_norman_helm.create.m.ArmorDescription
+    {
+        en = "Includes a light metal helm."
+        ru = "Включает лёгкий металлический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_norman_helm_named.nut
+    // context: legend_helmet_norman_helm_named.create.m.Description
+    {
+        en = "A conical helm of excellent quality with polished, golden elements that catch the light with a sharp, brilliant glint."
+        ru = "Конический шлем отличного качества с полированными золотыми элементами, ловящими свет острым, ярким блеском."
+    }
+    // context: legend_helmet_norman_helm_named.create.m.ArmorDescription
+    {
+        en = "Includes a conical helm of excellent quality with polished, golden elements."
+        ru = "Включает конический шлем отличного качества с полированными золотыми элементами."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_orc_behemoth_helmet.nut
+    // context: legend_helmet_orc_behemoth_helmet.create.m.Name
+    {
+        en = "Orc Behemoth Helm"
+        ru = "Шлем орка-бегемота"
+    }
+    // context: legend_helmet_orc_behemoth_helmet.create.m.Description
+    {
+        en = "The distinctive helm of an orc behemoth, adorned with huge, jutting tusks."
+        ru = "Характерный шлем орка-бегемота, украшенный огромными торчащими клыками."
+    }
+    // context: legend_helmet_orc_behemoth_helmet.create.m.ArmorDescription
+    {
+        en = "Includes an orc behemoth helm."
+        ru = "Включает шлем орка-бегемота."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_orc_double_helm.nut
+    // context: legend_helmet_orc_double_helm.create.m.Name
+    {
+        en = "Orc Looted Kettle Hat"
+        ru = "Трофейный орочий шлем-котелок"
+    }
+    // context: legend_helmet_orc_double_helm.create.m.Description
+    {
+        en = "A simplistic orc helm made from two kettle hats tied together and reinforced with chain mail."
+        ru = "Примитивный орочий шлем, сделанный из двух связанных вместе котелков и усиленный кольчугой."
+    }
+    // context: legend_helmet_orc_double_helm.create.m.ArmorDescription
+    {
+        en = "Includes an orc kettle hat."
+        ru = "Включает орочий шлем-котелок."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_orc_elite_double_helm.nut
+    // context: legend_helmet_orc_elite_double_helm.create.m.Name
+    {
+        en = "Orc Reinforced Looted Kettle Hat"
+        ru = "Усиленный трофейный орочий шлем-котелок"
+    }
+    // context: legend_helmet_orc_elite_double_helm.create.m.Description
+    {
+        en = "An orc helm made from two kettle hats tied together and reinforced with chain mail. Craftsmanship is exceptional for orc armor."
+        ru = "Орочий шлем, сделанный из двух связанных вместе котелков и усиленный кольчугой. Для орочьего доспеха работа исключительно качественная."
+    }
+    // context: legend_helmet_orc_elite_double_helm.create.m.ArmorDescription
+    {
+        en = "Includes a reinforced orc kettle hat."
+        ru = "Включает усиленный орочий шлем-котелок."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_orc_great_helm.nut
+    // context: legend_helmet_orc_great_helm.create.m.Name
+    {
+        en = "Orc Great Helm"
+        ru = "Орочий большой шлем"
+    }
+    // context: legend_helmet_orc_great_helm.create.m.Description
+    {
+        en = "The distinctive helm of an orc warlord, extremely heavy and severely limiting sight."
+        ru = "Характерный шлем орка-полководца, чрезвычайно тяжёлый и сильно ограничивающий обзор."
+    }
+    // context: legend_helmet_orc_great_helm.create.m.ArmorDescription
+    {
+        en = "Includes an orc great helm."
+        ru = "Включает орочий большой шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_orc_scale_helm.nut
+    // context: legend_helmet_orc_scale_helm.create.m.Name
+    {
+        en = "Orc Looted Scale Plate Helm"
+        ru = "Трофейный орочий чешуйчатый шлем"
+    }
+    // context: legend_helmet_orc_scale_helm.create.m.Description
+    {
+        en = "An orc helm made from looted heavy plated helms, patched and forged together."
+        ru = "Орочий шлем, сделанный из снятых с добычи тяжёлых пластинчатых шлемов, подлатанных и скованных вместе."
+    }
+    // context: legend_helmet_orc_scale_helm.create.m.ArmorDescription
+    {
+        en = "Includes an orc scale helm."
+        ru = "Включает орочий чешуйчатый шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_orc_strapped_helm.nut
+    // context: legend_helmet_orc_strapped_helm.create.m.Name
+    {
+        en = "Orc Looted Nasal Helm"
+        ru = "Трофейный орочий шлем с наносником"
+    }
+    // context: legend_helmet_orc_strapped_helm.create.m.Description
+    {
+        en = "An orc helm made of scavenged helm parts crudely lashed together."
+        ru = "Орочий шлем, собранный из найденных обломков шлемов и грубо связанный вместе."
+    }
+    // context: legend_helmet_orc_strapped_helm.create.m.ArmorDescription
+    {
+        en = "Includes an orc nasal helm."
+        ru = "Включает орочий шлем с наносником."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_rondel_helm.nut
+    // context: legend_helmet_rondel_helm.create.m.Name
+    {
+        en = "Rondel Helm"
+        ru = "Шлем с ронделями"
+    }
+    // context: legend_helmet_rondel_helm.create.m.Description
+    {
+        en = "A short skullcap with a pair of rondels affixed to the sides, providing extra protection to the wearer's head."
+        ru = "Невысокий черепник с парой ронделей по бокам, обеспечивающих дополнительную защиту головы владельца."
+    }
+    // context: legend_helmet_rondel_helm.create.m.ArmorDescription
+    {
+        en = "Includes a skullcap with protective side rondels."
+        ru = "Включает черепник с защитными ронделями по бокам."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_rotten_flat_top_face_mask.nut
+    // context: legend_helmet_rotten_flat_top_face_mask.create.m.Name
+    {
+        en = "Rotten Flat Top Face Mask"
+        ru = "Гнилой плосковерхий шлем с личиной"
+    }
+    // context: legend_helmet_rotten_flat_top_face_mask.create.m.Description
+    {
+        en = "A decayed flat-topped helm with a pitted faceplate, now little more than a crumbling shell of its former self."
+        ru = "Истлевший плосковерхий шлем с изрытой личиной — теперь от него осталась лишь осыпающаяся оболочка."
+    }
+    // context: legend_helmet_rotten_flat_top_face_mask.create.m.ArmorDescription
+    {
+        en = "Includes a decayed flat-topped helm."
+        ru = "Включает истлевший плосковерхий шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_rotten_great_helm.nut
+    // context: legend_helmet_rotten_great_helm.create.m.Name
+    {
+        en = "Rotten Great Helm"
+        ru = "Гнилой большой шлем"
+    }
+    // context: legend_helmet_rotten_great_helm.create.m.Description
+    {
+        en = "A heavy, cylindrical helm choked with rust and mold, marred by deep corrosion."
+        ru = "Тяжёлый цилиндрический шлем, изъеденный ржавчиной и плесенью, изуродованный глубокой коррозией."
+    }
+    // context: legend_helmet_rotten_great_helm.create.m.ArmorDescription
+    {
+        en = "Includes a decayed great helm."
+        ru = "Включает истлевший большой шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_rotten_great_helm_named.nut
+    // context: legend_helmet_rotten_great_helm_named.create.m.Description
+    {
+        en = "A heavy, cylindrical helm, which once belonged to a decorated knight. Incrusted with gold and precious gems, it betrays a craftsmanship which years of neglect could not diminish."
+        ru = "Тяжёлый цилиндрический шлем, некогда принадлежавший заслуженному рыцарю. Инкрустированный золотом и драгоценными камнями, он выдаёт мастерство, которого не смогли свести на нет годы запустения."
+    }
+    // context: legend_helmet_rotten_great_helm_named.create.m.ArmorDescription
+    {
+        en = "Includes a decayed, heavy, cylindrical helm of exquisite craftsmanship."
+        ru = "Включает истлевший тяжёлый цилиндрический шлем изысканной работы."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_sallet.nut
+    // context: legend_helmet_sallet.create.m.Name
+    {
+        en = "Sallet"
+        ru = "Салад"
+    }
+    // context: legend_helmet_sallet.create.m.Description
+    {
+        en = "A metal sallet helm with an extended neck guard, a design uncommon in these lands. Well crafted to offer maximum protection with minimum weight, and without impairing vision."
+        ru = "Металлический салад с удлинённым прикрытием шеи, необычный для этих земель. Хорошо изготовлен, чтобы давать максимальную защиту при минимальном весе и не ухудшать обзор."
+    }
+    // context: legend_helmet_sallet.create.m.ArmorDescription
+    {
+        en = "Includes a metal sallet."
+        ru = "Включает металлический салад."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_sallet_named.nut
+    // context: legend_helmet_sallet_named.create.m.Description
+    {
+        en = "A beautifully designed metal sallet helm with an extended neck guard, a design uncommon in these lands. Expertly crafted to offer maximum protection with minimum weight, and without impairing vision."
+        ru = "Металлический салад с удлинённым прикрытием шеи, прекрасно спроектированный и необычный для этих земель. Искусно изготовлен, чтобы давать максимальную защиту при минимальном весе и не ухудшать обзор."
+    }
+    // context: legend_helmet_sallet_named.create.m.ArmorDescription
+    {
+        en = "Includes a beautifully designed metal sallet."
+        ru = "Включает прекрасно спроектированный металлический салад."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_scale_helm.nut
+    // context: legend_helmet_scale_helm.create.m.Name
+    {
+        en = "Scale Skullcap"
+        ru = "Чешуйчатый черепник"
+    }
+    // context: legend_helmet_scale_helm.create.m.Description
+    {
+        en = "A skullcap composed of overlapping metal scales."
+        ru = "Черепник из налегающих друг на друга металлических чешуек."
+    }
+    // context: legend_helmet_scale_helm.create.m.ArmorDescription
+    {
+        en = "Includes a scale skullcap."
+        ru = "Включает чешуйчатый черепник."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_skin_helm.nut
+    // context: legend_helmet_skin_helm.create.m.Name
+    {
+        en = "Glimpse of Davkul"
+        ru = "Проблеск Давкула"
+    }
+    // context: legend_helmet_skin_helm.create.m.Description
+    {
+        en = "The Glimpse of Davkul is a gift bestowed upon man by ancient and dark powers, a helm merged with human skin and bones through the most unspeakable of rituals. A glimpse of a future where man shall become one with creations from a realm beyond. It shall never break, but instead keep regrowing its scarred skin on the spot."
+        ru = "Проблеск Давкула — дар, ниспосланный человеку древними и тёмными силами, шлем, сращённый с человеческой кожей и костями в ходе самого омерзительного из ритуалов. Проблеск будущего, где человек станет единым с порождениями из-за пределов этого мира. Он никогда не сломается, но вместо этого будет вновь отращивать свою израненную кожу прямо на месте."
+    }
+    // context: legend_helmet_skin_helm.create.m.ArmorDescription
+    {
+        en = "Includes the Glimpse of Davkul."
+        ru = "Включает Проблеск Давкула."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_cap_smooth.nut
+    // context: legend_helmet_southern_cap_smooth.create.m.Name
+    {
+        en = "Southern Smooth Cap"
+        ru = "Южная гладкая шапка"
+    }
+    // context: legend_helmet_southern_cap_smooth.create.m.Description
+    {
+        en = "An unadorned metal cap with smooth texture, common in the southern desert cities."
+        ru = "Неукрашенная металлическая шапка с гладкой поверхностью, распространённая в южных пустынных городах."
+    }
+    // context: legend_helmet_southern_cap_smooth.create.m.ArmorDescription
+    {
+        en = "Includes a smooth metal cap."
+        ru = "Включает гладкую металлическую шапку."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_cap_spiked.nut
+    // context: legend_helmet_southern_cap_spiked.create.m.Name
+    {
+        en = "Southern Spiked Cap"
+        ru = "Южная шипастая шапка"
+    }
+    // context: legend_helmet_southern_cap_spiked.create.m.Description
+    {
+        en = "A metal skull cap topped with a fashionable spike."
+        ru = "Металлический черепник, увенчанный модным шипом."
+    }
+    // context: legend_helmet_southern_cap_spiked.create.m.ArmorDescription
+    {
+        en = "Includes a spiked metal cap."
+        ru = "Включает шипастую металлическую шапку."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_conic_helm.nut
+    // context: legend_helmet_southern_conic_helm.create.m.Name
+    {
+        en = "Southern Conical Helm"
+        ru = "Южный конический шлем"
+    }
+    // context: legend_helmet_southern_conic_helm.create.m.Description
+    {
+        en = "A sturdy metal helm with a spiked conical crown and a reinforced nasal guard."
+        ru = "Прочный металлический шлем с шипастой конической тульей и усиленным наносником."
+    }
+    // context: legend_helmet_southern_conic_helm.create.m.ArmorDescription
+    {
+        en = "Includes a spiked conical helm."
+        ru = "Включает шипастый конический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_conic_named.nut
+    // context: legend_helmet_southern_conic_named.create.m.Description
+    {
+        en = "A masterwork metal helm with a spiked conical crown and a reinforced nasal guard, crested by twin feathers. Light yet sturdy."
+        ru = "Шедевральный металлический шлем с шипастой конической тульей и усиленным наносником, увенчанный парой перьев. Лёгкий, но прочный."
+    }
+    // context: legend_helmet_southern_conic_named.create.m.ArmorDescription
+    {
+        en = "Includes a masterwork spiked conical helm."
+        ru = "Включает шедевральный шипастый конический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_gladiator_helm_crested.nut
+    // context: legend_helmet_southern_gladiator_helm_crested.create.m.Name
+    {
+        en = "Crested Gladiator Helm"
+        ru = "Хохлатый шлем гладиатора"
+    }
+    // context: legend_helmet_southern_gladiator_helm_crested.create.m.Description
+    {
+        en = "An impressive metal helm crested by a vibrant plume, meant to intimidate the opponents of celebrated pit fighters of the southern city states."
+        ru = "Внушительный металлический шлем с ярким плюмажем, призванный устрашать противников прославленных бойцов арены южных городов-государств."
+    }
+    // context: legend_helmet_southern_gladiator_helm_crested.create.m.ArmorDescription
+    {
+        en = "Includes a metal helm with a vibrant plume."
+        ru = "Включает металлический шлем с ярким плюмажем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_gladiator_helm_masked.nut
+    // context: legend_helmet_southern_gladiator_helm_masked.create.m.Name
+    {
+        en = "Masked Gladiator Helm"
+        ru = "Шлем гладиатора с маской"
+    }
+    // context: legend_helmet_southern_gladiator_helm_masked.create.m.Description
+    {
+        en = "An impressive metal helm with a stoic face mask, crested by twin feathers, meant to intimidate the opponents of celebrated pit fighters of the southern city states."
+        ru = "Внушительный металлический шлем с бесстрастной маской и парой перьев на гребне, призванный устрашать противников прославленных бойцов арены южных городов-государств."
+    }
+    // context: legend_helmet_southern_gladiator_helm_masked.create.m.ArmorDescription
+    {
+        en = "Includes a metal helm with a stoic face mask and a twin feather crest."
+        ru = "Включает металлический шлем с бесстрастной маской и гребнем из двух перьев."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_gladiator_helm_split.nut
+    // context: legend_helmet_southern_gladiator_helm_split.create.m.Name
+    {
+        en = "Split Gladiator Helm"
+        ru = "Разрезной шлем гладиатора"
+    }
+    // context: legend_helmet_southern_gladiator_helm_split.create.m.Description
+    {
+        en = "An impressive metal helm featuring an ornate crest and a heavy lattice faceplate, meant to intimidate the opponents of celebrated pit fighters of the southern city states."
+        ru = "Внушительный металлический шлем с замысловатым гребнем и тяжёлой решётчатой личиной, призванный устрашать противников прославленных бойцов арены южных городов-государств."
+    }
+    // context: legend_helmet_southern_gladiator_helm_split.create.m.ArmorDescription
+    {
+        en = "Includes a metal helm with an ornate crest and a heavy lattice faceplate."
+        ru = "Включает металлический шлем с замысловатым гребнем и тяжёлой решётчатой личиной."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_helmet_nasal.nut
+    // context: legend_helmet_southern_helmet_nasal.create.m.Name
+    {
+        en = "Heavy Lamellar Helm"
+        ru = "Тяжёлый ламеллярный шлем"
+    }
+    // context: legend_helmet_southern_helmet_nasal.create.m.Description
+    {
+        en = "A heavy helm made from overlapping metal plates, featuring an ornate nasal guard."
+        ru = "Тяжёлый шлем из налегающих друг на друга металлических пластин с замысловатым наносником."
+    }
+    // context: legend_helmet_southern_helmet_nasal.create.m.ArmorDescription
+    {
+        en = "Includes a heavy lamellar helm."
+        ru = "Включает тяжёлый ламеллярный шлем."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_leather_helm.nut
+    // context: legend_helmet_southern_leather_helm.create.m.Name
+    {
+        en = "Leather Helm"
+        ru = "Кожаный шлем"
+    }
+    // context: legend_helmet_southern_leather_helm.create.m.Description
+    {
+        en = "A traditional southern leather helm. Light and providing decent protection from the sun."
+        ru = "Традиционный южный кожаный шлем. Лёгкий и даёт неплохую защиту от солнца."
+    }
+    // context: legend_helmet_southern_leather_helm.create.m.ArmorDescription
+    {
+        en = "Includes a leather helm of southern make."
+        ru = "Включает кожаный шлем южной работы."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_peaked_helm.nut
+    // context: legend_helmet_southern_peaked_helm.create.m.Name
+    {
+        en = "Southern Peaked Helm"
+        ru = "Южный островерхий шлем"
+    }
+    // context: legend_helmet_southern_peaked_helm.create.m.Description
+    {
+        en = "A sturdy metal helm with a heavy skullcap featuring a high pointed crown of southern design."
+        ru = "Прочный металлический шлем с тяжёлым черепником и высокой остроконечной тульей южной работы."
+    }
+    // context: legend_helmet_southern_peaked_helm.create.m.ArmorDescription
+    {
+        en = "Includes a peaked helm of southern design."
+        ru = "Включает островерхий шлем южной работы."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_peaked_nasal_helm.nut
+    // context: legend_helmet_southern_peaked_nasal_helm.create.m.Name
+    {
+        en = "Turban Helm"
+        ru = "Шлем-тюрбан"
+    }
+    // context: legend_helmet_southern_peaked_nasal_helm.create.m.Description
+    {
+        en = "A full helm crafted from overlapping long metal splints in the shape of a traditional southern head wrap."
+        ru = "Закрытый шлем из налегающих длинных металлических пластин в форме традиционной южной чалмы."
+    }
+    // context: legend_helmet_southern_peaked_nasal_helm.create.m.ArmorDescription
+    {
+        en = "Includes a southern full helm with a nose guard."
+        ru = "Включает южный закрытый шлем с наносником."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_southern_studded_leather_helm.nut
+    // context: legend_helmet_southern_studded_leather_helm.create.m.Name
+    {
+        en = "Nomad Leather Cap"
+        ru = "Кожаная шапка кочевника"
+    }
+    // context: legend_helmet_southern_studded_leather_helm.create.m.Description
+    {
+        en = "A southern leather helm reinforced with metal studs without sacrificing flexibility."
+        ru = "Южный кожаный шлем, усиленный металлическими заклёпками без потери гибкости."
+    }
+    // context: legend_helmet_southern_studded_leather_helm.create.m.ArmorDescription
+    {
+        en = "Includes a studded southern leather helm."
+        ru = "Включает южный кожаный шлем с заклёпками."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_stag_helm.nut
+    // context: legend_helmet_stag_helm.create.m.Description
+    {
+        en = "The helm of a noble house champion bearing the towering antlers of a great stag, of unparalleled craftsmanship, yet quite unwieldy."
+        ru = "Шлем чемпиона знатного дома с огромными рогами великого оленя, непревзойдённой работы, но весьма громоздкий."
+    }
+    // context: legend_helmet_stag_helm.create.m.ArmorDescription
+    {
+        en = "Includes a helm with the horns of a great stag."
+        ru = "Включает шлем с рогами великого оленя."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_swan_helm.nut
+    // context: legend_helmet_swan_helm.create.m.Description
+    {
+        en = "The helm of a noble house champion bearing the elegant wings of a swan, beautifully designed, yet quite impractical."
+        ru = "Шлем чемпиона знатного дома с изящными крыльями лебедя, прекрасно спроектированный, но довольно непрактичный."
+    }
+    // context: legend_helmet_swan_helm.create.m.ArmorDescription
+    {
+        en = "Includes a helm adorned with the likeness of a swan."
+        ru = "Включает шлем, украшенный изображением лебедя."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_tailed_conic.nut
+    // context: legend_helmet_tailed_conic.create.m.Description
+    {
+        en = "A hardened nasal helm with a cloth band and a tail."
+        ru = "Закалённый шлем с наносником, тканевой повязкой и хвостом."
+    }
+    // context: legend_helmet_tailed_conic.create.m.ArmorDescription
+    {
+        en = "Includes a nasal helm with a tail."
+        ru = "Включает шлем с наносником и хвостом."
+    }
+    // FILE: scripts\items\legend_helmets\helm\legend_helmet_viking_helm.nut
+    // context: legend_helmet_viking_helm.create.m.Name
+    {
+        en = "Viking Helm"
+        ru = "Шлем викинга"
+    }
+    // context: legend_helmet_viking_helm.create.m.Description
+    {
+        en = "A nordic helm with a metal face mask and cheek guards."
+        ru = "Нордический шлем с металлической личиной и нащёчниками."
+    }
+    // context: legend_helmet_viking_helm.create.m.ArmorDescription
+    {
+        en = "Includes a nordic metal helm."
+        ru = "Включает нордический металлический шлем."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_aventail.nut
+    // context: legend_helmet_aventail.create.m.Name
+    {
+        en = "Aventail"
+        ru = "Бармица"
+    }
+    // context: legend_helmet_aventail.create.m.Description
+    {
+        en = "A mail aventail that extends from below the eyeline to cover the neck and lower face."
+        ru = "Кольчужная бармица, спускающаяся от линии глаз и прикрывающая шею и нижнюю часть лица."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_aventail_named.nut
+    // context: legend_helmet_aventail_named.create.m.Description
+    {
+        en = "Truly fit for a knight, this mail aventail is made from the highest quality materials and boasts precious decorations and ornaments."
+        ru = "Поистине достойная рыцаря, эта кольчужная бармица изготовлена из материалов высшего качества и щеголяет драгоценными украшениями и орнаментами."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_barb_chain_scarf.nut
+    // context: legend_helmet_barb_chain_scarf.create.m.Name
+    {
+        en = "Rusted Aventail"
+        ru = "Ржавая бармица"
+    }
+    // context: legend_helmet_barb_chain_scarf.create.m.Description
+    {
+        en = "A worn chain mail neck guard. The links are thick but neglected, covered in a layer of deep rust."
+        ru = "Потёртая защита шеи из кольчуги. Звенья толстые, но запущенные и покрыты слоем глубокой ржавчины."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_barb_leather_cap.nut
+    // context: legend_helmet_barb_leather_cap.create.m.Name
+    {
+        en = "Patched Leather Cap"
+        ru = "Латаная кожаная шапка"
+    }
+    // context: legend_helmet_barb_leather_cap.create.m.Description
+    {
+        en = "A crude cap made from overlapping scraps of leather stitched together with thick twine to provide basic, rigid protection for the crown of the head."
+        ru = "Грубая шапка из налегающих друг на друга обрезков кожи, сшитых толстой бечевой, чтобы дать простую, жёсткую защиту макушке."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_barb_open_chain.nut
+    // context: legend_helmet_barb_open_chain.create.m.Name
+    {
+        en = "Rusted Open Chain"
+        ru = "Ржавая открытая кольчуга"
+    }
+    // context: legend_helmet_barb_open_chain.create.m.Description
+    {
+        en = "A worn chain mail head covering. The links are thick but neglected, covered in a layer of deep rust."
+        ru = "Потёртый кольчужный головной покров. Звенья толстые, но запущенные и покрыты слоем глубокой ржавчины."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_beak_hood.nut
+    // context: legend_helmet_beak_hood.create.m.Name
+    {
+        en = "Beaked Hood"
+        ru = "Капюшон с клювом"
+    }
+    // context: legend_helmet_beak_hood.create.m.Description
+    {
+        en = "A thick leather hood with a distinctive, bird-like mask. The beak acts as a ventilator, containing sweet-smelling herbs to ward away sickness and disease. Counts as a cultist item."
+        ru = "Плотный кожаный капюшон с приметной маской в форме птичьей головы. Клюв служит дыхателем, содержащим душистые травы для защиты от хворей и болезней. Считается предметом культиста."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_bronze_chain.nut
+    // context: legend_helmet_bronze_chain.create.m.Name
+    {
+        en = "Bronze Chain"
+        ru = "Бронзовая кольчуга"
+    }
+    // context: legend_helmet_bronze_chain.create.m.Description
+    {
+        en = "A hood made of interlocking bronze rings. Very heavy, but offers excellent protection."
+        ru = "Капюшон из сцепленных бронзовых колец. Очень тяжёлый, но даёт превосходную защиту."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_chain_hood.nut
+    // context: legend_helmet_chain_hood.create.m.Name
+    {
+        en = "Mail Coif"
+        ru = "Кольчужный капюшон"
+    }
+    // context: legend_helmet_chain_hood.create.m.Description
+    {
+        en = "A sturdy mail hood, lined with leather for comfort."
+        ru = "Прочный кольчужный капюшон на кожаной подкладке для удобства."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_chain_hood_full.nut
+    // context: legend_helmet_chain_hood_full.create.m.Name
+    {
+        en = "Full Mail Coif"
+        ru = "Полный кольчужный капюшон"
+    }
+    // context: legend_helmet_chain_hood_full.create.m.Description
+    {
+        en = "A full mail hood with an integrated neck guard."
+        ru = "Полный кольчужный капюшон со встроенной защитой шеи."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_chain_hood_full_named.nut
+    // context: legend_helmet_chain_hood_full_named.create.m.Description
+    {
+        en = "Truly fit for a knight, this mail coif is made from the highest quality materials and boasts precious decorations and ornaments."
+        ru = "Поистине достойный рыцаря, этот кольчужный капюшон изготовлен из материалов высшего качества и щеголяет драгоценными украшениями и орнаментами."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_chain_hood_masked.nut
+    // context: legend_helmet_chain_hood_masked.create.m.Name
+    {
+        en = "Masked Chain Mail Hood"
+        ru = "Кольчужный капюшон с маской"
+    }
+    // context: legend_helmet_chain_hood_masked.create.m.Description
+    {
+        en = "A hood made of chain mail with a leather brim and a cloth mask. Keeps the wearer's face obstructed while being surprisingly comfortable to wear."
+        ru = "Капюшон из кольчуги с кожаными краями и тканевой маской. Скрывает лицо владельца и при этом на удивление удобен в ношении."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_cloth_bandana.nut
+    // context: legend_helmet_cloth_bandana.create.m.Name
+    {
+        en = "Headscarf"
+        ru = "Головной платок"
+    }
+    // context: legend_helmet_cloth_bandana.create.m.Description
+    {
+        en = "A light cloth wrap for the head. A practical choice for shielding oneself from the sun and dust."
+        ru = "Лёгкая тканевая повязка на голову. Практичный выбор для защиты от солнца и пыли."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_cloth_cap.nut
+    // context: legend_helmet_cloth_cap.create.m.Name
+    {
+        en = "Cloth Cap"
+        ru = "Тканевая шапка"
+    }
+    // context: legend_helmet_cloth_cap.create.m.Description
+    {
+        en = "A simple piece of cloth covering the top of the head."
+        ru = "Простой кусок ткани, покрывающий макушку."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_cloth_scarf.nut
+    // context: legend_helmet_cloth_scarf.create.m.Name
+    {
+        en = "Cloth Scarf"
+        ru = "Тканевый шарф"
+    }
+    // context: legend_helmet_cloth_scarf.create.m.Description
+    {
+        en = "A simple cloth wrap for the neck, favored by those who prefer to pass through unnoticed."
+        ru = "Простая тканевая повязка на шею, которую предпочитают те, кто любит проходить незамеченными."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_demon_alp_hood.nut
+    // context: legend_helmet_demon_alp_hood.create.m.Name
+    {
+        en = "Demon Alp Hood"
+        ru = "Капюшон демона-альпа"
+    }
+    // context: legend_helmet_demon_alp_hood.create.m.Description
+    {
+        en = "A hood stitched from the skin of a demon that hunts in the night."
+        ru = "Капюшон, сшитый из кожи демона, охотящегося по ночам."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_diviner_wraps.nut
+    // context: legend_helmet_diviner_wraps.create.m.Name
+    {
+        en = "Diviner's Wraps"
+        ru = "Повязки прорицателя"
+    }
+    // context: legend_helmet_diviner_wraps.create.m.Description
+    {
+        en = "The headwear of The Diviner, despite not having any way to see through the fabric, once it sits on your face you can see through it as if it was never there at all."
+        ru = "Головной убор Прорицателя: хотя сквозь ткань ничто не просвечивает, стоит ему лечь на лицо, как вы видите сквозь него, словно его там никогда не было."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_enclave_bevor.nut
+    // context: legend_helmet_enclave_bevor.create.m.Name
+    {
+        en = "Bevor"
+        ru = "Бувигер"
+    }
+    // context: legend_helmet_enclave_bevor.create.m.Description
+    {
+        en = "A rigid plate of shaped steel designed to guard the neck and the lower face."
+        ru = "Жёсткая пластина из формованной стали, предназначенная для защиты шеи и нижней части лица."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_full_mask.nut
+    // context: legend_helmet_full_mask.create.m.Name
+    {
+        en = "Full Cloth Mask"
+        ru = "Полная тканевая маска"
+    }
+    // context: legend_helmet_full_mask.create.m.Description
+    {
+        en = "An ominous mask of thin, tightly wrapped cloth. It helps the wearer insulate themselves from the foul stench of decay and the humors of the dead and the diseased."
+        ru = "Зловещая маска из тонкой, плотно намотанной ткани. Она помогает носителю оградиться от зловонного запаха тлена и испарений, исходящих от мёртвых и больных."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_goblin_scarf.nut
+    // context: legend_helmet_goblin_scarf.create.m.Name
+    {
+        en = "Goblin Scarf"
+        ru = "Гоблинский шарф"
+    }
+    // context: legend_helmet_goblin_scarf.create.m.Description
+    {
+        en = "A tattered, foul-smelling scrap of cloth that offers little more than a bit of warmth."
+        ru = "Истрёпанный, дурно пахнущий лоскут ткани, дающий разве что немного тепла."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_leather_cap.nut
+    // context: legend_helmet_leather_cap.create.m.Name
+    {
+        en = "Leather Cap"
+        ru = "Кожаная шапка"
+    }
+    // context: legend_helmet_leather_cap.create.m.Description
+    {
+        en = "A sturdy leather cap that fits tightly over the head. It offers basic coverage but leaves the ears and neck exposed."
+        ru = "Прочная кожаная шапка, плотно сидящая на голове. Даёт базовую защиту, но оставляет уши и шею открытыми."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_leather_hood.nut
+    // context: legend_helmet_leather_hood.create.m.Name
+    {
+        en = "Leather Hood"
+        ru = "Кожаный капюшон"
+    }
+    // context: legend_helmet_leather_hood.create.m.Description
+    {
+        en = "A sturdy hood made of thick leather, padded for extra protection. Counts as a cultist item."
+        ru = "Прочный капюшон из толстой кожи с подкладкой для дополнительной защиты. Считается предметом культиста."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_mail_coif.nut
+    // context: legend_helmet_mail_coif.create.m.Name
+    {
+        en = "Heavy Mail Coif"
+        ru = "Тяжёлый кольчужный капюшон"
+    }
+    // context: legend_helmet_mail_coif.create.m.Description
+    {
+        en = "A heavy mail hood. It features extra leather layering to help prevent chafing."
+        ru = "Тяжёлый кольчужный капюшон. Дополнительные кожаные слои помогают предотвратить натирание."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_mountain_hood.nut
+    // context: legend_helmet_mountain_hood.create.m.Name
+    {
+        en = "Mountain Hood"
+        ru = "Горный капюшон"
+    }
+    // context: legend_helmet_mountain_hood.create.m.Description
+    {
+        en = "A hood cut from the hide and jaw of a rock unhold."
+        ru = "Капюшон, вырезанный из шкуры и челюсти каменного тролля."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_open_chain_hood.nut
+    // context: legend_helmet_open_chain_hood.create.m.Name
+    {
+        en = "Chain Mail Hood"
+        ru = "Кольчужный капюшон"
+    }
+    // context: legend_helmet_open_chain_hood.create.m.Description
+    {
+        en = "A hood made of chain mail with a leather brim. Offers good protection and while leaving the face unobstructed."
+        ru = "Капюшон из кольчуги с кожаным козырьком. Даёт хорошую защиту и при этом оставляет лицо открытым."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_padded_cap.nut
+    // context: legend_helmet_padded_cap.create.m.Name
+    {
+        en = "Aketon Cap"
+        ru = "Акетонный колпак"
+    }
+    // context: legend_helmet_padded_cap.create.m.Description
+    {
+        en = "A light cap of quilted linen, providing a layer of padding for the head."
+        ru = "Лёгкий колпак из стёганого льна, обеспечивающий слой подкладки для головы."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_padded_hood.nut
+    // context: legend_helmet_padded_hood.create.m.Name
+    {
+        en = "Full Aketon Cap"
+        ru = "Полный акетонный колпак"
+    }
+    // context: legend_helmet_padded_hood.create.m.Description
+    {
+        en = "A light cap of quilted linen, providing a layer of padding for the head and the neck."
+        ru = "Лёгкий колпак из стёганого льна, обеспечивающий слой подкладки для головы и шеи."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_patched_hood.nut
+    // context: legend_helmet_patched_hood.create.m.Name
+    {
+        en = "Patched Hood"
+        ru = "Латаный капюшон"
+    }
+    // context: legend_helmet_patched_hood.create.m.Description
+    {
+        en = "A coarse hood held together by crude, heavy stitching. The garments of a man with little to his name but the will to keep moving forward."
+        ru = "Грубый капюшон, сшитый большими неаккуратными стежками. Одежда человека, у которого нет почти ничего, кроме желания идти вперёд."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_rotten_chain_scarf.nut
+    // context: legend_helmet_rotten_chain_scarf.create.m.Name
+    {
+        en = "Rotten Aventail"
+        ru = "Гнилая бармица"
+    }
+    // context: legend_helmet_rotten_chain_scarf.create.m.Description
+    {
+        en = "A decaying chain mail neck guard. The metal is brittle and structurally compromised by deep corrosion."
+        ru = "Истлевающий кольчужный шейный щиток. Металл хрупок, а его структура серьёзно разрушена глубокой коррозией."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_rusty_chain_hood.nut
+    // context: legend_helmet_rusty_chain_hood.create.m.Name
+    {
+        en = "Rusty Mail Coif"
+        ru = "Ржавый кольчужный капюшон"
+    }
+    // context: legend_helmet_rusty_chain_hood.create.m.Description
+    {
+        en = "A mail hood covered in a layer of rust. Offers good protection, but leaves horrible stains."
+        ru = "Кольчужный капюшон, покрытый слоем ржавчины. Даёт хорошую защиту, но оставляет ужасные пятна."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_simple_hood.nut
+    // context: legend_helmet_simple_hood.create.m.Name
+    {
+        en = "Simple Hood"
+        ru = "Простой капюшон"
+    }
+    // context: legend_helmet_simple_hood.create.m.Description
+    {
+        en = "A plain cloth hood offering a modicum of protection against the elements and light blows alike."
+        ru = "Простой тканевый капюшон, дающий хоть какую-то защиту и от непогоды, и от лёгких ударов."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_southern_cap.nut
+    // context: legend_helmet_southern_cap.create.m.Name
+    {
+        en = "Southern Cap"
+        ru = "Южный колпак"
+    }
+    // context: legend_helmet_southern_cap.create.m.Description
+    {
+        en = "A thin cap of rough fabric. Provides some reprieve from the sun."
+        ru = "Тонкий колпак из грубой ткани. Даёт некоторую защиту от солнца."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_southern_chain_hood.nut
+    // context: legend_helmet_southern_chain_hood.create.m.Name
+    {
+        en = "Southern Mail Hood"
+        ru = "Южный кольчужный капюшон"
+    }
+    // context: legend_helmet_southern_chain_hood.create.m.Description
+    {
+        en = "A mail hood of southern design with a reinforced circular face opening."
+        ru = "Кольчужный капюшон южного образца с усиленным круглым вырезом для лица."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_southern_headband_coin.nut
+    // context: legend_helmet_southern_headband_coin.create.m.Name
+    {
+        en = "Southern Coin Headband"
+        ru = "Южный обруч с монетами"
+    }
+    // context: legend_helmet_southern_headband_coin.create.m.Description
+    {
+        en = "A thin headband decorated with small jingling coins. Typically worn by entertainers, designed to catch the light and the ear of onlookers."
+        ru = "Тонкий обруч, украшенный маленькими звенящими монетами. Обычно его носят артисты; он призван ловить свет и привлекать внимание зевак."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_southern_niqaab.nut
+    // context: legend_helmet_southern_niqaab.create.m.Name
+    {
+        en = "Niqaab"
+        ru = "Никаб"
+    }
+    // context: legend_helmet_southern_niqaab.create.m.Description
+    {
+        en = "A full cloth head and face wrap that conceals the wearer's features entirely, leaving only a narrow opening for the eyes."
+        ru = "Тканевый убор, полностью закрывающий голову и лицо и скрывающий черты носителя, с узкой прорезью для глаз."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_southern_open_chain_hood.nut
+    // context: legend_helmet_southern_open_chain_hood.create.m.Name
+    {
+        en = "Southern Chain Mail Hood"
+        ru = "Южный кольчужный капюшон"
+    }
+    // context: legend_helmet_southern_open_chain_hood.create.m.Description
+    {
+        en = "A hood made of chain mail of southern design. Offers good protection and while leaving the face unobstructed."
+        ru = "Капюшон из кольчуги южного образца. Даёт хорошую защиту и при этом оставляет лицо открытым."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_southern_open_hood.nut
+    // context: legend_helmet_southern_open_hood.create.m.Name
+    {
+        en = "Southern Hood"
+        ru = "Южный капюшон"
+    }
+    // context: legend_helmet_southern_open_hood.create.m.Description
+    {
+        en = "A southern hood made of cloth that wraps around the head leaving the face unobstructed."
+        ru = "Южный тканевый капюшон, облегающий голову и оставляющий лицо открытым."
+    }
+    // FILE: scripts\items\legend_helmets\hood\legend_helmet_southern_turban_light_hood.nut
+    // context: legend_helmet_southern_turban_light_hood.create.m.Name
+    {
+        en = "Southern Light Hood"
+        ru = "Лёгкий южный капюшон"
+    }
+    // context: legend_helmet_southern_turban_light_hood.create.m.Description
+    {
+        en = "A head covering made of wrapped cloth layers. Its thick folds help insulate the head against heat and dust."
+        ru = "Головной убор из нескольких слоёв обёрнутой ткани. Его плотные складки помогают защитить голову от жары и пыли."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_ancient_beard_mask.nut
+    // context: legend_helmet_ancient_beard_mask.create.m.Name
+    {
+        en = "Ancient Bearded Mask"
+        ru = "Древняя бородатая маска"
+    }
+    // context: legend_helmet_ancient_beard_mask.create.m.Description
+    {
+        en = "A heavy, weathered faceplate depicting a stern, bearded visage from another time."
+        ru = "Тяжёлая, потрёпанная временем личина, изображающая суровый бородатый лик из другой эпохи."
+    }
+    // context: legend_helmet_ancient_beard_mask.create.m.ArmorDescription
+    {
+        en = "Includes a heavy, weathered faceplate."
+        ru = "Включает тяжёлую, потрёпанную временем личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_ancient_crown.nut
+    // context: legend_helmet_ancient_crown.create.m.Name
+    {
+        en = "Ancient Diadem"
+        ru = "Древняя диадема"
+    }
+    // context: legend_helmet_ancient_crown.create.m.Description
+    {
+        en = "An ancient crown from ages past."
+        ru = "Древняя корона из давно минувших времён."
+    }
+    // context: legend_helmet_ancient_crown.create.m.ArmorDescription
+    {
+        en = "Includes an ancient crown."
+        ru = "Включает древнюю корону."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_ancient_lion_mask.nut
+    // context: legend_helmet_ancient_lion_mask.create.m.Name
+    {
+        en = "Ancient Lion Mask"
+        ru = "Древняя львиная маска"
+    }
+    // context: legend_helmet_ancient_lion_mask.create.m.Description
+    {
+        en = "An dilapidated helm featuring a noble lion crest, worn by the elite guardians of a forgotten empire."
+        ru = "Обветшалый шлем с гребнем в виде благородного льва, который носили элитные стражи забытой империи."
+    }
+    // context: legend_helmet_ancient_lion_mask.create.m.ArmorDescription
+    {
+        en = "Includes a dilapidated helm with a noble lion crest."
+        ru = "Включает обветшалый шлем с гребнем в виде благородного льва."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_ancient_mask.nut
+    // context: legend_helmet_ancient_mask.create.m.Name
+    {
+        en = "Ancient Mask"
+        ru = "Древняя маска"
+    }
+    // context: legend_helmet_ancient_mask.create.m.Description
+    {
+        en = "A haunting, weathered faceplate featuring a hollow, open-mouthed expression typical of the funerary masks of the ancients."
+        ru = "Жуткая, потрёпанная временем личина с пустым выражением и открытым ртом, типичными для погребальных масок древних."
+    }
+    // context: legend_helmet_ancient_mask.create.m.ArmorDescription
+    {
+        en = "Includes a weathered faceplate."
+        ru = "Включает потрёпанную временем личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_barb_hood_leather.nut
+    // context: legend_helmet_barb_hood_leather.create.m.Name
+    {
+        en = "Barbarian Leather Hood"
+        ru = "Варварский кожаный капюшон"
+    }
+    // context: legend_helmet_barb_hood_leather.create.m.Description
+    {
+        en = "The crude padded leather hood of a barbarian, it is heavy and surprisingly protective. Counts as a cultist item."
+        ru = "Грубый кожаный капюшон варвара с подкладкой: тяжёлый, но на удивление хорошо защищает. Считается предметом культиста."
+    }
+    // context: legend_helmet_barb_hood_leather.create.m.ArmorDescription
+    {
+        en = "Includes a crude leather hood."
+        ru = "Включает грубый кожаный капюшон."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_bascinet_visor_named.nut
+    // context: legend_helmet_bascinet_visor_named.create.m.Description
+    {
+        en = "A gilded visor with a pointed snout and plenty of holes to breathe through, providing great protection for a knight of high standing."
+        ru = "Позолоченное забрало с заострённым рыльцем и множеством отверстий для дыхания, дающее отличную защиту знатному рыцарю."
+    }
+    // context: legend_helmet_bascinet_visor_named.create.m.ArmorDescription
+    {
+        en = "Includes a gilded hounskull faceplate."
+        ru = "Включает позолоченную личину с рыльцем."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_chain_attachment.nut
+    // context: legend_helmet_chain_attachment.create.m.Name
+    {
+        en = "Chain Attachment"
+        ru = "Кольчужная завеса"
+    }
+    // context: legend_helmet_chain_attachment.create.m.Description
+    {
+        en = "A curtain of mail designed to be hanged over the mouth."
+        ru = "Кольчужная завеса, которую навешивают поверх рта."
+    }
+    // context: legend_helmet_chain_attachment.create.m.ArmorDescription
+    {
+        en = "Includes a mail mouth protector."
+        ru = "Включает кольчужную защиту рта."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_cult_hood.nut
+    // context: legend_helmet_cult_hood.create.m.Name
+    {
+        en = "Cult Leather Hood"
+        ru = "Кожаный капюшон культиста"
+    }
+    // context: legend_helmet_cult_hood.create.m.Description
+    {
+        en = "A rough leather hood commonly used in cultist ceremonies. Counts as a cultist item."
+        ru = "Грубый кожаный капюшон, который обычно используют в обрядах культистов. Считается предметом культиста."
+    }
+    // context: legend_helmet_cult_hood.create.m.ArmorDescription
+    {
+        en = "Includes a rough leather hood."
+        ru = "Включает грубый кожаный капюшон."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_demon_alp_mask.nut
+    // context: legend_helmet_demon_alp_mask.create.m.Name
+    {
+        en = "Demon Alp Mask"
+        ru = "Маска демона-альпа"
+    }
+    // context: legend_helmet_demon_alp_mask.create.m.Description
+    {
+        en = "A mask made from the grinning face of a demon that hunts in the night."
+        ru = "Маска, изготовленная из ухмыляющейся морды демона, охотящегося по ночам."
+    }
+    // context: legend_helmet_demon_alp_mask.create.m.ArmorDescription
+    {
+        en = "Includes a grinning demon mask."
+        ru = "Включает ухмыляющуюся маску демона."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_enclave_armet_visor.nut
+    // context: legend_helmet_enclave_armet_visor.create.m.Name
+    {
+        en = "Armet Visor"
+        ru = "Забрало армета"
+    }
+    // context: legend_helmet_enclave_armet_visor.create.m.Description
+    {
+        en = "A visor that fits on an armet, protecting the lower jaw while leaving a slit for eyesight."
+        ru = "Забрало, крепящееся к армету и защищающее нижнюю челюсть, с узкой щелью для обзора."
+    }
+    // context: legend_helmet_enclave_armet_visor.create.m.ArmorDescription
+    {
+        en = "Includes an armet visor."
+        ru = "Включает забрало армета."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_enclave_great_bascinet_visor.nut
+    // context: legend_helmet_enclave_great_bascinet_visor.create.m.Name
+    {
+        en = "Great Bascinet Visor"
+        ru = "Забрало большого бацинета"
+    }
+    // context: legend_helmet_enclave_great_bascinet_visor.create.m.Description
+    {
+        en = "A robust, rounded iron visor designed for a great bascinet."
+        ru = "Прочное округлое железное забрало, созданное для большого бацинета."
+    }
+    // context: legend_helmet_enclave_great_bascinet_visor.create.m.ArmorDescription
+    {
+        en = "Includes a rounded iron visor."
+        ru = "Включает округлое железное забрало."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_enclave_great_jaw.nut
+    // context: legend_helmet_enclave_great_jaw.create.m.Name
+    {
+        en = "Rough Metal Bevor"
+        ru = "Грубый металлический бувигер"
+    }
+    // context: legend_helmet_enclave_great_jaw.create.m.Description
+    {
+        en = "A crudely forged, heavy plate of iron designed to shield the throat and the jaw."
+        ru = "Тяжёлая железная пластина грубой ковки, предназначенная для защиты горла и челюсти."
+    }
+    // context: legend_helmet_enclave_great_jaw.create.m.ArmorDescription
+    {
+        en = "Includes a crudely forged metal bevor."
+        ru = "Включает металлический бувигер грубой ковки."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_enclave_peaked_bascinet_visor.nut
+    // context: legend_helmet_enclave_peaked_bascinet_visor.create.m.Name
+    {
+        en = "Peaked Bascinet Visor"
+        ru = "Забрало бацинета с пиком"
+    }
+    // context: legend_helmet_enclave_peaked_bascinet_visor.create.m.Description
+    {
+        en = "A reinforced iron faceplate featuring a sharp peak and a perforated breath made for specifically the peaked bascinet."
+        ru = "Усиленная железная личина с острым пиком и отверстиями для дыхания, созданная специально для бацинета с пиком."
+    }
+    // context: legend_helmet_enclave_peaked_bascinet_visor.create.m.ArmorDescription
+    {
+        en = "Includes a reinforced iron faceplate with a sharp peak."
+        ru = "Включает усиленную железную личину с острым пиком."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_executioner_hood.nut
+    // context: legend_helmet_executioner_hood.create.m.Name
+    {
+        en = "Executioner's Cowl"
+        ru = "Капюшон палача"
+    }
+    // context: legend_helmet_executioner_hood.create.m.Description
+    {
+        en = "A heavy, deep cowl designed to hide the identity of the executioner from the vengeance of those sympathetic to the condemned. Counts as a cultist item."
+        ru = "Тяжёлый, глубокий капюшон, скрывающий личность палача от мести тех, кто сочувствует осуждённым. Считается предметом культиста."
+    }
+    // context: legend_helmet_executioner_hood.create.m.ArmorDescription
+    {
+        en = "Includes a heavy cloth hood."
+        ru = "Включает тяжёлый тканевый капюшон."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_executioner_hood_full.nut
+    // context: legend_helmet_executioner_hood_full.create.m.Name
+    {
+        en = "Executioner's Hood"
+        ru = "Кожаный колпак палача"
+    }
+    // context: legend_helmet_executioner_hood_full.create.m.Description
+    {
+        en = "A hood worn by executioners to protect their identity and prevent retaliation. Counts as a cultist item."
+        ru = "Колпак, который носят палачи, чтобы скрыть свою личность и избежать возмездия. Считается предметом культиста."
+    }
+    // context: legend_helmet_executioner_hood_full.create.m.ArmorDescription
+    {
+        en = "Includes a tall leather hood."
+        ru = "Включает высокий кожаный колпак."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_eyemask.nut
+    // context: legend_helmet_eyemask.create.m.Name
+    {
+        en = "Eye Mask"
+        ru = "Маска на глаза"
+    }
+    // context: legend_helmet_eyemask.create.m.Description
+    {
+        en = "A metal mask covering the eyes and nose from blows."
+        ru = "Металлическая маска, защищающая глаза и нос от ударов."
+    }
+    // context: legend_helmet_eyemask.create.m.ArmorDescription
+    {
+        en = "Includes a metal eye mask."
+        ru = "Включает металлическую маску на глаза."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_facemask.nut
+    // context: legend_helmet_facemask.create.m.Name
+    {
+        en = "Face Mask"
+        ru = "Лицевая маска"
+    }
+    // context: legend_helmet_facemask.create.m.Description
+    {
+        en = "A metal faceplate in the shape of a human face."
+        ru = "Металлическая личина в форме человеческого лица."
+    }
+    // context: legend_helmet_facemask.create.m.ArmorDescription
+    {
+        en = "Includes a metal anthropomorphic faceplate."
+        ru = "Включает металлическую антропоморфную личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_facemask_named.nut
+    // context: legend_helmet_facemask_named.create.m.Description
+    {
+        en = "A heavy, exquisite metal faceplate in the shape of a face frozen in a mocking smile."
+        ru = "Тяжёлая, изысканная металлическая личина в форме лица, застывшего в насмешливой улыбке."
+    }
+    // context: legend_helmet_facemask_named.create.m.ArmorDescription
+    {
+        en = "Includes a heavy, exquisite metal anthropomorphic faceplate."
+        ru = "Включает тяжёлую, изысканную металлическую антропоморфную личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_curved.nut
+    // context: legend_helmet_faceplate_curved.create.m.Name
+    {
+        en = "Curved Faceplate"
+        ru = "Изогнутая личина"
+    }
+    // context: legend_helmet_faceplate_curved.create.m.Description
+    {
+        en = "A steel faceplate expertly shaped to deflect incoming thrusts away from the face."
+        ru = "Стальная личина, искусно сформованная, чтобы отводить от лица колющие удары."
+    }
+    // context: legend_helmet_faceplate_curved.create.m.ArmorDescription
+    {
+        en = "Includes a curved metal faceplate."
+        ru = "Включает изогнутую металлическую личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_flat.nut
+    // context: legend_helmet_faceplate_flat.create.m.Name
+    {
+        en = "Flat Faceplate"
+        ru = "Плоская личина"
+    }
+    // context: legend_helmet_faceplate_flat.create.m.Description
+    {
+        en = "A heavy, perforated metal faceplate."
+        ru = "Тяжёлая перфорированная металлическая личина."
+    }
+    // context: legend_helmet_faceplate_flat.create.m.ArmorDescription
+    {
+        en = "Includes a heavy metal faceplate."
+        ru = "Включает тяжёлую металлическую личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_full.nut
+    // context: legend_helmet_faceplate_full.create.m.Name
+    {
+        en = "Full Faceplate"
+        ru = "Полная личина"
+    }
+    // context: legend_helmet_faceplate_full.create.m.Description
+    {
+        en = "A sturdy metal faceplate covering the entirety of the face as well as the neck."
+        ru = "Прочная металлическая личина, закрывающая всё лицо и шею."
+    }
+    // context: legend_helmet_faceplate_full.create.m.ArmorDescription
+    {
+        en = "Includes a full faceplate."
+        ru = "Включает полную личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_full_breaths.nut
+    // context: legend_helmet_faceplate_full_breaths.create.m.Name
+    {
+        en = "Breathed Faceplate"
+        ru = "Личина с продухами"
+    }
+    // context: legend_helmet_faceplate_full_breaths.create.m.Description
+    {
+        en = "A rounded iron visor heavily perforated with breaths."
+        ru = "Округлое железное забрало с множеством отверстий для дыхания."
+    }
+    // context: legend_helmet_faceplate_full_breaths.create.m.ArmorDescription
+    {
+        en = "Includes a breathable iron faceplate."
+        ru = "Включает железную личину с отверстиями для дыхания."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_long.nut
+    // context: legend_helmet_faceplate_long.create.m.Name
+    {
+        en = "Long Faceplate"
+        ru = "Длинная личина"
+    }
+    // context: legend_helmet_faceplate_long.create.m.Description
+    {
+        en = "A sturdy iron jaw guard adjoined with a neck guard."
+        ru = "Прочный железный щиток для челюсти, соединённый с шейным щитком."
+    }
+    // context: legend_helmet_faceplate_long.create.m.ArmorDescription
+    {
+        en = "Includes a jaw guard with a neck guard."
+        ru = "Включает щиток для челюсти с шейным щитком."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_pointed.nut
+    // context: legend_helmet_faceplate_pointed.create.m.Name
+    {
+        en = "Sharp Hounskull Faceplate"
+        ru = "Остроконечная личина с рыльцем"
+    }
+    // context: legend_helmet_faceplate_pointed.create.m.Description
+    {
+        en = "A long nosed iron faceplate assuring great ventilation."
+        ru = "Железная личина с длинным носом, обеспечивающая отличную вентиляцию."
+    }
+    // context: legend_helmet_faceplate_pointed.create.m.ArmorDescription
+    {
+        en = "Includes a long nosed hounskull faceplate."
+        ru = "Включает длинноносую личину с рыльцем."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_pointed_slit.nut
+    // context: legend_helmet_faceplate_pointed_slit.create.m.Name
+    {
+        en = "Creased Hounskull Faceplate"
+        ru = "Гранёная личина с рыльцем"
+    }
+    // context: legend_helmet_faceplate_pointed_slit.create.m.Description
+    {
+        en = "An iron faceplate forged with a sharp vertical crease and narrow sights, that is easy to breathe through."
+        ru = "Железная личина, выкованная с острой вертикальной гранью и узкими смотровыми щелями, через которую легко дышать."
+    }
+    // context: legend_helmet_faceplate_pointed_slit.create.m.ArmorDescription
+    {
+        en = "Includes a creased hounskull faceplate."
+        ru = "Включает гранёную личину с рыльцем."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_raised.nut
+    // context: legend_helmet_faceplate_raised.create.m.Description
+    {
+        en = "A heavy, reinforced faceplate raised up to allow the user to breathe freely without obscuring his face."
+        ru = "Тяжёлая усиленная личина, поднятая вверх, чтобы носитель мог свободно дышать, не закрывая лица."
+    }
+    // context: legend_helmet_faceplate_raised.create.m.ArmorDescription
+    {
+        en = "Includes a raised reinforced faceplate."
+        ru = "Включает поднятую усиленную личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_sharp.nut
+    // context: legend_helmet_faceplate_sharp.create.m.Name
+    {
+        en = "Sharp Faceplate"
+        ru = "Острая личина"
+    }
+    // context: legend_helmet_faceplate_sharp.create.m.Description
+    {
+        en = "A metal faceplate with an aggressive profile designed to deflect blows away from the wearer's face."
+        ru = "Металлическая личина с агрессивным профилем, рассчитанным на то, чтобы отводить удары от лица носителя."
+    }
+    // context: legend_helmet_faceplate_sharp.create.m.ArmorDescription
+    {
+        en = "Includes a sharply curved metal faceplate."
+        ru = "Включает резко изогнутую металлическую личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_short.nut
+    // context: legend_helmet_faceplate_short.create.m.Name
+    {
+        en = "Short Faceplate"
+        ru = "Короткая личина"
+    }
+    // context: legend_helmet_faceplate_short.create.m.Description
+    {
+        en = "A compact iron jaw guard that doesn't obstruct the user's field of vision."
+        ru = "Компактный железный щиток для челюсти, не перекрывающий поле зрения."
+    }
+    // context: legend_helmet_faceplate_short.create.m.ArmorDescription
+    {
+        en = "Includes a compact iron jaw guard."
+        ru = "Включает компактный железный щиток для челюсти."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_snub_nose.nut
+    // context: legend_helmet_faceplate_snub_nose.create.m.Name
+    {
+        en = "Hounskull Faceplate"
+        ru = "Личина с рыльцем"
+    }
+    // context: legend_helmet_faceplate_snub_nose.create.m.Description
+    {
+        en = "A sturdy iron faceplate with a design focused around increased breathability during combat."
+        ru = "Прочная железная личина, конструкция которой обеспечивает улучшенное дыхание в бою."
+    }
+    // context: legend_helmet_faceplate_snub_nose.create.m.ArmorDescription
+    {
+        en = "Includes a sturdy hounskull faceplate."
+        ru = "Включает прочную личину с рыльцем."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_snub_slit.nut
+    // context: legend_helmet_faceplate_snub_slit.create.m.Name
+    {
+        en = "Slit-Visored Hounskull Faceplate"
+        ru = "Личина с рыльцем и смотровой щелью"
+    }
+    // context: legend_helmet_faceplate_snub_slit.create.m.Description
+    {
+        en = "A reinforced iron faceplate with a singular visor slit, providing ample air volume."
+        ru = "Усиленная железная личина с единственной смотровой щелью, обеспечивающей хороший приток воздуха."
+    }
+    // context: legend_helmet_faceplate_snub_slit.create.m.ArmorDescription
+    {
+        en = "Includes a reinforced hounskull faceplate."
+        ru = "Включает усиленную личину с рыльцем."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_winged.nut
+    // context: legend_helmet_faceplate_winged.create.m.Name
+    {
+        en = "Winged Faceplate"
+        ru = "Крылатая личина"
+    }
+    // context: legend_helmet_faceplate_winged.create.m.Description
+    {
+        en = "A metal jaw guard formed into the shape of wings with a faceplate."
+        ru = "Металлический щиток для челюсти в форме крыльев с личиной."
+    }
+    // context: legend_helmet_faceplate_winged.create.m.ArmorDescription
+    {
+        en = "Includes a metal winged jaw guard with a faceplate."
+        ru = "Включает металлический крылатый щиток для челюсти с личиной."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_winged_full.nut
+    // context: legend_helmet_faceplate_winged_full.create.m.Name
+    {
+        en = "Full Winged Faceplate"
+        ru = "Полная крылатая личина"
+    }
+    // context: legend_helmet_faceplate_winged_full.create.m.Description
+    {
+        en = "A metal jaw guard formed into the shape of wings with a faceplate and a neck guard."
+        ru = "Металлический щиток для челюсти в форме крыльев с личиной и шейным щитком."
+    }
+    // context: legend_helmet_faceplate_winged_full.create.m.ArmorDescription
+    {
+        en = "Includes a metal winged jaw guard with a faceplate and a neck guard."
+        ru = "Включает металлический крылатый щиток для челюсти с личиной и шейным щитком."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_winged_full_named.nut
+    // context: legend_helmet_faceplate_winged_full_named.create.m.Description
+    {
+        en = "An exceptionally well crafted faceplate adorned with angelic wings. The design is very light and the materials are of the highest quality."
+        ru = "Исключительно искусно изготовленная личина, украшенная ангельскими крыльями. Конструкция очень лёгкая, а материалы — высочайшего качества."
+    }
+    // context: legend_helmet_faceplate_winged_full_named.create.m.ArmorDescription
+    {
+        en = "Includes an exceptionally well crafted faceplate adorned with angelic wings."
+        ru = "Включает исключительно искусно изготовленную личину, украшенную ангельскими крыльями."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_faceplate_winged_long.nut
+    // context: legend_helmet_faceplate_winged_long.create.m.Description
+    {
+        en = "A metal jaw guard formed into the shape of wings with a neck guard."
+        ru = "Металлический щиток для челюсти в форме крыльев с шейным щитком."
+    }
+    // context: legend_helmet_faceplate_winged_long.create.m.ArmorDescription
+    {
+        en = "Includes a metal winged jaw guard with a neck guard."
+        ru = "Включает металлический крылатый щиток для челюсти с шейным щитком."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_fleshcultist_mask.nut
+    // context: legend_helmet_fleshcultist_mask.create.m.Name
+    {
+        en = "Fleshcultist Mask"
+        ru = "Маска культиста плоти"
+    }
+    // context: legend_helmet_fleshcultist_mask.create.m.Description
+    {
+        en = "A tattered mask that once belonged to a twisted flesh cultist."
+        ru = "Истрёпанная маска, когда-то принадлежавшая извращённому культисту плоти."
+    }
+    // context: legend_helmet_fleshcultist_mask.create.m.ArmorDescription
+    {
+        en = "Includes a tattered mask."
+        ru = "Включает истрёпанную маску."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_goblin_chain_helm.nut
+    // context: legend_helmet_goblin_chain_helm.create.m.Name
+    {
+        en = "Goblin Chain Helm"
+        ru = "Гоблинский кольчужный шлем"
+    }
+    // context: legend_helmet_goblin_chain_helm.create.m.Description
+    {
+        en = "A scavenged skullcap reinforced with curtains of rusted mail."
+        ru = "Подобранный черепник, усиленный завесами из ржавой кольчуги."
+    }
+    // context: legend_helmet_goblin_chain_helm.create.m.ArmorDescription
+    {
+        en = "Includes a skullcap reinforced with curtains of rusted mail."
+        ru = "Включает черепник, усиленный завесами из ржавой кольчуги."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_goblin_gillie.nut
+    // context: legend_helmet_goblin_gillie.create.m.Name
+    {
+        en = "Goblin Gillie"
+        ru = "Гоблинская маскировка"
+    }
+    // context: legend_helmet_goblin_gillie.create.m.Description
+    {
+        en = "Thick layers of forest foliage and used to disguise oneself."
+        ru = "Плотные слои лесной листвы, используемые для маскировки."
+    }
+    // context: legend_helmet_goblin_gillie.create.m.ArmorDescription
+    {
+        en = "Includes a disguise made of foliage."
+        ru = "Включает маскировку из листвы."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_goblin_leaf_helm.nut
+    // context: legend_helmet_goblin_leaf_helm.create.m.Name
+    {
+        en = "Goblin Leaf Mask"
+        ru = "Гоблинская маска из листьев"
+    }
+    // context: legend_helmet_goblin_leaf_helm.create.m.Description
+    {
+        en = "A rudimentary mask fashioned from foliage and bark, designed to help the wearer blend into the natural surroundings."
+        ru = "Простенькая маска из листвы и коры, помогающая носителю сливаться с природным окружением."
+    }
+    // context: legend_helmet_goblin_leaf_helm.create.m.ArmorDescription
+    {
+        en = "Includes a rudimentary goblin mask."
+        ru = "Включает простенькую гоблинскую маску."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_goblin_leather_helm.nut
+    // context: legend_helmet_goblin_leather_helm.create.m.Name
+    {
+        en = "Leather Goblin Helm"
+        ru = "Кожаный гоблинский шлем"
+    }
+    // context: legend_helmet_goblin_leather_helm.create.m.Description
+    {
+        en = "A basic leather helm made of odd scraps stitched together."
+        ru = "Простой кожаный шлем, сшитый из разных обрезков."
+    }
+    // context: legend_helmet_goblin_leather_helm.create.m.ArmorDescription
+    {
+        en = "Includes a basic leather goblin helm."
+        ru = "Включает простой кожаный гоблинский шлем."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_goblin_leather_mask.nut
+    // context: legend_helmet_goblin_leather_mask.create.m.Name
+    {
+        en = "Leather Goblin Mask"
+        ru = "Кожаная гоблинская маска"
+    }
+    // context: legend_helmet_goblin_leather_mask.create.m.Description
+    {
+        en = "A primitive mask made of tanned hides and thick stitching. Counts as a cultist item."
+        ru = "Примитивная маска из выделанных шкур, сшитая толстыми грубыми стежками. Считается предметом культиста."
+    }
+    // context: legend_helmet_goblin_leather_mask.create.m.ArmorDescription
+    {
+        en = "Includes a primitive leather mask."
+        ru = "Включает примитивную кожаную маску."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_goblin_leaves.nut
+    // context: legend_helmet_goblin_leaves.create.m.Name
+    {
+        en = "Goblin Leaves"
+        ru = "Гоблинские листья"
+    }
+    // context: legend_helmet_goblin_leaves.create.m.Description
+    {
+        en = "A set of leaves used by goblins to disguise themselves."
+        ru = "Набор листьев, который гоблины используют для маскировки."
+    }
+    // context: legend_helmet_goblin_leaves.create.m.ArmorDescription
+    {
+        en = "Includes a set of leaves."
+        ru = "Включает набор листьев."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_goblin_spiked_helm.nut
+    // context: legend_helmet_goblin_spiked_helm.create.m.Name
+    {
+        en = "Spiked Goblin Helm"
+        ru = "Шипастый гоблинский шлем"
+    }
+    // context: legend_helmet_goblin_spiked_helm.create.m.Description
+    {
+        en = "The distinctive spiked helm of a goblin overseer, designed to instill a greater fear of the master than of the enemy in the ranks below."
+        ru = "Характерный шипастый шлем гоблина-надзирателя, созданный, чтобы рядовые бойцы боялись хозяина сильнее, чем врага."
+    }
+    // context: legend_helmet_goblin_spiked_helm.create.m.ArmorDescription
+    {
+        en = "Includes a cruel helm with several iron spikes."
+        ru = "Включает жестокий шлем с несколькими железными шипами."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_golden_helm.nut
+    // context: legend_helmet_golden_helm.create.m.Description
+    {
+        en = "A golden helm and facemask, showing the visage of an emperor from an age long past, imbued with mystical energies. When you hold it into the light, it almost looks as if the face were moving and making expressions of disgust."
+        ru = "Золотой шлем с маской, изображающей лик императора из давно минувшей эпохи и пропитанный мистическими энергиями. Если поднести его к свету, кажется, будто лицо вот-вот шевельнётся и скривится от отвращения."
+    }
+    // context: legend_helmet_golden_helm.create.m.ArmorDescription
+    {
+        en = "Includes a golden helm and facemask, showing the visage of an emperor from an age long past."
+        ru = "Включает золотой шлем с маской, изображающей лик императора из давно минувшей эпохи."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_golden_mask.nut
+    // context: legend_helmet_golden_mask.create.m.Description
+    {
+        en = "An exquisite golden mask of distant royalty, its impassive, youthful features are rendered with such exceptional craftsmanship that one could mistake the cold metal for a living face."
+        ru = "Изысканная золотая маска далёкой царственной особы. Её бесстрастные молодые черты выполнены с таким исключительным мастерством, что холодный металл можно принять за живое лицо."
+    }
+    // context: legend_helmet_golden_mask.create.m.ArmorDescription
+    {
+        en = "Includes an exquisite golden mask of distant royalty."
+        ru = "Включает изысканную золотую маску далёкой царственной особы."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_headband_nose.nut
+    // context: legend_helmet_headband_nose.create.m.Name
+    {
+        en = "Headband Nose"
+        ru = "Повязка на голову с наносником"
+    }
+    // context: legend_helmet_headband_nose.create.m.Description
+    {
+        en = "A rough leather headband with a small nasal guard."
+        ru = "Грубая кожаная повязка на голову с небольшим наносником."
+    }
+    // context: legend_helmet_headband_nose.create.m.ArmorDescription
+    {
+        en = "Includes a rough leather headband."
+        ru = "Включает грубую кожаную повязку на голову."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_headband_side.nut
+    // context: legend_helmet_headband_side.create.m.Name
+    {
+        en = "Headband Side"
+        ru = "Боковая повязка на голову"
+    }
+    // context: legend_helmet_headband_side.create.m.Description
+    {
+        en = "A rugged leather headband."
+        ru = "Прочная кожаная повязка на голову."
+    }
+    // context: legend_helmet_headband_side.create.m.ArmorDescription
+    {
+        en = "Includes a rugged leather headband."
+        ru = "Включает прочную кожаную повязку на голову."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_helm_adornment.nut
+    // context: legend_helmet_helm_adornment.create.m.Name
+    {
+        en = "Helm Adornment"
+        ru = "Украшение для шлема"
+    }
+    // context: legend_helmet_helm_adornment.create.m.Description
+    {
+        en = "A set of relics of adornment used to create the helm of a true questing knight."
+        ru = "Набор реликвий-украшений, используемых для создания шлема истинного странствующего рыцаря."
+    }
+    // context: legend_helmet_helm_adornment.create.m.ArmorDescription
+    {
+        en = "Includes a set of relics of adornment."
+        ru = "Включает набор реликвий-украшений."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_mask_beak.nut
+    // context: legend_helmet_mask_beak.create.m.Name
+    {
+        en = "Physician's Mask"
+        ru = "Маска лекаря"
+    }
+    // context: legend_helmet_mask_beak.create.m.Description
+    {
+        en = "A distinctive, bird-like mask. The beak acts as a ventilator, containing sweet-smelling herbs to ward away sickness and disease."
+        ru = "Приметная маска, похожая на птичью. Клюв служит респиратором: внутри лежат душистые травы, отгоняющие хвори и болезни."
+    }
+    // context: legend_helmet_mask_beak.create.m.ArmorDescription
+    {
+        en = "Includes a distinctive, bird-like mask."
+        ru = "Включает приметную птичью маску."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_mountain_mask.nut
+    // context: legend_helmet_mountain_mask.create.m.Description
+    {
+        en = "A face plate carved from the stone-like skull of a rock unhold."
+        ru = "Лицевая пластина, вырезанная из твёрдого, как камень, черепа каменного тролля."
+    }
+    // context: legend_helmet_mountain_mask.create.m.ArmorDescription
+    {
+        en = "Includes a stone-like face plate."
+        ru = "Включает каменную лицевую пластину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_mummy_mask.nut
+    // context: legend_helmet_mummy_mask.create.m.Name
+    {
+        en = "Ancient Southern Face Mask"
+        ru = "Древняя южная лицевая маска"
+    }
+    // context: legend_helmet_mummy_mask.create.m.Description
+    {
+        en = "A weathered golden visage recovered from a forgotten tomb of a long dead civilization."
+        ru = "Потемневший от времени золотой лик, извлечённый из забытой гробницы давно исчезнувшей цивилизации."
+    }
+    // context: legend_helmet_mummy_mask.create.m.ArmorDescription
+    {
+        en = "Includes a weathered golden faceplate."
+        ru = "Включает потрёпанную временем золотую лицевую пластину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_nose_plate.nut
+    // context: legend_helmet_nose_plate.create.m.Name
+    {
+        en = "Nose Plate"
+        ru = "Наносник"
+    }
+    // context: legend_helmet_nose_plate.create.m.Description
+    {
+        en = "A strip of metal tied on with a leather band, used for protecting the face from frontal blows."
+        ru = "Металлическая полоса, привязанная кожаным ремнём и защищающая лицо от ударов спереди."
+    }
+    // context: legend_helmet_nose_plate.create.m.ArmorDescription
+    {
+        en = "Includes a nose plate."
+        ru = "Включает наносник."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_orc_horn_mask.nut
+    // context: legend_helmet_orc_horn_mask.create.m.Name
+    {
+        en = "Orc Horn Mask"
+        ru = "Оркская рогатая маска"
+    }
+    // context: legend_helmet_orc_horn_mask.create.m.Description
+    {
+        en = "A rough horned face mask, worn by young orcs. Counts as a cultist item."
+        ru = "Грубая рогатая маска на лицо, которую носят молодые орки. Считается предметом культиста."
+    }
+    // context: legend_helmet_orc_horn_mask.create.m.ArmorDescription
+    {
+        en = "Includes a rough, heavy horned face mask."
+        ru = "Включает грубую тяжёлую рогатую маску на лицо."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_orc_leather_mask.nut
+    // context: legend_helmet_orc_leather_mask.create.m.Name
+    {
+        en = "Orc Leather Mask"
+        ru = "Оркская кожаная маска"
+    }
+    // context: legend_helmet_orc_leather_mask.create.m.Description
+    {
+        en = "A simple, heavy construction of strange leather, worn by young orcs. Counts as a cultist item."
+        ru = "Простая и тяжёлая маска из странной кожи, которую носят молодые орки. Считается предметом культиста."
+    }
+    // context: legend_helmet_orc_leather_mask.create.m.ArmorDescription
+    {
+        en = "Includes a simple, heavy leather mask."
+        ru = "Включает простую тяжёлую кожаную маску."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_orc_metal_mask.nut
+    // context: legend_helmet_orc_metal_mask.create.m.Name
+    {
+        en = "Orc Metal Plated Mask"
+        ru = "Оркская маска с металлическими пластинами"
+    }
+    // context: legend_helmet_orc_metal_mask.create.m.Description
+    {
+        en = "A simple, heavy construction of metal plates, worn by young orcs."
+        ru = "Простая тяжёлая маска из металлических пластин, которую носят молодые орки."
+    }
+    // context: legend_helmet_orc_metal_mask.create.m.ArmorDescription
+    {
+        en = "Includes a simple, heavy metal mask."
+        ru = "Включает простую тяжёлую металлическую маску."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_rotten_helm_adornment.nut
+    // context: legend_helmet_rotten_helm_adornment.create.m.Name
+    {
+        en = "Tarnished Helm Adornment"
+        ru = "Потускневшее украшение для шлема"
+    }
+    // context: legend_helmet_rotten_helm_adornment.create.m.Description
+    {
+        en = "Ancient decayed relics of adornment from the helm of a long dead questing knight."
+        ru = "Древние истлевшие реликвии-украшения со шлема давно погибшего странствующего рыцаря."
+    }
+    // context: legend_helmet_rotten_helm_adornment.create.m.ArmorDescription
+    {
+        en = "Includes a set of decayed relics of adornment."
+        ru = "Включает набор истлевших реликвий-украшений."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_southern_faceplate.nut
+    // context: legend_helmet_southern_faceplate.create.m.Name
+    {
+        en = "Southern Faceplate"
+        ru = "Южная личина"
+    }
+    // context: legend_helmet_southern_faceplate.create.m.Description
+    {
+        en = "The grim faceplate favored by southern assassin to mask their identity as well as their intent."
+        ru = "Мрачная личина, которую предпочитают южные убийцы, чтобы скрыть и свою личность, и свои намерения."
+    }
+    // context: legend_helmet_southern_faceplate.create.m.ArmorDescription
+    {
+        en = "Includes a grim metal faceplate."
+        ru = "Включает мрачную металлическую личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_southern_faceplate_bearded.nut
+    // context: legend_helmet_southern_faceplate_bearded.create.m.Name
+    {
+        en = "Southern Bearded Faceplate"
+        ru = "Южная бородатая личина"
+    }
+    // context: legend_helmet_southern_faceplate_bearded.create.m.Description
+    {
+        en = "An exquisite golden faceplate forged into the likeness of a bearded patriarch."
+        ru = "Изысканная золотая личина, выкованная в образе бородатого патриарха."
+    }
+    // context: legend_helmet_southern_faceplate_bearded.create.m.ArmorDescription
+    {
+        en = "Includes an exquisite golden faceplate."
+        ru = "Включает изысканную золотую личину."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_southern_veil.nut
+    // context: legend_helmet_southern_veil.create.m.Description
+    {
+        en = "A thin, wispy southern veil."
+        ru = "Тонкая лёгкая южная вуаль."
+    }
+    // context: legend_helmet_southern_veil.create.m.ArmorDescription
+    {
+        en = "Includes a thin veil."
+        ru = "Включает тонкую вуаль."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_undertakers_scarf.nut
+    // context: legend_helmet_undertakers_scarf.create.m.Name
+    {
+        en = "Undertaker's Scarf"
+        ru = "Шарф гробовщика"
+    }
+    // context: legend_helmet_undertakers_scarf.create.m.Description
+    {
+        en = "A cloth scarf designed to shield the face from the elements and the cloying stench of the dead."
+        ru = "Тканевый шарф, закрывающий лицо от непогоды и удушливого смрада мёртвых."
+    }
+    // context: legend_helmet_undertakers_scarf.create.m.ArmorDescription
+    {
+        en = "Includes a cloth scarf worn over the mouth."
+        ru = "Включает тканевый шарф, закрывающий рот."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_unhold_head_chain.nut
+    // context: legend_helmet_unhold_head_chain.create.m.Name
+    {
+        en = "Unhold Head Chain"
+        ru = "Цепь на голову тролля"
+    }
+    // context: legend_helmet_unhold_head_chain.create.m.Description
+    {
+        en = "The chain used by barbarian beastmasters for controlling unholds."
+        ru = "Цепь, которую варварские укротители используют, чтобы держать троллей в повиновении."
+    }
+    // context: legend_helmet_unhold_head_chain.create.m.ArmorDescription
+    {
+        en = "Includes an unhold head chain."
+        ru = "Включает цепь на голову тролля."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_unhold_head_spike.nut
+    // context: legend_helmet_unhold_head_spike.create.m.Name
+    {
+        en = "Unhold Head Spike"
+        ru = "Шип на голову тролля"
+    }
+    // context: legend_helmet_unhold_head_spike.create.m.Description
+    {
+        en = "The heavy spiked armor used by barbarian unholds."
+        ru = "Тяжёлый шипастый доспех, который используют варварские тролли."
+    }
+    // context: legend_helmet_unhold_head_spike.create.m.ArmorDescription
+    {
+        en = "Includes an unhold head spike."
+        ru = "Включает шип на голову тролля."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_wallace_sallet_visor.nut
+    // context: legend_helmet_wallace_sallet_visor.create.m.Name
+    {
+        en = "Sallet Visor"
+        ru = "Забрало салада"
+    }
+    // context: legend_helmet_wallace_sallet_visor.create.m.Description
+    {
+        en = "A gracefully curved iron visor, featuring two eye-slits and a few breaths in the center."
+        ru = "Изящно изогнутое железное забрало с двумя прорезями для глаз и несколькими отверстиями для дыхания в центре."
+    }
+    // context: legend_helmet_wallace_sallet_visor.create.m.ArmorDescription
+    {
+        en = "Includes a curved iron visor."
+        ru = "Включает изогнутое железное забрало."
+    }
+    // FILE: scripts\items\legend_helmets\top\legend_helmet_wallace_sallet_visor_named.nut
+    // context: legend_helmet_wallace_sallet_visor_named.create.m.Description
+    {
+        en = "A beautifully painted visor bearing an exquisite caricature of a beast's visage upon the front, striking terror - and perhaps a touch of bewilderment - into any who gaze upon it."
+        ru = "Красиво расписанное забрало, на лицевой стороне которого изображена искусная карикатура на звериную морду. Она вселяет ужас, а возможно, и лёгкое замешательство, в каждого, кто на неё взглянет."
+    }
+    // context: legend_helmet_wallace_sallet_visor_named.create.m.ArmorDescription
+    {
+        en = "Includes a beautifully painted curved iron visor."
+        ru = "Включает красиво расписанное изогнутое железное забрало."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_ancient_priest_hat.nut
+    // context: legend_helmet_ancient_priest_hat.create.m.Name
+    {
+        en = "Ancient Lich Crown"
+        ru = "Корона древнего лича"
+    }
+    // context: legend_helmet_ancient_priest_hat.create.m.Description
+    {
+        en = "A ceremonial crown that has endured the passage of time. It still carries the authority of ancient Lich Priests."
+        ru = "Церемониальная корона, выдержавшая испытание временем. Она по-прежнему хранит власть древних жрецов-личей."
+    }
+    // context: legend_helmet_ancient_priest_hat.create.m.ArmorDescription
+    {
+        en = "Includes an ancient ceremonial crown."
+        ru = "Включает древнюю церемониальную корону."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_ancient_wig.nut
+    // context: legend_helmet_ancient_wig.create.m.Name
+    {
+        en = "Ancient Wig"
+        ru = "Древний парик"
+    }
+    // context: legend_helmet_ancient_wig.create.m.Description
+    {
+        en = "An wig of stiff fibers, taken from an ancient embalmed noble."
+        ru = "Парик из жёстких волокон, снятый с древнего бальзамированного дворянина."
+    }
+    // context: legend_helmet_ancient_wig.create.m.ArmorDescription
+    {
+        en = "Includes a wig."
+        ru = "Включает парик."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_antler.nut
+    // context: legend_helmet_antler.create.m.Name
+    {
+        en = "Antlers"
+        ru = "Оленьи рога"
+    }
+    // context: legend_helmet_antler.create.m.Description
+    {
+        en = "The wide antlers of a beast, often a mark of distinction among the northern tribes."
+        ru = "Широкие рога зверя, часто служащие знаком отличия среди северных племён."
+    }
+    // context: legend_helmet_antler.create.m.ArmorDescription
+    {
+        en = "Includes the antlers of a beast."
+        ru = "Включает рога зверя."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_back_crest.nut
+    // context: legend_helmet_back_crest.create.m.Name
+    {
+        en = "Crest"
+        ru = "Гребень"
+    }
+    // context: legend_helmet_back_crest.create.m.Description
+    {
+        en = "A huge crest of colorful feathers arrayed behind a helm."
+        ru = "Огромный гребень из разноцветных перьев, укреплённый сзади на шлеме."
+    }
+    // context: legend_helmet_back_crest.create.m.ArmorDescription
+    {
+        en = "Includes a crest of colorful feathers."
+        ru = "Включает гребень из разноцветных перьев."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_back_feathers.nut
+    // context: legend_helmet_back_feathers.create.m.Name
+    {
+        en = "Feathers"
+        ru = "Перья"
+    }
+    // context: legend_helmet_back_feathers.create.m.Description
+    {
+        en = "A set of rich feathers to be displayed behind a helm."
+        ru = "Набор пышных перьев, который крепится сзади на шлеме."
+    }
+    // context: legend_helmet_back_feathers.create.m.ArmorDescription
+    {
+        en = "Includes a set of rich feathers."
+        ru = "Включает набор пышных перьев."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_bear_head.nut
+    // context: legend_helmet_bear_head.create.m.Name
+    {
+        en = "Bear Headpiece"
+        ru = "Медвежья голова"
+    }
+    // context: legend_helmet_bear_head.create.m.Description
+    {
+        en = "The dried and prepped head of a large bear. Offers some protection, but is mostly donned for the intimidating looks."
+        ru = "Высушенная и обработанная голова крупного медведя. Даёт некоторую защиту, но чаще её надевают ради устрашающего вида."
+    }
+    // context: legend_helmet_bear_head.create.m.ArmorDescription
+    {
+        en = "Includes a headpiece made from a pelt of a large bear."
+        ru = "Включает головной убор из шкуры крупного медведя."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_beret.nut
+    // context: legend_helmet_beret.create.m.Name
+    {
+        en = "Beret"
+        ru = "Берет"
+    }
+    // context: legend_helmet_beret.create.m.Description
+    {
+        en = "A fine cloth hat typically worn by the nobles."
+        ru = "Изящный тканевый берет, который обычно носят дворяне."
+    }
+    // context: legend_helmet_beret.create.m.ArmorDescription
+    {
+        en = "Includes a fine cloth hat."
+        ru = "Включает изящный тканевый головной убор."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_bull_horns.nut
+    // context: legend_helmet_bull_horns.create.m.Name
+    {
+        en = "Bull Horns"
+        ru = "Бычьи рога"
+    }
+    // context: legend_helmet_bull_horns.create.m.Description
+    {
+        en = "The horns of a wild beast, marking the user a competent hunter among the northern tribes."
+        ru = "Рога дикого зверя, отмечающие своего обладателя как умелого охотника среди северных племён."
+    }
+    // context: legend_helmet_bull_horns.create.m.ArmorDescription
+    {
+        en = "Includes a pair of bull horns."
+        ru = "Включает пару бычьих рогов."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_chaperon.nut
+    // context: legend_helmet_chaperon.create.m.Name
+    {
+        en = "Chaperon"
+        ru = "Шаперон"
+    }
+    // context: legend_helmet_chaperon.create.m.Description
+    {
+        en = "A dyed cloth piece of storied headwear adorning a questing knight on their path of atonement."
+        ru = "Крашеный тканевый головной убор, ставший приметой странствующего рыцаря на пути искупления."
+    }
+    // context: legend_helmet_chaperon.create.m.ArmorDescription
+    {
+        en = "Includes a dyed cloth headpiece."
+        ru = "Включает крашеный тканевый головной убор."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_crown.nut
+    // context: legend_helmet_crown.create.m.Name
+    {
+        en = "Crown"
+        ru = "Корона"
+    }
+    // context: legend_helmet_crown.create.m.Description
+    {
+        en = "An ornately designed symbol of kingly authority, commanding immediate respect among those born in lower castes."
+        ru = "Искусно украшенный символ королевской власти, мгновенно внушающий почтение тем, кто родился в низших кастах."
+    }
+    // context: legend_helmet_crown.create.m.ArmorDescription
+    {
+        en = "Includes a crown."
+        ru = "Включает корону."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_faction_helmet.nut
+    // context: legend_helmet_faction_helmet.create.m.Name
+    {
+        en = "Faction Helm Ornament"
+        ru = "Гербовое украшение для шлема"
+    }
+    // context: legend_helmet_faction_helmet.create.m.Description
+    {
+        en = "A lavish crested heraldic ornament of a noble house, leaving no doubt as to the wearer's allegiance."
+        ru = "Роскошное гребенчатое геральдическое украшение дворянского дома, не оставляющее сомнений в верности владельца."
+    }
+    // context: legend_helmet_faction_helmet.create.m.ArmorDescription
+    {
+        en = "Includes a crested ornament of a noble house."
+        ru = "Включает гребенчатое украшение дворянского дома."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_faction_helmet_2.nut
+    // context: legend_helmet_faction_helmet_2.create.m.Name
+    {
+        en = "Zweihander's Hat"
+        ru = "Шляпа цвайхендера"
+    }
+    // context: legend_helmet_faction_helmet_2.create.m.Description
+    {
+        en = "A slumped, feathered hat favoured by noble swordsman who value a dashing appearance as much as a sharp blade."
+        ru = "Мягкая шляпа с перьями, которую предпочитают дворяне-мечники, ценящие щегольской вид не меньше острого клинка."
+    }
+    // context: legend_helmet_faction_helmet_2.create.m.ArmorDescription
+    {
+        en = "Includes a feathered hat."
+        ru = "Включает шляпу с перьями."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_feather_band.nut
+    // context: legend_helmet_feather_band.create.m.Name
+    {
+        en = "Feathered Headband"
+        ru = "Повязка на голову с перьями"
+    }
+    // context: legend_helmet_feather_band.create.m.Description
+    {
+        en = "A simple cloth headband adorned with a trio of upright feathers."
+        ru = "Простая тканевая повязка на голову, украшенная тремя торчащими вверх перьями."
+    }
+    // context: legend_helmet_feather_band.create.m.ArmorDescription
+    {
+        en = "Includes a feathered headband."
+        ru = "Включает повязку на голову с перьями."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_feather_crest.nut
+    // context: legend_helmet_feather_crest.create.m.Name
+    {
+        en = "Feather Crest"
+        ru = "Перьевой гребень"
+    }
+    // context: legend_helmet_feather_crest.create.m.Description
+    {
+        en = "A fan of large feathers to be displayed behind a helm."
+        ru = "Веер из крупных перьев, который крепится сзади на шлеме."
+    }
+    // context: legend_helmet_feather_crest.create.m.ArmorDescription
+    {
+        en = "Includes a fan of large feathers."
+        ru = "Включает веер из крупных перьев."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_feathered_hat.nut
+    // context: legend_helmet_feathered_hat.create.m.Name
+    {
+        en = "Feathered Hat"
+        ru = "Шляпа с перьями"
+    }
+    // context: legend_helmet_feathered_hat.create.m.Description
+    {
+        en = "A fancy hat decorated with a pair of vibrant feathers usually worn by minstrels or nobles."
+        ru = "Нарядная шляпа, украшенная парой ярких перьев; обычно её носят менестрели и дворяне."
+    }
+    // context: legend_helmet_feathered_hat.create.m.ArmorDescription
+    {
+        en = "Includes a fancy feathered hat."
+        ru = "Включает нарядную шляпу с перьями."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_felt_chaperon.nut
+    // context: legend_helmet_felt_chaperon.create.m.Name
+    {
+        en = "Felt Chaperon"
+        ru = "Фетровый шаперон"
+    }
+    // context: legend_helmet_felt_chaperon.create.m.Description
+    {
+        en = "A simple wrap of felted cloth, extremely popular in the streets of the southern city-states."
+        ru = "Простой головной убор из фетра, чрезвычайно популярный на улицах южных городов-государств."
+    }
+    // context: legend_helmet_felt_chaperon.create.m.ArmorDescription
+    {
+        en = "Includes a simple felted cloth headpiece."
+        ru = "Включает простой фетровый головной убор."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_fencer_hat.nut
+    // context: legend_helmet_fencer_hat.create.m.Name
+    {
+        en = "Fencer Hat"
+        ru = "Шляпа фехтовальщика"
+    }
+    // context: legend_helmet_fencer_hat.create.m.Description
+    {
+        en = "The floppy hat of a swordsman."
+        ru = "Мягкая шляпа мечника."
+    }
+    // context: legend_helmet_fencer_hat.create.m.ArmorDescription
+    {
+        en = "A floppy hat."
+        ru = "Мягкая шляпа."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_fleshcultist_book.nut
+    // context: legend_helmet_fleshcultist_book.create.m.Name
+    {
+        en = "Fleshcultist Book"
+        ru = "Книга культиста плоти"
+    }
+    // context: legend_helmet_fleshcultist_book.create.m.Description
+    {
+        en = "An old book strapped to the head that once belonged to a twisted flesh cultist, every page of the book is blank."
+        ru = "Старая книга, привязанная к голове. Когда-то она принадлежала извращённому культисту плоти, и теперь все её страницы пусты."
+    }
+    // context: legend_helmet_fleshcultist_book.create.m.ArmorDescription
+    {
+        en = "Includes a book strapped to the head."
+        ru = "Включает книгу, привязанную к голове."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_fleshcultist_straps.nut
+    // context: legend_helmet_fleshcultist_straps.create.m.Name
+    {
+        en = "Fleshcultist Straps"
+        ru = "Ремни культиста плоти"
+    }
+    // context: legend_helmet_fleshcultist_straps.create.m.Description
+    {
+        en = "A spattering of supple leather straps that once belonged to a twisted flesh cultist."
+        ru = "Несколько мягких кожаных ремешков, когда-то принадлежавших извращённому культисту плоти."
+    }
+    // context: legend_helmet_fleshcultist_straps.create.m.ArmorDescription
+    {
+        en = "Includes some leather straps."
+        ru = "Включает несколько кожаных ремней."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_goat_horns.nut
+    // context: legend_helmet_goat_horns.create.m.Name
+    {
+        en = "Goat Horns"
+        ru = "Козьи рога"
+    }
+    // context: legend_helmet_goat_horns.create.m.Description
+    {
+        en = "A pair of tall horns of a mountain goat, an item of choice among barbarian beast tamers."
+        ru = "Пара высоких рогов горного козла, излюбленный предмет варварских укротителей зверей."
+    }
+    // context: legend_helmet_goat_horns.create.m.ArmorDescription
+    {
+        en = "Includes a pair of goat horns."
+        ru = "Включает пару козьих рогов."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_goblin_bones.nut
+    // context: legend_helmet_goblin_bones.create.m.Name
+    {
+        en = "Goblin Bones"
+        ru = "Гоблинские кости"
+    }
+    // context: legend_helmet_goblin_bones.create.m.Description
+    {
+        en = "A ritualistic skull ornament etched with arcane symbols. Used by greenskin shamans both as a focus for primal spirits and a terrifying mark of tribal authority."
+        ru = "Ритуальное украшение в виде черепа, испещрённое тайными символами. Зеленокожие шаманы используют его и как средоточие первобытных духов, и как устрашающий знак власти племени."
+    }
+    // context: legend_helmet_goblin_bones.create.m.ArmorDescription
+    {
+        en = "Includes a skull ornament etched with arcane symbols."
+        ru = "Включает украшение в виде черепа, испещрённое тайными символами."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_goblin_tail.nut
+    // context: legend_helmet_goblin_tail.create.m.Name
+    {
+        en = "Goblin Tail"
+        ru = "Гоблинский хвост"
+    }
+    // context: legend_helmet_goblin_tail.create.m.Description
+    {
+        en = "A wiry plume of matted dark hair used by a goblin to crest a helm."
+        ru = "Жёсткий султан из свалявшихся тёмных волос, который гоблин использует для украшения шлема."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_headband.nut
+    // context: legend_helmet_headband.create.m.Name
+    {
+        en = "Headband"
+        ru = "Повязка на голову"
+    }
+    // context: legend_helmet_headband.create.m.Description
+    {
+        en = "A simple cloth headband, conveniently keeping the wearer's hair away from the eyes."
+        ru = "Простая тканевая повязка на голову, удобно убирающая волосы с глаз."
+    }
+    // context: legend_helmet_headband.create.m.ArmorDescription
+    {
+        en = "Includes a cloth headband."
+        ru = "Включает тканевую повязку на голову."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_hood_cloth_long.nut
+    // context: legend_helmet_hood_cloth_long.create.m.Name
+    {
+        en = "Cloth Long Hood"
+        ru = "Длинный тканевый капюшон"
+    }
+    // context: legend_helmet_hood_cloth_long.create.m.Description
+    {
+        en = "A long, oversized hood that keeps the rain off the neck."
+        ru = "Длинный просторный капюшон, не дающий дождю намочить шею."
+    }
+    // context: legend_helmet_hood_cloth_long.create.m.ArmorDescription
+    {
+        en = "Includes a long cloth hood."
+        ru = "Включает длинный тканевый капюшон."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_hood_cloth_round.nut
+    // context: legend_helmet_hood_cloth_round.create.m.Name
+    {
+        en = "Round Hood Cloth"
+        ru = "Круглый тканевый капюшон"
+    }
+    // context: legend_helmet_hood_cloth_round.create.m.Description
+    {
+        en = "A rounded hood designed to be worn over a helm, shielding more expensive pieces from the rain."
+        ru = "Округлый капюшон, рассчитанный на то, чтобы надевать его поверх шлема и укрывать более дорогие предметы от дождя."
+    }
+    // context: legend_helmet_hood_cloth_round.create.m.ArmorDescription
+    {
+        en = "Includes a rounded cloth hood."
+        ru = "Включает округлый тканевый капюшон."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_hood_cloth_square.nut
+    // context: legend_helmet_hood_cloth_square.create.m.Name
+    {
+        en = "Square Hood Cloth"
+        ru = "Квадратный тканевый капюшон"
+    }
+    // context: legend_helmet_hood_cloth_square.create.m.Description
+    {
+        en = "A broadly tailored hood that drapes over the shoulders, keeping the wearer protected from foul weather."
+        ru = "Широко скроенный капюшон, который ниспадает на плечи и защищает владельца от непогоды."
+    }
+    // context: legend_helmet_hood_cloth_square.create.m.ArmorDescription
+    {
+        en = "Includes a square cloth hood."
+        ru = "Включает квадратный тканевый капюшон."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_hood_cloth_wide.nut
+    // context: legend_helmet_hood_cloth_wide.create.m.Name
+    {
+        en = "Wide Hood Cloth"
+        ru = "Широкий тканевый капюшон"
+    }
+    // context: legend_helmet_hood_cloth_wide.create.m.Description
+    {
+        en = "A squared hood, pulled over a helmet to protect the underlying gear from the elements."
+        ru = "Капюшон прямоугольной формы, надеваемый поверх шлема, чтобы уберечь снаряжение под ним от непогоды."
+    }
+    // context: legend_helmet_hood_cloth_wide.create.m.ArmorDescription
+    {
+        en = "Includes a wide cloth hood."
+        ru = "Включает широкий тканевый капюшон."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_horn_decorations.nut
+    // context: legend_helmet_horn_decorations.create.m.Name
+    {
+        en = "Horn Decorations"
+        ru = "Украшения из рогов"
+    }
+    // context: legend_helmet_horn_decorations.create.m.Description
+    {
+        en = "Decorative horns, used in the northern tribes as a totem of strength."
+        ru = "Декоративные рога, служащие северным племенам тотемом силы."
+    }
+    // context: legend_helmet_horn_decorations.create.m.ArmorDescription
+    {
+        en = "Includes a set of decorative horns."
+        ru = "Включает набор декоративных рогов."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_impaled_head.nut
+    // context: legend_helmet_impaled_head.create.m.Name
+    {
+        en = "Impaled Head"
+        ru = "Насаженная голова"
+    }
+    // context: legend_helmet_impaled_head.create.m.Description
+    {
+        en = "The severed head of a fallen foe, pointed atop a helm as a gruesome trophy as a warning to any future foe."
+        ru = "Отрубленная голова павшего врага, насаженная на верхушку шлема как жуткий трофей и предостережение для будущих противников."
+    }
+    // context: legend_helmet_impaled_head.create.m.ArmorDescription
+    {
+        en = "Includes a severed head impaled on a spike."
+        ru = "Включает отрубленную голову, насаженную на шип."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_knotted_tail.nut
+    // context: legend_helmet_knotted_tail.create.m.Name
+    {
+        en = "Knotted Tail"
+        ru = "Завязанный хвост"
+    }
+    // context: legend_helmet_knotted_tail.create.m.Description
+    {
+        en = "A knotted pony tail. A sign of prowess in some of the lands."
+        ru = "Завязанный узлом конский хвост. В некоторых землях он считается знаком удали."
+    }
+    // context: legend_helmet_knotted_tail.create.m.ArmorDescription
+    {
+        en = "Includes a knotted pony tail."
+        ru = "Включает завязанный конский хвост."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_lion_pelt.nut
+    // context: legend_helmet_lion_pelt.create.m.Name
+    {
+        en = "Lion Pelt"
+        ru = "Львиная шкура"
+    }
+    // context: legend_helmet_lion_pelt.create.m.Description
+    {
+        en = "A luxurious pelt of a rare beast, turned by a taxidermist into a regal head covering."
+        ru = "Роскошная шкура редкого зверя, которую чучельник превратил в величественный головной убор."
+    }
+    // context: legend_helmet_lion_pelt.create.m.ArmorDescription
+    {
+        en = "Includes a lion's pelt head covering."
+        ru = "Включает головной убор из львиной шкуры."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_metal_bird.nut
+    // context: legend_helmet_metal_bird.create.m.Name
+    {
+        en = "Metal Bird"
+        ru = "Металлическая птица"
+    }
+    // context: legend_helmet_metal_bird.create.m.Description
+    {
+        en = "An ancient metal bird ornament, its carefully crafted shape and intricate details a testament to the skill of its maker."
+        ru = "Древнее металлическое украшение в виде птицы; тщательно выполненная форма и замысловатые детали свидетельствуют о мастерстве создателя."
+    }
+    // context: legend_helmet_metal_bird.create.m.ArmorDescription
+    {
+        en = "Includes an ancient bird ornament."
+        ru = "Включает древнее украшение в виде птицы."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_mummy_crown.nut
+    // context: legend_helmet_mummy_crown.create.m.Name
+    {
+        en = "Ancient Southern Crown"
+        ru = "Древняя южная корона"
+    }
+    // context: legend_helmet_mummy_crown.create.m.Description
+    {
+        en = "A tall, once-majestic crown. Years of intense desert sun have left it desiccated and scarred."
+        ru = "Высокая, некогда величественная корона. Годы под палящим пустынным солнцем высушили и изуродовали её."
+    }
+    // context: legend_helmet_mummy_crown.create.m.ArmorDescription
+    {
+        en = "Includes a tall, ancient crown."
+        ru = "Включает высокую древнюю корону."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_mummy_crown_king.nut
+    // context: legend_helmet_mummy_crown_king.create.m.Name
+    {
+        en = "Ancient Southern Crested Crown"
+        ru = "Древняя южная корона с гребнем"
+    }
+    // context: legend_helmet_mummy_crown_king.create.m.Description
+    {
+        en = "A lion crested crown belonging to a king of a long dead civilization."
+        ru = "Корона с гребнем в виде льва, принадлежавшая царю давно погибшей цивилизации."
+    }
+    // context: legend_helmet_mummy_crown_king.create.m.ArmorDescription
+    {
+        en = "Includes a lion crested crown."
+        ru = "Включает корону с гребнем в виде льва."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_mummy_headband.nut
+    // context: legend_helmet_mummy_headband.create.m.Name
+    {
+        en = "Ancient Southern Headband"
+        ru = "Древняя южная повязка на голову"
+    }
+    // context: legend_helmet_mummy_headband.create.m.Description
+    {
+        en = "A thin serpent headband that has lost much of its luster over the centuries."
+        ru = "Тонкая повязка на голову в виде змеи, за века утратившая большую часть своего блеска."
+    }
+    // context: legend_helmet_mummy_headband.create.m.ArmorDescription
+    {
+        en = "Includes an ancient serpent headband."
+        ru = "Включает древнюю повязку на голову в виде змеи."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_mummy_headress.nut
+    // context: legend_helmet_mummy_headress.create.m.Name
+    {
+        en = "Ancient Southern Headdress"
+        ru = "Древний южный головной убор"
+    }
+    // context: legend_helmet_mummy_headress.create.m.Description
+    {
+        en = "A headdress adorned with a idol resembling the sun, looted from a tomb of a long dead civilization."
+        ru = "Головной убор, украшенный идолом в виде солнца, похищенный из гробницы давно погибшей цивилизации."
+    }
+    // context: legend_helmet_mummy_headress.create.m.ArmorDescription
+    {
+        en = "Includes an ancient ritualistic headdress."
+        ru = "Включает древний ритуальный головной убор."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_noble_buckle.nut
+    // context: legend_helmet_noble_buckle.create.m.Name
+    {
+        en = "Noble Buckle"
+        ru = "Дворянская пряжка"
+    }
+    // context: legend_helmet_noble_buckle.create.m.Description
+    {
+        en = "A finely wrought golden buckle used to adorn noble headwear."
+        ru = "Искусно выделанная золотая пряжка для украшения дворянских головных уборов."
+    }
+    // context: legend_helmet_noble_buckle.create.m.ArmorDescription
+    {
+        en = "Includes a golden buckle."
+        ru = "Включает золотую пряжку."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_noble_feather.nut
+    // context: legend_helmet_noble_feather.create.m.Name
+    {
+        en = "Noble Feather"
+        ru = "Дворянское перо"
+    }
+    // context: legend_helmet_noble_feather.create.m.Description
+    {
+        en = "A cluster of rich, decorative feathers worn by nobles in their headwear."
+        ru = "Пучок пышных декоративных перьев, которые знать носит на головных уборах."
+    }
+    // context: legend_helmet_noble_feather.create.m.ArmorDescription
+    {
+        en = "Includes cluster a rich feathers."
+        ru = "Включает пучок пышных перьев."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_noble_floppy_hat.nut
+    // context: legend_helmet_noble_floppy_hat.create.m.Name
+    {
+        en = "Floppy Noble Hat"
+        ru = "Мягкая дворянская шляпа"
+    }
+    // context: legend_helmet_noble_floppy_hat.create.m.Description
+    {
+        en = "A fashionable fabric hat with a golden band, usually worn by the aristocrats."
+        ru = "Модная тканевая шляпа с золотой лентой, которую обычно носят аристократы."
+    }
+    // context: legend_helmet_noble_floppy_hat.create.m.ArmorDescription
+    {
+        en = "Includes a fashionable fabric hat."
+        ru = "Включает модную тканевую шляпу."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_noble_hat.nut
+    // context: legend_helmet_noble_hat.create.m.Description
+    {
+        en = "A beautiful hat adorned with a set of richly hued feathers, held fast by a decorative band."
+        ru = "Красивая шляпа, украшенная набором ярких разноцветных перьев и скреплённая декоративной лентой."
+    }
+    // context: legend_helmet_noble_hat.create.m.ArmorDescription
+    {
+        en = "Includes a hate adorned with a set of richly hued feathers."
+        ru = "Включает шляпу, украшенную набором ярких разноцветных перьев."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_noble_hood.nut
+    // context: legend_helmet_noble_hood.create.m.Description
+    {
+        en = "A hood of fine cloth decorated with gilded bosses."
+        ru = "Капюшон из тонкой ткани, украшенный позолоченными бляхами."
+    }
+    // context: legend_helmet_noble_hood.create.m.ArmorDescription
+    {
+        en = "Includes a fine cloth hood."
+        ru = "Включает капюшон из тонкой ткани."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_nun_habit.nut
+    // context: legend_helmet_nun_habit.create.m.Description
+    {
+        en = "A modest head covering of the women of the cloth, its white lining symboling purity and innocence."
+        ru = "Скромный головной убор монахинь; его белая подкладка символизирует чистоту и невинность."
+    }
+    // context: legend_helmet_nun_habit.create.m.ArmorDescription
+    {
+        en = "Includes a nun habit."
+        ru = "Включает монашеский головной убор."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_orc_bones.nut
+    // context: legend_helmet_orc_bones.create.m.Name
+    {
+        en = "Orc Bones"
+        ru = "Орочьи кости"
+    }
+    // context: legend_helmet_orc_bones.create.m.Description
+    {
+        en = "A jagged, intimidating arrangement of bones, fashioned by orcs into a grisly trophy."
+        ru = "Зубчатое, устрашающее нагромождение костей, превращённое орками в жуткий трофей."
+    }
+    // context: legend_helmet_orc_bones.create.m.ArmorDescription
+    {
+        en = "Includes an arrangement of bones."
+        ru = "Включает нагромождение костей."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_orc_great_horns.nut
+    // context: legend_helmet_orc_great_horns.create.m.Name
+    {
+        en = "Orc Great Horns"
+        ru = "Огромные орочьи рога"
+    }
+    // context: legend_helmet_orc_great_horns.create.m.Description
+    {
+        en = "A pair of enormous horns of a massive beast, worn by the largest of orcs."
+        ru = "Пара огромных рогов исполинского зверя, которые носят самые крупные орки."
+    }
+    // context: legend_helmet_orc_great_horns.create.m.ArmorDescription
+    {
+        en = "Includes a pair of enormous horns."
+        ru = "Включает пару огромных рогов."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_orc_tail.nut
+    // context: legend_helmet_orc_tail.create.m.Name
+    {
+        en = "Orc Tail"
+        ru = "Орочий хвост"
+    }
+    // context: legend_helmet_orc_tail.create.m.Description
+    {
+        en = "A thick tail of hair decorated with bone pieces. A symbol of status among the orcs."
+        ru = "Густой хвост из волос, украшенный костяными пластинками. Символ статуса среди орков."
+    }
+    // context: legend_helmet_orc_tail.create.m.ArmorDescription
+    {
+        en = "Includes a thick tail of hair."
+        ru = "Включает густой хвост из волос."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_physicians_hood.nut
+    // context: legend_helmet_physicians_hood.create.m.Name
+    {
+        en = "Physician's Hood"
+        ru = "Капюшон лекаря"
+    }
+    // context: legend_helmet_physicians_hood.create.m.Description
+    {
+        en = "A thick hood designed to keep out splatters and vapours."
+        ru = "Плотный капюшон, защищающий от брызг и испарений."
+    }
+    // context: legend_helmet_physicians_hood.create.m.ArmorDescription
+    {
+        en = "Includes a thick hood."
+        ru = "Включает плотный капюшон."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_plait.nut
+    // context: legend_helmet_plait.create.m.Name
+    {
+        en = "Plait"
+        ru = "Коса"
+    }
+    // context: legend_helmet_plait.create.m.Description
+    {
+        en = "A decorative plait used to adorn helms."
+        ru = "Декоративная коса для украшения шлемов."
+    }
+    // context: legend_helmet_plait.create.m.ArmorDescription
+    {
+        en = "Includes a decorative plait."
+        ru = "Включает декоративную косу."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_ponytail.nut
+    // context: legend_helmet_ponytail.create.m.Name
+    {
+        en = "Ponytail"
+        ru = "Конский хвост"
+    }
+    // context: legend_helmet_ponytail.create.m.Description
+    {
+        en = "A long tail of horsehair used to crest helms."
+        ru = "Длинный хвост из конского волоса для украшения шлемов."
+    }
+    // context: legend_helmet_ponytail.create.m.ArmorDescription
+    {
+        en = "Includes a horsehair ponytail."
+        ru = "Включает хвост из конского волоса."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_ram_horns.nut
+    // context: legend_helmet_ram_horns.create.m.Name
+    {
+        en = "Ram Horns"
+        ru = "Бараньи рога"
+    }
+    // context: legend_helmet_ram_horns.create.m.Description
+    {
+        en = "A pair of curled horns of a wild beast, used as a sign of competency in northern tribes."
+        ru = "Пара закрученных рогов дикого зверя; у северных племён служит знаком доблести."
+    }
+    // context: legend_helmet_ram_horns.create.m.ArmorDescription
+    {
+        en = "Includes a pair of curled horns."
+        ru = "Включает пару закрученных рогов."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_rotten_faction_helmet.nut
+    // context: legend_helmet_rotten_faction_helmet.create.m.Name
+    {
+        en = "Decayed Faction Helm Ornament"
+        ru = "Истлевший гербовый орнамент для шлема"
+    }
+    // context: legend_helmet_rotten_faction_helmet.create.m.Description
+    {
+        en = "A crested ornament of a noble house tarnished by time and rot, a grim reminder that even the highborn are not exempt from the common fate of all mortals."
+        ru = "Гербовый орнамент знатного дома, испорченный временем и гнилью, — мрачное напоминание о том, что даже знатные не избавлены от общей участи всех смертных."
+    }
+    // context: legend_helmet_rotten_faction_helmet.create.m.ArmorDescription
+    {
+        en = "Includes a decayed crested ornament of a noble house."
+        ru = "Включает истлевший гербовый орнамент знатного дома."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_rotten_thick_braid.nut
+    // context: legend_helmet_rotten_thick_braid.create.m.Name
+    {
+        en = "Rotten Torse"
+        ru = "Гнилой нашлемный жгут"
+    }
+    // context: legend_helmet_rotten_thick_braid.create.m.Description
+    {
+        en = "An old mouldy linen torse, its fabric brittle and colors faded."
+        ru = "Старый заплесневелый льняной нашлемный жгут: ткань стала ломкой, а цвета выцвели."
+    }
+    // context: legend_helmet_rotten_thick_braid.create.m.ArmorDescription
+    {
+        en = "Includes a decayed linen torse."
+        ru = "Включает истлевший льняной нашлемный жгут."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_royal_hood.nut
+    // context: legend_helmet_royal_hood.create.m.Name
+    {
+        en = "Royal Hood"
+        ru = "Королевский капюшон"
+    }
+    // context: legend_helmet_royal_hood.create.m.Description
+    {
+        en = "The ornate hood of distant royalty, made from the finest materials. Despite having fallen into hands of lesser men, it retains some of its former succulence."
+        ru = "Изысканный капюшон далёких королей, сшитый из лучших материалов. Хотя он попал в руки людей попроще, в нём всё ещё сохранилась часть былой роскоши."
+    }
+    // context: legend_helmet_royal_hood.create.m.ArmorDescription
+    {
+        en = "Includes an ornate hood."
+        ru = "Включает изысканный капюшон."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_sack.nut
+    // context: legend_helmet_sack.create.m.Name
+    {
+        en = "Sack"
+        ru = "Мешок"
+    }
+    // context: legend_helmet_sack.create.m.Description
+    {
+        en = "A rough hewn hessian sack with two holes for eyes in it. Counts as a cultist item."
+        ru = "Грубый мешковинный мешок с двумя прорезями для глаз. Считается предметом культистов."
+    }
+    // context: legend_helmet_sack.create.m.ArmorDescription
+    {
+        en = "Includes a sack with holes for eyes."
+        ru = "Включает мешок с прорезями для глаз."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_side_feather.nut
+    // context: legend_helmet_side_feather.create.m.Name
+    {
+        en = "Side Feather"
+        ru = "Боковое перо"
+    }
+    // context: legend_helmet_side_feather.create.m.Description
+    {
+        en = "A decorative feather clasped on hats."
+        ru = "Декоративное перо, прикрепляемое к шляпам."
+    }
+    // context: legend_helmet_side_feather.create.m.ArmorDescription
+    {
+        en = "Includes a decorative feather."
+        ru = "Включает декоративное перо."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_cloth_headress.nut
+    // context: legend_helmet_southern_cloth_headress.create.m.Name
+    {
+        en = "Southern Cloth Headdress"
+        ru = "Южный тканевый головной убор"
+    }
+    // context: legend_helmet_southern_cloth_headress.create.m.Description
+    {
+        en = "A fashionable southern headdress made of soft fabrics, effectively mimicking the finery of the high courts."
+        ru = "Модный южный головной убор из мягких тканей, удачно подражающий убранству высших дворов."
+    }
+    // context: legend_helmet_southern_cloth_headress.create.m.ArmorDescription
+    {
+        en = "Includes a fashionable southern headdress."
+        ru = "Включает модный южный головной убор."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_earings.nut
+    // context: legend_helmet_southern_earings.create.m.Name
+    {
+        en = "Southern Earrings"
+        ru = "Южные серьги"
+    }
+    // context: legend_helmet_southern_earings.create.m.Description
+    {
+        en = "A pair of delicate southern metal earrings."
+        ru = "Пара изящных южных металлических серёг."
+    }
+    // context: legend_helmet_southern_earings.create.m.ArmorDescription
+    {
+        en = "Includes a pair of earrings."
+        ru = "Включает пару серёг."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_feathered_turban.nut
+    // context: legend_helmet_southern_feathered_turban.create.m.Name
+    {
+        en = "Feathered Turban"
+        ru = "Тюрбан с перьями"
+    }
+    // context: legend_helmet_southern_feathered_turban.create.m.Description
+    {
+        en = "A light, feathered cloth with featuring a thin face mask."
+        ru = "Лёгкий тканевый головной убор с перьями и тонкой лицевой маской."
+    }
+    // context: legend_helmet_southern_feathered_turban.create.m.ArmorDescription
+    {
+        en = "Includes a feathered cloth head wrap."
+        ru = "Включает тканевый головной убор с перьями."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_headband.nut
+    // context: legend_helmet_southern_headband.create.m.Name
+    {
+        en = "Southern Headband"
+        ru = "Южная повязка на голову"
+    }
+    // context: legend_helmet_southern_headband.create.m.Description
+    {
+        en = "A beautiful cloth headband from southern lands where dyes are plentiful."
+        ru = "Красивая тканевая повязка на голову из южных земель, где вдоволь красителей."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_headress_coin.nut
+    // context: legend_helmet_southern_headress_coin.create.m.Description
+    {
+        en = "A southern headdress adorned with coins. Typically worn by entertainers, designed to catch the light and the ear of onlookers."
+        ru = "Южный головной убор, украшенный монетами. Обычно его носят артисты; он создан, чтобы ловить свет и привлекать внимание зрителей."
+    }
+    // context: legend_helmet_southern_headress_coin.create.m.ArmorDescription
+    {
+        en = "Includes a southern headdress adorned with coins."
+        ru = "Включает южный головной убор, украшенный монетами."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_helm_tailed.nut
+    // context: legend_helmet_southern_helm_tailed.create.m.Name
+    {
+        en = "Tailed Desert Wrap"
+        ru = "Пустынный головной убор с хвостом"
+    }
+    // context: legend_helmet_southern_helm_tailed.create.m.Description
+    {
+        en = "A light tailed cloth head wrap bound by a gilded band."
+        ru = "Лёгкий тканевый головной убор с хвостом, перехваченный позолоченной лентой."
+    }
+    // context: legend_helmet_southern_helm_tailed.create.m.ArmorDescription
+    {
+        en = "Includes a tailed cloth head wrap."
+        ru = "Включает тканевый головной убор с хвостом."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_noble_crown.nut
+    // context: legend_helmet_southern_noble_crown.create.m.Name
+    {
+        en = "Vizier's Peak"
+        ru = "Пик визиря"
+    }
+    // context: legend_helmet_southern_noble_crown.create.m.Description
+    {
+        en = "A tall crown of a southern vizier. While its bright finish catches the eye, its light weight suggests ceremonial use."
+        ru = "Высокая корона южного визиря. Яркая отделка привлекает взгляд, но малый вес говорит о церемониальном назначении."
+    }
+    // context: legend_helmet_southern_noble_crown.create.m.ArmorDescription
+    {
+        en = "Includes a crown of a southern vizier."
+        ru = "Включает корону южного визиря."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_noble_hat.nut
+    // context: legend_helmet_southern_noble_hat.create.m.Name
+    {
+        en = "Vizier's Hat"
+        ru = "Шляпа визиря"
+    }
+    // context: legend_helmet_southern_noble_hat.create.m.Description
+    {
+        en = "A floppy cloth hat of a southern vizier."
+        ru = "Мягкая тканевая шляпа южного визиря."
+    }
+    // context: legend_helmet_southern_noble_hat.create.m.ArmorDescription
+    {
+        en = "Includes a hat of a southern vizier."
+        ru = "Включает шляпу южного визиря."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_noble_turban.nut
+    // context: legend_helmet_southern_noble_turban.create.m.Name
+    {
+        en = "Vizier's Turban"
+        ru = "Тюрбан визиря"
+    }
+    // context: legend_helmet_southern_noble_turban.create.m.Description
+    {
+        en = "A tall, feathered turban of a southern vizier, made from layers of modest cloth."
+        ru = "Высокий тюрбан южного визиря с перьями, смотанный из слоёв скромной ткани."
+    }
+    // context: legend_helmet_southern_noble_turban.create.m.ArmorDescription
+    {
+        en = "Includes a turban of a southern vizier."
+        ru = "Включает тюрбан южного визиря."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_patterned_headband.nut
+    // context: legend_helmet_southern_patterned_headband.create.m.Name
+    {
+        en = "Patterned Headband"
+        ru = "Узорчатая повязка на голову"
+    }
+    // context: legend_helmet_southern_patterned_headband.create.m.Description
+    {
+        en = "A patterned cloth headband with a simple pattern, favoured by southern merchants."
+        ru = "Узорчатая тканевая повязка на голову с простым рисунком, которую предпочитают южные купцы."
+    }
+    // context: legend_helmet_southern_patterned_headband.create.m.ArmorDescription
+    {
+        en = "Includes a patterned cloth headband."
+        ru = "Включает узорчатую тканевую повязку на голову."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_patterned_headwrap.nut
+    // context: legend_helmet_southern_patterned_headwrap.create.m.Name
+    {
+        en = "Patterned Head Wrap"
+        ru = "Узорчатый головной убор"
+    }
+    // context: legend_helmet_southern_patterned_headwrap.create.m.Description
+    {
+        en = "A patterned cloth head wrap made by southern tailors."
+        ru = "Узорчатый тканевый головной убор работы южных портных."
+    }
+    // context: legend_helmet_southern_patterned_headwrap.create.m.ArmorDescription
+    {
+        en = "Includes a patterned cloth head wrap."
+        ru = "Включает узорчатый тканевый головной убор."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_silk_headscarf.nut
+    // context: legend_helmet_southern_silk_headscarf.create.m.Name
+    {
+        en = "Southern Headscarf"
+        ru = "Южный головной платок"
+    }
+    // context: legend_helmet_southern_silk_headscarf.create.m.Description
+    {
+        en = "A headscarf made of breathable silk, offering comfort to a desert traveler."
+        ru = "Головной платок из дышащего шёлка, дарящий удобство путнику в пустыне."
+    }
+    // context: legend_helmet_southern_silk_headscarf.create.m.ArmorDescription
+    {
+        en = "Includes a silk headscarf."
+        ru = "Включает шёлковый головной платок."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_top_tail.nut
+    // context: legend_helmet_southern_top_tail.create.m.Name
+    {
+        en = "Southern Top Tail"
+        ru = "Южный хвост на макушке"
+    }
+    // context: legend_helmet_southern_top_tail.create.m.Description
+    {
+        en = "A decorative tail made of desert animal hair."
+        ru = "Декоративный хвост из шерсти пустынного животного."
+    }
+    // context: legend_helmet_southern_top_tail.create.m.ArmorDescription
+    {
+        en = "Includes a decorative animal hair tail."
+        ru = "Включает декоративный хвост из шерсти животного."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_turban_feather.nut
+    // context: legend_helmet_southern_turban_feather.create.m.Name
+    {
+        en = "Southern Head Wrap"
+        ru = "Южный головной убор"
+    }
+    // context: legend_helmet_southern_turban_feather.create.m.Description
+    {
+        en = "A southern head wrap topped by a decorative feather."
+        ru = "Южный головной убор, увенчанный декоративным пером."
+    }
+    // context: legend_helmet_southern_turban_feather.create.m.ArmorDescription
+    {
+        en = "Includes a feathered head wrap."
+        ru = "Включает головной убор с пером."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_turban_full.nut
+    // context: legend_helmet_southern_turban_full.create.m.Name
+    {
+        en = "Full Turban"
+        ru = "Большой тюрбан"
+    }
+    // context: legend_helmet_southern_turban_full.create.m.Description
+    {
+        en = "A voluminous linen turban, providing ample protection from the southern sun."
+        ru = "Объёмный льняной тюрбан, дающий надёжную защиту от южного солнца."
+    }
+    // context: legend_helmet_southern_turban_full.create.m.ArmorDescription
+    {
+        en = "Includes a voluminous linen turban."
+        ru = "Включает объёмный льняной тюрбан."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_turban_light.nut
+    // context: legend_helmet_southern_turban_light.create.m.Name
+    {
+        en = "Light Turban"
+        ru = "Лёгкий тюрбан"
+    }
+    // context: legend_helmet_southern_turban_light.create.m.Description
+    {
+        en = "A simple turban made of light materials, perfect for desert heat."
+        ru = "Простой тюрбан из лёгких материалов, идеальный для пустынной жары."
+    }
+    // context: legend_helmet_southern_turban_light.create.m.ArmorDescription
+    {
+        en = "Includes a simple turban."
+        ru = "Включает простой тюрбан."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_turban_open.nut
+    // context: legend_helmet_southern_turban_open.create.m.Name
+    {
+        en = "Open Turban"
+        ru = "Открытый тюрбан"
+    }
+    // context: legend_helmet_southern_turban_open.create.m.Description
+    {
+        en = "A large linen turban, worn to protect the head from the overbearing sun."
+        ru = "Большой льняной тюрбан, защищающий голову от палящего солнца."
+    }
+    // context: legend_helmet_southern_turban_open.create.m.ArmorDescription
+    {
+        en = "Includes a large linen turban."
+        ru = "Включает большой льняной тюрбан."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_southern_turban_patterned.nut
+    // context: legend_helmet_southern_turban_patterned.create.m.Name
+    {
+        en = "Patterned Turban"
+        ru = "Узорчатый тюрбан"
+    }
+    // context: legend_helmet_southern_turban_patterned.create.m.Description
+    {
+        en = "A common turban with dyed pattern. Common among travelers looking to keep the sun off their necks."
+        ru = "Обычный тюрбан с окрашенным узором. Распространён среди путников, желающих уберечь шею от солнца."
+    }
+    // context: legend_helmet_southern_turban_patterned.create.m.ArmorDescription
+    {
+        en = "Includes a patterned turban."
+        ru = "Включает узорчатый тюрбан."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_straw_hat.nut
+    // context: legend_helmet_straw_hat.create.m.Name
+    {
+        en = "Straw Hat"
+        ru = "Соломенная шляпа"
+    }
+    // context: legend_helmet_straw_hat.create.m.Description
+    {
+        en = "A simple straw hat, often used by farmers and peasants."
+        ru = "Простая соломенная шляпа, которую часто носят фермеры и крестьяне."
+    }
+    // context: legend_helmet_straw_hat.create.m.ArmorDescription
+    {
+        en = "Includes a straw hat."
+        ru = "Включает соломенную шляпу."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_thick_braid.nut
+    // context: legend_helmet_thick_braid.create.m.Name
+    {
+        en = "Torse"
+        ru = "Нашлемный жгут"
+    }
+    // context: legend_helmet_thick_braid.create.m.Description
+    {
+        en = "A twisted roll of linen, commonly put on the top of helm to help identify a warrior during the battle."
+        ru = "Скрученный льняной валик, который обычно крепят на верхушку шлема, чтобы узнавать воина в бою."
+    }
+    // context: legend_helmet_thick_braid.create.m.ArmorDescription
+    {
+        en = "Includes a linen torse."
+        ru = "Включает льняной нашлемный жгут."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_top_feather.nut
+    // context: legend_helmet_top_feather.create.m.Name
+    {
+        en = "Top Feather"
+        ru = "Верхнее перо"
+    }
+    // context: legend_helmet_top_feather.create.m.Description
+    {
+        en = "A short, decorative feather that can be pinned on a hat to add a dash of color."
+        ru = "Короткое декоративное перо, которое можно приколоть к шляпе, добавив яркое пятно."
+    }
+    // context: legend_helmet_top_feather.create.m.ArmorDescription
+    {
+        en = "Includes a short, decorative feather."
+        ru = "Включает короткое декоративное перо."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_top_plume.nut
+    // context: legend_helmet_top_plume.create.m.Name
+    {
+        en = "Top Plume"
+        ru = "Верхний плюмаж"
+    }
+    // context: legend_helmet_top_plume.create.m.Description
+    {
+        en = "A sleek plume of light hair designed to crest a helm."
+        ru = "Гладкий плюмаж из лёгкого волоса для украшения шлема."
+    }
+    // context: legend_helmet_top_plume.create.m.ArmorDescription
+    {
+        en = "Includes a plume of hair."
+        ru = "Включает плюмаж из волоса."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_undertakers_hat.nut
+    // context: legend_helmet_undertakers_hat.create.m.Name
+    {
+        en = "Undertaker's Hat"
+        ru = "Шляпа гробовщика"
+    }
+    // context: legend_helmet_undertakers_hat.create.m.Description
+    {
+        en = "A wide-brimmed feathered hat, a practical choice for those whose work continues regardless of the weather."
+        ru = "Широкополая шляпа с пером — практичный выбор для тех, чья работа не зависит от погоды."
+    }
+    // context: legend_helmet_undertakers_hat.create.m.ArmorDescription
+    {
+        en = "Includes a wide-brimmed feathered hat."
+        ru = "Включает широкополую шляпу с пером."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_warlock_hood.nut
+    // context: legend_helmet_warlock_hood.create.m.Name
+    {
+        en = "Warlock's Hood"
+        ru = "Капюшон чернокнижника"
+    }
+    // context: legend_helmet_warlock_hood.create.m.Description
+    {
+        en = "A tattered hood of discolored fabric. Counts as a cultist item."
+        ru = "Рваный капюшон из выцветшей ткани. Считается предметом культистов."
+    }
+    // context: legend_helmet_warlock_hood.create.m.ArmorDescription
+    {
+        en = "Includes a tattered hood."
+        ru = "Включает рваный капюшон."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_wings.nut
+    // context: legend_helmet_wings.create.m.Name
+    {
+        en = "Wings"
+        ru = "Крылья"
+    }
+    // context: legend_helmet_wings.create.m.Description
+    {
+        en = "A set of feathers arrayed on supports to form wings."
+        ru = "Набор перьев, закреплённых на каркасе в виде крыльев."
+    }
+    // context: legend_helmet_wings.create.m.ArmorDescription
+    {
+        en = "Includes a set of feathers in the form of wings."
+        ru = "Включает набор перьев в виде крыльев."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_wizard_cowl.nut
+    // context: legend_helmet_wizard_cowl.create.m.Name
+    {
+        en = "Wizard's Cowl"
+        ru = "Капюшон волшебника"
+    }
+    // context: legend_helmet_wizard_cowl.create.m.Description
+    {
+        en = "A weathered pointy hat with a broad rim. Typically used by charlatans and fortune tellers trying to look the part, though a real wizard could actually wear one."
+        ru = "Потрёпанная остроконечная шляпа с широкими полями. Обычно её носят шарлатаны и гадалки, желающие выглядеть подобающе, хотя настоящий волшебник тоже мог бы её надеть."
+    }
+    // context: legend_helmet_wizard_cowl.create.m.ArmorDescription
+    {
+        en = "Includes a pointy hat."
+        ru = "Включает остроконечную шляпу."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_wolf_helm.nut
+    // context: legend_helmet_wolf_helm.create.m.Name
+    {
+        en = "Wolf Helm"
+        ru = "Волчий шлем"
+    }
+    // context: legend_helmet_wolf_helm.create.m.Description
+    {
+        en = "An impressive pelt of a dire wolf made into a head covering."
+        ru = "Внушительная шкура лютоволка, превращённая в головной убор."
+    }
+    // context: legend_helmet_wolf_helm.create.m.ArmorDescription
+    {
+        en = "Includes a dire wolf pelt head covering."
+        ru = "Включает головной убор из шкуры лютоволка."
+    }
+    // FILE: scripts\items\legend_helmets\vanity\legend_helmet_wreath.nut
+    // context: legend_helmet_wreath.create.m.Name
+    {
+        en = "Wreath"
+        ru = "Венок"
+    }
+    // context: legend_helmet_wreath.create.m.Description
+    {
+        en = "A wreath of woven, metallic leaves, symbolizing the past triumphs of a long gone empire."
+        ru = "Венок из плетёных металлических листьев, символизирующий былые победы давно исчезнувшей империи."
+    }
+    // context: legend_helmet_wreath.create.m.ArmorDescription
+    {
+        en = "Includes a wreath."
+        ru = "Включает венок."
+    }
 ]
 ::Rosetta.add(rosetta, pairs);

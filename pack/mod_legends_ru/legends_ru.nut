@@ -8,6 +8,7 @@ if (mod == null) return;
 
 local NOMBRES = ::LegendsRu.Nombres;
 local GRUPOS = ::LegendsRu.Grupos;
+local CASAS = ("Casas" in ::LegendsRu) ? ::LegendsRu.Casas : {};
 local _ = ::Rosetta._;
 
 local tieneCyr = function (_s) {
@@ -65,6 +66,23 @@ local function trNombre(_s) {
 local function trGrupo(_s) {
     if (typeof _s != "string" || _s == "") return _s;
     if (_s in GRUPOS) return GRUPOS[_s];
+    return tr(_s);
+}
+
+local function trCasa(_s) {
+    if (typeof _s != "string" || _s == "") return _s;
+    if (_s in CASAS) return CASAS[_s];
+    return tr(_s);
+}
+
+// Цитаты в девизах знатных домов: f.setMotto("\"" + motto + "\"").
+local function trMotto(_s) {
+    if (typeof _s != "string" || _s == "") return _s;
+    if (_s.len() >= 2 && _s.slice(0, 1) == "\"" && _s.slice(_s.len() - 1) == "\"") {
+        local dentro = _s.slice(1, _s.len() - 1);
+        local r = tr(dentro);
+        if (r != dentro) return "\"" + r + "\"";
+    }
     return tr(_s);
 }
 
@@ -206,6 +224,121 @@ local function trUI(_s) {
     if (t == _s && ::std.Str.startswith(t, "Taxidermist (") && ::std.Str.endswith(t, ")"))
         return "Скорняк (" + trNombre(t.slice(13, -1)) + ")";
     return t;
+}
+
+// Строки с HTML-разметкой (<span>, <u>, <s>): переводим каждый текстовый
+// кусок между тегами. Целиком такие строки не всегда есть в корпусе, а
+// шаблоны Rosetta не умеют содержать литеральные «<» и «>».
+local HTML_EXTRAS = {
+    ["Allowed gathering:"] = "Доступный сбор:",
+    ["Allowed gathering"] = "Доступный сбор",
+    ["Current biome:"] = "Текущий биом:",
+    ["Current biome"] = "Текущий биом"
+};
+local PREFIJO_CAZA = "Requires Hunting Tier ";
+local function trTrozo(_t) {
+    local s = strip(_t);
+    if (s == "") return _t;
+    local i = _t.find(s);
+    if (i == null) i = 0;
+    local r = s;
+    if (s in HTML_EXTRAS) r = HTML_EXTRAS[s];
+    else if (::std.Str.startswith(s, PREFIJO_CAZA))
+        r = "Требуется уровень охоты " + s.slice(PREFIJO_CAZA.len());
+    else
+        r = tr(s);
+    return _t.slice(0, i) + r + _t.slice(i + s.len());
+}
+local function trHTML(_s) {
+    if (typeof _s != "string" || _s == "") return _s;
+    if (_s.find("<") == null) return tr(_s);
+    local ret = "", i = 0, n = _s.len();
+    while (i < n) {
+        local a = _s.find("<", i);
+        local b = a == null ? null : _s.find(">", a);
+        if (b == null) return ret + trTrozo(_s.slice(i));
+        if (a > i) ret += trTrozo(_s.slice(i, a));
+        ret += _s.slice(a, b + 1);
+        i = b + 1;
+    }
+    return ret;
+}
+local function trLineas(_v) {
+    if (typeof _v == "string") return trHTML(_v);
+    if (typeof _v == "array") {
+        local ret = [];
+        foreach (x in _v) ret.push(typeof x == "string" ? trHTML(x) : x);
+        return ret;
+    }
+    return _v;
+}
+
+// Legends склеивает половины шаблона переговоров: setNegotiationText
+// заканчивается на «}», а setNegotiationPayoutText начинается с «{».
+// Каждая половина есть в корпусе, но их сумма — нет.
+local function traducirPartes(_t) {
+    if (typeof _t != "string") return _t;
+    local a = _t.find("} {"), b = _t.find("}{");
+    local corte = null;
+    if (a != null) corte = a + 2;
+    if (b != null && (corte == null || b + 1 < corte)) corte = b + 1;
+    if (corte == null) return tr(_t);
+    local uno = _t.slice(0, corte), dos = _t.slice(corte);
+    local t1 = tr(uno), t2 = tr(dos);
+    if (t1 != uno && t2 != dos) return t1 + t2;
+    return tr(_t);
+}
+local RAW_VARS = {
+    companyname = true, SPEECH_ON = true, SPEECH_OFF = true, SPEECH_START = true,
+    OOC = true, OOC_OFF = true, terrainImage = true, townImage = true
+};
+local function traducirValorVar(_v) {
+    local t = tr(_v);
+    if (t != _v) return t;
+    if (_v.len() > 16 && ::std.Str.startswith(_v, "[color=") && ::std.Str.endswith(_v, "[/color]")) {
+        local i = _v.find("]");
+        if (i != null) {
+            local dentro = _v.slice(i + 1, _v.len() - 8);
+            local td = tr(dentro);
+            if (td != dentro) return _v.slice(0, i + 1) + td + "[/color]";
+        }
+    }
+    return _v;
+}
+local buildTextRosetta = ::buildTextFromTemplate;
+::buildTextFromTemplate = function (_text, _vars) {
+    if (typeof _text == "string") _text = traducirPartes(_text);
+    if (typeof _vars == "array") {
+        local vars = [];
+        foreach (v in _vars) {
+            if (typeof v == "array" && v.len() == 2 && typeof v[1] == "string" && v[1] != ""
+                    && !((typeof v[0] == "string" ? v[0] : "") in RAW_VARS))
+                vars.push([v[0], traducirValorVar(v[1])]);
+            else
+                vars.push(v);
+        }
+        _vars = vars;
+    }
+    return buildTextRosetta(_text, _vars);
+};
+
+// Legends соединяет списки через arrayToText: «A, B and C». Переводим
+// элементы и союз, чтобы в HTML-строках не оставалось английского «and».
+if (("LegendMod" in ::Const) && ("Language" in ::Const.LegendMod)
+        && ("arrayToText" in ::Const.LegendMod.Language)) {
+    local arrayToTextOrig = ::Const.LegendMod.Language.arrayToText;
+    ::Const.LegendMod.Language.arrayToText = function (_arr, _finalSeparator = "and", _highlight = false) {
+        local arr = [];
+        foreach (s in _arr) {
+            local x = tr(s);
+            if (typeof x == "string" && x != "" && x != s) arr.push(x);
+            else arr.push(s);
+        }
+        local sep = _finalSeparator;
+        if (sep == "and") sep = "и";
+        else if (sep == "or") sep = "или";
+        return arrayToTextOrig(arr, sep, _highlight);
+    };
 }
 
 // Описания навыков и рун приходят с ведущими и хвостовыми переводами строк;
@@ -426,6 +559,9 @@ local function tituloRU(_t) {
 mod.hook("scripts/states/world/camp_manager", function (q) {
     q.getUIInformation = @(__original) function () { return tituloRU(__original()); }
 });
+mod.hook("scripts/ui/screens/world/modules/world_campfire_screen/campfire_main_dialog_module", function (q) {
+    q.queryData = @(__original) function () { return tituloRU(__original()); }
+});
 local CAMP = "scripts/ui/screens/world/modules/camp_screen/camp_";
 foreach (m in ["commander", "healer", "repair", "workshop"])
     mod.hook(CAMP + m + "_dialog_module", function (q) {
@@ -442,6 +578,36 @@ foreach (m in ["barber", "painter"])
 mod.hookTree("scripts/entity/world/camp/camp_building", function (q) {
     q.getName = @(__original) function () { return tr(__original()); }
     q.getTitle = @(__original) function () { return tr(__original()); }
+    q.getDescription = @(__original) function () { return tr(__original()); }
+    q.getUpdateText = @(__original) function () {
+        local ret = __original();
+        return trLineas(ret);
+    }
+    q.getResults = @(__original) function () {
+        local ret = __original();
+        if (typeof ret == "array")
+            foreach (e in ret)
+                if (typeof e == "table" && "text" in e && typeof e.text == "string")
+                    e.text = trTexto(e.text);
+        return ret;
+    }
+    q.getTooltip = @(__original) function () {
+        local ret = __original();
+        if (typeof ret == "array")
+            foreach (e in ret)
+                if (typeof e == "table" && "text" in e && typeof e.text == "string")
+                    e.text = trHTML(e.text);
+        return ret;
+    }
+});
+mod.hook("scripts/entity/world/camp/buildings/gatherer_building", function (q) {
+    q.getInfo = @(__original) function () {
+        local ret = __original();
+        if (typeof ret == "array")
+            foreach (i, s in ret)
+                if (typeof s == "string") ret[i] = trHTML(s);
+        return ret;
+    }
 });
 mod.hook("scripts/entity/world/camp/buildings/healer_building", function (q) {
     q.getRoster = @(__original) function () {
@@ -529,3 +695,128 @@ mod.hookTree("scripts/items/misc/legend_skill_book", function (q) {
         return ret;
     }
 });
+
+// Знатные дома и их девизы: массивы Legends читаются напрямую, минуя
+// Rosetta, поэтому переводим и сами массивы при загрузке, и данные экрана
+// «Фракции и отношения» (в старых сохранениях имена остались английскими).
+local function traducirMottos(_o, _depth = 0) {
+    if (_depth > 6) return;
+    if (typeof _o == "table") {
+        foreach (_k, v in _o) {
+            if (_k == "Mottos" && typeof v == "array") {
+                for (local i = 0; i < v.len(); i++)
+                    if (typeof v[i] == "string") v[i] = tr(v[i]);
+            } else if (typeof v == "table") {
+                traducirMottos(v, _depth + 1);
+            } else if (typeof v == "array") {
+                traducirMottos(v, _depth + 1);
+            }
+        }
+    } else if (typeof _o == "array") {
+        foreach (v in _o)
+            if (typeof v == "table" || typeof v == "array") traducirMottos(v, _depth + 1);
+    }
+}
+if (("Strings" in ::Const) && ("NobleHouseNames" in ::Const.Strings) && typeof ::Const.Strings.NobleHouseNames == "array") {
+    local casas = ::Const.Strings.NobleHouseNames;
+    for (local i = 0; i < casas.len(); i++)
+        if (typeof casas[i] == "string") casas[i] = trCasa(casas[i]);
+}
+if (("FactionNobleTraitConfig" in ::Const) && typeof ::Const.FactionNobleTraitConfig == "table")
+    traducirMottos(::Const.FactionNobleTraitConfig);
+if (("FactionArchetypes" in ::Const) && typeof ::Const.FactionArchetypes == "array")
+    traducirMottos(::Const.FactionArchetypes);
+mod.hook("scripts/ui/screens/world/world_relations_screen", function (q) {
+    q.convertFactionsToUIData = @(__original) function () {
+        local ret = __original();
+        if (typeof ret != "table") return ret;
+        foreach (k in ["BusinessReputation", "MoralReputation"])
+            if (k in ret && typeof ret[k] == "string") ret[k] = tr(ret[k]);
+        if ("Factions" in ret && typeof ret.Factions == "array")
+            foreach (f in ret.Factions) {
+                if (typeof f != "table") continue;
+                if ("Name" in f && typeof f.Name == "string") f.Name = trCasa(f.Name);
+                if ("Motto" in f && typeof f.Motto == "string") f.Motto = trMotto(f.Motto);
+                if ("Relation" in f && typeof f.Relation == "string") f.Relation = tr(f.Relation);
+                if ("Description" in f && typeof f.Description == "string") f.Description = tr(f.Description);
+                if ("Traits" in f && typeof f.Traits == "array")
+                    foreach (t in f.Traits)
+                        if (typeof t == "table" && "Name" in t && typeof t.Name == "string") t.Name = tr(t.Name);
+            }
+        return ret;
+    }
+});
+
+// Заголовок и подзаголовок паузы/лагеря и подсказка на карте.
+mod.hook("scripts/ui/screens/world/modules/topbar/world_screen_topbar_daytime_module", function (q) {
+    q.showMessage = @(__original) function (_primary, _secondary) {
+        local p = typeof _primary == "string" ? tr(_primary) : _primary;
+        if (p == "PAUSED") p = "ПАУЗА";
+        else if (p == "ENCAMPED") p = "В ЛАГЕРЕ";
+        local s = _secondary;
+        if (typeof s == "string") {
+            s = tr(s);
+            if (s == "(Press Spacebar)") s = "(Нажмите пробел)";
+        } else if (typeof s == "array") {
+            local arr = [];
+            foreach (x in s) {
+                local y = typeof x == "string" ? tr(x) : x;
+                arr.push(y);
+            }
+            s = arr;
+        }
+        return __original(p, s);
+    }
+});
+
+// Составные названия и описания слоёной брони/шлемов.
+foreach (clase in ["scripts/items/legend_armor/legend_armor", "scripts/items/legend_helmets/legend_helmet"])
+    mod.hookTree(clase, function (q) {
+        q.makeName = @(__original) function () {
+            local ret = __original();
+            if (typeof ret == "string") {
+                ret = ::std.Str.replace(ret, " on ", " поверх ");
+                ret = ::std.Str.replace(ret, "(Runed)", "(с рунами)");
+            }
+            return ret;
+        }
+    });
+foreach (clase in ["scripts/items/legend_armor/legend_armor_upgrade", "scripts/items/legend_helmets/legend_helmet_upgrade"])
+    mod.hookTree(clase, function (q) {
+        q.getArmorDescription = @(__original) function () {
+            return tr(__original());
+        }
+    });
+
+// Именные доспехи/шлемы собирают имя из префикса и элемента NameList
+// («Grim Splendor»); целиком такая строка в корпусе не встречается.
+local function traducirNombrePartes(_m, _ret) {
+    if (typeof _ret != "string" || _ret == "") return _ret;
+    local t = tr(_ret);
+    if (t != _ret) return t;
+    if (typeof _m == "table") {
+        foreach (k in ["NameList", "PrefixList"]) {
+            if (!(k in _m) || typeof _m[k] != "array") continue;
+            foreach (entry in _m[k]) {
+                if (typeof entry != "string" || entry == "") continue;
+                local r = tr(entry);
+                if (r != entry && t.find(entry) != null)
+                    t = ::std.Str.replace(t, entry, r);
+            }
+        }
+    }
+    return t;
+}
+foreach (clase in [
+        "scripts/items/legend_armor/legend_cloth_named",
+        "scripts/items/legend_armor/legend_named_armor",
+        "scripts/items/legend_armor/legend_named_armor_upgrade",
+        "scripts/items/legend_helmets/legend_named_helmet",
+        "scripts/items/legend_helmets/legend_named_helmet_upgrade",
+        "scripts/items/accessory/legend_named_accessory",
+        "scripts/items/accessory/gloves/legend_named_glove"])
+    mod.hookTree(clase, function (q) {
+        q.getName = @(__original) function () {
+            return traducirNombrePartes(this.m, __original());
+        }
+    });

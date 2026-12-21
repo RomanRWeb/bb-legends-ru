@@ -6,6 +6,22 @@
 // английским, но интерфейс продолжит работать.
 (function ()
 {
+	// Правки вёрстки для русского текста: в списке павших длинная подпись
+	// порядка характеристик наезжает на радиокнопки, а в паузе подсказка
+	// переносится по одному символу в узком контейнере 12.8rem.
+	try
+	{
+		var estilo = document.createElement('style');
+		estilo.type = 'text/css';
+		estilo.appendChild(document.createTextNode(
+			'.world-obituary-screen .obituary-skill-display-controls { right: 34rem !important; }' +
+			'.world-obituary-screen .obituary-checkbox-bar { right: 1.5rem !important; }' +
+			'.world-obituary-screen .obituary-checkbox-label { white-space: nowrap; }' +
+			'.world-screen .paused-label, .world-screen .paused-spacebar-label { max-width: none !important; }'
+		));
+		(document.head || document.documentElement).appendChild(estilo);
+	}
+	catch (e) {}
 	var propio = function (_obj, _clave) { return Object.prototype.hasOwnProperty.call(_obj, _clave); };
 	var tr = function (_mapa, _texto) { return typeof _texto === 'string' && propio(_mapa, _texto) ? _mapa[_texto] : _texto; };
 
@@ -153,6 +169,8 @@
 		'Workshop': 'Мастерская',
 		'Repair': 'Ремонт',
 		'Campfire': 'Привал',
+		'Camping Tools': 'Походные инструменты',
+		'Manage your camping tools': 'Управление походными инструментами',
 		'Stables': 'Конюшни',
 		'Kitchen': 'Кухня',
 		'Intensive Care': 'Усиленное лечение',
@@ -187,6 +205,8 @@
 		'No one has been assigned to this tent.': 'За этой палаткой никто не закреплён.',
 		'PAUSED': 'ПАУЗА',
 		'(Press Spacebar)': '(Нажмите пробел)',
+		'ENCAMPED': 'В ЛАГЕРЕ',
+		'ENCAMPED\n(PAUSED)': 'В ЛАГЕРЕ\n(ПАУЗА)',
 		'Gold per 10 durability repaired': 'Золота за 10 ед. прочности ремонта',
 		'Gold per tool recovered': 'Золота за восстановленный инструмент',
 
@@ -664,8 +684,40 @@
 	// Обвинение/покупка у торговца, подписи обитателей.
 	if (typeof WorldScreenTopbarDayTimeModule !== 'undefined')
 	{
-		// тексты «Day N» приходят из Squirrel (WorldScreenTopbarIdentifier); их
-		// переводит Squirrel-хук, здесь только подписи паузы.
+		// Тексты «Day N» приходят из Squirrel (WorldScreenTopbarIdentifier); их
+		// переводит Squirrel-хук. Здесь центрируем и расширяем плашку паузы:
+		// её родитель шириной 12.8rem, иначе русская подсказка ломается по
+		// одному символу в столбик.
+		envuelve(WorldScreenTopbarDayTimeModule.prototype, 'showMessage', function ()
+		{
+			var centra = function (_d, _ancho)
+			{
+				if (!_d || !_d.length) return;
+				_d.css({
+					'text-align': 'center',
+					'width': _ancho + 'rem',
+					'margin-left': ((12.8 - _ancho) / 2) + 'rem',
+					'margin-right': '0rem',
+					'max-width': 'none'
+				});
+			};
+			try
+			{
+				var t = this.mPausedDiv.text();
+				if (propio(D, t)) this.mPausedDiv.text(D[t]);
+				this.mPausedDiv.html(this.mPausedDiv.html().replace(/\n/g, '<br>'));
+				retoca(this.mPausedDiv, '*', D);
+				retoca(this.mPausedSpacebarDiv, '*', D);
+				if (this.mPausedSpacebarDiv.children().length === 0)
+				{
+					var st = this.mPausedSpacebarDiv.text();
+					if (propio(D, st)) this.mPausedSpacebarDiv.text(D[st]);
+				}
+				centra(this.mPausedDiv, 48);
+				centra(this.mPausedSpacebarDiv, 40);
+			}
+			catch (e) {}
+		});
 	}
 
 	// Подзаголовок списка павших («N men have fallen...») ставится уже после
