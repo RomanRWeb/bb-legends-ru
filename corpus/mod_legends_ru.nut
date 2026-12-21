@@ -32475,7 +32475,7 @@ local pairs = [
     // context: ::Const.Strings.PerkDescription.Nimble
     {
         en = "\nSpecialize in light armor!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Hitpoint damage taken is reduced by up to [color=%negative%]60%[/color]. If you also have [color=%perk%]Relentless[/color], damage done to armor is reduced by [color=%negative%]33%[/color] of your Nimble damage reduction.\n\n• This value is lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above 15.\n\n• Does not affect damage from mental attacks or status effects.\n"
-        ru = "\nСпециализируйся на лёгкой броне!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаемый урон по ОЗ снижается до [color=%negative%]60%[/color]. Если у вас также есть [color=%perk%]Неумолимый[/color], урон броне снижается на [color=%negative%]33%[/color] от вашего снижения урона «Ловкача».\n\n• Это значение экспоненциально снижается суммарным штрафом к выносливости от брони и шлема свыше 15.\n\n• Не влияет на урон от ментальных атак и эффектов состояний.\n"
+        ru = "\nСпециализируйся на лёгкой броне!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Получаемый урон по ОЗ снижается до [color=%negative%]60%[/color]. Если у вас также есть [color=%perk%]Неумолимый[/color], урон броне снижается на [color=%negative%]33%[/color] от вашего снижения урона 'Ловкача'.\n\n• Это значение экспоненциально снижается суммарным штрафом к выносливости от брони и шлема свыше 15.\n\n• Не влияет на урон от ментальных атак и эффектов состояний.\n"
     }
     // context: ::Const.Strings.PerkDescription.NineLives
     {
@@ -32529,7 +32529,7 @@ local pairs = [
         // ::Const.Strings.PerkDescription.Relentless <- "\nDon't slow down!\n\n[color=%passive%][u]Passive:[/u][/color]\n• At all times your Initiative is reduced only by [color=%negative%]50%[/color] of your accumulated Fatigue, instead of all of it.\n\n• Using the [color=%skill%]Wait[/color] command will no longer give you a penalty to Initiative in the next round.\n\n• If you also have [color=%perk%]Nimble[/color], damage done to armor is reduced by [color=%negative%]33%[/color] of your Nimble damage reduction.\n\n• The threshold to sustain injuries on getting hit is increased by [color=%positive%]25%[/color].\n";
         mode = "pattern"
         en = "\nDon't slow down!\n\n[color=%passive%][u]Passive:[/u][/color]\n• At all times your Initiative is reduced only by [color=%negative%]50%[/color] of your accumulated Fatigue, instead of all of it.\n\n• Using the [color=%skill%]Wait[/color] command will no longer give you a penalty to Initiative in the next round.\n\n• If you also have [color=%perk%]Nimble[/color], damage done to armor is reduced by [color=%negative%]33%[/color] of your Nimble damage reduction.\n\n• The threshold to sustain injuries on getting hit is increased by [color=%positive%]25%[/color].\n"
-        ru = "\nНе сбавляй темп!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Ваша инициатива всегда снижается только на [color=%negative%]50%[/color] накопленной усталости, а не на всю её величину.\n\n• Использование команды [color=%skill%]Ждать[/color] больше не даёт штраф к инициативе в следующем раунде.\n\n• Если у вас также есть [color=%perk%]Ловкач[/color], урон броне снижается на [color=%negative%]33%[/color] от снижения урона «Ловкача».\n\n• Порог получения травм при попадании повышается на [color=%positive%]25%[/color].\n"
+        ru = "\nНе сбавляй темп!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Ваша инициатива всегда снижается только на [color=%negative%]50%[/color] накопленной усталости, а не на всю её величину.\n\n• Использование команды [color=%skill%]Ждать[/color] больше не даёт штраф к инициативе в следующем раунде.\n\n• Если у вас также есть [color=%perk%]Ловкач[/color], урон броне снижается на [color=%negative%]33%[/color] от снижения урона 'Ловкача'.\n\n• Порог получения травм при попадании повышается на [color=%positive%]25%[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.Rotation
     {
@@ -32639,7 +32639,7 @@ local pairs = [
         // ::Const.Strings.PerkDescription.Stalwart <- "\nUnyielding in the face of adversity, the stalwart warrior stands firm against all odds.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants passive immunity against being [color=%status%]Knocked Back[/color], [color=%status%]Pulled[/color], [color=%status%]Grabbed[/color] or [color=%status%]Swallowed[/color].\n• Applies to skills such as Knock Back, Hook and others that change a character's position.\n";
         mode = "pattern"
         en = "\nUnyielding in the face of adversity, the stalwart warrior stands firm against all odds.\n\n[color=%passive%][u]Passive:[/u][/color]\n• Grants passive immunity against being [color=%status%]Knocked Back[/color], [color=%status%]Pulled[/color], [color=%status%]Grabbed[/color] or [color=%status%]Swallowed[/color].\n• Applies to skills such as Knock Back, Hook and others that change a character's position.\n"
-        ru = "\nНепоколебимый перед лицом бед, стойкий воин твёрдо стоит против любых трудностей.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт пассивный иммунитет к состояниям [color=%status%]Отброшен[/color], [color=%status%]Притянут[/color], [color=%status%]Схвачен[/color] или [color=%status%]Проглочен[/color].\n\n• Действует на умения вроде «Отбросить», «Зацепить» и другие, меняющие положение персонажа.\n"
+        ru = "\nНепоколебимый перед лицом бед, стойкий воин твёрдо стоит против любых трудностей.\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Даёт пассивный иммунитет к состояниям [color=%status%]Отброшен[/color], [color=%status%]Притянут[/color], [color=%status%]Схвачен[/color] или [color=%status%]Проглочен[/color].\n\n• Действует на умения вроде 'Отбросить', 'Зацепить' и другие, меняющие положение персонажа.\n"
     }
     // context: ::Const.Strings.PerkDescription.Steadfast
     {
@@ -33000,7 +33000,7 @@ local pairs = [
     // context: ::Const.Strings.RumorsCivilian
     {
         en = "You seen those brutes with the sacks on their 'eds? Nah? Well if you do i'd be mindful of how close you get to 'em — these ones weren't like the rest, 'ollow they told me... or somthin'"
-        ru = "Видел тех громил с мешками на головах? Нет? Ну если увидишь, держись от них подальше — эти были не как остальные, «полые», что ли, они мне сказали... или вроде того"
+        ru = "Видел тех громил с мешками на головах? Нет? Ну если увидишь, держись от них подальше — эти были не как остальные, 'полые', что ли, они мне сказали... или вроде того"
     }
     // context: ::Const.Strings.RumorsCivilian
     {
@@ -34363,7 +34363,7 @@ local pairs = [
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "King's End Company"
-        ru = "Рота «Конец короля»"
+        ru = "Рота 'Конец короля'"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
@@ -34403,7 +34403,7 @@ local pairs = [
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Orcbane Company"
-        ru = "Рота «Погибель орков»"
+        ru = "Рота 'Погибель орков'"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
@@ -34778,7 +34778,7 @@ local pairs = [
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Hagbane Company"
-        ru = "Рота «Погибель ведьм»"
+        ru = "Рота 'Погибель ведьм'"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
@@ -34788,7 +34788,7 @@ local pairs = [
     // context: ::Const.Strings.MercenaryCompanyNames
     {
         en = "Kingslayer Company"
-        ru = "Рота «Цареубийца»"
+        ru = "Рота 'Цареубийца'"
     }
     // context: ::Const.Strings.MercenaryCompanyNames
     {
@@ -37113,7 +37113,7 @@ local pairs = [
     // context: ::Const.Strings.TerrainRegionNames
     {
         en = "Never Depths"
-        ru = "Пучина «Никогда»"
+        ru = "Пучина 'Никогда'"
     }
     // context: ::Const.Strings.TerrainRegionNames
     {
@@ -56190,7 +56190,7 @@ local pairs = [
     // context: beast_hunters_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_122.png[/img][/p][p]You and your kind make your living by hunting down the many beasts that beset villages on the fringes of civilization. It is dangerous work, but it pays well enough and there is always a bigger beast to slay and more crowns to earn.\n\n[color=#bcad8c]Beast Slayers:[/color] Start with three Beast Slayers and decent equipment, as well as some beast trophies. Beast Slayers gain a unique trait when fighting beasts. Chance to find others that support your cause.\n[color=#bcad8c]Expert Skulkers:[/color] See tracks from further away. Recruits gain a random Favoured Beast Enemy profession.\n[color=#bcad8c]Expert Skinners:[/color] Each beast you slay has a 50% chance to drop an additional trophy.\n[color=#bcad8c]Prejudice:[/color] Most people do not trust your kind, get 20% worse prices.[/p]"
-        ru = "[p=c][img]gfx/ui/events/event_122.png[/img][/p][p]Вы с вашими собратьями кормитесь, истребляя множество зверей, что докучают деревням на окраинах цивилизации. Работа опасная, но платят за неё достаточно хорошо, а чудовища всегда найдутся — были бы кроны.  [color=#bcad8c]Истребители чудовищ:[/color] Начинаете с тремя Истребителями чудовищ, достойным снаряжением и несколькими трофеями со зверей. Истребители чудовищ получают уникальную черту в бою со зверями. Есть шанс встретить других сторонников вашего дела. [color=#bcad8c]Искусные следопыты:[/color] Видите следы с большего расстояния. Новобранцы получают случайную профессию «Заклятый враг: Звери». [color=#bcad8c]Искусные свежеватели:[/color] С каждого убитого вами зверя с 50% шансом выпадает дополнительный трофей. [color=#bcad8c]Предубеждение:[/color] Большинство людей не доверяют вашему брату — цены у них на 20% хуже.[/p]"
+        ru = "[p=c][img]gfx/ui/events/event_122.png[/img][/p][p]Вы с вашими собратьями кормитесь, истребляя множество зверей, что докучают деревням на окраинах цивилизации. Работа опасная, но платят за неё достаточно хорошо, а чудовища всегда найдутся — были бы кроны.  [color=#bcad8c]Истребители чудовищ:[/color] Начинаете с тремя Истребителями чудовищ, достойным снаряжением и несколькими трофеями со зверей. Истребители чудовищ получают уникальную черту в бою со зверями. Есть шанс встретить других сторонников вашего дела. [color=#bcad8c]Искусные следопыты:[/color] Видите следы с большего расстояния. Новобранцы получают случайную профессию 'Заклятый враг: Звери'. [color=#bcad8c]Искусные свежеватели:[/color] С каждого убитого вами зверя с 50% шансом выпадает дополнительный трофей. [color=#bcad8c]Предубеждение:[/color] Большинство людей не доверяют вашему брату — цены у них на 20% хуже.[/p]"
     }
     // context: beast_hunters_scenario.o.onSpawnAssets.bro.improveMood()
     {
@@ -56210,12 +56210,12 @@ local pairs = [
     // context: beast_hunters_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "A young whelp from the city, %name% got a start in beast slaying by rooting out the warrens of 'vicious rabbits', as one puts it. You are not sure how true that is, but regardless %name% has demonstrated greats feats of arms on the battlefield more times than you can count."
-        ru = "Молодой щенок из города, %name% начал охотиться на чудовищ с того, что выкуривал «злобных кроликов» из их нор — как он сам выражается. Правда ли это, вы не уверены, но так или иначе %name% не раз и не два проявлял на поле боя чудеса ратного мастерства."
+        ru = "Молодой щенок из города, %name% начал охотиться на чудовищ с того, что выкуривал 'злобных кроликов' из их нор — как он сам выражается. Правда ли это, вы не уверены, но так или иначе %name% не раз и не два проявлял на поле боя чудеса ратного мастерства."
     }
     // context: beast_hunters_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "Grizzled vets are a rarity in beast slaying, and %name% sure ain't one. Instead, the 'slayer' started the foray into monster hunting by reading books instead of training the sword. Still a good enough warrior at heart, it is the study and preparation that gives %name% the edge in battle."
-        ru = "Седые ветераны среди истребителей чудовищ — редкость, и %name% явно не из них. Напротив, «истребитель» начал свой путь в охоте на монстров с книг, а не с меча. В душе он всё же достаточно хороший воин, но именно учёба и подготовка дают %name% преимущество в бою."
+        ru = "Седые ветераны среди истребителей чудовищ — редкость, и %name% явно не из них. Напротив, 'истребитель' начал свой путь в охоте на монстров с книг, а не с меча. В душе он всё же достаточно хороший воин, но именно учёба и подготовка дают %name% преимущество в бою."
     }
     // context: beast_hunters_scenario.o.onGenerateBro.bro.improveMood()
     {
@@ -56251,7 +56251,7 @@ local pairs = [
     // context: cultists_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "When %name% joined, the cultist warmly called you captain, saying \"tis a proper manner to pursue the path into the Black from whence we came\"."
-        ru = "Когда %name% вступил в отряд, культист тепло назвал вас капитаном, сказав, что «сие есть подобающий способ следовать тропой во Тьму, откуда мы пришли»."
+        ru = "Когда %name% вступил в отряд, культист тепло назвал вас капитаном, сказав, что 'сие есть подобающий способ следовать тропой во Тьму, откуда мы пришли'."
     }
     // context: cultists_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
@@ -56358,7 +56358,7 @@ local pairs = [
     // context: early_access_scenario.o.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
         en = "{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each other's asses' debt.}"
-        ru = "{Вы спасли жизнь %name% в бою против разбойников, а он отплатил услугой за услугу в засаде воров в переулке. Учитывая, что обычные преступники на пару уровней пониже разбойников, вы частенько подшучиваете над ним, что он всё ещё слегка не расплатился по долгу «спасения задниц друг друга».}"
+        ru = "{Вы спасли жизнь %name% в бою против разбойников, а он отплатил услугой за услугу в засаде воров в переулке. Учитывая, что обычные преступники на пару уровней пониже разбойников, вы частенько подшучиваете над ним, что он всё ещё слегка не расплатился по долгу 'спасения задниц друг друга'.}"
     }
     // context: early_access_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
@@ -56469,7 +56469,7 @@ local pairs = [
     // context: manhunters_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "{%name% is one of the worst people you have ever come to know. %They% is relentlessly brutal on the indebted, even by your measure, and is responsible for outright killing a few of your catches. That said, %their% mean streak will serve the company well. And given that you've already whipped %them% a time or three for losing inventory, you know %they% can take a hit as well as %they% can give it.}"
-        ru = "{%name% — один из худших людей, каких вы только знали. С должниками этот человек беспощадно жесток, даже по вашим меркам, и именно по его вине несколько ваших пленников отправились на тот свет. Тем не менее эта жилка жестокости сослужит компании добрую службу. А поскольку вы уже пару раз стегали его хлыстом за потерю «товара», вам известно: сносить удары он умеет не хуже, чем наносить их.}"
+        ru = "{%name% — один из худших людей, каких вы только знали. С должниками этот человек беспощадно жесток, даже по вашим меркам, и именно по его вине несколько ваших пленников отправились на тот свет. Тем не менее эта жилка жестокости сослужит компании добрую службу. А поскольку вы уже пару раз стегали его хлыстом за потерю 'товара', вам известно: сносить удары он умеет не хуже, чем наносить их.}"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[1].worsenMood()
     {
@@ -56484,7 +56484,7 @@ local pairs = [
     // context: manhunters_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
         en = "{You found %name% being lawed by city guards. It looked like they were gonna play a game of 'catch the scimitar' with %their% wrists until you intervened, opining that %they% owed the Gilder far before %they% owed any man. You hoped to offload %them% to high-paying Viziers, but none would take %them% as %they% was too 'learned' and seemed the exact sort of threat to spur an uprising. Unusual to a %person% of %their% standing, %they% does harbor a fair bit of respect for you.}"
-        ru = "{Вы нашли %name%, когда городская стража вершила над ним закон. Похоже, они собирались сыграть в «поймай скимитар» его запястьями, пока вы не вмешались, заметив, что он задолжал Златоликому куда больше, чем любому человеку. Вы надеялись перепродать его высокооплачиваемым визирям, но никто не взял его: слишком уж «учёный» и, кажется, как раз из тех угроз, что поднимают бунты. Необычно для человека его положения, но он питает к вам немалое уважение.}"
+        ru = "{Вы нашли %name%, когда городская стража вершила над ним закон. Похоже, они собирались сыграть в 'поймай скимитар' его запястьями, пока вы не вмешались, заметив, что он задолжал Златоликому куда больше, чем любому человеку. Вы надеялись перепродать его высокооплачиваемым визирям, но никто не взял его: слишком уж 'учёный' и, кажется, как раз из тех угроз, что поднимают бунты. Необычно для человека его положения, но он питает к вам немалое уважение.}"
     }
     // context: manhunters_scenario.o.onSpawnAssets.bros[2].worsenMood()
     {
@@ -56610,7 +56610,7 @@ local pairs = [
     // context: militia_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "%name% owned a farmstead that has long since gone underfoot of countless passing armies, including the very ones they've fought for. Their 'allegiance' to you is arguably the result of an empty belly more than anything."
-        ru = "%name% владел усадьбой, давно уже втоптанной в грязь бесчисленными проходящими армиями, в том числе и теми, за кого %name% сражался. Его «верность» вам — пожалуй, следствие пустого брюха больше, чем чего-либо ещё."
+        ru = "%name% владел усадьбой, давно уже втоптанной в грязь бесчисленными проходящими армиями, в том числе и теми, за кого %name% сражался. Его 'верность' вам — пожалуй, следствие пустого брюха больше, чем чего-либо ещё."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[1].worsenMood()
     {
@@ -56670,7 +56670,7 @@ local pairs = [
     // context: militia_scenario.o.onSpawnAssets.bros[8].getBackground().m.RawDescription
     {
         en = "%name% enjoys carousing ladies at the pub and chasing skirt in the church. You get the sense they've only tagged along to spread their sense of 'fun' around the world."
-        ru = "%name% любит кутить с дамами в таверне и волочиться за юбками в церкви. У вас создаётся впечатление, что он увязался с вами лишь затем, чтобы разнести своё понимание «веселья» по белу свету."
+        ru = "%name% любит кутить с дамами в таверне и волочиться за юбками в церкви. У вас создаётся впечатление, что он увязался с вами лишь затем, чтобы разнести своё понимание 'веселья' по белу свету."
     }
     // context: militia_scenario.o.onSpawnAssets.bros[9].getBackground().m.RawDescription
     {
@@ -56757,7 +56757,7 @@ local pairs = [
     // context: raiders_scenario.o.onSpawnAssets.bros[1].getBackground().m.RawDescription
     {
         en = "%name% was a %child% when taken from a southern village and raised amongst the barbarians of the wastes. While %they% learned the language and culture, %they% never fit in and was a constant victim of cruel jokes and games. You are not sure if %they% has followed you to return home or to get away from %their% northern 'family'."
-        ru = "%name% был ребёнком, когда его забрали из южной деревни и вырастили среди варваров пустошей. Он выучил язык и обычаи, но так и не прижился и постоянно становился жертвой жестоких шуток и забав. Вы не уверены, пошёл ли он с вами, чтобы вернуться домой или сбежать от своей северной «семьи»."
+        ru = "%name% был ребёнком, когда его забрали из южной деревни и вырастили среди варваров пустошей. Он выучил язык и обычаи, но так и не прижился и постоянно становился жертвой жестоких шуток и забав. Вы не уверены, пошёл ли он с вами, чтобы вернуться домой или сбежать от своей северной 'семьи'."
     }
     // context: raiders_scenario.o.onSpawnAssets.bros[2].getBackground().m.RawDescription
     {
@@ -56856,7 +56856,7 @@ local pairs = [
     // context: trader_scenario.o.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_41.png[/img][/p]You are running a small trading caravan and have most of your crowns invested into trading goods. But the roads have become dangerous - brigands and greenskins lay in ambush, and there are rumors of even worse things out there.\n\n [color=#bcad8c]Not a Warrior:[/color] Start with no renown, every non-combat recruit gains the Peaceable perk. Professional soldiers will cost 25% more and have a high chance of having additional bad traits and be less eager to stick around if things get tough. Cannot recruit outlaws.\n [color=#bcad8c]Avatar:[/color] Start with a cunning and wealthy merchant, the caravan will be dissolved if they die.\n [color=#bcad8c]Bribery:[/color] Pay off human enemies instead of fighting them. Peddlers cost 25% less.\n\n"
-        ru = "[p=c][img]gfx/ui/events/event_41.png[/img][/p]Вы ведёте небольшой торговый караван, и большая часть ваших крон вложена в товары. Но дороги стали опасны: разбойники и зеленокожие устраивают засады, а слухи говорят и о вещах похуже.\n\n[color=#bcad8c]Не воин:[/color] Начинаете без славы; каждый небоевой новобранец получает навык «Миролюбивый». Профессиональные солдаты обойдутся на 25% дороже, у них высокий шанс иметь дополнительные дурные черты, и они менее охотно остаются, когда становится трудно. Нельзя нанимать изгоев.\n\n[color=#bcad8c]Аватар:[/color] Начинаете с хитрым и богатым торговцем; караван распадётся, если он погибнет.\n\n[color=#bcad8c]Подкуп:[/color] Откупайтесь от врагов-людей вместо того, чтобы сражаться. Коробейники обходятся на 25% дешевле.\n\n"
+        ru = "[p=c][img]gfx/ui/events/event_41.png[/img][/p]Вы ведёте небольшой торговый караван, и большая часть ваших крон вложена в товары. Но дороги стали опасны: разбойники и зеленокожие устраивают засады, а слухи говорят и о вещах похуже.\n\n[color=#bcad8c]Не воин:[/color] Начинаете без славы; каждый небоевой новобранец получает навык 'Миролюбивый'. Профессиональные солдаты обойдутся на 25% дороже, у них высокий шанс иметь дополнительные дурные черты, и они менее охотно остаются, когда становится трудно. Нельзя нанимать изгоев.\n\n[color=#bcad8c]Аватар:[/color] Начинаете с хитрым и богатым торговцем; караван распадётся, если он погибнет.\n\n[color=#bcad8c]Подкуп:[/color] Откупайтесь от врагов-людей вместо того, чтобы сражаться. Коробейники обходятся на 25% дешевле.\n\n"
     }
     // context: trader_scenario.o.onSpawnAssets.bro.worsenMood()
     {
@@ -68759,7 +68759,7 @@ local pairs = [
     {
         mode = "pattern"
         en = "[img]gfx/ui/events/event_180.png[/img]{You put your hands on your hips, hock a gob of spit at the zealot's feet, and stand your ground.%SPEECH_ON%Well? Bring him out. I'm ready to be smote.%SPEECH_OFF%The man's crazed grin widens, and he wordlessly motions his champion forward from the crowd. A huge man clad head-to-toe in trophy-adorned armor steps forward, his weapons held at the ready.%SPEECH_ON%And Young Anselm said, 'Suffer not the plague in y-%SPEECH_OFF%The man is cut off mid-sentence by a high-pitched, inhuman scream as a blur you vaguely recognize to be %oathtaker% the oathtaker dashes forward. <p1:word> is upon the very-surprised Oathbringer in an instant, and in another instant <p2:word> has caved the man's head in and is madly pulverizing it into a squelching red mist.\n\nThe mob, even more perturbed than you are, backs away slowly before scattering like the wind. You and %randombrother% manage to pull the screaming Oathtaker off the body before <p3:word> can fully destroy it, and by the time <p4:word>'s calmed down it seems whatever fire stirred in the laity has died down. There are no signs of life in the village beyond nervous glances peeking out from boarded up windows. An almost normal reception for a mercenary company, if one ignores the ruined body on the street. You tell the men to try to salvage the Oathbringer's armor and continue on your way.}"
-        ru = "[img]gfx/ui/events/event_180.png[/img]{Вы упираете руки в бока, сплёвываете комок слюны к ногам фанатика и остаётесь на месте.%SPEECH_ON%Ну? Выводи его. Я готов принять кару.%SPEECH_OFF%Безумная ухмылка мужчины становится шире, и он молча манит своего чемпиона из толпы. Вперёд выступает огромный человек, с ног до головы закованный в броню, украшенную трофеями, с оружием наготове.%SPEECH_ON%И сказал Юный Ансельм: «Не терпите язву в сво...%SPEECH_OFF%Фразу прерывает высокий нечеловеческий вопль: размытое пятно, в котором вы смутно узнаёте %oathtaker%, клятвенника, бросается вперёд. Он мгновенно настигает весьма удивлённого Клятвоносца и в следующее мгновение проламывает ему голову, яростно превращая её в хлюпающий красный туман.\n\nТолпа, потрясённая даже сильнее вас, медленно пятится, а затем разбегается, как ветер. Вы и %randombrother% успеваете оттащить вопящего Клятвенника от тела, прежде чем он успевает его полностью уничтожить, а когда он успокаивается, кажется, будто огонь, разжёгший мирян, погас. В деревне нет признаков жизни, кроме нервных взглядов из-за заколоченных окон. Почти обычный приём для наёмной компании, если не считать изуродованного тела на улице. Вы велите людям попытаться снять с Клятвоносца доспехи и продолжаете путь.}"
+        ru = "[img]gfx/ui/events/event_180.png[/img]{Вы упираете руки в бока, сплёвываете комок слюны к ногам фанатика и остаётесь на месте.%SPEECH_ON%Ну? Выводи его. Я готов принять кару.%SPEECH_OFF%Безумная ухмылка мужчины становится шире, и он молча манит своего чемпиона из толпы. Вперёд выступает огромный человек, с ног до головы закованный в броню, украшенную трофеями, с оружием наготове.%SPEECH_ON%И сказал Юный Ансельм: 'Не терпите язву в сво...%SPEECH_OFF%Фразу прерывает высокий нечеловеческий вопль: размытое пятно, в котором вы смутно узнаёте %oathtaker%, клятвенника, бросается вперёд. Он мгновенно настигает весьма удивлённого Клятвоносца и в следующее мгновение проламывает ему голову, яростно превращая её в хлюпающий красный туман.\n\nТолпа, потрясённая даже сильнее вас, медленно пятится, а затем разбегается, как ветер. Вы и %randombrother% успеваете оттащить вопящего Клятвенника от тела, прежде чем он успевает его полностью уничтожить, а когда он успокаивается, кажется, будто огонь, разжёгший мирян, погас. В деревне нет признаков жизни, кроме нервных взглядов из-за заколоченных окон. Почти обычный приём для наёмной компании, если не считать изуродованного тела на улице. Вы велите людям попытаться снять с Клятвоносца доспехи и продолжаете путь.}"
     }
     // context: explorers_paladin_mob_event.screen.start.List.push().text
     {
@@ -68776,7 +68776,7 @@ local pairs = [
     // context: explorers_paladin_mob_event.screen.start._event.m.Dude.getBackground().m.RawDescription
     {
         en = "You met %name% in a small, backwards village where a local clergyman tried to use the Oathtaker to scare the %companyname% off. Hearing of your quest, %they% instead decided to join the company. The %person% gives endless sermons about Young Anselm's virtues and some sort of 'Oath of Illness', which wears a little thin, but you've no complaints about %their% skills as a fighter."
-        ru = "Вы встретили %name% в маленькой захолустной деревушке, где местный священник пытался с помощью Клятвенника отпугнуть %companyname%. Услышав о вашем походе, он вместо этого решил присоединиться к компании. Этот человек читает бесконечные проповеди о добродетелях Юного Ансельма и о какой-то «Клятве недуга», что слегка приедается, но на его бойцовские навыки у вас жалоб нет."
+        ru = "Вы встретили %name% в маленькой захолустной деревушке, где местный священник пытался с помощью Клятвенника отпугнуть %companyname%. Услышав о вашем походе, он вместо этого решил присоединиться к компании. Этот человек читает бесконечные проповеди о добродетелях Юного Ансельма и о какой-то 'Клятве недуга', что слегка приедается, но на его бойцовские навыки у вас жалоб нет."
     }
     // context: explorers_paladin_mob_event.screen.start.Text
     {
@@ -69153,7 +69153,7 @@ local pairs = [
     // context: addNCSetting().::MSU.Class.EnumSetting()
     {
         en = "Sets the gender of the commander in scenarios with an avatar present (Random Solo included, but not the other random scenarios). Leave at random to have it follow the percentage specified in Female Character % setting."
-        ru = "Задаёт пол командующего в сценариях с аватаром (включая «Случайного одиночку», но не другие случайные сценарии). Оставьте «Случайно», чтобы пол следовал проценту из настройки «Доля женщин среди персонажей игрока, %»."
+        ru = "Задаёт пол командующего в сценариях с аватаром (включая 'Случайного одиночку', но не другие случайные сценарии). Оставьте 'Случайно', чтобы пол следовал проценту из настройки 'Доля женщин среди персонажей игрока, %'."
     }
     // context: addNCSetting().::MSU.Class.SettingsSpacer()
     // en = "Spacer2t"  // внутренний идентификатор spacer/divider
@@ -69479,7 +69479,7 @@ local pairs = [
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
         en = "Show the trade history of items, such as where they were produced or imported from.\n\nHas no effect if World Economy is disabled"
-        ru = "Показывать историю торговли предметов: где они произведены или откуда привезены.\n\nНе действует, если отключена «Мировая экономика»"
+        ru = "Показывать историю торговли предметов: где они произведены или откуда привезены.\n\nНе действует, если отключена 'Мировая экономика'"
     }
     // context: tooltip.addElement().::MSU.Class.BooleanSetting()
     {
@@ -94973,7 +94973,7 @@ local pairs = [
     // context: legends_assassin_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_51.png[/img][/p][p] An assassin down on their luck with limited supplies. \n\n[color=#bcad8c]Dirty Deeds:[/color] You will grant the Backstabber perk to anyone who joins you. \n[color=#bcad8c]Underworld:[/color] You have a small chance of finding other Assassins for hire. Outlaws are 50% cheaper to hire and maintain, all other backgrounds are the same cost.\n[color=#bcad8c]Avatar:[/color] Begin alone. If you die, it is game over.[/p]"
-        ru = "[p=c][img]gfx/ui/events/event_51.png[/img][/p][p] Убийца, которого преследуют неудачи, с ограниченными припасами. \n\n[color=#bcad8c]Грязные делишки:[/color] Вы даруете навык «Удар в спину» каждому, кто к вам присоединится. \n[color=#bcad8c]Преступный мир:[/color] У вас есть небольшой шанс встретить других Убийц для найма. Изгоев можно нанять и содержать на 50% дешевле, остальные предыстории обходятся в ту же цену.\n[color=#bcad8c]Аватар:[/color] Начинаете в одиночку. Если вы погибнете, игра окончена.[/p]"
+        ru = "[p=c][img]gfx/ui/events/event_51.png[/img][/p][p] Убийца, которого преследуют неудачи, с ограниченными припасами. \n\n[color=#bcad8c]Грязные делишки:[/color] Вы даруете навык 'Удар в спину' каждому, кто к вам присоединится. \n[color=#bcad8c]Преступный мир:[/color] У вас есть небольшой шанс встретить других Убийц для найма. Изгоев можно нанять и содержать на 50% дешевле, остальные предыстории обходятся в ту же цену.\n[color=#bcad8c]Аватар:[/color] Начинаете в одиночку. Если вы погибнете, игра окончена.[/p]"
     }
     // context: legends_assassin_scenario.onHiredByScenario._bro.worsenMood()
     {
@@ -95010,7 +95010,7 @@ local pairs = [
     // context: legends_berserker_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_139.png[/img][/p][p]You are a barbarian berserker, driven by an unbound rage. Watching your family be slaughtered drove you into a self-destructive frenzy of violence and revenge.\n\n[color=#bcad8c]Berserker Madness:[/color] Unlock powerful abilities that allow you to fight naked and bare-handed.\n[color=#bcad8c]Infectious Rage:[/color] Only the insane, violent or desperate will join you. You will grant the Berserk perk to anyone who joins you in battle. You have a tiny chance of finding other berserkers for hire.\n[color=#bcad8c]Avatar:[/color] Begin alone. If you die, it is game over.[/p]"
-        ru = "[p=c][img]gfx/ui/events/event_139.png[/img][/p][p]Вы — варвар-берсерк, движимый безудержной яростью. Вид убитой семьи вверг вас в саморазрушительное безумие насилия и мести.\n\n[color=#bcad8c]Безумие берсерка:[/color] Откройте мощные способности, позволяющие сражаться нагишом и голыми руками.\n[color=#bcad8c]Заразительная ярость:[/color] К вам присоединятся только безумные, жестокие или отчаявшиеся. Вы даруете навык «Берсерк» каждому, кто присоединится к вам в бою. У вас крошечный шанс встретить других берсерков для найма.\n[color=#bcad8c]Аватар:[/color] Начинаете в одиночку. Если вы погибнете, игра окончена.[/p]"
+        ru = "[p=c][img]gfx/ui/events/event_139.png[/img][/p][p]Вы — варвар-берсерк, движимый безудержной яростью. Вид убитой семьи вверг вас в саморазрушительное безумие насилия и мести.\n\n[color=#bcad8c]Безумие берсерка:[/color] Откройте мощные способности, позволяющие сражаться нагишом и голыми руками.\n[color=#bcad8c]Заразительная ярость:[/color] К вам присоединятся только безумные, жестокие или отчаявшиеся. Вы даруете навык 'Берсерк' каждому, кто присоединится к вам в бою. У вас крошечный шанс встретить других берсерков для найма.\n[color=#bcad8c]Аватар:[/color] Начинаете в одиночку. Если вы погибнете, игра окончена.[/p]"
     }
     // context: legends_berserker_scenario.onSpawnPlayer.houses[i].Faction.addPlayerRelation()
     {
@@ -95036,7 +95036,7 @@ local pairs = [
     // context: legends_crusader_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_35.png[/img][/p][p]Sent on a holy quest to rid the world of undead, you walk a righteous path. \n\n[color=#bcad8c]Pure of Heart:[/color] You cannot recruit outlaw backgrounds, while pious recruits and squires cost less.\n[color=#bcad8c]Strict Sermons:[/color] You will grant the Fortified Mind perk to any pious background that joins you. Find Pilgrims to aid you on your journey.\n[color=#bcad8c]Avatar:[/color] If your crusader dies, the campaign ends.[/p]"
-        ru = "[p=c][img]gfx/ui/events/event_35.png[/img][/p][p]Отправленный в святой поход, чтобы очистить мир от нежити, вы идёте праведным путём. \n\n[color=#bcad8c]Чистый сердцем:[/color] Вы не можете нанимать предыстории изгоев, а набожные новобранцы и оруженосцы обходятся дешевле.\n[color=#bcad8c]Строгие проповеди:[/color] Вы даруете навык «Укреплённый разум» любой набожной предыстории, которая к вам присоединится. Ищите Паломников, чтобы они помогли вам в пути.\n[color=#bcad8c]Аватар:[/color] Если ваш крестоносец погибнет, кампания закончится.[/p]"
+        ru = "[p=c][img]gfx/ui/events/event_35.png[/img][/p][p]Отправленный в святой поход, чтобы очистить мир от нежити, вы идёте праведным путём. \n\n[color=#bcad8c]Чистый сердцем:[/color] Вы не можете нанимать предыстории изгоев, а набожные новобранцы и оруженосцы обходятся дешевле.\n[color=#bcad8c]Строгие проповеди:[/color] Вы даруете навык 'Укреплённый разум' любой набожной предыстории, которая к вам присоединится. Ищите Паломников, чтобы они помогли вам в пути.\n[color=#bcad8c]Аватар:[/color] Если ваш крестоносец погибнет, кампания закончится.[/p]"
     }
     // context: legends_crusader_scenario.onHiredByScenario._bro.improveMood()
     {
@@ -95211,7 +95211,7 @@ local pairs = [
     // context: legends_inquisition_scenario.create.m.Description
     {
         en = "[p=c][img]gfx/ui/events/event_40.png[/img][/p]There is a great evil in the world, the undead walk the earth and cultists hide in every town. The holy must purge the filth.\n\n[color=#bcad8c]Endless Dead:[/color] Begins with the Undead Crisis already underway, and it can repeat \n\n[color=#bcad8c]Righteous Cause:[/color] Can't recruit outlaw backgrounds but more holy backgrounds available to hire\n[color=#bcad8c]Penitence:[/color] Anyone you hire gains the Mind over Body perk.\n"
-        ru = "[p=c][img]gfx/ui/events/event_40.png[/img][/p]В мире царит великое зло: нежить бродит по земле, а культисты прячутся в каждом городе. Святые должны очистить мир от скверны.\n\n[color=#bcad8c]Нескончаемые мертвецы:[/color] Начинается с уже идущего Нашествия нежити, и оно может повториться \n\n[color=#bcad8c]Праведное дело:[/color] Нельзя нанимать предыстории изгоев, зато доступно больше святых предысторий для найма\n[color=#bcad8c]Епитимья:[/color] Любой нанятый вами получает навык «Разум над телом».\n"
+        ru = "[p=c][img]gfx/ui/events/event_40.png[/img][/p]В мире царит великое зло: нежить бродит по земле, а культисты прячутся в каждом городе. Святые должны очистить мир от скверны.\n\n[color=#bcad8c]Нескончаемые мертвецы:[/color] Начинается с уже идущего Нашествия нежити, и оно может повториться \n\n[color=#bcad8c]Праведное дело:[/color] Нельзя нанимать предыстории изгоев, зато доступно больше святых предысторий для найма\n[color=#bcad8c]Епитимья:[/color] Любой нанятый вами получает навык 'Разум над телом'.\n"
     }
     // context: legends_inquisition_scenario.onSpawnAssets.bros[0].getBackground().m.RawDescription
     {
