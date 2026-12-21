@@ -46,13 +46,13 @@ local CATEGORIAS = {
 
 // Служебные строки базовой игры, которых нет в корпусе Legends.
 local EXTRAS = {
-    "Steady" = "Уравновешен",
-    "Wavering" = "Нерешителен",
-    "Breaking" = "Сломлен",
-    "Fleeing" = "Отступает",
-    "Confident" = "Решителен",
-    "Bold" = "Непоколебим",
-    "WaveringMorale" = "Нерешителен"
+    ["Steady"] = "Уравновешен",
+    ["Wavering"] = "Нерешителен",
+    ["Breaking"] = "Сломлен",
+    ["Fleeing"] = "Отступает",
+    ["Confident"] = "Решителен",
+    ["Bold"] = "Непоколебим",
+    ["WaveringMorale"] = "Нерешителен"
 };
 
 local function trNombre(_s) {
