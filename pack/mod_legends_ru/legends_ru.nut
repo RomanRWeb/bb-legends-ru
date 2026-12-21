@@ -86,6 +86,50 @@ local function unirLista(_arr) {
     return s;
 }
 
+// Имена деревьев профессий (первое слово ключа ProfessionTree).
+local ARBOLES = {
+    Core = "Ядро",
+    Default = "По умолчанию",
+    Alchemist = "Алхимик",
+    Bard = "Бард",
+    Beast = "Зверь",
+    Blacksmith = "Кузнец",
+    Bounty = "Награда",
+    Caravaneering = "Караванное дело",
+    Cartography = "Картография",
+    Chirurgeon = "Хирург",
+    Cooking = "Готовка",
+    Dog = "Собаки",
+    Enchanter = "Зачарователь",
+    Fletcher = "Мастер стрел",
+    Gladiator = "Гладиатор",
+    Guildsman = "Гильдейский",
+    Highwayman = "Дорожный разбойник",
+    Inventor = "Изобретатель",
+    Mining = "Добыча",
+    Negotiator = "Переговорщик",
+    Organized = "Порядок",
+    Pathfinder = "Следопыт",
+    Pennypincher = "Скряга",
+    Recruiter = "Вербовщик",
+    Scavenger = "Сборщик",
+    Scribe = "Писец",
+    Spy = "Шпион",
+    Sweet = "Красноречие",
+    Tailor = "Портной",
+    Tanner = "Кожевник",
+    Tradesman = "Мастеровой",
+    Trainer = "Инструктор",
+    Trapper = "Зверолов",
+    Woodsman = "Лесник",
+    Woodworking = "Деревообработка"
+};
+
+local function trArbol(_s) {
+    if (_s in ARBOLES) return ARBOLES[_s];
+    return trNombre(_s);
+}
+
 local function trColetilla(_s) {
     if (!::std.Str.startswith(_s, MARCA)) return _s;
     local fin = _s.len() - CIERRA.len();
@@ -117,7 +161,7 @@ local function trColetilla(_s) {
     if (enNombres.len() == 0) return _s;
     local nombres = [];
     foreach (n in enNombres)
-        nombres.push(tipo == "perk" ? trGrupo(n) : trNombre(n));
+        nombres.push(tipo == "perk" ? trGrupo(n) : trArbol(n));
     local color = "[color=#0b0084]";
     if (tipo == "perk") {
         if (nombres.len() == 1)
