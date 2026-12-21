@@ -21426,4002 +21426,4002 @@ local pairs = [
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hildoin"
-        ru = ""
+        ru = "Хильдоин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hucbert"
-        ru = ""
+        ru = "Хукберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hugbert"
-        ru = ""
+        ru = "Хугберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Imnachar"
-        ru = ""
+        ru = "Имнахар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ingalbert"
-        ru = ""
+        ru = "Ингальберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ingomer"
-        ru = ""
+        ru = "Ингомер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ivo"
-        ru = ""
+        ru = "Иво"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Karloman"
-        ru = ""
+        ru = "Карломан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lambert"
-        ru = ""
+        ru = "Ламберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lantbert"
-        ru = ""
+        ru = "Лантберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Leudast"
-        ru = ""
+        ru = "Леудаст"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lothar"
-        ru = ""
+        ru = "Лотарь"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Magnachar"
-        ru = ""
+        ru = "Магнахар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Magneric"
-        ru = ""
+        ru = "Магнерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Mainard"
-        ru = ""
+        ru = "Майнард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Mallobaudes"
-        ru = ""
+        ru = "Маллобавд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Marachar"
-        ru = ""
+        ru = "Марахар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Marcomer"
-        ru = ""
+        ru = "Маркомир"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Marell"
-        ru = ""
+        ru = "Марелл"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Martin"
-        ru = ""
+        ru = "Мартин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Maurifi"
-        ru = ""
+        ru = "Маурифи"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Meginhard"
-        ru = ""
+        ru = "Мегинхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Merogais"
-        ru = ""
+        ru = "Мерогей"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Merovech"
-        ru = ""
+        ru = "Меровей"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Munderic"
-        ru = ""
+        ru = "Мундерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Niebelung"
-        ru = ""
+        ru = "Нибелунг"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Odelric"
-        ru = ""
+        ru = "Одельрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Odolric"
-        ru = ""
+        ru = "Одольрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Otbert"
-        ru = ""
+        ru = "Отберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Otgeri"
-        ru = ""
+        ru = "Отгери"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Otker"
-        ru = ""
+        ru = "Откер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Pepin"
-        ru = ""
+        ru = "Пипин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Pharamond"
-        ru = ""
+        ru = "Фарамонд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Pippin"
-        ru = ""
+        ru = "Пиппин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Radulf"
-        ru = ""
+        ru = "Радульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ragambald"
-        ru = ""
+        ru = "Рагамбальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ragena"
-        ru = ""
+        ru = "Рагена"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ragenard"
-        ru = ""
+        ru = "Рагенард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raginari"
-        ru = ""
+        ru = "Рагинари"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ragnachar"
-        ru = ""
+        ru = "Рагнахар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ragnald"
-        ru = ""
+        ru = "Рагнальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ragno"
-        ru = ""
+        ru = "Рагно"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raimbold"
-        ru = ""
+        ru = "Раймбальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rainald"
-        ru = ""
+        ru = "Райнальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ramnulf"
-        ru = ""
+        ru = "Рамнульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rathar"
-        ru = ""
+        ru = "Ратхар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raynold"
-        ru = ""
+        ru = "Райнольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reginari"
-        ru = ""
+        ru = "Регинари"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ricchar"
-        ru = ""
+        ru = "Рикхар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rignomer"
-        ru = ""
+        ru = "Ригномер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Roland"
-        ru = ""
+        ru = "Роланд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Robert"
-        ru = ""
+        ru = "Роберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rotbert"
-        ru = ""
+        ru = "Ротберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Segoin"
-        ru = ""
+        ru = "Сегоин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Seguin"
-        ru = ""
+        ru = "Сегин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sicbald"
-        ru = ""
+        ru = "Сикбальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sichar"
-        ru = ""
+        ru = "Сихар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sicland"
-        ru = ""
+        ru = "Сикланд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sicleard"
-        ru = ""
+        ru = "Сиклеард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Siclevold"
-        ru = ""
+        ru = "Сиклевольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sigebald"
-        ru = ""
+        ru = "Сигебальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sigebert"
-        ru = ""
+        ru = "Сигеберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sigeric"
-        ru = ""
+        ru = "Сигерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sigismund"
-        ru = ""
+        ru = "Сигизмунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sigobert"
-        ru = ""
+        ru = "Сигоберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sinop"
-        ru = ""
+        ru = "Синоп"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sunnegisil"
-        ru = ""
+        ru = "Суннегизиль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sunno"
-        ru = ""
+        ru = "Сунно"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Tancrad"
-        ru = ""
+        ru = "Танкрад"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Tancred"
-        ru = ""
+        ru = "Танкред"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Tassilo"
-        ru = ""
+        ru = "Тассило"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Teotbert"
-        ru = ""
+        ru = "Теотберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Tetbert"
-        ru = ""
+        ru = "Тетберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Teutbald"
-        ru = ""
+        ru = "Теутбальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Teutbert"
-        ru = ""
+        ru = "Теутберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Theoric"
-        ru = ""
+        ru = "Теорик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Theudebald"
-        ru = ""
+        ru = "Теудебальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Theudemeres"
-        ru = ""
+        ru = "Теудемер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Theuderic"
-        ru = ""
+        ru = "Теудерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Theudoald"
-        ru = ""
+        ru = "Теудоальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Theutbald"
-        ru = ""
+        ru = "Теутбальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Trutgaud"
-        ru = ""
+        ru = "Трутгауд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Vuitard"
-        ru = ""
+        ru = "Вуитард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Vulfari"
-        ru = ""
+        ru = "Вульфари"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Vulframn"
-        ru = ""
+        ru = "Вульфрамн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Vulvari"
-        ru = ""
+        ru = "Вульвари"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Waltgaud"
-        ru = ""
+        ru = "Вальтгауд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Werinbert"
-        ru = ""
+        ru = "Веринберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wilbert"
-        ru = ""
+        ru = "Вильберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Willichar"
-        ru = ""
+        ru = "Виллихар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wolfari"
-        ru = ""
+        ru = "Вольфари"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adalhard"
-        ru = ""
+        ru = "Адальхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adam"
-        ru = ""
+        ru = "Адам"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ademar"
-        ru = ""
+        ru = "Адемар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alarich"
-        ru = ""
+        ru = "Аларих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alberich"
-        ru = ""
+        ru = "Альберих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alois"
-        ru = ""
+        ru = "Алоис"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Amadeus"
-        ru = ""
+        ru = "Амадей"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Amalrich"
-        ru = ""
+        ru = "Амальрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Andreas"
-        ru = ""
+        ru = "Андреас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Anselm"
-        ru = ""
+        ru = "Ансельм"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Archembald"
-        ru = ""
+        ru = "Архембальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Augustin"
-        ru = ""
+        ru = "Августин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Baldarich"
-        ru = ""
+        ru = "Бальдарих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Baldewin"
-        ru = ""
+        ru = "Бальдевин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Baldomar"
-        ru = ""
+        ru = "Бальдомар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Baldur"
-        ru = ""
+        ru = "Бальдур"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Berard"
-        ru = ""
+        ru = "Берард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Berengar"
-        ru = ""
+        ru = "Беренгар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Berthold"
-        ru = ""
+        ru = "Бертольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Christopher"
-        ru = ""
+        ru = "Кристофер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dieter"
-        ru = ""
+        ru = "Дитер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dietmar"
-        ru = ""
+        ru = "Дитмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dietpold"
-        ru = ""
+        ru = "Дитпольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dietrich"
-        ru = ""
+        ru = "Дитрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dietwin"
-        ru = ""
+        ru = "Дитвин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eberhard"
-        ru = ""
+        ru = "Эберхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eginolf"
-        ru = ""
+        ru = "Эгинольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ehrenfried"
-        ru = ""
+        ru = "Эренфрид"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ekkehard"
-        ru = ""
+        ru = "Эккехард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Emelrich"
-        ru = ""
+        ru = "Эмельрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Emich"
-        ru = ""
+        ru = "Эмих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Emmerich"
-        ru = ""
+        ru = "Эммерих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Erich"
-        ru = ""
+        ru = "Эрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ferdinand"
-        ru = ""
+        ru = "Фердинанд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Filibert"
-        ru = ""
+        ru = "Филиберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Folkhard"
-        ru = ""
+        ru = "Фолькхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Folkmar"
-        ru = ""
+        ru = "Фолькмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Franz"
-        ru = ""
+        ru = "Франц"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Friedrich"
-        ru = ""
+        ru = "Фридрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gautselin"
-        ru = ""
+        ru = "Гаутселин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gebhard"
-        ru = ""
+        ru = "Гебхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerlach"
-        ru = ""
+        ru = "Герлах"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Giselbert"
-        ru = ""
+        ru = "Гизельберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gottfried"
-        ru = ""
+        ru = "Готфрид"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gotthard"
-        ru = ""
+        ru = "Готхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gottschalk"
-        ru = ""
+        ru = "Готшальк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gotzelo"
-        ru = ""
+        ru = "Гоцело"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hartmann"
-        ru = ""
+        ru = "Хартман"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hardwin"
-        ru = ""
+        ru = "Хардвин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Heinrich"
-        ru = ""
+        ru = "Генрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Helferich"
-        ru = ""
+        ru = "Хельферих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Heribert"
-        ru = ""
+        ru = "Хериберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hesso"
-        ru = ""
+        ru = "Хессо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hugo"
-        ru = ""
+        ru = "Гуго"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Humbert"
-        ru = ""
+        ru = "Гумберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hupold"
-        ru = ""
+        ru = "Хупольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Iwo"
-        ru = ""
+        ru = "Иво"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Karlmann"
-        ru = ""
+        ru = "Карлман"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Kaspar"
-        ru = ""
+        ru = "Каспар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Kuno"
-        ru = ""
+        ru = "Куно"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Landolf"
-        ru = ""
+        ru = "Ландольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Leopold"
-        ru = ""
+        ru = "Леопольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liudolf"
-        ru = ""
+        ru = "Людольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liutbert"
-        ru = ""
+        ru = "Лютберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liutbrand"
-        ru = ""
+        ru = "Лютбранд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liutpold"
-        ru = ""
+        ru = "Лютпольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lutbert"
-        ru = ""
+        ru = "Лутберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Manegold"
-        ru = ""
+        ru = "Манегольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Markward"
-        ru = ""
+        ru = "Марквард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Matthias"
-        ru = ""
+        ru = "Маттиас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Meinhard"
-        ru = ""
+        ru = "Майнхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Milo"
-        ru = ""
+        ru = "Мило"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Nikolaus"
-        ru = ""
+        ru = "Николаус"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Poppo"
-        ru = ""
+        ru = "Поппо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Radbot"
-        ru = ""
+        ru = "Радбот"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reinhard"
-        ru = ""
+        ru = "Рейнхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reinhold"
-        ru = ""
+        ru = "Рейнхольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ruprecht"
-        ru = ""
+        ru = "Рупрехт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rutger"
-        ru = ""
+        ru = "Рутгер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Siegfried"
-        ru = ""
+        ru = "Зигфрид"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sieghard"
-        ru = ""
+        ru = "Зигхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Siegmund"
-        ru = ""
+        ru = "Зигмунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Stefan"
-        ru = ""
+        ru = "Стефан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Theodorich"
-        ru = ""
+        ru = "Теодорих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thietmar"
-        ru = ""
+        ru = "Титмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Udalrich"
-        ru = ""
+        ru = "Удальрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ulrich"
-        ru = ""
+        ru = "Ульрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Viktor"
-        ru = ""
+        ru = "Виктор"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Walram"
-        ru = ""
+        ru = "Вальрам"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Walther"
-        ru = ""
+        ru = "Вальтер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Welf"
-        ru = ""
+        ru = "Вельф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Werner"
-        ru = ""
+        ru = "Вернер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wido"
-        ru = ""
+        ru = "Видо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wigerich"
-        ru = ""
+        ru = "Вигерих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wilhelm"
-        ru = ""
+        ru = "Вильгельм"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wolfgang"
-        ru = ""
+        ru = "Вольфганг"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wolfram"
-        ru = ""
+        ru = "Вольфрам"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adelbrik"
-        ru = ""
+        ru = "Адельбрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aitet"
-        ru = ""
+        ru = "Айтет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aldgisl"
-        ru = ""
+        ru = "Альдгисл"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Audulf"
-        ru = ""
+        ru = "Аудульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Auutet"
-        ru = ""
+        ru = "Аутет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Avin"
-        ru = ""
+        ru = "Авин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Avo"
-        ru = ""
+        ru = "Аво"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Avuko"
-        ru = ""
+        ru = "Авуко"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Avutet"
-        ru = ""
+        ru = "Авутет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bavo"
-        ru = ""
+        ru = "Баво"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bentet"
-        ru = ""
+        ru = "Бентет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Blekulf"
-        ru = ""
+        ru = "Блекульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Blithulf"
-        ru = ""
+        ru = "Блитульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Brunhard"
-        ru = ""
+        ru = "Брунхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bubo"
-        ru = ""
+        ru = "Бубо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Edulf"
-        ru = ""
+        ru = "Эдульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Egildeg"
-        ru = ""
+        ru = "Эгильдег"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eilbern"
-        ru = ""
+        ru = "Эйльберн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eilherd"
-        ru = ""
+        ru = "Эйльхерд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eilulf"
-        ru = ""
+        ru = "Эйльульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eilward"
-        ru = ""
+        ru = "Эйльвард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eldei"
-        ru = ""
+        ru = "Эльдей"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Elderd"
-        ru = ""
+        ru = "Эльдерд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Elhard"
-        ru = ""
+        ru = "Эльхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Engilbald"
-        ru = ""
+        ru = "Энгильбальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Enhard"
-        ru = ""
+        ru = "Энхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Entet"
-        ru = ""
+        ru = "Энтет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Esulf"
-        ru = ""
+        ru = "Эсульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Euitet"
-        ru = ""
+        ru = "Эвитет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Euuerhard"
-        ru = ""
+        ru = "Эверхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Focko"
-        ru = ""
+        ru = "Фокко"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Folcbald"
-        ru = ""
+        ru = "Фолькбальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Folkbern"
-        ru = ""
+        ru = "Фолькберн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Folkward"
-        ru = ""
+        ru = "Фольквард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Frethirik"
-        ru = ""
+        ru = "Фретирик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Frethold"
-        ru = ""
+        ru = "Фретольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Frethuhard"
-        ru = ""
+        ru = "Фретухард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Frethwi"
-        ru = ""
+        ru = "Фретви"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Frithunath"
-        ru = ""
+        ru = "Фритунат"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Geldulf"
-        ru = ""
+        ru = "Гельдульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Geltet"
-        ru = ""
+        ru = "Гельтет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerbald"
-        ru = ""
+        ru = "Гербальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerbrand"
-        ru = ""
+        ru = "Гербранд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerbruht"
-        ru = ""
+        ru = "Гербрухт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerdeg"
-        ru = ""
+        ru = "Гердег"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerulf"
-        ru = ""
+        ru = "Герульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerwar"
-        ru = ""
+        ru = "Гервар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gosse"
-        ru = ""
+        ru = "Госсе"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Habo"
-        ru = ""
+        ru = "Хабо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Haring"
-        ru = ""
+        ru = "Харинг"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hathuward"
-        ru = ""
+        ru = "Хатувард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hebetet"
-        ru = ""
+        ru = "Хебетет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Helibad"
-        ru = ""
+        ru = "Хелибад"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hessel"
-        ru = ""
+        ru = "Хессель"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hobern"
-        ru = ""
+        ru = "Хоберн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hoitet"
-        ru = ""
+        ru = "Хойтет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Juw"
-        ru = ""
+        ru = "Юв"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liaftet"
-        ru = ""
+        ru = "Лиафтет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liudbad"
-        ru = ""
+        ru = "Людбад"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liudbald"
-        ru = ""
+        ru = "Людбальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liudgod"
-        ru = ""
+        ru = "Людгод"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liudulf"
-        ru = ""
+        ru = "Людульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liudward"
-        ru = ""
+        ru = "Людвард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liuppo"
-        ru = ""
+        ru = "Люппо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lubbiko"
-        ru = ""
+        ru = "Луббико"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Meginbraht"
-        ru = ""
+        ru = "Мегинбрахт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Meginulf"
-        ru = ""
+        ru = "Мегинульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Meintet"
-        ru = ""
+        ru = "Майнтет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Menbold"
-        ru = ""
+        ru = "Менбольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Menfrid"
-        ru = ""
+        ru = "Менфрид"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Menger"
-        ru = ""
+        ru = "Менгер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Menhard"
-        ru = ""
+        ru = "Менхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Menhold"
-        ru = ""
+        ru = "Менхольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Meniko"
-        ru = ""
+        ru = "Менико"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Mentet"
-        ru = ""
+        ru = "Ментет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Menward"
-        ru = ""
+        ru = "Менвард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Merulf"
-        ru = ""
+        ru = "Мерульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Miginward"
-        ru = ""
+        ru = "Мигинвард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Notheri"
-        ru = ""
+        ru = "Нотери"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Occo"
-        ru = ""
+        ru = "Окко"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Osnath"
-        ru = ""
+        ru = "Оснат"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Popetet"
-        ru = ""
+        ru = "Попетет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raeddeg"
-        ru = ""
+        ru = "Реддег"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rauantet"
-        ru = ""
+        ru = "Равантет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Redbad"
-        ru = ""
+        ru = "Редбад"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reginhard"
-        ru = ""
+        ru = "Регинхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reinier"
-        ru = ""
+        ru = "Рейнир"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Renhard"
-        ru = ""
+        ru = "Ренхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Renward"
-        ru = ""
+        ru = "Ренвард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Riklef"
-        ru = ""
+        ru = "Риклеф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rikwi"
-        ru = ""
+        ru = "Рикви"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rodbern"
-        ru = ""
+        ru = "Родберн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Saco"
-        ru = ""
+        ru = "Сако"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Salaco"
-        ru = ""
+        ru = "Салако"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sibod"
-        ru = ""
+        ru = "Сибод"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sibraht"
-        ru = ""
+        ru = "Сибрахт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sidei"
-        ru = ""
+        ru = "Сидей"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sikke"
-        ru = ""
+        ru = "Сикке"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Silef"
-        ru = ""
+        ru = "Силеф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Siward"
-        ru = ""
+        ru = "Сивард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Siwi"
-        ru = ""
+        ru = "Сиви"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sjoerd"
-        ru = ""
+        ru = "Сюрд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sytse"
-        ru = ""
+        ru = "Ситсе"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Taco"
-        ru = ""
+        ru = "Тако"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Tadaco"
-        ru = ""
+        ru = "Тадако"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Tado"
-        ru = ""
+        ru = "Тадо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thancward"
-        ru = ""
+        ru = "Танквард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thankbern"
-        ru = ""
+        ru = "Танкберн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thiadbold"
-        ru = ""
+        ru = "Тиадбольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thiadbrund"
-        ru = ""
+        ru = "Тиадбрунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thiaddi"
-        ru = ""
+        ru = "Тиадди"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thiaderd"
-        ru = ""
+        ru = "Тиадерд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thiadulf"
-        ru = ""
+        ru = "Тиадульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thiadward"
-        ru = ""
+        ru = "Тиадвард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thiadwi"
-        ru = ""
+        ru = "Тиадви"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thiedold"
-        ru = ""
+        ru = "Тидольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thonkrik"
-        ru = ""
+        ru = "Тонкрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wambald"
-        ru = ""
+        ru = "Вамбальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wening"
-        ru = ""
+        ru = "Венинг"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wentet"
-        ru = ""
+        ru = "Вентет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wibad"
-        ru = ""
+        ru = "Вибад"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wibraht"
-        ru = ""
+        ru = "Вибрахт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wibrund"
-        ru = ""
+        ru = "Вибрунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wiftet"
-        ru = ""
+        ru = "Вифтет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wigbald"
-        ru = ""
+        ru = "Вигбальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wigerd"
-        ru = ""
+        ru = "Вигерд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wihard"
-        ru = ""
+        ru = "Вихард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wilco"
-        ru = ""
+        ru = "Вилко"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wiltet"
-        ru = ""
+        ru = "Вилтет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wulfnoth"
-        ru = ""
+        ru = "Вульфнот"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ygo"
-        ru = ""
+        ru = "Иго"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adriaen"
-        ru = ""
+        ru = "Адриан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alwin"
-        ru = ""
+        ru = "Альвин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ambroos"
-        ru = ""
+        ru = "Амброс"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Antoon"
-        ru = ""
+        ru = "Антон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Balderik"
-        ru = ""
+        ru = "Балдерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Barend"
-        ru = ""
+        ru = "Баренд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Barnaerd"
-        ru = ""
+        ru = "Барнард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bartolomeus"
-        ru = ""
+        ru = "Бартоломеус"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Boudewijn"
-        ru = ""
+        ru = "Баудевейн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Claes"
-        ru = ""
+        ru = "Клас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Claeuwaert"
-        ru = ""
+        ru = "Клауварт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Daevit"
-        ru = ""
+        ru = "Давит"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Damaes"
-        ru = ""
+        ru = "Дамас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Diederick"
-        ru = ""
+        ru = "Дидерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dirk"
-        ru = ""
+        ru = "Дирк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Douwe"
-        ru = ""
+        ru = "Дауве"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eduard"
-        ru = ""
+        ru = "Эдуард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Egmund"
-        ru = ""
+        ru = "Эгмунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Emmo"
-        ru = ""
+        ru = "Эммо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Engelbrecht"
-        ru = ""
+        ru = "Энгельбрехт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Filips"
-        ru = ""
+        ru = "Филипс"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Floris"
-        ru = ""
+        ru = "Флорис"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Folbert"
-        ru = ""
+        ru = "Фольберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Frans"
-        ru = ""
+        ru = "Франс"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerard"
-        ru = ""
+        ru = "Герард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerolt"
-        ru = ""
+        ru = "Герольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerrit"
-        ru = ""
+        ru = "Геррит"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gijsbrecht"
-        ru = ""
+        ru = "Гейсбрехт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Godfried"
-        ru = ""
+        ru = "Годфрид"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Godschalk"
-        ru = ""
+        ru = "Годшальк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gozewijn"
-        ru = ""
+        ru = "Гозевейн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guij"
-        ru = ""
+        ru = "Ги"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gwijde"
-        ru = ""
+        ru = "Гвейде"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hendrik"
-        ru = ""
+        ru = "Хендрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Herman"
-        ru = ""
+        ru = "Герман"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hubert"
-        ru = ""
+        ru = "Хуберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ijsbrand"
-        ru = ""
+        ru = "Эйсбранд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ijsbrecht"
-        ru = ""
+        ru = "Эйсбрехт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jacco"
-        ru = ""
+        ru = "Якко"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jan"
-        ru = ""
+        ru = "Ян"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Karel"
-        ru = ""
+        ru = "Карел"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Koenraad"
-        ru = ""
+        ru = "Кунрад"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Kristof"
-        ru = ""
+        ru = "Кристоф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lodewijk"
-        ru = ""
+        ru = "Лодевейк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ludewijn"
-        ru = ""
+        ru = "Людевейн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Luthard"
-        ru = ""
+        ru = "Лютард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Maertijn"
-        ru = ""
+        ru = "Мартейн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Marquart"
-        ru = ""
+        ru = "Маркварт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Niclaes"
-        ru = ""
+        ru = "Никлас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Olivier"
-        ru = ""
+        ru = "Оливье"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Otwin"
-        ru = ""
+        ru = "Отвин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Onno"
-        ru = ""
+        ru = "Онно"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Pieter"
-        ru = ""
+        ru = "Питер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reinaerd"
-        ru = ""
+        ru = "Рейнард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reinoud"
-        ru = ""
+        ru = "Рейнауд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reginar"
-        ru = ""
+        ru = "Регинар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Robrecht"
-        ru = ""
+        ru = "Робрехт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rodulf"
-        ru = ""
+        ru = "Родульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Roelof"
-        ru = ""
+        ru = "Рулоф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sebastiaen"
-        ru = ""
+        ru = "Себастиан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sicco"
-        ru = ""
+        ru = "Сикко"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Steven"
-        ru = ""
+        ru = "Стевен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Steyn"
-        ru = ""
+        ru = "Стейн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Theodolf"
-        ru = ""
+        ru = "Теодольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Waelram"
-        ru = ""
+        ru = "Валрам"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Walter"
-        ru = ""
+        ru = "Вальтер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wicher"
-        ru = ""
+        ru = "Вихер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Willem"
-        ru = ""
+        ru = "Виллем"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wolfard"
-        ru = ""
+        ru = "Вольфард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aldrich"
-        ru = ""
+        ru = "Альдрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hilmar"
-        ru = ""
+        ru = "Хильмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sigbold"
-        ru = ""
+        ru = "Зигбольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Siegward"
-        ru = ""
+        ru = "Зигвард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ulfert"
-        ru = ""
+        ru = "Ульферт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Kalle"
-        ru = ""
+        ru = "Калле"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Espen"
-        ru = ""
+        ru = "Эспен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hagen"
-        ru = ""
+        ru = "Хаген"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ejnar"
-        ru = ""
+        ru = "Эйнар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gunther"
-        ru = ""
+        ru = "Гюнтер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jannold"
-        ru = ""
+        ru = "Яннольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bertel"
-        ru = ""
+        ru = "Бертель"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wiedekind"
-        ru = ""
+        ru = "Видекинд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Egon"
-        ru = ""
+        ru = "Эгон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Casimir"
-        ru = ""
+        ru = "Казимир"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hilderich"
-        ru = ""
+        ru = "Хильдерих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wendel"
-        ru = ""
+        ru = "Вендель"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hasso"
-        ru = ""
+        ru = "Хассо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wilreich"
-        ru = ""
+        ru = "Вильрейх"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Torhelm"
-        ru = ""
+        ru = "Торхельм"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Fritz"
-        ru = ""
+        ru = "Фриц"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Mattis"
-        ru = ""
+        ru = "Маттис"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Birk"
-        ru = ""
+        ru = "Бирк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adler"
-        ru = ""
+        ru = "Адлер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jost"
-        ru = ""
+        ru = "Йост"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Tostig"
-        ru = ""
+        ru = "Тостиг"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Kunold"
-        ru = ""
+        ru = "Кунольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Donbert"
-        ru = ""
+        ru = "Донберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Erwin"
-        ru = ""
+        ru = "Эрвин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Caspar"
-        ru = ""
+        ru = "Каспар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Edmund"
-        ru = ""
+        ru = "Эдмунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Kunibert"
-        ru = ""
+        ru = "Куниберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Meinolf"
-        ru = ""
+        ru = "Майнольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Oskar"
-        ru = ""
+        ru = "Оскар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Giselherr"
-        ru = ""
+        ru = "Гизельхерр"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reimar"
-        ru = ""
+        ru = "Реймар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wernhard"
-        ru = ""
+        ru = "Вернхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Vander"
-        ru = ""
+        ru = "Вандер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wigald"
-        ru = ""
+        ru = "Вигальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Willibald"
-        ru = ""
+        ru = "Виллибальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bjarne"
-        ru = ""
+        ru = "Бьярне"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ruthard"
-        ru = ""
+        ru = "Рутхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alrik"
-        ru = ""
+        ru = "Альрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hartbert"
-        ru = ""
+        ru = "Хартберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Asgeir"
-        ru = ""
+        ru = "Асгейр"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Horik"
-        ru = ""
+        ru = "Хорик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hanke"
-        ru = ""
+        ru = "Ханке"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guido"
-        ru = ""
+        ru = "Гвидо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Till"
-        ru = ""
+        ru = "Тилль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Geralt"
-        ru = ""
+        ru = "Геральт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thorben"
-        ru = ""
+        ru = "Торбен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gisbert"
-        ru = ""
+        ru = "Гисберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wigmar"
-        ru = ""
+        ru = "Вигмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guntbert"
-        ru = ""
+        ru = "Гунтберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eckbert"
-        ru = ""
+        ru = "Экберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Roger"
-        ru = ""
+        ru = "Роджер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ralf"
-        ru = ""
+        ru = "Ральф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bernfried"
-        ru = ""
+        ru = "Бернфрид"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Leonhard"
-        ru = ""
+        ru = "Леонхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Helmer"
-        ru = ""
+        ru = "Хельмер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Falk"
-        ru = ""
+        ru = "Фальк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Diethelm"
-        ru = ""
+        ru = "Дительм"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alvar"
-        ru = ""
+        ru = "Альвар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eberecht"
-        ru = ""
+        ru = "Эберехт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hildebert"
-        ru = ""
+        ru = "Хильдеберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Theudobald"
-        ru = ""
+        ru = "Теодобальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Havard"
-        ru = ""
+        ru = "Хавард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Kori"
-        ru = ""
+        ru = "Кори"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Randolf"
-        ru = ""
+        ru = "Рандольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rollo"
-        ru = ""
+        ru = "Ролло"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ingmar"
-        ru = ""
+        ru = "Ингмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Asbjorn"
-        ru = ""
+        ru = "Асбьёрн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Steinar"
-        ru = ""
+        ru = "Стейнар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reynhart"
-        ru = ""
+        ru = "Рейнхарт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Carsten"
-        ru = ""
+        ru = "Карстен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eugen"
-        ru = ""
+        ru = "Ойген"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Anton"
-        ru = ""
+        ru = "Антон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Torvald"
-        ru = ""
+        ru = "Торвальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Leberecht"
-        ru = ""
+        ru = "Леберехт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ottmar"
-        ru = ""
+        ru = "Оттмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Balon"
-        ru = ""
+        ru = "Балон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eberold"
-        ru = ""
+        ru = "Эберольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bertwin"
-        ru = ""
+        ru = "Бертвин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Oswald"
-        ru = ""
+        ru = "Освальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rabe"
-        ru = ""
+        ru = "Рабе"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reimund"
-        ru = ""
+        ru = "Реймунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Grimwald"
-        ru = ""
+        ru = "Гримвальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hallstein"
-        ru = ""
+        ru = "Халльстейн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Helfrich"
-        ru = ""
+        ru = "Хельфрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Haribert"
-        ru = ""
+        ru = "Хариберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Tobjoern"
-        ru = ""
+        ru = "Тобьёрн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Erland"
-        ru = ""
+        ru = "Эрланд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Horst"
-        ru = ""
+        ru = "Хорст"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thorismund"
-        ru = ""
+        ru = "Торисмунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Torleif"
-        ru = ""
+        ru = "Торлейф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Erhard"
-        ru = ""
+        ru = "Эрхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sorrel"
-        ru = ""
+        ru = "Соррел"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alfred"
-        ru = ""
+        ru = "Альфред"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rupert"
-        ru = ""
+        ru = "Руперт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Heimrad"
-        ru = ""
+        ru = "Хаймрад"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sigmar"
-        ru = ""
+        ru = "Зигмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Friso"
-        ru = ""
+        ru = "Фризо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Landrich"
-        ru = ""
+        ru = "Ландрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lienhard"
-        ru = ""
+        ru = "Линхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sigmund"
-        ru = ""
+        ru = "Зигмунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reinhardt"
-        ru = ""
+        ru = "Рейнхардт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Kurt"
-        ru = ""
+        ru = "Курт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bodo"
-        ru = ""
+        ru = "Бодо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Volmar"
-        ru = ""
+        ru = "Фольмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Liebwin"
-        ru = ""
+        ru = "Либвин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eike"
-        ru = ""
+        ru = "Айке"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Malte"
-        ru = ""
+        ru = "Мальте"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raban"
-        ru = ""
+        ru = "Рабан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rumold"
-        ru = ""
+        ru = "Румольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Witold"
-        ru = ""
+        ru = "Витольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Volker"
-        ru = ""
+        ru = "Фолькер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Volkhart"
-        ru = ""
+        ru = "Фолькхарт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bertolf"
-        ru = ""
+        ru = "Бертольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ortwin"
-        ru = ""
+        ru = "Ортвин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adelmar"
-        ru = ""
+        ru = "Адельмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gernot"
-        ru = ""
+        ru = "Гернот"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adelbert"
-        ru = ""
+        ru = "Адельберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Reiner"
-        ru = ""
+        ru = "Рейнер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Burkhard"
-        ru = ""
+        ru = "Буркхард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Winrich"
-        ru = ""
+        ru = "Винрих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wilderich"
-        ru = ""
+        ru = "Вильдерих"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wilfried"
-        ru = ""
+        ru = "Вильфрид"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raimund"
-        ru = ""
+        ru = "Раймунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thilmann"
-        ru = ""
+        ru = "Тильман"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Norman"
-        ru = ""
+        ru = "Норман"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ludger"
-        ru = ""
+        ru = "Людгер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Markolf"
-        ru = ""
+        ru = "Маркольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hadebrand"
-        ru = ""
+        ru = "Хадебранд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Roderick"
-        ru = ""
+        ru = "Родерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rambert"
-        ru = ""
+        ru = "Рамберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Stanley"
-        ru = ""
+        ru = "Стэнли"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ybel"
-        ru = ""
+        ru = "Ибель"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Clarence"
-        ru = ""
+        ru = "Кларенс"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aloysius"
-        ru = ""
+        ru = "Алоизий"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Cosmo"
-        ru = ""
+        ru = "Космо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Percy"
-        ru = ""
+        ru = "Перси"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sholto"
-        ru = ""
+        ru = "Шолто"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sidney"
-        ru = ""
+        ru = "Сидни"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Benezer"
-        ru = ""
+        ru = "Бенезер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Absolon"
-        ru = ""
+        ru = "Абсолон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jonas"
-        ru = ""
+        ru = "Джонас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Victor"
-        ru = ""
+        ru = "Виктор"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Redway"
-        ru = ""
+        ru = "Редвей"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Noel"
-        ru = ""
+        ru = "Ноэль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hant"
-        ru = ""
+        ru = "Хант"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Fremin"
-        ru = ""
+        ru = "Фремин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Obert"
-        ru = ""
+        ru = "Оберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Fray"
-        ru = ""
+        ru = "Фрей"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Burnel"
-        ru = ""
+        ru = "Бёрнел"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Grifon"
-        ru = ""
+        ru = "Грифон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Marcel"
-        ru = ""
+        ru = "Марсель"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Orrick"
-        ru = ""
+        ru = "Оррик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rodolph"
-        ru = ""
+        ru = "Родольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ulger"
-        ru = ""
+        ru = "Ульгер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Engelard"
-        ru = ""
+        ru = "Энгелард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Freskin"
-        ru = ""
+        ru = "Фрескин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dolfin"
-        ru = ""
+        ru = "Дольфин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Renost"
-        ru = ""
+        ru = "Реност"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Cyon"
-        ru = ""
+        ru = "Сион"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Cicero"
-        ru = ""
+        ru = "Цицерон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Leofric"
-        ru = ""
+        ru = "Леофрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Leofwin"
-        ru = ""
+        ru = "Леофвин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Leofwine"
-        ru = ""
+        ru = "Леофвин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Osgar"
-        ru = ""
+        ru = "Осгар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Kenward"
-        ru = ""
+        ru = "Кенвард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ulric"
-        ru = ""
+        ru = "Ульрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Harold"
-        ru = ""
+        ru = "Гарольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dunstan"
-        ru = ""
+        ru = "Данстан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adestan"
-        ru = ""
+        ru = "Адестан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thirkell"
-        ru = ""
+        ru = "Тёркелл"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Pattrik"
-        ru = ""
+        ru = "Патрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Larkin"
-        ru = ""
+        ru = "Ларкин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Donnet"
-        ru = ""
+        ru = "Доннет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Donatus"
-        ru = ""
+        ru = "Донат"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Cornelius"
-        ru = ""
+        ru = "Корнелий"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Benedict"
-        ru = ""
+        ru = "Бенедикт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bennet"
-        ru = ""
+        ru = "Беннет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Benedick"
-        ru = ""
+        ru = "Бенедик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "George"
-        ru = ""
+        ru = "Джордж"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Denys"
-        ru = ""
+        ru = "Денис"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alexander"
-        ru = ""
+        ru = "Александр"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gawain"
-        ru = ""
+        ru = "Гавейн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Conan"
-        ru = ""
+        ru = "Конан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Nicolas"
-        ru = ""
+        ru = "Николас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Isac"
-        ru = ""
+        ru = "Исак"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Barnabas"
-        ru = ""
+        ru = "Барнабас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Warner"
-        ru = ""
+        ru = "Уорнер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rowley"
-        ru = ""
+        ru = "Роули"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Randall"
-        ru = ""
+        ru = "Рэндалл"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rand"
-        ru = ""
+        ru = "Рэнд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Maynard"
-        ru = ""
+        ru = "Мейнард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Louve"
-        ru = ""
+        ru = "Лув"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ives"
-        ru = ""
+        ru = "Ив"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ilbert"
-        ru = ""
+        ru = "Ильберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Galien"
-        ru = ""
+        ru = "Гальен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Frank"
-        ru = ""
+        ru = "Фрэнк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Degore"
-        ru = ""
+        ru = "Дегор"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bardol"
-        ru = ""
+        ru = "Бардоль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Arnott"
-        ru = ""
+        ru = "Арнотт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aldous"
-        ru = ""
+        ru = "Олдос"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gilbert"
-        ru = ""
+        ru = "Гилберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Nicholas"
-        ru = ""
+        ru = "Николас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Abbo"
-        ru = ""
+        ru = "Аббо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adaloald"
-        ru = ""
+        ru = "Адалоальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Agilulf"
-        ru = ""
+        ru = "Агилульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ahthari"
-        ru = ""
+        ru = "Ахтари"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aimeric"
-        ru = ""
+        ru = "Эмерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alboin"
-        ru = ""
+        ru = "Альбоин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Arbogast"
-        ru = ""
+        ru = "Арбогаст"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Berin"
-        ru = ""
+        ru = "Берин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bovo"
-        ru = ""
+        ru = "Бово"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Cleph"
-        ru = ""
+        ru = "Клеф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Faroald"
-        ru = ""
+        ru = "Фароальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Garibald"
-        ru = ""
+        ru = "Гарибальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gisulf"
-        ru = ""
+        ru = "Гизульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gumpert"
-        ru = ""
+        ru = "Гумперт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hilderic"
-        ru = ""
+        ru = "Хильдерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Imbert"
-        ru = ""
+        ru = "Имберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lando"
-        ru = ""
+        ru = "Ландо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Kyr"
-        ru = ""
+        ru = "Кир"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Odoin"
-        ru = ""
+        ru = "Одоин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Pandulf"
-        ru = ""
+        ru = "Пандульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Taino"
-        ru = ""
+        ru = "Таино"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ricimer"
-        ru = ""
+        ru = "Рицимер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Romuald"
-        ru = ""
+        ru = "Ромуальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Vulmar"
-        ru = ""
+        ru = "Вульмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Waco"
-        ru = ""
+        ru = "Вако"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Waimar"
-        ru = ""
+        ru = "Ваймар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Abbán"
-        ru = ""
+        ru = "Аббан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Abner"
-        ru = ""
+        ru = "Абнер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Abél"
-        ru = ""
+        ru = "Абель"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Accolon"
-        ru = ""
+        ru = "Акколон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Achiuir"
-        ru = ""
+        ru = "Ахиуир"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Áengus"
-        ru = ""
+        ru = "Энгус"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aethon"
-        ru = ""
+        ru = "Эфон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Allan"
-        ru = ""
+        ru = "Аллан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Arthfael"
-        ru = ""
+        ru = "Артфаэль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bedwyr"
-        ru = ""
+        ru = "Бедвир"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Beli"
-        ru = ""
+        ru = "Бели"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bodfan"
-        ru = ""
+        ru = "Бодван"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bran"
-        ru = ""
+        ru = "Бран"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Caradog"
-        ru = ""
+        ru = "Карадог"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Cawne"
-        ru = ""
+        ru = "Кон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Dauid"
-        ru = ""
+        ru = "Давид"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Drust"
-        ru = ""
+        ru = "Друст"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gareth"
-        ru = ""
+        ru = "Гарет"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ranald"
-        ru = ""
+        ru = "Ранальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Pabo"
-        ru = ""
+        ru = "Пабо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sadwr"
-        ru = ""
+        ru = "Садур"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Urbgen"
-        ru = ""
+        ru = "Урбген"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Uther"
-        ru = ""
+        ru = "Утер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adrien"
-        ru = ""
+        ru = "Адриан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aimery"
-        ru = ""
+        ru = "Эмери"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alain"
-        ru = ""
+        ru = "Ален"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aldebert"
-        ru = ""
+        ru = "Альдеберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alphonse"
-        ru = ""
+        ru = "Альфонс"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Amaury"
-        ru = ""
+        ru = "Амори"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ancel"
-        ru = ""
+        ru = "Ансель"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Angelbert"
-        ru = ""
+        ru = "Ангельберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Antoine"
-        ru = ""
+        ru = "Антуан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Archambaud"
-        ru = ""
+        ru = "Аршамбо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Arnaud"
-        ru = ""
+        ru = "Арно"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Arnault"
-        ru = ""
+        ru = "Арно"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Arnoul"
-        ru = ""
+        ru = "Арнуль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aubry"
-        ru = ""
+        ru = "Обри"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aymar"
-        ru = ""
+        ru = "Эмар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Baudouin"
-        ru = ""
+        ru = "Бодуэн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bohemond"
-        ru = ""
+        ru = "Боэмунд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Boson"
-        ru = ""
+        ru = "Бозон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bouchard"
-        ru = ""
+        ru = "Бушар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Centule"
-        ru = ""
+        ru = "Сантюль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Charles"
-        ru = ""
+        ru = "Шарль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Clotaire"
-        ru = ""
+        ru = "Хлотарь"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ebbon"
-        ru = ""
+        ru = "Эббон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Enguerrand"
-        ru = ""
+        ru = "Ангерран"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eudes"
-        ru = ""
+        ru = "Эд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Eustache"
-        ru = ""
+        ru = "Эсташ"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Evrard"
-        ru = ""
+        ru = "Эврар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Foulques"
-        ru = ""
+        ru = "Фульк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gargamel"
-        ru = ""
+        ru = "Гаргамель"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gaucher"
-        ru = ""
+        ru = "Гоше"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gaucelin"
-        ru = ""
+        ru = "Гослен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gauthier"
-        ru = ""
+        ru = "Готье"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Geoffroy"
-        ru = ""
+        ru = "Жоффруа"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gelduin"
-        ru = ""
+        ru = "Жельдуэн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gilles"
-        ru = ""
+        ru = "Жиль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Godefroy"
-        ru = ""
+        ru = "Годфруа"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guichard"
-        ru = ""
+        ru = "Гишар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guiges"
-        ru = ""
+        ru = "Гиг"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guilhem"
-        ru = ""
+        ru = "Гильем"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guillaume"
-        ru = ""
+        ru = "Гийом"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guy"
-        ru = ""
+        ru = "Ги"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hamelin"
-        ru = ""
+        ru = "Амелен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Henri"
-        ru = ""
+        ru = "Анри"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Herbert"
-        ru = ""
+        ru = "Эрбер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hugues"
-        ru = ""
+        ru = "Юг"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jacques"
-        ru = ""
+        ru = "Жак"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jaspert"
-        ru = ""
+        ru = "Жаспер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jean"
-        ru = ""
+        ru = "Жан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Josselin"
-        ru = ""
+        ru = "Жослен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jourdain"
-        ru = ""
+        ru = "Журден"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Julien"
-        ru = ""
+        ru = "Жюльен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lothaire"
-        ru = ""
+        ru = "Лотарь"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Louis"
-        ru = ""
+        ru = "Луи"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Loup"
-        ru = ""
+        ru = "Лу"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Mathieu"
-        ru = ""
+        ru = "Матьё"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Maurice"
-        ru = ""
+        ru = "Морис"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ogier"
-        ru = ""
+        ru = "Ожье"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Onfroy"
-        ru = ""
+        ru = "Онфруа"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Orson"
-        ru = ""
+        ru = "Орсон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Othon"
-        ru = ""
+        ru = "Оттон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Payen"
-        ru = ""
+        ru = "Паен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Philippe"
-        ru = ""
+        ru = "Филипп"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Pierre"
-        ru = ""
+        ru = "Пьер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raimbaut"
-        ru = ""
+        ru = "Рембо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raoul"
-        ru = ""
+        ru = "Рауль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raymond"
-        ru = ""
+        ru = "Раймон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Raynaud"
-        ru = ""
+        ru = "Рено"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Renaud"
-        ru = ""
+        ru = "Рено"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Richard"
-        ru = ""
+        ru = "Ришар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Robin"
-        ru = ""
+        ru = "Робен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rorgon"
-        ru = ""
+        ru = "Роргон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rorgues"
-        ru = ""
+        ru = "Рорг"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Roubaud"
-        ru = ""
+        ru = "Рубо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Savary"
-        ru = ""
+        ru = "Савари"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sigismond"
-        ru = ""
+        ru = "Сигизмонд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thibault"
-        ru = ""
+        ru = "Тибо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Thierry"
-        ru = ""
+        ru = "Тьери"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Valeran"
-        ru = ""
+        ru = "Валеран"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Yves"
-        ru = ""
+        ru = "Ив"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Abelard"
-        ru = ""
+        ru = "Абеляр"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Adelard"
-        ru = ""
+        ru = "Аделард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alfons"
-        ru = ""
+        ru = "Альфонс"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Anfroi"
-        ru = ""
+        ru = "Анфруа"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Anquetil"
-        ru = ""
+        ru = "Анкетиль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Armand"
-        ru = ""
+        ru = "Арман"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Arnald"
-        ru = ""
+        ru = "Арнальд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Asclettin"
-        ru = ""
+        ru = "Асклеттин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aubrey"
-        ru = ""
+        ru = "Обри"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Baldwin"
-        ru = ""
+        ru = "Болдуин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Bertran"
-        ru = ""
+        ru = "Бертран"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Beuves"
-        ru = ""
+        ru = "Бёв"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Blayve"
-        ru = ""
+        ru = "Блейв"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Botolf"
-        ru = ""
+        ru = "Ботольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Clemence"
-        ru = ""
+        ru = "Клеманс"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Errand"
-        ru = ""
+        ru = "Эрран"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Faramond"
-        ru = ""
+        ru = "Фарамонд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ferant"
-        ru = ""
+        ru = "Феран"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Filbert"
-        ru = ""
+        ru = "Фильберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Fulk"
-        ru = ""
+        ru = "Фульк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Fraunk"
-        ru = ""
+        ru = "Франк"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Frery"
-        ru = ""
+        ru = "Фрери"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gaillard"
-        ru = ""
+        ru = "Гайяр"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gaufrid"
-        ru = ""
+        ru = "Гоффрид"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gerald"
-        ru = ""
+        ru = "Жеральд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Geraud"
-        ru = ""
+        ru = "Жеро"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Gervas"
-        ru = ""
+        ru = "Жерваз"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Giffard"
-        ru = ""
+        ru = "Жиффар"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Godfrey"
-        ru = ""
+        ru = "Годфри"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Goubert"
-        ru = ""
+        ru = "Губер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Guntard"
-        ru = ""
+        ru = "Гунтард"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Haimo"
-        ru = ""
+        ru = "Хаймо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Henry"
-        ru = ""
+        ru = "Генри"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Hugh"
-        ru = ""
+        ru = "Хью"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Humphrey"
-        ru = ""
+        ru = "Хамфри"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ildebrando"
-        ru = ""
+        ru = "Ильдебрандо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Jordan"
-        ru = ""
+        ru = "Джордан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Joscelin"
-        ru = ""
+        ru = "Жослен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Lancelin"
-        ru = ""
+        ru = "Ланселин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Mauger"
-        ru = ""
+        ru = "Може"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Nigel"
-        ru = ""
+        ru = "Найджел"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Orderic"
-        ru = ""
+        ru = "Ордерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Osbern"
-        ru = ""
+        ru = "Осберн"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Osmond"
-        ru = ""
+        ru = "Осмонд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Oswulf"
-        ru = ""
+        ru = "Освульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Oswyn"
-        ru = ""
+        ru = "Освин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Radolf"
-        ru = ""
+        ru = "Радольф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ranulf"
-        ru = ""
+        ru = "Ранульф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rayner"
-        ru = ""
+        ru = "Рейнер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Rolland"
-        ru = ""
+        ru = "Роллан"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Roscelin"
-        ru = ""
+        ru = "Росцелин"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sayer"
-        ru = ""
+        ru = "Сейер"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Serlo"
-        ru = ""
+        ru = "Серло"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Serril"
-        ru = ""
+        ru = "Серрил"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Sewal"
-        ru = ""
+        ru = "Севаль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Silvester"
-        ru = ""
+        ru = "Сильвестр"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Stefen"
-        ru = ""
+        ru = "Стефен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Torf"
-        ru = ""
+        ru = "Торф"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Turold"
-        ru = ""
+        ru = "Турольд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Turquetil"
-        ru = ""
+        ru = "Туркетиль"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Turstin"
-        ru = ""
+        ru = "Тюрстен"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Tybalt"
-        ru = ""
+        ru = "Тибальт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "William"
-        ru = ""
+        ru = "Уильям"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Wymund"
-        ru = ""
+        ru = "Уимонд"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Acfred"
-        ru = ""
+        ru = "Акфред"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alberic"
-        ru = ""
+        ru = "Альберик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Albert"
-        ru = ""
+        ru = "Альберт"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Alias"
-        ru = ""
+        ru = "Алиас"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Amalric"
-        ru = ""
+        ru = "Амальрик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Amaneus"
-        ru = ""
+        ru = "Аманеус"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Ancelmes"
-        ru = ""
+        ru = "Ансельм"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Archambaut"
-        ru = ""
+        ru = "Аршамбо"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Arnaut"
-        ru = ""
+        ru = "Арнаут"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Artau"
-        ru = ""
+        ru = "Артау"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aton"
-        ru = ""
+        ru = "Атон"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aymeric"
-        ru = ""
+        ru = "Аймерик"
     }
     // context: ::Const.Strings.CharacterNames
     {
         en = "Aznar"
-        ru = ""
+        ru = "Аснар"
     }
     // context: ::Const.Strings.CharacterNames
     {
