@@ -18317,7 +18317,7 @@ local pairs = [
         // text = "Leads to " + this.getNames(next, " and ")
         mode = "pattern"
         en = "Leads to <next:str>"
-        ru = "Ведёт к <next>"
+        ru = "Ведёт к: <next>"
     }
     // context: ::Legends.Professions.Branches.getTooltip.ret.push().text
     {
@@ -103346,38 +103346,54 @@ local pairs = [
     {
         // text = "[color=%positive%]+" + stats.HitChance + "[/color] Melee Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<fav_melee:int>[/color] Melee Skill"
-        ru = "[color=%positive%]+<fav_melee>[/color] к навыку ближнего боя"
+        en = "<fav_melee:str_tag> Melee Skill"
+        ru = "<fav_melee> к навыку ближнего боя"
     }
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.text
     {
         // text = "[color=%positive%]+" + stats.HitChance + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "[color=%positive%]+<fav_ranged:int>[/color] Ranged Skill"
-        ru = "[color=%positive%]+<fav_ranged>[/color] к навыку дальнего боя"
+        en = "<fav_ranged:str_tag> Ranged Skill"
+        ru = "<fav_ranged> к навыку дальнего боя"
     }
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.text
     {
         // text = "[color=%positive%]+" + stats.HitChance + "%[/color] Maximum Damage"
         mode = "pattern"
-        en = "[color=%positive%]+<fav_damage:int>%[/color] Maximum Damage"
-        ru = "[color=%positive%]+<fav_damage>%[/color] к максимальному урону"
+        en = "<fav_damage:str_tag> Maximum Damage"
+        ru = "<fav_damage> к максимальному урону"
     }
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.text.format().format()
-    // en = "<format(This character has already made ::Legends.Text.highlightForLightBackground(stats.Kills) favored enemy kills for a total of ::Legends.Text.highlightForLightBackground(stats.XP) XP)>"  // подсказка вложенного format(); слияние допускает только один захват, поэтому шаблон с двумя захватами отклоняется
+    {
+        // text = format("This character has already made %s favored enemy kills for a total of %s XP", ...)
+        mode = "pattern"
+        en = "This character has already made <kills:str_tag> favored enemy kills for a total of <xp:str_tag> XP"
+        ru = "Этот персонаж уже убил <kills> заклятых врагов и получил всего <xp> опыта"
+    }
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.text.format().format()
-    // en = "<format(This character has not made any favored enemy kills yet)>"  // подсказка в обёртке format(); слияние допускает только один захват, поэтому литеральный перевод отклоняется
+    {
+        // text = format("This character has not made any favored enemy kills yet")
+        en = "This character has not made any favored enemy kills yet"
+        ru = "Этот персонаж ещё не убивал заклятых врагов"
+    }
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.push().text
     {
         // text = "[color=%positive%]+" + ::Math.floor((this.m.BraveryMult - 1.0) * 100.0) + "%[/color] Resolve"
         mode = "pattern"
-        en = "[color=%positive%]+<fav_resolve:int>%[/color] Resolve"
-        ru = "[color=%positive%]+<fav_resolve>%[/color] к решимости"
+        en = "<fav_resolve:str_tag> Resolve"
+        ru = "<fav_resolve> к решимости"
     }
     // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.push().text
     {
         en = " XP"
         ru = " опыта"
+    }
+    // context: profession_legend_favoured_enemy.getDynamicTooltip.tooltip.push().text
+    {
+        // text = "" + (stats.XP % xpPerBonus) + " / " + xpPerBonus + " XP"
+        mode = "pattern"
+        en = "<xp_now:int> / <xp_max:int> XP"
+        ru = "<xp_now> / <xp_max> опыта"
     }
     // FILE: scripts\skills\professions\profession_legend_ferret_it_out.nut
     // context: profession_legend_ferret_it_out.getDynamicTooltip.ret.text
@@ -103414,6 +103430,20 @@ local pairs = [
     {
         en = "Extra trade goods in cities"
         ru = "Дополнительные торговые товары в городах"
+    }
+    // context: profession_legend_friends_in_right_places.getDynamicTooltip.ret.text
+    {
+        // text = "Current: [color=%positive%]" + (::Legends.Professions.getProfessionEffect(_def, 0)) + "[/color]"
+        mode = "pattern"
+        en = "Current: [color=%positive%]<friends_cur:str>[/color]"
+        ru = "Сейчас: [color=%positive%]<friends_cur>[/color]"
+    }
+    // context: profession_legend_friends_in_right_places.getDynamicTooltip.ret.push().text
+    {
+        // text = "Next: [color=%positive%]" + ::Legends.Professions.getProfessionEffect(_def, 1) + "[/color]"
+        mode = "pattern"
+        en = "Next: [color=%positive%]<friends_next:str>[/color]"
+        ru = "Далее: [color=%positive%]<friends_next>[/color]"
     }
     // FILE: scripts\skills\professions\profession_legend_gathering.nut
     // context: profession_legend_gathering.getDynamicTooltip.text

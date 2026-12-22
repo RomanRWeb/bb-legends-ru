@@ -442,6 +442,23 @@ local function traducirPlantilla(_t) {
 if (("Perks" in ::Const) && ("PerksTreeTemplate" in ::Const.Perks)) traducirPlantilla(::Const.Perks.PerksTreeTemplate);
 if (("Professions" in ::Legends) && ("ProfessionsTreeTemplate" in ::Legends.Professions)) traducirPlantilla(::Legends.Professions.ProfessionsTreeTemplate);
 
+// Ветки профессий склеивают списки через « and » / « or » до шаблона
+// Rosetta: заменяем союзы, чтобы «Leads to ...» и «Locked until ...»
+// не оставляли английский союз между русскими названиями.
+if (("Professions" in ::Legends) && ("Branches" in ::Legends.Professions)
+        && ("getNames" in ::Legends.Professions.Branches)
+        && typeof ::Legends.Professions.Branches.getNames == "function") {
+    local _getNames = ::Legends.Professions.Branches.getNames;
+    ::Legends.Professions.Branches.getNames = function (_professions, _last) {
+        local ret = _getNames(_professions, _last);
+        if (typeof ret == "string" && typeof _last == "string") {
+            if (_last == " and ") ret = ::std.Str.replace(ret, " and ", " и ");
+            else if (_last == " or ") ret = ::std.Str.replace(ret, " or ", " или ");
+        }
+        return ret;
+    };
+}
+
 if (("DefsHelpers" in ::Legends) && ("convertToDisplayName" in ::Legends.DefsHelpers) && typeof ::Legends.DefsHelpers.convertToDisplayName == "function") {
     local convOriginal = ::Legends.DefsHelpers.convertToDisplayName;
     ::Legends.DefsHelpers.convertToDisplayName = function (_string, _strip = "Legend") {
@@ -891,6 +908,17 @@ mod.hookTree("scripts/entity/world/settlement", function (q) {
     q.getDescription = @(__original) function () { return trDesc(__original()); }
     q.getUIDescription = @(__original) function () { return trDesc(__original()); }
 });
+// Название поселения на карте: Legends.setSize пишет в метку m.Name
+// напрямую, минуя getName() с переводом Rosetta.
+mod.hook("scripts/entity/world/settlement", function (q) {
+    q.setSize = @(__original) function (_v) {
+        __original(_v);
+        try {
+            if (this.hasLabel("name"))
+                this.getLabel("name").Text = this.getName();
+        } catch (e) {}
+    }
+});
 
 // Заголовок и подзаголовок паузы/лагеря. Логику Legends про «PAUSED» и
 // «ENCAMPED» повторяем до перевода: её хук узнаёт английские строки, поэтому
@@ -990,3 +1018,67 @@ foreach (clase in [
             return traducirNombrePartes(this.m, __original());
         }
     });
+
+// Категории оружия в подсказке предмета («Mace/Mace, Two-Handed»):
+// Legends/MSU склеивают m.Categories из типов и рук, поэтому строки
+// целиком нет в корпусе. Переводим каждый тип и согласуем форму рук.
+local TIPOS_ARMA = {
+    Axe = ["Топор", "m"],
+    Bow = ["Лук", "m"],
+    Cleaver = ["Тесак", "m"],
+    Crossbow = ["Арбалет", "m"],
+    Dagger = ["Кинжал", "m"],
+    Firearm = ["Огнестрельное оружие", "n"],
+    Flail = ["Цеп", "m"],
+    Hammer = ["Молот", "m"],
+    Mace = ["Булава", "f"],
+    ["Musical Instrument"] = ["Музыкальный инструмент", "m"],
+    Polearm = ["Древковое оружие", "n"],
+    Sling = ["Праща", "f"],
+    Spear = ["Копьё", "n"],
+    Staff = ["Посох", "m"],
+    Sword = ["Меч", "m"],
+    ["Throwing Weapon"] = ["Метательное оружие", "n"],
+    Whip = ["Хлыст", "m"]
+};
+local MANOS_ARMA = {
+    One = { m = "одноручный", f = "одноручная", n = "одноручное" },
+    Two = { m = "двуручный", f = "двуручная", n = "двуручное" }
+};
+local function traducirCategoriasArma(_c) {
+    local i = _c.find(", ");
+    if (i == null) return null;
+    local manos = _c.slice(i + 2);
+    local clave = manos == "One-Handed" ? "One" : (manos == "Two-Handed" ? "Two" : null);
+    if (clave == null) return null;
+    local partes = split(_c.slice(0, i), "/");
+    local nombres = [], vistos = {}, genero = null;
+    foreach (t in partes) {
+        if (!(t in TIPOS_ARMA)) return null;
+        if (t in vistos) continue;
+        vistos[t] <- true;
+        local def = TIPOS_ARMA[t];
+        nombres.push(def[0]);
+        genero = def[1];
+    }
+    if (nombres.len() == 0 || genero == null) return null;
+    local unido = "";
+    for (local j = 0; j < nombres.len(); j++) {
+        if (j > 0) unido += "/";
+        unido += nombres[j];
+    }
+    return unido + ", " + MANOS_ARMA[clave][genero];
+}
+mod.hookTree("scripts/items/weapons/weapon", function (q) {
+    q.getTooltip = @(__original) function () {
+        local ret = __original();
+        local c = this.m.Categories;
+        if (typeof c == "string" && c != "" && typeof ret == "array")
+            foreach (fila in ret)
+                if (typeof fila == "table" && "text" in fila && fila.text == c) {
+                    local ru = traducirCategoriasArma(c);
+                    if (ru != null) fila.text = ru;
+                }
+        return ret;
+    };
+});
