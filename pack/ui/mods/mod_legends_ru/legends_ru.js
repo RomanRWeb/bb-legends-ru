@@ -17,6 +17,7 @@
 			'.world-obituary-screen .obituary-skill-display-controls { right: 34rem !important; }' +
 			'.world-obituary-screen .obituary-checkbox-bar { right: 1.5rem !important; }' +
 			'.world-obituary-screen .obituary-checkbox-label { white-space: nowrap; }' +
+			'.world-campfire-screen .details-container .row.is-costs-container > .row.is-header .l-costs-container { left: 15rem !important; }' +
 			'.world-screen .paused-label, .world-screen .paused-spacebar-label { max-width: none !important; }'
 		));
 		(document.head || document.documentElement).appendChild(estilo);

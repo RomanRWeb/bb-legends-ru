@@ -105131,7 +105131,7 @@ local pairs = [
     // context: camp_commander_dialog_module.m.Description
     {
         en = "Left click or drag assigns a Primary task, right click or drag a Secondary task."
-        ru = "Щелчок левой кнопкой или перетаскивание назначает основное задание, щелчок правой или перетаскивание — дополнительное."
+        ru = "ЛКМ или перетаскивание — основное задание, ПКМ — дополнительное."
     }
     // FILE: scripts\ui\screens\world\modules\camp_screen\camp_crafting_dialog_module.nut
     // context: camp_crafting_dialog_module.m.Description

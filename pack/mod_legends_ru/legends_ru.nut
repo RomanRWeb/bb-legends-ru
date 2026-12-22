@@ -98,6 +98,26 @@ local function trFaccion(_s) {
     return trCiudad(_s);
 }
 
+// Названия местности в подсказке брата (ключи ::Const.World.TerrainType).
+local TERRENOS = {
+    Plains = "Равнины",
+    Swamp = "Болото",
+    Hills = "Холмы",
+    Forest = "Лес",
+    Mountains = "Горы",
+    Farmland = "Фермерские земли",
+    Snow = "Снег",
+    Tundra = "Тундра",
+    Steppe = "Степь",
+    Desert = "Пустыня",
+    Oasis = "Оазис"
+};
+local function trTerreno(_s) {
+    if (typeof _s != "string" || _s == "") return _s;
+    if (_s in TERRENOS) return TERRENOS[_s];
+    return tr(_s);
+}
+
 // Цитаты в девизах знатных домов: f.setMotto("\"" + motto + "\"").
 local function trMotto(_s) {
     if (typeof _s != "string" || _s == "") return _s;
@@ -305,11 +325,11 @@ local function traducirPartes(_t) {
     local corte = null;
     if (a != null) corte = a + 2;
     if (b != null && (corte == null || b + 1 < corte)) corte = b + 1;
-    if (corte == null) return tr(_t);
+    if (corte == null) return _t;
     local uno = _t.slice(0, corte), dos = _t.slice(corte);
     local t1 = tr(uno), t2 = tr(dos);
     if (t1 != uno && t2 != dos) return t1 + t2;
-    return tr(_t);
+    return _t;
 }
 local RAW_VARS = {
     companyname = true, SPEECH_ON = true, SPEECH_OFF = true, SPEECH_START = true,
@@ -328,21 +348,31 @@ local function traducirValorVar(_v) {
     }
     return _v;
 }
-local buildTextRosetta = ::buildTextFromTemplate;
-::buildTextFromTemplate = function (_text, _vars) {
-    if (typeof _text == "string") _text = traducirPartes(_text);
-    if (typeof _vars == "array") {
-        local vars = [];
-        foreach (v in _vars) {
-            if (typeof v == "array" && v.len() == 2 && typeof v[1] == "string" && v[1] != ""
-                    && !((typeof v[0] == "string" ? v[0] : "") in RAW_VARS))
-                vars.push([v[0], traducirValorVar(v[1])]);
-            else
-                vars.push(v);
+// Склейку половин переговоров ставим снаружи позднего враппера Rosetta
+// (тот выполняется в очереди Late): иначе широкая шаблонная правило вроде
+// «<x:str> on <y:str>» успевает подменить « on » до деления на половины.
+// Очередь VeryLate регистрируется в preload-файле до построения корзин.
+::LegendsRu.TraducirPartes <- traducirPartes;
+::LegendsRu.TraducirValorVar <- traducirValorVar;
+::LegendsRu.RawVarsPuente <- RAW_VARS;
+::LegendsRu.InstalarPuenteTexto <- function () {
+    local anterior = ::buildTextFromTemplate;
+    local raw = ::LegendsRu.RawVarsPuente;
+    ::buildTextFromTemplate = function (_text, _vars) {
+        if (typeof _text == "string") _text = ::LegendsRu.TraducirPartes(_text);
+        if (typeof _vars == "array") {
+            local vars = [];
+            foreach (v in _vars) {
+                if (typeof v == "array" && v.len() == 2 && typeof v[1] == "string" && v[1] != ""
+                        && !((typeof v[0] == "string" ? v[0] : "") in raw))
+                    vars.push([v[0], ::LegendsRu.TraducirValorVar(v[1])]);
+                else
+                    vars.push(v);
+            }
+            _vars = vars;
         }
-        _vars = vars;
-    }
-    return buildTextRosetta(_text, _vars);
+        return anterior(_text, _vars);
+    };
 };
 
 // Legends соединяет списки через arrayToText: «A, B and C». Переводим
@@ -472,6 +502,15 @@ local function traducirArbol(_r) {
     envuelve(o, "convertEntityToUIData", @(orig) function (_entity, _activeEntity) {
         local r = orig.call(this, _entity, _activeEntity);
         traducirArbol(r);
+        if (typeof r == "table") {
+            if ("CampAssignment" in r && typeof r.CampAssignment == "table"
+                    && "Name" in r.CampAssignment && typeof r.CampAssignment.Name == "string")
+                r.CampAssignment.Name = tr(r.CampAssignment.Name);
+            if ("CampWorkSpeeds" in r && typeof r.CampWorkSpeeds == "array")
+                foreach (s in r.CampWorkSpeeds)
+                    if (typeof s == "table" && "Name" in s && typeof s.Name == "string")
+                        s.Name = tr(s.Name);
+        }
         return r;
     });
     envuelve(o, "convertEntityHireInformationToUIData", @(orig) function (_entity) {
@@ -487,6 +526,44 @@ local function traducirArbol(_r) {
         }
         return r;
     });
+});
+
+// Секвит: описания, эффекты и требования наёмных спутников/улучшений
+// (retinue_manager.getFollowersForUI и экран покупки лагерных инструментов).
+mod.hook("scripts/retinue/follower", function (q) {
+    q.getName = @(__original) function () { return tr(__original()); }
+    q.getDescription = @(__original) function () { return trDesc(__original()); }
+    q.getEffects = @(__original) function () {
+        local ret = __original();
+        if (typeof ret != "array") return ret;
+        local out = [];
+        foreach (e in ret) out.push(typeof e == "string" ? tr(e) : e);
+        return out;
+    }
+    q.getRequirements = @(__original) function () {
+        local ret = __original();
+        if (typeof ret != "array") return ret;
+        local out = [];
+        foreach (r in ret) {
+            if (typeof r == "table") {
+                local c = clone r;
+                if ("Text" in c && typeof c.Text == "string") c.Text = tr(c.Text);
+                out.push(c);
+            } else out.push(r);
+        }
+        return out;
+    }
+});
+::mods_hookBaseClass("retinue/follower", function (o) {
+    if (!("getRequirementsForUI" in o)) return;
+    local orig = o.getRequirementsForUI;
+    o.getRequirementsForUI = function () {
+        local ret = orig.call(this);
+        if (typeof ret == "array")
+            foreach (r in ret)
+                if (typeof r == "table" && "Text" in r && typeof r.Text == "string") r.Text = tr(r.Text);
+        return ret;
+    };
 });
 
 // Строки групп навыков в описании персонажа и собранные описания групп.
@@ -533,11 +610,13 @@ mod.hook("scripts/skills/backgrounds/character_background", function (q) {
     }
     q.getBackgroundDescriptionTooltip = @(__original) function (_desc) {
         local ret = __original(_desc);
-        foreach (fila in ret)
-            if (typeof fila == "table" && "icon" in fila && fila.icon == "ui/icons/tracking_disabled.png" && typeof fila.text == "string") {
-                local i = fila.text.find(" [color");
-                if (i != null) fila.text = tr(fila.text.slice(0, i)) + fila.text.slice(i);
-            }
+        foreach (fila in ret) {
+            if (typeof fila != "table" || typeof fila.text != "string") continue;
+            local i = fila.text.find(" [color");
+            if (i == null) continue;
+            local pref = fila.text.slice(0, i);
+            fila.text = trTerreno(pref) + fila.text.slice(i);
+        }
         return ret;
     }
 });
@@ -751,6 +830,26 @@ if (("Strings" in ::Const) && ("CityStateNames" in ::Const.Strings) && typeof ::
     for (local i = 0; i < ciudades.len(); i++)
         if (typeof ciudades[i] == "string") ciudades[i] = trCiudad(ciudades[i]);
 }
+// Названия регионов на карте мира (native World.spawnRegionText получает их
+// прямо из этого массива); заодно русские имена достаются контрактам.
+if (("Strings" in ::Const) && ("TerrainRegionNames" in ::Const.Strings) && typeof ::Const.Strings.TerrainRegionNames == "array") {
+    foreach (lista in ::Const.Strings.TerrainRegionNames) {
+        if (typeof lista != "array") continue;
+        for (local i = 0; i < lista.len(); i++)
+            if (typeof lista[i] == "string") lista[i] = tr(lista[i]);
+    }
+}
+mod.hook("scripts/states/world_state", function (q) {
+    q.onDeserialize = @(__original) function (_in) {
+        __original(_in);
+        try {
+            if (typeof this.m.Regions == "array")
+                foreach (r in this.m.Regions)
+                    if (typeof r == "table" && "Name" in r && typeof r.Name == "string")
+                        r.Name = tr(r.Name);
+        } catch (e) {}
+    }
+});
 if (("FactionNobleTraitConfig" in ::Const) && typeof ::Const.FactionNobleTraitConfig == "table") {
     foreach (_k, cfg in ::Const.FactionNobleTraitConfig) {
         if (typeof cfg == "table" && "Name" in cfg && typeof cfg.Name == "string")
