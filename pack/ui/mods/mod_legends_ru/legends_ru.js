@@ -682,43 +682,72 @@
 	}
 
 	// Обвинение/покупка у торговца, подписи обитателей.
-	if (typeof WorldScreenTopbarDayTimeModule !== 'undefined')
+	// Пауза: подпись «(Нажмите пробел)» приходит строкой, а JS Legends
+	// разбивает строку на div по одному символу. Перерисовываем её одной
+	// строкой (или по строкам \n) и расширяем узкий контейнер 12.8rem.
+	// Ставим обёртку сразу и повторно, если файл Legends загрузился позже.
+	var instalarPausa = function ()
 	{
-		// Тексты «Day N» приходят из Squirrel (WorldScreenTopbarIdentifier); их
-		// переводит Squirrel-хук. Здесь центрируем и расширяем плашку паузы:
-		// её родитель шириной 12.8rem, иначе русская подсказка ломается по
-		// одному символу в столбик.
-		envuelve(WorldScreenTopbarDayTimeModule.prototype, 'showMessage', function ()
+		if (typeof WorldScreenTopbarDayTimeModule === 'undefined') return;
+		var proto = WorldScreenTopbarDayTimeModule.prototype;
+		if (typeof proto.showMessage !== 'function') return;
+		if (proto.showMessage.__legendsRuPausa === true) return;
+		var original = proto.showMessage;
+		var envuelta = function (_data)
 		{
-			var centra = function (_d, _ancho)
-			{
-				if (!_d || !_d.length) return;
-				_d.css({
-					'text-align': 'center',
-					'width': _ancho + 'rem',
-					'margin-left': ((12.8 - _ancho) / 2) + 'rem',
-					'margin-right': '0rem',
-					'max-width': 'none'
-				});
-			};
+			var ret = original.apply(this, arguments);
 			try
 			{
-				var t = this.mPausedDiv.text();
-				if (propio(D, t)) this.mPausedDiv.text(D[t]);
-				this.mPausedDiv.html(this.mPausedDiv.html().replace(/\n/g, '<br>'));
-				retoca(this.mPausedDiv, '*', D);
-				retoca(this.mPausedSpacebarDiv, '*', D);
-				if (this.mPausedSpacebarDiv.children().length === 0)
+				var centra = function (_d, _ancho)
 				{
-					var st = this.mPausedSpacebarDiv.text();
-					if (propio(D, st)) this.mPausedSpacebarDiv.text(D[st]);
+					if (!_d || !_d.length) return;
+					_d.css({
+						'text-align': 'center',
+						'width': _ancho + 'rem',
+						'margin-left': ((12.8 - _ancho) / 2) + 'rem',
+						'margin-right': '0rem',
+						'max-width': 'none'
+					});
+				};
+				if (this.mPausedDiv)
+				{
+					var ht = this.mPausedDiv.text();
+					if (propio(D, ht)) this.mPausedDiv.text(D[ht]);
+					this.mPausedDiv.html(this.mPausedDiv.html().replace(/\n/g, '<br>'));
+					retoca(this.mPausedDiv, '*', D);
+					centra(this.mPausedDiv, 48);
 				}
-				centra(this.mPausedDiv, 48);
-				centra(this.mPausedSpacebarDiv, 40);
+				if (this.mPausedSpacebarDiv)
+				{
+					var sub = _data ? _data.Subheader : null;
+					if (typeof sub === 'string')
+					{
+						this.mPausedSpacebarDiv.empty();
+						var lineas = sub.split('\n');
+						for (var i = 0; i < lineas.length; i++)
+							this.mPausedSpacebarDiv.append($('<div>' + tr(D, lineas[i]) + '</div>'));
+					}
+					else
+					{
+						retoca(this.mPausedSpacebarDiv, '*', D);
+						this.mPausedSpacebarDiv.children().each(function ()
+						{
+							var e = $(this);
+							if (e.children().length === 0 && propio(D, e.text())) e.text(D[e.text()]);
+						});
+					}
+					centra(this.mPausedSpacebarDiv, 40);
+				}
 			}
 			catch (e) {}
-		});
-	}
+			return ret;
+		};
+		envuelta.__legendsRuPausa = true;
+		proto.showMessage = envuelta;
+	};
+	instalarPausa();
+	setTimeout(instalarPausa, 200);
+	setTimeout(instalarPausa, 1000);
 
 	// Подзаголовок списка павших («N men have fallen...») ставится уже после
 	// отрисовки, поэтому переводим его в loadFromData.

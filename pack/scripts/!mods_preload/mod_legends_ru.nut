@@ -14,6 +14,7 @@ mod.require("mod_rosetta >= 0.6.0", "mod_legends");
 ::include("mod_legends_ru/rosetta_ru");
 ::include("mod_legends_ru/nombres_ru");
 ::include("mod_legends_ru/casas_ru");
+::include("mod_legends_ru/ciudades_ru");
 
 // Поздние JS-слои: тексты, зашитые в JS Legends и MSU, не проходят через Rosetta.
 mod.queue(">mod_legends", ">mod_rosetta", function () {

@@ -9,6 +9,7 @@ if (mod == null) return;
 local NOMBRES = ::LegendsRu.Nombres;
 local GRUPOS = ::LegendsRu.Grupos;
 local CASAS = ("Casas" in ::LegendsRu) ? ::LegendsRu.Casas : {};
+local CIUDADES = ("Ciudades" in ::LegendsRu) ? ::LegendsRu.Ciudades : {};
 local _ = ::Rosetta._;
 
 local tieneCyr = function (_s) {
@@ -73,6 +74,28 @@ local function trCasa(_s) {
     if (typeof _s != "string" || _s == "") return _s;
     if (_s in CASAS) return CASAS[_s];
     return tr(_s);
+}
+
+local function trCiudad(_s) {
+    if (typeof _s != "string" || _s == "") return _s;
+    if (_s in CIUDADES) return CIUDADES[_s];
+    local t = _s;
+    if (!tieneCyr(t)) {
+        local r = tr(t);
+        if (r != t) return r;
+    }
+    foreach (en, ru in CIUDADES) {
+        if (t.find(en) != null)
+            t = ::std.Str.replace(t, en, ru);
+    }
+    if (t != _s) return t;
+    return tr(_s);
+}
+
+local function trFaccion(_s) {
+    local t = trCasa(_s);
+    if (t != _s) return t;
+    return trCiudad(_s);
 }
 
 // Цитаты в девизах знатных домов: f.setMotto("\"" + motto + "\"").
@@ -699,7 +722,8 @@ mod.hookTree("scripts/items/misc/legend_skill_book", function (q) {
 // Знатные дома и их девизы: массивы Legends читаются напрямую, минуя
 // Rosetta, поэтому переводим и сами массивы при загрузке, и данные экрана
 // «Фракции и отношения» (в старых сохранениях имена остались английскими).
-local function traducirMottos(_o, _depth = 0) {
+local traducirMottos;
+traducirMottos = function (_o, _depth = 0) {
     if (_depth > 6) return;
     if (typeof _o == "table") {
         foreach (_k, v in _o) {
@@ -722,8 +746,18 @@ if (("Strings" in ::Const) && ("NobleHouseNames" in ::Const.Strings) && typeof :
     for (local i = 0; i < casas.len(); i++)
         if (typeof casas[i] == "string") casas[i] = trCasa(casas[i]);
 }
-if (("FactionNobleTraitConfig" in ::Const) && typeof ::Const.FactionNobleTraitConfig == "table")
+if (("Strings" in ::Const) && ("CityStateNames" in ::Const.Strings) && typeof ::Const.Strings.CityStateNames == "array") {
+    local ciudades = ::Const.Strings.CityStateNames;
+    for (local i = 0; i < ciudades.len(); i++)
+        if (typeof ciudades[i] == "string") ciudades[i] = trCiudad(ciudades[i]);
+}
+if (("FactionNobleTraitConfig" in ::Const) && typeof ::Const.FactionNobleTraitConfig == "table") {
+    foreach (_k, cfg in ::Const.FactionNobleTraitConfig) {
+        if (typeof cfg == "table" && "Name" in cfg && typeof cfg.Name == "string")
+            cfg.Name = tr(cfg.Name);
+    }
     traducirMottos(::Const.FactionNobleTraitConfig);
+}
 if (("FactionArchetypes" in ::Const) && typeof ::Const.FactionArchetypes == "array")
     traducirMottos(::Const.FactionArchetypes);
 mod.hook("scripts/ui/screens/world/world_relations_screen", function (q) {
@@ -735,7 +769,7 @@ mod.hook("scripts/ui/screens/world/world_relations_screen", function (q) {
         if ("Factions" in ret && typeof ret.Factions == "array")
             foreach (f in ret.Factions) {
                 if (typeof f != "table") continue;
-                if ("Name" in f && typeof f.Name == "string") f.Name = trCasa(f.Name);
+                if ("Name" in f && typeof f.Name == "string") f.Name = trFaccion(f.Name);
                 if ("Motto" in f && typeof f.Motto == "string") f.Motto = trMotto(f.Motto);
                 if ("Relation" in f && typeof f.Relation == "string") f.Relation = tr(f.Relation);
                 if ("Description" in f && typeof f.Description == "string") f.Description = tr(f.Description);
@@ -745,6 +779,18 @@ mod.hook("scripts/ui/screens/world/world_relations_screen", function (q) {
             }
         return ret;
     }
+});
+
+// Имена фракций в старых сохранениях (до перевода массивов
+// CityStateNames/NobleHouseNames при загрузке).
+mod.hookTree("scripts/factions/faction", function (q) {
+    q.getName = @(__original) function () { return trFaccion(__original()); }
+});
+
+// Описания поселений (в т. ч. новых деревень Legends) для экрана города/порта.
+mod.hookTree("scripts/entity/world/settlement", function (q) {
+    q.getDescription = @(__original) function () { return trDesc(__original()); }
+    q.getUIDescription = @(__original) function () { return trDesc(__original()); }
 });
 
 // Заголовок и подзаголовок паузы/лагеря. Логику Legends про «PAUSED» и
