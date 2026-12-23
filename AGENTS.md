@@ -290,6 +290,15 @@ python tools/bbru.py build --install               # собрать zip и по�
     (`trRangosTo`); `trDesc` сам обрезает `\n`/пробелы (глобальный `strip()` их
     не убирает), поэтому описания профессий после `afterHooks` переводятся;
     pattern-пары `Tool Efficiency`/`Tools Usage` переведены на `<...:str_tag>`.
+  - вторая проверка 23.12: `traducirPartes` переводит описания с хвостом
+    `[color=#0b0084]From the …` до подстановки `%токенов%` (иначе
+    `general_queryUIProfessionTooltipData` успевал заменить цвета, и пара не
+    находилась — «Муштра кнутом» оставалась английской); `trDesc` пробует
+    варианты с `\n\n` (хвост «You pinpoint…»); слухи/выпивка таверны переводятся
+    до подстановки `%settlement%/%direction_settlement%` в `tavern_building`
+    (`buildText`, `getRumor`, `getDrinkResult`); заголовки
+    `JimmysTooltips.modTacticalTooltip` в `[u][size=14]…[/size][/u]` переводятся
+    внутри тегов; 8 pattern-пар `addStats` переведены на `<...:str_tag>`.
 - Триаж `triage --apply` пометил 577 внутренних строк (ключи, экранные ID, отладочные логи,
   таблицы местоимений и т. п.) по вердиктам испанского v19 (тот же файл) и эвристикам v20;
   ещё 7 внутренних идентификаторов помечены при переводе modsettings, 12 — в происхождениях,

@@ -18166,57 +18166,57 @@ local pairs = [
     {
         // text = "[color=%positive%]" + properties.getMeleeSkill() + "[/color] Melee Skill"
         mode = "pattern"
-        en = "[color=%positive%]<meleeSkill:int>[/color] Melee Skill"
-        ru = "[color=%positive%]<meleeSkill>[/color] к навыку ближнего боя"
+        en = "<meleeStat:str_tag> Melee Skill"
+        ru = "<meleeStat> к навыку ближнего боя"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + properties.getMeleeDefense() + "[/color] Melee Defense"
         mode = "pattern"
-        en = "[color=%positive%]<meleeDefense:int>[/color] Melee Defense"
-        ru = "[color=%positive%]<meleeDefense>[/color] к защите в ближнем бою"
+        en = "<meleeDefStat:str_tag> Melee Defense"
+        ru = "<meleeDefStat> к защите в ближнем бою"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + properties.getRangedSkill() + "[/color] Ranged Skill"
         mode = "pattern"
-        en = "[color=%positive%]<rangedSkill:int>[/color] Ranged Skill"
-        ru = "[color=%positive%]<rangedSkill>[/color] к навыку дальнего боя"
+        en = "<rangedStat:str_tag> Ranged Skill"
+        ru = "<rangedStat> к навыку дальнего боя"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + properties.getRangedDefense() + "[/color] Ranged Defense"
         mode = "pattern"
-        en = "[color=%positive%]<rangedDefense:int>[/color] Ranged Defense"
-        ru = "[color=%positive%]<rangedDefense>[/color] к защите в дальнем бою"
+        en = "<rangedDefStat:str_tag> Ranged Defense"
+        ru = "<rangedDefStat> к защите в дальнем бою"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + _entity.getInitiative() + "[/color] Initiative"
         mode = "pattern"
-        en = "[color=%positive%]<initiative:int>[/color] Initiative"
-        ru = "[color=%positive%]<initiative>[/color] к инициативе"
+        en = "<initStat:str_tag> Initiative"
+        ru = "<initStat> к инициативе"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + _entity.getBravery() + "[/color] Resolve"
         mode = "pattern"
-        en = "[color=%positive%]<resolve:int>[/color] Resolve"
-        ru = "[color=%positive%]<resolve>[/color] к решимости"
+        en = "<resolveStat:str_tag> Resolve"
+        ru = "<resolveStat> к решимости"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + properties.FatigueRecoveryRate + "[/color] Fatigue Recovery per Turn"
         mode = "pattern"
-        en = "[color=%positive%]<fatigueRecovery:int>[/color] Fatigue Recovery per Turn"
-        ru = "[color=%positive%]<fatigueRecovery>[/color] к восстановлению выносливости за ход"
+        en = "<fatigueRecStat:str_tag> Fatigue Recovery per Turn"
+        ru = "<fatigueRecStat> к восстановлению выносливости за ход"
     }
     // context: addStats._tooltip.push().text
     {
         // text = "[color=%positive%]" + _entity.getBlock() + "[/color] Block"
         mode = "pattern"
-        en = "[color=%positive%]<block:int>[/color] Block"
-        ru = "[color=%positive%]<block>[/color] к блоку"
+        en = "<blockStat:str_tag> Block"
+        ru = "<blockStat> к блоку"
     }
     // context: addStats._tooltip.push().divider
     // en = "bottom"  // внутренний идентификатор разделителя

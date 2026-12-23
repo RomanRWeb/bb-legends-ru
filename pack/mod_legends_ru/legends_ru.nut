@@ -256,9 +256,17 @@ local function trDesc(_s) {
     if (a == 0 && b == _s.len()) return _s;
     local medio = _s.slice(a, b);
     if (medio == "") return _s;
-    local env = "\n" + medio + "\n";
-    local r2 = tr(env);
-    if (r2 != env) return _s.slice(0, a) + recortaBordes(r2) + _s.slice(b);
+    local variantes = [
+        "\n" + medio + "\n",
+        medio + "\n\n",
+        "\n" + medio + "\n\n",
+        medio + "\n",
+        medio
+    ];
+    foreach (cand in variantes) {
+        local r2 = tr(cand);
+        if (r2 != cand) return _s.slice(0, a) + recortaBordes(r2) + _s.slice(b);
+    }
     return _s;
 }
 
@@ -334,6 +342,12 @@ local function trLineas(_v) {
 // Каждая половина есть в корпусе, но их сумма — нет.
 local function traducirPartes(_t) {
     if (typeof _t != "string") return _t;
+    // Описания после afterHooks склеены с хвостом «From the ...» и уже
+    // прошли strip: переводим такой текст до подстановки %токенов%.
+    if (_t.find(MARCA) != null) {
+        local td = trTexto(_t);
+        if (td != _t) return td;
+    }
     local a = _t.find("} {"), b = _t.find("}{");
     local corte = null;
     if (a != null) corte = a + 2;
@@ -811,6 +825,48 @@ foreach (m, fn in {town_barber_dialog_module = "queryRosterInformation", town_ta
     });
 });
 
+// Слухи и выпивка в таверне: intro и шаблон слуха склеиваются до подстановки
+// %settlement%/%direction_settlement%, поэтому переводим части до buildText.
+local function traducirRumorTaverna(_s) {
+    if (typeof _s != "string" || _s == "") return _s;
+    local marca = "[color=#bcad8c]\"";
+    local cierre = "\"[/color]";
+    local i = _s.find(marca);
+    if (i == null) return trDesc(_s);
+    local resto = _s.slice(i + marca.len());
+    local j = resto.find(cierre);
+    if (j == null) return trDesc(_s);
+    local intro = _s.slice(0, i);
+    local rumor = resto.slice(0, j);
+    local cola = resto.slice(j + cierre.len());
+    return trDesc(intro) + marca + trDesc(rumor) + cierre + trDesc(cola);
+}
+mod.hook("scripts/entity/world/settlements/buildings/tavern_building", function (q) {
+    q.buildText = @(__original) function (_text) {
+        if (typeof _text == "string") _text = traducirRumorTaverna(_text);
+        return __original(_text);
+    }
+    q.getRumor = @(__original) function (_isPaidFor = false) {
+        local ret = __original(_isPaidFor);
+        if (typeof ret == "string") {
+            local td = trDesc(ret);
+            if (td != ret) return td;
+        }
+        return ret;
+    }
+    q.getDrinkResult = @(__original) function () {
+        local ret = __original();
+        if (typeof ret == "table") {
+            if ("Intro" in ret && typeof ret.Intro == "string") ret.Intro = trDesc(ret.Intro);
+            if ("Result" in ret && typeof ret.Result == "array")
+                foreach (e in ret.Result)
+                    if (typeof e == "table" && "Text" in e && typeof e.Text == "string")
+                        e.Text = trTexto(e.Text);
+        }
+        return ret;
+    }
+});
+
 // Экран выбора сценария, имя построения в фойе, прогресс загрузки.
 ::mods_hookNewObject("states/main_menu_state", function (o) {
     envuelve(o, "scenario_menu_module_onQueryData", @(f) function () {
@@ -1029,6 +1085,30 @@ foreach (clase in ["scripts/items/legend_armor/legend_armor_upgrade", "scripts/i
             return tr(__original());
         }
     });
+
+// Заголовки Jimmys Tooltips обёрнуты в [u][size=14]…[/size][/u],
+// поэтому переводим текст внутри тегов, сохраняя разметку.
+local function trTituloJimmy(_s) {
+    local pre = "[u][size=14]", post = "[/size][/u]";
+    if (::std.Str.startswith(_s, pre) && ::std.Str.endswith(_s, post)) {
+        local inner = _s.slice(pre.len(), _s.len() - post.len());
+        local t = tr(inner);
+        if (t != inner) return pre + t + post;
+    }
+    return _s;
+}
+if (("JimmysTooltips" in ::Legends) && ("modTacticalTooltip" in ::Legends.JimmysTooltips)
+        && typeof ::Legends.JimmysTooltips.modTacticalTooltip == "function") {
+    local _modTooltip = ::Legends.JimmysTooltips.modTacticalTooltip;
+    ::Legends.JimmysTooltips.modTacticalTooltip = function (_tooltip, _targetedWithSkill, _entity) {
+        local ret = _modTooltip(_tooltip, _targetedWithSkill, _entity);
+        if (typeof ret == "array")
+            foreach (e in ret)
+                if (typeof e == "table" && "text" in e && typeof e.text == "string")
+                    e.text = trTituloJimmy(e.text);
+        return ret;
+    };
+}
 
 // Именные доспехи/шлемы собирают имя из префикса и элемента NameList
 // («Grim Splendor»); целиком такая строка в корпусе не встречается.
