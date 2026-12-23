@@ -267,8 +267,8 @@
 		var variables = [
 			[/^Really dismiss (.*)\?$/, 'Действительно уволить $1?'],
 			[/^Really free (.*)\?$/, 'Действительно освободить $1?'],
-			[/^(.*) will permanently leave you and place his <br\/?>current equipment in the stash\.$/,
-				'$1 навсегда покинет вас и оставит <br/>своё текущее снаряжение в обозе.'],
+			[/^(.*) will permanently leave the company\. Current equipment will be placed in the stash\.$/,
+				'$1 навсегда покинет отряд. Текущее снаряжение будет помещено в обоз.'],
 			[/^Pay (<img[^>]*>)(\d+) Compensation$/, 'Заплатить $1$2 компенсации'],
 			[/^Pay (<img[^>]*>)(\d+) Reparations$/, 'Заплатить $1$2 за ремонт'],
 			[/^Permanently delete the campaign (<span[^>]*>.*<\/span>)\?$/, 'Удалить кампанию $1 навсегда?']
@@ -510,7 +510,8 @@
 				if (cont && cont.length)
 				{
 					var t = cont.text();
-					cont.html(t.indexOf('Ground') !== -1 ? 'Местность' : 'Предметы');
+					var esGround = t.indexOf('Ground') !== -1 || t.indexOf('Местность') !== -1;
+					cont.html(esGround ? 'Местность' : 'Предметы');
 				}
 			}
 		};
@@ -608,24 +609,36 @@
 		'ScenarioMenuModule', 'MSUPopup', 'CharacterScreen', 'MainMenuScreen',
 		'WorldScreenTopbarDayTimeModule'
 	];
-	clases.forEach(function (_nombre)
+	var instalarClasesLegends = function ()
 	{
-		if (typeof window[_nombre] === 'undefined') return;
-		var proto = window[_nombre].prototype;
-		if (!proto) return;
-		['createDIV', 'show', 'queryData', 'queryLoad', 'queryRosterInformation', 'queryBlueprints'].forEach(function (_metodo)
+		clases.forEach(function (_nombre)
 		{
-			if (typeof proto[_metodo] !== 'function') return;
-			envuelve(proto, _metodo, function ()
+			if (typeof window[_nombre] === 'undefined') return;
+			var proto = window[_nombre].prototype;
+			if (!proto) return;
+			['createDIV', 'show', 'queryData', 'queryLoad', 'queryRosterInformation', 'queryBlueprints',
+				'loadFromData', 'updateDetailsPanel'].forEach(function (_metodo)
 			{
-				try { traduceVista(this); } catch (e) {}
-				try
+				if (typeof proto[_metodo] !== 'function' || proto[_metodo].__legendsRuClase === true) return;
+				var original = proto[_metodo];
+				var envuelta = function ()
 				{
-					if (this.mCurrentPopupDialog) { retoca(this.mCurrentPopupDialog, '*', D); retocaVariables(this.mCurrentPopupDialog); }
-				} catch (e) {}
+					var ret = original.apply(this, arguments);
+					try { traduceVista(this); } catch (e) {}
+					try
+					{
+						if (this.mCurrentPopupDialog) { retoca(this.mCurrentPopupDialog, '*', D); retocaVariables(this.mCurrentPopupDialog); }
+					} catch (e) {}
+					return ret;
+				};
+				envuelta.__legendsRuClase = true;
+				proto[_metodo] = envuelta;
 			});
 		});
-	});
+	};
+	instalarClasesLegends();
+	setTimeout(instalarClasesLegends, 200);
+	setTimeout(instalarClasesLegends, 1000);
 
 	// Таверна/магазин/выплаты: динамические строки в диалогах.
 	if (typeof WorldTownScreenShopDialogModule !== 'undefined')

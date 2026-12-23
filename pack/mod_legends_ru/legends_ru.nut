@@ -10,6 +10,9 @@ local NOMBRES = ::LegendsRu.Nombres;
 local GRUPOS = ::LegendsRu.Grupos;
 local CASAS = ("Casas" in ::LegendsRu) ? ::LegendsRu.Casas : {};
 local CIUDADES = ("Ciudades" in ::LegendsRu) ? ::LegendsRu.Ciudades : {};
+local CIUDADES_ORDEN = [];
+foreach (en, ru in CIUDADES) CIUDADES_ORDEN.push([en, ru, en.len()]);
+CIUDADES_ORDEN.sort(@(x, y) y[2] - x[2]);
 local _ = ::Rosetta._;
 
 local tieneCyr = function (_s) {
@@ -76,6 +79,27 @@ local function trCasa(_s) {
     return tr(_s);
 }
 
+local function esLetraCiudad(_c) {
+    return (_c >= 'a' && _c <= 'z') || (_c >= 'A' && _c <= 'Z');
+}
+local function reemplazaPalabra(_texto, _en, _ru) {
+    local ret = "", i = 0, n = _texto.len(), m = _en.len();
+    if (m == 0) return _texto;
+    while (i <= n - m) {
+        local j = _texto.find(_en, i);
+        if (j == null) break;
+        local antes = j > 0 && esLetraCiudad(_texto[j - 1]);
+        local despues = (j + m < n) && esLetraCiudad(_texto[j + m]);
+        if (antes || despues) {
+            ret += _texto.slice(i, j + 1);
+            i = j + 1;
+        } else {
+            ret += _texto.slice(i, j) + _ru;
+            i = j + m;
+        }
+    }
+    return ret + _texto.slice(i);
+}
 local function trCiudad(_s) {
     if (typeof _s != "string" || _s == "") return _s;
     if (_s in CIUDADES) return CIUDADES[_s];
@@ -84,10 +108,10 @@ local function trCiudad(_s) {
         local r = tr(t);
         if (r != t) return r;
     }
-    foreach (en, ru in CIUDADES) {
-        if (t.find(en) != null)
-            t = ::std.Str.replace(t, en, ru);
-    }
+    // Заменяем только целые слова, длинные названия раньше коротких:
+    // иначе короткое «Sud» («Суд») портит любые английские имена с «Sud».
+    foreach (par in CIUDADES_ORDEN)
+        t = reemplazaPalabra(t, par[0], par[1]);
     if (t != _s) return t;
     return tr(_s);
 }
@@ -110,7 +134,18 @@ local TERRENOS = {
     Tundra = "Тундра",
     Steppe = "Степь",
     Desert = "Пустыня",
-    Oasis = "Оазис"
+    Oasis = "Оазис",
+    Badlands = "Пустоши",
+    Heath = "Вересковые пустоши",
+    SwampForest = "Болотистый лес",
+    SwampGreen = "Зелёные топи",
+    SnowyForest = "Заснеженный лес",
+    AutumnForest = "Осенний лес",
+    LeaveForest = "Лиственный лес",
+    Urban = "Город",
+    Shore = "Берег",
+    Ocean = "Океан",
+    Impassable = "Непроходимая местность"
 };
 local function trTerreno(_s) {
     if (typeof _s != "string" || _s == "") return _s;
@@ -357,6 +392,9 @@ local function trRangosTo(_s) {
 
 // Рекурсивный разбор многострочных подсказок: local-функция в Squirrel
 // не видит себя по имени, поэтому объявляем переменную и присваиваем функцию.
+// Дальше работаем с нормализованными цветами textoBase: шаблонные правила
+// корпуса содержат [color=%positive%], поэтому по исходным hex-тегам они
+// никогда не совпали бы. В ответе возвращаем исходные hex-теги.
 local trDesc;
 trDesc = function(_s) {
     if (typeof _s != "string" || _s == "") return _s;
@@ -385,8 +423,8 @@ trDesc = function(_s) {
     }
     // Многострочные подсказки именных предметов: базовая строка + диапазон
     // («Fatigue Weight Penalty: …» / «[color=…][-7 to -5][/color]»).
-    if (_s.find("\n") != null) {
-        local lineas = split(_s, "\n");
+    if (textoBase.find("\n") != null) {
+        local lineas = split(textoBase, "\n");
         local salida = [], cambio = false;
         foreach (ln in lineas) {
             local rl = trDesc(ln);
@@ -399,19 +437,20 @@ trDesc = function(_s) {
                 if (k > 0) unido += "\n";
                 unido += salida[k];
             }
-            return unido;
+            return restaurarColores(unido, reemplazos);
         }
     }
     // Однострочный диапазон (например, «100 / 100 [80 to 100]»).
-    local conRangos = trRangosTo(_s);
-    if (conRangos != _s) {
-        local r0 = tr(_s);
-        if (r0 != _s) return r0;
-        return conRangos;
+    local conRangos = trRangosTo(textoBase);
+    if (conRangos != textoBase) {
+        local r0 = tr(conRangos);
+        if (r0 != conRangos) return restaurarColores(r0, reemplazos);
+        return restaurarColores(conRangos, reemplazos);
     }
-    // Точного совпадения нет — пробуем шаблонные правила Rosetta.
-    local r = tr(_s);
-    if (r != _s) return r;
+    // Точного совпадения нет — пробуем шаблонные правила Rosetta по
+    // нормализованной строке.
+    local r = tr(textoBase);
+    if (r != textoBase) return restaurarColores(r, reemplazos);
     return _s;
 };
 
@@ -446,7 +485,7 @@ local HTML_EXTRAS = {
 };
 local PREFIJO_CAZA = "Requires Hunting Tier ";
 local function trTrozo(_t) {
-    local s = strip(_t);
+    local s = recortaBordes(_t);
     if (s == "") return _t;
     local i = _t.find(s);
     if (i == null) i = 0;
@@ -503,9 +542,28 @@ local function traducirPartes(_t) {
     if (t1 != uno && t2 != dos) return t1 + t2;
     return _t;
 }
-local RAW_VARS = {
-    companyname = true, SPEECH_ON = true, SPEECH_OFF = true, SPEECH_START = true,
-    OOC = true, OOC_OFF = true, terrainImage = true, townImage = true
+// Переводим только значения описательных переменных шаблонов. Имена
+// персонажей и местоимения (name, fullname, randomname, randombrother,
+// they_…, their_…, person_… и т. п.) трогать нельзя: иначе наёмник с именем
+// «Cook» превращается в «Готовку», а «Stone» — в «Камень».
+local VARS_TRADUCIR = {
+    settlement = true, direction_settlement = true,
+    town = true, townname = true, city = true, citystate = true,
+    randomtown = true, randomcitystate = true, nearesttown = true, currenttown = true,
+    noblehouse = true, noblehousename = true, randomnoblehouse = true, othernoblehouse = true,
+    faction = true, factionfortressname = true,
+    region = true, regiontype = true, worldmapregion = true,
+    location = true, location1 = true, location2 = true,
+    necromancer_location = true, treasure_location = true,
+    direction = true, terrain = true,
+    item = true, _item = true, itemLower = true, itemText = true,
+    weapon = true, armorType = true,
+    skill = true, perk = true, effect = true, status = true,
+    description = true, objective = true, origin = true, group = true,
+    reward = true, reward_advance = true, reward_completion = true,
+    compensation = true, newcost = true, newpay = true, oldpay = true,
+    cost = true, pay = true, payment = true, price = true,
+    modifier = true, modifierPercent = true, optionalModifierText = true, compareText = true
 };
 local function traducirValorVar(_v) {
     local t = tr(_v);
@@ -526,17 +584,18 @@ local function traducirValorVar(_v) {
 // Очередь VeryLate регистрируется в preload-файле до построения корзин.
 ::LegendsRu.TraducirPartes <- traducirPartes;
 ::LegendsRu.TraducirValorVar <- traducirValorVar;
-::LegendsRu.RawVarsPuente <- RAW_VARS;
+::LegendsRu.VarsTraducir <- VARS_TRADUCIR;
 ::LegendsRu.InstalarPuenteTexto <- function () {
     local anterior = ::buildTextFromTemplate;
-    local raw = ::LegendsRu.RawVarsPuente;
+    local varsTrad = ::LegendsRu.VarsTraducir;
     ::buildTextFromTemplate = function (_text, _vars) {
         if (typeof _text == "string") _text = ::LegendsRu.TraducirPartes(_text);
         if (typeof _vars == "array") {
             local vars = [];
             foreach (v in _vars) {
+                local clave = (typeof v == "array" && v.len() == 2 && typeof v[0] == "string") ? v[0] : "";
                 if (typeof v == "array" && v.len() == 2 && typeof v[1] == "string" && v[1] != ""
-                        && !((typeof v[0] == "string" ? v[0] : "") in raw))
+                        && (clave in varsTrad))
                     vars.push([v[0], ::LegendsRu.TraducirValorVar(v[1])]);
                 else
                     vars.push(v);
@@ -715,6 +774,18 @@ local function traducirArbol(_r) {
         }
         return r;
     });
+    // afterHooks Legends перезаписывают описания шаблонов после нашей
+    // загрузки; переводим лениво при каждом запросе к UI.
+    envuelve(o, "convertPerksToUIData", @(orig) function () {
+        local r = orig.call(this);
+        traducirPlantilla(r);
+        return r;
+    });
+    envuelve(o, "convertProfessionsToUIData", @(orig) function () {
+        local r = orig.call(this);
+        traducirPlantilla(r);
+        return r;
+    });
 });
 
 // Секвит: описания, эффекты и требования наёмных спутников/улучшений
@@ -835,7 +906,7 @@ mod.hook("scripts/skills/backgrounds/character_background", function (q) {
 local function traducirTooltipResultado(orig) {
     return function (...) {
         vargv.insert(0, this);
-        local res = ::Rosetta.translateTooltip(orig.acall(vargv));
+        local res = orig.acall(vargv);
         if (typeof res == "array")
             foreach (e in res)
                 if (typeof e == "table" && "text" in e && typeof e.text == "string") e.text = trUI(e.text);
@@ -866,9 +937,9 @@ local function traducirTooltipResultado(orig) {
     envuelve(o, "onQueryFollowerTooltipData", traducirTooltipResultado);
     envuelve(o, "onQuerySkillTooltipData", @(orig) function (_entityId, _skillId) {
         local r = orig.call(this, _entityId, _skillId);
-        if (r != null && r.len() > 0 && "text" in r[0] && typeof r[0].text == "string"
-                && ::std.Str.startswith(r[0].text, "Switch to "))
-            return ::Rosetta.translateTooltip(r);
+        if (typeof r == "array" && r.len() > 0 && typeof r[0] == "table"
+                && "text" in r[0] && typeof r[0].text == "string")
+            r[0].text = trUI(r[0].text);
         return r;
     });
 });
@@ -956,14 +1027,17 @@ local WTS = "ui/screens/world/modules/world_town_screen/";
             foreach (e in ret.Roster)
                 if (typeof e == "table" && "Training" in e && typeof e.Training == "array")
                     foreach (t in e.Training)
-                        if (typeof t == "table" && "name" in t) t.name = tr(t.name);
+                        if (typeof t == "table" && "name" in t && typeof t.name == "string")
+                            t.name = trHTML(t.name);
         return ret;
     });
 });
-foreach (m, fn in {town_barber_dialog_module = "queryRosterInformation", town_taxidermist_dialog_module = "queryBlueprints"})
+foreach (m, fn in {town_barber_dialog_module = "queryRosterInformation", town_taxidermist_dialog_module = "queryBlueprints"}) {
+    local metodo = fn;
     ::mods_hookNewObject(WTS + m, function (o) {
-        envuelve(o, fn, @(f) function () { return tituloRU(f.call(this)); });
+        envuelve(o, metodo, @(f) function () { return tituloRU(f.call(this)); });
     });
+}
 ::mods_hookNewObject(WTS + "town_tavern_dialog_module", function (o) {
     envuelve(o, "queryData", @(f) function () {
         local ret = f.call(this);
@@ -1185,7 +1259,8 @@ local function trLineaPausa(_s) {
 mod.hook("scripts/ui/screens/world/modules/topbar/world_screen_topbar_daytime_module", function (q) {
     q.showMessage = @(__original) function (_primary, _secondary) {
         local p = _primary;
-        if (p == "ENCAMPED" && _secondary.len() == 0) {
+        local secVacia = (typeof _secondary == "array" || typeof _secondary == "string") && _secondary.len() == 0;
+        if (p == "ENCAMPED" && secVacia) {
             _secondary = [];
             p = "В ЛАГЕРЕ";
             return __original(p, _secondary);

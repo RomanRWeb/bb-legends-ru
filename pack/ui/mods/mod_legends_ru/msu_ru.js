@@ -29,8 +29,12 @@
 		if (!_raiz || !_raiz.find) return;
 		_raiz.find('*').each(function ()
 		{
-			if (this.children && this.children.length > 0) return;
 			var e = $(this);
+			if (e.children().length > 0) return;
+			// Не трогаем поля ввода и значения настроек (enum-кнопки, попапы
+			// массивов): там могут встречаться те же слова «Items», «Skills».
+			if (e.is('input, textarea, select, script, style')) return;
+			if (e.closest('.setting-content-container').length > 0) return;
 			var texto = e.text();
 			var clave = typeof texto === 'string' ? texto.trim() : '';
 			if (clave !== '' && propio(ETIQUETAS, clave)) e.text(ETIQUETAS[clave]);
@@ -55,9 +59,12 @@
 		};
 	};
 
-	if (typeof ModSettingsScreen !== 'undefined')
+	var instalarMSU = function ()
 	{
+		if (typeof ModSettingsScreen === 'undefined') return;
 		var pantalla = ModSettingsScreen.prototype;
+		if (pantalla.__legendsRuMSU === true) return;
+		pantalla.__legendsRuMSU = true;
 		var refresca = function ()
 		{
 			traducePantalla(this);
@@ -70,7 +77,10 @@
 		envuelve(pantalla, 'switchToPanel', refresca);
 		envuelve(pantalla, 'switchToPage', refresca);
 		envuelve(pantalla, 'updateSetting', refresca);
-	}
+	};
+	instalarMSU();
+	setTimeout(instalarMSU, 200);
+	setTimeout(instalarMSU, 1000);
 
 	// Кнопка «Mod Options» на главном экране уже отрисована к моменту загрузки
 	// этого файла; в остальных меню она создаётся позже через createTextButton.
@@ -98,10 +108,4 @@
 			finally { $.fn.createTextButton = createTextButton; }
 		};
 	}
-
-	// Страховка, если экран MSU отрисовался до установки обёрток.
-	setInterval(function ()
-	{
-		try { traduceArbol($('.msu-settings-screen')); } catch (e) {}
-	}, 400);
 })();

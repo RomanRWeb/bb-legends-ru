@@ -327,6 +327,23 @@ python tools/bbru.py build --install               # собрать zip и по�
     сделан через `local trDesc; trDesc = function…` (в Squirrel `local function`
     не видит себя по имени, а обращение к ещё не объявленной local-функции даёт
     «the index … does not exist» на загрузке всего файла).
+  - ревью хуков 23.12 (субагент): замыкание `fn` у барбера/таксидермиста
+    заменено копией `metodo`; `TraducirValorVar` переводит значения только
+    описательных переменных из белого списка `VARS_TRADUCIR` (имена и
+    местоимения `name`/`randombrother`/`they_*` больше не портятся);
+    `trDesc` строит варианты, строки и шаблоны по `textoBase` с
+    `[color=%token%]` и возвращает исходные hex-цвета; `traducirTooltipResultado`
+    и `onQuerySkillTooltipData` больше не вызывают `translateTooltip` повторно
+    (это делает поздняя обёртка Rosetta); убрана `strip` в `trTrozo`; добавлены
+    `loadFromData`/`updateDetailsPanel` в обёртки экранов и повторная установка
+    обёрток LateJS; `Merciless Regimen` в тренировочном зале переводится через
+    `trHTML`; regex увольнения обновлён под 20.0.9; `ponTabs` не сбрасывает
+    «Местность»; `showMessage` проверяет `_secondary`; `TERRENOS` дополнен
+    всеми типами местности; `trCiudad` заменяет названия городов только по
+    границам слов и от длинных к коротким; `convertPerksToUIData`/
+    `convertProfessionsToUIData` заново переводят шаблоны после afterHooks;
+    `msu_ru.js` не трогает `.setting-content-container`, обёртки MSU ставятся
+    с повтором, постоянный `setInterval` убран.
 - Триаж `triage --apply` пометил 577 внутренних строк (ключи, экранные ID, отладочные логи,
   таблицы местоимений и т. п.) по вердиктам испанского v19 (тот же файл) и эвристикам v20;
   ещё 7 внутренних идентификаторов помечены при переводе modsettings, 12 — в происхождениях,
