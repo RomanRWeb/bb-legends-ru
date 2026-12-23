@@ -348,6 +348,32 @@ local function trDesc(_s) {
             }
         }
     }
+    // Многострочные подсказки именных предметов: базовая строка + диапазон
+    // («Fatigue Weight Penalty: …» / «[color=…][-7 to -5][/color]»).
+    if (_s.find("\n") != null) {
+        local lineas = split(_s, "\n");
+        local salida = [], cambio = false;
+        foreach (ln in lineas) {
+            local rl = trDesc(ln);
+            if (rl != ln) cambio = true;
+            salida.push(rl);
+        }
+        if (cambio) {
+            local unido = "";
+            for (local k = 0; k < salida.len(); k++) {
+                if (k > 0) unido += "\n";
+                unido += salida[k];
+            }
+            return unido;
+        }
+    }
+    // Однострочный диапазон (например, «100 / 100 [80 to 100]»).
+    local conRangos = trRangosTo(_s);
+    if (conRangos != _s) {
+        local r0 = tr(_s);
+        if (r0 != _s) return r0;
+        return conRangos;
+    }
     // Точного совпадения нет — пробуем шаблонные правила Rosetta.
     local r = tr(_s);
     if (r != _s) return r;
@@ -694,7 +720,16 @@ mod.hook("scripts/retinue/follower", function (q) {
     };
 });
 
-// Заменяет "<число> to <число>" на "от <число> до <число>", сохраняя разметку.
+// Заменяет "<число> to <число>" (в т. ч. «-7 to -5», «15% to 20%»,
+// «11-13 to 28-33») на «от … до …», сохраняя разметку и знаки.
+local function esParteNumero(_c) {
+    return (_c >= '0' && _c <= '9') || _c == '-' || _c == '+' || _c == '.' || _c == ',' || _c == '%';
+}
+local function tieneDigito(_t) {
+    for (local k = 0; k < _t.len(); k++)
+        if (_t[k] >= '0' && _t[k] <= '9') return true;
+    return false;
+}
 local function trRangosTo(_s) {
     if (typeof _s != "string" || _s.find(" to ") == null) return _s;
     local ret = "", i = 0, n = _s.len();
@@ -702,15 +737,16 @@ local function trRangosTo(_s) {
         local j = _s.find(" to ", i);
         if (j == null) { ret += _s.slice(i); break; }
         local a = j;
-        while (a > i && _s[a - 1] >= '0' && _s[a - 1] <= '9') a--;
+        while (a > i && esParteNumero(_s[a - 1])) a--;
         local b = j + 4;
-        while (b < n && _s[b] >= '0' && _s[b] <= '9') b++;
-        if (a == j || b == j + 4) {
+        while (b < n && esParteNumero(_s[b])) b++;
+        local izq = _s.slice(a, j), der = _s.slice(j + 4, b);
+        if (!tieneDigito(izq) || !tieneDigito(der)) {
             ret += _s.slice(i, j + 4);
             i = j + 4;
             continue;
         }
-        ret += _s.slice(i, a) + "от " + _s.slice(a, j) + " до " + _s.slice(j + 4, b);
+        ret += _s.slice(i, a) + "от " + izq + " до " + der;
         i = b;
     }
     return ret;
@@ -1223,34 +1259,50 @@ if (("JimmysTooltips" in ::Legends) && ("modTacticalTooltip" in ::Legends.Jimmys
 // («Grim Splendor»); целиком такая строка в корпусе не встречается.
 local function traducirNombrePartes(_m, _ret) {
     if (typeof _ret != "string" || _ret == "") return _ret;
-    local t = tr(_ret);
-    if (t != _ret) return t;
+    local t = _ret;
     if (typeof _m == "table") {
-        foreach (k in ["NameList", "PrefixList"]) {
-            if (!(k in _m) || typeof _m[k] != "array") continue;
-            foreach (entry in _m[k]) {
-                if (typeof entry != "string" || entry == "") continue;
+        if (("NameList" in _m) && typeof _m.NameList == "array") {
+            local nombres = [];
+            foreach (entry in _m.NameList)
+                if (typeof entry == "string" && entry != "") nombres.push(entry);
+            nombres.sort(@(a, b) b.len() - a.len());
+            foreach (entry in nombres) {
+                if (!::std.Str.endswith(t, entry)) continue;
                 local r = tr(entry);
-                if (r != entry && t.find(entry) != null)
-                    t = ::std.Str.replace(t, entry, r);
+                if (r != entry) {
+                    t = t.slice(0, t.len() - entry.len()) + r;
+                    break;
+                }
+            }
+        }
+        if (("PrefixList" in _m) && typeof _m.PrefixList == "array") {
+            local prefijos = [];
+            foreach (entry in _m.PrefixList)
+                if (typeof entry == "string" && entry != "") prefijos.push(entry);
+            prefijos.sort(@(a, b) b.len() - a.len());
+            foreach (entry in prefijos) {
+                if (!::std.Str.startswith(t, entry)) continue;
+                local r = tr(entry);
+                if (r != entry) {
+                    t = r + t.slice(entry.len());
+                    break;
+                }
             }
         }
     }
+    if (t != _ret) return t;
+    local r = tr(_ret);
+    if (r != _ret) return r;
     return t;
 }
-foreach (clase in [
-        "scripts/items/legend_armor/legend_cloth_named",
-        "scripts/items/legend_armor/legend_named_armor",
-        "scripts/items/legend_armor/legend_named_armor_upgrade",
-        "scripts/items/legend_helmets/legend_named_helmet",
-        "scripts/items/legend_helmets/legend_named_helmet_upgrade",
-        "scripts/items/accessory/legend_named_accessory",
-        "scripts/items/accessory/gloves/legend_named_glove"])
-    mod.hookTree(clase, function (q) {
-        q.getName = @(__original) function () {
-            return traducirNombrePartes(this.m, __original());
-        }
-    });
+mod.hookTree("scripts/items/item", function (q) {
+    q.getName = @(__original) function () {
+        local ret = __original();
+        if (typeof ret == "string" && typeof this.m == "table" && ("NameList" in this.m))
+            return traducirNombrePartes(this.m, ret);
+        return ret;
+    };
+});
 
 // Категории оружия в подсказке предмета («Mace/Mace, Two-Handed»):
 // Legends/MSU склеивают m.Categories из типов и рук, поэтому строки

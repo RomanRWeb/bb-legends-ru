@@ -3,7 +3,45 @@
 // после отрисовки; при изменении MSU скрипт просто ничего не трогает.
 (function ()
 {
-	var subtitulo = 'Выберите мод из списка';
+	// Точечный словарь экрана настроек MSU и настроек Legends, которые MSU
+	// показывает по ID (без отдельной подписи): DefaultTooltip, ProgressBarValues…
+	var ETIQUETAS = {
+		'Mod Settings': 'Настройки модов',
+		'MOD SETTINGS': 'Настройки модов',
+		'Select a Mod From the List': 'Выберите мод из списка',
+		'Cancel': 'Отмена',
+		'Reset': 'Сбросить',
+		'Apply': 'Применить',
+		'Save': 'Сохранить',
+		'Keybinds': 'Клавиши',
+		'DefaultTooltip': 'Стандартная подсказка',
+		'ProgressBarValues': 'Значения на полосах',
+		'Items': 'Предметы',
+		'ItemDurability': 'Прочность предметов',
+		'Skills': 'Навыки',
+		'Stats': 'Характеристики'
+	};
+
+	var propio = function (_obj, _clave) { return Object.prototype.hasOwnProperty.call(_obj, _clave); };
+
+	var traduceArbol = function (_raiz)
+	{
+		if (!_raiz || !_raiz.find) return;
+		_raiz.find('*').each(function ()
+		{
+			if (this.children && this.children.length > 0) return;
+			var e = $(this);
+			var texto = e.text();
+			var clave = typeof texto === 'string' ? texto.trim() : '';
+			if (clave !== '' && propio(ETIQUETAS, clave)) e.text(ETIQUETAS[clave]);
+		});
+	};
+
+	var traducePantalla = function (_m)
+	{
+		if (!_m) return;
+		try { if (_m.mContainer) traduceArbol(_m.mContainer); } catch (e) {}
+	};
 
 	var envuelve = function (_obj, _nombre, _despues)
 	{
@@ -20,21 +58,18 @@
 	if (typeof ModSettingsScreen !== 'undefined')
 	{
 		var pantalla = ModSettingsScreen.prototype;
-
-		envuelve(pantalla, 'createDIV', function ()
+		var refresca = function ()
 		{
-			this.mDialogContainer.findDialogTitle().html('Настройки модов');
-			this.mDialogContainer.findDialogSubTitle().html(subtitulo);
-			this.mContainer.find('.main-cancel-button').changeButtonText('Отмена');
-			this.mContainer.find('.main-reset-button').changeButtonText('Сбросить');
-			this.mContainer.find('.main-apply-button').changeButtonText('Применить');
-			this.mContainer.find('.main-save-button').changeButtonText('Сохранить');
-		});
-
-		envuelve(pantalla, 'hide', function ()
-		{
-			this.mDialogContainer.findDialogSubTitle().html(subtitulo);
-		});
+			traducePantalla(this);
+			var self = this;
+			setTimeout(function () { traducePantalla(self); }, 0);
+			setTimeout(function () { traducePantalla(self); }, 100);
+		};
+		envuelve(pantalla, 'createDIV', refresca);
+		envuelve(pantalla, 'show', refresca);
+		envuelve(pantalla, 'switchToPanel', refresca);
+		envuelve(pantalla, 'switchToPage', refresca);
+		envuelve(pantalla, 'updateSetting', refresca);
 	}
 
 	// Кнопка «Mod Options» на главном экране уже отрисована к моменту загрузки
@@ -63,4 +98,10 @@
 			finally { $.fn.createTextButton = createTextButton; }
 		};
 	}
+
+	// Страховка, если экран MSU отрисовался до установки обёрток.
+	setInterval(function ()
+	{
+		try { traduceArbol($('.msu-settings-screen')); } catch (e) {}
+	}, 400);
 })();

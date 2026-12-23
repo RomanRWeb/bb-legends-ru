@@ -106544,9 +106544,10 @@ local pairs = [
     }
     // FILE: scripts\items\legend_armor\plate\legend_armor_leather_brigandine_named.nut
     // context: legend_armor_leather_brigandine_named.create.m.NameList
+    // context: scripts\items\legend_armor\plate\legend_armor_leather_brigandine_named.nut legend_armor_leather_brigandine_named.create.m.NameList
     {
         en = "Harness"
-        ru = "Снаряжение"
+        ru = "Доспех"
     }
     // context: legend_armor_leather_brigandine_named.create.m.NameList
     {
