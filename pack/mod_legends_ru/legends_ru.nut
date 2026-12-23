@@ -234,6 +234,69 @@ local function trColetilla(_s) {
     return color + "Из деревьев профессий: " + unirLista(nombres) + CIERRA;
 }
 
+// Обратное соответствие цветовых тегов токенам корпуса. Нужно, когда
+// buildTextFromTemplate уже подставил %passive%/%positive% в [color=#...],
+// а перевести строку с хвостом «From the …» нужно позже (patchTooltip).
+local COLOR_A_TOKEN = {};
+if (("UI" in ::Const) && ("Color" in ::Const.UI) && typeof ::Const.UI.Color == "table") {
+    foreach (par in [
+            ["rune", "RuneColor"],
+            ["passive", "Passive"],
+            ["active", "Active"],
+            ["oneTimeEffect", "OneTimeEffect"],
+            ["status", "Status"],
+            ["skill", "Skill"],
+            ["perk", "Perk"],
+            ["positive", "PositiveValue"],
+            ["negative", "NegativeValue"],
+            ["positiveEvent", "PositiveEventValue"],
+            ["negativeEvent", "NegativeEventValue"],
+            ["damage", "DamageValue"],
+            ["positiveLighter", "PositiveLighter"],
+            ["highlightLightBg", "getHighlightLightBackgroundValue"],
+            ["highlightDarkBg", "getHighlightDarkBackgroundValue"],
+            ["fadeDarkBg", "getFadeDarkBackgroundValue"]]) {
+        try {
+            if (!(par[1] in ::Const.UI.Color)) continue;
+            local v = ::Const.UI.Color[par[1]];
+            if (typeof v == "function") v = v.call(::Const.UI.Color);
+            if (typeof v == "string") {
+                local k = v.tolower();
+                if (!(k in COLOR_A_TOKEN)) COLOR_A_TOKEN[k] <- par[0];
+            }
+        } catch (e) {}
+    }
+}
+local function normalizarColores(_s, _reemplazos) {
+    if (typeof _s != "string" || _s.find("[color=") == null) return _s;
+    local ret = "", i = 0, n = _s.len();
+    while (true) {
+        local a = _s.find("[color=", i);
+        if (a == null) { ret += _s.slice(i); break; }
+        local b = _s.find("]", a + 7);
+        if (b == null) { ret += _s.slice(i); break; }
+        ret += _s.slice(i, a);
+        local val = _s.slice(a + 7, b);
+        local clave = val.tolower();
+        if (clave in COLOR_A_TOKEN) {
+            local tok = COLOR_A_TOKEN[clave];
+            ret += "[color=%" + tok + "%]";
+            _reemplazos.push([tok, _s.slice(a, b + 1)]);
+        } else {
+            ret += _s.slice(a, b + 1);
+        }
+        i = b + 1;
+    }
+    return ret;
+}
+local function restaurarColores(_s, _reemplazos) {
+    if (typeof _s != "string" || _reemplazos.len() == 0) return _s;
+    local ret = _s;
+    foreach (par in _reemplazos)
+        ret = ::std.Str.replace(ret, "[color=%" + par[0] + "%]", par[1]);
+    return ret;
+}
+
 // Сырые verbatim-описания начинаются и заканчиваются переводом строки;
 // после strip в шаблонах границы теряются — пробуем вариант с \n по краям.
 // Своя обрезка границ: глобальный strip() в этой сборке не убирает \n.
@@ -250,11 +313,13 @@ local function trDesc(_s) {
     if (typeof _s != "string" || _s == "") return _s;
     local r = tr(_s);
     if (r != _s) return r;
-    local a = 0, b = _s.len();
-    while (a < b && esEspacio(_s[a])) a++;
-    while (b > a && esEspacio(_s[b - 1])) b--;
-    if (a == 0 && b == _s.len()) return _s;
-    local medio = _s.slice(a, b);
+    local reemplazos = [];
+    local base = normalizarColores(_s, reemplazos);
+    local a = 0, b = base.len();
+    while (a < b && esEspacio(base[a])) a++;
+    while (b > a && esEspacio(base[b - 1])) b--;
+    if (a == 0 && b == base.len() && reemplazos.len() == 0) return _s;
+    local medio = base.slice(a, b);
     if (medio == "") return _s;
     local variantes = [
         "\n" + medio + "\n",
@@ -265,7 +330,10 @@ local function trDesc(_s) {
     ];
     foreach (cand in variantes) {
         local r2 = tr(cand);
-        if (r2 != cand) return _s.slice(0, a) + recortaBordes(r2) + _s.slice(b);
+        if (r2 != cand) {
+            local salida = base.slice(0, a) + recortaBordes(r2) + base.slice(b);
+            return restaurarColores(salida, reemplazos);
+        }
     }
     return _s;
 }
