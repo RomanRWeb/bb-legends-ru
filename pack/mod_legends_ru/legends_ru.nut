@@ -323,7 +323,42 @@ local function trExact(_s) {
     return _s;
 }
 
-local function trDesc(_s) {
+// Заменяет "<число> to <число>" (в т. ч. «-7 to -5», «15% to 20%»,
+// «11-13 to 28-33») на «от … до …», сохраняя разметку и знаки.
+local function esParteNumero(_c) {
+    return (_c >= '0' && _c <= '9') || _c == '-' || _c == '+' || _c == '.' || _c == ',' || _c == '%';
+}
+local function tieneDigito(_t) {
+    for (local k = 0; k < _t.len(); k++)
+        if (_t[k] >= '0' && _t[k] <= '9') return true;
+    return false;
+}
+local function trRangosTo(_s) {
+    if (typeof _s != "string" || _s.find(" to ") == null) return _s;
+    local ret = "", i = 0, n = _s.len();
+    while (i < n) {
+        local j = _s.find(" to ", i);
+        if (j == null) { ret += _s.slice(i); break; }
+        local a = j;
+        while (a > i && esParteNumero(_s[a - 1])) a--;
+        local b = j + 4;
+        while (b < n && esParteNumero(_s[b])) b++;
+        local izq = _s.slice(a, j), der = _s.slice(j + 4, b);
+        if (!tieneDigito(izq) || !tieneDigito(der)) {
+            ret += _s.slice(i, j + 4);
+            i = j + 4;
+            continue;
+        }
+        ret += _s.slice(i, a) + "от " + izq + " до " + der;
+        i = b;
+    }
+    return ret;
+}
+
+// Рекурсивный разбор многострочных подсказок: local-функция в Squirrel
+// не видит себя по имени, поэтому объявляем переменную и присваиваем функцию.
+local trDesc;
+trDesc = function(_s) {
     if (typeof _s != "string" || _s == "") return _s;
     local reemplazos = [];
     local textoBase = normalizarColores(_s, reemplazos);
@@ -378,7 +413,7 @@ local function trDesc(_s) {
     local r = tr(_s);
     if (r != _s) return r;
     return _s;
-}
+};
 
 local function trTexto(_s) {
     if (typeof _s != "string" || _s == "") return _s;
@@ -719,38 +754,6 @@ mod.hook("scripts/retinue/follower", function (q) {
         return ret;
     };
 });
-
-// Заменяет "<число> to <число>" (в т. ч. «-7 to -5», «15% to 20%»,
-// «11-13 to 28-33») на «от … до …», сохраняя разметку и знаки.
-local function esParteNumero(_c) {
-    return (_c >= '0' && _c <= '9') || _c == '-' || _c == '+' || _c == '.' || _c == ',' || _c == '%';
-}
-local function tieneDigito(_t) {
-    for (local k = 0; k < _t.len(); k++)
-        if (_t[k] >= '0' && _t[k] <= '9') return true;
-    return false;
-}
-local function trRangosTo(_s) {
-    if (typeof _s != "string" || _s.find(" to ") == null) return _s;
-    local ret = "", i = 0, n = _s.len();
-    while (i < n) {
-        local j = _s.find(" to ", i);
-        if (j == null) { ret += _s.slice(i); break; }
-        local a = j;
-        while (a > i && esParteNumero(_s[a - 1])) a--;
-        local b = j + 4;
-        while (b < n && esParteNumero(_s[b])) b++;
-        local izq = _s.slice(a, j), der = _s.slice(j + 4, b);
-        if (!tieneDigito(izq) || !tieneDigito(der)) {
-            ret += _s.slice(i, j + 4);
-            i = j + 4;
-            continue;
-        }
-        ret += _s.slice(i, a) + "от " + izq + " до " + der;
-        i = b;
-    }
-    return ret;
-}
 
 // Строки групп навыков в описании персонажа и собранные описания групп.
 mod.hook("scripts/skills/backgrounds/character_background", function (q) {

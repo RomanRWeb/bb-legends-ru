@@ -323,6 +323,10 @@ python tools/bbru.py build --install               # собрать zip и по�
     заголовок/футер MSU и ID-настройки Legends (`DefaultTooltip`,
     `ProgressBarValues`, `Items`, `ItemDurability`, `Skills`, `Stats`), плюс
     вкладку `Keybinds`.
+  - `trDesc` / `trRangosTo` объявлены до первого вызова, а рекурсивный `trDesc`
+    сделан через `local trDesc; trDesc = function…` (в Squirrel `local function`
+    не видит себя по имени, а обращение к ещё не объявленной local-функции даёт
+    «the index … does not exist» на загрузке всего файла).
 - Триаж `triage --apply` пометил 577 внутренних строк (ключи, экранные ID, отладочные логи,
   таблицы местоимений и т. п.) по вердиктам испанского v19 (тот же файл) и эвристикам v20;
   ещё 7 внутренних идентификаторов помечены при переводе modsettings, 12 — в происхождениях,
