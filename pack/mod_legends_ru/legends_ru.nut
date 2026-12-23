@@ -257,12 +257,13 @@ if (("UI" in ::Const) && ("Color" in ::Const.UI) && typeof ::Const.UI.Color == "
             ["highlightDarkBg", "getHighlightDarkBackgroundValue"],
             ["fadeDarkBg", "getFadeDarkBackgroundValue"]]) {
         try {
-            if (!(par[1] in ::Const.UI.Color)) continue;
-            local v = ::Const.UI.Color[par[1]];
-            if (typeof v == "function") v = v.call(::Const.UI.Color);
-            if (typeof v == "string") {
-                local k = v.tolower();
-                if (!(k in COLOR_A_TOKEN)) COLOR_A_TOKEN[k] <- par[0];
+            if (par[1] in ::Const.UI.Color) {
+                local v = ::Const.UI.Color[par[1]];
+                if (typeof v == "function") v = v.call(::Const.UI.Color);
+                if (typeof v == "string") {
+                    local k = v.tolower();
+                    if (!(k in COLOR_A_TOKEN)) COLOR_A_TOKEN[k] <- par[0];
+                }
             }
         } catch (e) {}
     }
@@ -314,12 +315,12 @@ local function trDesc(_s) {
     local r = tr(_s);
     if (r != _s) return r;
     local reemplazos = [];
-    local base = normalizarColores(_s, reemplazos);
-    local a = 0, b = base.len();
-    while (a < b && esEspacio(base[a])) a++;
-    while (b > a && esEspacio(base[b - 1])) b--;
-    if (a == 0 && b == base.len() && reemplazos.len() == 0) return _s;
-    local medio = base.slice(a, b);
+    local textoBase = normalizarColores(_s, reemplazos);
+    local a = 0, b = textoBase.len();
+    while (a < b && esEspacio(textoBase[a])) a++;
+    while (b > a && esEspacio(textoBase[b - 1])) b--;
+    if (a == 0 && b == textoBase.len() && reemplazos.len() == 0) return _s;
+    local medio = textoBase.slice(a, b);
     if (medio == "") return _s;
     local variantes = [
         "\n" + medio + "\n",
@@ -331,7 +332,7 @@ local function trDesc(_s) {
     foreach (cand in variantes) {
         local r2 = tr(cand);
         if (r2 != cand) {
-            local salida = base.slice(0, a) + recortaBordes(r2) + base.slice(b);
+            local salida = textoBase.slice(0, a) + recortaBordes(r2) + textoBase.slice(b);
             return restaurarColores(salida, reemplazos);
         }
     }
