@@ -299,6 +299,11 @@ python tools/bbru.py build --install               # собрать zip и по�
     (`buildText`, `getRumor`, `getDrinkResult`); заголовки
     `JimmysTooltips.modTacticalTooltip` в `[u][size=14]…[/size][/u]` переводятся
     внутри тегов; 8 pattern-пар `addStats` переведены на `<...:str_tag>`.
+  - третья проверка 23.12: описания профессий переводятся в
+    `character_background.getProfession` (и страховочно в
+    `general_queryUIProfessionTooltipData`) до подстановки `%passive%` — тогда
+    `trTexto` видит исходные токены и находит пару. Идея отладочного мода для
+    событий/легендарных локаций вынесена в `docs/BACKLOG.md`.
 - Триаж `triage --apply` пометил 577 внутренних строк (ключи, экранные ID, отладочные логи,
   таблицы местоимений и т. п.) по вердиктам испанского v19 (тот же файл) и эвристикам v20;
   ещё 7 внутренних идентификаторов помечены при переводе modsettings, 12 — в происхождениях,

@@ -634,6 +634,17 @@ local function trRangosTo(_s) {
 
 // Строки групп навыков в описании персонажа и собранные описания групп.
 mod.hook("scripts/skills/backgrounds/character_background", function (q) {
+    // Описание профессии приходит из ProfessionDefObjects уже после afterHooks
+    // (с хвостом «From the …»), но до подстановки %passive%/%positive%.
+    // Переводим здесь, пока цветовые токены ещё на месте.
+    q.getProfession = @(__original) function (_profession) {
+        local ret = __original(_profession);
+        if (typeof ret == "table" && "Tooltip" in ret && typeof ret.Tooltip == "string") {
+            local t = trTexto(ret.Tooltip);
+            if (t != ret.Tooltip) ret.Tooltip = t;
+        }
+        return ret;
+    }
     q.getName = @(__original) function () {
         local ret = __original();
         if (typeof ret != "string") return ret;
@@ -709,6 +720,20 @@ local function traducirTooltipResultado(orig) {
     };
 }
 ::mods_hookNewObject("ui/screens/tooltip/tooltip_events", function (o) {
+    // Страховка для тултипа профессии: переводим Tooltip до подстановки токенов.
+    envuelve(o, "general_queryUIProfessionTooltipData", @(orig) function (_entityId, _professionId) {
+        try {
+            local player = ::Tactical.getEntityByID(_entityId);
+            if (player != null && player.getBackground() != null) {
+                local prof = player.getBackground().getProfession(_professionId);
+                if (typeof prof == "table" && "Tooltip" in prof && typeof prof.Tooltip == "string") {
+                    local td = trTexto(prof.Tooltip);
+                    if (td != prof.Tooltip) prof.Tooltip = td;
+                }
+            }
+        } catch (e) {}
+        return orig.call(this, _entityId, _professionId);
+    });
     envuelve(o, "buildTextFromTemplate", @(orig) function (_text, _vars) {
         local t = _text;
         if (typeof t == "string") t = trTexto(t);
