@@ -751,51 +751,58 @@
 	setTimeout(instalarPausa, 1000);
 
 	// Верхняя панель: «Day 1» собирается в JS Legends/базы ("Day " + номер).
-	// Переводим строку после onTimeInformation и на уже отрисованном узле.
-	var instalarDia = function ()
+	// Обёртка onTimeInformation может не сработать, если слушатель datasource
+	// уже привязан к старой функции, поэтому дополнительно правим DOM.
+	var arreglaDiaHtml = function (_html)
 	{
-		if (typeof WorldScreenTopbarDayTimeModule === 'undefined') return;
-		var proto = WorldScreenTopbarDayTimeModule.prototype;
-		if (typeof proto.onTimeInformation !== 'function') return;
-		var arregla = function (_html)
-		{
-			return typeof _html === 'string' && _html.indexOf('Day ') === 0
-				? 'День ' + _html.slice(4) : _html;
-		};
-		if (proto.onTimeInformation.__legendsRuDia !== true)
-		{
-			var originalDia = proto.onTimeInformation;
-			var envueltaDia = function (_datasource, _data)
-			{
-				var ret = originalDia.apply(this, arguments);
-				try
-				{
-					if (this.mDayTimeText)
-					{
-						var html = this.mDayTimeText.html();
-						var nuevo = arregla(html);
-						if (nuevo !== html) this.mDayTimeText.html(nuevo);
-					}
-				}
-				catch (e) {}
-				return ret;
-			};
-			envueltaDia.__legendsRuDia = true;
-			proto.onTimeInformation = envueltaDia;
-		}
+		if (typeof _html !== 'string') return _html;
+		return _html.replace(/^(\s*)Day /, '$1День ');
+	};
+	var refrescaDia = function ()
+	{
 		try
 		{
 			$('.topbar-daytime-module .text').each(function ()
 			{
-				var e = $(this), html = e.html(), nuevo = arregla(html);
+				var e = $(this), html = e.html(), nuevo = arreglaDiaHtml(html);
 				if (nuevo !== html) e.html(nuevo);
 			});
 		}
 		catch (e) {}
 	};
+	var instalarDia = function ()
+	{
+		if (typeof WorldScreenTopbarDayTimeModule !== 'undefined')
+		{
+			var proto = WorldScreenTopbarDayTimeModule.prototype;
+			if (proto && typeof proto.onTimeInformation === 'function' && proto.onTimeInformation.__legendsRuDia !== true)
+			{
+				var originalDia = proto.onTimeInformation;
+				var envueltaDia = function (_datasource, _data)
+				{
+					var ret = originalDia.apply(this, arguments);
+					try
+					{
+						if (this.mDayTimeText)
+						{
+							var html = this.mDayTimeText.html();
+							var nuevo = arreglaDiaHtml(html);
+							if (nuevo !== html) this.mDayTimeText.html(nuevo);
+						}
+					}
+					catch (e) {}
+					return ret;
+				};
+				envueltaDia.__legendsRuDia = true;
+				proto.onTimeInformation = envueltaDia;
+			}
+		}
+		refrescaDia();
+	};
 	instalarDia();
 	setTimeout(instalarDia, 200);
 	setTimeout(instalarDia, 1000);
+	setInterval(refrescaDia, 300);
 
 	// Подзаголовок списка павших («N men have fallen...») ставится уже после
 	// отрисовки, поэтому переводим его в loadFromData.

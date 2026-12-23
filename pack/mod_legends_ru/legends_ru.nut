@@ -236,16 +236,29 @@ local function trColetilla(_s) {
 
 // Сырые verbatim-описания начинаются и заканчиваются переводом строки;
 // после strip в шаблонах границы теряются — пробуем вариант с \n по краям.
+// Своя обрезка границ: глобальный strip() в этой сборке не убирает \n.
+local function esEspacio(_c) {
+    return _c == ' ' || _c == '\n' || _c == '\r' || _c == '\t';
+}
+local function recortaBordes(_s) {
+    local a = 0, b = _s.len();
+    while (a < b && esEspacio(_s[a])) a++;
+    while (b > a && esEspacio(_s[b - 1])) b--;
+    return _s.slice(a, b);
+}
 local function trDesc(_s) {
     if (typeof _s != "string" || _s == "") return _s;
     local r = tr(_s);
     if (r != _s) return r;
-    local limpio = strip(_s);
-    if (limpio != "" && limpio != _s) {
-        local env = "\n" + limpio + "\n";
-        local r2 = tr(env);
-        if (r2 != env) return r2;
-    }
+    local a = 0, b = _s.len();
+    while (a < b && esEspacio(_s[a])) a++;
+    while (b > a && esEspacio(_s[b - 1])) b--;
+    if (a == 0 && b == _s.len()) return _s;
+    local medio = _s.slice(a, b);
+    if (medio == "") return _s;
+    local env = "\n" + medio + "\n";
+    local r2 = tr(env);
+    if (r2 != env) return _s.slice(0, a) + recortaBordes(r2) + _s.slice(b);
     return _s;
 }
 
@@ -583,6 +596,28 @@ mod.hook("scripts/retinue/follower", function (q) {
     };
 });
 
+// Заменяет "<число> to <число>" на "от <число> до <число>", сохраняя разметку.
+local function trRangosTo(_s) {
+    if (typeof _s != "string" || _s.find(" to ") == null) return _s;
+    local ret = "", i = 0, n = _s.len();
+    while (i < n) {
+        local j = _s.find(" to ", i);
+        if (j == null) { ret += _s.slice(i); break; }
+        local a = j;
+        while (a > i && _s[a - 1] >= '0' && _s[a - 1] <= '9') a--;
+        local b = j + 4;
+        while (b < n && _s[b] >= '0' && _s[b] <= '9') b++;
+        if (a == j || b == j + 4) {
+            ret += _s.slice(i, j + 4);
+            i = j + 4;
+            continue;
+        }
+        ret += _s.slice(i, a) + "от " + _s.slice(a, j) + " до " + _s.slice(j + 4, b);
+        i = b;
+    }
+    return ret;
+}
+
 // Строки групп навыков в описании персонажа и собранные описания групп.
 mod.hook("scripts/skills/backgrounds/character_background", function (q) {
     q.getName = @(__original) function () {
@@ -634,6 +669,15 @@ mod.hook("scripts/skills/backgrounds/character_background", function (q) {
             local pref = fila.text.slice(0, i);
             fila.text = trTerreno(pref) + fila.text.slice(i);
         }
+        return ret;
+    }
+    // Прогноз диапазонов характеристик: "88 to 110" в строках с иконками и &nbsp;.
+    q.getAttributesTooltip = @(__original) function () {
+        local ret = __original();
+        if (typeof ret == "array")
+            foreach (fila in ret)
+                if (typeof fila == "table" && "text" in fila && typeof fila.text == "string")
+                    fila.text = trRangosTo(fila.text);
         return ret;
     }
 });
@@ -795,7 +839,7 @@ mod.hook("scripts/states/world/asset_manager", function (q) {
         local ret = __original();
         if (typeof ret == "table" && "TerrainModifiers" in ret && typeof ret.TerrainModifiers == "array")
             foreach (t in ret.TerrainModifiers)
-                if (typeof t == "array" && t.len() > 0) t[0] = tr(t[0]);
+                if (typeof t == "array" && t.len() > 0) t[0] = trTerreno(t[0]);
         return ret;
     }
 });

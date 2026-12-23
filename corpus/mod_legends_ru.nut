@@ -65598,14 +65598,14 @@ local pairs = [
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         mode = "pattern"
-        en = "[color=%positive%]<eff:int>%[/color] Tool Efficiency"
-        ru = "[color=%positive%]<eff>%[/color] Эффективность инструментов"
+        en = "<eff:str_tag> Tool Efficiency"
+        ru = "<eff> Эффективность инструментов"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         mode = "pattern"
-        en = "[color=%positive%]<usage:int>%[/color] Tools Usage"
-        ru = "[color=%positive%]<usage>%[/color] Расход инструментов"
+        en = "<usage:str_tag> Tools Usage"
+        ru = "<usage> Расход инструментов"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.desc
     {
