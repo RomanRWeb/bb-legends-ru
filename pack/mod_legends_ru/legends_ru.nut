@@ -310,32 +310,47 @@ local function recortaBordes(_s) {
     while (b > a && esEspacio(_s[b - 1])) b--;
     return _s.slice(a, b);
 }
+local function trExact(_s) {
+    if (typeof _s != "string" || _s == "") return _s;
+    try {
+        local lang = ::Rosetta.active;
+        if (lang == null) lang = "ru";
+        if (lang in ::Rosetta.maps) {
+            local strs = ::Rosetta.maps[lang].strs;
+            if (_s in strs) return strs[_s];
+        }
+    } catch (e) {}
+    return _s;
+}
+
 local function trDesc(_s) {
     if (typeof _s != "string" || _s == "") return _s;
-    local r = tr(_s);
-    if (r != _s) return r;
     local reemplazos = [];
     local textoBase = normalizarColores(_s, reemplazos);
     local a = 0, b = textoBase.len();
     while (a < b && esEspacio(textoBase[a])) a++;
     while (b > a && esEspacio(textoBase[b - 1])) b--;
-    if (a == 0 && b == textoBase.len() && reemplazos.len() == 0) return _s;
     local medio = textoBase.slice(a, b);
-    if (medio == "") return _s;
-    local variantes = [
-        "\n" + medio + "\n",
-        medio + "\n\n",
-        "\n" + medio + "\n\n",
-        medio + "\n",
-        medio
-    ];
-    foreach (cand in variantes) {
-        local r2 = tr(cand);
-        if (r2 != cand) {
-            local salida = textoBase.slice(0, a) + recortaBordes(r2) + textoBase.slice(b);
-            return restaurarColores(salida, reemplazos);
+    if (medio != "") {
+        local bordes = (a != 0 || b != textoBase.len());
+        local variantes = bordes ? [
+            "\n" + medio + "\n",
+            medio + "\n\n",
+            "\n" + medio + "\n\n",
+            medio + "\n",
+            medio
+        ] : [textoBase];
+        foreach (cand in variantes) {
+            local rex = trExact(cand);
+            if (rex != cand) {
+                local salida = bordes ? textoBase.slice(0, a) + recortaBordes(rex) + textoBase.slice(b) : rex;
+                return restaurarColores(salida, reemplazos);
+            }
         }
     }
+    // Точного совпадения нет — пробуем шаблонные правила Rosetta.
+    local r = tr(_s);
+    if (r != _s) return r;
     return _s;
 }
 
