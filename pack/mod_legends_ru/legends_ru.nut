@@ -1,4 +1,4 @@
-// Русские хуки Legends 20.0.9: перевод текстов, которые Legends собирает
+// Русские хуки Legends 20.0.10: перевод текстов, которые Legends собирает
 // в Squirrel в обход корпуса Rosetta, и имён, генерируемых из Const.
 // Подключается из mod_legends_ru.nut в очереди после mod_legends/mod_rosetta.
 if (!("Rosetta" in getroottable())) return;
@@ -914,6 +914,28 @@ local function traducirTooltipResultado(orig) {
     };
 }
 ::mods_hookNewObject("ui/screens/tooltip/tooltip_events", function (o) {
+    // Legends 20.0.10 в obituary_tooltips.nut объявляет эти функции локально,
+    // но вызывает их через this.getObituaryStatTooltip()/this.buildTooltip().
+    // Если объектовых методов нет, добавляем их, иначе тултипы павших падают.
+    if (!("getObituaryStatTooltip" in o))
+        o.getObituaryStatTooltip <- function (_script) {
+            if (("Legends" in getroottable()) && ("Obituary" in ::Legends)
+                    && ("Tooltip" in ::Legends.Obituary) && (_script in ::Legends.Obituary.Tooltip)) {
+                local data = ::Legends.Obituary.Tooltip[_script];
+                return [
+                    { id = 1, type = "title", text = data[0] },
+                    { id = 2, type = "description", text = typeof data[1] == "function" ? data[1]() : data[1] }
+                ];
+            }
+            return null;
+        };
+    if (!("buildTooltip" in o))
+        o.buildTooltip <- function (_skill, _description) {
+            return [
+                { id = 1, type = "title", text = _skill.getName() },
+                { id = 2, type = "description", text = (_description != null) ? _description : _skill.m.Description }
+            ];
+        };
     // Страховка для тултипа профессии: переводим Tooltip до подстановки токенов.
     envuelve(o, "general_queryUIProfessionTooltipData", @(orig) function (_entityId, _professionId) {
         try {

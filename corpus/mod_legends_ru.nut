@@ -1,5 +1,5 @@
 local rosetta = {
-    mod = {id = "mod_legends", version = "20.0.9"}
+    mod = {id = "mod_legends", version = "20.0.10"}
     author = "Rage"
     lang = "ru"
     min_rosetta = "0.6.0"
@@ -17975,7 +17975,7 @@ local pairs = [
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.Threat.getTooltipData.Text
     {
-        en = "%modifier% to the Resolve of any opponent engaged in melee"
+        en = "%modifier% Resolve of any opponent engaged in melee"
         ru = "%modifier% к решимости любого противника в ближнем бою"
     }
     // context: ::Legends.Items.Effects.ItemEffectDefs.Threat.getTooltipData.Param
@@ -32438,8 +32438,8 @@ local pairs = [
     }
     // context: ::Const.Strings.PerkDescription.HeadHunter
     {
-        en = "\nGo for the head!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Hitting the head of a target will give you a guaranteed hit to the head with your next attack.\n\n• Killing an enemy with a hit to the head will increase chance to hit the head and Damage on a hit to the head by +10% for each kill until the end of combat.\n"
-        ru = "\nБей в голову!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Попадание в голову цели гарантирует попадание в голову вашей следующей атакой.\n\n• Убийство врага попаданием в голову повышает шанс попадания в голову и урон при попадании в голову на +10% за каждое убийство до конца боя.\n"
+        en = "\nGo for the head!\n\n[color=%passive%][u]Passive:[/u][/color]\n• Hitting the head of a target will give you a guaranteed hit to the head with your next attack.\n\n• Killing an enemy with a hit to the head will increase chance to hit the head and Damage on a hit to the head by [color=%positive%]+5%[/color] for each kill until the end of combat up to a maximum of [color=%positive%]25%[/color].\n"
+        ru = "\nБей в голову!\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• Попадание в голову цели гарантирует попадание в голову вашей следующей атакой.\n\n• Убийство врага попаданием в голову повышает шанс попадания в голову и урон при попадании в голову на [color=%positive%]+5%[/color] за каждое убийство до конца боя, максимум до [color=%positive%]25%[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.HoldOut
     {
@@ -32540,10 +32540,8 @@ local pairs = [
     }
     // context: ::Const.Strings.PerkDescription.ShieldBash
     {
-        // ::Const.Strings.PerkDescription.ShieldBash <- "\n'Tell me how the grass tastes, little man!'\n\n[color=%passive%][u]Passive:[/u][/color]\n• The [color=%skill%]Shield Bash[/color] and [color=%skill%]Buckler Bash[/color] now deals an additional [color=%positive%]25%[/color] Damage, [color=%positive%]+50%[/color] Armor Damage and [color=%positive%]+10%[/color] Armor Penetration.\n\n• [color=%skill%]Knock Back[/color], [color=%skill%]Hook[/color] and [color=%skill%]Repel[/color] now have a [color=%positive%]100%[/color] chance to apply [color=%status%]Knocked Over[/color] against targets that are [color=%status%]Netted[/color], [color=%status%]Rooted[/color] or [color=%status%]Webbed[/color].\n";
-        mode = "pattern"
-        en = "\n'Tell me how the grass tastes, little man!'\n\n[color=%passive%][u]Passive:[/u][/color]\n• The [color=%skill%]Shield Bash[/color] and [color=%skill%]Buckler Bash[/color] now deals an additional [color=%positive%]25%[/color] Damage, [color=%positive%]+50%[/color] Armor Damage and [color=%positive%]+10%[/color] Armor Penetration.\n\n• [color=%skill%]Knock Back[/color], [color=%skill%]Hook[/color] and [color=%skill%]Repel[/color] now have a [color=%positive%]100%[/color] chance to apply [color=%status%]Knocked Over[/color] against targets that are [color=%status%]Netted[/color], [color=%status%]Rooted[/color] or [color=%status%]Webbed[/color].\n"
-        ru = "\n'Скажи, как на вкус трава, коротышка!'\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• [color=%skill%]Удар щитом[/color] и [color=%skill%]Удар баклером[/color] теперь наносят дополнительно [color=%positive%]25%[/color] урона, [color=%positive%]+50%[/color] урона брони и [color=%positive%]+10%[/color] пробивания брони.\n\n• [color=%skill%]Отбросить[/color], [color=%skill%]Зацепить[/color] и [color=%skill%]Оттолкнуть[/color] теперь со [color=%positive%]100%[/color] шансом накладывают [color=%status%]Сбит с ног[/color] на цели в состоянии [color=%status%]В сети[/color], [color=%status%]Опутан корнями[/color] или [color=%status%]В паутине[/color].\n"
+        en = "\n'Tell me how the grass tastes, little man!'\n\n[color=%passive%][u]Passive:[/u][/color]\n• The [color=%skill%]Shield Bash[/color] and [color=%skill%]Buckler Bash[/color] now deals an additional [color=%positive%]50%[/color] Damage, [color=%positive%]+50%[/color] Armor Damage and [color=%positive%]+10%[/color] Armor Penetration.\n\n• [color=%skill%]Knock Back[/color], [color=%skill%]Hook[/color] and [color=%skill%]Repel[/color] now have a [color=%positive%]100%[/color] chance to apply [color=%status%]Knocked Over[/color] against targets that are [color=%status%]Netted[/color], [color=%status%]Rooted[/color] or [color=%status%]Webbed[/color].\n\n• Reduces the Action Point cost of [color=%skill%]Buckler Bash[/color] by [color=%negative%]2[/color].\n"
+        ru = "\n'Скажи, как на вкус трава, коротышка!'\n\n[color=%passive%][u]Пассивно:[/u][/color]\n• [color=%skill%]Удар щитом[/color] и [color=%skill%]Удар баклером[/color] теперь наносят дополнительно [color=%positive%]50%[/color] урона, [color=%positive%]+50%[/color] урона брони и [color=%positive%]+10%[/color] пробивания брони.\n\n• [color=%skill%]Отбросить[/color], [color=%skill%]Зацепить[/color] и [color=%skill%]Оттолкнуть[/color] теперь со [color=%positive%]100%[/color] шансом накладывают [color=%status%]Сбит с ног[/color] на цели в состоянии [color=%status%]В сети[/color], [color=%status%]Опутан корнями[/color] или [color=%status%]В паутине[/color].\n\n• Снижает на [color=%negative%]2[/color] затраты очков действия для [color=%skill%]Удара баклером[/color].\n"
     }
     // context: ::Const.Strings.PerkDescription.ShieldExpert
     {
@@ -54739,8 +54737,8 @@ local pairs = [
     // FILE: mod_legends\hooks\items\accessory\ghoul_trophy_item.nut
     // context: ghoul_trophy_item.o.getTooltip.result.push().text
     {
-        en = "Reduces the Resolve of any opponent engaged in melee by [color=%negative%]-3[/color]"
-        ru = "Снижает решимость любого противника в ближнем бою на [color=%negative%]-3[/color]"
+        en = "[color=%negative%]-3[/color] Resolve of any opponent engaged in melee"
+        ru = "[color=%negative%]-3[/color] к решимости любого противника в ближнем бою"
     }
     // FILE: mod_legends\hooks\items\accessory\poison_item.nut
     // context: poison_item.o.create.m.Description
@@ -55540,8 +55538,8 @@ local pairs = [
     // FILE: mod_legends\hooks\items\weapons\named\named_goblin_falchion.nut
     // context: named_goblin_falchion.o.m.EffectTooltip.Text
     {
-        en = "[/color] Block"
-        ru = "[/color] к блоку"
+        en = "[/color] Block in melee"
+        ru = "[/color] к блоку в ближнем бою"
     }
     // FILE: mod_legends\hooks\items\weapons\named\named_goblin_spear.nut
     // context: named_goblin_spear.o.create.m.Description
@@ -56855,7 +56853,7 @@ local pairs = [
     // FILE: mod_legends\hooks\scenarios\world\trader_scenario.nut
     // context: trader_scenario.o.create.m.Description
     {
-        en = "[p=c][img]gfx/ui/events/event_41.png[/img][/p]You are running a small trading caravan and have most of your crowns invested into trading goods. But the roads have become dangerous - brigands and greenskins lay in ambush, and there are rumors of even worse things out there.\n\n [color=#bcad8c]Not a Warrior:[/color] Start with no renown, every non-combat recruit gains the Peaceable perk. Professional soldiers will cost 25% more and have a high chance of having additional bad traits and be less eager to stick around if things get tough. Cannot recruit outlaws.\n [color=#bcad8c]Avatar:[/color] Start with a cunning and wealthy merchant, the caravan will be dissolved if they die.\n [color=#bcad8c]Bribery:[/color] Pay off human enemies instead of fighting them. Peddlers cost 25% less.\n\n"
+        en = "[p=c][img]gfx/ui/events/event_41.png[/img][/p]You are running a small trading caravan and have most of your crowns invested into trading goods. But the roads have become dangerous - brigands and greenskins lay in ambush, and there are rumors of even worse things out there.\n\n [color=#bcad8c]Not a Warrior:[/color] Start with no renown, every non-combat recruit gains the Peaceful perk. Professional soldiers will cost 25% more and have a high chance of having additional bad traits and be less eager to stick around if things get tough. Cannot recruit outlaws.\n [color=#bcad8c]Avatar:[/color] Start with a cunning and wealthy merchant, the caravan will be dissolved if they die.\n [color=#bcad8c]Bribery:[/color] Pay off human enemies instead of fighting them. Peddlers cost 25% less.\n\n"
         ru = "[p=c][img]gfx/ui/events/event_41.png[/img][/p]Вы ведёте небольшой торговый караван, и большая часть ваших крон вложена в товары. Но дороги стали опасны: разбойники и зеленокожие устраивают засады, а слухи говорят и о вещах похуже.\n\n[color=#bcad8c]Не воин:[/color] Начинаете без славы; каждый небоевой новобранец получает навык 'Миролюбивый'. Профессиональные солдаты обойдутся на 25% дороже, у них высокий шанс иметь дополнительные дурные черты, и они менее охотно остаются, когда становится трудно. Нельзя нанимать изгоев.\n\n[color=#bcad8c]Аватар:[/color] Начинаете с хитрым и богатым торговцем; караван распадётся, если он погибнет.\n\n[color=#bcad8c]Подкуп:[/color] Откупайтесь от врагов-людей вместо того, чтобы сражаться. Коробейники обходятся на 25% дешевле.\n\n"
     }
     // context: trader_scenario.o.onSpawnAssets.bro.worsenMood()
@@ -65233,15 +65231,7 @@ local pairs = [
     }
     // FILE: mod_legends\hooks\ui\screens\tooltip\obituary_tooltips.nut
     // context: tooltip_events.o.onQueryUIElementTooltipData.desc
-    {
-        en = "Every man and woman in the area stand secretly wants to be them, children play in streets dressed and fighting like they do. As they should."
-        ru = "Все мужчины и женщины в округе втайне хотят быть на их месте, дети на улицах играют, одеваясь и сражаясь, как они. Так и должно быть."
-    }
     // context: tooltip_events.o.onQueryUIElementTooltipData.desc
-    {
-        en = "With a single fist raised, the stops crowd cheering. With both raised, they shout their name from the stands. Gladiators rather wrestle a Lindwurm than fight them in the arena."
-        ru = "Стоит поднять один кулак — и толпа смолкает. Когда подняты оба, с трибун скандируют их имя. Гладиаторы скорее схватятся с Линдвурмом, чем выйдут против них на арене."
-    }
     // FILE: mod_legends\hooks\ui\screens\tooltip\tooltip_events.nut
     // context: tooltip_events.o.general_queryUIProfessionTooltipData.ret.push().text
     {
@@ -71669,8 +71659,8 @@ local pairs = [
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
-        en = "[img]gfx/ui/events/event_165.png[/img]{Ordering the assault, your fighters launch themselves at the caravan. They stop dead as an assassin materialises from behind one of the wagons.%SPEECH_ON%Your path ends here, interloper!%SPEECH_OFF}"
-        ru = "[img]gfx/ui/events/event_165.png[/img]{Отдав приказ к штурму, ваши бойцы бросаются на караван. Они замирают на месте, когда из-за одной из повозок возникает убийца.%SPEECH_ON%Твой путь окончен здесь, пришлец!%SPEECH_OFF}"
+        en = "[img]gfx/ui/events/event_165.png[/img]{Ordering the assault, your fighters launch themselves at the caravan. They stop dead as an assassin materializes from behind one of the wagons.%SPEECH_ON%Your path ends here, interloper!%SPEECH_OFF%}"
+        ru = "[img]gfx/ui/events/event_165.png[/img]{Отдав приказ к штурму, ваши бойцы бросаются на караван. Они замирают на месте, когда из-за одной из повозок возникает убийца.%SPEECH_ON%Твой путь окончен здесь, пришлец!%SPEECH_OFF%}"
     }
     // context: legend_camp_nomads_raid_caravan_contract.::inherit().createScreens.m.Screens.push().Text
     {
@@ -74206,7 +74196,7 @@ local pairs = [
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Text
     {
-        en = "[img]gfx/ui/events/event_23.png[/img]The drunkard gives a thumbs up, then with a sheepish smile aproaches %traumatized% to plant a firm arm over %their_traumatized%'s shoulder. %traumatized% looks assaulted by the slurring and the friendliness, but also has nowhere to run. %They_traumatized% gives you a pleading look before being dragged away.\n\nYou hear little of them for days. What you do notice is that %traumatized% seems always drunk now. Not just drunk — utterly wasted, shadowing %drunkard%'s every step like a confused apprentice."
+        en = "[img]gfx/ui/events/event_23.png[/img]The drunkard gives a thumbs up, then with a sheepish smile aproaches %traumatized% to plant a firm arm over %their_traumatized% shoulder. %traumatized% looks assaulted by the slurring and the friendliness, but also has nowhere to run. %They_traumatized% gives you a pleading look before being dragged away.\n\nYou hear little of them for days. What you do notice is that %traumatized% seems always drunk now. Not just drunk — utterly wasted, shadowing %drunkard%'s every step like a confused apprentice."
         ru = "[img]gfx/ui/events/event_23.png[/img]Пьянчуга показывает большой палец, затем с виноватой улыбкой подходит к %traumatized% и решительно кладёт руку на плечо. На лице %traumatized% читается ошарашенность от пьяного бормотания и такого дружелюбия, но бежать некуда. Бедолага бросает на вас умоляющий взгляд, прежде чем его утаскивают прочь.\n\nНесколько дней вы почти ничего о них не слышите. Замечаете вы только одно: %traumatized% теперь, похоже, не просыхает. И не просто пьянствует — напивается до полной отключки, шагая за %drunkard% след в след, словно потерянный ученик."
     }
     // context: legend_bros_cure_traumatized_encounter.createScreens.m.Screens.push().Options.Text
@@ -88890,13 +88880,13 @@ local pairs = [
     // FILE: scripts\items\ammo\legend_armor_piercing_arrows.nut
     // context: legend_armor_piercing_arrows.create.m.Name
     {
-        en = "Armor Piercing Arrows"
-        ru = "Бронебойные стрелы"
+        en = "Bodkin Arrows"
+        ru = "Стрелы с бодкинами"
     }
     // context: legend_armor_piercing_arrows.create.m.Description
     {
-        en = "A quiver of arrows with piercing tips, designed for punching through thick armor. Is automatically refilled after each battle if you have enough ammunition. Grants 30% more armor piercing, but 10% less damage while wielding a bow."
-        ru = "Колчан стрел с пробивными наконечниками, рассчитанных на пробивание толстой брони. Автоматически пополняется после каждого боя, если у вас достаточно боеприпасов. Даёт на 30% больше пробивания брони, но на 10% меньше урона при использовании лука."
+        en = "A quiver of arrows with piercing tips, designed to pierce flesh and inflict injuries. Is automatically refilled after each battle if you have enough ammunition."
+        ru = "Колчан стрел с пробивными наконечниками, рассчитанных на пробивание плоти и нанесение травм. Автоматически пополняется после каждого боя, если у вас достаточно боеприпасов."
     }
     // context: legend_armor_piercing_arrows.getTooltip.result.push().text
     {
@@ -88918,8 +88908,8 @@ local pairs = [
     }
     // context: legend_armor_piercing_bolts.create.m.Description
     {
-        en = "A large quiver of bolts with thin piercing tips, designed for piercing armor, but doing less damage to flesh. Is automatically refilled after each battle if you have enough global ammunition. Grants 20% more armor piercing damage, but 10% less damage, while wielding a crossbow."
-        ru = "Крупный колчан болтов с тонкими пробивными наконечниками, предназначенных для пробивания брони, но наносящих меньше урона плоти. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 20% больше бронебойного урона, но на 10% меньше урона при использовании арбалета."
+        en = "A large quiver of bolts with thin piercing tips, designed for piercing armor, but doing less damage to flesh. Is automatically refilled after each battle if you have enough global ammunition."
+        ru = "Крупный колчан болтов с тонкими пробивными наконечниками, предназначенных для пробивания брони, но наносящих меньше урона плоти. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов."
     }
     // context: legend_armor_piercing_bolts.getTooltip.result.push().text
     {
@@ -88934,8 +88924,8 @@ local pairs = [
     }
     // context: legend_broad_head_arrows.create.m.Description
     {
-        en = "A quiver of arrows with broad tips, designed for tearing flesh, but easily stopped by armor. Is automatically refilled after each battle if you have enough global ammunition. Grants 10% more damage, but 10% less armor piercing damage while wielding a bow."
-        ru = "Колчан стрел с широкими наконечниками, созданных, чтобы рвать плоть, но броня легко их останавливает. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 10% больше урона, но на 10% меньше бронебойного урона при использовании лука."
+        en = "A quiver of arrows with broad tips, designed for tearing flesh. Is automatically refilled after each battle if you have enough global ammunition."
+        ru = "Колчан стрел с широкими наконечниками, созданных, чтобы рвать плоть. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов."
     }
     // FILE: scripts\items\ammo\legend_broad_head_bolts.nut
     // context: legend_broad_head_bolts.create.m.Name
@@ -88945,8 +88935,8 @@ local pairs = [
     }
     // context: legend_broad_head_bolts.create.m.Description
     {
-        en = "A quiver of bolts with broad tips, designed for tearing flesh, but easily stopped by armor. Is automatically refilled after each battle if you have enough global ammunition. Grants 10% more damage, but 10% less armor piercing damage while wielding a crossbow."
-        ru = "Колчан болтов с широкими наконечниками, созданных, чтобы рвать плоть, но броня легко их останавливает. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 10% больше урона, но на 10% меньше бронебойного урона при использовании арбалета."
+        en = "A quiver of bolts with broad tips, designed for tearing flesh, but easily stopped by armor. Is automatically refilled after each battle if you have enough global ammunition."
+        ru = "Колчан болтов с широкими наконечниками, созданных, чтобы рвать плоть, но броня легко их останавливает. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов."
     }
     // context: legend_broad_head_bolts.getTooltip.result.push().text
     {
@@ -88998,13 +88988,13 @@ local pairs = [
     // FILE: scripts\items\ammo\legend_large_armor_piercing_arrows.nut
     // context: legend_large_armor_piercing_arrows.create.m.Name
     {
-        en = "Large Quiver of Armor Piercing Arrows"
-        ru = "Крупный колчан бронебойных стрел"
+        en = "Large Quiver of Bodkin Arrows"
+        ru = "Крупный колчан стрел с бодкинами"
     }
     // context: legend_large_armor_piercing_arrows.create.m.Description
     {
-        en = "A large quiver of arrows with piercing tips, designed for punching through thick armor. Is automatically refilled after each battle if you have enough ammunition. Grants 30% more armor piercing, but 10% less damage while wielding a bow."
-        ru = "Крупный колчан стрел с пробивными наконечниками, рассчитанных на пробивание толстой брони. Автоматически пополняется после каждого боя, если у вас достаточно боеприпасов. Даёт на 30% больше пробивания брони, но на 10% меньше урона при использовании лука."
+        en = "A large quiver of arrows with piercing tips, designed to pierce flesh and inflict injuries. Is automatically refilled after each battle if you have enough ammunition."
+        ru = "Крупный колчан стрел с пробивными наконечниками, рассчитанных на пробивание плоти и нанесение травм. Автоматически пополняется после каждого боя, если у вас достаточно боеприпасов."
     }
     // FILE: scripts\items\ammo\legend_large_armor_piercing_bolts.nut
     // context: legend_large_armor_piercing_bolts.create.m.Name
@@ -89013,10 +89003,6 @@ local pairs = [
         ru = "Крупный колчан бронебойных болтов"
     }
     // context: legend_large_armor_piercing_bolts.create.m.Description
-    {
-        en = "A large quiver of bolts with thin piercing tips, designed for piercing armor, but doing less damage to flesh. Is automatically refilled after each battle if you have enough global ammunition. Grants 20% more armor piercing damage, but 10% less damage"
-        ru = "Крупный колчан болтов с тонкими пробивными наконечниками, предназначенных для пробивания брони, но наносящих меньше урона плоти. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 20% больше бронебойного урона, но на 10% меньше урона"
-    }
     // context: legend_large_armor_piercing_bolts.getTooltip.result.push().text
     {
         en = "[color=%negative%]%_stamina%[/color] fatigue"
@@ -89030,8 +89016,8 @@ local pairs = [
     }
     // context: legend_large_broad_head_arrows.create.m.Description
     {
-        en = "A large quiver of arrows with broad tips, designed for tearing flesh, but easily stopped by armor. Is automatically refilled after each battle if you have enough global ammunition. Grants 10% more damage, but 10% less armor piercing damage while wielding a bow."
-        ru = "Крупный колчан стрел с широкими наконечниками, созданных, чтобы рвать плоть, но броня легко их останавливает. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 10% больше урона, но на 10% меньше бронебойного урона при использовании лука."
+        en = "A large quiver of arrows with broad tips, designed for tearing flesh. Is automatically refilled after each battle if you have enough global ammunition."
+        ru = "Крупный колчан стрел с широкими наконечниками, созданных, чтобы рвать плоть. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов."
     }
     // FILE: scripts\items\ammo\legend_large_broad_head_bolts.nut
     // context: legend_large_broad_head_bolts.create.m.Name
@@ -89041,8 +89027,8 @@ local pairs = [
     }
     // context: legend_large_broad_head_bolts.create.m.Description
     {
-        en = "A large quiver of bolts with broad tips, designed for tearing flesh, but easily stopped by armor. Is automatically refilled after each battle if you have enough global ammunition. Grants 10% more damage, but 10% less armor piercing damage while wielding a crossbow."
-        ru = "Крупный колчан болтов с широкими наконечниками, созданных, чтобы рвать плоть, но броня легко их останавливает. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов. Даёт на 10% больше урона, но на 10% меньше бронебойного урона при использовании арбалета."
+        en = "A large quiver of bolts with broad tips, designed for tearing flesh, but easily stopped by armor. Is automatically refilled after each battle if you have enough global ammunition."
+        ru = "Крупный колчан болтов с широкими наконечниками, созданных, чтобы рвать плоть, но броня легко их останавливает. Автоматически пополняется после каждого боя, если в общем запасе достаточно боеприпасов."
     }
     // FILE: scripts\items\armor\ancient\legend_mummy_bandages.nut
     // context: legend_mummy_bandages.create.m.Name
@@ -91469,10 +91455,9 @@ local pairs = [
     }
     // context: legend_helmet_white_wolf_helm.onArmorTooltip.result.push().text
     {
-        // text = "Reduces the Resolve of any opponent engaged in melee by [color=%negative%]-" + this.m.ThreatBonus + "[/color]"
         mode = "pattern"
-        en = "Reduces the Resolve of any opponent engaged in melee by [color=%negative%]-<threat:int>[/color]"
-        ru = "Уменьшает решимость любого противника в ближнем бою на [color=%negative%]-<threat>[/color]"
+        en = "[color=%negative%]-<threat:int>[/color] Resolve of any opponent engaged in melee"
+        ru = "[color=%negative%]-<threat>[/color] к решимости любого противника в ближнем бою"
     }
     // FILE: scripts\items\legend_helmets\vanity\legend_helmet_witchhunter_helm.nut
     // context: legend_helmet_witchhunter_helm.create.m.Name
@@ -92555,17 +92540,15 @@ local pairs = [
     }
     // context: legend_scroll_item.::inherit().gainTrainingPoint.format()
     {
-        // return format("You gain free [color=%s]1[/color] towards [color=%s]Intensive Training[/color].", ::Const.UI.Color.PositiveValue, ::Const.UI.Color.Status);
         mode = "pattern"
-        en = "You gain free [color=<color:word>]1[/color] towards [color=<c2:word>]Intensive Training[/color]."
-        ru = "Вы бесплатно получаете [color=<color>]1[/color] очко прогресса [color=<c2>]Интенсивных тренировок[/color]."
+        en = "<actor:str> gains free [color=<color:word>]3[/color] towards [color=<c2:word>]Intensive Training[/color]."
+        ru = "<actor> бесплатно получает [color=<color>]3[/color] очка прогресса [color=<c2>]Интенсивных тренировок[/color]."
     }
     // context: legend_scroll_item.::inherit().gainGiftedEffect.format()
     {
-        // return format("You gain free [color=%s]Gifted[/color] perk worth amount of level-up stats.", ::Const.UI.Color.NegativeValue);
         mode = "pattern"
-        en = "You gain free [color=<color:word>]Gifted[/color] perk worth amount of level-up stats."
-        ru = "Вы бесплатно получаете навык [color=<color>]Одарённый[/color], дающий прибавку характеристик за повышение уровня."
+        en = "<actor:str> gains free [color=<color:word>]Gifted[/color] perk worth amount of level-up stats."
+        ru = "<actor> бесплатно получает навык [color=<color>]Одарённый[/color], дающий прибавку характеристик за повышение уровня."
     }
     // context: legend_scroll_item.::inherit().gainTrainingEffect.trained.m.Description.format()
     {
@@ -92581,10 +92564,9 @@ local pairs = [
     }
     // context: legend_scroll_item.::inherit().gainTrainingEffect.format()
     {
-        // return format("You gain [color=%s]%s[/color] effect that lasts for at least 3 battles.", ::Const.UI.Color.NegativeValue, trained.getName());
         mode = "pattern"
-        en = "You gain [color=<color:word>]<effect:str>[/color] effect that lasts for at least 3 battles."
-        ru = "Вы получаете эффект [color=<color>]<effect>[/color], который длится как минимум 3 битвы."
+        en = "<actor:str> gains [color=<color:word>]<effect:str>[/color] effect that lasts for at least 3 battles."
+        ru = "<actor> получает эффект [color=<color>]<effect>[/color], который длится как минимум 3 битвы."
     }
     // context: legend_scroll_item.::inherit().getName
     {
@@ -92633,8 +92615,8 @@ local pairs = [
     }
     // context: legend_scroll_item.::inherit().getDescription
     {
-        en = "Use the scroll on a character to gain 1 point in extensive training."
-        ru = "Используйте свиток на персонаже, чтобы получить 1 очко интенсивных тренировок."
+        en = "Use the scroll on a character to gain 3 points in extensive training."
+        ru = "Используйте свиток на персонаже, чтобы получить 3 очка интенсивных тренировок."
     }
     // FILE: scripts\items\misc\legend_skill_book.nut
     // context: legend_skill_book.::inherit().getTooltip.result.text
@@ -97689,10 +97671,8 @@ local pairs = [
     }
     // context: legend_song_of_life_skill.getTooltip.ret.text
     {
-        // text = "Restores [color=%positive%]%_bonus%[/color] Hitpoints to allies within 8 tiles and [color=%positive%]%_bonusHalf%[/color] to allies who have already been affected by [color=%skill%]Song of War[/color]",
-        mode = "pattern"
-        en = "Restores [color=%positive%]%_bonus%[/color] Hitpoints to allies within 8 tiles and [color=%positive%]%_bonusHalf%[/color] to allies who have already been affected by [color=%skill%]Song of War[/color]"
-        ru = "Восстанавливает [color=%positive%]%_bonus%[/color] ОЗ союзникам в радиусе 8 клеток и [color=%positive%]%_bonusHalf%[/color] тем, кто уже был затронут умением [color=%skill%]Боевая песнь[/color]"
+        en = "Restores [color=%positive%]%_bonus%[/color] Hitpoints to allies within 8 tiles and [color=%positive%]%_bonusHalf%[/color] to allies who have already been affected by [color=%skill%]Song of Life[/color]"
+        ru = "Восстанавливает [color=%positive%]%_bonus%[/color] ОЗ союзникам в радиусе 8 клеток и [color=%positive%]%_bonusHalf%[/color] тем, кто уже был затронут умением [color=%skill%]Песнь жизни[/color]"
     }
     // context: legend_song_of_life_skill.getTooltip.ret.push().text
     {
@@ -98062,9 +98042,7 @@ local pairs = [
     }
     // context: legend_war_chant_skill.getTooltip.ret.text
     {
-        // text = "Restores [color=%positive%]%_bonus%[/color] Fatigue to allies within 8 tiles that have already been affected by [color=%skill%]Warchant[/color]",
-        mode = "pattern"
-        en = "Restores [color=%positive%]%_bonus%[/color] Fatigue to allies within 8 tiles that have already been affected by [color=%skill%]Warchant[/color]"
+        en = "Restores [color=%positive%]%_bonus%[/color] Fatigue to allies within 8 tiles that have already been affected by [color=%skill%]War Chant[/color]"
         ru = "Восстанавливает [color=%positive%]%_bonus%[/color] выносливости союзникам в пределах 8 клеток, уже затронутым [color=%skill%]Боевой песнью[/color]"
     }
     // FILE: scripts\skills\actives\legend_warfork_disarm_skill.nut
@@ -102020,8 +101998,8 @@ local pairs = [
     }
     // context: legend_burned_injury.getTooltip.ret.text
     {
-        en = "Reduces the Resolve of any opponent engaged in melee by [color=%negative%]-10[/color]"
-        ru = "Снижает решимость любого противника, находящегося в ближнем бою, на [color=%negative%]-10[/color]"
+        en = "[color=%negative%]-10[/color] Resolve of any opponent engaged in melee"
+        ru = "[color=%negative%]-10[/color] к решимости любого противника в ближнем бою"
     }
     // context: legend_burned_injury.getActorHoverTooltip.::Legends.Text.inlineIcons()
     {
@@ -111745,5 +111723,96 @@ local pairs = [
         en = "Includes a wreath."
         ru = "Включает венок."
     }
+    // FILE: scripts\items\legend_helmets\legend_helmet_upgrade.nut
+    // context: legend_helmet_upgrade.getTooltip.result.push().text
+    {
+        mode = "pattern"
+        en = "Reduces the Resolve of any opponent engaged in melee by [color=%negative%]-<threat:int>[/color]"
+        ru = "Снижает решимость любого противника в ближнем бою на [color=%negative%]-<threat>[/color]"
+    }
+    // FILE: mod_legends\hooks\skills\effects_world\new_trained_effect.nut
+    // context: new_trained_effect.o.create.m.Description
+    {
+        en = "Having had the honor of training with and learning from experienced fighters recently, this character has soaked in knowledge and now needs to apply what he learned on the battlefield in order to fully grasp it and make it his own."
+        ru = "Недавно этот персонаж имел честь тренироваться с опытными бойцами и учиться у них: он впитал их знания, а теперь ему нужно применить полученное на поле боя, чтобы окончательно освоить всё и сделать своим."
+    }
+    // FILE: mod_legends\hooks\skills\racial\grand_diviner_racial.nut
+    // context: grand_diviner_racial.o.getActorHoverTooltip
+    {
+        mode = "pattern"
+        en = "[color=%negative%]-2[/color] <icon:str> cost of all attacks"
+        ru = "[color=%negative%]-2[/color] <icon> к затратам ОД на все атаки"
+    }
+    // FILE: scripts\skills\professions\profession_legend_alchemy.nut
+    // context: profession_legend_alchemy.getDynamicTooltip.ret.text
+    {
+        mode = "pattern"
+        en = "Current level: <level:int>"
+        ru = "Текущий уровень: <level>"
+    }
+    // FILE: scripts\items\ammo\legend_armor_piercing_arrows.nut
+    // context: legend_armor_piercing_arrows.getTooltip.result.push().text
+    {
+        en = "Has a [color=%negative%]20%[/color] lower threshold to inflict injuries"
+        ru = "Имеет на [color=%negative%]20%[/color] более низкий порог для нанесения ранений"
+    }
+    // FILE: scripts\items\ammo\legend_armor_piercing_bolts.nut
+    // context: legend_armor_piercing_bolts.getTooltip.result.extend().text
+    {
+        en = "[color=%positive%]+20%[/color] Damage ignoring Armor"
+        ru = "[color=%positive%]+20%[/color] к урону в обход брони"
+    }
+    // FILE: scripts\items\ammo\legend_broad_head_arrows.nut
+    // context: legend_broad_head_arrows.getTooltip.result.push().text
+    {
+        mode = "pattern"
+        en = "Inflicts additional stacking [color=%positive%]<bleed:int>[/color] bleeding damage per turn, for 2 turns"
+        ru = "Наносит дополнительно [color=%positive%]<bleed>[/color] накапливаемого урона кровотечением за ход в течение 2 ходов"
+    }
+    // FILE: scripts\items\ammo\legend_broad_head_bolts.nut
+    // context: legend_broad_head_bolts.getTooltip.result.extend().text
+    {
+        en = "[color=%positive%]+10%[/color] Damage"
+        ru = "[color=%positive%]+10%[/color] к урону"
+    }
+    // context: legend_broad_head_bolts.getTooltip.result.extend().text
+    {
+        en = "[color=%positive%]+20%[/color] Damage against Armor"
+        ru = "[color=%positive%]+20%[/color] к урону по броне"
+    }
+    // context: legend_broad_head_bolts.getTooltip.result.extend().text
+    {
+        en = "[color=%negative%]-10%[/color] Damage ignoring Armor"
+        ru = "[color=%negative%]-10%[/color] к урону в обход брони"
+    }
+    // FILE: scripts\items\misc\legend_scroll_item.nut
+    // context: legend_scroll_item.::inherit().gainExperience.format()
+    {
+        mode = "pattern"
+        en = "<actor:str> gains [color=<color:word>]<xp:int>[/color] experience."
+        ru = "<actor> получает [color=<color>]<xp>[/color] опыта."
+    }
+    // FILE: mod_legends\hooks\states\tactical_state.nut
+    // context: tactical_state.o.turnsequencebar_onCheckEnemyRetreat.::logDebug()
+    // en = "RETREAT CHECK: TacticalScreen Visible=true Animating=true"  // отладочный лог
+    // context: tactical_state.o.turnsequencebar_onCheckEnemyRetreat.::logDebug()
+    // en = "RETREAT CHECK: TacticalScreen Visible=true Animating=false"  // отладочный лог
+    // context: tactical_state.o.turnsequencebar_onCheckEnemyRetreat.::logDebug()
+    // en = "RETREAT CHECK: TacticalScreen Visible=false Animating=true"  // отладочный лог
+    // context: tactical_state.o.turnsequencebar_onCheckEnemyRetreat.::logDebug()
+    // en = "RETREAT CHECK: TacticalScreen Visible=false Animating=false"  // отладочный лог
+    // FILE: mod_legends\hooks\ui\screens\tactical\tactical_screen.nut
+    // context: tactical_screen.o.show.::logDebug()
+    // en = "TACTICAL SCREEN ShowOverlayStats RACING: Visible=<this.m.Visible> Animating=<this.m.Animating>"  // отладочный лог
+    // context: tactical_screen.o.show.::logDebug()
+    // en = "TACTICAL SCREEN SHOW SENT"  // отладочный лог
+    // context: tactical_screen.o.show.::logDebug()
+    // en = "TACTICAL SCREEN SHOW SKIPPED"  // отладочный лог
+    // context: tactical_screen.o.hide.::logDebug()
+    // en = "TACTICAL SCREEN HIDE RACING: Visible=<this.m.Visible> Animating=<this.m.Animating>"  // отладочный лог
+    // context: tactical_screen.o.hide.::logDebug()
+    // en = "TACTICAL SCREEN HIDE SENT"  // отладочный лог
+    // context: tactical_screen.o.hide.::logDebug()
+    // en = "TACTICAL SCREEN HIDE SKIPPED"  // отладочный лог
 ]
 ::Rosetta.add(rosetta, pairs);

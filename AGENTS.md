@@ -4,7 +4,7 @@
 
 ## Суть проекта
 
-Перевод мода **Legends 20.0.9** (Battle Brothers 1.5.2.3) на русский через фреймворк
+Перевод мода **Legends 20.0.10** (Battle Brothers 1.5.2.3) на русский через фреймворк
 **Rosetta 0.6.0** (перехват строк в рантайме, мод не патчится). База игры уже переведена
 русификатором ZoG 2.94 (`data/data_014.dat`, `data_022.dat` + шрифты в `data/gfx/fonts`).
 
@@ -12,14 +12,14 @@
 
 | Что | Где |
 |---|---|
-| Корпус (источник правды, 20771 пар) | `corpus/mod_legends_ru.nut` |
+| Корпус (источник правды, 20779 пар) | `corpus/mod_legends_ru.nut` |
 | Глоссарий (1426 терминов, en→ru) | `glossary/glossary.tsv` |
 | Инструкция для перевода партий | `work/BRIEF.md` |
 | Партии в работе (в .gitignore) | `work/batches/NNNN.nut` + `NNNN.orig.nut` |
-| Исходник мода (sparse, тег 20.0.9, коммит `ded95c41…`) | `upstream/legends-20.0.9/` (в .gitignore) |
+| Исходник мода (worktree, тег 20.0.10, коммит `f987e0a…`, поверх — файлы release-zip) | `upstream/legends-20.0.10/` (в .gitignore) |
 | Исходники пака | `pack/` (zip: `scripts/!mods_preload/mod_legends_ru.nut` + генерат `mod_legends_ru/rosetta_ru.nut`) |
 | Сборка и логи | `build/` (в .gitignore) |
-| Инструменты | `tools/bbru.py` |
+| Инструменты | `tools/bbru.py`, `tools/scan_strings.py` (сканер JS/NUT-строк и diff версий) |
 | Rosetta 0.6.0 (вендор) | `vendor/rosetta/` (не править) |
 | Актуальный гайд по русскому (из master Rosetta) | `docs/TRANSLATING_RU.md` |
 
@@ -35,7 +35,7 @@
 - Папка игры (data): `D:\SteamLibrary\steamapps\common\Battle Brothers\data` (переопределяется `BB_DATA`)
 - В `data` стоят: `mod_hooks-21.1.zip` (Modding Script Hooks), `mod_modern_hooks-0.7.0.zip`,
   `mod_msu-1.9.0.zip`, `mod_stdlib-2.7.zip`, `mod_rosetta-0.6.0.zip`,
-  `mod_legends-20.0.9.zip`, `mod_legends-assets-20.0.9.zip`, `mod_legends_ru-<версия>.zip`.
+  `mod_legends-20.0.10.zip`, `mod_legends-assets-20.0.9.zip`, `mod_legends_ru-<версия>.zip`.
   Старые моды 19.x лежат в `backup\old-mods`.
 - **Игру самостоятельно не запускать** — просить пользователя запустить и проверить лог
   `C:\Users\Rage\Documents\Battle Brothers\log.html` (искать `rosetta: Adding N ru pairs`,
@@ -56,6 +56,9 @@ python tools/bbru.py split --files <подстрока> --out work/batches [--fo
 python tools/bbru.py merge NNNN [--out work/batches]  # проверить и влить партию в корпус
 python tools/bbru.py dudas [--out ...]             # оставшиеся // DUDA: в партиях
 python tools/bbru.py build --install               # собрать zip и положить в data
+python tools/scan_strings.py js [--source PATH]    # UI-кандидаты JS Legends -> build/js_strings.tsv
+python tools/scan_strings.py nut [--source PATH]   # сверка Squirrel-литералов с корпусом -> build/nut_strings.tsv
+python tools/scan_strings.py diff --old PATH --new PATH  # изменения строк между версиями -> build/source_diff.tsv
 ```
 
 В партиях у каждой пары есть `// kind:` (имя / описание / тултип / ответ-кнопка / текст экрана /
@@ -385,6 +388,22 @@ python tools/bbru.py build --install               # собрать zip и по�
 - Финальная проверка: 0 однословных непереведённых (`build/homonyms.tsv` пуст), 28 блоков с кавычками-ёлочками `«»` в ранних переводах заменены на одинарные `'…'`, запрещённых символов в `ru` нет.
 - Корпус переведён полностью (20771 пар; внутренних 927); разбор омонимов и финальная проверка
   выполнены. При необходимости — хуки под Legends (тултипы, родовые токены, JS).
+- Обновление до Legends 20.0.10 (24.12): исходник `upstream/legends-20.0.10` (тег `20.0.10`,
+  commit `f987e0a`, worktree + файлы release-zip), `tools/bbru.py` переключён на 20.0.10.
+  Корпус обновлён инкрементально с сохранением переводов: 20779 пар, 937 внутренних строк
+  (0 wip/drop). Переведены новые/изменённые строки: аммо (Bodkin Arrows, новые тултипы
+  урона/кровотечения/порога травм), `Current level:` у 68 профессий, новые описания
+  `new_trained_effect`, `profession_legend_alchemy`, `grand_diviner_racial`,
+  `legend_scroll_item` (включая шаблоны с `<actor:str>` и trait-popup), новые формулировки
+  Threat-тултипов (`Resolve of any opponent engaged in melee`) и бронебойных стрел/болтов;
+  восстановлена старая фраза `Reduces the Resolve ... by ` из `legend_helmet_upgrade.nut`,
+  которую экстрактор Rosetta не разобрал. Удалены устаревшие пары (старые описания обитателей
+  арены, старая строка лога обучения, дубль описания large armor piercing bolts); новые
+  отладочные логи `tactical_state`/`tactical_screen` добавлены внутренними комментариями.
+  В `legends_ru.js` добавлены `Choose Banner`/`Back` для нового экрана выбора знамени;
+  в `legends_ru.nut` добавлена страховка методов `getObituaryStatTooltip`/`buildTooltip`
+  для `tooltip_events` (в 20.0.10 Legends объявляет их локально, но вызывает через `this`).
+  Для JS/NUT-строк и diff версий добавлен `tools/scan_strings.py` (`js`, `nut`, `diff`).
 - Из испанского корпуса в шапки партий подставляется `// es: "…"` как подсказка
   (путь `BB_ES_CORPUS`, по умолчанию `backup\ref\…\mod_legends_es.nut`).
 
