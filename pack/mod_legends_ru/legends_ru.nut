@@ -1058,8 +1058,15 @@ local WTS = "ui/screens/world/modules/world_town_screen/";
             foreach (e in ret.Roster)
                 if (typeof e == "table" && "Training" in e && typeof e.Training == "array")
                     foreach (t in e.Training)
-                        if (typeof t == "table" && "name" in t && typeof t.name == "string")
+                        if (typeof t == "table" && "name" in t && typeof t.name == "string") {
                             t.name = trHTML(t.name);
+                            // В блоке «Merciless Regimen» текст «Current: …» идёт
+                            // отдельным куском между тегами, поэтому trHTML не
+                            // находит шаблон целиком — заменяем префикс здесь.
+                            local texto = t.name;
+                            if (texto.find(">Current: ") != null)
+                                t.name = ::std.Str.replace(texto, ">Current: ", ">Сейчас: ");
+                        }
         return ret;
     });
 });

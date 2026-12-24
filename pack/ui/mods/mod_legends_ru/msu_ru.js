@@ -14,6 +14,10 @@
 		'Apply': 'Применить',
 		'Save': 'Сохранить',
 		'Keybinds': 'Клавиши',
+		'Campaign Options': 'Настройки кампании',
+		'Map Options': 'Настройки карты',
+		'New Campaign': 'Новая кампания',
+		'Start Campaign': 'Начать кампанию',
 		'DefaultTooltip': 'Стандартная подсказка',
 		'ProgressBarValues': 'Значения на полосах',
 		'Items': 'Предметы',
@@ -47,6 +51,47 @@
 		try { if (_m.mContainer) traduceArbol(_m.mContainer); } catch (e) {}
 	};
 
+	// Rosetta переводит имя страницы (Campaign Options -> Настройки кампании),
+	// а msu_new_campaign_dialog.js сравнивает его с английским. Поэтому
+	// оформление окна новой кампании определяем по id страницы (он не
+	// переводится) и заново выставляем после оригинального switchToPage.
+	var aplicaDialogo = function (_m)
+	{
+		if (!_m || !_m.mActivePage || !_m.mDialogContainer) return;
+		var pagina = _m.mActivePage;
+		var id = pagina.id || '';
+		var nombre = pagina.name || '';
+		var esCampana = id === 'Campaign Options' || id === 'Map Options'
+			|| nombre === 'Campaign Options' || nombre === 'Map Options'
+			|| nombre === 'Настройки кампании' || nombre === 'Настройки карты';
+		try
+		{
+			var dialogo = _m.mDialogContainer;
+			var titulo = typeof dialogo.findDialogTitle === 'function'
+				? dialogo.findDialogTitle() : dialogo.find('.title');
+			var botonGuardar = dialogo.find('.main-save-button .label');
+			var contenido = (_m.mContainer && typeof _m.mContainer.findDialogContentContainer === 'function')
+				? _m.mContainer.findDialogContentContainer() : _m.mContainer;
+			var lista = contenido.find('.l-list-container');
+			var panelPagina = contenido.find('.l-page-container');
+			if (esCampana)
+			{
+				if (titulo && titulo.length) titulo.text(ETIQUETAS['New Campaign']);
+				if (botonGuardar && botonGuardar.length) botonGuardar.text(ETIQUETAS['Start Campaign']);
+				if (lista && lista.length) lista.hide();
+				if (panelPagina && panelPagina.length) panelPagina.css('left', '13rem');
+			}
+			else
+			{
+				if (titulo && titulo.length) titulo.text(ETIQUETAS['Mod Settings']);
+				if (botonGuardar && botonGuardar.length) botonGuardar.text(ETIQUETAS['Save']);
+				if (lista && lista.length) lista.show();
+				if (panelPagina && panelPagina.length) panelPagina.css('left', '26rem');
+			}
+		}
+		catch (e) {}
+	};
+
 	var envuelve = function (_obj, _nombre, _despues)
 	{
 		if (_obj === undefined || _obj === null || typeof _obj[_nombre] !== 'function') return;
@@ -68,9 +113,10 @@
 		var refresca = function ()
 		{
 			traducePantalla(this);
+			aplicaDialogo(this);
 			var self = this;
-			setTimeout(function () { traducePantalla(self); }, 0);
-			setTimeout(function () { traducePantalla(self); }, 100);
+			setTimeout(function () { traducePantalla(self); aplicaDialogo(self); }, 0);
+			setTimeout(function () { traducePantalla(self); aplicaDialogo(self); }, 100);
 		};
 		envuelve(pantalla, 'createDIV', refresca);
 		envuelve(pantalla, 'show', refresca);
@@ -81,6 +127,7 @@
 	instalarMSU();
 	setTimeout(instalarMSU, 200);
 	setTimeout(instalarMSU, 1000);
+	setTimeout(instalarMSU, 2500);
 
 	// Кнопка «Mod Options» на главном экране уже отрисована к моменту загрузки
 	// этого файла; в остальных меню она создаётся позже через createTextButton.

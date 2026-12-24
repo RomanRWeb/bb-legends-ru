@@ -42,6 +42,7 @@
 		'Retreat': 'Отступить',
 		'Save & Quit': 'Сохранить и выйти',
 		'Mod Options': 'Настройки модов',
+		'Mod Settings': 'Настройки модов',
 		'Quit Game': 'Выйти из игры',
 		'Wishlist our new game!': 'Добавьте нашу новую игру в список желаемого!',
 
@@ -84,6 +85,12 @@
 
 		// Общие кнопки и окна
 		'Ok': 'Ок',
+		'OK': 'Ок',
+		'Add': 'Добавить',
+		'Change Keybind': 'Изменить клавишу',
+		'Change Array': 'Изменить массив',
+		'Color Picker': 'Выбор цвета',
+		'Info Popup': 'Информационное окно',
 		'Accept': 'Принять',
 		'Apply': 'Применить',
 		'Confirm': 'Подтвердить',
@@ -175,8 +182,13 @@
 		'Campfire': 'Привал',
 		'Camping Tools': 'Походные инструменты',
 		'Manage your camping tools': 'Управление походными инструментами',
-		'Stables': 'Конюшни',
 		'Kitchen': 'Кухня',
+		'Foraging': 'Собирательство',
+		'Mining': 'Добыча',
+		'Woodcutting': 'Лесозаготовка',
+		'Manual': 'Вручную',
+		'Auto': 'Авто',
+		'Auto Intensive Care': 'Автоинтенсивное лечение',
 		'Intensive Care': 'Усиленное лечение',
 		'Intensive: On': 'Усиленное: вкл',
 		'Intensive: Off': 'Усиленное: выкл',
@@ -253,6 +265,16 @@
 		};
 	};
 
+	// Элементы с пользовательскими данными (имена бойцов, сохранений,
+	// названия кампаний, убийцы в списке павших) переводить нельзя: короткие
+	// ключи словаря вроде «Head», «Rest», «Camp» могут совпасть с именем.
+	var esNodoDato = function (_e)
+	{
+		if (_e.is('input, textarea, select, option, script, style, [contenteditable="true"]')) return true;
+		if (_e.closest('.name, .killed-by, .campaign, .is-campaign-name, .is-group-name').length > 0) return true;
+		return false;
+	};
+
 	// Переводит элементы-листья с точным совпадением текста.
 	var retoca = function (_raiz, _selector, _mapa)
 	{
@@ -260,18 +282,21 @@
 		_raiz.find(_selector).each(function ()
 		{
 			var e = $(this);
-			if (e.children().length === 0 && propio(_mapa, e.text())) e.text(_mapa[e.text()]);
+			if (e.children().length !== 0 || esNodoDato(e)) return;
+			if (propio(_mapa, e.text())) e.text(_mapa[e.text()]);
 		});
 	};
 
 	var retocaVariables = function (_raiz)
 	{
 		if (!_raiz || !_raiz.find) return;
-		var variables = [
+		var variablesTexto = [
 			[/^Really dismiss (.*)\?$/, 'Действительно уволить $1?'],
 			[/^Really free (.*)\?$/, 'Действительно освободить $1?'],
 			[/^(.*) will permanently leave the company\. Current equipment will be placed in the stash\.$/,
-				'$1 навсегда покинет отряд. Текущее снаряжение будет помещено в обоз.'],
+				'$1 навсегда покинет отряд. Текущее снаряжение будет помещено в обоз.']
+		];
+		var variablesHTML = [
 			[/^Pay (<img[^>]*>)(\d+) Compensation$/, 'Заплатить $1$2 компенсации'],
 			[/^Pay (<img[^>]*>)(\d+) Reparations$/, 'Заплатить $1$2 за ремонт'],
 			[/^Permanently delete the campaign (<span[^>]*>.*<\/span>)\?$/, 'Удалить кампанию $1 навсегда?']
@@ -279,11 +304,35 @@
 		_raiz.find('*').each(function ()
 		{
 			var e = $(this);
+			if (e.is('script, style, input, textarea, select, option')) return;
+			if (e.children().length === 0)
+			{
+				var texto = e.text();
+				if (!texto) return;
+				for (var i = 0; i < variablesTexto.length; i++)
+				{
+					if (variablesTexto[i][0].test(texto))
+					{
+						e.text(texto.replace(variablesTexto[i][0], variablesTexto[i][1]));
+						break;
+					}
+				}
+				return;
+			}
+			// Шаблоны с тегами внутри (иконка монеты, имя кампании в span):
+			// проверяем только узлы с одним-двумя дочерними элементами, чтобы
+			// не сериализовать через .html() каждый контейнер.
+			if (e.children().length > 2) return;
 			var html = e.html();
 			if (typeof html !== 'string') return;
-			for (var i = 0; i < variables.length; i++)
+			if (html.indexOf('Pay <img') !== 0 && html.indexOf('Permanently delete the campaign <span') !== 0) return;
+			for (var j = 0; j < variablesHTML.length; j++)
 			{
-				if (variables[i][0].test(html)) { e.html(html.replace(variables[i][0], variables[i][1])); break; }
+				if (variablesHTML[j][0].test(html))
+				{
+					e.html(html.replace(variablesHTML[j][0], variablesHTML[j][1]));
+					break;
+				}
 			}
 		});
 	};
@@ -313,14 +362,24 @@
 		$.fn[_nombre] = function ()
 		{
 			var args = Array.prototype.slice.call(arguments);
-			try { _cambio(args); } catch (e) {}
+			try { _cambio.call(this, args); } catch (e) {}
 			return original.apply(this, args);
 		};
 	};
 
-	envuelveJQ('createTextButton', function (args) { args[0] = tr(D, args[0]); });
+	envuelveJQ('createTextButton', function (args)
+	{
+		// Кнопка привязки клавиши в MSU хранит английское имя клавиши и при
+		// сохранении читает его обратно из подписи: «Delete» переводить нельзя.
+		if (args.length > 2 && typeof args[2] === 'string' && args[2].indexOf('change-keybind-button') !== -1) return;
+		args[0] = tr(D, args[0]);
+	});
 	envuelveJQ('createTabTextButton', function (args) { args[0] = tr(D, args[0]); });
-	envuelveJQ('changeButtonText', function (args) { args[0] = tr(D, args[0]); });
+	envuelveJQ('changeButtonText', function (args)
+	{
+		if (this && typeof this.hasClass === 'function' && this.hasClass('change-keybind-button')) return;
+		args[0] = tr(D, args[0]);
+	});
 	envuelveJQ('createPopupDialog', function (args) { args[0] = tr(D, args[0]); });
 	envuelveJQ('createDialog', function (args) { args[0] = tr(D, args[0]); args[1] = tr(D, args[1]); });
 
@@ -573,13 +632,6 @@
 		});
 	}
 
-	if (typeof CharacterScreenInventoryListModule !== 'undefined')
-	{
-		var cim = CharacterScreenInventoryListModule.prototype;
-		envuelve(cim, 'createDIV', function () { traduceVista(this); });
-		envuelve(cim, 'show', function () { traduceVista(this); });
-	}
-
 	if (typeof CharacterScreenFormationsModule !== 'undefined')
 	{
 		var cfm = CharacterScreenFormationsModule.prototype;
@@ -596,19 +648,20 @@
 	var clases = [
 		'CampScreenMainDialogModule', 'CampScreenCommanderDialogModule', 'CampScreenCraftingDialogModule',
 		'CampScreenFletcherDialogModule', 'CampScreenGathererDialogModule', 'CampScreenHealerDialogModule',
-		'CampScreenHunterDialogModule', 'CampScreenKitchenDialogModule', 'CampScreenPainterDialogModule',
+		'CampScreenPainterDialogModule',
 		'CampScreenRepairDialogModule', 'CampScreenRestDialogModule', 'CampScreenScoutDialogModule',
 		'CampScreenTrainingDialogModule', 'CampScreenWorkshopDialogModule', 'CampScreen',
 		'WorldTownScreen', 'WorldTownScreenMainDialogModule', 'WorldTownScreenBarberDialogModule',
 		'WorldTownScreenHireDialogModule', 'WorldTownScreenShopDialogModule',
 		'WorldTownScreenTaxidermistDialogModule', 'WorldTownScreenTempleDialogModule',
 		'WorldTownScreenTrainingDialogModule', 'WorldTownScreenTravelDialogModule',
-		'WorldTownScreenTavernDialogModule', 'WorldTownScreenStablesDialogModule',
+		'WorldTownScreenTavernDialogModule',
 		'WorldObituaryScreen', 'WorldRelationsScreen', 'WorldCampfireScreenMainDialogModule',
 		'WorldCampfireScreenHireDialogModule', 'WorldCombatDialog', 'WorldGameFinishScreen',
 		'TacticalDialogScreen', 'TacticalCombatResultScreen', 'TacticalCombatResultScreenLootPanel',
 		'CharacterScreenBrothersListModule', 'CharacterScreenPaperdollModule', 'CharacterScreenStatsModule',
-		'CharacterScreenRightPanelModule', 'IndependentPerksScreenModule', 'IndependentPerksScreenPopup',
+		'CharacterScreenRightPanelModule', 'CharacterScreenInventoryListModule',
+		'IndependentPerksScreenModule', 'IndependentPerksScreenPopup',
 		'ScenarioMenuModule', 'MSUPopup', 'CharacterScreen', 'MainMenuScreen',
 		'WorldScreenTopbarDayTimeModule'
 	];
@@ -639,9 +692,6 @@
 			});
 		});
 	};
-	instalarClasesLegends();
-	setTimeout(instalarClasesLegends, 200);
-	setTimeout(instalarClasesLegends, 1000);
 
 	// Таверна/магазин/выплаты: динамические строки в диалогах.
 	if (typeof WorldTownScreenShopDialogModule !== 'undefined')
@@ -672,19 +722,71 @@
 
 	if (typeof WorldCampfireScreenHireDialogModule !== 'undefined')
 	{
-		envuelve(WorldCampfireScreenHireDialogModule.prototype, 'updateDetailsPanel', function ()
+		var protoHire = WorldCampfireScreenHireDialogModule.prototype;
+		envuelve(protoHire, 'updateDetailsPanel', function ()
 		{
+			try { traduceVista(this); } catch (e) {}
 			try { retoca(this.mDetailsPanel.RequirementsContainer, '*', { 'Fulfill one of the below requirements:': 'Выполните одно из следующих требований:' }); } catch (e) {}
 		});
+		if (typeof protoHire.updateDetailsPanel === 'function') protoHire.updateDetailsPanel.__legendsRuClase = true;
 	}
 
-	if (typeof TacticalCombatResultScreenLootPanel !== 'undefined')
+	// Попапы настроек лекаря и собирателя (showHealer/GathererPopupDialog):
+	// заголовок и кнопки рисуются в JS, а ID кнопок должны остаться
+	// английскими — по ним Squirrel переключает режимы.
+	var instalarDialogosCamp = function ()
 	{
-		envuelve(TacticalCombatResultScreenLootPanel.prototype, 'createDIV', function ()
+		if (typeof CampScreenCommanderDialogModule === 'undefined') return;
+		var proto = CampScreenCommanderDialogModule.prototype;
+		if (typeof proto.showHealerPopupDialog === 'function' && proto.showHealerPopupDialog.__legendsRuCamp !== true)
 		{
-			try { retoca(this.mContainer, '*', D); } catch (e) {}
-		});
-	}
+			var originalHealer = proto.showHealerPopupDialog;
+			var envueltaHealer = function ()
+			{
+				var ret = originalHealer.apply(this, arguments);
+				try { retoca(this.mPopupDialog, '*', D); } catch (e) {}
+				return ret;
+			};
+			envueltaHealer.__legendsRuCamp = true;
+			proto.showHealerPopupDialog = envueltaHealer;
+		}
+		if (typeof proto.showGathererPopupDialog === 'function' && proto.showGathererPopupDialog.__legendsRuCamp !== true)
+		{
+			var originalGatherer = proto.showGathererPopupDialog;
+			var envueltaGatherer = function ()
+			{
+				var ret = originalGatherer.apply(this, arguments);
+				try
+				{
+					var popup = this.mPopupDialog;
+					if (popup)
+					{
+						popup.find('.l-popup-button-175-43 > .ui-control').each(function ()
+						{
+							var boton = $(this), id = boton.data('ID');
+							if (typeof id !== 'string' || !propio(D, id)) return;
+							var pinta = function ()
+							{
+								boton.find('.label').text(D[id] + (boton.data('Enabled') ? ': вкл' : ': выкл'));
+							};
+							pinta();
+							// Обработчик Legend'ы перезаписывает подпись английским ID —
+							// наш добавлен после и возвращает русскую.
+							boton.on('click', pinta);
+						});
+					}
+				}
+				catch (e) {}
+				return ret;
+			};
+			envueltaGatherer.__legendsRuCamp = true;
+			proto.showGathererPopupDialog = envueltaGatherer;
+		}
+	};
+	instalarDialogosCamp();
+	setTimeout(instalarDialogosCamp, 200);
+	setTimeout(instalarDialogosCamp, 1000);
+
 	if (typeof TacticalCombatResultScreen !== 'undefined')
 	{
 		envuelveRet(TacticalCombatResultScreen.prototype, 'createStashResizeHeader', function (_ret)
@@ -765,6 +867,7 @@
 	instalarPausa();
 	setTimeout(instalarPausa, 200);
 	setTimeout(instalarPausa, 1000);
+	setTimeout(instalarPausa, 2500);
 
 	// Верхняя панель: «Day 1» собирается в JS Legends/базы ("Day " + номер).
 	// Обёртка onTimeInformation может не сработать, если слушатель datasource
@@ -818,14 +921,16 @@
 	instalarDia();
 	setTimeout(instalarDia, 200);
 	setTimeout(instalarDia, 1000);
+	setTimeout(instalarDia, 2500);
 	setInterval(refrescaDia, 300);
 
 	// Подзаголовок списка павших («N men have fallen...») ставится уже после
-	// отрисовки, поэтому переводим его в loadFromData.
+	// отрисовки, поэтому переводим его в loadFromData вместе с экраном.
 	if (typeof WorldObituaryScreen !== 'undefined')
 	{
 		envuelve(WorldObituaryScreen.prototype, 'loadFromData', function ()
 		{
+			try { traduceVista(this); } catch (e) {}
 			try
 			{
 				var subtitulo = this.mDialogContainer.findDialogSubTitle();
@@ -838,6 +943,8 @@
 					subtitulo.text('С тех пор как вы приняли командование, погиб один человек');
 			} catch (e) {}
 		});
+		if (typeof WorldObituaryScreen.prototype.loadFromData === 'function')
+			WorldObituaryScreen.prototype.loadFromData.__legendsRuClase = true;
 	}
 
 	// Несовместимая версия/отсутствующий DLC в списке сохранений.
@@ -886,9 +993,18 @@
 	{
 		try
 		{
-			if (!_ajuste || !_ajuste.button || typeof _ajuste.data.value !== 'string') return;
+			if (!_ajuste || !_ajuste.button || !_ajuste.data || typeof _ajuste.data.value !== 'string') return;
 			var valor = _ajuste.data.value;
-			if (propio(ajustesMSU, valor)) _ajuste.button.changeButtonText(ajustesMSU[valor]);
+			if (!propio(ajustesMSU, valor)) return;
+			// Если в enum есть значения без перевода, кнопку оставляем как есть,
+			// чтобы не получить смесь русского и английского.
+			var valores = _ajuste.data.array;
+			if (valores && valores.length)
+			{
+				for (var i = 0; i < valores.length; i++)
+					if (typeof valores[i] === 'string' && !propio(ajustesMSU, valores[i])) return;
+			}
+			_ajuste.button.changeButtonText(ajustesMSU[valor]);
 		}
 		catch (e) {}
 	};
@@ -927,12 +1043,76 @@
 	instalarAjustesMSU();
 	setTimeout(instalarAjustesMSU, 200);
 	setTimeout(instalarAjustesMSU, 1000);
+	setTimeout(instalarAjustesMSU, 2500);
 
-	if (typeof MSUPopup !== 'undefined')
+	// MSU 1.9.0: у MSUPopup нет showRawText, но есть setForceQuit — он пишет
+	// «Quit Game»/«Ok» напрямую в обход createTextButton/changeButtonText.
+	// Обёртка showRawText оставлена на случай старого fallback-попапа Legends.
+	var instalarPopupMSU = function ()
 	{
-		envuelve(MSUPopup.prototype, 'createDIV', function () { try { retoca(this.mContainer, '*', D); } catch (e) {} });
-		envuelve(MSUPopup.prototype, 'showRawText', function () { try { retoca(this.mFooterContainer, '.label', { 'Quit Game': 'Выйти из игры' }); } catch (e) {} });
-	}
+		if (typeof MSUPopup === 'undefined') return;
+		var proto = MSUPopup.prototype;
+		if (typeof proto.setForceQuit === 'function' && proto.setForceQuit.__legendsRuPopup !== true)
+		{
+			var originalFQ = proto.setForceQuit;
+			var envueltaFQ = function ()
+			{
+				var ret = originalFQ.apply(this, arguments);
+				try
+				{
+					if (this.mOkButton)
+					{
+						var etiqueta = typeof this.mOkButton.findButtonText === 'function'
+							? this.mOkButton.findButtonText() : this.mOkButton.find('.label');
+						if (etiqueta && etiqueta.length) etiqueta.text(tr(D, etiqueta.text()));
+					}
+				}
+				catch (e) {}
+				return ret;
+			};
+			envueltaFQ.__legendsRuPopup = true;
+			proto.setForceQuit = envueltaFQ;
+		}
+		if (typeof proto.setTitle === 'function' && proto.setTitle.__legendsRuPopup !== true)
+		{
+			var originalST = proto.setTitle;
+			var envueltaST = function (_content)
+			{
+				var args = Array.prototype.slice.call(arguments);
+				if (typeof _content === 'string') args[0] = tr(D, _content);
+				var ret = originalST.apply(this, args);
+				try { if (this.mTitle) this.mTitle.text(tr(D, this.mTitle.text())); } catch (e) {}
+				return ret;
+			};
+			envueltaST.__legendsRuPopup = true;
+			proto.setTitle = envueltaST;
+		}
+		if (typeof proto.showRawText === 'function' && proto.showRawText.__legendsRuPopup !== true)
+		{
+			var originalSRT = proto.showRawText;
+			var envueltaSRT = function ()
+			{
+				var ret = originalSRT.apply(this, arguments);
+				try { retoca(this.mFooterContainer, '.label', D); } catch (e) {}
+				try { retoca(this.mContainer, '*', D); } catch (e) {}
+				return ret;
+			};
+			envueltaSRT.__legendsRuPopup = true;
+			proto.showRawText = envueltaSRT;
+		}
+	};
+	instalarPopupMSU();
+	setTimeout(instalarPopupMSU, 200);
+	setTimeout(instalarPopupMSU, 1000);
+	setTimeout(instalarPopupMSU, 2500);
+
+	// Ставим общие обёртки классов после точечных, чтобы не наслаивать их
+	// на уже обёрнутые методы (WorldObituaryScreen.loadFromData и др.).
+	instalarClasesLegends();
+	setTimeout(instalarClasesLegends, 200);
+	setTimeout(instalarClasesLegends, 1000);
+	setTimeout(instalarClasesLegends, 2500);
+	setTimeout(instalarClasesLegends, 5000);
 
 	// При включении позднего JS меню/экраны могли быть уже отрисованы.
 	try
