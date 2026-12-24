@@ -1166,6 +1166,25 @@ mod.hookTree("scripts/items/misc/legend_skill_book", function (q) {
         if (ret == esperado) return ruLibro + " " + ruGrupo;
         return ret;
     }
+    // В строке «Reading this will allow the user to learn [color=%negative%]Spear[/color]
+    // perk group» Rosetta сохраняет захваченное имя группы как есть; заменяем
+    // его на русское до перевода, не меняя m.PerkGroupSelection (по нему идут сравнения).
+    q.getTooltip = @(__original) function () {
+        local ret = __original();
+        local grupo = this.m.PerkGroupSelection;
+        if (typeof ret == "array" && typeof grupo == "string" && grupo != "") {
+            local ruGrupo = trGrupo(grupo);
+            if (ruGrupo != grupo) {
+                local needle = "[color=%negative%]" + grupo + "[/color] perk group";
+                local repl = "[color=%negative%]" + ruGrupo + "[/color] perk group";
+                foreach (e in ret)
+                    if (typeof e == "table" && "text" in e && typeof e.text == "string"
+                            && e.text.find(needle) != null)
+                        e.text = ::std.Str.replace(e.text, needle, repl);
+            }
+        }
+        return ret;
+    }
 });
 
 // Знатные дома и их девизы: массивы Legends читаются напрямую, минуя

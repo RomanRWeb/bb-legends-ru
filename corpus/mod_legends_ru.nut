@@ -54812,8 +54812,8 @@ local pairs = [
     {
         // text = "[color=%negative%]" + this.m.StaminaModifier + "[/color] fatigue"
         mode = "pattern"
-        en = "[color=%negative%]<staminaModifier:int>[/color] fatigue"
-        ru = "[color=%negative%]<staminaModifier>[/color] выносливости"
+        en = "<staminaModifier:str_tag> fatigue"
+        ru = "<staminaModifier> выносливости"
     }
     // FILE: mod_legends\hooks\items\armor\legendary\ijirok_armor.nut
     // context: ijirok_armor.o.getTooltip.result.push().text
@@ -65479,8 +65479,8 @@ local pairs = [
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.push().text
     {
         mode = "pattern"
-        en = "[color=%positive%]+<haggleMult:val>[/color]% Haggling Multiplier"
-        ru = "[color=%positive%]+<haggleMult>[/color]% Множитель торга"
+        en = "<haggleMult:str_tag>% Haggling Multiplier"
+        ru = "<haggleMult>% Множитель торга"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.text
     {
