@@ -344,6 +344,14 @@ python tools/bbru.py build --install               # собрать zip и по�
     `convertProfessionsToUIData` заново переводят шаблоны после afterHooks;
     `msu_ru.js` не трогает `.setting-content-container`, обёртки MSU ставятся
     с повтором, постоянный `setInterval` убран.
+  - проверка 24.12: «Legends Mod» → «Мод Легенды»; в `ajustesMSU` добавлены все
+    значения enum-настроек Legends (`Disabled (Cosmetic)`, `Random`, `Male`,
+    `Female`, `Perks`, `Professions`, `Traits`, `Level`, `Training` и др.),
+    обёртки `EnumSetting`/`ModSettingsScreen` ставятся с повтором; для экрана
+    крафта Squirrel оставляет `Title = "Crafting"` (JS сравнивает его, чтобы
+    показать фильтры категорий), а заголовок переводит JS-словарь `D`;
+    причины выбытия в списке павших переводятся в `FateText`, `addFallen` и
+    `KilledBy` (включая старые сохранения через `statistics_manager.onDeserialize`).
 - Триаж `triage --apply` пометил 577 внутренних строк (ключи, экранные ID, отладочные логи,
   таблицы местоимений и т. п.) по вердиктам испанского v19 (тот же файл) и эвристикам v20;
   ещё 7 внутренних идентификаторов помечены при переводе modsettings, 12 — в происхождениях,

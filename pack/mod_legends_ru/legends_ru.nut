@@ -965,7 +965,16 @@ foreach (m in ["commander", "healer", "repair", "workshop"])
     });
 // Создание/зачарование/кухня наследуют queryLoad от общей заготовки.
 mod.hookTree(CAMP + "item_creation_dialog_module", function (q) {
-    q.queryLoad = @(__original) function () { return tituloRU(__original()); }
+    q.queryLoad = @(__original) function () {
+        local ret = __original();
+        // JS-экран крафта сравнивает Title с "Crafting", чтобы показать
+        // фильтры категорий; сам заголовок переводит словарь D в JS.
+        if (typeof ret == "table" && "Title" in ret && ret.Title == "Crafting") {
+            if ("SubTitle" in ret && typeof ret.SubTitle == "string") ret.SubTitle = trUI(ret.SubTitle);
+            return ret;
+        }
+        return tituloRU(ret);
+    };
 });
 foreach (m in ["barber", "painter"])
     mod.hook(CAMP + m + "_dialog_module", function (q) {
@@ -1188,6 +1197,60 @@ mod.hook("scripts/states/world_state", function (q) {
                         r.Name = tr(r.Name);
         } catch (e) {}
     }
+});
+
+// Причины выбытия («Судьба») в списке павших: Legends хранит английские
+// строки FateText в KilledBy. Переводим сами массивы FateText, обёртку
+// addFallen и старые записи сохранений при десериализации статистики.
+if (("Legends" in getroottable()) && ("Obituary" in ::Legends) && ("FateText" in ::Legends.Obituary)) {
+    local ft = ::Legends.Obituary.FateText;
+    foreach (k in ["PositiveMessages", "NegativeMessages"]) {
+        if ((k in ft) && typeof ft[k] == "array") {
+            local arr = ft[k];
+            for (local i = 0; i < arr.len(); i++)
+                if (typeof arr[i] == "string") arr[i] = trDesc(arr[i]);
+        }
+    }
+    if (("BackgroundMessages" in ft) && typeof ft.BackgroundMessages == "table") {
+        foreach (_id, entry in ft.BackgroundMessages) {
+            if (typeof entry != "table") continue;
+            if ("pos" in entry && typeof entry.pos == "string") entry.pos = trDesc(entry.pos);
+            if ("neg" in entry && typeof entry.neg == "string") entry.neg = trDesc(entry.neg);
+        }
+    }
+}
+if (("Legends" in getroottable()) && ("addFallen" in ::Legends) && typeof ::Legends.addFallen == "function") {
+    local _addFallen = ::Legends.addFallen;
+    ::Legends.addFallen = function (_bro, _cause) {
+        if (typeof _cause == "string") _cause = trDesc(_cause);
+        return _addFallen(_bro, _cause);
+    };
+}
+local function traducirCaidas(_arr) {
+    if (typeof _arr != "array") return;
+    foreach (f in _arr)
+        if (typeof f == "table" && "KilledBy" in f && typeof f.KilledBy == "string")
+            f.KilledBy = trDesc(f.KilledBy);
+}
+::mods_hookNewObject("statistics/statistics_manager", function (o) {
+    envuelve(o, "addFallen", @(orig) function (_entry) {
+        if (typeof _entry == "table" && "KilledBy" in _entry && typeof _entry.KilledBy == "string")
+            _entry.KilledBy = trDesc(_entry.KilledBy);
+        return orig.call(this, _entry);
+    });
+    envuelve(o, "getFallen", @(orig) function () {
+        local ret = orig.call(this);
+        traducirCaidas(ret);
+        return ret;
+    });
+    envuelve(o, "onDeserialize", @(orig) function (_in) {
+        local ret = orig.call(this, _in);
+        try {
+            if (("m" in this) && typeof this.m == "table" && ("Fallen" in this.m))
+                traducirCaidas(this.m.Fallen);
+        } catch (e) {}
+        return ret;
+    });
 });
 if (("FactionNobleTraitConfig" in ::Const) && typeof ::Const.FactionNobleTraitConfig == "table") {
     foreach (_k, cfg in ::Const.FactionNobleTraitConfig) {

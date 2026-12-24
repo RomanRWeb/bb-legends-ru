@@ -70133,7 +70133,7 @@ local pairs = [
     // context: ::Legends.Name
     {
         en = "Legends Mod"
-        ru = "Мод Legends"
+        ru = "Мод Легенды"
     }
     // context: ::Legends.BuildName
     {

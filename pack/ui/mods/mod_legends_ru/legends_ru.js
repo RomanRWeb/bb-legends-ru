@@ -135,6 +135,7 @@
 		'Perks': 'Навыки',
 		'Professions': 'Профессии',
 		'Traits': 'Черты',
+		'Crafting': 'Ремесло',
 		'Fate': 'Судьба',
 		'Lv': 'Ур.',
 		'Name': 'Имя',
@@ -856,7 +857,17 @@
 	var ajustesMSU = {
 		'Disabled': 'Отключено',
 		'Enabled': 'Включено',
+		'Disabled (Cosmetic)': 'Отключено (косметически)',
 		'Enabled (Cosmetic)': 'Включено (косметически)',
+		'Random': 'Случайный выбор',
+		'Male': 'Мужской',
+		'Female': 'Женский',
+		'Level': 'Уровень',
+		'Week in company': 'Недели в отряде',
+		'Training': 'Тренировка',
+		'Perks': 'Навыки',
+		'Professions': 'Профессии',
+		'Traits': 'Черты',
 		'Left': 'Слева',
 		'Middle': 'По центру',
 		'Right': 'Справа',
@@ -873,31 +884,47 @@
 	{
 		try
 		{
-			var valores = _ajuste.data.array;
-			if (!valores || !valores.every(function (_v) { return propio(ajustesMSU, _v); })) return;
-			_ajuste.button.changeButtonText(tr(ajustesMSU, _ajuste.data.value));
+			if (!_ajuste || !_ajuste.button || typeof _ajuste.data.value !== 'string') return;
+			var valor = _ajuste.data.value;
+			if (propio(ajustesMSU, valor)) _ajuste.button.changeButtonText(ajustesMSU[valor]);
 		}
 		catch (e) {}
 	};
-	if (typeof EnumSetting !== 'undefined')
+	var instalarAjustesMSU = function ()
 	{
-		envuelve(EnumSetting.prototype, 'cycle', function () { traduceBotonMSU(this); });
-		envuelve(EnumSetting.prototype, 'updateValue', function () { traduceBotonMSU(this); });
+		if (typeof EnumSetting !== 'undefined')
+		{
+			var pe = EnumSetting.prototype;
+			if (pe.__legendsRuEnum !== true)
+			{
+				pe.__legendsRuEnum = true;
+				envuelve(pe, 'cycle', function () { traduceBotonMSU(this); });
+				envuelve(pe, 'updateValue', function () { traduceBotonMSU(this); });
+			}
+		}
 		if (typeof ModSettingsScreen !== 'undefined')
 		{
-			envuelve(ModSettingsScreen.prototype, 'switchToPage', function ()
+			var pm = ModSettingsScreen.prototype;
+			if (pm.__legendsRuEnumPage !== true)
 			{
-				try
+				pm.__legendsRuEnumPage = true;
+				envuelve(pm, 'switchToPage', function ()
 				{
-					this.mActiveSettings.forEach(function (_ajuste)
+					try
 					{
-						if (_ajuste instanceof EnumSetting) traduceBotonMSU(_ajuste);
-					});
-				}
-				catch (e) {}
-			});
+						this.mActiveSettings.forEach(function (_ajuste)
+						{
+							if (typeof EnumSetting !== 'undefined' && _ajuste instanceof EnumSetting) traduceBotonMSU(_ajuste);
+						});
+					}
+					catch (e) {}
+				});
+			}
 		}
-	}
+	};
+	instalarAjustesMSU();
+	setTimeout(instalarAjustesMSU, 200);
+	setTimeout(instalarAjustesMSU, 1000);
 
 	if (typeof MSUPopup !== 'undefined')
 	{
