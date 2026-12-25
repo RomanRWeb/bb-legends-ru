@@ -282,6 +282,7 @@
 		["Impatient"] = "Нетерпеливый",
 		["Improvised Strike"] = "Импровизированный удар",
 		["In the Zone"] = "В потоке",
+		["Indomitable"] = "Несгибаемая воля",
 		["Infatuate"] = "Обольстить",
 		["Infatuated"] = "Влюблён",
 		["Insect Swarm"] = "Рой насекомых",

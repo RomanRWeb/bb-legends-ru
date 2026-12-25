@@ -1336,6 +1336,9 @@ local function traducirArrayStrings(_arr) {
 }
 if ("Strings" in ::Const) {
     local strings = ::Const.Strings;
+    if (("PerkName" in strings) && typeof strings.PerkName == "table"
+            && ("Indomitable" in strings.PerkName))
+        strings.PerkName.Indomitable = "Несгибаемая воля";
     if (("Terrain" in strings) && typeof strings.Terrain == "array")
         traducirArrayStrings(strings.Terrain);
     if (("TerrainAlternative" in strings) && typeof strings.TerrainAlternative == "array")
@@ -1533,12 +1536,56 @@ mod.hook("scripts/ui/screens/world/modules/topbar/world_screen_topbar_daytime_mo
     }
 });
 
+// Именные доспехи/шлемы собирают имя из префикса и элемента NameList
+// («Grim Splendor»); целиком такая строка в корпусе не встречается.
+local function traducirNombrePartes(_m, _ret) {
+    if (typeof _ret != "string" || _ret == "") return _ret;
+    local t = _ret;
+    if (typeof _m == "table") {
+        if (("NameList" in _m) && typeof _m.NameList == "array") {
+            local nombres = [];
+            foreach (entry in _m.NameList)
+                if (typeof entry == "string" && entry != "") nombres.push(entry);
+            nombres.sort(@(a, b) b.len() - a.len());
+            foreach (entry in nombres) {
+                if (!::std.Str.endswith(t, entry)) continue;
+                local r = tr(entry);
+                if (r != entry) {
+                    t = t.slice(0, t.len() - entry.len()) + r;
+                    break;
+                }
+            }
+        }
+        if (("PrefixList" in _m) && typeof _m.PrefixList == "array") {
+            local prefijos = [];
+            foreach (entry in _m.PrefixList)
+                if (typeof entry == "string" && entry != "") prefijos.push(entry);
+            prefijos.sort(@(a, b) b.len() - a.len());
+            foreach (entry in prefijos) {
+                if (!::std.Str.startswith(t, entry)) continue;
+                local r = tr(entry);
+                if (r != entry) {
+                    t = r + t.slice(entry.len());
+                    break;
+                }
+            }
+        }
+    }
+    if (t != _ret) return t;
+    local r = tr(_ret);
+    if (r != _ret) return r;
+    return t;
+}
+
 // Составные названия и описания слоёной брони/шлемов.
+// Прямые mod.hook на базовые классы: hookTree мог не застать уже
+// зарегистрированные потомки (именные слои загружаются Legends заранее).
 foreach (clase in ["scripts/items/legend_armor/legend_armor", "scripts/items/legend_helmets/legend_helmet"])
-    mod.hookTree(clase, function (q) {
+    mod.hook(clase, function (q) {
         q.makeName = @(__original) function () {
             local ret = __original();
             if (typeof ret == "string") {
+                ret = traducirNombrePartes(this.m, ret);
                 ret = ::std.Str.replace(ret, " on ", " поверх ");
                 ret = ::std.Str.replace(ret, "(Runed)", "(с рунами)");
             }
@@ -1546,7 +1593,7 @@ foreach (clase in ["scripts/items/legend_armor/legend_armor", "scripts/items/leg
         }
     });
 foreach (clase in ["scripts/items/legend_armor/legend_armor_upgrade", "scripts/items/legend_helmets/legend_helmet_upgrade"])
-    mod.hookTree(clase, function (q) {
+    mod.hook(clase, function (q) {
         q.getArmorDescription = @(__original) function () {
             return tr(__original());
         }
@@ -1631,51 +1678,62 @@ if (("JimmysTooltips" in ::Legends) && ("modTacticalTooltip" in ::Legends.Jimmys
     };
 }
 
-// Именные доспехи/шлемы собирают имя из префикса и элемента NameList
-// («Grim Splendor»); целиком такая строка в корпусе не встречается.
-local function traducirNombrePartes(_m, _ret) {
-    if (typeof _ret != "string" || _ret == "") return _ret;
-    local t = _ret;
-    if (typeof _m == "table") {
-        if (("NameList" in _m) && typeof _m.NameList == "array") {
-            local nombres = [];
-            foreach (entry in _m.NameList)
-                if (typeof entry == "string" && entry != "") nombres.push(entry);
-            nombres.sort(@(a, b) b.len() - a.len());
-            foreach (entry in nombres) {
-                if (!::std.Str.endswith(t, entry)) continue;
-                local r = tr(entry);
-                if (r != entry) {
-                    t = t.slice(0, t.len() - entry.len()) + r;
-                    break;
-                }
-            }
-        }
-        if (("PrefixList" in _m) && typeof _m.PrefixList == "array") {
-            local prefijos = [];
-            foreach (entry in _m.PrefixList)
-                if (typeof entry == "string" && entry != "") prefijos.push(entry);
-            prefijos.sort(@(a, b) b.len() - a.len());
-            foreach (entry in prefijos) {
-                if (!::std.Str.startswith(t, entry)) continue;
-                local r = tr(entry);
-                if (r != entry) {
-                    t = r + t.slice(entry.len());
-                    break;
-                }
-            }
-        }
-    }
-    if (t != _ret) return t;
-    local r = tr(_ret);
-    if (r != _ret) return r;
-    return t;
-}
-mod.hookTree("scripts/items/item", function (q) {
+mod.hook("scripts/items/item", function (q) {
     q.getName = @(__original) function () {
         local ret = __original();
         if (typeof ret == "string" && typeof this.m == "table" && ("NameList" in this.m))
             return traducirNombrePartes(this.m, ret);
+        return ret;
+    };
+});
+// Квестовые предметы в описаниях контрактов (выделены синим) берутся из
+// массивов StolenItemNames/Items и попадают в шаблон через format(), минуя
+// Rosetta. Переводим сами массивы до выбора предмета, а для старых сейвов
+// заменяем уже сохранённое английское имя в описании и флаге контракта.
+local function traducirFlagYDescripcionDeContrato(_m, _flag) {
+    if (typeof _m != "table" || !("Flags" in _m) || _m.Flags == null) return;
+    try {
+        if (!_m.Flags.has(_flag)) return;
+        local valor = _m.Flags.get(_flag);
+        if (typeof valor != "string" || valor == "") return;
+        local ru = tr(valor);
+        if (ru == valor) return;
+        _m.Flags.set(_flag, ru);
+        if (("Description" in _m) && typeof _m.Description == "string" && _m.Description != "") {
+            local cambiado = ::std.Str.replace(_m.Description, valor, ru);
+            if (cambiado != _m.Description) _m.Description = cambiado;
+        }
+    } catch (e) {}
+}
+mod.hook("scripts/contracts/contracts/return_item_contract", function (q) {
+    q.create = @(__original) function () {
+        __original();
+        if (typeof this.m == "table" && ("StolenItemNames" in this.m))
+            traducirArrayStrings(this.m.StolenItemNames);
+    };
+    q.getDescription = @(__original) function () {
+        traducirFlagYDescripcionDeContrato(this.m, "Item");
+        return __original();
+    };
+    q.onDeserialize = @(__original) function (_in) {
+        local ret = __original(_in);
+        traducirFlagYDescripcionDeContrato(this.m, "Item");
+        return ret;
+    };
+});
+mod.hook("scripts/contracts/contracts/obtain_item_contract", function (q) {
+    q.create = @(__original) function () {
+        __original();
+        if (typeof this.m == "table" && ("Items" in this.m))
+            traducirArrayStrings(this.m.Items);
+    };
+    q.getDescription = @(__original) function () {
+        traducirFlagYDescripcionDeContrato(this.m, "ItemName");
+        return __original();
+    };
+    q.onDeserialize = @(__original) function (_in) {
+        local ret = __original(_in);
+        traducirFlagYDescripcionDeContrato(this.m, "ItemName");
         return ret;
     };
 });
