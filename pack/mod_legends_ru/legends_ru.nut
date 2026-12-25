@@ -984,6 +984,8 @@ local TOOLTIPS_MSU = {
 local function traducirTextoMSU(_s) {
     if (typeof _s != "string" || _s == "") return _s;
     if (_s in TOOLTIPS_MSU) return TOOLTIPS_MSU[_s];
+    local limpio = recortaBordes(_s);
+    if (limpio in TOOLTIPS_MSU) return TOOLTIPS_MSU[limpio];
     return trUI(_s);
 }
 local function traducirTooltipResultado(orig) {

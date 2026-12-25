@@ -26,7 +26,11 @@
 		'Stats': 'Характеристики'
 	};
 
+	var propio = function (_obj, _clave) { return Object.prototype.hasOwnProperty.call(_obj, _clave); };
+
 	// Подсказки MSU к кнопкам футера и окна привязки клавиш (BasicTooltip).
+	// Строки приходят из Squirrel и рисуются TooltipModule через XBBCODE;
+	// переводим их перед разбором разметки, с запасом по пробелам/тегам.
 	var TOOLTIPS_MSU = {
 		'Cancel': 'Отмена',
 		"Don't save changes.": 'Не сохранять изменения.',
@@ -45,38 +49,97 @@
 		'Delete': 'Удалить',
 		'Delete this keybind.': 'Удалить эту привязку клавиши.'
 	};
+	var traducirTextoMSU = function (_s)
+	{
+		if (typeof _s !== 'string' || _s === '') return _s;
+		if (propio(TOOLTIPS_MSU, _s)) return TOOLTIPS_MSU[_s];
+		var limpio = _s.replace(/^\s+|\s+$/g, '');
+		if (limpio !== _s && propio(TOOLTIPS_MSU, limpio)) return TOOLTIPS_MSU[limpio];
+		var sinTags = _s.replace(/<[^>]*>/g, '').replace(/^\s+|\s+$/g, '');
+		if (sinTags !== _s && propio(TOOLTIPS_MSU, sinTags)) return TOOLTIPS_MSU[sinTags];
+		return _s;
+	};
 	var instalarTooltipsMSU = function ()
 	{
 		if (typeof TooltipModule === 'undefined' || !TooltipModule.prototype) return;
 		var proto = TooltipModule.prototype;
-		if (typeof proto.buildFromData !== 'function' || proto.buildFromData.__legendsRuTooltipsMSU === true) return;
-		var original = proto.buildFromData;
+		var envuelveMetodo = function (_nombre)
+		{
+			if (typeof proto[_nombre] !== 'function' || proto[_nombre].__legendsRuMSU === true) return;
+			var original = proto[_nombre];
+			var envuelta = function (_parent, _data)
+			{
+				try
+				{
+					if (_data && typeof _data === 'object' && typeof _data.text === 'string')
+					{
+						var t = traducirTextoMSU(_data.text);
+						if (t !== _data.text) _data.text = t;
+					}
+				}
+				catch (e) {}
+				return original.apply(this, arguments);
+			};
+			envuelta.__legendsRuMSU = true;
+			proto[_nombre] = envuelta;
+		};
+		envuelveMetodo('addHeaderTitleDiv');
+		envuelveMetodo('addHeaderDescriptionDiv');
+		if (typeof proto.buildFromData === 'function' && proto.buildFromData.__legendsRuMSU !== true)
+		{
+			var original = proto.buildFromData;
+			var envuelta = function (_data)
+			{
+				try
+				{
+					if (jQuery.isArray(_data))
+					{
+						for (var i = 0; i < _data.length; i++)
+						{
+							var e = _data[i];
+							if (e && typeof e === 'object' && typeof e.text === 'string')
+							{
+								var t = traducirTextoMSU(e.text);
+								if (t !== e.text) e.text = t;
+							}
+						}
+					}
+				}
+				catch (e) {}
+				return original.apply(this, arguments);
+			};
+			envuelta.__legendsRuMSU = true;
+			proto.buildFromData = envuelta;
+		}
+	};
+	var instalarXBBCODEMSU = function ()
+	{
+		if (typeof XBBCODE === 'undefined' || !XBBCODE || typeof XBBCODE.process !== 'function' || XBBCODE.process.__legendsRuMSU === true) return;
+		var original = XBBCODE.process;
 		var envuelta = function (_data)
 		{
 			try
 			{
-				if (Object.prototype.toString.call(_data) === '[object Array]')
+				if (_data && typeof _data === 'object' && typeof _data.text === 'string')
 				{
-					for (var i = 0; i < _data.length; i++)
-					{
-						var e = _data[i];
-						if (e && typeof e === 'object' && typeof e.text === 'string' && propio(TOOLTIPS_MSU, e.text))
-							e.text = TOOLTIPS_MSU[e.text];
-					}
+					var t = traducirTextoMSU(_data.text);
+					if (t !== _data.text) _data.text = t;
 				}
 			}
 			catch (e) {}
 			return original.apply(this, arguments);
 		};
-		envuelta.__legendsRuTooltipsMSU = true;
-		proto.buildFromData = envuelta;
+		envuelta.__legendsRuMSU = true;
+		XBBCODE.process = envuelta;
 	};
 	instalarTooltipsMSU();
+	instalarXBBCODEMSU();
 	setTimeout(instalarTooltipsMSU, 200);
 	setTimeout(instalarTooltipsMSU, 1000);
 	setTimeout(instalarTooltipsMSU, 2500);
-
-	var propio = function (_obj, _clave) { return Object.prototype.hasOwnProperty.call(_obj, _clave); };
+	setTimeout(instalarXBBCODEMSU, 200);
+	setTimeout(instalarXBBCODEMSU, 1000);
+	setTimeout(instalarXBBCODEMSU, 2500);
 
 	var traduceArbol = function (_raiz)
 	{
