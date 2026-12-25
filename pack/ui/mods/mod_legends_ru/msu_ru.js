@@ -166,6 +166,29 @@
 		envueltaHtml.__legendsRuTooltipMSU = true;
 		$.fn.html = envueltaHtml;
 	};
+	var arreglaTooltipDOM = function ()
+	{
+		try
+		{
+			var raiz = document.querySelector('.tooltip-module');
+			if (!raiz) return;
+			var nodos = raiz.querySelectorAll('*');
+			for (var i = 0; i < nodos.length; i++)
+			{
+				var el = nodos[i];
+				if (el.children && el.children.length > 0) continue;
+				var texto = el.textContent !== undefined ? el.textContent : el.innerText;
+				if (typeof texto !== 'string' || texto === '') continue;
+				var t = traducirTextoMSU(texto);
+				if (t !== texto)
+				{
+					if (el.textContent !== undefined) el.textContent = t;
+					else el.innerText = t;
+				}
+			}
+		}
+		catch (e) {}
+	};
 	instalarTooltipsMSU();
 	instalarXBBCODEMSU();
 	instalarHtmlTooltipMSU();
@@ -176,6 +199,17 @@
 	setTimeout(instalarXBBCODEMSU, 1000);
 	setTimeout(instalarXBBCODEMSU, 2500);
 	setTimeout(instalarHtmlTooltipMSU, 1000);
+	setInterval(arreglaTooltipDOM, 100);
+	try
+	{
+		document.addEventListener('mouseover', function ()
+		{
+			setTimeout(arreglaTooltipDOM, 0);
+			setTimeout(arreglaTooltipDOM, 200);
+			setTimeout(arreglaTooltipDOM, 450);
+		}, true);
+	}
+	catch (e) {}
 
 	var traduceArbol = function (_raiz)
 	{
