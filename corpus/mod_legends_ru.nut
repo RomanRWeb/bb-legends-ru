@@ -44255,6 +44255,11 @@ local pairs = [
         ru = "[img]gfx/ui/events/event_30.png[/img]{%employer% нигде не найти. К тебе подходит один из его стражников.%SPEECH_ON%Если ищешь моего хозяина, лучше брось. Половина города разрушена, а он снаружи пытается всё починить.%SPEECH_OFF%Ты спрашиваешь о своей плате. Мужчина разражается грустным, грубым смехом.%SPEECH_ON%Плате? Прости, торгаш мечами. Он платил тебе не за то, чтобы ты провалился. И эти деньги всё равно пойдут обратно в город.%SPEECH_OFF% | Ты обыскиваешь выжженные пустоши %townname% в поисках %employer%. Ты находишь его вытаскивающим обугленные тела из тлеющих развалин, когда-то бывших домом. Бросив обгоревший труп к своим ногам, он едва не прожигает в тебе дыру взглядом.%SPEECH_ON%Чего тебе, наёмник? Надеюсь, не платы, потому что вот это — не то, зачем я тебе платил.%SPEECH_OFF% | %employer% стоит, уставившись в окно. Весь горизонт объят пламенем, словно над этим миром садятся два солнца. Он качает головой, увидев тебя.%SPEECH_ON%Какого чёрта ты здесь делаешь? Мы разве договаривались платить тебе за то, чтобы город превратился в пепел? Не думаю, наёмник. Убирайся отсюда.%SPEECH_OFF%}"
     }
     // FILE: mod_legends\hooks\contracts\contracts\deliver_item_contract.nut
+    // context: deliver_item_contract (базовое имя контракта из data_001/data_014)
+    {
+        en = "Armed Courier"
+        ru = "Вооружённый гонец"
+    }
     // context: deliver_item_contract.o.create.m.DescriptionTemplates
     {
         en = "A valuable cargo requires express, armed delivery. Discretion preferred."
@@ -67506,7 +67511,7 @@ local pairs = [
     {
         mode = "pattern"
         en = "Contract Category: [color=%positive%]<category:str>[/color]"
-        ru = "Категория контракта: [color=%positive%]<category>[/color]"
+        ru = "Категория контракта: [color=%positive%]<category:t>[/color]"
     }
     // context: tooltip_events.o.general_queryUIElementTooltipData.ret.text
     {

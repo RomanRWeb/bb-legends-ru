@@ -1743,3 +1743,204 @@ mod.hookTree("scripts/items/weapons/weapon", function (q) {
         return ret;
     };
 });
+
+// В Rosetta 0.6.0 ключ шаблона вычисляется до удаления цветовых тегов:
+// правила вида "[color=%positive%]+<bonus:int>[/color] Melee Skill" попадают
+// в корзину "[color=" и никогда не находятся. Вдобавок правила-заглушки
+// (например, "[color=%positive%]+1[/color] <apotheosis_icons:str>" с той же
+// русской строкой) индексируются по "+1"/"-50%" и перехватывают обычные
+// строки вроде "+1 Health", возвращая их без перевода. Исправляем ключи
+// реальных правил и убираем заглушки из непустых корзин; заглушка "<range:str>"
+// в корзине "" остаётся страховкой для неизменяемых строк с иконками.
+local PALABRAS_VACIAS_ROSETTA = {};
+foreach (p in split("a the of in at to as is be are do has have having not and or it it's its this that he she his her him ah eh , .", " "))
+    if (p != "") PALABRAS_VACIAS_ROSETTA[p] <- true;
+
+local function quitarEtiquetasPatron(_s) {
+    local out = "", i = 0, n = _s.len();
+    while (i < n) {
+        local a = _s.find("[", i);
+        if (a == null) { out += _s.slice(i); break; }
+        local b = _s.find("]", a + 1);
+        if (b == null) { out += _s.slice(i); break; }
+        out += _s.slice(i, a) + " ";
+        i = b + 1;
+    }
+    return out;
+}
+
+local function primeraPalabraClave(_texto) {
+    foreach (tok in split(_texto, " \t\r\n")) {
+        if (tok == "") continue;
+        local ini = -1, fin = -1;
+        for (local i = 0; i < tok.len(); i++) {
+            local c = tok[i];
+            if ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z')) {
+                if (ini < 0) ini = i;
+                fin = i + 1;
+            }
+        }
+        if (ini < 0) continue;
+        local w = tok.slice(ini, fin).tolower();
+        if (w in PALABRAS_VACIAS_ROSETTA) continue;
+        return w;
+    }
+    return "";
+}
+
+local function quitarCapturasPatron(_s) {
+    local out = "", i = 0, n = _s.len();
+    while (i < n) {
+        local a = _s.find("<", i);
+        if (a == null) { out += _s.slice(i); break; }
+        local b = _s.find(">", a + 1);
+        if (b == null) { out += _s.slice(i); break; }
+        local dentro = _s.slice(a + 1, b);
+        if (dentro.find(":") != null) {
+            out += _s.slice(i, a);
+            i = b + 1;
+        } else {
+            out += _s.slice(i, a + 1);
+            i = a + 1;
+        }
+    }
+    return out;
+}
+
+local function claveCorregidaPatron(_pat) {
+    local s = quitarCapturasPatron(quitarEtiquetasPatron(_pat));
+    return primeraPalabraClave(s);
+}
+
+local function normalizarCapturasPatron(_s) {
+    local ret = "", i = 0, n = _s.len();
+    while (i < n) {
+        local a = _s.find("<", i);
+        if (a == null) { ret += _s.slice(i); break; }
+        local b = _s.find(">", a + 1);
+        if (b == null) { ret += _s.slice(i); break; }
+        ret += _s.slice(i, a);
+        local dentro = _s.slice(a + 1, b);
+        local dospuntos = dentro.find(":");
+        ret += "<" + (dospuntos == null ? dentro : dentro.slice(0, dospuntos)) + ">";
+        i = b + 1;
+    }
+    return ret;
+}
+
+// Правило-заглушка: шаблон и русская замена совпадают с точностью до имён
+// захватов и типов (ru только вставляет захваты без флагов перевода).
+local function esReglaIdentidad(_regla) {
+    if (typeof _regla != "table" || !("en" in _regla) || !("ru" in _regla)) return false;
+    if ("plural" in _regla || "use" in _regla || "split" in _regla) return false;
+    if (typeof _regla.en != "string" || typeof _regla.ru != "array") return false;
+    local ru = "";
+    foreach (p in _regla.ru) {
+        if (typeof p == "string") {
+            ru += p;
+        } else if (typeof p == "table" && ("name" in p)) {
+            if (("flags" in p) && p.flags != null) return false;
+            ru += "<" + p.name + ">";
+        } else {
+            return false;
+        }
+    }
+    return normalizarCapturasPatron(_regla.en) == ru;
+}
+
+local function repararReglasRosetta() {
+    if (!("Rosetta" in getroottable()) || !("maps" in ::Rosetta) || typeof ::Rosetta.maps != "table") return;
+    if (!("ru" in ::Rosetta.maps)) return;
+    local mapa = ::Rosetta.maps.ru;
+    if (typeof mapa != "table" || !("rules" in mapa) || typeof mapa.rules != "table") return;
+    local reglas = mapa.rules;
+    local claves = [];
+    foreach (k, _v in reglas) claves.push(k);
+    local clavesRaras = {};
+    foreach (k in claves) {
+        if (typeof k != "string") continue;
+        if (k.find("[") != null || k.find("=") != null) clavesRaras[k] <- true;
+    }
+    local movimientos = [];
+    foreach (k in claves) {
+        if (typeof k != "string" || k == "" || !(k in reglas)) continue;
+        local lista = reglas[k];
+        if (typeof lista != "array") continue;
+        local nueva = [];
+        foreach (regla in lista) {
+            if (typeof regla != "table" || !("en" in regla)) {
+                nueva.push(regla);
+                continue;
+            }
+            local identidad = false;
+            try { identidad = esReglaIdentidad(regla); } catch (e) {}
+            if (identidad) continue;
+            if (k in clavesRaras) {
+                local nk = "";
+                try { nk = claveCorregidaPatron(regla.en); } catch (e) {}
+                if (nk != "") {
+                    movimientos.push([regla, nk]);
+                    continue;
+                }
+            }
+            nueva.push(regla);
+        }
+        reglas[k] = nueva;
+    }
+    foreach (mov in movimientos) {
+        local regla = mov[0], nk = mov[1];
+        if (!(nk in reglas) || typeof reglas[nk] != "array") reglas[nk] <- [];
+        reglas[nk].push(regla);
+    }
+}
+try { repararReglasRosetta(); } catch (e) {}
+
+// Совместимость с Sellswords Updated: её хуки ищут экранные кнопки по
+// английскому тексту (getOptionInEventScreen), но в data_014 базовые
+// контракты уже переведены ZoG, поэтому поиск возвращает null, а хук падает
+// на установке getResult ещё в createScreens. Из-за этого, например, у
+// deliver_item_contract не успевают задаться имя и описание. Добавляем
+// резервные варианты: перевод из корпуса и русские тексты базовой игры.
+::LegendsRu.InstalarCompatSSU <- function () {
+    if (!("SSU" in getroottable())) return;
+    if (!("HookHelper" in ::SSU) || typeof ::SSU.HookHelper != "table") return;
+    if (!("getOptionInEventScreen" in ::SSU.HookHelper)
+            || typeof ::SSU.HookHelper.getOptionInEventScreen != "function") return;
+    if (("_ruCompat" in ::SSU.HookHelper) && ::SSU.HookHelper._ruCompat) return;
+
+    local original = ::SSU.HookHelper.getOptionInEventScreen;
+    local alias = {
+        ["If you want it, come and take it!"] = "Если он так тебе нужен - подойди и возьми!",
+        ["Crowns well deserved."] = "Заслуженная награда.",
+        ["To arms!"] = "К оружию!",
+        ["Useful knowledge to have."] = "И учёность бывает полезна.",
+        ["Damnit!"] = "Проклятье!",
+        ["An unexpected twist!"] = "Вот это поворот!",
+        ["Let's get moving!"] = "Выдвигаемся!",
+        ["After them!"] = "За ними!",
+        ["Charge!"] = "В атаку!",
+        ["Get them!"] = "Взять их!",
+        ["Damn it!"] = "Проклятье!",
+        ["Let's end this!"] = "Покончим с этим!"
+    };
+    ::SSU.HookHelper.getOptionInEventScreen = function (_text, _screen) {
+        local ret = original.call(this, _text, _screen);
+        if (ret != null) return ret;
+        if (typeof _text != "string" || typeof _screen != "table"
+                || !("Options" in _screen) || typeof _screen.Options != "array")
+            return ret;
+        local variantes = [];
+        try {
+            local trad = tr(_text);
+            if (trad != _text) variantes.push(trad);
+        } catch (e) {}
+        if (_text in alias) variantes.push(alias[_text]);
+        foreach (v in variantes)
+            foreach (option in _screen.Options)
+                if (typeof option == "table" && "Text" in option
+                        && typeof option.Text == "string" && option.Text == v)
+                    return option;
+        return ret;
+    };
+    ::SSU.HookHelper._ruCompat <- true;
+};

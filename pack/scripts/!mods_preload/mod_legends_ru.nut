@@ -24,10 +24,13 @@ mod.queue(">mod_legends", ">mod_rosetta", function () {
     ::include("mod_legends_ru/legends_ru");
 });
 
-// Поверх позднего (Late) враппера Rosetta: склейка половин шаблонов и
-// перевод значений %vars%. Регистрируется до построения очередей Modern Hooks.
+// Поверх позднего (Late) враппера Rosetta: склейка половин шаблонов,
+// перевод значений %vars% и совместимость с SSU (если он установлен).
+// Регистрируется до построения очередей Modern Hooks.
 mod.queue(">mod_legends", ">mod_rosetta", function () {
     if (!::Hooks.hasMod("mod_legends")) return;
     if (("LegendsRu" in getroottable()) && ("InstalarPuenteTexto" in ::LegendsRu))
         ::LegendsRu.InstalarPuenteTexto();
+    if (("LegendsRu" in getroottable()) && ("InstalarCompatSSU" in ::LegendsRu))
+        ::LegendsRu.InstalarCompatSSU();
 }, ::Hooks.QueueBucket.VeryLate);
