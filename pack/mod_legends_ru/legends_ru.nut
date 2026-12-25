@@ -637,6 +637,56 @@ if (typeof tooltipOriginal == "function") {
     };
 }
 
+// Подсказки загрузочного экрана и экрана советов из лагеря хранятся в
+// ::Const.TipOfTheDay и читаются напрямую, минуя Rosetta (встречный экран
+// склеивает их в одну строку), поэтому переводим сами строки массива.
+if (("Const" in getroottable()) && ("TipOfTheDay" in ::Const) && typeof ::Const.TipOfTheDay == "array") {
+    local tips = ::Const.TipOfTheDay;
+    for (local i = 0; i < tips.len(); i++) {
+        if (typeof tips[i] != "string") continue;
+        local t = trTexto(tips[i]);
+        if (t != tips[i]) tips[i] = t;
+    }
+}
+
+// Строки экранов встреч (camp encounter) также собираются в Squirrel и
+// приходят в UI через getUI...; в отличие от events, Rosetta их не хукает.
+mod.hook("scripts/encounters/encounter", function (q) {
+    q.getUITitle = @(__original) function () {
+        local ret = __original();
+        return typeof ret == "string" ? trTexto(ret) : ret;
+    };
+    q.getUIButtons = @(__original) function () {
+        local ret = __original();
+        if (typeof ret == "array")
+            foreach (b in ret)
+                if (typeof b == "table" && "text" in b && typeof b.text == "string")
+                    b.text = trTexto(b.text);
+        return ret;
+    };
+    q.getUIContent = @(__original) function () {
+        local ret = __original();
+        if (typeof ret == "array")
+            foreach (b in ret)
+                if (typeof b == "table" && "text" in b && typeof b.text == "string")
+                    b.text = trTexto(b.text);
+        return ret;
+    };
+    q.getUIList = @(__original) function () {
+        local ret = __original();
+        if (typeof ret == "array")
+            foreach (l in ret)
+                if (typeof l == "table") {
+                    if ("title" in l && typeof l.title == "string") l.title = trTexto(l.title);
+                    if ("items" in l && typeof l.items == "array")
+                        foreach (it in l.items)
+                            if (typeof it == "table" && "text" in it && typeof it.text == "string")
+                                it.text = trTexto(it.text);
+                }
+        return ret;
+    };
+});
+
 // Имена, которые Legends генерирует из Const через convertToDisplayName.
 local function traducirDefs(_tabla) {
     if (typeof _tabla != "table" && typeof _tabla != "array") return;
@@ -903,13 +953,38 @@ mod.hook("scripts/skills/backgrounds/character_background", function (q) {
 
 // Точечные хуки Legends на tooltip_events: ветки, переписанные целиком,
 // не попадают под общий враппер Rosetta.
+// MSU-подсказки (тултипы кнопок экрана настроек) не входят в корпус Legends,
+// поэтому переводим их отдельным словарём.
+local TOOLTIPS_MSU = {
+    "Cancel": "Отмена",
+    "Don't save changes.": "Не сохранять изменения.",
+    "Reset": "Сбросить",
+    "Resets all settings on this page.": "Сбрасывает все настройки на этой странице.",
+    "Apply": "Применить",
+    "Save all changes from every page without closing the screen.": "Сохраняет все изменения со всех страниц, не закрывая экран.",
+    "Save all changes": "Сохранить все изменения",
+    "Save all changes from every page and close the screen.": "Сохраняет все изменения со всех страниц и закрывает экран.",
+    "Add": "Добавить",
+    "Add another keybind.": "Добавить ещё одну привязку клавиши.",
+    "Save": "Сохранить",
+    "Save changes.": "Сохранить изменения.",
+    "Modify": "Изменить",
+    "Modify this keybind.": "Изменить эту привязку клавиши.",
+    "Delete": "Удалить",
+    "Delete this keybind.": "Удалить эту привязку клавиши."
+};
+local function traducirTextoMSU(_s) {
+    if (typeof _s != "string" || _s == "") return _s;
+    if (_s in TOOLTIPS_MSU) return TOOLTIPS_MSU[_s];
+    return trUI(_s);
+}
 local function traducirTooltipResultado(orig) {
     return function (...) {
         vargv.insert(0, this);
         local res = orig.acall(vargv);
         if (typeof res == "array")
             foreach (e in res)
-                if (typeof e == "table" && "text" in e && typeof e.text == "string") e.text = trUI(e.text);
+                if (typeof e == "table" && "text" in e && typeof e.text == "string") e.text = traducirTextoMSU(e.text);
         return res;
     };
 }
@@ -957,6 +1032,8 @@ local function traducirTooltipResultado(orig) {
     });
     envuelve(o, "onQueryUIElementTooltipData", traducirTooltipResultado);
     envuelve(o, "onQueryFollowerTooltipData", traducirTooltipResultado);
+    if ("onQueryMSUTooltipData" in o)
+        envuelve(o, "onQueryMSUTooltipData", traducirTooltipResultado);
     envuelve(o, "onQuerySkillTooltipData", @(orig) function (_entityId, _skillId) {
         local r = orig.call(this, _entityId, _skillId);
         if (typeof r == "array" && r.len() > 0 && typeof r[0] == "table"

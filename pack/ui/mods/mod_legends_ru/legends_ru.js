@@ -681,6 +681,7 @@
 				{
 					var ret = original.apply(this, arguments);
 					try { traduceVista(this); } catch (e) {}
+					try { if (this.mDayTimeText && typeof conectaObservadorDia === 'function') conectaObservadorDia(); } catch (e) {}
 					try
 					{
 						if (this.mCurrentPopupDialog) { retoca(this.mCurrentPopupDialog, '*', D); retocaVariables(this.mCurrentPopupDialog); }
@@ -877,17 +878,46 @@
 		if (typeof _html !== 'string') return _html;
 		return _html.replace(/^(\s*)Day /, '$1День ');
 	};
+	var refrescaNodoDia = function (_nodo)
+	{
+		try
+		{
+			var e = $(_nodo), html = e.html(), nuevo = arreglaDiaHtml(html);
+			if (nuevo !== html) e.html(nuevo);
+		}
+		catch (e) {}
+	};
 	var refrescaDia = function ()
 	{
 		try
 		{
-			$('.topbar-daytime-module .text').each(function ()
-			{
-				var e = $(this), html = e.html(), nuevo = arreglaDiaHtml(html);
-				if (nuevo !== html) e.html(nuevo);
-			});
+			$('.topbar-daytime-module .text').each(function () { refrescaNodoDia(this); });
 		}
 		catch (e) {}
+	};
+	// Слушатель datasource мог привязаться к оригинальному onTimeInformation
+	// до загрузки LateJS. Поэтому следим за самим узлом: MutationObserver
+	// срабатывает до отрисовки кадра и заменяет «Day» на «День» без мигания и
+	// без гонки с интервалом.
+	var observadorDia = null, nodoDia = null;
+	var conectaObservadorDia = function ()
+	{
+		if (nodoDia && document.documentElement && document.documentElement.contains(nodoDia)) return;
+		var nodo = null;
+		try { nodo = document.querySelector('.topbar-daytime-module .text'); } catch (e) {}
+		if (!nodo) { nodoDia = null; return; }
+		nodoDia = nodo;
+		refrescaNodoDia(nodo);
+		if (observadorDia) { try { observadorDia.disconnect(); } catch (e) {} observadorDia = null; }
+		if (typeof MutationObserver !== 'undefined')
+		{
+			try
+			{
+				observadorDia = new MutationObserver(function () { refrescaNodoDia(nodo); });
+				observadorDia.observe(nodo, { childList: true, characterData: true, subtree: true });
+			}
+			catch (e) { observadorDia = null; }
+		}
 	};
 	var instalarDia = function ()
 	{
@@ -916,13 +946,14 @@
 				proto.onTimeInformation = envueltaDia;
 			}
 		}
-		refrescaDia();
+		conectaObservadorDia();
 	};
 	instalarDia();
 	setTimeout(instalarDia, 200);
 	setTimeout(instalarDia, 1000);
 	setTimeout(instalarDia, 2500);
-	setInterval(refrescaDia, 300);
+	setInterval(conectaObservadorDia, 250);
+	if (typeof MutationObserver === 'undefined') setInterval(refrescaDia, 500);
 
 	// Подзаголовок списка павших («N men have fallen...») ставится уже после
 	// отрисовки, поэтому переводим его в loadFromData вместе с экраном.
