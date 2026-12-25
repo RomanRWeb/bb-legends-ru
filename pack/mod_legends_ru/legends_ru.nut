@@ -1848,6 +1848,22 @@ local function esReglaIdentidad(_regla) {
     return normalizarCapturasPatron(_regla.en) == ru;
 }
 
+local function especificidadPatron(_s) {
+    local n = 0, i = 0, largo = _s.len();
+    while (i < largo) {
+        if (_s[i] == '<') {
+            local b = _s.find(">", i + 1);
+            if (b != null && _s.slice(i, b + 1).find(":") != null) {
+                i = b + 1;
+                continue;
+            }
+        }
+        n++;
+        i++;
+    }
+    return n;
+}
+
 local function repararReglasRosetta() {
     if (!("Rosetta" in getroottable()) || !("maps" in ::Rosetta) || typeof ::Rosetta.maps != "table") return;
     if (!("ru" in ::Rosetta.maps)) return;
@@ -1862,6 +1878,7 @@ local function repararReglasRosetta() {
         if (k.find("[") != null || k.find("=") != null) clavesRaras[k] <- true;
     }
     local movimientos = [];
+    local indice = 0;
     foreach (k in claves) {
         if (typeof k != "string" || k == "" || !(k in reglas)) continue;
         local lista = reglas[k];
@@ -1879,7 +1896,8 @@ local function repararReglasRosetta() {
                 local nk = "";
                 try { nk = claveCorregidaPatron(regla.en); } catch (e) {}
                 if (nk != "") {
-                    movimientos.push([regla, nk]);
+                    movimientos.push([regla, nk, indice]);
+                    indice++;
                     continue;
                 }
             }
@@ -1887,6 +1905,16 @@ local function repararReglasRosetta() {
         }
         reglas[k] = nueva;
     }
+    // В одной корзине могут оказаться и общие шаблоны с широким захватом
+    // (иконки), и точные строки вроде «... Melee Damage dealt». Сначала
+    // пробуем более конкретные шаблоны, при равенстве — исходный порядок.
+    local function compararMovimientos(a, b) {
+        local da = especificidadPatron(a[0].en);
+        local db = especificidadPatron(b[0].en);
+        if (da != db) return db - da;
+        return a[2] - b[2];
+    }
+    movimientos.sort(compararMovimientos);
     foreach (mov in movimientos) {
         local regla = mov[0], nk = mov[1];
         if (!(nk in reglas) || typeof reglas[nk] != "array") reglas[nk] <- [];
