@@ -1788,16 +1788,47 @@ local function traducirCategoriasArma(_c) {
     }
     return unido + ", " + MANOS_ARMA[clave][genero];
 }
+// Подписи особых эффектов именного оружия (EffectTooltip.Text) собираются
+// конкатенацией с числом и диапазоном, поэтому готовые пары корпуса для
+// хвоста строки целиком не срабатывают. Переводим фразы до подстановки цветов.
+local EFECTOS_ARMA = [
+    ["[color=%skill%]Song of Life[/color] recovers ", "[color=%skill%]Песнь жизни[/color] восстанавливает "],
+    ["[color=%skill%]War Chant[/color] recovers ", "[color=%skill%]Боевая песнь[/color] восстанавливает "],
+    ["[color=%positive%]100%[/color] chance to Daze a target on a hit to the head", "[color=%positive%]100%[/color] шанс выбить дух у цели при попадании в голову"],
+    ["%[/color] to apply Bleeding to the Target on Hit", "%[/color] к шансу наложить 'Кровотечение' на цель при попадании"],
+    ["%[/color] to apply Parried to the Target on Hit", "%[/color] к шансу наложить состояние 'Парирована' на цель при попадании"],
+    ["%[/color] Stagger Chance", "%[/color] к шансу пошатнуть"],
+    ["%[/color] Stun Chance", "%[/color] к шансу оглушения"],
+    ["%[/color] Damage to Head", "%[/color] к урону по голове"],
+    ["%[/color] Initiative", "%[/color] к инициативе"],
+    ["%[/color] Lowered Injury Threshold", "%[/color] к снижению порога нанесения травм"],
+    ["[/color] Block in melee", "[/color] к блоку в ближнем бою"],
+    ["[/color] Block", "[/color] Блок"],
+    ["[/color] Hitpoints", "[/color] ОЗ"],
+    ["[/color] Fatigue", "[/color] выносливости"]
+];
+local function traducirEfectoArma(_s) {
+    if (typeof _s != "string" || _s == "") return _s;
+    local ret = _s;
+    foreach (par in EFECTOS_ARMA)
+        ret = ::std.Str.replace(ret, par[0], par[1]);
+    return ret;
+}
 mod.hookTree("scripts/items/weapons/weapon", function (q) {
     q.getTooltip = @(__original) function () {
         local ret = __original();
         local c = this.m.Categories;
-        if (typeof c == "string" && c != "" && typeof ret == "array")
-            foreach (fila in ret)
-                if (typeof fila == "table" && "text" in fila && fila.text == c) {
+        if (typeof ret == "array")
+            foreach (fila in ret) {
+                if (typeof fila != "table" || !("text" in fila) || typeof fila.text != "string")
+                    continue;
+                if (typeof c == "string" && c != "" && fila.text == c) {
                     local ru = traducirCategoriasArma(c);
                     if (ru != null) fila.text = ru;
+                } else {
+                    fila.text = traducirEfectoArma(fila.text);
                 }
+            }
         return ret;
     };
 });
