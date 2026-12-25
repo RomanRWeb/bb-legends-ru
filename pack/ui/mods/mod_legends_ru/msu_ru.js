@@ -132,14 +132,50 @@
 		envuelta.__legendsRuMSU = true;
 		XBBCODE.process = envuelta;
 	};
+	var instalarHtmlTooltipMSU = function ()
+	{
+		if (typeof $ === 'undefined' || !$.fn || typeof $.fn.html !== 'function' || $.fn.html.__legendsRuTooltipMSU === true) return;
+		var originalHtml = $.fn.html;
+		var envueltaHtml = function (_val)
+		{
+			if (typeof _val === 'string' && this && typeof this.closest === 'function' && this.closest('.tooltip-module').length > 0)
+			{
+				try
+				{
+					var nuevo = _val;
+					for (var k in TOOLTIPS_MSU)
+					{
+						if (!propio(TOOLTIPS_MSU, k)) continue;
+						// Длинные фразы-описания заменяем и внутри HTML-разметки XBBCODE.
+						if (k.length > 7 && nuevo.indexOf(k) !== -1)
+							nuevo = nuevo.split(k).join(TOOLTIPS_MSU[k]);
+					}
+					var limpio = nuevo.replace(/<[^>]*>/g, '').replace(/^\s+|\s+$/g, '');
+					if (propio(TOOLTIPS_MSU, limpio)) nuevo = nuevo.replace(limpio, TOOLTIPS_MSU[limpio]);
+					if (nuevo !== _val)
+					{
+						var args = Array.prototype.slice.call(arguments);
+						args[0] = nuevo;
+						return originalHtml.apply(this, args);
+					}
+				}
+				catch (e) {}
+			}
+			return originalHtml.apply(this, arguments);
+		};
+		envueltaHtml.__legendsRuTooltipMSU = true;
+		$.fn.html = envueltaHtml;
+	};
 	instalarTooltipsMSU();
 	instalarXBBCODEMSU();
+	instalarHtmlTooltipMSU();
 	setTimeout(instalarTooltipsMSU, 200);
 	setTimeout(instalarTooltipsMSU, 1000);
 	setTimeout(instalarTooltipsMSU, 2500);
 	setTimeout(instalarXBBCODEMSU, 200);
 	setTimeout(instalarXBBCODEMSU, 1000);
 	setTimeout(instalarXBBCODEMSU, 2500);
+	setTimeout(instalarHtmlTooltipMSU, 1000);
 
 	var traduceArbol = function (_raiz)
 	{
