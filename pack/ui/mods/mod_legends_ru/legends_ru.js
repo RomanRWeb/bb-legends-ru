@@ -681,7 +681,7 @@
 				{
 					var ret = original.apply(this, arguments);
 					try { traduceVista(this); } catch (e) {}
-					try { if (this.mDayTimeText && typeof conectaObservadorDia === 'function') conectaObservadorDia(); } catch (e) {}
+					try { if (this.mDayTimeText) refrescaDia(); } catch (e) {}
 					try
 					{
 						if (this.mCurrentPopupDialog) { retoca(this.mCurrentPopupDialog, '*', D); retocaVariables(this.mCurrentPopupDialog); }
@@ -896,29 +896,36 @@
 		catch (e) {}
 	};
 	// Слушатель datasource мог привязаться к оригинальному onTimeInformation
-	// до загрузки LateJS. Поэтому следим за самим узлом: MutationObserver
-	// срабатывает до отрисовки кадра и заменяет «Day» на «День» без мигания и
-	// без гонки с интервалом.
-	var observadorDia = null, nodoDia = null;
-	var conectaObservadorDia = function ()
+	// до загрузки LateJS (и MutationObserver в старом движке игры может не быть).
+	// Поэтому перехватываем запись HTML в сам счётчик: оригинал сразу пишет
+	// «День N» одним изменением DOM, без гонки и мигания.
+	var instalarHtmlDia = function ()
 	{
-		if (nodoDia && document.documentElement && document.documentElement.contains(nodoDia)) return;
-		var nodo = null;
-		try { nodo = document.querySelector('.topbar-daytime-module .text'); } catch (e) {}
-		if (!nodo) { nodoDia = null; return; }
-		nodoDia = nodo;
-		refrescaNodoDia(nodo);
-		if (observadorDia) { try { observadorDia.disconnect(); } catch (e) {} observadorDia = null; }
-		if (typeof MutationObserver !== 'undefined')
+		if (typeof $ === 'undefined' || !$.fn || typeof $.fn.html !== 'function' || $.fn.html.__legendsRuDiaHtml === true) return;
+		var originalHtml = $.fn.html;
+		var envueltaHtml = function (_val)
 		{
-			try
+			if (typeof _val === 'string' && _val.indexOf('Day ') === 0)
 			{
-				observadorDia = new MutationObserver(function () { refrescaNodoDia(nodo); });
-				observadorDia.observe(nodo, { childList: true, characterData: true, subtree: true });
+				try
+				{
+					if (this && typeof this.closest === 'function' && this.closest('.topbar-daytime-module').length > 0)
+					{
+						var args = Array.prototype.slice.call(arguments);
+						args[0] = arreglaDiaHtml(_val);
+						return originalHtml.apply(this, args);
+					}
+				}
+				catch (e) {}
 			}
-			catch (e) { observadorDia = null; }
-		}
+			return originalHtml.apply(this, arguments);
+		};
+		envueltaHtml.__legendsRuDiaHtml = true;
+		$.fn.html = envueltaHtml;
 	};
+	instalarHtmlDia();
+	setTimeout(instalarHtmlDia, 200);
+	setTimeout(instalarHtmlDia, 1000);
 	var instalarDia = function ()
 	{
 		if (typeof WorldScreenTopbarDayTimeModule !== 'undefined')
@@ -946,14 +953,12 @@
 				proto.onTimeInformation = envueltaDia;
 			}
 		}
-		conectaObservadorDia();
+		refrescaDia();
 	};
 	instalarDia();
 	setTimeout(instalarDia, 200);
 	setTimeout(instalarDia, 1000);
 	setTimeout(instalarDia, 2500);
-	setInterval(conectaObservadorDia, 250);
-	if (typeof MutationObserver === 'undefined') setInterval(refrescaDia, 500);
 
 	// Подзаголовок списка павших («N men have fallen...») ставится уже после
 	// отрисовки, поэтому переводим его в loadFromData вместе с экраном.

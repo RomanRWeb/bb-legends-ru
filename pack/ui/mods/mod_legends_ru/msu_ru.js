@@ -26,6 +26,56 @@
 		'Stats': 'Характеристики'
 	};
 
+	// Подсказки MSU к кнопкам футера и окна привязки клавиш (BasicTooltip).
+	var TOOLTIPS_MSU = {
+		'Cancel': 'Отмена',
+		"Don't save changes.": 'Не сохранять изменения.',
+		'Reset': 'Сбросить',
+		'Resets all settings on this page.': 'Сбрасывает все настройки на этой странице.',
+		'Apply': 'Применить',
+		'Save all changes from every page without closing the screen.': 'Сохраняет все изменения со всех страниц, не закрывая экран.',
+		'Save all changes': 'Сохранить все изменения',
+		'Save all changes from every page and close the screen.': 'Сохраняет все изменения со всех страниц и закрывает экран.',
+		'Add': 'Добавить',
+		'Add another keybind.': 'Добавить ещё одну привязку клавиши.',
+		'Save': 'Сохранить',
+		'Save changes.': 'Сохранить изменения.',
+		'Modify': 'Изменить',
+		'Modify this keybind.': 'Изменить эту привязку клавиши.',
+		'Delete': 'Удалить',
+		'Delete this keybind.': 'Удалить эту привязку клавиши.'
+	};
+	var instalarTooltipsMSU = function ()
+	{
+		if (typeof TooltipModule === 'undefined' || !TooltipModule.prototype) return;
+		var proto = TooltipModule.prototype;
+		if (typeof proto.buildFromData !== 'function' || proto.buildFromData.__legendsRuTooltipsMSU === true) return;
+		var original = proto.buildFromData;
+		var envuelta = function (_data)
+		{
+			try
+			{
+				if (Object.prototype.toString.call(_data) === '[object Array]')
+				{
+					for (var i = 0; i < _data.length; i++)
+					{
+						var e = _data[i];
+						if (e && typeof e === 'object' && typeof e.text === 'string' && propio(TOOLTIPS_MSU, e.text))
+							e.text = TOOLTIPS_MSU[e.text];
+					}
+				}
+			}
+			catch (e) {}
+			return original.apply(this, arguments);
+		};
+		envuelta.__legendsRuTooltipsMSU = true;
+		proto.buildFromData = envuelta;
+	};
+	instalarTooltipsMSU();
+	setTimeout(instalarTooltipsMSU, 200);
+	setTimeout(instalarTooltipsMSU, 1000);
+	setTimeout(instalarTooltipsMSU, 2500);
+
 	var propio = function (_obj, _clave) { return Object.prototype.hasOwnProperty.call(_obj, _clave); };
 
 	var traduceArbol = function (_raiz)

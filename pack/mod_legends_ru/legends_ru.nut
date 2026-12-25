@@ -451,6 +451,14 @@ trDesc = function(_s) {
     // нормализованной строке.
     local r = tr(textoBase);
     if (r != textoBase) return restaurarColores(r, reemplazos);
+    // В getDefaultTooltip строка «Has ... chance to hit» и хвост «, and ...
+    // per tile of distance» склеены из двух отдельных пар корпуса.
+    local k = textoBase.find(", and ");
+    if (k != null && ::std.Str.endswith(textoBase, " per tile of distance")) {
+        local izq = textoBase.slice(0, k), der = textoBase.slice(k);
+        local ri = trDesc(izq), rd = trDesc(der);
+        if (ri != izq && rd != der) return restaurarColores(ri + rd, reemplazos);
+    }
     return _s;
 };
 
@@ -1508,6 +1516,59 @@ local function trTituloJimmy(_s) {
     }
     return _s;
 }
+// Список иммунитетов Jimmy's Tooltips раскрашивает первую букву каждого
+// названия ([color=%negative%]P[/color]oison), поэтому целиком строка не
+// находит пару в корпусе. Снимаем теги, переводим имена и возвращаем букву.
+local INMUNIDADES_RU = {
+    "Bleeding": "Кровотечение",
+    "Damage Reflection": "Отражение урона",
+    "Daze": "Выбит дух",
+    "Disarm": "Обезоруживание",
+    "Fire": "Огонь",
+    "Headshots": "Попадания в голову",
+    "Knockback": "Отбрасывание",
+    "Overwhelm": "Подавление",
+    "Poison": "Яд",
+    "Root": "Корни",
+    "Rotation": "Перестановка",
+    "Stun": "Оглушение",
+    "Surrounding": "Окружение",
+    "Taunt": "Провокация"
+};
+local function traducirInmunidadesJimmy(e) {
+    if (typeof e != "table" || !("text" in e) || typeof e.text != "string") return;
+    local esInm = ("id" in e && e.id == 199) || ("icon" in e && e.icon == "ui/icons/immunity.png");
+    if (!esInm) return;
+    local limpio = e.text;
+    while (true) {
+        local a = limpio.find("[color=");
+        if (a == null) break;
+        local b = limpio.find("]", a);
+        if (b == null) break;
+        limpio = limpio.slice(0, a) + limpio.slice(b + 1);
+    }
+    limpio = ::std.Str.replace(limpio, "[/color]", "");
+    local salida = "", cambios = 0;
+    foreach (p in split(limpio, ", ")) {
+        local nombre = recortaBordes(p);
+        if (nombre == "") continue;
+        local ru = nombre;
+        if (nombre in INMUNIDADES_RU) {
+            ru = INMUNIDADES_RU[nombre];
+            cambios++;
+        } else {
+            local t = tr(nombre);
+            if (t != nombre) { ru = t; cambios++; }
+        }
+        if (salida != "") salida += ", ";
+        local b0 = ru[0];
+        if (b0 < 0) b0 += 256;
+        local n = (b0 >= 0xC0) ? 2 : 1;
+        if (n > ru.len()) n = ru.len();
+        salida += "[color=%negative%]" + ru.slice(0, n) + "[/color]" + ru.slice(n);
+    }
+    if (cambios > 0) e.text = salida;
+}
 if (("JimmysTooltips" in ::Legends) && ("modTacticalTooltip" in ::Legends.JimmysTooltips)
         && typeof ::Legends.JimmysTooltips.modTacticalTooltip == "function") {
     local _modTooltip = ::Legends.JimmysTooltips.modTacticalTooltip;
@@ -1515,8 +1576,10 @@ if (("JimmysTooltips" in ::Legends) && ("modTacticalTooltip" in ::Legends.Jimmys
         local ret = _modTooltip(_tooltip, _targetedWithSkill, _entity);
         if (typeof ret == "array")
             foreach (e in ret)
-                if (typeof e == "table" && "text" in e && typeof e.text == "string")
+                if (typeof e == "table" && "text" in e && typeof e.text == "string") {
                     e.text = trTituloJimmy(e.text);
+                    traducirInmunidadesJimmy(e);
+                }
         return ret;
     };
 }
