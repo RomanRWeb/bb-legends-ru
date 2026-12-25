@@ -1322,6 +1322,31 @@ if (("Strings" in ::Const) && ("TerrainRegionNames" in ::Const.Strings) && typeo
             if (typeof lista[i] == "string") lista[i] = tr(lista[i]);
     }
 }
+// Legends перезаписывает английскими значениями массивы описаний местности,
+// которые базовая игра читает напрямую, минуя Rosetta. В частности, тултип
+// локации склеивает «Это место находится » + TerrainAlternative[тип], из-за
+// чего на экран попадало «... on a hill». Переводим элементы на месте.
+local function traducirArrayStrings(_arr) {
+    if (typeof _arr != "array") return;
+    for (local i = 0; i < _arr.len(); i++) {
+        if (typeof _arr[i] != "string" || _arr[i] == "") continue;
+        local r = tr(_arr[i]);
+        if (r != _arr[i]) _arr[i] = r;
+    }
+}
+if ("Strings" in ::Const) {
+    local strings = ::Const.Strings;
+    if (("Terrain" in strings) && typeof strings.Terrain == "array")
+        traducirArrayStrings(strings.Terrain);
+    if (("TerrainAlternative" in strings) && typeof strings.TerrainAlternative == "array")
+        traducirArrayStrings(strings.TerrainAlternative);
+    if (("TerrainShort" in strings) && typeof strings.TerrainShort == "array")
+        traducirArrayStrings(strings.TerrainShort);
+    if (("Tactical" in strings) && typeof strings.Tactical == "table"
+            && ("TerrainDescription" in strings.Tactical)
+            && typeof strings.Tactical.TerrainDescription == "array")
+        traducirArrayStrings(strings.Tactical.TerrainDescription);
+}
 mod.hook("scripts/states/world_state", function (q) {
     q.onDeserialize = @(__original) function (_in) {
         __original(_in);
@@ -1438,6 +1463,26 @@ mod.hook("scripts/entity/world/settlement", function (q) {
                 this.getLabel("name").Text = this.getName();
         } catch (e) {}
     }
+});
+
+// Пристройки Legends собирают имя как <русское имя> + английский суффикс
+// статуса (« (Ruins)» / « (Abandoned)»); переводим суффикс, не меняя
+// внутреннее состояние m.IsActive/m.IsAbandoned.
+local ESTADOS_ADJUNTOS = {
+    [" (Abandoned)"] = " (Заброшено)",
+    [" (Ruins)"] = " (Руины)"
+};
+mod.hookTree("scripts/entity/world/attached_location", function (q) {
+    q.getName = @(__original) function () {
+        local ret = __original();
+        if (typeof ret != "string" || ret == "") return ret;
+        foreach (sufijo, ru in ESTADOS_ADJUNTOS) {
+            if (::std.Str.endswith(ret, sufijo))
+                return tr(ret.slice(0, ret.len() - sufijo.len())) + ru;
+        }
+        local t = tr(ret);
+        return t != ret ? t : ret;
+    };
 });
 
 // Заголовок и подзаголовок паузы/лагеря. Логику Legends про «PAUSED» и
