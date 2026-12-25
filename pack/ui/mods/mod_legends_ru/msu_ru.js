@@ -53,10 +53,15 @@
 	{
 		if (typeof _s !== 'string' || _s === '') return _s;
 		if (propio(TOOLTIPS_MSU, _s)) return TOOLTIPS_MSU[_s];
-		var limpio = _s.replace(/^\s+|\s+$/g, '');
-		if (limpio !== _s && propio(TOOLTIPS_MSU, limpio)) return TOOLTIPS_MSU[limpio];
-		var sinTags = _s.replace(/<[^>]*>/g, '').replace(/^\s+|\s+$/g, '');
-		if (sinTags !== _s && propio(TOOLTIPS_MSU, sinTags)) return TOOLTIPS_MSU[sinTags];
+		var limpio = _s.replace(/[\u200b-\u200d\ufeff]/g, '').replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+		if (propio(TOOLTIPS_MSU, limpio)) return TOOLTIPS_MSU[limpio];
+		var sinTags = limpio.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+		if (propio(TOOLTIPS_MSU, sinTags)) return TOOLTIPS_MSU[sinTags];
+		var minus = sinTags.toLowerCase();
+		for (var k in TOOLTIPS_MSU)
+		{
+			if (propio(TOOLTIPS_MSU, k) && k.toLowerCase() === minus) return TOOLTIPS_MSU[k];
+		}
 		return _s;
 	};
 	var instalarTooltipsMSU = function ()
@@ -170,22 +175,29 @@
 	{
 		try
 		{
-			var raiz = document.querySelector('.tooltip-module');
-			if (!raiz) return;
-			var nodos = raiz.querySelectorAll('*');
-			for (var i = 0; i < nodos.length; i++)
+			if (typeof $ === 'undefined') return;
+			// Ищем во всех контейнерах подсказок (на случай нескольких/скрытых).
+			var raices = $('.tooltip-module');
+			if (!raices || raices.length === 0) return;
+			raices.find('*').each(function ()
 			{
-				var el = nodos[i];
-				if (el.children && el.children.length > 0) continue;
-				var texto = el.textContent !== undefined ? el.textContent : el.innerText;
-				if (typeof texto !== 'string' || texto === '') continue;
+				var e = $(this);
+				if (e.children().length > 0) return;
+				var texto = e.text();
+				if (typeof texto !== 'string' || texto === '') return;
 				var t = traducirTextoMSU(texto);
-				if (t !== texto)
-				{
-					if (el.textContent !== undefined) el.textContent = t;
-					else el.innerText = t;
-				}
-			}
+				if (t !== texto) e.text(t);
+			});
+			// Запасной вариант: подписи, если контейнер не имеет класса tooltip-module.
+			$('.description-font-small, .description, .title-text').each(function ()
+			{
+				var e = $(this);
+				if (e.children().length > 0) return;
+				var texto = e.text();
+				if (typeof texto !== 'string' || texto === '') return;
+				var t = traducirTextoMSU(texto);
+				if (t !== texto) e.text(t);
+			});
 		}
 		catch (e) {}
 	};
