@@ -34,9 +34,10 @@ ROSETTA_PY = REPO / "vendor" / "rosetta" / "rosetta.py"
 PACK = REPO / "pack"
 BUILD = REPO / "build"
 MOD_ID = "mod_legends"
-AUTHOR = "Rage"
+AUTHOR = "RomanRWeb"
 PACK_VERSION = "0.1.0"
-GAME_DATA = Path(os.environ.get("BB_DATA", r"D:\SteamLibrary\steamapps\common\Battle Brothers\data"))
+_data_env = os.environ.get("BB_DATA")
+GAME_DATA = Path(_data_env) if _data_env else None
 
 FECHA_FIJA = (1980, 1, 1, 0, 0, 0)
 STR_RE = r'"(?:[^"\\]|\\.)*"'
@@ -244,11 +245,8 @@ def copia_extraible(origen: Path, destino: Path, rutas) -> int:
 
 
 def find_git() -> str | None:
-    g = shutil.which("git")
-    if g:
-        return g
-    cand = Path(r"C:\Users\Rage\AppData\Local\Programs\PortableGit\cmd\git.exe")
-    return str(cand) if cand.exists() else None
+    g = os.environ.get("GIT_EXE") or shutil.which("git")
+    return g if g and Path(g).exists() else None
 
 
 def check_upstream():
@@ -443,6 +441,8 @@ def cmd_build(args):
         for i in z.infolist():
             print(f"  {i.file_size:8d}  {i.filename}")
     if args.install:
+        if GAME_DATA is None:
+            sys.exit("для --install укажите путь к data игры в переменной окружения BB_DATA")
         GAME_DATA.mkdir(parents=True, exist_ok=True)
         for old in GAME_DATA.glob("mod_legends_ru-*.zip"):
             old.unlink()
@@ -458,9 +458,8 @@ def cmd_build(args):
 
 GLOSSARY = REPO / "glossary" / "glossary.tsv"
 COLUMNAS = ("en", "ru", "categoria", "file", "nota")
-ES_CORPUS = Path(os.environ.get(
-    "BB_ES_CORPUS",
-    r"D:\Projects\bb-legends-ru-backup\ref\battle-brothers-es-main\es_pack\corpus\mod_legends_es.nut"))
+_es_env = os.environ.get("BB_ES_CORPUS")
+ES_CORPUS = Path(_es_env) if _es_env else None
 
 # Подтверждённые термины из docs/TRANSLATING_RU.md (актуальная версия из master Rosetta)
 CORE_RU = [
@@ -626,7 +625,7 @@ def terminos_en(texto: str, glosario: list[Termino]) -> list[Termino]:
 
 
 def es_index() -> dict[str, str]:
-    if not ES_CORPUS.exists():
+    if ES_CORPUS is None or not ES_CORPUS.exists():
         return {}
     texto = ES_CORPUS.read_text(encoding="utf-8")
     idx = {}
@@ -904,7 +903,7 @@ def cargar_internos_es() -> dict[str, tuple[str, str, str]]:
     Берём только вердикты «внутренняя строка / идентификатор экрана», без
     «en base_es» (в испанском корпусе base_es перекрывал базовый перевод).
     """
-    if not ES_CORPUS.exists():
+    if ES_CORPUS is None or not ES_CORPUS.exists():
         return {}
     lineas = ES_CORPUS.read_text(encoding="utf-8").split("\n")
     file, ctx, out = "?", None, {}

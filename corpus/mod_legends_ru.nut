@@ -1,6 +1,6 @@
 local rosetta = {
     mod = {id = "mod_legends", version = "20.0.10"}
-    author = "Rage"
+    author = "RomanRWeb"
     lang = "ru"
     min_rosetta = "0.6.0"
 }

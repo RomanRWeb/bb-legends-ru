@@ -23,22 +23,21 @@
 | Rosetta 0.6.0 (вендор) | `vendor/rosetta/` (не править) |
 | Актуальный гайд по русскому (из master Rosetta) | `docs/TRANSLATING_RU.md` |
 
-Внешние материалы (не в git): `D:\Projects\bb-legends-ru-backup\` — `ref\battle-brothers-es-main`
-(испанский проект 19.4.22, MIT-код и методология), `ref\battlebrothers-reforged-ru-main`
-(частичный русский проект bouncemonster, без лицензии — только ориентир),
-`downloads\`, `old-mods\`, `src\`.
+Внешние справочные материалы (не в git): локальная копия испанского проекта
+`battle-brothers-es` 19.4.22 (MIT-код и методология), частичный русский проект
+`battlebrothers-reforged-ru-main` (только ориентир), архивы старых версий и загрузки.
 
 ## Окружение (Windows)
 
-- Python 3.12: `C:\Users\Rage\AppData\Local\Programs\Python\Python312\python.exe`
-- Git (PortableGit): `C:\Users\Rage\AppData\Local\Programs\PortableGit\cmd\git.exe`
-- Папка игры (data): `D:\SteamLibrary\steamapps\common\Battle Brothers\data` (переопределяется `BB_DATA`)
+- Python 3.10+ (проверено на 3.12), внешних зависимостей нет.
+- Git для Windows (в PATH или в переменной `GIT_EXE`).
+- Папка игры (data): `<Steam>/steamapps/common/Battle Brothers/data`; путь для
+  `build --install` задаётся переменной `BB_DATA` (по умолчанию `--install` требует её).
 - В `data` стоят: `mod_hooks-21.1.zip` (Modding Script Hooks), `mod_modern_hooks-0.7.0.zip`,
   `mod_msu-1.9.0.zip`, `mod_stdlib-2.7.zip`, `mod_rosetta-0.6.0.zip`,
   `mod_legends-20.0.10.zip`, `mod_legends-assets-20.0.9.zip`, `mod_legends_ru-<версия>.zip`.
-  Старые моды 19.x лежат в `backup\old-mods`.
 - **Игру самостоятельно не запускать** — просить пользователя запустить и проверить лог
-  `C:\Users\Rage\Documents\Battle Brothers\log.html` (искать `rosetta: Adding N ru pairs`,
+  `<Документы>/Battle Brothers/log.html` (искать `rosetta: Adding N ru pairs`,
   `ERROR`, исключения). Запуск только через Steam (`steam://rungameid/365360`), прямой exe
   падает с кодом 53.
 
