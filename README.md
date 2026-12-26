@@ -8,13 +8,13 @@
 
 ## Требования
 
-Помимо всего того что нужно для запуска легенд - нужно установить саму розетту 
+Помимо всего того что нужно для запуска легенд - нужно установить саму розетту
 
 ## Установка
 
-1. Скачай zip-aрхив из раздела [**Releases**](https://github.com/RomanRWeb/bb-legends-ru/releases).
+1. Скачай zip-aрхив перевода из раздела [**Releases**](https://github.com/RomanRWeb/bb-legends-ru/releases) и zip-архив [Rosetta](https://github.com/Suor/battle-brothers-rosetta/releases)
 2. Удали старые `mod_legends_ru-*.zip`, если они были.
-3. Положи zip в папку `Battle Brothers/data/`.
+3. Положи оба zip в папку `Battle Brothers/data/`.
 4. Запусти игру.
 Если подозреваешь проблему - проверь `Документы/Battle Brothers/log.html`: там должна быть строка
    `rosetta: Adding 20796 ru pairs in mod_legends`, `Script Error` быть не должно.
