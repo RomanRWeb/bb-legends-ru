@@ -10,5 +10,8 @@ __pycache__/
 /work/batches*/
 /work/*.log
 
+# Local docs (backlog, translation guide)
+/docs/
+
 # Local machine config
 .env
