@@ -111846,5 +111846,61 @@ local pairs = [
         en = "Changes if you equip this %itemText%:"
         ru = "Что изменится, если надеть этот %itemText%:"
     }
+    // Дополнения 0.1.1: строки 20.0.10, пропущенные экстрактором.
+    // context: skill effects: further mutations side effect
+    {
+        en = "Further mutations will cause a longer period of sickness"
+        ru = "Дальнейшие мутации приведут к более длительному периоду болезни"
+    }
+    // context: background/trait effect: always content in reserve
+    {
+        en = "Is always content with being in reserve"
+        ru = "Всегда доволен пребыванием в резерве"
+    }
+    // context: tooltip_events: tactical expand event log button
+    {
+        en = "Expand/Retract Event Log"
+        ru = "Развернуть/свернуть журнал событий"
+    }
+    // context: tooltip_events: blocked tiles highlights button
+    {
+        en = "Show/Hide Highlights for Blocked Tiles (B)"
+        ru = "Показать/скрыть подсветку заблокированных клеток (B)"
+    }
+    // context: tooltip_events: hitpoint bars button
+    {
+        en = "Show/Hide Hitpoint Bars (Alt)"
+        ru = "Показать/скрыть полосы ОЗ (Alt)"
+    }
+    // context: tooltip_events: trees visibility button
+    {
+        en = "Show/Hide Trees (T)"
+        ru = "Показать/скрыть деревья (T)"
+    }
+    // context: tooltip_events: reserves/fighting status button
+    {
+        en = "Reserves/Fighting Status"
+        ru = "Резерв / боевой строй"
+    }
+    // context: tooltip_events: mood visibility button
+    {
+        en = "Show/hide Mood"
+        ru = "Показать/скрыть настроение"
+    }
+    // context: legend_barbarian_prisoner_contract: barbarian camp name
+    {
+        en = "Reavers's Hold"
+        ru = "Твердыня Разорителей"
+    }
+    // context: tooltip_events: trade history imported prefix
+    {
+        en = "Imported"
+        ru = "Ввезено"
+    }
+    // context: tooltip_events: crafting hint on item tooltip
+    {
+        en = "Can be used to craft items"
+        ru = "Можно использовать для изготовления предметов"
+    }
 ]
 ::Rosetta.add(rosetta, pairs);

@@ -27,12 +27,18 @@ REPO = pathlib.Path(__file__).resolve().parents[1]
 SCRIPT_EXT = {".nut", ".js"}
 
 
+def _version_key(path: pathlib.Path):
+    # Числовая сортировка: "legends-20.0.10" должен быть новее "legends-20.0.9"
+    # (обычная строковая сортировка выбирала старую 20.0.9).
+    return tuple(int(x) for x in re.findall(r"\d+", path.name))
+
+
 def default_source() -> pathlib.Path:
     env = os.environ.get("BB_LEGENDS_SOURCE")
     if env:
         return pathlib.Path(env)
     upstream = REPO / "upstream"
-    candidates = sorted(upstream.glob("legends-*")) if upstream.is_dir() else []
+    candidates = sorted(upstream.glob("legends-*"), key=_version_key) if upstream.is_dir() else []
     if candidates:
         return candidates[-1]
     return upstream / "legends-20.0.10"
