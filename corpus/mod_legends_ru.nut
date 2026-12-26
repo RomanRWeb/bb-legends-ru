@@ -111819,5 +111819,32 @@ local pairs = [
     // en = "TACTICAL SCREEN HIDE SENT"  // отладочный лог
     // context: tactical_screen.o.hide.::logDebug()
     // en = "TACTICAL SCREEN HIDE SKIPPED"  // отладочный лог
+    // FILE: scripts\items\legend_armor\legend_armor_upgrade.nut
+    // context: legend_armor_upgrade.getCompareTooltip.result.push().text
+    {
+        en = "Currently equipped:\n%_item%"
+        ru = "Сейчас надето:\n%_item%"
+    }
+    // context: legend_armor_upgrade.applyCompareHints._tooltipList.push().text
+    {
+        en = "Changes if you equip this layer:"
+        ru = "Что изменится, если надеть этот слой:"
+    }
+    // FILE: scripts\items\legend_armor\legend_armor.nut
+    // context: legend_armor.getCompareTooltip.result.push().text
+    {
+        en = "Currently equipped set:\n%_item%"
+        ru = "Текущий комплект:\n%_item%"
+    }
+    // context: legend_armor.getBaseCompareTooltip.result.push().text
+    {
+        en = "Currently equipped base armor:\n%_item%"
+        ru = "Текущая базовая броня:\n%_item%"
+    }
+    // context: legend_armor.applyCompareHints._tooltipList.push().text
+    {
+        en = "Changes if you equip this %itemText%:"
+        ru = "Что изменится, если надеть этот %itemText%:"
+    }
 ]
 ::Rosetta.add(rosetta, pairs);

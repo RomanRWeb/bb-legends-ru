@@ -988,10 +988,22 @@ local function traducirTextoMSU(_s) {
     if (limpio in TOOLTIPS_MSU) return TOOLTIPS_MSU[limpio];
     return trUI(_s);
 }
+local function traducirParametrosTooltip(_res) {
+    if (typeof _res != "array") return;
+    foreach (e in _res) {
+        if (typeof e != "table" || !("param" in e) || typeof e.param != "array") continue;
+        foreach (p in e.param) {
+            if (typeof p != "array" || p.len() < 2 || typeof p[1] != "string") continue;
+            local t = trExact(p[1]);
+            if (t != p[1]) p[1] = t;
+        }
+    }
+}
 local function traducirTooltipResultado(orig) {
     return function (...) {
         vargv.insert(0, this);
         local res = orig.acall(vargv);
+        traducirParametrosTooltip(res);
         if (typeof res == "array")
             foreach (e in res)
                 if (typeof e == "table" && "text" in e && typeof e.text == "string") e.text = traducirTextoMSU(e.text);
@@ -1042,6 +1054,11 @@ local function traducirTooltipResultado(orig) {
     });
     envuelve(o, "onQueryUIElementTooltipData", traducirTooltipResultado);
     envuelve(o, "onQueryFollowerTooltipData", traducirTooltipResultado);
+    envuelve(o, "onQueryUIItemTooltipData", @(orig) function (_entityId, _itemId, _itemOwner) {
+        local r = orig.call(this, _entityId, _itemId, _itemOwner);
+        traducirParametrosTooltip(r);
+        return r;
+    });
     if ("onQueryMSUTooltipData" in o)
         envuelve(o, "onQueryMSUTooltipData", traducirTooltipResultado);
     envuelve(o, "onQuerySkillTooltipData", @(orig) function (_entityId, _skillId) {
@@ -1339,6 +1356,19 @@ if ("Strings" in ::Const) {
     if (("PerkName" in strings) && typeof strings.PerkName == "table"
             && ("Indomitable" in strings.PerkName))
         strings.PerkName.Indomitable = "Несгибаемая воля";
+    // Описание перка Captain осталось в базовой русификации английским,
+    // а Legends своё описание для него закомментировала.
+    if (("PerkDescription" in strings) && typeof strings.PerkDescription == "table") {
+        local capDesc = "Используйте сержанта на поле боя как продолжение своего командования и чтобы держать всех в повиновении. Союзники в радиусе 5 клеток и менее получают [color=%positive%]15%[/color] решимости этого персонажа в качестве бонуса к своей, но не выше самой решимости этого персонажа.\n\nНе складывается; бонус применяет сержант с наибольшей решимостью.";
+        strings.PerkDescription.Captain = capDesc;
+        if (("Perks" in ::Const) && ("PerkDefObjects" in ::Const.Perks)
+                && ("Legends" in getroottable()) && ("Perk" in ::Legends)
+                && ("Captain" in ::Legends.Perk)
+                && (::Legends.Perk.Captain in ::Const.Perks.PerkDefObjects)) {
+            local def = ::Const.Perks.PerkDefObjects[::Legends.Perk.Captain];
+            if (typeof def == "table") def.Tooltip = capDesc;
+        }
+    }
     if (("Terrain" in strings) && typeof strings.Terrain == "array")
         traducirArrayStrings(strings.Terrain);
     if (("TerrainAlternative" in strings) && typeof strings.TerrainAlternative == "array")
@@ -1349,6 +1379,21 @@ if ("Strings" in ::Const) {
             && ("TerrainDescription" in strings.Tactical)
             && typeof strings.Tactical.TerrainDescription == "array")
         traducirArrayStrings(strings.Tactical.TerrainDescription);
+}
+// Заголовки сравнения слоёв брони окрашиваются highlightForLightBackground()
+// до попадания в Rosetta, поэтому переводим исходную строку точной парой
+// до оборачивания её в цветовой тег.
+if (("Legends" in getroottable()) && ("Text" in ::Legends) && typeof ::Legends.Text == "table"
+        && ("highlightForLightBackground" in ::Legends.Text)
+        && typeof ::Legends.Text.highlightForLightBackground == "function") {
+    local _highlight = ::Legends.Text.highlightForLightBackground;
+    ::Legends.Text.highlightForLightBackground = function (_text) {
+        if (typeof _text == "string") {
+            local t = trExact(_text);
+            if (t != _text) _text = t;
+        }
+        return _highlight(_text);
+    };
 }
 mod.hook("scripts/states/world_state", function (q) {
     q.onDeserialize = @(__original) function (_in) {
@@ -1572,9 +1617,41 @@ local function traducirNombrePartes(_m, _ret) {
         }
     }
     if (t != _ret) return t;
+    local rex = trExact(_ret);
+    if (rex != _ret) return rex;
+    // Фолбэк для имён без полного совпадения с NameList: переводим
+    // английский хвост из 1-4 слов по точной карте Rosetta.
+    local partes = split(_ret, " ");
+    if (partes.len() >= 2) {
+        local maxPalabras = partes.len() - 1;
+        if (maxPalabras > 4) maxPalabras = 4;
+        for (local n = maxPalabras; n >= 1; n--) {
+            local inicio = partes.len() - n;
+            local sufijo = "";
+            for (local i = inicio; i < partes.len(); i++) {
+                if (i > inicio) sufijo += " ";
+                sufijo += partes[i];
+            }
+            local ru = trExact(sufijo);
+            if (ru != sufijo) {
+                local prefijo = "";
+                for (local i = 0; i < inicio; i++) {
+                    if (i > 0) prefijo += " ";
+                    prefijo += partes[i];
+                }
+                return prefijo + (inicio > 0 ? " " : "") + ru;
+            }
+        }
+    }
     local r = tr(_ret);
     if (r != _ret) return r;
     return t;
+}
+local function normalizarNombreItem(_item) {
+    if (typeof _item != "table" || !("m" in _item) || typeof _item.m != "table") return;
+    if (!("Name" in _item.m) || typeof _item.m.Name != "string" || _item.m.Name == "") return;
+    local r = traducirNombrePartes(_item.m, _item.m.Name);
+    if (r != _item.m.Name) _item.m.Name = r;
 }
 
 // Составные названия и описания слоёной брони/шлемов.
@@ -1681,11 +1758,40 @@ if (("JimmysTooltips" in ::Legends) && ("modTacticalTooltip" in ::Legends.Jimmys
 mod.hook("scripts/items/item", function (q) {
     q.getName = @(__original) function () {
         local ret = __original();
-        if (typeof ret == "string" && typeof this.m == "table" && ("NameList" in this.m))
-            return traducirNombrePartes(this.m, ret);
+        if (typeof ret == "string" && typeof this.m == "table" && ("NameList" in this.m)) {
+            local res = traducirNombrePartes(this.m, ret);
+            if (res != ret) this.m.Name = res;
+            return res;
+        }
         return ret;
     };
 });
+// Редактор братьев (Bro Editor) и сохранения читают m.Name напрямую,
+// минуя getName(), поэтому нормализуем имя и при установке/загрузке.
+foreach (clase in [
+        "scripts/items/weapons/named/named_weapon",
+        "scripts/items/armor/named/named_armor",
+        "scripts/items/helmets/named/named_helmet",
+        "scripts/items/shields/named/named_shield",
+        "scripts/items/legend_armor/legend_named_armor",
+        "scripts/items/legend_armor/legend_named_armor_upgrade",
+        "scripts/items/legend_armor/legend_cloth_named",
+        "scripts/items/legend_helmets/legend_named_helmet",
+        "scripts/items/legend_helmets/legend_named_helmet_upgrade",
+        "scripts/items/accessory/legend_named_accessory",
+        "scripts/items/accessory/gloves/legend_named_glove"]) {
+    mod.hook(clase, function (q) {
+        q.setName = @(__original) function (_name = "") {
+            __original(_name);
+            try { normalizarNombreItem(this); } catch (e) {}
+        };
+        q.onDeserialize = @(__original) function (_in) {
+            local ret = __original(_in);
+            try { normalizarNombreItem(this); } catch (e) {}
+            return ret;
+        };
+    });
+}
 // Квестовые предметы в описаниях контрактов (выделены синим) берутся из
 // массивов StolenItemNames/Items и попадают в шаблон через format(), минуя
 // Rosetta. Переводим сами массивы до выбора предмета, а для старых сейвов
@@ -1752,6 +1858,7 @@ local TIPOS_ARMA = {
     Hammer = ["Молот", "m"],
     Mace = ["Булава", "f"],
     ["Musical Instrument"] = ["Музыкальный инструмент", "m"],
+    ["Mystic Staff"] = ["Мистический посох", "m"],
     Polearm = ["Древковое оружие", "n"],
     Sling = ["Праща", "f"],
     Spear = ["Копьё", "n"],
@@ -1818,7 +1925,37 @@ mod.hookTree("scripts/items/weapons/weapon", function (q) {
     q.getTooltip = @(__original) function () {
         local ret = __original();
         local c = this.m.Categories;
-        if (typeof ret == "array")
+        if (typeof ret == "array") {
+            // Legends-хук оружия ищет английскую подстроку "skills build up",
+            // но в русской базе вторая строка (FatigueOnSkillUse) уже русская,
+            // поэтому он переписывает обе строки штрафом StaminaModifier.
+            local fatSeen = false;
+            local limpio = [];
+            foreach (fila in ret) {
+                if (typeof fila == "table" && "id" in fila && fila.id == 8
+                        && "icon" in fila && fila.icon == "ui/icons/fatigue.png"
+                        && "text" in fila && typeof fila.text == "string"
+                        && fila.text.find("Fatigue Weight Penalty") != null) {
+                    if (!fatSeen) {
+                        fatSeen = true;
+                    } else {
+                        local n = 0;
+                        if (("m" in this) && typeof this.m == "table"
+                                && ("FatigueOnSkillUse" in this.m))
+                            n = this.m.FatigueOnSkillUse;
+                        if (n != 0) {
+                            local v = ::Math.abs(n);
+                            fila.text = n < 0
+                                ? "Умения оружия тратят на [color=%positive%]" + v + "[/color] меньше выносливости"
+                                : "Умения оружия тратят на [color=%negative%]" + v + "[/color] больше выносливости";
+                            limpio.push(fila);
+                        }
+                        continue;
+                    }
+                }
+                limpio.push(fila);
+            }
+            ret = limpio;
             foreach (fila in ret) {
                 if (typeof fila != "table" || !("text" in fila) || typeof fila.text != "string")
                     continue;
@@ -1829,6 +1966,7 @@ mod.hookTree("scripts/items/weapons/weapon", function (q) {
                     fila.text = traducirEfectoArma(fila.text);
                 }
             }
+        }
         return ret;
     };
 });
@@ -2020,6 +2158,61 @@ try { repararReglasRosetta(); } catch (e) {}
 // резервные варианты: перевод из корпуса и русские тексты базовой игры.
 ::LegendsRu.InstalarCompatSSU <- function () {
     if (!("SSU" in getroottable())) return;
+
+    // SSU-хуки обетов перезаписывают первый элемент getTooltip (заголовок)
+    // текстом эффекта. Возвращаем название обета и переносим текст SSU в
+    // соответствующую строку эффекта.
+    if (!(("_ruOathsCompat" in ::SSU) && ::SSU._ruOathsCompat)) {
+        local arreglarOath = function (_actor, _ret, _targetId, _match) {
+            if (typeof _ret != "array") return _ret;
+            local titulo = "";
+            try { titulo = _actor.getName(); } catch (e) {}
+            local texto = null;
+            foreach (e in _ret) {
+                if (typeof e != "table" || !("text" in e) || typeof e.text != "string") continue;
+                local esTitulo = (("type" in e) && e.type == "title") || (("id" in e) && e.id == 1);
+                if (!esTitulo) continue;
+                if (e.text != titulo) {
+                    texto = e.text;
+                    e.text = titulo;
+                }
+                break;
+            }
+            if (texto == null || texto == "" || texto == titulo) return _ret;
+            local aplicado = false;
+            foreach (e in _ret) {
+                if (typeof e != "table" || !("id" in e) || e.id != _targetId) continue;
+                if (!("text" in e) || typeof e.text != "string") continue;
+                if (_match != "" && e.text.find(_match) == null) continue;
+                e.text = texto;
+                aplicado = true;
+                break;
+            }
+            if (!aplicado)
+                _ret.push({ id = 13, type = "text", icon = "ui/icons/special.png", text = texto });
+            return _ret;
+        };
+        local engancharOath;
+        engancharOath = function (_ruta, _targetId, _match) {
+            local corta = _ruta;
+            if (::std.Str.startswith(corta, "scripts/"))
+                corta = corta.slice(8);
+            ::mods_hookNewObject(corta, function (o) {
+                local orig = o.getTooltip;
+                o.getTooltip = function () {
+                    local ret = orig.call(this);
+                    return arreglarOath(this, ret, _targetId, _match);
+                };
+            });
+        };
+        engancharOath("scripts/skills/traits/oath_of_fortification_trait", 12, "");
+        engancharOath("scripts/skills/traits/oath_of_honor_trait", 10, "");
+        engancharOath("scripts/skills/traits/oath_of_sacrifice_trait", 11, "");
+        engancharOath("scripts/skills/traits/oath_of_valor_trait", 11, "");
+        engancharOath("scripts/skills/traits/oath_of_wrath_trait", 10, "дальн");
+        ::SSU._ruOathsCompat <- true;
+    }
+
     if (!("HookHelper" in ::SSU) || typeof ::SSU.HookHelper != "table") return;
     if (!("getOptionInEventScreen" in ::SSU.HookHelper)
             || typeof ::SSU.HookHelper.getOptionInEventScreen != "function") return;
