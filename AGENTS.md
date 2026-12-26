@@ -12,7 +12,7 @@
 
 | Что | Где |
 |---|---|
-| Корпус (источник правды, 20779 пар) | `corpus/mod_legends_ru.nut` |
+| Корпус (источник правды, 20796 пар) | `corpus/mod_legends_ru.nut` |
 | Глоссарий (1426 терминов, en→ru) | `glossary/glossary.tsv` |
 | Инструкция для перевода партий | `work/BRIEF.md` |
 | Партии в работе (в .gitignore) | `work/batches/NNNN.nut` + `NNNN.orig.nut` |

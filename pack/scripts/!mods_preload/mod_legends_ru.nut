@@ -6,7 +6,7 @@ if (!("Rosetta" in getroottable())) return;
 local def = {
     ID = "mod_legends_ru"
     Name = "Legends на русском"
-    Version = "0.1.0"
+    Version = "0.1.1"
 }
 local mod = ::Hooks.register(def.ID, def.Version, def.Name);
 mod.require("mod_rosetta >= 0.6.0", "mod_legends >= 20.0.10");

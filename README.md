@@ -4,11 +4,11 @@
 Перевод работает через фреймворк [Rosetta](https://github.com/Suor/battle-brothers-rosetta) 0.6.0:
 тексты перехватываются в рантайме, файлы Legends не патчатся.
 
-**Версия пака:** `0.1.0`
+**Версия пака:** `0.1.1`
 
 ## Что внутри
 
-- корпус Rosetta: **20 779 пар** `en → ru` и **937 внутренних** идентификаторов/строк;
+- корпус Rosetta: **20 796 пар** `en → ru` и **937 внутренних** идентификаторов/строк;
 - глоссарий из **1426 терминов** (`glossary/glossary.tsv`);
 - Squirrel-хуки для строк, которые Legends собирает в рантайме (тултипы, экраны событий,
   лагерь, город, диалоги, фракции, профессии, слоёная броня);
@@ -29,12 +29,12 @@
 
 ## Установка
 
-1. Скачайте `mod_legends_ru-0.1.0.zip` из раздела **Releases** (или соберите из исходников).
+1. Скачайте `mod_legends_ru-0.1.1.zip` из раздела **Releases** (или соберите из исходников).
 2. Положите zip в папку `Battle Brothers/data/`.
 3. Удалите старые `mod_legends_ru-*.zip`, если они были.
 4. Запустите игру через Steam.
 5. Проверьте `Документы/Battle Brothers/log.html`: должна быть строка
-   `rosetta: Adding 20779 ru pairs in mod_legends`, ошибок `Script Error` быть не должно.
+   `rosetta: Adding 20796 ru pairs in mod_legends`, ошибок `Script Error` быть не должно.
 
 ## Известные проблемы
 
@@ -51,7 +51,7 @@ python tools/bbru.py status
 python tools/bbru.py build
 ```
 
-Готовый архив появится в `build/mod_legends_ru-0.1.0.zip`.
+Готовый архив появится в `build/mod_legends_ru-0.1.1.zip`.
 Чтобы сразу установить его в игру, задайте путь к папке `data` и добавьте `--install`:
 
 ```powershell

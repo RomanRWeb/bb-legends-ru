@@ -35,7 +35,7 @@ PACK = REPO / "pack"
 BUILD = REPO / "build"
 MOD_ID = "mod_legends"
 AUTHOR = "RomanRWeb"
-PACK_VERSION = "0.1.0"
+PACK_VERSION = "0.1.1"
 _data_env = os.environ.get("BB_DATA")
 GAME_DATA = Path(_data_env) if _data_env else None
 
