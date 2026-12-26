@@ -999,6 +999,7 @@ local function traducirParametrosTooltip(_res) {
         }
     }
 }
+local traducirTituloItem = null;
 local function traducirTooltipResultado(orig) {
     return function (...) {
         vargv.insert(0, this);
@@ -1057,6 +1058,11 @@ local function traducirTooltipResultado(orig) {
     envuelve(o, "onQueryUIItemTooltipData", @(orig) function (_entityId, _itemId, _itemOwner) {
         local r = orig.call(this, _entityId, _itemId, _itemOwner);
         traducirParametrosTooltip(r);
+        if (typeof r == "array" && traducirTituloItem != null)
+            foreach (e in r)
+                if (typeof e == "table" && "type" in e && e.type == "title"
+                        && "text" in e && typeof e.text == "string")
+                    e.text = traducirTituloItem(e.text);
         return r;
     });
     if ("onQueryMSUTooltipData" in o)
@@ -1583,9 +1589,127 @@ mod.hook("scripts/ui/screens/world/modules/topbar/world_screen_topbar_daytime_mo
 
 // Именные доспехи/шлемы собирают имя из префикса и элемента NameList
 // («Grim Splendor»); целиком такая строка в корпусе не встречается.
-local function traducirNombrePartes(_m, _ret) {
+local function tieneLatino(_s) {
+    local n = _s.len();
+    for (local i = 0; i < n; i++) {
+        local c = _s[i];
+        if (c < 0) c += 256;
+        if ((c >= 65 && c <= 90) || (c >= 97 && c <= 122)) return true;
+    }
+    return false;
+}
+local TR_1 = {
+    ["a"] = "а", ["b"] = "б", ["c"] = "к", ["d"] = "д", ["e"] = "е",
+    ["f"] = "ф", ["g"] = "г", ["h"] = "х", ["i"] = "и", ["j"] = "дж",
+    ["k"] = "к", ["l"] = "л", ["m"] = "м", ["n"] = "н", ["o"] = "о",
+    ["p"] = "п", ["q"] = "к", ["r"] = "р", ["s"] = "с", ["t"] = "т",
+    ["u"] = "у", ["v"] = "в", ["w"] = "в", ["x"] = "кс", ["y"] = "и",
+    ["z"] = "з",
+    ["A"] = "А", ["B"] = "Б", ["C"] = "К", ["D"] = "Д", ["E"] = "Е",
+    ["F"] = "Ф", ["G"] = "Г", ["H"] = "Х", ["I"] = "И", ["J"] = "Дж",
+    ["K"] = "К", ["L"] = "Л", ["M"] = "М", ["N"] = "Н", ["O"] = "О",
+    ["P"] = "П", ["Q"] = "К", ["R"] = "Р", ["S"] = "С", ["T"] = "Т",
+    ["U"] = "У", ["V"] = "В", ["W"] = "В", ["X"] = "Кс", ["Y"] = "И",
+    ["Z"] = "З"
+};
+local TR_2 = {
+    ["sh"] = "ш", ["ch"] = "ч", ["th"] = "т", ["kh"] = "х", ["zh"] = "ж",
+    ["ts"] = "ц", ["ya"] = "я", ["yu"] = "ю", ["yo"] = "ё", ["ye"] = "е",
+    ["ph"] = "ф", ["ck"] = "к", ["ou"] = "у", ["qu"] = "кв",
+    ["Sh"] = "Ш", ["Ch"] = "Ч", ["Th"] = "Т", ["Kh"] = "Х", ["Zh"] = "Ж",
+    ["Ts"] = "Ц", ["Ya"] = "Я", ["Yu"] = "Ю", ["Yo"] = "Ё", ["Ye"] = "Е",
+    ["Ph"] = "Ф", ["Ck"] = "К", ["Ou"] = "У", ["Qu"] = "Кв"
+};
+local TR_3 = { ["sch"] = "щ", ["Sch"] = "Щ" };
+local function transliterarNombre(_s) {
+    local salida = "", i = 0, n = _s.len();
+    while (i < n) {
+        local c = _s[i];
+        if (c < 0) c += 256;
+        if (c < 128) {
+            if (i + 2 < n) {
+                local tri = _s.slice(i, i + 3);
+                if (tri in TR_3) { salida += TR_3[tri]; i += 3; continue; }
+            }
+            if (i + 1 < n) {
+                local di = _s.slice(i, i + 2);
+                if (di in TR_2) { salida += TR_2[di]; i += 2; continue; }
+            }
+            local uno = _s.slice(i, i + 1);
+            if (uno in TR_1) { salida += TR_1[uno]; i++; continue; }
+        }
+        salida += _s.slice(i, i + 1);
+        i++;
+    }
+    return salida;
+}
+local function traducirTokenNombre(_tok, _translit) {
+    if (typeof _tok != "string" || _tok == "" || !tieneLatino(_tok)) return _tok;
+    local r = trExact(_tok);
+    if (r != _tok) return r;
+    local raiz = _tok;
+    local posesivo = false;
+    if (::std.Str.endswith(raiz, "'s") || ::std.Str.endswith(raiz, "’s")) {
+        raiz = raiz.slice(0, raiz.len() - 2);
+        posesivo = true;
+    }
+    if (raiz != "" && raiz != _tok) {
+        local rb = trExact(raiz);
+        if (rb != raiz) return posesivo ? rb + "а" : rb;
+    }
+    if (_translit) {
+        local rt = transliterarNombre(raiz);
+        if (rt != raiz) return posesivo ? rt + "а" : rt;
+    }
+    return _tok;
+}
+local function traducirFraseNombre(_s, _translit) {
+    if (typeof _s != "string" || _s == "") return _s;
+    local partes = split(_s, " ");
+    local salida = "";
+    for (local i = 0; i < partes.len(); i++) {
+        if (i > 0) salida += " ";
+        salida += traducirTokenNombre(partes[i], _translit);
+    }
+    return salida;
+}
+local traducirNombrePartes;
+traducirNombrePartes = function(_m, _ret) {
     if (typeof _ret != "string" || _ret == "") return _ret;
     local t = _ret;
+    // Английское имя/прозвище в хвосте скобок: «Кожа спиритиста (Alarich Tri Paalcha)».
+    if (::std.Str.endswith(t, ")")) {
+        local abre = null, pos = 0;
+        while (true) {
+            local k = t.find("(", pos);
+            if (k == null) break;
+            abre = k;
+            pos = k + 1;
+        }
+        if (abre != null && abre + 1 < t.len()) {
+            local principal = t.slice(0, abre);
+            local dentro = t.slice(abre + 1, t.len() - 1);
+            if (dentro == "Runed") dentro = "с рунами";
+            else if (dentro == "Consumed") dentro = "использовано";
+            else if (tieneLatino(dentro)) {
+                local ruDentro = traducirFraseNombre(dentro, true);
+                if (ruDentro != dentro) dentro = ruDentro;
+            }
+            local tieneLista = typeof _m == "table" && (("NameList" in _m) || ("PrefixList" in _m));
+            if (tieneLatino(principal) || tieneLista) {
+                local fin = principal.len();
+                while (fin > 0 && principal[fin - 1] == ' ') fin--;
+                local nucleo = principal.slice(0, fin);
+                local espacio = principal.slice(fin);
+                if (nucleo != "" && (tieneLatino(nucleo) || tieneLista)) {
+                    local ruNucleo = traducirNombrePartes(_m, nucleo);
+                    if (ruNucleo != nucleo) nucleo = ruNucleo;
+                }
+                return nucleo + espacio + "(" + dentro + ")";
+            }
+            return principal + "(" + dentro + ")";
+        }
+    }
     if (typeof _m == "table") {
         if (("NameList" in _m) && typeof _m.NameList == "array") {
             local nombres = [];
@@ -1646,13 +1770,25 @@ local function traducirNombrePartes(_m, _ret) {
     local r = tr(_ret);
     if (r != _ret) return r;
     return t;
-}
+};
 local function normalizarNombreItem(_item) {
     if (typeof _item != "table" || !("m" in _item) || typeof _item.m != "table") return;
     if (!("Name" in _item.m) || typeof _item.m.Name != "string" || _item.m.Name == "") return;
+    local tieneLista = ("NameList" in _item.m) && typeof _item.m.NameList == "array";
+    if (!tieneLista && !(tieneCyr(_item.m.Name) && tieneLatino(_item.m.Name))) return;
     local r = traducirNombrePartes(_item.m, _item.m.Name);
     if (r != _item.m.Name) _item.m.Name = r;
 }
+traducirTituloItem = function(_s) {
+    if (typeof _s != "string" || _s == "") return _s;
+    if (tieneCyr(_s) && tieneLatino(_s)) return traducirNombrePartes(null, _s);
+    if (!tieneCyr(_s)) {
+        local r = trExact(_s);
+        if (r != _s) return r;
+        if (_s.find("(") != null) return traducirNombrePartes(null, _s);
+    }
+    return _s;
+};
 
 // Составные названия и описания слоёной брони/шлемов.
 // Прямые mod.hook на базовые классы: hookTree мог не застать уже
@@ -1755,43 +1891,30 @@ if (("JimmysTooltips" in ::Legends) && ("modTacticalTooltip" in ::Legends.Jimmys
     };
 }
 
-mod.hook("scripts/items/item", function (q) {
-    q.getName = @(__original) function () {
-        local ret = __original();
-        if (typeof ret == "string" && typeof this.m == "table" && ("NameList" in this.m)) {
-            local res = traducirNombrePartes(this.m, ret);
-            if (res != ret) this.m.Name = res;
+// Хуки item.getName/onDeserialize/setName зарегистрированы в preload
+// (mod_legends_ru.nut), чтобы hookTree успел до загрузки классов предметов.
+// Здесь только тела обработчиков: Base-классы держат собственные копии
+// методов, поэтому обычный mod.hook на scripts/items/item их не затрагивал.
+::LegendsRu.FuncionesItem <- {
+    GetName = function (_item, _ret) {
+        if (typeof _item != "table" || typeof _item.m != "table" || typeof _ret != "string")
+            return _ret;
+        local tieneLista = ("NameList" in _item.m);
+        if (!tieneLista && !(tieneCyr(_ret) && tieneLatino(_ret))) return _ret;
+        local res = traducirNombrePartes(_item.m, _ret);
+        if (res != _ret) {
+            _item.m.Name = res;
             return res;
         }
-        return ret;
-    };
-});
-// Редактор братьев (Bro Editor) и сохранения читают m.Name напрямую,
-// минуя getName(), поэтому нормализуем имя и при установке/загрузке.
-foreach (clase in [
-        "scripts/items/weapons/named/named_weapon",
-        "scripts/items/armor/named/named_armor",
-        "scripts/items/helmets/named/named_helmet",
-        "scripts/items/shields/named/named_shield",
-        "scripts/items/legend_armor/legend_named_armor",
-        "scripts/items/legend_armor/legend_named_armor_upgrade",
-        "scripts/items/legend_armor/legend_cloth_named",
-        "scripts/items/legend_helmets/legend_named_helmet",
-        "scripts/items/legend_helmets/legend_named_helmet_upgrade",
-        "scripts/items/accessory/legend_named_accessory",
-        "scripts/items/accessory/gloves/legend_named_glove"]) {
-    mod.hook(clase, function (q) {
-        q.setName = @(__original) function (_name = "") {
-            __original(_name);
-            try { normalizarNombreItem(this); } catch (e) {}
-        };
-        q.onDeserialize = @(__original) function (_in) {
-            local ret = __original(_in);
-            try { normalizarNombreItem(this); } catch (e) {}
-            return ret;
-        };
-    });
-}
+        return _ret;
+    },
+    OnDeserialize = function (_item) {
+        normalizarNombreItem(_item);
+    },
+    SetName = function (_item) {
+        normalizarNombreItem(_item);
+    }
+};
 // Квестовые предметы в описаниях контрактов (выделены синим) берутся из
 // массивов StolenItemNames/Items и попадают в шаблон через format(), минуя
 // Rosetta. Переводим сами массивы до выбора предмета, а для старых сейвов
