@@ -1,28 +1,31 @@
 # Legends на русском
 
-Русская локализация мода **Legends** для **Battle Brothers**.
+Русская локализация мода **Legends 20.0+** для **Battle Brothers**.
 Перевод работает через фреймворк [Rosetta](https://github.com/Suor/battle-brothers-rosetta) :
 тексты перехватываются в рантайме, файлы Legends не патчатся.
 
 **Версия пака:** `0.1.1`
 
+Я не гарантирую перевода всего что есть в моде, протестировал только то что нашел и/или впомнил.
+
+Мой перевод аддона **Sellswords Updated** можно найти [тут](https://github.com/RomanRWeb/bb-legends-ru)
+
 ## Требования
 
-Помимо всего того что нужно для запуска легенд - нужно установить саму розетту
+Помимо всего того, что нужно для запуска Legends, нужно установить саму Rosetta:
+1. Скачиваешь zip-архив [Rosetta](https://github.com/Suor/battle-brothers-rosetta/releases)
+2. Кладешь zip в папку `Battle Brothers/data/`.
 
-## Установка
+Установка Rosetta завершена.
 
-1. Скачай zip-aрхив перевода из раздела [**Releases**](https://github.com/RomanRWeb/bb-legends-ru/releases) и zip-архив [Rosetta](https://github.com/Suor/battle-brothers-rosetta/releases)
+## Установка или обновление
+
+1. Скачай zip-aрхив перевода из раздела [**Releases**](https://github.com/RomanRWeb/bb-legends-ru/releases) 
 2. Удали старые `mod_legends_ru-*.zip`, если они были.
-3. Положи оба zip в папку `Battle Brothers/data/`.
+3. Положи zip в папку `Battle Brothers/data/`.
 4. Запусти игру.
 Если подозреваешь проблему - проверь `Документы/Battle Brothers/log.html`: там должна быть строка
    `rosetta: Adding 20796 ru pairs in mod_legends`, `Script Error` быть не должно.
-
-## Известные проблемы
-
-- В окне настроек MSU подсказка кнопки **«Сбросить»** переведена только в заголовке;
-  описание `Resets all settings on this page.` остаётся английским.
 
 ## Как помочь
 
@@ -30,6 +33,11 @@
 
 - создавайте issue с указанием версии Legends, места в интерфейсе и скриншотом;
 - при ошибках загрузки прикладывайте фрагмент `log.html` или сейв с описанием действий для получения непереведенных строчек;
+
+## Известные проблемы
+
+- В окне настроек MSU подсказка кнопки **«Сбросить»** переведена только в заголовке;
+  описание `Resets all settings on this page.` остаётся английским.
 
 ## Благодарности и лицензии
 
