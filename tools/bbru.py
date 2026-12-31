@@ -1,7 +1,7 @@
 """bbru.py — инструменты русского перевода Legends 20.x на Rosetta.
 
 Команды:
-    python tools/bbru.py extract [--forzar]   извлечь корпус из upstream/legends-20.0.10
+    python tools/bbru.py extract [--forzar]   извлечь корпус из upstream/legends-20.0.14
     python tools/bbru.py status               сводка по корпусу (dist/wip/drop)
     python tools/bbru.py build [--install]    собрать мод из корпуса и (опц.) поставить в data
 
@@ -25,9 +25,9 @@ from dataclasses import dataclass
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
-UPSTREAM = REPO / "upstream" / "legends-20.0.10"
-LEGENDS_TAG = "20.0.10"
-LEGENDS_COMMIT = "f987e0a25e26cdafd65d304222c106d5fc45dc90"
+UPSTREAM = REPO / "upstream" / "legends-20.0.14"
+LEGENDS_TAG = "20.0.14"
+LEGENDS_COMMIT = ""  # release-zip без git-метаданных
 ROUTES = ("scripts", "mod_legends")
 CORPUS = REPO / "corpus" / "mod_legends_ru.nut"
 ROSETTA_PY = REPO / "vendor" / "rosetta" / "rosetta.py"
@@ -35,7 +35,7 @@ PACK = REPO / "pack"
 BUILD = REPO / "build"
 MOD_ID = "mod_legends"
 AUTHOR = "RomanRWeb"
-PACK_VERSION = "0.1.1"
+PACK_VERSION = "0.1.2"
 _data_env = os.environ.get("BB_DATA")
 GAME_DATA = Path(_data_env) if _data_env else None
 
@@ -251,9 +251,9 @@ def find_git() -> str | None:
 
 def check_upstream():
     if not UPSTREAM.is_dir():
-        sys.exit(f"нет {UPSTREAM}: сделай sparse-clone Legends {LEGENDS_TAG} (см. README)")
+        sys.exit(f"нет {UPSTREAM}: распакуй mod_legends-{LEGENDS_TAG}.zip в {UPSTREAM}")
     git = find_git()
-    if git:
+    if git and LEGENDS_COMMIT:
         r = subprocess.run([git, "-C", str(UPSTREAM), "rev-parse", "HEAD"], capture_output=True, text=True)
         head = r.stdout.strip()
         if head != LEGENDS_COMMIT:
@@ -1066,7 +1066,7 @@ def main(argv=None):
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    p = sub.add_parser("extract", help="извлечь корпус из upstream/legends-20.0.10")
+    p = sub.add_parser("extract", help="извлечь корпус из upstream/legends-20.0.14")
     p.add_argument("--forzar", action="store_true")
     p.set_defaults(func=cmd_extract)
 

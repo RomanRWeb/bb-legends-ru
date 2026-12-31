@@ -1,15 +1,15 @@
-// Русская локализация Legends 20.0.10 через Rosetta.
-// Требует: Modern Hooks, MSU >= 1.6.0, stdlib >= 2.5, Rosetta >= 0.6.0, Legends 20.0.10.
+// Русская локализация Legends 20.0.14 через Rosetta.
+// Требует: Modern Hooks, MSU >= 1.6.0, stdlib >= 2.5, Rosetta >= 0.6.0, Legends 20.0.14.
 // Строки без пары показываются на английском: обновление Legends перевод не ломает.
 if (!("Rosetta" in getroottable())) return;
 
 local def = {
     ID = "mod_legends_ru"
     Name = "Legends на русском"
-    Version = "0.1.1"
+    Version = "0.1.2"
 }
 local mod = ::Hooks.register(def.ID, def.Version, def.Name);
-mod.require("mod_rosetta >= 0.6.0", "mod_legends >= 20.0.10");
+mod.require("mod_rosetta >= 0.6.0", "mod_legends >= 20.0.14");
 
 ::include("mod_legends_ru/rosetta_ru");
 ::include("mod_legends_ru/nombres_ru");

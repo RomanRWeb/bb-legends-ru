@@ -171,6 +171,8 @@ local function traducirCategoria(_s) {
 
 // «[color=#0b0084]From the Fast perk group[/color]» и «... profession tree».
 local MARCA = "[color=#0b0084]From the ";
+// Тот же хвост уже переведённый SSU-русификатором (он правит описания раньше нас).
+local MARCA_RU = "[color=#0b0084]Из ";
 local CIERRA = "[/color]";
 
 local function unirLista(_arr) {
@@ -470,6 +472,13 @@ local function trTexto(_s) {
         local cola = trColetilla(_s.slice(i));
         return cabeza + cola;
     }
+    // SSU-русификатор переводит хвост «From the … profession tree(s)» раньше
+    // нашего хука; тогда переводим только заголовок до русского хвоста.
+    local j = _s.find(MARCA_RU);
+    if (j != null) {
+        local cabeza = trDesc(_s.slice(0, j));
+        return cabeza + _s.slice(j);
+    }
     return trDesc(_s);
 }
 
@@ -707,6 +716,27 @@ local function traducirDefs(_tabla) {
 }
 if (("Perks" in ::Const) && ("PerkDefObjects" in ::Const.Perks)) traducirDefs(::Const.Perks.PerkDefObjects);
 if (("Professions" in ::Legends) && ("ProfessionDefObjects" in ::Legends.Professions)) traducirDefs(::Legends.Professions.ProfessionDefObjects);
+// Сырые описания профессий переводим сразу, пока afterHooks Legends не добавил
+// английский хвост «From the … profession tree(s)» (позже его добавит/переведёт
+// trTexto, а SSU-русификатор может успеть заменить хвост на русский).
+if (("Strings" in ::Const) && ("ProfessionDescription" in ::Const.Strings)
+        && typeof ::Const.Strings.ProfessionDescription == "table") {
+    local clavesProf = [];
+    foreach (k, v in ::Const.Strings.ProfessionDescription)
+        if (typeof v == "string") clavesProf.push(k);
+    foreach (k in clavesProf) {
+        local v = ::Const.Strings.ProfessionDescription[k];
+        local t = trTexto(v);
+        if (t != v) ::Const.Strings.ProfessionDescription[k] = t;
+    }
+}
+if (("Professions" in ::Legends) && ("ProfessionDefObjects" in ::Legends.Professions)) {
+    foreach (k, def in ::Legends.Professions.ProfessionDefObjects)
+        if (typeof def == "table" && "Tooltip" in def && typeof def.Tooltip == "string") {
+            local t = trTexto(def.Tooltip);
+            if (t != def.Tooltip) def.Tooltip = t;
+        }
+}
 if (("Traits" in ::Legends) && ("TraitDefObjects" in ::Legends.Traits)) traducirDefs(::Legends.Traits.TraitDefObjects);
 if (("Effects" in ::Legends) && ("EffectDefObjects" in ::Legends.Effects)) traducirDefs(::Legends.Effects.EffectDefObjects);
 if (("Actives" in ::Legends) && ("ActiveDefObjects" in ::Legends.Actives)) traducirDefs(::Legends.Actives.ActiveDefObjects);
